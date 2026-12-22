@@ -14,6 +14,8 @@ Prefer your assistant to do it? [Install with your assistant](docs/INSTALL-WITH-
 
 ## Use it
 
+**Ask in your own words:** e.g. *"Get our <manufacturer> products missing spec sheets from the catalog database and find them on their site."* More jobs: [what to ask](docs/ASK.md).
+
 [Discover sites](docs/DISCOVER.md) · [Choose fields and limits](docs/AFTER-DISCOVERY.md) · [Size parallel work](docs/PARALLEL.md) · [Pick a skill](docs/SKILLS.md)
 
 These guides help an assistant find missing product details and check the evidence. Your team supplies its own product data.

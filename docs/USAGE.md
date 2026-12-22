@@ -4,6 +4,8 @@ Open the project folder in your assistant first. Replace words in brackets with 
 
 [Discover sites](DISCOVER.md) · [Choose fields and limits](AFTER-DISCOVERY.md) · [Size parallel work](PARALLEL.md) · [Pick a skill](SKILLS.md)
 
+Not sure which task? Describe the job in your own words: [what to ask](ASK.md).
+
 ## Status
 
 Find the first unfinished step in about 1 minute.
