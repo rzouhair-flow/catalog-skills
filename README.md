@@ -2,7 +2,9 @@
 
 Already have a results file? Skip setup and [open your data pack](docs/USAGE.md#data-packs).
 
-## Choose a catalog task
+## Use it
+
+[Discover sites](docs/DISCOVER.md) · [Choose fields and limits](docs/AFTER-DISCOVERY.md) · [Size parallel work](docs/PARALLEL.md) · [Pick a skill](docs/SKILLS.md)
 
 These guides help an assistant find missing product details and check the evidence. Your team supplies its own product data.
 

@@ -2,6 +2,8 @@
 
 Open the project folder in your assistant first. Replace words in brackets with your details. For a first visit, use [setup](../setup/START-HERE.md). See the [glossary](GLOSSARY.md) for unfamiliar terms. All six examples use fictional data.
 
+[Discover sites](DISCOVER.md) · [Choose fields and limits](AFTER-DISCOVERY.md) · [Size parallel work](PARALLEL.md) · [Pick a skill](SKILLS.md)
+
 ## Status
 
 Find the first unfinished step in about 1 minute.
