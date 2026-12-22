@@ -8,6 +8,7 @@
 
 | Request | Route | Stop at |
 |---|---|---|
+| Setup, install, dependencies, "what do I need" | [Install with agent](docs/INSTALL-WITH-AGENT.md), [requirements](docs/REQUIREMENTS.md) | `sh setup/doctor.sh` clean for the role; ask before each install |
 | Resume | [Status](_shared/skills/catalog-status/SKILL.md) | First unfinished stage |
 | Before scraping | [Check holdings](_shared/skills/catalog-check-existing/SKILL.md) | Unresolved rows |
 | Manufacturer | [Worth](_templates/manufacturer/00_worth/CONTEXT.md) then [stages](_templates/manufacturer/CONTEXT.md) | Each check, budget before bulk |

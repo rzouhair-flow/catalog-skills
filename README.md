@@ -2,6 +2,16 @@
 
 Already have a results file? Skip setup and [open your data pack](docs/USAGE.md#data-packs).
 
+## Install (about 15 min)
+
+1. Get the folder: `git clone https://github.com/rzouhair-flow/catalog-skills.git && cd catalog-skills`
+2. See what's missing: `sh setup/install.sh --dry-run` ([what each tool is](docs/REQUIREMENTS.md)).
+3. Install what your role needs: `sh setup/install.sh` (asks before each install).
+4. Answer the setup questions: `sh setup/questionnaire.sh` (Return = suggested answer).
+5. Check the result: `sh setup/doctor.sh`.
+
+Prefer your assistant to do it? [Install with your assistant](docs/INSTALL-WITH-AGENT.md). New here? [Questions to ask your assistant about this pack](docs/INSTALL-WITH-AGENT.md#ask-what-this-pack-does-after-install).
+
 ## Use it
 
 [Discover sites](docs/DISCOVER.md) · [Choose fields and limits](docs/AFTER-DISCOVERY.md) · [Size parallel work](docs/PARALLEL.md) · [Pick a skill](docs/SKILLS.md)

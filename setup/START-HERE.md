@@ -2,6 +2,8 @@
 
 Use a Mac or Linux computer with Bash, the program that runs these setup steps. For saved results alone, [open the pack](../docs/USAGE.md#data-packs) without installing anything.
 
+Tool list: [requirements](../docs/REQUIREMENTS.md). Want your assistant to do it? [Install with your assistant](../docs/INSTALL-WITH-AGENT.md).
+
 ## Preview setup (1 min)
 
 1. Run `sh setup/install.sh --dry-run` to list missing tools without installing them.

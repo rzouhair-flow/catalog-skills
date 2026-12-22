@@ -8,7 +8,7 @@ Open a trusted [data pack](USAGE.md#data-packs). No installation needed. Your te
 
 1. Run `sh setup/doctor.sh` from the project folder.
 2. If answers are missing, run `sh setup/questionnaire.sh --defaults`.
-3. For missing tools, run `sh setup/install.sh --dry-run` to preview fixes.
+3. For missing tools, run `sh setup/install.sh --dry-run` to preview fixes, or [install with your assistant](INSTALL-WITH-AGENT.md).
 4. Follow [setup](../setup/START-HERE.md) for your role.
 5. If still blocked, share just the missing tool name and your role with your lead.
 
