@@ -1,0 +1,783 @@
+{
+ "report": {
+  "site": "https://contechlighting.com",
+  "pages": 8,
+  "unmatched_pages": [],
+  "variants": {
+   "leviton_product_page": {
+    "pages": 8,
+    "fields": {
+     "sku": "8/8",
+     "name": "8/8",
+     "description": "8/8",
+     "category": "6/8",
+     "image": "8/8",
+     "specs": "8/8",
+     "spec_sheet": "8/8",
+     "installation": "6/8",
+     "drawing_cad": "5/8",
+     "catalog": "0/8",
+     "certificate": "0/8"
+    }
+   }
+  },
+  "failing": {
+   "leviton_product_page.catalog": [
+    {
+     "page": "https://contechlighting.com/products/ctl93",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    },
+    {
+     "page": "https://contechlighting.com/products/ctl17-f-series",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    },
+    {
+     "page": "https://contechlighting.com/products/tlt24v1rgb",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    }
+   ],
+   "leviton_product_page.certificate": [
+    {
+     "page": "https://contechlighting.com/products/ctl93",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    },
+    {
+     "page": "https://contechlighting.com/products/ctl17-f-series",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    },
+    {
+     "page": "https://contechlighting.com/products/tlt24v1rgb",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    }
+   ],
+   "leviton_product_page.installation": [
+    {
+     "page": "https://contechlighting.com/products/ctl17-f-series",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    },
+    {
+     "page": "https://contechlighting.com/products/o2cd-9018",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    }
+   ],
+   "leviton_product_page.drawing_cad": [
+    {
+     "page": "https://contechlighting.com/products/afex1315din-series",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    },
+    {
+     "page": "https://contechlighting.com/products/o2cd-9018",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    },
+    {
+     "page": "https://contechlighting.com/products/nftp41",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    }
+   ],
+   "leviton_product_page.category": [
+    {
+     "page": "https://contechlighting.com/products/o2cd-9018",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    },
+    {
+     "page": "https://contechlighting.com/products/nftp41",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    }
+   ]
+  },
+  "missing_instructions": [],
+  "html_only": true,
+  "page_and_robots_requests": 0,
+  "stopped": "",
+  "unattempted": 0,
+  "families": {},
+  "parts_with_parent": 0,
+  "spec_sources": {
+   "linked_spec_sheet_unproven": 8
+  }
+ },
+ "results": [
+  {
+   "url": "https://contechlighting.com/products/ctl93",
+   "variant": "leviton_product_page",
+   "children_kind": null,
+   "fields": {
+    "sku": [
+     "CTL93"
+    ],
+    "name": [
+     "Gallery M Track Luminaire with Standard Luminous LED"
+    ],
+    "description": [
+     "A revolutionary track head with superior optics designed to bring theatre grade beam control to traditional gallery and commercial track heads 3-1/2-Inch diameter flat-back cylinder constructed of die-cast aluminum, cylindrical body providing thermal management Full 360°+ rotation and 90° tilt with locking mechanisms for precision aiming Engineered TIR optic options delivering tight beam and glare control from 11° to 79° with minimal field Optics are field changeable Luminaire may accept up to two (2) pieces of media (Lens or Louver), one (1) Snoot / Barn Door Assembly plus one (1) piece of media (Lens or Louver). Accessories are ordered separately. Select from 2700K, 3000K, 3500K and 4000K color temperatures; CRI of 80 min., 83 typical; a high CRI of 90+ is available 120V Forward or Reverse Phase Dimming plus Wireless Node Control options. For dimmer compatibility and performance, refer to Specification Sheet. Standard ConTech “CTL” track luminaires are cCSAus certified as-is for use with ConTech Lighting’s LT/LT2 Single Circuit/Two Circuit Track and Luxbeam Systems as well as Juno® Lighting Trac-Master™ Systems By changing the prefix of the part number, ConTech can install inserts which make our fixtures compatible with other track manufacturers' systems, consult factory for details"
+    ],
+    "category": [
+     "Category",
+     "Track Lighting",
+     "LED Track Luminaires"
+    ],
+    "image": [
+     "/content/dam/contech/product_documents/gallery-series/ctl93.jpg"
+    ],
+    "specs": [
+     "Product Features",
+     "Product Category : Track Lighting",
+     "Product Type : LED Track Luminaire",
+     "Mounting : Track Mount",
+     "Compatible with : ConTech LT Single Circuit Track, ConTech LT2 Two Circuit Track, ConTech Luxbeam Track System, Juno® Lighting Trac-Master™ Systems, Halo® Power-Trac System, Halo® Lazer Track, Lightolier® Lytespan® System",
+     "Environment : Dry Location",
+     "Correlated Color Temperature : 2700K, 3000K, 3500K, 4000K",
+     "Color Rendering Index : 80-89, 90-100",
+     "Light Distribution Detail : Narrow Spot, Spot, Narrow Flood, Medium Flood, Flood, Wide Flood",
+     "Wattage : 11W - 20W, 21W - 30W, 31W - 40W",
+     "Lumen Output : 500-1000, 1001-1500, 1501-2000, 2001-3000, 3001-4000",
+     "Voltage : 120V",
+     "Dimming Technology : 120V Forward Phase Dimming, 120V Reverse Phase Dimming"
+    ],
+    "spec_sheet": [
+     "https://contechlighting.com/content/dam/contech/product_documents/gallery-series/ctl93-docs/ctl93-std.pdf"
+    ],
+    "installation": [
+     "https://contechlighting.com/content/dam/contech/product_documents/gallery-series/ctl93-docs/ctl93-inst.pdf"
+    ],
+    "drawing_cad": [
+     "https://contechlighting.com/content/dam/contech/product_documents/gallery-series/ctl93-docs/CTL93%20Gallery%20M%20Std%20Luminous%20IES%20Files.zip"
+    ],
+    "catalog": [],
+    "certificate": []
+   },
+   "trace": {
+    "sku": [
+     "read ok"
+    ],
+    "name": [
+     "read ok"
+    ],
+    "description": [
+     "read ok"
+    ],
+    "category": [
+     "read ok"
+    ],
+    "image": [
+     "read ok"
+    ],
+    "specs": [
+     "read ok"
+    ],
+    "spec_sheet": [
+     "read ok"
+    ],
+    "installation": [
+     "read ok"
+    ],
+    "drawing_cad": [
+     "read ok"
+    ],
+    "catalog": [
+     "read FAIL no matching HTML value"
+    ],
+    "certificate": [
+     "read FAIL no matching HTML value"
+    ]
+   },
+   "spec_source": {
+    "source": "linked_spec_sheet_unproven",
+    "url": "https://contechlighting.com/content/dam/contech/product_documents/gallery-series/ctl93-docs/ctl93-std.pdf"
+   }
+  },
+  {
+   "url": "https://contechlighting.com/products/ctl17-f-series",
+   "variant": "leviton_product_page",
+   "children_kind": null,
+   "fields": {
+    "sku": [
+     "CTL17 F Series"
+    ],
+    "name": [
+     "Linear Wall Lighter LED Track Luminaire, Fixed Connectors"
+    ],
+    "description": [
+     "High lumen output with excellent uniformity; well suited for any wall lighting application Extruded, finned aluminum housing with heat sink and cast aluminum end caps Specular reflector is constructed of 98% efficient Alanod, specifically designed for use with LEDs Solite Tempered Glass Lens for diffusion and blending the LEDs Two track connectors position the fixture close to the ceiling, providing 180° vertical adjustment Light Engine consists of a linear PCB with 22 CREE XT-E high brightness LEDs Select from 2700K, 3000K and 3500K color temperatures; CRI of 80 min., 83 typical Excellent fixture-to-fixture color consistency with a 4-step MacAdam Ellipse tolerance Dimming is standard, allowing continuous illumination down to 10% Optional louver provides excellent cutoff and glare control Integral ON/OFF switch and track polarity indicator are standard cCSAus Certified to UL standards on base models Suitable for dry locations"
+    ],
+    "category": [
+     "Category",
+     "Track Lighting",
+     "LED Track Luminaires"
+    ],
+    "image": [
+     "/content/dam/contech/product_images/ctl17_f_series/ctl171f.jpg"
+    ],
+    "specs": [
+     "Product Features",
+     "Color Rendering Index : 80-89",
+     "Correlated Color Temperature : 2700K, 3000K, 3500K",
+     "Light Distribution Detail : Wall Lighter",
+     "Light Source : LED",
+     "Lumen Output : 2001-3000, 3001-4000",
+     "Product Type : Track Head"
+    ],
+    "spec_sheet": [
+     "https://contechlighting.com/content/dam/contech/product_documents/product_specification/CTL170%20171.pdf"
+    ],
+    "installation": [],
+    "drawing_cad": [
+     "https://contechlighting.com/content/dam/contech/product_documents/ies_file/CTL171FM3D.IES"
+    ],
+    "catalog": [],
+    "certificate": []
+   },
+   "trace": {
+    "sku": [
+     "read ok"
+    ],
+    "name": [
+     "read ok"
+    ],
+    "description": [
+     "read ok"
+    ],
+    "category": [
+     "read ok"
+    ],
+    "image": [
+     "read ok"
+    ],
+    "specs": [
+     "read ok"
+    ],
+    "spec_sheet": [
+     "read ok"
+    ],
+    "installation": [
+     "read FAIL no matching HTML value"
+    ],
+    "drawing_cad": [
+     "read ok"
+    ],
+    "catalog": [
+     "read FAIL no matching HTML value"
+    ],
+    "certificate": [
+     "read FAIL no matching HTML value"
+    ]
+   },
+   "spec_source": {
+    "source": "linked_spec_sheet_unproven",
+    "url": "https://contechlighting.com/content/dam/contech/product_documents/product_specification/CTL170%20171.pdf"
+   }
+  },
+  {
+   "url": "https://contechlighting.com/products/tlt24v1rgb",
+   "variant": "leviton_product_page",
+   "children_kind": null,
+   "fields": {
+    "sku": [
+     "TLT24V1RGB"
+    ],
+    "name": [
+     "RGB Strip Light"
+    ],
+    "description": [
+     "Individual Red, Green, and Blue diodes in each LED Can be programmed to mix and produce many colors Delivers 88Lm/Ft at 3.9W/Ft (based on 1 foot of Strip Light, all LEDs on) 18 LEDs/Ft (0.65-inch spacing) Modular plug-and-play system, no need for field soldering Max run length up to 30 feet on one (1) 96W Driver; field cuttable (only at cut lines) into 4-inch increments Select from: - Individual 12-inch Segments with one (1) male and one (1) female Connector End - 20 Foot Reel of connected, individual 12-inch segments - 30 Foot Continuous Reel (no Mid-connectors) with one (1) male and one (1) female Connector End Dimmable using Controllers or DMX Interface Mount using the 3M Double Sided Adhesive Backing or Aluminum Mounting Channel (sold seperately) A Clear or Frosted Lens may be used within the Mounting Channel for added protection of the LEDs and subtle diffusion and glare control Not Suitable for Wet Locations"
+    ],
+    "category": [
+     "Category",
+     "Strip Lighting",
+     "TLT Series: Tunable White and Color Changing Strip Light"
+    ],
+    "image": [
+     "/content/dam/contech/product_images/tlt24v1rgb/TLT24VRGBsq.jpg"
+    ],
+    "specs": [
+     "Product Features",
+     "Environment : Indoor",
+     "Product Category : Strip Lighting",
+     "LED Color : RGB",
+     "Listings : cCSAus, Suitable for Dry or Damp Locations",
+     "Product Type : RGB Strip Light",
+     "Voltage : 24V",
+     "Series : TLT",
+     "Max Run Length : 30 Ft.",
+     "Wattage per Foot : 3.9W/Ft."
+    ],
+    "spec_sheet": [
+     "https://contechlighting.com/content/dam/contech/product_documents/product_specification/TLT24V1RGB.pdf"
+    ],
+    "installation": [
+     "https://contechlighting.com/content/dam/contech/product_documents/instruction_sheet/TLT%20INST%200421.pdf"
+    ],
+    "drawing_cad": [
+     "https://contechlighting.com/content/dam/contech/product_documents/ies_file/TLT24V1RGB%20IES.zip"
+    ],
+    "catalog": [],
+    "certificate": []
+   },
+   "trace": {
+    "sku": [
+     "read ok"
+    ],
+    "name": [
+     "read ok"
+    ],
+    "description": [
+     "read ok"
+    ],
+    "category": [
+     "read ok"
+    ],
+    "image": [
+     "read ok"
+    ],
+    "specs": [
+     "read ok"
+    ],
+    "spec_sheet": [
+     "read ok"
+    ],
+    "installation": [
+     "read ok"
+    ],
+    "drawing_cad": [
+     "read ok"
+    ],
+    "catalog": [
+     "read FAIL no matching HTML value"
+    ],
+    "certificate": [
+     "read FAIL no matching HTML value"
+    ]
+   },
+   "spec_source": {
+    "source": "linked_spec_sheet_unproven",
+    "url": "https://contechlighting.com/content/dam/contech/product_documents/product_specification/TLT24V1RGB.pdf"
+   }
+  },
+  {
+   "url": "https://contechlighting.com/products/r4asqic",
+   "variant": "leviton_product_page",
+   "children_kind": null,
+   "fields": {
+    "sku": [
+     "R4ASQIC"
+    ],
+    "name": [
+     "Insulated Ceiling/StopAire™ Adjustable Square Housing"
+    ],
+    "description": [
+     "Specification Grade 4-inch square 16 gauge Galvanized Steel New Construction Insulated Ceiling (IC) Air Tight Housing with Die-Cast Aluminum Heat Sink For use in applications with direct contact with insulation materials; can be used in slope ceiling applications Housing aperture can be adjusted 1/4-inch in each direction, as well as 11° of angular adjustment (5.5° per side), post installation to ease fixture alignment Quick-connect Module design enables easy installation and removal; can be accessed from above or below the ceiling Matte black painted Adjustment Mechanism allows 45° of tilt with white graduation marks every 15° for consistent aiming, plus 360° for rotational adjustment Available in 2700K, 3000K, 3500K and 4000K Color Temperatures with a CRI of 80 min., 83 typical; high CRI of 90+ available Excellent fixture-to-fixture color consistency with a 3-step MacAdam Ellipse tolerance 19° Spot, 35° Medium and 51° Flood beam distributions; optics are interchangeable and can be field replaced Specification Grade Flanged Trims available in several different styles and finishes NOTE: R4ASQ and R4SQ Series Trims are NOT compatible with each other Available for non-dimming and dimming applications; for compatible Dimmers, refer to the Dimming Specification Sheet"
+    ],
+    "category": [
+     "Category",
+     "Downlights",
+     "4-Inch Downlight Housings and Trims"
+    ],
+    "image": [
+     "/content/dam/contech/product_documents/r4asq/r4asqsq2.jpg"
+    ],
+    "specs": [
+     "Product Features",
+     "Product Category : 4-Inch Downlight",
+     "Product Type : Adjustable",
+     "Product Shape : Square",
+     "Housing : New Construction",
+     "Color Rendering Index : 80-89, 90-100",
+     "Correlated Color Temperature : 2700K, 3000K, 3500K, 4000K",
+     "Light Distribution Detail : Spot, Medium, Flood",
+     "Compliance : UL924 Emergency, WSEC ASTM E283",
+     "Lumen Output : 500-1000, 1001-1500, 1501-2000, 2001-2500",
+     "Environment : Non-IC/StopAire™ ASTM E283, Damp Location",
+     "Wattage : 0 - 10W, 11W - 20W, 21W - 30W",
+     "Voltage : 120V, 277V",
+     "Dimming Technology : Forward Phase, Reverse Phase, 0-10V, DALI",
+     "Emergency Battery Back-up : Remote Test Switch",
+     "Trim Type : Self Flanged",
+     "Aperture Size : 4-Inch"
+    ],
+    "spec_sheet": [
+     "https://contechlighting.com/content/dam/contech/product_documents/r4asq/r4asq-ic.pdf"
+    ],
+    "installation": [
+     "https://contechlighting.com/content/dam/contech/product_documents/r4asq/r4asqic-instructions.pdf"
+    ],
+    "drawing_cad": [
+     "https://contechlighting.com/content/dam/contech/product_documents/r4asq/r4asq-ies-files.zip"
+    ],
+    "catalog": [],
+    "certificate": []
+   },
+   "trace": {
+    "sku": [
+     "read ok"
+    ],
+    "name": [
+     "read ok"
+    ],
+    "description": [
+     "read ok"
+    ],
+    "category": [
+     "read ok"
+    ],
+    "image": [
+     "read ok"
+    ],
+    "specs": [
+     "read ok"
+    ],
+    "spec_sheet": [
+     "read ok"
+    ],
+    "installation": [
+     "read ok"
+    ],
+    "drawing_cad": [
+     "read ok"
+    ],
+    "catalog": [
+     "read FAIL no matching HTML value"
+    ],
+    "certificate": [
+     "read FAIL no matching HTML value"
+    ]
+   },
+   "spec_source": {
+    "source": "linked_spec_sheet_unproven",
+    "url": "https://contechlighting.com/content/dam/contech/product_documents/r4asq/r4asq-ic.pdf"
+   }
+  },
+  {
+   "url": "https://contechlighting.com/products/afex1315din-series",
+   "variant": "leviton_product_page",
+   "children_kind": null,
+   "fields": {
+    "sku": [
+     "AFEX1315DIN Series"
+    ],
+    "name": [
+     "Interior Corner Mud-In Mounting Channel"
+    ],
+    "description": [
+     "For crisp, seamless interior corners Designed to be installed directly into drywall (1/2−inch thickness or greater); channel wings are covered with tape and mud for a built-in appearance, nearly flush with the surrounding surface Available in 4- or 6-foot (48- or 72-inch) lengths Compatible with Static White and Monochrome Color Dry Location Specflex Strip Lights Field cuttable, Anodized Satin Aluminum provides thermal management and heat dissipation for the Strip Light while ensuring a clean, straight run Frosted Diffusion Lens softens glare and removes pixelation while protecting the Strip Light from dust, debris, and moisture, ordered separately ABS Grey Plastic Endcaps are ordered individually: flat or with slot or hole when needed Channels and accessories are Declare Compliant"
+    ],
+    "category": [
+     "Category",
+     "Strip Lighting",
+     "Specflex: Mounting"
+    ],
+    "image": [
+     "/content/dam/contech/specflex/01-mounting-channels/afex1315d-mudin-in/afex1315-in-sq.jpg"
+    ],
+    "specs": [
+     "Product Features",
+     "Product Type : Mounting Channel",
+     "Mounting Type : Mud-In",
+     "Product Category : Strip Lighting",
+     "Compatible with : Dry Location Strip Light",
+     "Feature : Interior Corner Mud-In"
+    ],
+    "spec_sheet": [
+     "https://contechlighting.com/content/dam/contech/specflex/01-mounting-channels/afex1315d-mudin-in/afex1315d-in-mudin.pdf"
+    ],
+    "installation": [
+     "https://contechlighting.com/content/dam/contech/specflex/01-mounting-channels/afex1315-inst.pdf"
+    ],
+    "drawing_cad": [],
+    "catalog": [],
+    "certificate": []
+   },
+   "trace": {
+    "sku": [
+     "read ok"
+    ],
+    "name": [
+     "read ok"
+    ],
+    "description": [
+     "read ok"
+    ],
+    "category": [
+     "read ok"
+    ],
+    "image": [
+     "read ok"
+    ],
+    "specs": [
+     "read ok"
+    ],
+    "spec_sheet": [
+     "read ok"
+    ],
+    "installation": [
+     "read ok"
+    ],
+    "drawing_cad": [
+     "read FAIL no matching HTML value"
+    ],
+    "catalog": [
+     "read FAIL no matching HTML value"
+    ],
+    "certificate": [
+     "read FAIL no matching HTML value"
+    ]
+   },
+   "spec_source": {
+    "source": "linked_spec_sheet_unproven",
+    "url": "https://contechlighting.com/content/dam/contech/specflex/01-mounting-channels/afex1315d-mudin-in/afex1315d-in-mudin.pdf"
+   }
+  },
+  {
+   "url": "https://contechlighting.com/products/o2cd-9018",
+   "variant": "leviton_product_page",
+   "children_kind": null,
+   "fields": {
+    "sku": [
+     "O2CD-9018"
+    ],
+    "name": [
+     "Flex Coupler"
+    ],
+    "description": [
+     "Feeding option Available in 120V and 277V 30º - 330º Finish: Black, White"
+    ],
+    "category": [],
+    "image": [
+     "/content/dam/contech/product_images/o2cd-9018/O2CD9018sq.jpg"
+    ],
+    "specs": [
+     "Product Features",
+     "Product Type : Track Coupler"
+    ],
+    "spec_sheet": [
+     "https://contechlighting.com/content/dam/contech/product_documents/product_specification/O2CD%20Connects.pdf"
+    ],
+    "installation": [],
+    "drawing_cad": [],
+    "catalog": [],
+    "certificate": []
+   },
+   "trace": {
+    "sku": [
+     "read ok"
+    ],
+    "name": [
+     "read ok"
+    ],
+    "description": [
+     "read ok"
+    ],
+    "category": [
+     "read FAIL no matching HTML value"
+    ],
+    "image": [
+     "read ok"
+    ],
+    "specs": [
+     "read ok"
+    ],
+    "spec_sheet": [
+     "read ok"
+    ],
+    "installation": [
+     "read FAIL no matching HTML value"
+    ],
+    "drawing_cad": [
+     "read FAIL no matching HTML value"
+    ],
+    "catalog": [
+     "read FAIL no matching HTML value"
+    ],
+    "certificate": [
+     "read FAIL no matching HTML value"
+    ]
+   },
+   "spec_source": {
+    "source": "linked_spec_sheet_unproven",
+    "url": "https://contechlighting.com/content/dam/contech/product_documents/product_specification/O2CD%20Connects.pdf"
+   }
+  },
+  {
+   "url": "https://contechlighting.com/products/cy3_aw",
+   "variant": "leviton_product_page",
+   "children_kind": null,
+   "fields": {
+    "sku": [
+     "CY3 AW"
+    ],
+    "name": [
+     "3-1/2- Inch Indoor/Outdoor Round ADA Compliant Wall Mount Cylinder"
+    ],
+    "description": [
+     "Specification Grade 3-1/2-inch diameter Aluminum Housing for ADA Compliant applications Available in 6-9/16- and 11-inch heights; both are 4-inches deep May be installed in the Up or Down orientation Suitable for Dry/Damp (indoor) or Wet (outdoor) location types Includes a 4-3/4-inch W x 5-1/8-inch H optional Mounting Plate for use with larger Junction Boxes Optics are optically engineered to provide a smooth, uniform beam; maximizing output, minimizing glare, and can be easily changed in the field Available in 13° Spot, 29° Medium, 44° Flood and 60° Wide Flood Beam Distributions, as well as a Wall Wash option Wall Wash Optic may be rotated 360° to aim distribution pattern and is not field interchangeable with Spot, Medium, Flood or Wide Flood Optics 2700K, 3000K, 3500K and 4000K Color Temperatures; CRI 80 of min., 83 typical; high CRI of 90+ available Excellent fixture-to-fixture color consistency within a 3-step MacAdam Ellipse tolerance The FA-47 Snoot/Accessory Holder can accept up to two (2) LF16 60MM lenses or FA-16 60MM Black Honeycomb Louvers Battery Backup option provides 90 minutes of power UL8750 and Class 2 compliant: RoHS compliant, U.S. only Output over voltage, over current and short circuit protected Cylinders are available for non-dimming and dimming applications; for dimmer compatibility, refer to Dimming Specification sheet Wet Location Cylinders feature a Silicone Sealed Clear Glass Lens in a Gasketed Die-Cast Trim Ring to ensure unit is watertight, IP65 Rated Cylinders must be installed per specific product installation instructions and all appropriate NEC Codes"
+    ],
+    "category": [
+     "Category",
+     "Cylinders"
+    ],
+    "image": [
+     "/content/dam/contech/product_documents/product_specification/cy3/CY3ADAsq.jpg"
+    ],
+    "specs": [
+     "Product Features",
+     "Color Rendering Index : 80-89, 90-100",
+     "Correlated Color Temperature : 2700K, 3000K, 3500K, 4000K",
+     "Environment : Indoor, Outdoor",
+     "Light Distribution Detail : Spot, Medium, Flood, Wide Flood, Wall Wash",
+     "Light Source : LED",
+     "Lumen Output : 1001-1500, 1501-2000",
+     "Mounting : Wall",
+     "Product Type : Cylinder",
+     "Size : 3-1/2 in"
+    ],
+    "spec_sheet": [
+     "https://contechlighting.com/content/dam/contech/product_documents/product_specification/cy3/spec-sheets/cy3-wm-ada.pdf"
+    ],
+    "installation": [
+     "https://contechlighting.com/content/dam/contech/product_documents/product_specification/cy3/instructions/3in-adacyl-inst.pdf"
+    ],
+    "drawing_cad": [
+     "https://contechlighting.com/content/dam/contech/product_documents/product_specification/cy3/CY3%20Series%20IES.zip"
+    ],
+    "catalog": [],
+    "certificate": []
+   },
+   "trace": {
+    "sku": [
+     "read ok"
+    ],
+    "name": [
+     "read ok"
+    ],
+    "description": [
+     "read ok"
+    ],
+    "category": [
+     "read ok"
+    ],
+    "image": [
+     "read ok"
+    ],
+    "specs": [
+     "read ok"
+    ],
+    "spec_sheet": [
+     "read ok"
+    ],
+    "installation": [
+     "read ok"
+    ],
+    "drawing_cad": [
+     "read ok"
+    ],
+    "catalog": [
+     "read FAIL no matching HTML value"
+    ],
+    "certificate": [
+     "read FAIL no matching HTML value"
+    ]
+   },
+   "spec_source": {
+    "source": "linked_spec_sheet_unproven",
+    "url": "https://contechlighting.com/content/dam/contech/product_documents/product_specification/cy3/spec-sheets/cy3-wm-ada.pdf"
+   }
+  },
+  {
+   "url": "https://contechlighting.com/products/nftp41",
+   "variant": "leviton_product_page",
+   "children_kind": null,
+   "fields": {
+    "sku": [
+     "NFTP41"
+    ],
+    "name": [
+     "Recessed End Cap"
+    ],
+    "description": [
+     "For safe, ﬂush mounting applications Natural galvanized steel"
+    ],
+    "category": [],
+    "image": [
+     "/content/dam/contech/product_images/nftp41/nftp41.jpg"
+    ],
+    "specs": [
+     "Product Features",
+     "Product Type : Accessory"
+    ],
+    "spec_sheet": [
+     "https://contechlighting.com/content/dam/contech/product_documents/product_specification/NTEK_NHTEK_ConnectAcc.pdf"
+    ],
+    "installation": [
+     "https://contechlighting.com/content/dam/contech/product_documents/instruction_sheet/2C2N_INSTRUC.pdf"
+    ],
+    "drawing_cad": [],
+    "catalog": [],
+    "certificate": []
+   },
+   "trace": {
+    "sku": [
+     "read ok"
+    ],
+    "name": [
+     "read ok"
+    ],
+    "description": [
+     "read ok"
+    ],
+    "category": [
+     "read FAIL no matching HTML value"
+    ],
+    "image": [
+     "read ok"
+    ],
+    "specs": [
+     "read ok"
+    ],
+    "spec_sheet": [
+     "read ok"
+    ],
+    "installation": [
+     "read ok"
+    ],
+    "drawing_cad": [
+     "read FAIL no matching HTML value"
+    ],
+    "catalog": [
+     "read FAIL no matching HTML value"
+    ],
+    "certificate": [
+     "read FAIL no matching HTML value"
+    ]
+   },
+   "spec_source": {
+    "source": "linked_spec_sheet_unproven",
+    "url": "https://contechlighting.com/content/dam/contech/product_documents/product_specification/NTEK_NHTEK_ConnectAcc.pdf"
+   }
+  }
+ ]
+}

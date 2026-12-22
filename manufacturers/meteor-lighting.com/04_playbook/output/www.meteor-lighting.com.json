@@ -1,0 +1,163 @@
+{
+ "site": "https://www.meteor-lighting.com",
+ "learned": "2026-12-11, meteor ICM agent (sample gap-fill). Shape copied from evenlite.com, rewritten for Meteor's Nuxt SSR pages. Rung 1 HTTP for page HTML; Downloads tabs other than Product Specification are JS, so every product page was captured in the Playwright MCP browser with each Downloads tab clicked and its links copied into #captured-downloads (see 06_run/output/capture.log). Walk-through: rev-6, rev-flex-4, novalink, bolt-mini-dmx-work-light, plus the 30-page survey sample.",
+ "navigation": {
+  "start": [
+   "https://www.meteor-lighting.com/sitemap.xml",
+   "https://www.meteor-lighting.com/product"
+  ],
+  "instructions": "Products: sitemap.xml /product/<slug> (45) = /product listing links (44) + the listing itself. /product/solar is an Exteria hand-off notice (solar line moved to exterialighting.com), not a product. Old slugs (duo4, Lance_4, whiz20...) 301 to /product/<slug>.",
+  "not_products": [
+   "/product$",
+   "/product/solar$",
+   "/files/",
+   "/project/",
+   "/news/"
+  ]
+ },
+ "variants": [
+  {
+   "name": "product",
+   "match": {
+    "url": "/product/[a-z0-9-]+$"
+   },
+   "children_kind": "configurable",
+   "fields": {
+    "name": {
+     "steps": [
+      {
+       "do": "read",
+       "css": "#hero-info h1"
+      }
+     ],
+     "instructions": "H1 at the top of the left hero column (e.g. \"REV 6\", \"REV Flex 4\", \"NovaLink System\").",
+     "verify": "equals <title> before \" | Meteor Lighting\"",
+     "pitfalls": [
+      "Related Products tiles repeat other product names"
+     ],
+     "not_available_when": "never seen"
+    },
+    "description": {
+     "steps": [
+      {
+       "do": "read",
+       "css": "#hero-info .text-fluid-body"
+      }
+     ],
+     "instructions": "Paragraphs under the H1 and grey tagline (collapsed with an \"Expand\" button; full text is in the HTML).",
+     "verify": "value present and belongs to this product",
+     "pitfalls": [
+      "p.text-fluid-h3 directly under the H1 is a tagline, not the description"
+     ],
+     "not_available_when": "never seen"
+    },
+    "image": {
+     "steps": [
+      {
+       "do": "read",
+       "css": "#hero-gallery img",
+       "attr": "src",
+       "all": true
+      }
+     ],
+     "instructions": "Hero gallery on the right (first = primary; thumbnails repeat the same URLs). static.asterbytes.com/cdn/... webp. Record URLs only.",
+     "verify": "image URL on static.asterbytes.com",
+     "pitfalls": [
+      "technology icons (Archi-Color, DMX, DALI ...) in #hero-info are icons, not product images",
+      "Features section images are application photos"
+     ],
+     "not_available_when": "never seen"
+    },
+    "specs": {
+     "steps": [
+      {
+       "do": "read",
+       "css": "#specs-section .divide-y > div",
+       "all": true
+      }
+     ],
+     "instructions": "Specifications section: left tab list (Electrical, Physical, Photometric Performance, Mounting, Environmental, Listings & Compliance, Warranty); right panel rows label + value. Only the open tab (Electrical) is in the HTML; the other tabs need a click (browser) and their text is also in __NUXT_DATA__ specifications.",
+     "verify": "label/value rows of this product",
+     "pitfalls": [
+      "html-only replay reads the Electrical tab only (2-4 rows)"
+     ],
+     "not_available_when": "never seen"
+    },
+    "spec_sheet": {
+     "steps": [
+      {
+       "do": "read",
+       "css": "#downloads-section a[href*=\"/files/\"]",
+       "attr": "href",
+       "all": true
+      }
+     ],
+     "instructions": "Downloads > first tab \"Product Specification\" (open by default, server-rendered): one PDF per colour technology (Static White, Tunable White, Warm Dim, Archi-Color W+RGB, Archi-Color Pro). href /files/<32-hex id>/Meteor Lighting-<Product>-<option>-Specification Sheet.pdf. Record, never download.",
+     "verify": "file name carries this product name + \"Specification Sheet\"",
+     "pitfalls": [
+      "captured tabs live in #captured-downloads, outside #downloads-section: do not widen this selector"
+     ],
+     "not_available_when": "never seen"
+    },
+    "installation": {
+     "steps": [
+      {
+       "do": "read",
+       "css": "#captured-installation-guide a",
+       "attr": "href",
+       "all": true
+      }
+     ],
+     "instructions": "Downloads > click tab \"Installation Guide\": .../-Installation Guide.pdf per mounting option. Built by JS (never compose from __NUXT_DATA__ id + fileName); the browser capture copies the tab's links into #captured-installation-guide.",
+     "verify": "file name says Installation Guide",
+     "pitfalls": [
+      "shared guides (Wireless Module, Remote Emergency Pack) appear on several products"
+     ],
+     "not_available_when": "rare"
+    },
+    "photometry": {
+     "steps": [
+      {
+       "do": "read",
+       "css": "#captured-photometric-files a",
+       "attr": "href",
+       "all": true
+      }
+     ],
+     "instructions": "Downloads > click tab \"Photometric Files\": .../-IES Data.zip per colour option. JS tab: captured into #captured-photometric-files.",
+     "verify": "file name says IES Data",
+     "pitfalls": [],
+     "not_available_when": "never seen"
+    },
+    "drawing_cad": {
+     "steps": [
+      {
+       "do": "read",
+       "css": "#captured-revit-files a",
+       "attr": "href",
+       "all": true
+      }
+     ],
+     "instructions": "Downloads > click tab \"REVIT Files\": .../-Revit Data.zip. JS tab: captured into #captured-revit-files.",
+     "verify": "file name says Revit",
+     "pitfalls": [],
+     "not_available_when": "never seen"
+    },
+    "sku": {
+     "steps": [
+      {
+       "do": "read",
+       "css": "#hero-info .product-model-code",
+       "optional": true
+      }
+     ],
+     "instructions": "Not published: no orderable code on any page. Products are configurable (\"Configurator\" button); the grammar is in __NUXT_DATA__ ProductVersion.catalogueGroups (model [RF4R]/[RF4N], wattage, bezel, CCT, voltage, dimming). Full codes only from the configurator or the spec-sheet ordering table; never compose.",
+     "verify": "no code",
+     "pitfalls": [],
+     "not_available_when": "always",
+     "sku_kind": "not published"
+    }
+   }
+  }
+ ]
+}

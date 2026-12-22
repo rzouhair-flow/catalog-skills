@@ -1,0 +1,1 @@
+pass (playbook = 06_run/output/lighting-capture/capture.js: fetch-based; docs from tr.document data-category (spec 238/40/41/167, install 165/43, catalog 176/166/8596/4881/183, IES 180, parts 6841); cert = not published; accessory nodes: sku/name/desc/image only)

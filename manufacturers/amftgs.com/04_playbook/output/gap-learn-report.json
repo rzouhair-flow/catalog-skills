@@ -1,0 +1,51 @@
+{
+ "site": "https://amftgs.com",
+ "pages": 1,
+ "unmatched_pages": [],
+ "variants": {
+  "cat_table": {
+   "pages": 1,
+   "fields": {
+    "name": "1/1",
+    "sku": "1/1",
+    "children": "1/1",
+    "category": "1/1",
+    "description": "1/1",
+    "spec_sheet": "1/1",
+    "image": "1/1",
+    "installation": "0/1",
+    "certificate": "0/1"
+   }
+  }
+ },
+ "failing": {
+  "cat_table.installation": [
+   {
+    "page": "https://amftgs.com/cat-table/",
+    "trace": [
+     "read FAIL no matching HTML value"
+    ]
+   }
+  ],
+  "cat_table.certificate": [
+   {
+    "page": "https://amftgs.com/cat-table/",
+    "trace": [
+     "read FAIL no matching HTML value"
+    ]
+   }
+  ]
+ },
+ "missing_instructions": [],
+ "html_only": true,
+ "page_and_robots_requests": 0,
+ "stopped": "",
+ "unattempted": 0,
+ "families": {
+  "listed": 1
+ },
+ "parts_with_parent": 0,
+ "spec_sources": {
+  "linked_spec_sheet_unproven": 1
+ }
+}

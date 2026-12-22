@@ -1,0 +1,129 @@
+{
+  "site": "https://www.hardwareresources.com",
+  "learned": "2026-12-11, Claude, sample gap run fixed proxy (rung 3 browser capture). Hand-written from the 1 REF page (Magento 2 product page, Resources table); see learned.txt.",
+  "navigation": {
+    "start": [
+      "https://www.hardwareresources.com/media/sitemap_hr_main.xml"
+    ],
+    "product_links": {
+      "do": "read",
+      "css": "loc",
+      "all": true
+    },
+    "instructions": "Sitemap from robots.txt; sample gap scope uses only the REF stated URL. Plain HTTP is geo-refused (HTTP 405 'Access from your region is not permitted'); use the proxy browser. Crawl-delay 10.",
+    "not_products": [
+      "/catalogsearch/",
+      "/customer/",
+      "/checkout/"
+    ]
+  },
+  "variants": [
+    {
+      "name": "product",
+      "match": {
+        "url": "\\.html$",
+        "css": ".product.attribute.sku"
+      },
+      "fields": {
+        "name": {
+          "instructions": "Read the product title.",
+          "steps": [
+            {
+              "do": "read",
+              "css": "h1.page-title span"
+            }
+          ]
+        },
+        "sku": {
+          "instructions": "Read the Part value next to the title.",
+          "steps": [
+            {
+              "do": "read",
+              "css": ".product.attribute.sku .value"
+            }
+          ]
+        },
+        "image": {
+          "instructions": "Record the Open Graph product image URL.",
+          "steps": [
+            {
+              "do": "read",
+              "css": "meta[property=\"og:image\"]",
+              "attr": "content"
+            }
+          ]
+        },
+        "description": {
+          "instructions": "Read the Features table rows and the overview block when published; empty FEATURES/NOTES headers mean none.",
+          "steps": [
+            {
+              "do": "read",
+              "css": ".product.attribute.overview .value, .product.attribute.description .value, tr.product.attribute.features td",
+              "all": true,
+              "optional": true
+            }
+          ]
+        },
+        "specs": {
+          "instructions": "Read the Details table rows (label + value).",
+          "steps": [
+            {
+              "do": "read",
+              "css": "table.details-tab tr",
+              "all": true,
+              "optional": true
+            }
+          ]
+        },
+        "spec_sheet": {
+          "instructions": "Record links in the Specifications resource row; the row is server-rendered empty (display:none) when none is published.",
+          "steps": [
+            {
+              "do": "read",
+              "css": "td#product-attribute-resources-specifications a[href]",
+              "attr": "href",
+              "all": true,
+              "optional": true
+            }
+          ]
+        },
+        "install_guide": {
+          "instructions": "Record links in the Installation Instructions and Assembly Instructions resource rows.",
+          "steps": [
+            {
+              "do": "read",
+              "css": "td#product-attribute-resources-installation_instructions a[href], td#product-attribute-resources-assembly_instructions a[href]",
+              "attr": "href",
+              "all": true,
+              "optional": true
+            }
+          ]
+        },
+        "certificates": {
+          "instructions": "Record links in the Certifications resource row.",
+          "steps": [
+            {
+              "do": "read",
+              "css": "td#product-attribute-resources-certifications a[href]",
+              "attr": "href",
+              "all": true,
+              "optional": true
+            }
+          ]
+        },
+        "resources": {
+          "instructions": "Record every link in the Resources table (warranty etc.).",
+          "steps": [
+            {
+              "do": "read",
+              "css": "td[id^=\"product-attribute-resources-\"] a[href]",
+              "attr": "href",
+              "all": true,
+              "optional": true
+            }
+          ]
+        }
+      }
+    }
+  ]
+}

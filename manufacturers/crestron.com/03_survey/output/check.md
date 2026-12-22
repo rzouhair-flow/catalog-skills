@@ -1,0 +1,3 @@
+pass (2026-12-20 sample-gaps: rung 1 plain HTTP 40/40 200 on gap-sample.txt, 0 blocks; page HTML + /Handlers/ResourceHandler.ashx?dID=<document_id> matches rendered DOM on browser for #doc-stage, #panel1/#panel2, images; proven: sku 40/40, name 40/40, description 39/40, category 40/40, spec_sheet 40/40; partial: image 34/40 (6 preview-unavailable placeholders), specs 34/40 (6 explicitly no additional specs); etim: not published)
+listing: sku, name, image from /Products/Catalog/<cat>/<subcat> (description, spec_sheet, specs only on product page + ResourceHandler.ashx)
+etim: not published (0/40 static HTML, 0/3 rendered browser)

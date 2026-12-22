@@ -1,0 +1,1118 @@
+{
+ "report": {
+  "site": "https://productsearch.tpicorp.com",
+  "pages": 3,
+  "unmatched_pages": [],
+  "variants": {
+   "TPI catalog detail": {
+    "pages": 3,
+    "fields": {
+     "name": "3/3",
+     "description": "3/3",
+     "sku": "2/3",
+     "technical_sku": "2/3",
+     "replacement_sku": "0/3",
+     "category": "0/3",
+     "image": "3/3",
+     "specs": "2/3",
+     "spec_sheet": "0/3",
+     "submittal_tool": "3/3",
+     "installation": "3/3",
+     "manual": "2/3",
+     "drawing_cad": "0/3",
+     "certificate": "0/3",
+     "sds": "0/3",
+     "catalog": "0/3",
+     "lifecycle": "0/3",
+     "children": "2/3",
+     "etim": "0/3"
+    }
+   }
+  },
+  "failing": {
+   "TPI catalog detail.replacement_sku": [
+    {
+     "page": "https://productsearch.tpicorp.com/heating/ceiling-and-cove/cvx/cvx-series-radiant-cove-ceiling-heater",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    },
+    {
+     "page": "https://productsearch.tpicorp.com/Ventilation/industrial-blowers/high-velocity/industrial-high-velocity-blowers",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    },
+    {
+     "page": "https://productsearch.tpicorp.com/heating/architectural-sill-line/TraditionalStyleDraftBarrier-DBF-DBT-RDBT-ASHDB/ASHDB-DraftBarrierHeaters",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    }
+   ],
+   "TPI catalog detail.category": [
+    {
+     "page": "https://productsearch.tpicorp.com/heating/ceiling-and-cove/cvx/cvx-series-radiant-cove-ceiling-heater",
+     "trace": []
+    },
+    {
+     "page": "https://productsearch.tpicorp.com/Ventilation/industrial-blowers/high-velocity/industrial-high-velocity-blowers",
+     "trace": []
+    },
+    {
+     "page": "https://productsearch.tpicorp.com/heating/architectural-sill-line/TraditionalStyleDraftBarrier-DBF-DBT-RDBT-ASHDB/ASHDB-DraftBarrierHeaters",
+     "trace": []
+    }
+   ],
+   "TPI catalog detail.spec_sheet": [
+    {
+     "page": "https://productsearch.tpicorp.com/heating/ceiling-and-cove/cvx/cvx-series-radiant-cove-ceiling-heater",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    },
+    {
+     "page": "https://productsearch.tpicorp.com/Ventilation/industrial-blowers/high-velocity/industrial-high-velocity-blowers",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    },
+    {
+     "page": "https://productsearch.tpicorp.com/heating/architectural-sill-line/TraditionalStyleDraftBarrier-DBF-DBT-RDBT-ASHDB/ASHDB-DraftBarrierHeaters",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    }
+   ],
+   "TPI catalog detail.drawing_cad": [
+    {
+     "page": "https://productsearch.tpicorp.com/heating/ceiling-and-cove/cvx/cvx-series-radiant-cove-ceiling-heater",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    },
+    {
+     "page": "https://productsearch.tpicorp.com/Ventilation/industrial-blowers/high-velocity/industrial-high-velocity-blowers",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    },
+    {
+     "page": "https://productsearch.tpicorp.com/heating/architectural-sill-line/TraditionalStyleDraftBarrier-DBF-DBT-RDBT-ASHDB/ASHDB-DraftBarrierHeaters",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    }
+   ],
+   "TPI catalog detail.certificate": [
+    {
+     "page": "https://productsearch.tpicorp.com/heating/ceiling-and-cove/cvx/cvx-series-radiant-cove-ceiling-heater",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    },
+    {
+     "page": "https://productsearch.tpicorp.com/Ventilation/industrial-blowers/high-velocity/industrial-high-velocity-blowers",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    },
+    {
+     "page": "https://productsearch.tpicorp.com/heating/architectural-sill-line/TraditionalStyleDraftBarrier-DBF-DBT-RDBT-ASHDB/ASHDB-DraftBarrierHeaters",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    }
+   ],
+   "TPI catalog detail.sds": [
+    {
+     "page": "https://productsearch.tpicorp.com/heating/ceiling-and-cove/cvx/cvx-series-radiant-cove-ceiling-heater",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    },
+    {
+     "page": "https://productsearch.tpicorp.com/Ventilation/industrial-blowers/high-velocity/industrial-high-velocity-blowers",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    },
+    {
+     "page": "https://productsearch.tpicorp.com/heating/architectural-sill-line/TraditionalStyleDraftBarrier-DBF-DBT-RDBT-ASHDB/ASHDB-DraftBarrierHeaters",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    }
+   ],
+   "TPI catalog detail.catalog": [
+    {
+     "page": "https://productsearch.tpicorp.com/heating/ceiling-and-cove/cvx/cvx-series-radiant-cove-ceiling-heater",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    },
+    {
+     "page": "https://productsearch.tpicorp.com/Ventilation/industrial-blowers/high-velocity/industrial-high-velocity-blowers",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    },
+    {
+     "page": "https://productsearch.tpicorp.com/heating/architectural-sill-line/TraditionalStyleDraftBarrier-DBF-DBT-RDBT-ASHDB/ASHDB-DraftBarrierHeaters",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    }
+   ],
+   "TPI catalog detail.lifecycle": [
+    {
+     "page": "https://productsearch.tpicorp.com/heating/ceiling-and-cove/cvx/cvx-series-radiant-cove-ceiling-heater",
+     "trace": []
+    },
+    {
+     "page": "https://productsearch.tpicorp.com/Ventilation/industrial-blowers/high-velocity/industrial-high-velocity-blowers",
+     "trace": []
+    },
+    {
+     "page": "https://productsearch.tpicorp.com/heating/architectural-sill-line/TraditionalStyleDraftBarrier-DBF-DBT-RDBT-ASHDB/ASHDB-DraftBarrierHeaters",
+     "trace": []
+    }
+   ],
+   "TPI catalog detail.etim": [
+    {
+     "page": "https://productsearch.tpicorp.com/heating/ceiling-and-cove/cvx/cvx-series-radiant-cove-ceiling-heater",
+     "trace": []
+    },
+    {
+     "page": "https://productsearch.tpicorp.com/Ventilation/industrial-blowers/high-velocity/industrial-high-velocity-blowers",
+     "trace": []
+    },
+    {
+     "page": "https://productsearch.tpicorp.com/heating/architectural-sill-line/TraditionalStyleDraftBarrier-DBF-DBT-RDBT-ASHDB/ASHDB-DraftBarrierHeaters",
+     "trace": []
+    }
+   ],
+   "TPI catalog detail.manual": [
+    {
+     "page": "https://productsearch.tpicorp.com/Ventilation/industrial-blowers/high-velocity/industrial-high-velocity-blowers",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    }
+   ],
+   "TPI catalog detail.sku": [
+    {
+     "page": "https://productsearch.tpicorp.com/heating/architectural-sill-line/TraditionalStyleDraftBarrier-DBF-DBT-RDBT-ASHDB/ASHDB-DraftBarrierHeaters",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    }
+   ],
+   "TPI catalog detail.technical_sku": [
+    {
+     "page": "https://productsearch.tpicorp.com/heating/architectural-sill-line/TraditionalStyleDraftBarrier-DBF-DBT-RDBT-ASHDB/ASHDB-DraftBarrierHeaters",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    }
+   ],
+   "TPI catalog detail.specs": [
+    {
+     "page": "https://productsearch.tpicorp.com/heating/architectural-sill-line/TraditionalStyleDraftBarrier-DBF-DBT-RDBT-ASHDB/ASHDB-DraftBarrierHeaters",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    }
+   ],
+   "TPI catalog detail.children": [
+    {
+     "page": "https://productsearch.tpicorp.com/heating/architectural-sill-line/TraditionalStyleDraftBarrier-DBF-DBT-RDBT-ASHDB/ASHDB-DraftBarrierHeaters",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    }
+   ]
+  },
+  "missing_instructions": [],
+  "html_only": true,
+  "page_and_robots_requests": 0,
+  "stopped": "",
+  "unattempted": 0,
+  "families": {
+   "listed": 2
+  },
+  "parts_with_parent": 0,
+  "spec_sources": {
+   "none": 3
+  }
+ },
+ "results": [
+  {
+   "url": "https://productsearch.tpicorp.com/heating/ceiling-and-cove/cvx/cvx-series-radiant-cove-ceiling-heater",
+   "variant": "TPI catalog detail",
+   "children_kind": "listed",
+   "fields": {
+    "name": [
+     "CV/CVX Series Radiant Cove Ceiling Heater"
+    ],
+    "description": [
+     "Cove Heaters have a subtly contoured concave surface with a saw-tooth profile. The concave parabolic face plate performs a two-fold function: (1) it focuses the infrared rays and (2) directs the heat downward along cold perimeters and toward the center of the room. The sawtooth surface design increases the radiating surface area by 45%, thereby increasing the comfort level of the room faster and ensuring more rapid recovery from heat losses.",
+     "Made in U.S.A."
+    ],
+    "sku": [
+     "04717102",
+     "CV3212X",
+     "04717202",
+     "CV32YX",
+     "04717302",
+     "CV32X",
+     "04717402",
+     "CV3227X",
+     "04575802",
+     "CV4512X",
+     "04575902",
+     "CV45X",
+     "04576002",
+     "CV45YX",
+     "04576102",
+     "CV4527X",
+     "04576202",
+     "CV6012X",
+     "04576302",
+     "CV60X",
+     "04576402",
+     "CV60YX",
+     "04576502",
+     "CV6027X",
+     "04576602",
+     "CV7512X",
+     "04576702",
+     "CV75X",
+     "04576802",
+     "CV75YX",
+     "04576902",
+     "CV7527X",
+     "04577002",
+     "CV9012X",
+     "04577102",
+     "CV90X",
+     "04577202",
+     "CV90YX",
+     "04577302",
+     "CV9027X",
+     "04577402",
+     "CV10012X",
+     "04577502",
+     "CV100X",
+     "04577602",
+     "CV100YX",
+     "04577702",
+     "CV10027X",
+     "04577802",
+     "CV11012X",
+     "04577902",
+     "CV110X",
+     "04578002",
+     "CV110YX",
+     "04578102",
+     "CV11027X",
+     "04578202",
+     "CV12512X",
+     "04578302",
+     "CV125X",
+     "04578402",
+     "CV125YX",
+     "04578502",
+     "CV12527X"
+    ],
+    "technical_sku": [
+     "04717102",
+     "CV3212X",
+     "04717202",
+     "CV32YX",
+     "04717302",
+     "CV32X",
+     "04717402",
+     "CV3227X",
+     "04575802",
+     "CV4512X",
+     "04575902",
+     "CV45X",
+     "04576002",
+     "CV45YX",
+     "04576102",
+     "CV4527X",
+     "04576202",
+     "CV6012X",
+     "04576302",
+     "CV60X",
+     "04576402",
+     "CV60YX",
+     "04576502",
+     "CV6027X",
+     "04576602",
+     "CV7512X",
+     "04576702",
+     "CV75X",
+     "04576802",
+     "CV75YX",
+     "04576902",
+     "CV7527X",
+     "04577002",
+     "CV9012X",
+     "04577102",
+     "CV90X",
+     "04577202",
+     "CV90YX",
+     "04577302",
+     "CV9027X",
+     "04577402",
+     "CV10012X",
+     "04577502",
+     "CV100X",
+     "04577602",
+     "CV100YX",
+     "04577702",
+     "CV10027X",
+     "04577802",
+     "CV11012X",
+     "04577902",
+     "CV110X",
+     "04578002",
+     "CV110YX",
+     "04578102",
+     "CV11027X",
+     "04578202",
+     "CV12512X",
+     "04578302",
+     "CV125X",
+     "04578402",
+     "CV125YX",
+     "04578502",
+     "CV12527X"
+    ],
+    "replacement_sku": [],
+    "category": [],
+    "image": [
+     "https://productsearch.tpicorp.com/i/Heat/Heater_Ceiling/CVX/CVX-Series.jpg?width=300&height=300"
+    ],
+    "specs": [
+     "04717102 CV3212X ETL-CUS 325 1109 2.7 120 34 3.125 4.125 7 White",
+     "04717202 CV32YX ETL-CUS 325 1109 1.6 208 34 3.125 4.125 7 White",
+     "04717302 CV32X ETL-CUS 325 1109 1.4 240 34 3.125 4.125 7 White",
+     "04717402 CV3227X ETL-CUS 325 1109 1.2 277 34 3.125 4.125 7 White",
+     "04575802 CV4512X ETL-CUS 450 1536 3.8 120 42 3.125 4.125 7 White",
+     "04575902 CV45X ETL-CUS 450 1536 1.9 240 42 3.125 4.125 7 White",
+     "04576002 CV45YX ETL-CUS 450 1536 2.2 208 42 3.125 4.125 7 White",
+     "04576102 CV4527X ETL-CUS 450 1536 1.6 277 42 3.125 4.125 7 White",
+     "04576202 CV6012X ETL-CUS 600 2048 5.0 120 60 3.125 4.125 10 White",
+     "04576302 CV60X ETL-CUS 600 2048 2.5 240 60 3.125 4.125 10 White",
+     "04576402 CV60YX ETL-CUS 600 2048 2.9 208 60 3.125 4.125 10 White",
+     "04576502 CV6027X ETL-CUS 600 2048 2.2 277 60 3.125 4.125 10 White",
+     "04576602 CV7512X ETL-CUS 750 2560 6.3 120 72 3.125 4.125 13 White",
+     "04576702 CV75X ETL-CUS 750 2560 3.1 240 72 3.125 4.125 13 White",
+     "04576802 CV75YX ETL-CUS 750 2560 3.6 208 72 3.125 4.125 13 White",
+     "04576902 CV7527X ETL-CUS 750 2560 2.7 277 72 3.125 4.125 13 White",
+     "04577002 CV9012X ETL-CUS 900 3072 7.5 120 84 3.125 4.125 14 White",
+     "04577102 CV90X ETL-CUS 900 3072 3.8 240 84 3.125 4.125 14 White",
+     "04577202 CV90YX ETL-CUS 900 3072 4.3 208 84 3.125 4.125 14 White",
+     "04577302 CV9027X ETL-CUS 900 3072 3.2 277 84 3.125 4.125 14 White",
+     "04577402 CV10012X ETL-CUS 1000 3413 8.3 120 96 3.125 4.125 17 White",
+     "04577502 CV100X ETL-CUS 1000 3413 4.2 240 96 3.125 4.125 17 White",
+     "04577602 CV100YX ETL-CUS 1000 3413 4.8 208 96 3.125 4.125 17 White",
+     "04577702 CV10027X ETL-CUS 1000 3413 4.8 277 96 3.125 4.125 17 White",
+     "04577802 CV11012X ETL-CUS 1100 3754 9.2 120 108 3.125 4.125 19 White",
+     "04577902 CV110X ETL-CUS 1100 3754 4.6 240 108 3.125 4.125 19 White",
+     "04578002 CV110YX ETL-CUS 1100 3754 5.3 208 108 3.125 4.125 19 White",
+     "04578102 CV11027X ETL-CUS 1100 3754 4.0 277 108 3.125 4.125 19 White",
+     "04578202 CV12512X ETL-CUS 1250 4266 10.4 120 120 3.125 4.125 21 White",
+     "04578302 CV125X ETL-CUS 1250 4266 5.2 240 120 3.125 4.125 21 White",
+     "04578402 CV125YX ETL-CUS 1250 4266 6.0 208 120 3.125 4.125 21 White",
+     "04578502 CV12527X ETL-CUS 1250 4266 4.5 277 120 3.125 4.125 21 White"
+    ],
+    "spec_sheet": [],
+    "submittal_tool": [
+     "https://productsearch.tpicorp.com/heating/ceiling-and-cove/cvx/cvx-series-radiant-cove-ceiling-heater?submittal=true"
+    ],
+    "installation": [
+     "https://www.tpicorp.com/uploads/2/2/3/3/22337256/9532_cove_heater_instructions.pdf"
+    ],
+    "manual": [
+     "https://www.tpicorp.com/uploads/2/2/3/3/22337256/9532_cove_heater_instructions.pdf"
+    ],
+    "drawing_cad": [],
+    "certificate": [],
+    "sds": [],
+    "catalog": [],
+    "lifecycle": [],
+    "children": [
+     "04717102",
+     "04717202",
+     "04717302",
+     "04717402",
+     "04575802",
+     "04575902",
+     "04576002",
+     "04576102",
+     "04576202",
+     "04576302",
+     "04576402",
+     "04576502",
+     "04576602",
+     "04576702",
+     "04576802",
+     "04576902",
+     "04577002",
+     "04577102",
+     "04577202",
+     "04577302",
+     "04577402",
+     "04577502",
+     "04577602",
+     "04577702",
+     "04577802",
+     "04577902",
+     "04578002",
+     "04578102",
+     "04578202",
+     "04578302",
+     "04578402",
+     "04578502"
+    ],
+    "etim": []
+   },
+   "trace": {
+    "name": [
+     "read ok"
+    ],
+    "description": [
+     "read ok"
+    ],
+    "sku": [
+     "read ok"
+    ],
+    "technical_sku": [
+     "read ok"
+    ],
+    "replacement_sku": [
+     "read FAIL no matching HTML value"
+    ],
+    "category": [],
+    "image": [
+     "read ok"
+    ],
+    "specs": [
+     "read ok"
+    ],
+    "spec_sheet": [
+     "read FAIL no matching HTML value"
+    ],
+    "submittal_tool": [
+     "read ok"
+    ],
+    "installation": [
+     "read ok"
+    ],
+    "manual": [
+     "read ok"
+    ],
+    "drawing_cad": [
+     "read FAIL no matching HTML value"
+    ],
+    "certificate": [
+     "read FAIL no matching HTML value"
+    ],
+    "sds": [
+     "read FAIL no matching HTML value"
+    ],
+    "catalog": [
+     "read FAIL no matching HTML value"
+    ],
+    "lifecycle": [],
+    "children": [
+     "read ok"
+    ],
+    "etim": []
+   },
+   "family": {
+    "kind": "listed",
+    "children": [
+     {
+      "code": "",
+      "url": "04717102"
+     },
+     {
+      "code": "",
+      "url": "04717202"
+     },
+     {
+      "code": "",
+      "url": "04717302"
+     },
+     {
+      "code": "",
+      "url": "04717402"
+     },
+     {
+      "code": "",
+      "url": "04575802"
+     },
+     {
+      "code": "",
+      "url": "04575902"
+     },
+     {
+      "code": "",
+      "url": "04576002"
+     },
+     {
+      "code": "",
+      "url": "04576102"
+     },
+     {
+      "code": "",
+      "url": "04576202"
+     },
+     {
+      "code": "",
+      "url": "04576302"
+     },
+     {
+      "code": "",
+      "url": "04576402"
+     },
+     {
+      "code": "",
+      "url": "04576502"
+     },
+     {
+      "code": "",
+      "url": "04576602"
+     },
+     {
+      "code": "",
+      "url": "04576702"
+     },
+     {
+      "code": "",
+      "url": "04576802"
+     },
+     {
+      "code": "",
+      "url": "04576902"
+     },
+     {
+      "code": "",
+      "url": "04577002"
+     },
+     {
+      "code": "",
+      "url": "04577102"
+     },
+     {
+      "code": "",
+      "url": "04577202"
+     },
+     {
+      "code": "",
+      "url": "04577302"
+     },
+     {
+      "code": "",
+      "url": "04577402"
+     },
+     {
+      "code": "",
+      "url": "04577502"
+     },
+     {
+      "code": "",
+      "url": "04577602"
+     },
+     {
+      "code": "",
+      "url": "04577702"
+     },
+     {
+      "code": "",
+      "url": "04577802"
+     },
+     {
+      "code": "",
+      "url": "04577902"
+     },
+     {
+      "code": "",
+      "url": "04578002"
+     },
+     {
+      "code": "",
+      "url": "04578102"
+     },
+     {
+      "code": "",
+      "url": "04578202"
+     },
+     {
+      "code": "",
+      "url": "04578302"
+     },
+     {
+      "code": "",
+      "url": "04578402"
+     },
+     {
+      "code": "",
+      "url": "04578502"
+     }
+    ]
+   }
+  },
+  {
+   "url": "https://productsearch.tpicorp.com/Ventilation/industrial-blowers/high-velocity/industrial-high-velocity-blowers",
+   "variant": "TPI catalog detail",
+   "children_kind": "listed",
+   "fields": {
+    "name": [
+     "HV Series Industrial High Velocity Blowers"
+    ],
+    "description": [
+     "Housing designed for all types of air circulating applications to provide directional – high velocity air flow.",
+     "Front & rear spiral wound grills are OSHA approved and have a black powder coated finish.",
+     "Heavy-duty yoke mounting bracket design with 2” square steel tubing frame",
+     "Direct drive Totally Enclosed Air-Over (TEAO) motor generating up to 9,000-CFM’s",
+     "Aluminum 3-paddle blade system with steel hub and cast aluminum spider connections",
+     "Built-in rotating design allows the supplied mounting bracket to pivot 120° in (9) adjustment settings at 15° variations.",
+     "Single and three phase options available in 120, 277 & 480-Volt.",
+     "All units are shipped fully assembled and ready for hard-wired connections",
+     "ETL C/US listed for indoor spot cooling applications",
+     "2-year motor warranty"
+    ],
+    "sku": [
+     "08220502",
+     "HV10-120V",
+     "08220602",
+     "HV10-208/240V",
+     "08220702",
+     "HV10-277V",
+     "08220802",
+     "HV10-480V",
+     "08220902",
+     "HV14-120V",
+     "08221002",
+     "HV14-208/240V",
+     "08221102",
+     "HV14-277V",
+     "08221202",
+     "HV14-480V",
+     "08195602",
+     "HV18-120V",
+     "08195702",
+     "HV18-208/240V",
+     "08195802",
+     "HV18-277V",
+     "08195902",
+     "HV18-480V",
+     "08197202",
+     "HV18-480V-3",
+     "08196002",
+     "HV24-120V",
+     "08196102",
+     "HV24-208/240V",
+     "08196202",
+     "HV24-277V",
+     "08196302",
+     "HV24-480V",
+     "08197302",
+     "HV24-480V-3",
+     "08196402",
+     "HV30-120V",
+     "08196502",
+     "HV30-208/240V",
+     "08196602",
+     "HV30-277V",
+     "08196702",
+     "HV30-480V",
+     "08197402",
+     "HV30-480V-3"
+    ],
+    "technical_sku": [
+     "08220502",
+     "HV10-120V",
+     "08220602",
+     "HV10-208/240V",
+     "08220702",
+     "HV10-277V",
+     "08220802",
+     "HV10-480V",
+     "08220902",
+     "HV14-120V",
+     "08221002",
+     "HV14-208/240V",
+     "08221102",
+     "HV14-277V",
+     "08221202",
+     "HV14-480V",
+     "08195602",
+     "HV18-120V",
+     "08195702",
+     "HV18-208/240V",
+     "08195802",
+     "HV18-277V",
+     "08195902",
+     "HV18-480V",
+     "08197202",
+     "HV18-480V-3",
+     "08196002",
+     "HV24-120V",
+     "08196102",
+     "HV24-208/240V",
+     "08196202",
+     "HV24-277V",
+     "08196302",
+     "HV24-480V",
+     "08197302",
+     "HV24-480V-3",
+     "08196402",
+     "HV30-120V",
+     "08196502",
+     "HV30-208/240V",
+     "08196602",
+     "HV30-277V",
+     "08196702",
+     "HV30-480V",
+     "08197402",
+     "HV30-480V-3"
+    ],
+    "replacement_sku": [],
+    "category": [],
+    "image": [
+     "https://productsearch.tpicorp.com/i/Fans/Industrial/IND_HV_HighVelocity/HV_on_stand_rgb.jpg?width=300&height=300"
+    ],
+    "specs": [
+     "08220502 HV10-120V 10 120 1 2.5 2.5 1/4 186.5 3400 989 1582 8 13.4 15.7 19.5 25",
+     "08220602 HV10-208/240V 10 208/240 1 1.3 / 1.2 1.3 / 1.2 1/4 186.5 3400 989 1582 8 13.4 15.7 19.5 25",
+     "08220702 HV10-277V 10 277 1 1.0 1.0 1/4 186.5 3400 989 1582 8 13.4 15.7 19.5 25",
+     "08220802 HV10-480V 10 480 1 0.62 0.62 1/4 186.5 3400 989 1582 8 13.4 15.7 19.5 25",
+     "08220902 HV14-120V 14 120 1 2.5 2.5 1/4 186.5 3400 1732 2771 12 14.4 19.7 21.1 32",
+     "08221002 HV14-208/240V 14 208/240 1 1.3/1.2 1.3/1.2 1/4 186.5 3400 1732 2771 12 14.4 19.7 21.1 32",
+     "08221102 HV14-277V 14 277 1 1.0 1.0 1/4 186.5 3400 1732 2771 12 14.4 19.7 21.1 32",
+     "08221202 HV14-480V 14 480 1 0.62 0.62 1/4 186.5 3400 1732 2771 12 14.4 19.7 21.1 32",
+     "08195602 HV18-120V 18\" 120 1 3.4 5.0 1/2 373 1725 3000 5000/175 16\" 13.5 27.4 26 45",
+     "08195702 HV18-208/240V 18\" 208/240 1 1.9 2.6 1/2 373 1725 3000 5000/175 16\" 13.5 27.4 26 45",
+     "08195802 HV18-277V 18\" 277 1 1.5 2.1 1/2 373 1725 3000 5000/175 16\" 13.5 27.4 26 45",
+     "08195902 HV18-480V 18\" 480 1 1.0 1.3 1/2 373 1725 3000 5000/175 16\" 13.5 27.4 26 45",
+     "08197202 HV18-480V-3 18\" 208-230/460 3 1.4/0.8 0.6 1/2 373 1725 3000 5000/175 16\" 13.5 27.4 26 45",
+     "08196002 HV24-120V 24\" 120 1 3.8 5.0 1/2 373 1725 5290 8500/275 22\" 13.5 33.3 31.4 58",
+     "08196102 HV24-208/240V 24\" 240/208 1 2.1 2.6 1/2 373 1725 5290 8500/275 22\" 13.5 33.3 31.4 58",
+     "08196202 HV24-277V 24\" 277 1 1.7 1/2 373 1725 5290 8500/275 22\" 13.5 33.3 31.4 58",
+     "08196302 HV24-480V 24\" 480 1 1.1 1.3 1/2 373 1725 5290 8500/275 22\" 13.5 33.3 31.4 58",
+     "08197302 HV24-480V-3 24\" 208-230/460 3 1.5/0.8 0.5 1/2 373 1725 5290 8500/275 22\" 13..5 33.3 31.4 58",
+     "08196402 HV30-120V 30\" 120 1 7.6 10.0 1 746 1700 9000 14250/375 28\" 16 38.9 39 85",
+     "08196502 HV30-208/240V 30\" 208/240 1 4.3 4.7 1 746 1700 9000 14250/375 28\" 16 3809 39 85",
+     "08196602 HV30-277V 30\" 277 1 3.2 3.6 1 746 1700 9000 14250/375 28\" 16 38.9 39 85",
+     "08196702 HV30-480V 30\" 480 1 1.6 2.1 1 746 1700 9000 14250/375 28\" 16 38.9 39 85",
+     "08197402 HV30-480V-3 30\" 208-230/460 3 3.4/1.6 1.2 1 746 1700 9000 14250/375 28\" 16 38.9 39 85"
+    ],
+    "spec_sheet": [],
+    "submittal_tool": [
+     "https://productsearch.tpicorp.com/Ventilation/industrial-blowers/high-velocity/industrial-high-velocity-blowers?submittal=true"
+    ],
+    "installation": [
+     "https://www.tpicorp.com/uploads/2/2/3/3/22337256/8216_instructions_hv-1.pdf",
+     "https://www.tpicorp.com/uploads/2/2/3/3/22337256/8217_instructions_hv-2_-3.pdf",
+     "https://www.tpicorp.com/uploads/2/2/3/3/22337256/8221_instructions_hv-4.pdf",
+     "https://www.tpicorp.com/uploads/2/2/3/3/22337256/8252_instructions_hv-4u.pdf",
+     "https://www.tpicorp.com/uploads/2/2/3/3/22337256/8254_instructions_hv-4ru.pdf",
+     "https://www.tpicorp.com/uploads/2/2/3/3/22337256/8253_instructions_hv-5u_hv-6u.pdf",
+     "https://www.tpicorp.com/uploads/2/2/3/3/22337256/8222_instructions_hv-5_hv-6.pdf",
+     "https://www.tpicorp.com/uploads/2/2/3/3/22337256/8223_instructions_hv-7.pdf",
+     "https://www.tpicorp.com/uploads/2/2/3/3/22337256/8225_instructions_hv-8.pdf",
+     "https://www.tpicorp.com/uploads/2/2/3/3/22337256/8212_instructions_high_velocity_fans.pdf",
+     "https://www.tpicorp.com/uploads/2/2/3/3/22337256/8245_instructions_high_velocity_fans_hv34.pdf"
+    ],
+    "manual": [],
+    "drawing_cad": [],
+    "certificate": [],
+    "sds": [],
+    "catalog": [],
+    "lifecycle": [],
+    "children": [
+     "08220502",
+     "08220602",
+     "08220702",
+     "08220802",
+     "08220902",
+     "08221002",
+     "08221102",
+     "08221202",
+     "08195602",
+     "08195702",
+     "08195802",
+     "08195902",
+     "08197202",
+     "08196002",
+     "08196102",
+     "08196202",
+     "08196302",
+     "08197302",
+     "08196402",
+     "08196502",
+     "08196602",
+     "08196702",
+     "08197402"
+    ],
+    "etim": []
+   },
+   "trace": {
+    "name": [
+     "read ok"
+    ],
+    "description": [
+     "read ok"
+    ],
+    "sku": [
+     "read ok"
+    ],
+    "technical_sku": [
+     "read ok"
+    ],
+    "replacement_sku": [
+     "read FAIL no matching HTML value"
+    ],
+    "category": [],
+    "image": [
+     "read ok"
+    ],
+    "specs": [
+     "read ok"
+    ],
+    "spec_sheet": [
+     "read FAIL no matching HTML value"
+    ],
+    "submittal_tool": [
+     "read ok"
+    ],
+    "installation": [
+     "read ok"
+    ],
+    "manual": [
+     "read FAIL no matching HTML value"
+    ],
+    "drawing_cad": [
+     "read FAIL no matching HTML value"
+    ],
+    "certificate": [
+     "read FAIL no matching HTML value"
+    ],
+    "sds": [
+     "read FAIL no matching HTML value"
+    ],
+    "catalog": [
+     "read FAIL no matching HTML value"
+    ],
+    "lifecycle": [],
+    "children": [
+     "read ok"
+    ],
+    "etim": []
+   },
+   "family": {
+    "kind": "listed",
+    "children": [
+     {
+      "code": "",
+      "url": "08220502"
+     },
+     {
+      "code": "",
+      "url": "08220602"
+     },
+     {
+      "code": "",
+      "url": "08220702"
+     },
+     {
+      "code": "",
+      "url": "08220802"
+     },
+     {
+      "code": "",
+      "url": "08220902"
+     },
+     {
+      "code": "",
+      "url": "08221002"
+     },
+     {
+      "code": "",
+      "url": "08221102"
+     },
+     {
+      "code": "",
+      "url": "08221202"
+     },
+     {
+      "code": "",
+      "url": "08195602"
+     },
+     {
+      "code": "",
+      "url": "08195702"
+     },
+     {
+      "code": "",
+      "url": "08195802"
+     },
+     {
+      "code": "",
+      "url": "08195902"
+     },
+     {
+      "code": "",
+      "url": "08197202"
+     },
+     {
+      "code": "",
+      "url": "08196002"
+     },
+     {
+      "code": "",
+      "url": "08196102"
+     },
+     {
+      "code": "",
+      "url": "08196202"
+     },
+     {
+      "code": "",
+      "url": "08196302"
+     },
+     {
+      "code": "",
+      "url": "08197302"
+     },
+     {
+      "code": "",
+      "url": "08196402"
+     },
+     {
+      "code": "",
+      "url": "08196502"
+     },
+     {
+      "code": "",
+      "url": "08196602"
+     },
+     {
+      "code": "",
+      "url": "08196702"
+     },
+     {
+      "code": "",
+      "url": "08197402"
+     }
+    ]
+   }
+  },
+  {
+   "url": "https://productsearch.tpicorp.com/heating/architectural-sill-line/TraditionalStyleDraftBarrier-DBF-DBT-RDBT-ASHDB/ASHDB-DraftBarrierHeaters",
+   "variant": "TPI catalog detail",
+   "children_kind": "listed",
+   "fields": {
+    "name": [
+     "ASHDB Draft Barrier Heaters 5.5\"D x 8\" - 20\"H x 10' Max Length"
+    ],
+    "description": [
+     "“UNI-LOCK” construction allows snap-fit, 2 piece installation",
+     "Heavy Gauge Aluminum Extruded enclosures, 6063 heat treated to T-5 hardness",
+     "16 gauge steel front & 18 gauge steel back",
+     "1/4” pencil proof discharge louvers",
+     "Thermal protection by full length linear limits",
+     "Multiple heaters, factory wired on same back plate, available in up to 10’ lengths",
+     "Totally enclosed junction boxes",
+     "Custom colors and finishes available",
+     "Enclosures available for hydronic heating coils (consult factory for more information)"
+    ],
+    "sku": [],
+    "technical_sku": [],
+    "replacement_sku": [],
+    "category": [],
+    "image": [
+     "https://productsearch.tpicorp.com/i/Heat/Heater_DraftBarrier/ASHDB/ASHDB.jpg?width=300&height=300"
+    ],
+    "specs": [],
+    "spec_sheet": [],
+    "submittal_tool": [
+     "https://productsearch.tpicorp.com/heating/architectural-sill-line/TraditionalStyleDraftBarrier-DBF-DBT-RDBT-ASHDB/ASHDB-DraftBarrierHeaters?submittal=true"
+    ],
+    "installation": [
+     "https://www.tpicorp.com/uploads/2/2/3/3/22337256/9938_ashdb_instruction_sheet.pdf"
+    ],
+    "manual": [
+     "https://www.tpicorp.com/uploads/2/2/3/3/22337256/9938_ashdb_instruction_sheet.pdf"
+    ],
+    "drawing_cad": [],
+    "certificate": [],
+    "sds": [],
+    "catalog": [],
+    "lifecycle": [],
+    "children": [],
+    "etim": []
+   },
+   "trace": {
+    "name": [
+     "read ok"
+    ],
+    "description": [
+     "read ok"
+    ],
+    "sku": [
+     "read FAIL no matching HTML value"
+    ],
+    "technical_sku": [
+     "read FAIL no matching HTML value"
+    ],
+    "replacement_sku": [
+     "read FAIL no matching HTML value"
+    ],
+    "category": [],
+    "image": [
+     "read ok"
+    ],
+    "specs": [
+     "read FAIL no matching HTML value"
+    ],
+    "spec_sheet": [
+     "read FAIL no matching HTML value"
+    ],
+    "submittal_tool": [
+     "read ok"
+    ],
+    "installation": [
+     "read ok"
+    ],
+    "manual": [
+     "read ok"
+    ],
+    "drawing_cad": [
+     "read FAIL no matching HTML value"
+    ],
+    "certificate": [
+     "read FAIL no matching HTML value"
+    ],
+    "sds": [
+     "read FAIL no matching HTML value"
+    ],
+    "catalog": [
+     "read FAIL no matching HTML value"
+    ],
+    "lifecycle": [],
+    "children": [
+     "read FAIL no matching HTML value"
+    ],
+    "etim": []
+   }
+  }
+ ]
+}

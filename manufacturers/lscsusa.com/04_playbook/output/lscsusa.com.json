@@ -1,0 +1,167 @@
+{
+ "site": "https://lscsusa.com",
+ "learned": "2026-12-20 gapfill-disc-lscsusa.com (gemini-4-neon, rung 1 plain HTTP + browser verification): walked /datasheets (422 KB HubSpot static HTML, 1,261 active PDF links + 10 commented-out Series E5 links), /datasheets?spec=E8JUR-A63F03CB00, /datasheets?spec=Spec%20U35ATX-4AFB-1CZ-RQB-M%20%28CN%2020w%20x%20%2312%29, /datasheets?spec=Spec%20G35BEP-35CT-1CZ-T5Z-Z%20%28Compact%29, /datasheets?spec=E2BEA-121B06CB00, /resources/datasheets?spec=E9JKM%20%28w%20Cu%20Cdrs%29.pdf (404), and all 7 /products/* category pages. Listing-first (rule 3.11): fetching /datasheets ONCE covers all 639 /datasheets* URLs and all 37 moved /resources/datasheets* specs (675/676 URLs drop out of per-URL page fetching).",
+ "navigation": {
+  "start": [
+   "https://lscsusa.com/datasheets"
+  ],
+  "product_links": {
+   "do": "read",
+   "css": ".section .description a[href*='.pdf']",
+   "attr": "href",
+   "all": true
+  },
+  "instructions": "lscsusa.com is a PDF-first site with no individual product HTML pages. Open https://lscsusa.com/datasheets ONCE (plain HTTP rung 1, 200 OK). Every product datasheet link lives in '.section .description a[href*=\".pdf\"]' (1,261 active PDFs across 18 sections: Series G MV-105, Series U MV-UD, Series C LV Power Tray Cable, and Special Product Configurations Series E1-E3, E6, E8, E9; Series E4='None', E5='None' with 10 PDFs inside an HTML comment, E7='N/A'). Query parameter ?spec= on /datasheets?spec=<X> is ignored by server and JS; /resources/datasheets?spec=<X> returns HTTP 404 (moved to /datasheets). Ignore lsbusway.com (separate Busway host).",
+  "not_products": [
+   "/blog/",
+   "/markets/",
+   "/about/",
+   "/contact/",
+   "/resources/literature",
+   "/resources/faqs",
+   "/resources/internal",
+   "/resources/warranties"
+  ]
+ },
+ "not_published": {
+  "sku": "PDF-first directory (/datasheets); ?spec= is ignored so no single SKU is isolated in DOM; individual sheet codes are the anchor texts of '.section .description a[href*=\".pdf\"]' (children).",
+  "image": "Not published on /datasheets (0 product images, no og:image; only 2 header/footer company logos). Generic family cable cross-section photos exist only on the 7 /products/* category marketing pages with no per-SKU mapping.",
+  "description": "Not published per product on /datasheets (meta[name=description] is generic directory boilerplate identical for all rows). Product descriptions live inside each linked PDF spec sheet.",
+  "specs": "Not published in HTML on /datasheets or /products/* (0 tables, 0 definition lists). Technical specifications live inside each linked PDF spec sheet.",
+  "etim": "Not published anywhere on lscsusa.com (0 matches for EC[0-9]{6}, EF[0-9]{6}, or ETIM across /datasheets and all 7 /products/* pages).",
+  "installation": "Not published on /datasheets.",
+  "manual": "Not published on /datasheets.",
+  "drawing_cad": "Not published on /datasheets.",
+  "certificate": "Not published on /datasheets (EPDs are separate at /epds).",
+  "sds": "Not published on /datasheets.",
+  "catalog": "Not published on /datasheets (external Flipsnack flipbook linked from header nav).",
+  "lifecycle": "Not published on /datasheets (Series E5 links are commented out in raw HTML under 'None')."
+ },
+ "variants": [
+  {
+   "name": "datasheets_directory",
+   "match": {
+    "url": "^https://lscsusa\\.com/datasheets(\\?|$)"
+   },
+   "fields": {
+    "name": {
+     "steps": [
+      {
+       "do": "read",
+       "css": "h1"
+      }
+     ],
+     "instructions": "Page heading h1 ('Product Data Sheets'). Because /datasheets?spec=<X> ignores ?spec=, h1 is the directory title; per-row sheet label is the matched anchor text in '.section .description a[href*=\".pdf\"]'.",
+     "verify": "equals 'Product Data Sheets' on /datasheets",
+     "pitfalls": [
+      "Identical across all /datasheets?spec=* URLs"
+     ],
+     "not_available_when": "/resources/datasheets?spec=* returns HTTP 404"
+    },
+    "category": {
+     "steps": [
+      {
+       "do": "read",
+       "css": ".section .categories",
+       "all": true
+      }
+     ],
+     "instructions": "Section headings inside '.section .categories' (21 sections: MV-105 5kV-35kV, MV-UD MV-90/MV-105 15kV-35kV, LV Power Tray Cable, Series E1-E9 Specs). When resolving one row on /datasheets, take the '.categories' text of the closest '.section' ancestor of that row's matched PDF anchor.",
+     "verify": "matches the section containing the row's matched PDF link",
+     "pitfalls": [
+      "All 21 section headings appear on every /datasheets?spec=* page"
+     ],
+     "not_available_when": "/resources/datasheets?spec=* returns HTTP 404"
+    },
+    "spec_sheet": {
+     "steps": [
+      {
+       "do": "read",
+       "css": ".section .description a[href*='.pdf']",
+       "attr": "href",
+       "all": true
+      }
+     ],
+     "instructions": "Fetch https://lscsusa.com/datasheets ONCE (plain HTTP rung 1, 200 OK). Every active datasheet link is '.section .description a[href*=\".pdf\"]' (1,261 active links, hrefs under https://lscsusa.com/hubfs/.../*.pdf?hsLang=en). To resolve a specific gap row (including /datasheets?spec=<X> and moved 404 /resources/datasheets?spec=<X>), match the row's ?spec= query value or SKU case-insensitively against the anchor text (also checking with/without leading 'Spec ' or trailing '.pdf'). Series E5 has 10 additional links commented out inside <!-- ... --> under 'Series E5 Specs' ('None'); treat commented-out links as unpublished unless explicitly requested. Record URLs only; never download PDFs.",
+     "verify": "matched anchor text equals ?spec= / SKU and href ends with .pdf?hsLang=en on lscsusa.com/hubfs/",
+     "pitfalls": [
+      "?spec= query param is ignored by server/JS: naive first-match returns the same first PDF for every URL",
+      "A few links have maker typos where anchor text differs from filename (e.g. 'Spec G5KBEP-75CT-3CG-T5Z-Z (Compact)' -> '...G5KBEP-4ACT-3CG-T5Z-Z (Compact).pdf'; 'Spec S6X-01CB-XX' -> '...S6X-60CB-XX.pdf')",
+      "10 Series E5 links are inside an HTML comment <!-- ... --> and invisible in DOM",
+      "/resources/datasheets?spec=* returns HTTP 404 directly (moved to /datasheets)"
+     ],
+     "not_available_when": "Series E4 ('None'), Series E5 (commented out), Series E7 ('N/A'), or HTTP 404 on /resources/datasheets if not resolved via /datasheets"
+    },
+    "children": {
+     "steps": [
+      {
+       "do": "read",
+       "css": ".section .description a[href*='.pdf']",
+       "attr": "text",
+       "all": true
+      }
+     ],
+     "instructions": "Anchor text of every '.section .description a[href*=\".pdf\"]' link on /datasheets (1,261 active anchors -> 1,253 unique labels, 1,242 unique hrefs). Because site_playbook deduplicates arrays independently, pair (anchor.text.strip(), anchor['href']) directly from the DOM rather than zipping the deduped spec_sheet and children lists.",
+     "verify": "anchor text matches printed sheet label (e.g. 'E8JUR-A63F03CB00', 'Spec G35BEP-35CT-1CZ-T5Z-Z (Compact)')",
+     "pitfalls": [
+      "Series E9 anchor texts include a literal '.pdf' suffix (e.g. 'E9HK Al.pdf'); Series G/U/C include a leading 'Spec ' prefix; Series E1-E3/E6/E8 have neither"
+     ],
+     "not_available_when": "/resources/datasheets?spec=* returns HTTP 404"
+    }
+   }
+  },
+  {
+   "name": "category_marketing",
+   "match": {
+    "url": "^https://lscsusa\\.com/products/"
+   },
+   "fields": {
+    "name": {
+     "steps": [
+      {
+       "do": "read",
+       "css": "h1"
+      }
+     ],
+     "instructions": "Category marketing page heading h1 (e.g. 'MV-105 Power', 'MV-UD', 'Power', 'Control', 'Ground Wire', 'Instrumentation', 'Aluminum Interlock Armored').",
+     "verify": "matches cable category page",
+     "pitfalls": [
+      "Category overview page only; no individual SKUs or spec sheets"
+     ],
+     "not_available_when": "never on /products/*"
+    },
+    "image": {
+     "steps": [
+      {
+       "do": "read",
+       "css": "img[src*='cableimages']",
+       "attr": "src",
+       "all": true
+      }
+     ],
+     "instructions": "Generic family cable cross-section photos under /hubfs/WEBSITE/cableimages/ on the 7 /products/* category pages. Ignore logo and badge images (sureclean_resources, ezrfLOGO, satisifaction_w_bg, LS_True Tripple Extrusion).",
+     "verify": "URL path contains /cableimages/",
+     "pitfalls": [
+      "Generic family cross-section illustrations only, not per-SKU product images"
+     ],
+     "not_available_when": "always on /datasheets; only present on /products/* marketing pages"
+    },
+    "description": {
+     "steps": [
+      {
+       "do": "read",
+       "css": "meta[name='description']",
+       "attr": "content"
+      }
+     ],
+     "instructions": "Category overview summary in meta[name=description] on /products/* marketing pages.",
+     "verify": "non-empty category description",
+     "pitfalls": [
+      "Category-level marketing copy only, not per-SKU description"
+     ],
+     "not_available_when": "always on /datasheets"
+    }
+   }
+  }
+ ]
+}

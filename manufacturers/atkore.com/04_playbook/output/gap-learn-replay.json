@@ -1,0 +1,1076 @@
+{
+ "report": {
+  "site": "https://www.atkore.com",
+  "pages": 4,
+  "unmatched_pages": [],
+  "variants": {
+   "Atkore product family": {
+    "pages": 4,
+    "fields": {
+     "name": "4/4",
+     "sku": "2/4",
+     "child_description": "2/4",
+     "specs": "2/4",
+     "image": "4/4",
+     "spec_sheet": "0/4",
+     "catalog": "0/4",
+     "category": "4/4",
+     "description": "2/4",
+     "family_cut_sheet": "1/4",
+     "family_master_spec": "0/4",
+     "install_guide": "0/4",
+     "certificates": "0/4"
+    }
+   }
+  },
+  "failing": {
+   "Atkore product family.sku": [
+    {
+     "page": "https://www.atkore.com/Products/Cable-Tray-Systems/I-Beam-Ladder-Tray",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    },
+    {
+     "page": "https://www.atkore.com/Products/Cable-Tray-Systems/Swage-Ladder-Tray",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    }
+   ],
+   "Atkore product family.child_description": [
+    {
+     "page": "https://www.atkore.com/Products/Cable-Tray-Systems/I-Beam-Ladder-Tray",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    },
+    {
+     "page": "https://www.atkore.com/Products/Cable-Tray-Systems/Swage-Ladder-Tray",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    }
+   ],
+   "Atkore product family.specs": [
+    {
+     "page": "https://www.atkore.com/Products/Cable-Tray-Systems/I-Beam-Ladder-Tray",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    },
+    {
+     "page": "https://www.atkore.com/Products/Cable-Tray-Systems/Swage-Ladder-Tray",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    }
+   ],
+   "Atkore product family.spec_sheet": [
+    {
+     "page": "https://www.atkore.com/Products/Cable-Tray-Systems/I-Beam-Ladder-Tray",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    },
+    {
+     "page": "https://www.atkore.com/Products/Cable-Tray-Systems/Swage-Ladder-Tray",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    },
+    {
+     "page": "https://www.atkore.com/products/conduit-and-cable-fittings/fpa",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    }
+   ],
+   "Atkore product family.catalog": [
+    {
+     "page": "https://www.atkore.com/Products/Cable-Tray-Systems/I-Beam-Ladder-Tray",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    },
+    {
+     "page": "https://www.atkore.com/Products/Cable-Tray-Systems/Swage-Ladder-Tray",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    },
+    {
+     "page": "https://www.atkore.com/products/conduit-and-cable-fittings/fpa",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    }
+   ],
+   "Atkore product family.description": [
+    {
+     "page": "https://www.atkore.com/Products/Cable-Tray-Systems/I-Beam-Ladder-Tray",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    },
+    {
+     "page": "https://www.atkore.com/Products/Cable-Tray-Systems/Swage-Ladder-Tray",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    }
+   ],
+   "Atkore product family.family_cut_sheet": [
+    {
+     "page": "https://www.atkore.com/Products/Cable-Tray-Systems/I-Beam-Ladder-Tray",
+     "trace": [
+      "read FAIL no matching JSON value"
+     ]
+    },
+    {
+     "page": "https://www.atkore.com/Products/Cable-Tray-Systems/Swage-Ladder-Tray",
+     "trace": [
+      "read FAIL no matching JSON value"
+     ]
+    },
+    {
+     "page": "https://www.atkore.com/products/conduit-and-cable-fittings/fpa",
+     "trace": [
+      "read FAIL no matching JSON value"
+     ]
+    }
+   ],
+   "Atkore product family.family_master_spec": [
+    {
+     "page": "https://www.atkore.com/Products/Cable-Tray-Systems/I-Beam-Ladder-Tray",
+     "trace": [
+      "read FAIL no matching JSON value"
+     ]
+    },
+    {
+     "page": "https://www.atkore.com/Products/Cable-Tray-Systems/Swage-Ladder-Tray",
+     "trace": [
+      "read FAIL no matching JSON value"
+     ]
+    },
+    {
+     "page": "https://www.atkore.com/products/conduit-and-cable-fittings/fpa",
+     "trace": [
+      "read FAIL no matching JSON value"
+     ]
+    }
+   ],
+   "Atkore product family.install_guide": [
+    {
+     "page": "https://www.atkore.com/Products/Cable-Tray-Systems/I-Beam-Ladder-Tray",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    },
+    {
+     "page": "https://www.atkore.com/Products/Cable-Tray-Systems/Swage-Ladder-Tray",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    },
+    {
+     "page": "https://www.atkore.com/products/conduit-and-cable-fittings/fpa",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    }
+   ],
+   "Atkore product family.certificates": [
+    {
+     "page": "https://www.atkore.com/Products/Cable-Tray-Systems/I-Beam-Ladder-Tray",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    },
+    {
+     "page": "https://www.atkore.com/Products/Cable-Tray-Systems/Swage-Ladder-Tray",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    },
+    {
+     "page": "https://www.atkore.com/products/conduit-and-cable-fittings/fpa",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    }
+   ]
+  },
+  "missing_instructions": [],
+  "html_only": true,
+  "page_and_robots_requests": 0,
+  "stopped": "",
+  "unattempted": 0,
+  "families": {},
+  "parts_with_parent": 0,
+  "spec_sources": {
+   "none": 4
+  }
+ },
+ "results": [
+  {
+   "url": "https://www.atkore.com/Products/Cable-Tray-Systems/I-Beam-Ladder-Tray",
+   "variant": "Atkore product family",
+   "children_kind": null,
+   "fields": {
+    "name": [
+     "I-Beam Ladder Tray"
+    ],
+    "sku": [],
+    "child_description": [],
+    "specs": [],
+    "image": [
+     "https://images.salsify.com/images/w_500,h_500,c_pad/vgfyumizn7cnzmrtzg8w/IB_STR_Primary_Image.webp"
+    ],
+    "spec_sheet": [],
+    "catalog": [],
+    "category": [
+     "Cable Tray Systems"
+    ],
+    "description": [],
+    "family_cut_sheet": [],
+    "family_master_spec": [],
+    "install_guide": [],
+    "certificates": []
+   },
+   "trace": {
+    "name": [
+     "read ok"
+    ],
+    "sku": [
+     "read FAIL no matching HTML value"
+    ],
+    "child_description": [
+     "read FAIL no matching HTML value"
+    ],
+    "specs": [
+     "read FAIL no matching HTML value"
+    ],
+    "image": [
+     "read ok"
+    ],
+    "spec_sheet": [
+     "read FAIL no matching HTML value"
+    ],
+    "catalog": [
+     "read FAIL no matching HTML value"
+    ],
+    "category": [
+     "read ok"
+    ],
+    "description": [
+     "read FAIL no matching HTML value"
+    ],
+    "family_cut_sheet": [
+     "read FAIL no matching JSON value"
+    ],
+    "family_master_spec": [
+     "read FAIL no matching JSON value"
+    ],
+    "install_guide": [
+     "read FAIL no matching HTML value"
+    ],
+    "certificates": [
+     "read FAIL no matching HTML value"
+    ]
+   }
+  },
+  {
+   "url": "https://www.atkore.com/Products/Cable-Tray-Systems/Swage-Ladder-Tray",
+   "variant": "Atkore product family",
+   "children_kind": null,
+   "fields": {
+    "name": [
+     "Swage Ladder Tray"
+    ],
+    "sku": [],
+    "child_description": [],
+    "specs": [],
+    "image": [
+     "https://images.salsify.com/images/w_500,h_500,c_pad/drg6exyazbhrw6vb2ai4/SW_STR_AL_Primary_Image.webp"
+    ],
+    "spec_sheet": [],
+    "catalog": [],
+    "category": [
+     "Cable Tray Systems"
+    ],
+    "description": [],
+    "family_cut_sheet": [],
+    "family_master_spec": [],
+    "install_guide": [],
+    "certificates": []
+   },
+   "trace": {
+    "name": [
+     "read ok"
+    ],
+    "sku": [
+     "read FAIL no matching HTML value"
+    ],
+    "child_description": [
+     "read FAIL no matching HTML value"
+    ],
+    "specs": [
+     "read FAIL no matching HTML value"
+    ],
+    "image": [
+     "read ok"
+    ],
+    "spec_sheet": [
+     "read FAIL no matching HTML value"
+    ],
+    "catalog": [
+     "read FAIL no matching HTML value"
+    ],
+    "category": [
+     "read ok"
+    ],
+    "description": [
+     "read FAIL no matching HTML value"
+    ],
+    "family_cut_sheet": [
+     "read FAIL no matching JSON value"
+    ],
+    "family_master_spec": [
+     "read FAIL no matching JSON value"
+    ],
+    "install_guide": [
+     "read FAIL no matching HTML value"
+    ],
+    "certificates": [
+     "read FAIL no matching HTML value"
+    ]
+   }
+  },
+  {
+   "url": "https://www.atkore.com/products/conduit-and-cable-fittings/fpa",
+   "variant": "Atkore product family",
+   "children_kind": null,
+   "fields": {
+    "name": [
+     "FPA - Straight Connector with External Thread"
+    ],
+    "sku": [
+     "FPA10-M12B",
+     "FPA10-M12G",
+     "FPA10-M16B",
+     "FPA10-M16G",
+     "FPA10-PG7B",
+     "FPA10-PG7G",
+     "FPA10-PG9B",
+     "FPA10-PG9G",
+     "FPA11-M12B",
+     "FPA11-M12G",
+     "FPA13-M12B",
+     "FPA13-M12G",
+     "FPA13-M16B",
+     "FPA13-M16G",
+     "FPA13-M20B",
+     "FPA13-M20G",
+     "FPA13-PG7B",
+     "FPA11-PG7B",
+     "FPA13-PG7G",
+     "FPA11-PG7G",
+     "FPA13-PG9B",
+     "FPA13-PG9G",
+     "FPA13-PG11B",
+     "FPA13-PG11G",
+     "FPA13-PG13B",
+     "FPA16-M16B",
+     "FPA16-M16G",
+     "FPA16-M20B",
+     "FPA16-M20G",
+     "FPA16-M25B",
+     "FPA16-PG9B",
+     "FPA16-PG9G",
+     "FPA16-PG11B",
+     "FPA16-PG11G",
+     "FPA16-PG13B",
+     "FPA16-PG13G",
+     "FPA16-PG16B",
+     "FPA16-PG16G",
+     "FPA16-038B",
+     "FPA16-038G",
+     "FPA16-050B",
+     "FPA16-050G",
+     "FPA18-M20B",
+     "FPA18-M20G",
+     "FPA18-PG13B",
+     "FPA18-PG13G",
+     "FPA18-PG16B",
+     "FPA18-PG16G",
+     "FPA20-M20B",
+     "FPA20-M20G",
+     "FPA21-M20B",
+     "FPA21-M20G",
+     "FPA21-M25B",
+     "FPA21-PG11B",
+     "FPA21-PG13B",
+     "FPA21-PG13G",
+     "FPA21-PG16B",
+     "FPA21-PG16G",
+     "FPA21-PG21B",
+     "FPA21-PG21G",
+     "FPA21-050B",
+     "FPA21-050G",
+     "FPA25-M25B",
+     "FPA25-M25G",
+     "FPA28-M25B",
+     "FPA28-M25G",
+     "FPA28-M32B",
+     "FPA28-M32G",
+     "FPA28-PG21B",
+     "FPA28-PG21G",
+     "FPA28-PG29B",
+     "FPA28-PG29G",
+     "FPA28-075B",
+     "FPA28-075G",
+     "FPA34-M32B",
+     "FPA34-M32G",
+     "FPA34-M40B",
+     "FPA34-M40G",
+     "FPA34-PG29B",
+     "FPA34-PG29G",
+     "FPA34-PG36B",
+     "FPA34-100B",
+     "FPA34-100G",
+     "FPA42-M40B",
+     "FPA42-M40G",
+     "FPA42-M50B",
+     "FPA42-M50G",
+     "FPA42-PG36B",
+     "FPA42-PG36G",
+     "FPA42-125B",
+     "FPA42-125G",
+     "FPA42-150B",
+     "FPA42-150G",
+     "FPA54-M50B",
+     "FPA54-M50G",
+     "FPA54-M63B",
+     "FPA54-M63G",
+     "FPA54-PG42B",
+     "FPA54-PG42G",
+     "FPA54-PG48B",
+     "FPA54-PG48G",
+     "FPA54-150B",
+     "FPA54-150G",
+     "FPA54-200B",
+     "FPA54-200G",
+     "FPA67-M63B",
+     "FPA67-M63G",
+     "FPA67-M75B",
+     "FPA67-M75G",
+     "FPA67-PG48B",
+     "FPA67-PG48G",
+     "FPA67-200B",
+     "FPA67-200G",
+     "LDFPA80-M85B",
+     "LDFPA80-M85G"
+    ],
+    "child_description": [
+     "FPA Fitting Black IP66 M12 for FPAS/L10 X10",
+     "FPA Fitting Grey  IP66 M12 for FPAS/L10 X10",
+     "FPA Fitting Black IP66 M16 for FPAS/L10 X10",
+     "FPA Fitting Grey  IP66 M16 for FPAS/L10 X10",
+     "FPA Fitting Black IP66 PG7 for FPAS/L10 X10",
+     "FPA Fitting Grey  IP66 PG7 for FPAS/L10 X10",
+     "FPA Fitting Black IP66 PG9 for FPAS/L10 X10",
+     "FPA Fitting Grey  IP66 PG9 for FPAS/L10 X10",
+     "FPA Fitting Black IP66 M12 for FPY10 X10",
+     "FPA Fitting Grey  IP66 M12 for FPY10 X10",
+     "FPA Fitting Black IP66 M12 for FPAS/L13 X10",
+     "FPA Fitting Grey  IP66 M12 for FPAS/L13 X10",
+     "FPA Fitting Black IP66 M16 for FPAS/L13 X10",
+     "FPA Fitting Grey  IP66 M16 for FPAS/L13 X10",
+     "FPA Fitting Black IP66 M20 for FPAS/L13 X10",
+     "FPA Fitting Grey  IP66 M20 for FPAS/L13 X10",
+     "FPA Fitting Black IP66 PG7 for FPAS/L13 X10",
+     "FPA Fitting Black IP66 PG7 for FPY10 X10",
+     "FPA Fitting Grey  IP66 PG7 for FPAS/L13 X10",
+     "FPA Fitting Grey  IP66 PG7 for FPAL/S11 X10",
+     "FPA Fitting Black IP66 PG9 for FPAS/L13 X10",
+     "FPA Fitting Grey  IP66 PG9 for FPAS/L13 X10",
+     "FPA Fitting Black IP66 PG11 for FPAS/L13 X10",
+     "FPA Fitting Grey  IP66 PG11 for FPAS/L13 X10",
+     "FPA Fitting Black IP66 PG13 for FPAS/L13 X10",
+     "FPA Fitting Black IP66 M16 for FPAS/L16 X10",
+     "FPA Fitting Grey  IP66 M16 for FPAS/L16 X10",
+     "FPA Fitting Black IP66 M20 for FPAS/L16 X10",
+     "FPA Fitting Grey  P66 M20 for FPAS/L16 X10",
+     "FPA Fitting Black IP66 M25 for FPAS/L16 X10",
+     "FPA Fitting Black IP66 PG9 for FPAS/L16 X10",
+     "FPA Fitting Grey  IP66 PG9 for FPAS/L16 X10",
+     "FPA Fitting Black IP66 PG11 for FPAS/L16 X10",
+     "FPA Fitting Grey  IP66 PG11 for FPAS/L16 X10",
+     "FPA Fitting Black IP66 PG13 for FPAS/L16 X10",
+     "FPA Fitting Grey  P66 PG13 for FPAS/L16 X10",
+     "FPA Fitting Black IP66 PG16 for FPAS/L16 X10",
+     "FPA Fitting Grey  IP66 PG16 for FPAS/L16 X10",
+     "FPA Fitting Black IP66 038 for FPAS/L16 X10",
+     "FPA Fitting Grey  IP66 038 for FPAS/L16 X10",
+     "FPA Fitting Black IP66 050 for FPAS/L16 X10",
+     "FPA Fitting Grey  IP66 050 for FPAS/L16 X10",
+     "FPA Fitting Black IP66 M20 for FPAS/L18 X10",
+     "FPA Fitting Grey  P66 M20 for FPAS/L18 X10",
+     "FPA Fitting Black IP66 PG13 for FPAS/L18 X10",
+     "FPA Fitting Grey  IP66 PG13 for FPAS/L18 X10",
+     "FPA Fitting Black IP66 PG16 for FPAS/L18 X10",
+     "FPA Fitting Grey  IP66 PG16 for FPAS/L18 X10",
+     "FPA Fitting Black IP66 M20 for FPAS/L20 X10",
+     "FPA Fitting Grey  IP66 M20 for FPAS/L20 X10",
+     "FPA Fitting Black IP66 M20 for FPAS/L21 X10",
+     "FPA Fitting Grey  IP66 M20 for FPAS/L21 X10",
+     "FPA Fitting Black IP66 M25 for FPAS/L21 X10",
+     "FPA Fitting Black IP66 PG11 for FPAS/L21 X10",
+     "FPA Fitting Black IP66 PG13 for FPAS/L21 X10",
+     "FPA Fitting Grey  IP66 PG13 for FPAS/L21 X10",
+     "FPA Fitting Black IP66 PG16 for FPAS/L21 X10",
+     "FPA Fitting Grey  IP66 PG16 for FPAS/L21 X10",
+     "FPA Fitting Black IP66 PG21 for FPAS/L21 X10",
+     "FPA Fitting Grey  IP66 PG21 for FPAS/L21 X10",
+     "FPA Fitting Black IP66 050 for FPAS/L21 X10",
+     "FPA Fitting Grey  IP66 050 for FPAS/L21 X10",
+     "FPA Fitting Black IP66 M25 for FPAS/L25 X10",
+     "FPA Fitting Grey  IP66 M25 for FPAS25 X10",
+     "FPA Fitting Black IP66 M25 for FPAS/L28 X10",
+     "FPA Fitting Grey  IP66 M25 for FPAS/L28 X10",
+     "FPA Fitting Black IP66 M32 for FPAS/L28 X10",
+     "FPA Fitting Grey  IP66 M32 for FPAS/L28 X10",
+     "FPA Fitting Black IP66 PG21 for FPAS/L28 X10",
+     "FPA Fitting Grey  IP66 PG21 for FPAS/L28 X 10",
+     "FPA Fitting Black IP66 PG29 for FPAS/L28 X10",
+     "FPA Fitting Grey  IP66 PG29 for FPAS/L28 X10",
+     "FPA Fitting Black IP66 075 for FPAS/L28 X10",
+     "FPA Fitting Grey  IP66 075 for FPAS/L28 X10",
+     "FPA Fitting Black IP66 M32 for FPAS/L34 X10",
+     "FPA Fitting Grey  IP66 M32 for FPAS/L34 X10",
+     "FPA Fitting Black IP66 M40 for FPAS/L34 X10",
+     "FPA Fitting Grey  IP66 M40 for FPAS/L34 X10",
+     "FPA Fitting Black IP66 PG29 for FPAS/L34 X10",
+     "FPA Fitting Grey  IP66 PG29 for FPAS/L34 X10",
+     "FPA Fitting Black IP66 PG36 for FPAS/L34 X10",
+     "FPA Fitting Black IP66 1\"NPT for FPAS/L34 X10",
+     "FPA Fitting Grey  IP66 1\"NPT for FPAS/L34 X10",
+     "FPA Fitting Black IP66 M40 for FPAS/L40 X 2",
+     "FPA Fitting Grey  IP66 M40 for FPAS/L42 X2",
+     "FPA Fitting Black IP66 M50 for FPAS/L42 X 2",
+     "FPA Fitting Grey  IP66 M50 for FPAS/L42 X2",
+     "FPA Fitting Black IP66 PG36 for FPAS/L42 X 2",
+     "FPA Fitting Grey  IP66 PG36 for FPAS/L42 X2",
+     "FPA Fitting Black IP66 1 1/4 for FPAS/L40 X 2",
+     "FPA Fitting Grey  IP66 1 1/4 for FPAS/L40 X 2",
+     "FPA Fitting Black IP66 1 1/2 for FPAS/L40 X 2",
+     "FPA Fitting Grey  IP66 1 1/2 for FPAS/L40 X 2",
+     "FPA Fitting Black IP66 M50 for FPAS/L54 X 2",
+     "FPA Fitting Grey  IP66 M50 for FPAS/L54 X2",
+     "FPA Fitting Black IP66 M63 for FPAS/L54 X2",
+     "FPA Fitting Grey  IP66 M63 for FPAS/L54 X2",
+     "FPA Fitting Black IP66 PG42 for FPAS/L54 X 2",
+     "FPA Fitting Grey IP66 PG42 for FPAS/L54 X 2",
+     "FPA Fitting Black IP66 PG48 for FPAS/L54 X 2",
+     "FPA Fitting Grey  IP66 PG48 for FPAS/L54 X2",
+     "FPA Fitting Black IP66 1 1/2 for FPAS/L54 X 1",
+     "FPA Fitting Grey  IP66 1 1/2 for FPAS/L54 X 1",
+     "FPA Fitting Black IP66 2\"NPT for FPAS/L54 X 1",
+     "FPA Fitting Grey  IP66 2\"NPT for FPAS/L54 X 1",
+     "FPA Fitting Black IP66 M63 for FPAS/L67 X1",
+     "FPA Fitting Grey  IP66 M63 for FPAS/L67 X1",
+     "FPA Fitting Black IP66 M75 for FPAS/L67 X1",
+     "FPA Fitting Grey  IP66 M75 for FPAS/L67 X1",
+     "FPA Fitting Black IP66 PG48 for FPAS/L67 X 1",
+     "FPA Fitting Grey  IP66 PG48 for FPAS/L67 X 1",
+     "FPA Fitting Black IP66 2\"NPT for FPAS/L67 X 1",
+     "FPA Fitting Grey  IP66 2\"NPT for FPAS/L67 X 1",
+     "FPA Fitting Black IP66 M85 for LDFPAS/L80",
+     "FPA Fitting Grey IP66 M85 for LDFPAS/L80"
+    ],
+    "specs": [
+     "FPA10-M12B Add to Project More Share Product Master Spec Packaging Options 10 - 0.06 10 1",
+     "FPA10-M12G Add to Project More Share Product Master Spec Packaging Options 10 - 0.06 10 1",
+     "FPA10-M16B Add to Project More Share Product Master Spec Packaging Options 10 - 0.06 10 1",
+     "FPA10-M16G Add to Project More Share Product Master Spec Packaging Options 10 - 0.07 10 1",
+     "FPA10-PG7B Add to Project More Share Product Master Spec Packaging Options 10 - 0.05 10 -",
+     "FPA10-PG7G Add to Project More Share Product Master Spec Packaging Options 10 - 0.05 10 -",
+     "FPA10-PG9B Add to Project More Share Product Master Spec Packaging Options 10 - 0.05 10 -",
+     "FPA10-PG9G Add to Project More Share Product Master Spec Packaging Options 10 - 0.05 10 -",
+     "FPA11-M12B Add to Project More Share Product Master Spec Packaging Options 12 - 0.06 10 1",
+     "FPA11-M12G Add to Project More Share Product Master Spec Packaging Options 12 - 0.06 10 1",
+     "FPA13-M12B Add to Project More Share Product Master Spec Packaging Options 13 - 0.08 10 1",
+     "FPA13-M12G Add to Project More Share Product Master Spec Packaging Options 13 - 0.09 10 1",
+     "FPA13-M16B Add to Project More Share Product Master Spec Packaging Options 13 - 0.09 10 1",
+     "FPA13-M16G Add to Project More Share Product Master Spec Packaging Options 13 - 0.09 10 1",
+     "FPA13-M20B Add to Project More Share Product Master Spec Packaging Options 13 - 0.10 10 1",
+     "FPA13-M20G Add to Project More Share Product Master Spec Packaging Options 13 - 0.10 10 1",
+     "FPA13-PG7B Add to Project More Share Product Master Spec Packaging Options 13 - 0.07 10 1",
+     "FPA11-PG7B Add to Project More Share Product Master Spec Packaging Options 13 - 0.05 10 -",
+     "FPA13-PG7G Add to Project More Share Product Master Spec Packaging Options 13 - 0.07 10 1",
+     "FPA11-PG7G Add to Project More Share Product Master Spec Packaging Options 13 - 0.04 10 -",
+     "FPA13-PG9B Add to Project More Share Product Master Spec Packaging Options 13 - 0.07 10 1",
+     "FPA13-PG9G Add to Project More Share Product Master Spec Packaging Options 13 - 0.07 10 1",
+     "FPA13-PG11B Add to Project More Share Product Master Spec Packaging Options 13 - 0.07 10 1",
+     "FPA13-PG11G Add to Project More Share Product Master Spec Packaging Options 13 - 0.07 10 1",
+     "FPA13-PG13B Add to Project More Share Product Master Spec Packaging Options 13 - 0.07 10 1",
+     "FPA16-M16B Add to Project More Share Product Master Spec Packaging Options 16 - 0.12 10 1",
+     "FPA16-M16G Add to Project More Share Product Master Spec Packaging Options 16 - 0.12 10 1",
+     "FPA16-M20B Add to Project More Share Product Master Spec Packaging Options 16 - 0.13 10 1",
+     "FPA16-M20G Add to Project More Share Product Master Spec Packaging Options 16 - 0.13 10 1",
+     "FPA16-M25B Add to Project More Share Product Master Spec Packaging Options 16 - 0.15 10 1",
+     "FPA16-PG9B Add to Project More Share Product Master Spec Packaging Options 16 - 0.11 10 1",
+     "FPA16-PG9G Add to Project More Share Product Master Spec Packaging Options 16 - 0.11 10 1",
+     "FPA16-PG11B Add to Project More Share Product Master Spec Packaging Options 16 - 0.10 10 1",
+     "FPA16-PG11G Add to Project More Share Product Master Spec Packaging Options 16 - 0.11 10 1",
+     "FPA16-PG13B Add to Project More Share Product Master Spec Packaging Options 16 - 0.11 10 1",
+     "FPA16-PG13G Add to Project More Share Product Master Spec Packaging Options 16 - 0.10 10 1",
+     "FPA16-PG16B Add to Project More Share Product Master Spec Packaging Options 16 - 0.11 10 1",
+     "FPA16-PG16G Add to Project More Share Product Master Spec Packaging Options 16 - 0.10 10 1",
+     "FPA16-038B Add to Project More Share Product Master Spec Packaging Options 16 - 0.11 10 1",
+     "FPA16-038G Add to Project More Share Product Master Spec Packaging Options 16 - 0.11 10 1",
+     "FPA16-050B Add to Project More Share Product Master Spec Packaging Options 16 - 0.12 10 1",
+     "FPA16-050G Add to Project More Share Product Master Spec Packaging Options 16 - 0.12 10 1",
+     "FPA18-M20B Add to Project More Share Product Master Spec Packaging Options 18 - 0.16 10 2",
+     "FPA18-M20G Add to Project More Share Product Master Spec Packaging Options 18 - 0.16 10 2",
+     "FPA18-PG13B Add to Project More Share Product Master Spec Packaging Options 18 - 0.13 10 1",
+     "FPA18-PG13G Add to Project More Share Product Master Spec Packaging Options 18 - 0.13 10 1",
+     "FPA18-PG16B Add to Project More Share Product Master Spec Packaging Options 18 - 0.13 10 1",
+     "FPA18-PG16G Add to Project More Share Product Master Spec Packaging Options 18 - 0.13 10 1",
+     "FPA20-M20B Add to Project More Share Product Master Spec Packaging Options 20 - 0.16 10 2",
+     "FPA20-M20G Add to Project More Share Product Master Spec Packaging Options 20 - 0.16 10 2",
+     "FPA21-M20B Add to Project More Share Product Master Spec Packaging Options 21 - 0.15 10 2",
+     "FPA21-M20G Add to Project More Share Product Master Spec Packaging Options 21 - 0.14 10 1",
+     "FPA21-M25B Add to Project More Share Product Master Spec Packaging Options 21 - 0.15 10 2",
+     "FPA21-PG11B Add to Project More Share Product Master Spec Packaging Options 21 - 0.11 10 1",
+     "FPA21-PG13B Add to Project More Share Product Master Spec Packaging Options 21 - 0.11 10 1",
+     "FPA21-PG13G Add to Project More Share Product Master Spec Packaging Options 21 - 0.11 10 1",
+     "FPA21-PG16B Add to Project More Share Product Master Spec Packaging Options 21 - 0.12 10 1",
+     "FPA21-PG16G Add to Project More Share Product Master Spec Packaging Options 21 - 0.11 10 1",
+     "FPA21-PG21B Add to Project More Share Product Master Spec Packaging Options 21 - 0.12 10 1",
+     "FPA21-PG21G Add to Project More Share Product Master Spec Packaging Options 21 - 0.12 10 1",
+     "FPA21-050B Add to Project More Share Product Master Spec Packaging Options 21 - 0.12 10 1",
+     "FPA21-050G Add to Project More Share Product Master Spec Packaging Options 21 - 0.12 10 1",
+     "FPA25-M25B Add to Project More Share Product Master Spec Packaging Options 25 - 0.24 10 2",
+     "FPA25-M25G Add to Project More Share Product Master Spec Packaging Options 25 - 0.23 10 2",
+     "FPA28-M25B Add to Project More Share Product Master Spec Packaging Options 28 - 0.27 10 3",
+     "FPA28-M25G Add to Project More Share Product Master Spec Packaging Options 28 - 0.27 10 3",
+     "FPA28-M32B Add to Project More Share Product Master Spec Packaging Options 28 - 0.31 10 3",
+     "FPA28-M32G Add to Project More Share Product Master Spec Packaging Options 28 - 0.31 10 3",
+     "FPA28-PG21B Add to Project More Share Product Master Spec Packaging Options 28 - 0.24 10 2",
+     "FPA28-PG21G Add to Project More Share Product Master Spec Packaging Options 28 - 0.24 10 2",
+     "FPA28-PG29B Add to Project More Share Product Master Spec Packaging Options 28 - 0.25 10 2",
+     "FPA28-PG29G Add to Project More Share Product Master Spec Packaging Options 28 - 0.25 10 3",
+     "FPA28-075B Add to Project More Share Product Master Spec Packaging Options 28 - 0.25 10 3",
+     "FPA28-075G Add to Project More Share Product Master Spec Packaging Options 28 - 0.25 10 3",
+     "FPA34-M32B Add to Project More Share Product Master Spec Packaging Options 34 - 0.39 10 4",
+     "FPA34-M32G Add to Project More Share Product Master Spec Packaging Options 34 - 0.40 10 4",
+     "FPA34-M40B Add to Project More Share Product Master Spec Packaging Options 34 - 0.46 10 5",
+     "FPA34-M40G Add to Project More Share Product Master Spec Packaging Options 34 - 0.46 10 5",
+     "FPA34-PG29B Add to Project More Share Product Master Spec Packaging Options 34 - 0.33 10 3",
+     "FPA34-PG29G Add to Project More Share Product Master Spec Packaging Options 34 - 0.33 10 3",
+     "FPA34-PG36B Add to Project More Share Product Master Spec Packaging Options 34 - 0.37 10 4",
+     "FPA34-100B Add to Project More Share Product Master Spec Packaging Options 34 - 0.33 10 3",
+     "FPA34-100G Add to Project More Share Product Master Spec Packaging Options 34 - 0.33 10 3",
+     "FPA42-M40B Add to Project More Share Product Master Spec Packaging Options 42 - 0.13 2 -",
+     "FPA42-M40G Add to Project More Share Product Master Spec Packaging Options 42 - 0.13 2 -",
+     "FPA42-M50B Add to Project More Share Product Master Spec Packaging Options 42 - 0.14 2 -",
+     "FPA42-M50G Add to Project More Share Product Master Spec Packaging Options 42 - 0.14 2 -",
+     "FPA42-PG36B Add to Project More Share Product Master Spec Packaging Options 42 - 0.11 2 -",
+     "FPA42-PG36G Add to Project More Share Product Master Spec Packaging Options 42 - 0.11 2 -",
+     "FPA42-125B Add to Project More Share Product Master Spec Packaging Options 42 - 0.12 2 -",
+     "FPA42-125G Add to Project More Share Product Master Spec Packaging Options 42 - 0.12 2 -",
+     "FPA42-150B Add to Project More Share Product Master Spec Packaging Options 42 - 0.12 2 -",
+     "FPA42-150G Add to Project More Share Product Master Spec Packaging Options 42 - 0.12 2 -",
+     "FPA54-M50B Add to Project More Share Product Master Spec Packaging Options 54 - 0.20 2 -",
+     "FPA54-M50G Add to Project More Share Product Master Spec Packaging Options 54 - 0.20 2 -",
+     "FPA54-M63B Add to Project More Share Product Master Spec Packaging Options 54 - 0.20 2 -",
+     "FPA54-M63G Add to Project More Share Product Master Spec Packaging Options 54 - 0.21 2 -",
+     "FPA54-PG42B Add to Project More Share Product Master Spec Packaging Options 54 - 0.17 2 -",
+     "FPA54-PG42G Add to Project More Share Product Master Spec Packaging Options 54 - 0.17 1 -",
+     "FPA54-PG48B Add to Project More Share Product Master Spec Packaging Options 54 - 0.17 2 -",
+     "FPA54-PG48G Add to Project More Share Product Master Spec Packaging Options 54 - 0.17 2 -",
+     "FPA54-150B Add to Project More Share Product Master Spec Packaging Options 54 - 0.09 1 -",
+     "FPA54-150G Add to Project More Share Product Master Spec Packaging Options 54 - 0.09 1 -",
+     "FPA54-200B Add to Project More Share Product Master Spec Packaging Options 54 - 0.09 1 -",
+     "FPA54-200G Add to Project More Share Product Master Spec Packaging Options 54 - 0.09 1 -",
+     "FPA67-M63B Add to Project More Share Product Master Spec Packaging Options 67 - 0.14 1 -",
+     "FPA67-M63G Add to Project More Share Product Master Spec Packaging Options 67 - 0.14 1 -",
+     "FPA67-M75B Add to Project More Share Product Master Spec Packaging Options 67 - 0.17 1 -",
+     "FPA67-M75G Add to Project More Share Product Master Spec Packaging Options 67 - - 1 -",
+     "FPA67-PG48B Add to Project More Share Product Master Spec Packaging Options 67 - 0.12 1 -",
+     "FPA67-PG48G Add to Project More Share Product Master Spec Packaging Options 67 - 0.12 1 -",
+     "FPA67-200B Add to Project More Share Product Master Spec Packaging Options 67 - 0.13 1 -",
+     "FPA67-200G Add to Project More Share Product Master Spec Packaging Options 67 - 0.13 1 -",
+     "LDFPA80-M85B Add to Project More Share Product Master Spec Packaging Options 80 80.00 0.19 1 -",
+     "LDFPA80-M85G Add to Project More Share Product Master Spec Packaging Options 80 - - 1 -"
+    ],
+    "image": [
+     "https://images.salsify.com/images/w_500,h_500,c_pad/r8yur3ior0mrfxoelisf/FAMILY~IMG~Image1~FPA-na.webp"
+    ],
+    "spec_sheet": [],
+    "catalog": [],
+    "category": [
+     "Conduit and Cable Fittings"
+    ],
+    "description": [
+     "Conduit fitting to provide a safe and secure termination for corrugated Flexible Conduit."
+    ],
+    "family_cut_sheet": [],
+    "family_master_spec": [],
+    "install_guide": [],
+    "certificates": []
+   },
+   "trace": {
+    "name": [
+     "read ok"
+    ],
+    "sku": [
+     "read ok"
+    ],
+    "child_description": [
+     "read ok"
+    ],
+    "specs": [
+     "read ok"
+    ],
+    "image": [
+     "read ok"
+    ],
+    "spec_sheet": [
+     "read FAIL no matching HTML value"
+    ],
+    "catalog": [
+     "read FAIL no matching HTML value"
+    ],
+    "category": [
+     "read ok"
+    ],
+    "description": [
+     "read ok"
+    ],
+    "family_cut_sheet": [
+     "read FAIL no matching JSON value"
+    ],
+    "family_master_spec": [
+     "read FAIL no matching JSON value"
+    ],
+    "install_guide": [
+     "read FAIL no matching HTML value"
+    ],
+    "certificates": [
+     "read FAIL no matching HTML value"
+    ]
+   }
+  },
+  {
+   "url": "https://www.atkore.com/products/strut-and-fittings/hhcs",
+   "variant": "Atkore product family",
+   "children_kind": null,
+   "fields": {
+    "name": [
+     "HHCS - Hex Head Screw"
+    ],
+    "sku": [
+     "HHCS050075E",
+     "HHCS025044EG",
+     "HHCS025050EG",
+     "HHCS025075DF",
+     "HHCS025075EG",
+     "HHCS025075SS",
+     "HHCS025100DF",
+     "HHCS025100EG",
+     "HHCS025100SS",
+     "HHCS025125DF",
+     "HHCS025125EG",
+     "HHCS025125SS",
+     "HHCS025150DF",
+     "HHCS025150EG",
+     "HHCS025150SS",
+     "HHCS025200EG",
+     "HHCS025225EG",
+     "HHCS025275EG",
+     "HHCS031075EG",
+     "HHCS031125DF",
+     "HHCS031125EG",
+     "HHCS031150EG",
+     "HHCS031200EG",
+     "HHCS031325DF",
+     "HHCS031325EG",
+     "HHCS031400EG",
+     "HHCS037075EG",
+     "HHCS037075SS",
+     "HHCS037087EG",
+     "HHCS037100DF",
+     "HHCS037100EG",
+     "HHCS037100SS",
+     "HHCS037125EG",
+     "HHCS037125SS",
+     "HHCS037125ST",
+     "HHCS037150DF",
+     "HHCS037150EG",
+     "HHCS037150SS",
+     "HHCS037200EG",
+     "HHCS037200SS",
+     "HHCS037225EG",
+     "HHCS037250DF",
+     "HHCS037250EG",
+     "HHCS037250SS",
+     "HHCS037275EG",
+     "HHCS037300EG",
+     "HHCS037325EG",
+     "HHCS037350EG",
+     "HHCS050094DF",
+     "HHCS050094EG",
+     "HHCS050094SS",
+     "HHCS050100DF",
+     "HHCS050100EG",
+     "HHCS050100SS",
+     "HHCS050119DF",
+     "HHCS050119EG",
+     "HHCS050119SS",
+     "HHCS050125DF",
+     "HHCS050125EG",
+     "HHCS050125SS",
+     "HHCS050150DF",
+     "HHCS050150EG",
+     "HHCS050150SS",
+     "HHCS050175EG",
+     "HHCS050175SS",
+     "HHCS050200EG",
+     "HHCS050200SS",
+     "HHCS050225EG",
+     "HHCS050250EG",
+     "HHCS050250SS",
+     "HHCS050275EG",
+     "HHCS050300EG",
+     "HHCS050300SS",
+     "HHCS050350EG",
+     "HHCS050350SS",
+     "HHCS050450EG",
+     "HHCS050450SS",
+     "HHCS050500EG"
+    ],
+    "child_description": [
+     "CAP SCREW",
+     "Strut CAP Screw, 1/4\", 1/4\"x 1/4\"x 7/16\", EG",
+     "Strut CAP Screw, 1/4\", 1/4\"x 1/4\"x 1/2\", EG",
+     "Strut CAP Screw, 1/4\", 1/4\"x 1/4\"x 3/4\", DF",
+     "Strut CAP Screw, 1/4\", 1/4\"x 1/4\"x 3/4\", EG",
+     "Strut CAP Screw, 1/4\", 1/4\"x 1/4\"x 3/4\", SS",
+     "Strut CAP Screw, 1/4\", 1/4\"x 1/4\"x 1\", DF",
+     "Strut CAP Screw, 1/4\", 1/4\"x 1/4\"x 1\", EG",
+     "Strut CAP Screw, 1/4\", 1/4\"x 1/4\"x 1\", SS",
+     "Strut CAP Screw, 1/4\", 1/4\"x 1/4\"x 1-1/4\", DF",
+     "Strut CAP Screw, 1/4\", 1/4\"x 1/4\"x 1-1/4\", EG",
+     "Strut CAP Screw, 1/4\", 1/4\"x 1/4\"x 1-1/4\", SS",
+     "Strut CAP Screw, 1/4\", 1/4\"x 1/4\"x 1-1/2\", DF",
+     "Strut CAP Screw, 1/4\", 1/4\"x 1/4\"x 1-1/2\", EG",
+     "Strut CAP Screw, 1/4\", 1/4\"x 1/4\"x 1-1/2\", SS",
+     "Strut CAP Screw, 1/4\", 1/4\"x 1/4\"x 2\", EG",
+     "Strut CAP Screw, 1/4\", 1/4\"x 1/4\"x 2-1/4\", EG",
+     "Strut CAP Screw, 1/4\", 1/4\"x 1/4\"x 2-3/4\", EG",
+     "Strut CAP Screw, 5/16\", 5/16\"x 5/16\"x 3/4\", EG",
+     "Strut CAP Screw, 5/16\", 5/16\"x 5/16\"x 1-1/4\", DF",
+     "Strut CAP Screw, 5/16\", 5/16\"x 5/16\"x 1-1/4\", EG",
+     "Strut CAP Screw, 5/16\", 5/16\"x 5/16\"x 1-1/2\", EG",
+     "Strut CAP Screw, 5/16\", 5/16\"x 5/16\"x 2\", EG",
+     "Strut CAP Screw, 5/16\", 5/16\"x 5/16\"x 3-1/4\", DF",
+     "Strut CAP Screw, 5/16\", 5/16\"x 5/16\"x 3-1/4\", EG",
+     "Strut CAP Screw, 5/16\", 5/16\"x 5/16\"x 4\", EG",
+     "Strut CAP Screw, 3/8\", 3/8\"x 3/8\"x 3/4\", EG",
+     "Strut CAP Screw, 3/8\", 3/8\"x 3/8\"x 3/4\", SS",
+     "Strut CAP Screw, 3/8\", 3/8\"x 3/8\"x 7/8\", EG",
+     "Strut CAP Screw, 3/8\", 3/8\"x 3/8\"x 1\", DF",
+     "Strut CAP Screw, 3/8\", 3/8\"x 3/8\"x 1\", EG",
+     "Strut CAP Screw, 3/8\", 3/8\"x 3/8\"x 1\", SS",
+     "Strut CAP Screw, 3/8\", 3/8\"x 3/8\"x 1-1/4\", EG",
+     "Strut CAP Screw, 3/8\", 3/8\"x 3/8\"x 1-1/4\", SS",
+     "Strut CAP Screw, 3/8\", 3/8\"x 3/8\"x 1-1/4\", ST",
+     "Strut CAP Screw, 3/8\", 3/8\"x 3/8\"x 1-1/2\", DF",
+     "Strut CAP Screw, 3/8\", 3/8\"x 3/8\"x 1-1/2\", EG",
+     "Strut CAP Screw, 3/8\", 3/8\"x 3/8\"x 1-1/2\", SS",
+     "Strut CAP Screw, 3/8\", 3/8\"x 3/8\"x 2\", EG",
+     "Strut CAP Screw, 3/8\", 3/8\"x 3/8\"x 2\", SS",
+     "Strut CAP Screw, 3/8\", 3/8\"x 3/8\"x 2-1/4\", EG",
+     "Strut CAP Screw, 3/8\", 3/8\"x 3/8\"x 2-1/2\", DF",
+     "Strut CAP Screw, 3/8\", 3/8\"x 3/8\"x 2-1/2\", EG",
+     "Strut CAP Screw, 3/8\", 3/8\"x 3/8\"x 2-1/2\", SS",
+     "Strut CAP Screw, 3/8\", 3/8\"x 3/8\"x 2-3/4\", EG",
+     "Strut CAP Screw, 3/8\", 3/8\"x 3/8\"x 3\", EG",
+     "Strut CAP Screw, 3/8\", 3/8\"x 3/8\"x 3-1/4\", EG",
+     "Strut CAP Screw, 3/8\", 3/8\"x 3/8\"x 3-1/2\", EG",
+     "Strut CAP Screw, 1/2\", 1/2\"x 1/2\"x 15/16\", DF",
+     "Strut CAP Screw, 1/2\", 1/2\"x 1/2\"x 15/16\", EG",
+     "Strut CAP Screw, 1/2\", 1/2\"x 1/2\"x 15/16\", SS",
+     "Strut CAP Screw, 1/2\", 1/2\"x 1/2\"x 1\", DF",
+     "Strut CAP Screw, 1/2\", 1/2\"x 1/2\"x 1\", EG",
+     "Strut CAP Screw, 1/2\", 1/2\"x 1/2\"x 1\", SS",
+     "Strut CAP Screw, 1/2\", 1/2\"x 1/2\"x 1-3/16\", DF",
+     "Strut CAP Screw, 1/2\", 1/2\"x 1/2\"x 1-3/16\", EG",
+     "Strut CAP Screw, 1/2\", 1/2\"x 1/2\"x 1-3/16\", SS",
+     "Strut CAP Screw, 1/2\", 1/2\"x 1/2\"x 1-1/4\", DF",
+     "Strut CAP Screw, 1/2\", 1/2\"x 1/2\"x 1-1/4\", EG",
+     "Strut CAP Screw, 1/2\", 1/2\"x 1/2\"x 1-1/4\", SS",
+     "Strut CAP Screw, 1/2\", 1/2\"x 1/2\"x 1-1/2\", DF",
+     "Strut CAP Screw, 1/2\", 1/2\"x 1/2\"x 1-1/2\", EG",
+     "Strut CAP Screw, 1/2\", 1/2\"x 1/2\"x 1-1/2\", SS",
+     "Strut CAP Screw, 1/2\", 1/2\"x 1/2\"x 1-3/4\", EG",
+     "Strut CAP Screw, 1/2\", 1/2\"x 1/2\"x 1-3/4\", SS",
+     "Strut CAP Screw, 1/2\", 1/2\"x 1/2\"x 2\", EG",
+     "Strut CAP Screw, 1/2\", 1/2\"x 1/2\"x 2\", SS",
+     "Strut CAP Screw, 1/2\", 1/2\"x 1/2\"x 2-1/4\", EG",
+     "Strut CAP Screw, 1/2\", 1/2\"x 1/2\"x 2-1/2\", EG",
+     "Strut CAP Screw, 1/2\", 1/2\"x 1/2\"x 2-1/2\", SS",
+     "Strut CAP Screw, 1/2\", 1/2\"x 1/2\"x 2-3/4\", EG",
+     "Strut CAP Screw, 1/2\", 1/2\"x 1/2\"x 3\", EG",
+     "Strut CAP Screw, 1/2\", 1/2\"x 1/2\"x 3\", SS",
+     "Strut CAP Screw, 1/2\", 1/2\"x 1/2\"x 3-1/2\", EG",
+     "Strut CAP Screw, 1/2\", 1/2\"x 1/2\"x 3-1/2\", SS",
+     "Strut CAP Screw, 1/2\", 1/2\"x 1/2\"x 4-1/2\", EG",
+     "Strut CAP Screw, 1/2\", 1/2\"x 1/2\"x 4-1/2\", SS",
+     "Strut CAP Screw, 1/2\", 1/2\"x 1/2\"x 5\", EG"
+    ],
+    "specs": [
+     "HHCS050075E Add to Project More Share Product Master Spec Packaging Options Steel Defender 0.09 1 -",
+     "HHCS025044EG Add to Project More Share Product Master Spec Packaging Options 1/4 Steel Electrogalvanized 0.01 500 5",
+     "HHCS025050EG Add to Project More Share Product Master Spec Packaging Options 1/4 Steel Electrogalvanized 0.01 500 5",
+     "HHCS025075DF Add to Project More Share Product Master Spec Packaging Options 1/4 Steel Defender 0.02 500 10",
+     "HHCS025075EG Add to Project More Share Product Master Spec Packaging Options 1/4 Steel Electrogalvanized 0.02 500 10",
+     "HHCS025075SS Add to Project More Share Product Master Spec Packaging Options 1/4 Stainless Steel - 304 0.02 500 10",
+     "HHCS025100DF Add to Project More Share Product Master Spec Packaging Options 1/4 Steel Defender 0.03 500 15",
+     "HHCS025100EG Add to Project More Share Product Master Spec Packaging Options 1/4 Steel Electrogalvanized 0.03 500 15",
+     "HHCS025100SS Add to Project More Share Product Master Spec Packaging Options 1/4 Stainless Steel - 304 0.03 500 15",
+     "HHCS025125DF Add to Project More Share Product Master Spec Packaging Options 1/4 Steel Defender 0.03 200 6",
+     "HHCS025125EG Add to Project More Share Product Master Spec Packaging Options 1/4 Steel Electrogalvanized 0.03 200 6",
+     "HHCS025125SS Add to Project More Share Product Master Spec Packaging Options 1/4 Stainless Steel - 304 0.03 250 8",
+     "HHCS025150DF Add to Project More Share Product Master Spec Packaging Options 1/4 Steel Defender 0.03 250 8",
+     "HHCS025150EG Add to Project More Share Product Master Spec Packaging Options 1/4 Steel Electrogalvanized 0.03 250 8",
+     "HHCS025150SS Add to Project More Share Product Master Spec Packaging Options 1/4 Stainless Steel - 304 0.03 200 6",
+     "HHCS025200EG Add to Project More Share Product Master Spec Packaging Options 1/4 Steel Electrogalvanized 0.03 200 6",
+     "HHCS025225EG Add to Project More Share Product Master Spec Packaging Options 1/4 Steel Electrogalvanized 0.06 200 12",
+     "HHCS025275EG Add to Project More Share Product Master Spec Packaging Options 1/4 Steel Electrogalvanized 0.04 100 4",
+     "HHCS031075EG Add to Project More Share Product Master Spec Packaging Options 5/16 Steel Electrogalvanized 0.02 250 5",
+     "HHCS031125DF Add to Project More Share Product Master Spec Packaging Options 5/16 Steel Defender 0.04 300 12",
+     "HHCS031125EG Add to Project More Share Product Master Spec Packaging Options 5/16 Steel Electrogalvanized 0.04 300 12",
+     "HHCS031150EG Add to Project More Share Product Master Spec Packaging Options 5/16 Steel Electrogalvanized 0.04 250 10",
+     "HHCS031200EG Add to Project More Share Product Master Spec Packaging Options 5/16 Steel Electrogalvanized 0.04 200 8",
+     "HHCS031325DF Add to Project More Share Product Master Spec Packaging Options 5/16 Steel Defender 0.12 100 12",
+     "HHCS031325EG Add to Project More Share Product Master Spec Packaging Options 5/16 Steel Electrogalvanized 0.12 100 12",
+     "HHCS031400EG Add to Project More Share Product Master Spec Packaging Options 5/16 Steel Electrogalvanized 0.10 100 10",
+     "HHCS037075EG Add to Project More Share Product Master Spec Packaging Options 3/8 Steel Electrogalvanized 0.04 250 10",
+     "HHCS037075SS Add to Project More Share Product Master Spec Packaging Options 3/8 Stainless Steel - 304 0.04 250 10",
+     "HHCS037087EG Add to Project More Share Product Master Spec Packaging Options 3/8 Steel Electrogalvanized 0.05 250 13",
+     "HHCS037100DF Add to Project More Share Product Master Spec Packaging Options 3/8 Steel Defender 0.05 250 13",
+     "HHCS037100EG Add to Project More Share Product Master Spec Packaging Options 3/8 Steel Electrogalvanized 0.05 250 13",
+     "HHCS037100SS Add to Project More Share Product Master Spec Packaging Options 3/8 Stainless Steel - 304 0.05 250 13",
+     "HHCS037125EG Add to Project More Share Product Master Spec Packaging Options 3/8 Steel Electrogalvanized 0.06 150 9",
+     "HHCS037125SS Add to Project More Share Product Master Spec Packaging Options 3/8 Stainless Steel - 304 0.06 150 9",
+     "HHCS037125ST Add to Project More Share Product Master Spec Packaging Options 3/8 Stainless Steel - 316 0.06 150 9",
+     "HHCS037150DF Add to Project More Share Product Master Spec Packaging Options 3/8 Steel Defender 0.06 250 15",
+     "HHCS037150EG Add to Project More Share Product Master Spec Packaging Options 3/8 Steel Electrogalvanized 0.06 250 15",
+     "HHCS037150SS Add to Project More Share Product Master Spec Packaging Options 3/8 Stainless Steel - 304 0.06 200 12",
+     "HHCS037200EG Add to Project More Share Product Master Spec Packaging Options 3/8 Steel Electrogalvanized 0.08 100 8",
+     "HHCS037200SS Add to Project More Share Product Master Spec Packaging Options 3/8 Stainless Steel - 304 0.10 100 10",
+     "HHCS037225EG Add to Project More Share Product Master Spec Packaging Options 3/8 Steel Electrogalvanized 0.09 100 9",
+     "HHCS037250DF Add to Project More Share Product Master Spec Packaging Options 3/8 Steel Defender 0.09 100 9",
+     "HHCS037250EG Add to Project More Share Product Master Spec Packaging Options 3/8 Steel Electrogalvanized 0.09 100 9",
+     "HHCS037250SS Add to Project More Share Product Master Spec Packaging Options 3/8 Stainless Steel - 304 0.09 100 9",
+     "HHCS037275EG Add to Project More Share Product Master Spec Packaging Options 3/8 Steel Electrogalvanized 0.10 50 5",
+     "HHCS037300EG Add to Project More Share Product Master Spec Packaging Options 3/8 Steel Electrogalvanized 0.10 100 10",
+     "HHCS037325EG Add to Project More Share Product Master Spec Packaging Options 3/8 Steel Electrogalvanized 0.14 100 14",
+     "HHCS037350EG Add to Project More Share Product Master Spec Packaging Options 3/8 Steel Electrogalvanized 0.12 100 12",
+     "HHCS050094DF Add to Project More Share Product Master Spec Packaging Options 1/2 Steel Defender 0.09 200 18",
+     "HHCS050094EG Add to Project More Share Product Master Spec Packaging Options 1/2 Steel Electrogalvanized 0.09 200 18",
+     "HHCS050094SS Add to Project More Share Product Master Spec Packaging Options 1/2 Stainless Steel - 304 0.09 200 18",
+     "HHCS050100DF Add to Project More Share Product Master Spec Packaging Options 1/2 Steel Defender 0.10 200 20",
+     "HHCS050100EG Add to Project More Share Product Master Spec Packaging Options 1/2 Steel Electrogalvanized 0.10 200 20",
+     "HHCS050100SS Add to Project More Share Product Master Spec Packaging Options 1/2 Stainless Steel - 304 0.10 200 20",
+     "HHCS050119DF Add to Project More Share Product Master Spec Packaging Options 1/2 Steel Defender 0.11 250 28",
+     "HHCS050119EG Add to Project More Share Product Master Spec Packaging Options 1/2 Steel Electrogalvanized 0.11 250 28",
+     "HHCS050119SS Add to Project More Share Product Master Spec Packaging Options 1/2 Stainless Steel - 304 0.11 250 28",
+     "HHCS050125DF Add to Project More Share Product Master Spec Packaging Options 1/2 Steel Defender 0.11 100 11",
+     "HHCS050125EG Add to Project More Share Product Master Spec Packaging Options 1/2 Steel Electrogalvanized 0.11 100 11",
+     "HHCS050125SS Add to Project More Share Product Master Spec Packaging Options 1/2 Stainless Steel - 304 0.11 200 22",
+     "HHCS050150DF Add to Project More Share Product Master Spec Packaging Options 1/2 Steel Defender 0.12 100 12",
+     "HHCS050150EG Add to Project More Share Product Master Spec Packaging Options 1/2 Steel Electrogalvanized 0.12 100 12",
+     "HHCS050150SS Add to Project More Share Product Master Spec Packaging Options 1/2 Stainless Steel - 304 0.12 100 12",
+     "HHCS050175EG Add to Project More Share Product Master Spec Packaging Options 1/2 Steel Electrogalvanized 0.13 150 20",
+     "HHCS050175SS Add to Project More Share Product Master Spec Packaging Options 1/2 Stainless Steel - 304 0.13 150 20",
+     "HHCS050200EG Add to Project More Share Product Master Spec Packaging Options 1/2 Steel Electrogalvanized 0.15 100 15",
+     "HHCS050200SS Add to Project More Share Product Master Spec Packaging Options 1/2 Stainless Steel - 304 0.16 100 16",
+     "HHCS050225EG Add to Project More Share Product Master Spec Packaging Options 1/2 Steel Electrogalvanized 0.16 100 16",
+     "HHCS050250EG Add to Project More Share Product Master Spec Packaging Options 1/2 Steel Electrogalvanized 0.18 100 18",
+     "HHCS050250SS Add to Project More Share Product Master Spec Packaging Options 1/2 Stainless Steel - 304 0.18 100 18",
+     "HHCS050275EG Add to Project More Share Product Master Spec Packaging Options 1/2 Steel Electrogalvanized 0.20 100 20",
+     "HHCS050300EG Add to Project More Share Product Master Spec Packaging Options 1/2 Steel Electrogalvanized 0.23 100 23",
+     "HHCS050300SS Add to Project More Share Product Master Spec Packaging Options 1/2 Stainless Steel - 304 0.10 100 10",
+     "HHCS050350EG Add to Project More Share Product Master Spec Packaging Options 1/2 Steel Electrogalvanized 0.25 100 25",
+     "HHCS050350SS Add to Project More Share Product Master Spec Packaging Options 1/2 Stainless Steel - 304 0.25 100 25",
+     "HHCS050450EG Add to Project More Share Product Master Spec Packaging Options 1/2 Steel Electrogalvanized 0.28 100 28",
+     "HHCS050450SS Add to Project More Share Product Master Spec Packaging Options 1/2 Stainless Steel - 304 0.28 100 28",
+     "HHCS050500EG Add to Project More Share Product Master Spec Packaging Options 1/2 Steel Electrogalvanized 0.32 100 32"
+    ],
+    "image": [
+     "https://images.salsify.com/images/w_500,h_500,c_pad/udf48nelpdzpklggaven/US-HHCS_EG_Primary_Image.webp"
+    ],
+    "spec_sheet": [],
+    "catalog": [],
+    "category": [
+     "Strut and Fittings"
+    ],
+    "description": [
+     "Atkore’s hardware is designed to seamlessly integrate with our channel nuts, delivering strong, secure connections without the need for welding. From bolts to washers, each component works in sync to fasten channel assemblies quickly and reliably."
+    ],
+    "family_cut_sheet": [
+     "https://images.salsify.com/images/5135b97a5f8be2ca741c118f0c0326f0c67962de/Atkore HHCS Cut Sheet.pdf"
+    ],
+    "family_master_spec": [],
+    "install_guide": [],
+    "certificates": []
+   },
+   "trace": {
+    "name": [
+     "read ok"
+    ],
+    "sku": [
+     "read ok"
+    ],
+    "child_description": [
+     "read ok"
+    ],
+    "specs": [
+     "read ok"
+    ],
+    "image": [
+     "read ok"
+    ],
+    "spec_sheet": [
+     "read FAIL no matching HTML value"
+    ],
+    "catalog": [
+     "read FAIL no matching HTML value"
+    ],
+    "category": [
+     "read ok"
+    ],
+    "description": [
+     "read ok"
+    ],
+    "family_cut_sheet": [
+     "read ok"
+    ],
+    "family_master_spec": [
+     "read FAIL no matching JSON value"
+    ],
+    "install_guide": [
+     "read FAIL no matching HTML value"
+    ],
+    "certificates": [
+     "read FAIL no matching HTML value"
+    ]
+   }
+  }
+ ]
+}

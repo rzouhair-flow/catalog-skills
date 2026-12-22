@@ -1,0 +1,1 @@
+pass (check-12 res-000.json: 12/12 200, name/desc/image/specs 12/12, spec sheet (Catalog Cut) 12/12, install 12/12, IES 12/12 (listing zips by series code), models 30 rows, cert 0/12 = not published, catalog 0/12 (brochures only on /brochures-videos); 0 blocks)

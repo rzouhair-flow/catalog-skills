@@ -1,0 +1,418 @@
+{
+ "site": "https://www.rplighting.com",
+ "surveyed": "2026-12-11",
+ "sample_size": 30,
+ "fetch_failures": {},
+ "product_url_marker": "/rpl_product/",
+ "page_kinds": {
+  "product": 30
+ },
+ "not_product_pages": {},
+ "family_pages": {
+  "count": 2,
+  "of": 30,
+  "examples": {
+   "https://www.rplighting.com/rpl_product/1079-e26-l/": {
+    "why": "no single product id; heading names a range",
+    "heading": "1079-E26-L – Contempo | 3-Blade 50″ Sweep E26 LED Fan Light Kit"
+   },
+   "https://www.rplighting.com/rpl_product/exit-emergency-combo-light-outdoor/": {
+    "why": "no single product id; heading names a range",
+    "heading": "Wet Location Listed Compact Emergency | Standard, High Output and Remote Head Ca"
+   }
+  }
+ },
+ "page_type": "server_html",
+ "document_sections_seen": [],
+ "site_furniture_documents": [],
+ "site_furniture_routes": [
+  {
+   "field": "category",
+   "how": "BreadcrumbList",
+   "value": "Product"
+  }
+ ],
+ "fields": {
+  "sku": {
+   "routes": [
+    {
+     "type": "css",
+     "how": "div.product_id",
+     "proof": "30/30",
+     "status": "proven",
+     "examples": [
+      {
+       "page": "https://www.rplighting.com/rpl_product/4126-linear-4-strip-led-light/",
+       "value": "4126"
+      },
+      {
+       "page": "https://www.rplighting.com/rpl_product/1052/",
+       "value": "1052 Series"
+      },
+      {
+       "page": "https://www.rplighting.com/rpl_product/bath-fan-light-50-cfm/",
+       "value": "BVF50L"
+      }
+     ]
+    }
+   ],
+   "coverage": "30/30",
+   "status": "proven",
+   "browser_instructions": "The code is the text in the box directly under the H1 title (div.product_id). Strip a trailing \" Series\": that page is a series (sku_kind series).",
+   "verify": "equals the code printed on the page heading or spec table, not a page id",
+   "pitfalls": [
+    "\"1052 Series\" is a series code, not orderable (12/30 sample pages end with \" Series\")",
+    "The URL slug is not the code (bath-fan-light-50-cfm -> BVF50L)"
+   ],
+   "not_available_when": "",
+   "sku_kind": "mixed: model code, or series code when the box reads \"<code> Series\""
+  },
+  "name": {
+   "routes": [
+    {
+     "type": "css",
+     "how": "h1",
+     "proof": "30/30",
+     "status": "proven",
+     "examples": [
+      {
+       "page": "https://www.rplighting.com/rpl_product/4126-linear-4-strip-led-light/",
+       "value": "4126: Linear 4′  Strip LED Light"
+      },
+      {
+       "page": "https://www.rplighting.com/rpl_product/wet-listed-ceiling-fan-1016w/",
+       "value": "1016W – Sunset II 5-Blade, 42” Sweep, Wet Listed Ceiling Fan"
+      },
+      {
+       "page": "https://www.rplighting.com/rpl_product/7621t/",
+       "value": "Track Lighting Accessories"
+      }
+     ]
+    }
+   ],
+   "coverage": "30/30",
+   "status": "proven",
+   "browser_instructions": "",
+   "verify": "value present and belongs to this product",
+   "pitfalls": [
+    "Some accessory pages use a generic H1 (\"Track Lighting Accessories\" on /rpl_product/7621t/): the code is in div.product_id"
+   ],
+   "not_available_when": ""
+  },
+  "category": {
+   "routes": [
+    {
+     "type": "css",
+     "how": "article.rpl_product@class -> product-category-<slug> tokens",
+     "proof": "28/30",
+     "status": "partial",
+     "examples": [
+      {
+       "page": "https://www.rplighting.com/rpl_product/1052/",
+       "value": "ceiling-fans, fans"
+      },
+      {
+       "page": "https://www.rplighting.com/rpl_product/4126-linear-4-strip-led-light/",
+       "value": "lights, linear"
+      }
+     ]
+    }
+   ],
+   "coverage": "28/30",
+   "status": "partial",
+   "browser_instructions": "No visible category label on product pages (breadcrumb is \"Product > <name>\", site furniture). The WordPress article element carries class tokens product-category-<slug>; take them in order. Slugs only, no display names.",
+   "verify": "the page breadcrumb, without Home/Products",
+   "pitfalls": [],
+   "not_available_when": "2/30 pages carry no product-category class (4352, 8652)"
+  },
+  "image": {
+   "routes": [
+    {
+     "type": "css",
+     "how": "meta[property=\"og:image\"]@content",
+     "proof": "29/30",
+     "status": "proven",
+     "examples": [
+      {
+       "page": "https://www.rplighting.com/rpl_product/4126-linear-4-strip-led-light/",
+       "value": "https://www.rplighting.com/wp-content/uploads/2025/11/4126WH-3W-3CCT-MS-EM_Main-scaled.jpg"
+      },
+      {
+       "page": "https://www.rplighting.com/rpl_product/wet-listed-ceiling-fan-1016w/",
+       "value": "https://www.rplighting.com/wp-content/uploads/2016/08/1016W-Featured-Image.jpg"
+      },
+      {
+       "page": "https://www.rplighting.com/rpl_product/7621t/",
+       "value": "https://www.rplighting.com/wp-content/uploads/2016/09/7621T.jpg"
+      }
+     ]
+    }
+   ],
+   "coverage": "29/30",
+   "status": "proven",
+   "browser_instructions": "",
+   "verify": "a product photo URL, not a logo or placeholder",
+   "pitfalls": [],
+   "not_available_when": ""
+  },
+  "specs": {
+   "routes": [
+    {
+     "type": "css",
+     "how": ".entry-content_right li:not(.ms-image)",
+     "proof": "29/30",
+     "status": "proven",
+     "examples": [
+      {
+       "page": "https://www.rplighting.com/rpl_product/1052/",
+       "value": "120V | 3-speed | reversible;"
+      },
+      {
+       "page": "https://www.rplighting.com/rpl_product/4126-linear-4-strip-led-light/",
+       "value": "50,000 rated life hours."
+      }
+     ]
+    }
+   ],
+   "coverage": "29/30",
+   "status": "proven",
+   "browser_instructions": "Under the \"Specifications\" heading on the right: the bullet list after the description paragraph. Ignore slider image <li class=\"ms-image\"> and bullets that are only document links.",
+   "verify": "value present and belongs to this product",
+   "pitfalls": [
+    "metaslider image slides are <li class=\"ms-image\"> inside the same container",
+    "Document links (FTC guide, Installation) sit in the same <ul>"
+   ],
+   "not_available_when": "1/30 (8652 trim page has no bullets): description paragraph only"
+  },
+  "spec_sheet": {
+   "routes": [
+    {
+     "type": "css",
+     "how": "a[href] document link",
+     "proof": "28/30",
+     "status": "proven",
+     "examples": [
+      {
+       "page": "https://www.rplighting.com/rpl_product/4126-linear-4-strip-led-light/",
+       "value": "https://www.rplighting.com/wp-content/uploads/2026/07/4126WH-3W-3CCT_Specifications.pdf"
+      },
+      {
+       "page": "https://www.rplighting.com/rpl_product/wet-listed-ceiling-fan-1016w/",
+       "value": "https://www.rplighting.com/wp-content/uploads/2016/08/1016W_Specsheet.pdf"
+      },
+      {
+       "page": "https://www.rplighting.com/rpl_product/8821-1/",
+       "value": "https://www.rplighting.com/wp-content/uploads/2020/05/8821-1_Specsheet.pdf"
+      }
+     ],
+     "label_variants": [
+      "Download the specification sheet for this product here.",
+      "4126WH-3W-3CCT Specification Sheet",
+      "4126WH-3W-3CCT-EM Specification Sheet",
+      "4126WH-3W-3CCT-MS Specification Sheet",
+      "4126WH-3W-3CCT-MS-EM Specification Sheet"
+     ]
+    }
+   ],
+   "coverage": "28/30",
+   "status": "proven",
+   "browser_instructions": "",
+   "verify": "the PDF prints this product's code on a row with ratings (spec_resolve matcher); a family sheet must list this code",
+   "pitfalls": [],
+   "not_available_when": ""
+  },
+  "installation": {
+   "routes": [
+    {
+     "type": "css",
+     "how": "a[href] document link",
+     "proof": "15/30",
+     "status": "partial",
+     "examples": [
+      {
+       "page": "https://www.rplighting.com/rpl_product/wet-listed-ceiling-fan-1016w/",
+       "value": "https://www.rplighting.com/wp-content/uploads/2016/08/Installation-Instructions_1015W-1016W.pdf"
+      },
+      {
+       "page": "https://www.rplighting.com/rpl_product/4312-1/",
+       "value": "https://www.rplighting.com/wp-content/uploads/2021/04/43094310-43114312-Install-Instructions.pdf"
+      },
+      {
+       "page": "https://www.rplighting.com/rpl_product/1063-1/",
+       "value": "https://www.rplighting.com/wp-content/uploads/2016/08/Installation-Instructions_1062_1062-1_1063-1_1064-1.pdf"
+      }
+     ],
+     "label_variants": [
+      "Installation Instructions",
+      "Installation Guide",
+      "4312-1 Installation Instructions",
+      "4911 Installation Instructions",
+      "Installation Guide English"
+     ]
+    }
+   ],
+   "coverage": "15/30",
+   "status": "partial",
+   "browser_instructions": "Links labelled \"Installation Instructions\"/\"Installation Guide\"/\"Install instructions\" (incl. language variants) on the left block or in the right bullet list.",
+   "verify": "value present and belongs to this product",
+   "pitfalls": [],
+   "not_available_when": "15/30 pages have no installation link"
+  },
+  "manual": {
+   "routes": [],
+   "coverage": "0/30",
+   "status": "not published",
+   "browser_instructions": "",
+   "verify": "value present and belongs to this product",
+   "pitfalls": [],
+   "not_available_when": "",
+   "reason": "site publishes Installation Instructions/Guides (field installation), no separate manual"
+  },
+  "drawing_cad": {
+   "routes": [
+    {
+     "type": "css",
+     "how": "a[href] document link",
+     "proof": "13/30",
+     "status": "partial",
+     "examples": [
+      {
+       "page": "https://www.rplighting.com/rpl_product/4126-linear-4-strip-led-light/",
+       "value": "https://www.rplighting.com/wp-content/uploads/2025/11/4126_Photometric.pdf"
+      },
+      {
+       "page": "https://www.rplighting.com/rpl_product/8821-1/",
+       "value": "https://www.rplighting.com/wp-content/uploads/2020/05/8821-1-Photometric-Report.pdf"
+      },
+      {
+       "page": "https://www.rplighting.com/rpl_product/4312-1/",
+       "value": "https://www.rplighting.com/wp-content/uploads/2021/04/4312-1-Photometric-Report.pdf"
+      }
+     ],
+     "label_variants": [
+      "Download the photo metric sheet for this product here.",
+      "Download the IES sheet for this product here."
+     ]
+    }
+   ],
+   "coverage": "13/30",
+   "status": "partial",
+   "browser_instructions": "Left block: \"Download the photo metric sheet for this product here.\" (PDF) and \"Download the IES sheet ... here.\" (ZIP). Photometric/IES, not CAD.",
+   "verify": "value present and belongs to this product",
+   "pitfalls": [],
+   "not_available_when": "17/30 (fans, accessories) have no photometric/IES"
+  },
+  "certificate": {
+   "routes": [],
+   "coverage": "0/30",
+   "status": "not published",
+   "browser_instructions": "",
+   "verify": "value present and belongs to this product",
+   "pitfalls": [],
+   "not_available_when": "",
+   "reason": "no certificate documents on sample; listings (UL/ETL/Energy Star) only as bullets and product-status classes"
+  },
+  "sds": {
+   "routes": [],
+   "coverage": "0/30",
+   "status": "not published",
+   "browser_instructions": "",
+   "verify": "value present and belongs to this product",
+   "pitfalls": [],
+   "not_available_when": "",
+   "reason": "lighting/fans: no SDS"
+  },
+  "catalog": {
+   "routes": [],
+   "coverage": "0/30",
+   "status": "not published",
+   "browser_instructions": "",
+   "verify": "value present and belongs to this product",
+   "pitfalls": [],
+   "not_available_when": "",
+   "reason": "full catalog/supplement linked from home page only, not per product"
+  },
+  "lifecycle": {
+   "routes": [],
+   "coverage": "0/30",
+   "status": "not published",
+   "browser_instructions": "",
+   "verify": "value present and belongs to this product",
+   "pitfalls": [],
+   "not_available_when": "",
+   "reason": "no lifecycle label; closeouts are titled \"Closeout – ...\" in H1"
+  },
+  "children": {
+   "routes": [
+    {
+     "type": "css",
+     "how": ".entry-content_right a[href$=.pdf] text '<CODE> Specification Sheet'",
+     "proof": "3/30",
+     "status": "partial",
+     "examples": [
+      {
+       "page": "https://www.rplighting.com/rpl_product/4126-linear-4-strip-led-light/",
+       "value": "4126WH-3W-3CCT, 4126WH-3W-3CCT-EM, 4126WH-3W-3CCT-MS, 4126WH-3W-3CCT-MS-EM"
+      },
+      {
+       "page": "https://www.rplighting.com/rpl_product/4352-12-slim-edge-lit-12-led-disc/",
+       "value": "4352WH-12-5CCT, 4352BN-12-5CCT, 4352MBK-12-5CCT"
+      }
+     ]
+    }
+   ],
+   "coverage": "3/30",
+   "status": "partial",
+   "browser_instructions": "Kind listed: newer pages list one spec sheet per orderable variant; the link text is \"<CODE> Specification Sheet\". Each code is a child. Series pages (\"<code> Series\") without these links: children only in the spec sheet ordering table (pdf_listed), not on the page.",
+   "verify": "every child code has its own row/page (family_explode)",
+   "pitfalls": [],
+   "not_available_when": "27/30: no per-variant links; series pages are pdf_listed"
+  },
+  "etim": {
+   "routes": [],
+   "coverage": "0/30",
+   "status": "not published",
+   "browser_instructions": "",
+   "verify": "value present and belongs to this product",
+   "pitfalls": [],
+   "not_available_when": "",
+   "reason": "site states no ETIM"
+  }
+ },
+ "rules": [
+  "Never compose or guess a URL: every value comes from a listed route or the browser instructions.",
+  "A route below 90% of the sample is partial: try the next route, then the browser instructions, then record not_available_when."
+ ],
+ "sample_urls": [
+  "https://www.rplighting.com/rpl_product/4126-linear-4-strip-led-light/",
+  "https://www.rplighting.com/rpl_product/wet-listed-ceiling-fan-1016w/",
+  "https://www.rplighting.com/rpl_product/7621t/",
+  "https://www.rplighting.com/rpl_product/8821-1/",
+  "https://www.rplighting.com/rpl_product/4312-1/",
+  "https://www.rplighting.com/rpl_product/1063-1/",
+  "https://www.rplighting.com/rpl_product/ceiling-mount-disk-8538/",
+  "https://www.rplighting.com/rpl_product/gimbal-recessed-light/",
+  "https://www.rplighting.com/rpl_product/4-led-round-retrofit-downlight-3cct-selectable/",
+  "https://www.rplighting.com/rpl_product/1052/",
+  "https://www.rplighting.com/rpl_product/4911/",
+  "https://www.rplighting.com/rpl_product/bath-fan-light-50-cfm/",
+  "https://www.rplighting.com/rpl_product/8569/",
+  "https://www.rplighting.com/rpl_product/8652-trim/",
+  "https://www.rplighting.com/rpl_product/4433/",
+  "https://www.rplighting.com/rpl_product/emergency-battery-backup-4787/",
+  "https://www.rplighting.com/rpl_product/4352-12-slim-edge-lit-12-led-disc/",
+  "https://www.rplighting.com/rpl_product/4118-linear-4-wrap-led-light/",
+  "https://www.rplighting.com/rpl_product/7589/",
+  "https://www.rplighting.com/rpl_product/4120/",
+  "https://www.rplighting.com/rpl_product/8919-18k/",
+  "https://www.rplighting.com/rpl_product/8544-90-5cct-fire-rated-led-disk/",
+  "https://www.rplighting.com/rpl_product/rh20/",
+  "https://www.rplighting.com/rpl_product/1079-e26-l/",
+  "https://www.rplighting.com/rpl_product/rxl17/",
+  "https://www.rplighting.com/rpl_product/8122h/",
+  "https://www.rplighting.com/rpl_product/7553-series/",
+  "https://www.rplighting.com/rpl_product/exit-emergency-combo-light/",
+  "https://www.rplighting.com/rpl_product/8570fs/",
+  "https://www.rplighting.com/rpl_product/exit-emergency-combo-light-outdoor/"
+ ]
+}

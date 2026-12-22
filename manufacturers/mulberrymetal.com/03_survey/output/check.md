@@ -1,0 +1,3 @@
+pass
+rung 3 browser cache (playwright_proxy 4, 10 s/page); survey classed 31/31 pages 'other' -> hand CSS routes; site_survey check on the 31 cached pages: sku/name/category/image/specs/children/description 31/31; spec_sheet/installation/manual/drawing/certificate/sds/catalog not published (no PDF link on any page; 'Download and Print PDF' = <page>?print=true HTML print view). Blind check + 20 unseen left to 05's 12 unseen pages.
+3 pages opened: 86755.. (deep painted wallplate), 73761.. (maxi metallic wallplate), 30001/30001W/30001Z (lampholder) = per-page codes printed in the CAT. NO. cells; description/image/category are product data.

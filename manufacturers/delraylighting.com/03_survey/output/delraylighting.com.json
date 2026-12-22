@@ -1,0 +1,350 @@
+{
+  "site": "https://delraylighting.com",
+  "surveyed": "2026-12-11",
+  "sample_size": 30,
+  "fetch_failures": {},
+  "product_url_marker": "/product/",
+  "page_kinds": {
+    "product": 30
+  },
+  "not_product_pages": {},
+  "family_pages": {
+    "count": 0,
+    "of": 1,
+    "examples": {}
+  },
+  "page_type": "server_html",
+  "document_sections_seen": [
+    "Product Options/Downloads"
+  ],
+  "site_furniture_documents": [],
+  "site_furniture_routes": [],
+  "fields": {
+    "sku": {
+      "routes": [
+        {
+          "type": "css",
+          "how": ".additional_details tbody tr td:first-child",
+          "proof": "28/30",
+          "status": "partial",
+          "examples": [],
+          "hand": true
+        }
+      ],
+      "coverage": "28/30",
+      "status": "partial",
+      "browser_instructions": "Product Description tab: table under the description with header \"Model Number\" (then Length or Diameter, Watts, Delivered Lumens). First cell of each row = model / series code (e.g. SLT92 LO, AG950, 6713 LO white). Full order codes are built from the spec sheet (LEDs W30/W35/W40, driver D...) and are not printed on the page.",
+      "verify": "equals the code printed on the page heading or spec table, not a page id",
+      "pitfalls": [
+        "Some rows repeat the same code (uno-circular-helix: UC3HELIX x3) or print a generic label (uno-linear-direct-2: \"UL–direct\")",
+        "Codes carry option words (\"6713 LO white\", \"IL792 Prismatic\"): the code is the first token(s), output-level words follow"
+      ],
+      "not_available_when": "no Model Number table: dos-grande, armature-system (2/30); sku not published there",
+      "sku_kind": "series"
+    },
+    "name": {
+      "routes": [
+        {
+          "type": "css",
+          "how": "h1.page-title",
+          "proof": "30/30",
+          "status": "proven",
+          "examples": [],
+          "hand": true
+        },
+        {
+          "type": "css",
+          "how": "h1",
+          "proof": "1/1",
+          "status": "proven",
+          "examples": [
+            {
+              "page": "https://delraylighting.com/product/dos-grande/",
+              "value": "Dos Grande Modular"
+            }
+          ]
+        }
+      ],
+      "coverage": "30/30",
+      "status": "proven",
+      "browser_instructions": "",
+      "verify": "value present and belongs to this product",
+      "pitfalls": [],
+      "not_available_when": ""
+    },
+    "category": {
+      "routes": [
+        {
+          "type": "json_ld",
+          "how": "BreadcrumbList",
+          "proof": "1/1",
+          "status": "proven",
+          "examples": [
+            {
+              "page": "https://delraylighting.com/product/dos-grande/",
+              "value": "Circles > Dos Grande Modular"
+            }
+          ]
+        },
+        {
+          "type": "css",
+          "how": ".woocommerce-breadcrumb",
+          "proof": "30/30",
+          "status": "proven",
+          "examples": [],
+          "hand": true
+        }
+      ],
+      "coverage": "30/30",
+      "status": "proven",
+      "browser_instructions": "",
+      "verify": "the page breadcrumb, without Home/Products",
+      "pitfalls": [],
+      "not_available_when": ""
+    },
+    "image": {
+      "routes": [
+        {
+          "type": "css",
+          "how": "meta[property=\"og:image\"]@content",
+          "proof": "1/1",
+          "status": "proven",
+          "examples": [
+            {
+              "page": "https://delraylighting.com/product/dos-grande/",
+              "value": "https://delraylighting.com/wp-content/uploads/2022/08/dos_grande_delray.jpg"
+            }
+          ]
+        }
+      ],
+      "coverage": "30/30",
+      "status": "proven",
+      "browser_instructions": "",
+      "verify": "a product photo URL, not a logo or placeholder",
+      "pitfalls": [],
+      "not_available_when": ""
+    },
+    "specs": {
+      "routes": [
+        {
+          "type": "css",
+          "how": ".additional_details tbody tr",
+          "proof": "28/30",
+          "status": "partial",
+          "examples": [],
+          "hand": true
+        }
+      ],
+      "coverage": "28/30",
+      "status": "partial",
+      "browser_instructions": "Model Number table: per-model Length or Diameter, Watts, Delivered Lumens; free-text CONSTRUCTION / WHITE LEDs / DRIVER paragraphs above it are not a label/value table.",
+      "verify": "value present and belongs to this product",
+      "pitfalls": [],
+      "not_available_when": ""
+    },
+    "spec_sheet": {
+      "routes": [
+        {
+          "type": "css",
+          "how": "#SpecSheets a@href",
+          "proof": "29/30",
+          "status": "proven",
+          "examples": [],
+          "hand": true
+        },
+        {
+          "type": "css",
+          "how": "#trimsDetail a[href$=\".pdf\"]@href",
+          "proof": "3/30",
+          "status": "partial",
+          "examples": [],
+          "hand": true
+        },
+        {
+          "type": "css",
+          "how": "a[href] under heading \"spec sheet and brochure\"",
+          "proof": "1/1",
+          "status": "proven",
+          "examples": [
+            {
+              "page": "https://delraylighting.com/product/dos-grande/",
+              "value": "https://delraylighting.com/wp-content/uploads/2023/06/dos_Grande-ed-curve-circles.pdf"
+            }
+          ]
+        }
+      ],
+      "coverage": "29/30",
+      "status": "proven",
+      "browser_instructions": "Product Options/Downloads tab -> accordion \"Spec Sheet and Brochure\" (div#SpecSheets): rows labelled \"Spec Sheet\" (product sheet) or a brochure name; eye and download icons link the same PDF. Stick/Swing pages also have \"Trims\" (div#trimsDetail) with one Spec Sheet PDF per trim.",
+      "verify": "the PDF prints this product's code on a row with ratings (spec_resolve matcher); a family sheet must list this code",
+      "pitfalls": [],
+      "not_available_when": "luma (landing page linking Luma E26 / LED pages; no download panels): 1/30"
+    },
+    "installation": {
+      "routes": [
+        {
+          "type": "css",
+          "how": "#instructionSheet a@href",
+          "proof": "25/30",
+          "status": "partial",
+          "examples": [],
+          "hand": true
+        },
+        {
+          "type": "css",
+          "how": "a[href] under heading \"instruction sheet\"",
+          "proof": "1/1",
+          "status": "proven",
+          "examples": [
+            {
+              "page": "https://delraylighting.com/product/dos-grande/",
+              "value": "https://delraylighting.com/wp-content/uploads/2022/08/Dos-Grande-Stand-Alone-Instr-v2.pdf"
+            }
+          ]
+        }
+      ],
+      "coverage": "25/30",
+      "status": "partial",
+      "browser_instructions": "Accordion \"Instruction Sheets\" (div#instructionSheet); absent on 5/30 (luma, luma-e26-socket, uno-circular-helix, uno-circular-vertical, armature-system).",
+      "verify": "value present and belongs to this product",
+      "pitfalls": [],
+      "not_available_when": ""
+    },
+    "manual": {
+      "routes": [],
+      "coverage": "0/1",
+      "status": "not_published",
+      "browser_instructions": "",
+      "verify": "value present and belongs to this product",
+      "pitfalls": [],
+      "not_available_when": "no such section or label on 30 sampled pages (panels: Trims, Spec Sheet and Brochure, Photometry, Revit Files, Instruction Sheets, Images)"
+    },
+    "drawing_cad": {
+      "routes": [
+        {
+          "type": "css",
+          "how": "#bimProjects a@href",
+          "proof": "12/30",
+          "status": "partial",
+          "examples": [],
+          "hand": true
+        },
+        {
+          "type": "css",
+          "how": "#photometryIES a@href",
+          "proof": "21/30",
+          "status": "partial",
+          "examples": [],
+          "hand": true
+        }
+      ],
+      "coverage": "12/30",
+      "status": "partial",
+      "browser_instructions": "Accordion \"Revit Files\" (div#bimProjects) = drawing_cad. Accordion \"Photometry (IES file)\" (div#photometryIES, .zip/.ies) = photometry, recorded here only because the recipe has no photometry field.",
+      "verify": "value present and belongs to this product",
+      "pitfalls": [],
+      "not_available_when": ""
+    },
+    "certificate": {
+      "routes": [],
+      "coverage": "0/1",
+      "status": "not_published",
+      "browser_instructions": "",
+      "verify": "value present and belongs to this product",
+      "pitfalls": [],
+      "not_available_when": "no such section or label on 30 sampled pages (panels: Trims, Spec Sheet and Brochure, Photometry, Revit Files, Instruction Sheets, Images)"
+    },
+    "sds": {
+      "routes": [],
+      "coverage": "0/1",
+      "status": "not_published",
+      "browser_instructions": "",
+      "verify": "value present and belongs to this product",
+      "pitfalls": [],
+      "not_available_when": "no such section or label on 30 sampled pages (panels: Trims, Spec Sheet and Brochure, Photometry, Revit Files, Instruction Sheets, Images)"
+    },
+    "catalog": {
+      "routes": [],
+      "coverage": "0/1",
+      "status": "not_published",
+      "browser_instructions": "",
+      "verify": "value present and belongs to this product",
+      "pitfalls": [],
+      "not_available_when": "no such section or label on 30 sampled pages (panels: Trims, Spec Sheet and Brochure, Photometry, Revit Files, Instruction Sheets, Images)"
+    },
+    "lifecycle": {
+      "routes": [],
+      "coverage": "0/1",
+      "status": "not_published",
+      "browser_instructions": "",
+      "verify": "value present and belongs to this product",
+      "pitfalls": [],
+      "not_available_when": "no such section or label on 30 sampled pages (panels: Trims, Spec Sheet and Brochure, Photometry, Revit Files, Instruction Sheets, Images)"
+    },
+    "children": {
+      "routes": [
+        {
+          "type": "css",
+          "how": ".additional_details tbody tr td:first-child",
+          "proof": "28/30",
+          "status": "partial",
+          "examples": [],
+          "hand": true
+        }
+      ],
+      "coverage": "28/30",
+      "status": "partial",
+      "browser_instructions": "Each row of the Model Number table is a listed model of this product page (configurable with LED colour / driver options from the spec sheet).",
+      "verify": "every child code has its own row/page (family_explode)",
+      "pitfalls": [],
+      "not_available_when": "",
+      "children_kind": "listed"
+    },
+    "etim": {
+      "routes": [],
+      "coverage": "0/1",
+      "status": "not_published",
+      "browser_instructions": "",
+      "verify": "value present and belongs to this product",
+      "pitfalls": [],
+      "not_available_when": "no such section or label on 30 sampled pages (panels: Trims, Spec Sheet and Brochure, Photometry, Revit Files, Instruction Sheets, Images)"
+    }
+  },
+  "rules": [
+    "Never compose or guess a URL: every value comes from a listed route or the browser instructions.",
+    "A route below 90% of the sample is partial: try the next route, then the browser instructions, then record not_available_when."
+  ],
+  "sample_urls": [
+    "https://delraylighting.com/product/dos-circular-vertical/",
+    "https://delraylighting.com/product/cylindro-iii-chandeliers/",
+    "https://delraylighting.com/product/industrial-il7302-03-04-06-prismatic-2/",
+    "https://delraylighting.com/product/dos-grande/",
+    "https://delraylighting.com/product/uno-circular-io-in-out/",
+    "https://delraylighting.com/product/uno-circular-helix/",
+    "https://delraylighting.com/product/aspect-al2347-2/",
+    "https://delraylighting.com/product/industrial-il7702-lensed-2/",
+    "https://delraylighting.com/product/dos-linear-polygon-configs/",
+    "https://delraylighting.com/product/luma-led-metal/",
+    "https://delraylighting.com/product/aspect-al2387/",
+    "https://delraylighting.com/product/industrial-il7810-lensed-2/",
+    "https://delraylighting.com/product/dl1402-03-04-pendant/",
+    "https://delraylighting.com/product/6300-series-6-tube-light-clusters-2/",
+    "https://delraylighting.com/product/uno-linear-direct-2/",
+    "https://delraylighting.com/product/dusk-ag950/",
+    "https://delraylighting.com/product/dos-circular-io-in-out/",
+    "https://delraylighting.com/product/arctic-arl1/",
+    "https://delraylighting.com/product/armature-system/",
+    "https://delraylighting.com/product/swing-slw6/",
+    "https://delraylighting.com/product/cylindro-ii-corner-mount/",
+    "https://delraylighting.com/product/cylindro-680/",
+    "https://delraylighting.com/product/swing-slw7/",
+    "https://delraylighting.com/product/luma/",
+    "https://delraylighting.com/product/dos-linear-direct-indirect-2/",
+    "https://delraylighting.com/product/stick-slt7/",
+    "https://delraylighting.com/product/uno-circular-indirect-2/",
+    "https://delraylighting.com/product/luma-e26-socket/",
+    "https://delraylighting.com/product/uno-circular-vertical/",
+    "https://delraylighting.com/product/cylindro-670/"
+  ],
+  "hand_edit": "2026-12-11: survey classed 29/30 /product/ pages other (no JSON-LD Product, no machine id). Routes below hand-written from 30 cached sample pages (bs4 count); see skill-gaps G1."
+}

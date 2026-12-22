@@ -1,0 +1,59 @@
+{
+ "site": "https://www.spproducts.com",
+ "pages": 5,
+ "unmatched_pages": [],
+ "variants": {
+  "graphic_detail": {
+   "pages": 3,
+   "fields": {
+    "name": "3/3",
+    "image": "3/3",
+    "spec_sheet": "3/3"
+   }
+  },
+  "click_handler_pdf": {
+   "pages": 1,
+   "fields": {
+    "name": "1/1",
+    "image": "1/1",
+    "spec_sheet": "0/1",
+    "document_control": "1/1",
+    "sds": "1/1"
+   }
+  },
+  "conflicting_pdf": {
+   "pages": 1,
+   "fields": {
+    "name": "1/1",
+    "image": "1/1",
+    "spec_sheet": "0/1",
+    "document_control": "1/1"
+   }
+  }
+ },
+ "failing": {
+  "click_handler_pdf.spec_sheet": [
+   {
+    "page": "https://www.spproducts.com/IP7.html",
+    "trace": []
+   }
+  ],
+  "conflicting_pdf.spec_sheet": [
+   {
+    "page": "https://www.spproducts.com/IP11d.html",
+    "trace": []
+   }
+  ]
+ },
+ "missing_instructions": [],
+ "html_only": true,
+ "page_and_robots_requests": 2,
+ "stopped": "",
+ "unattempted": 0,
+ "families": {},
+ "parts_with_parent": 0,
+ "spec_sources": {
+  "linked_spec_sheet_unproven": 3,
+  "none": 2
+ }
+}

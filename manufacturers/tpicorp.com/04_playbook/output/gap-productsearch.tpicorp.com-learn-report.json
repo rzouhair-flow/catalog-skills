@@ -1,0 +1,356 @@
+{
+ "site": "https://productsearch.tpicorp.com",
+ "pages": 14,
+ "unmatched_pages": [],
+ "variants": {
+  "TPI catalog detail": {
+   "pages": 14,
+   "fields": {
+    "name": "14/14",
+    "sku": "14/14",
+    "technical_sku": "13/14",
+    "replacement_sku": "8/14",
+    "category": "0/14",
+    "image": "14/14",
+    "specs": "13/14",
+    "spec_sheet": "0/14",
+    "submittal_tool": "5/14",
+    "installation": "3/14",
+    "manual": "5/14",
+    "drawing_cad": "8/14",
+    "certificate": "0/14",
+    "sds": "0/14",
+    "catalog": "0/14",
+    "lifecycle": "0/14",
+    "children": "13/14",
+    "etim": "0/14",
+    "description": "14/14",
+    "part_descriptions": "14/14",
+    "install_guide": "5/14",
+    "certificates": "0/14",
+    "component_skus": "14/14",
+    "part_images": "9/14"
+   }
+  }
+ },
+ "failing": {
+  "TPI catalog detail.replacement_sku": [
+   {
+    "page": "https://productsearch.tpicorp.com/Ventilation/Attic-Fans/Roof-Domes-Gable-Fans-Attic-Fans/Belt-Drive-Wholehouse-Fans",
+    "trace": [
+     "read FAIL no matching HTML value"
+    ]
+   },
+   {
+    "page": "https://productsearch.tpicorp.com/Ventilation/Ceiling-Fans/industrial-ceiling-fans/industrial-ceiling-fans",
+    "trace": [
+     "read FAIL no matching HTML value"
+    ]
+   },
+   {
+    "page": "https://productsearch.tpicorp.com/heating/unit-heaters/2600/2600-series-downflow-unit-heater",
+    "trace": [
+     "read FAIL no matching HTML value"
+    ]
+   }
+  ],
+  "TPI catalog detail.category": [
+   {
+    "page": "https://productsearch.tpicorp.com/Ventilation/Attic-Fans/Roof-Domes-Gable-Fans-Attic-Fans/Belt-Drive-Wholehouse-Fans",
+    "trace": []
+   },
+   {
+    "page": "https://productsearch.tpicorp.com/Ventilation/Ceiling-Fans/industrial-ceiling-fans/industrial-ceiling-fans",
+    "trace": []
+   },
+   {
+    "page": "https://productsearch.tpicorp.com/Ventilation/circulators/24-inches-and-30-inches-assembled-heads-and-mounts/industrial-assembled-circulator-heads",
+    "trace": []
+   }
+  ],
+  "TPI catalog detail.spec_sheet": [
+   {
+    "page": "https://productsearch.tpicorp.com/Ventilation/Attic-Fans/Roof-Domes-Gable-Fans-Attic-Fans/Belt-Drive-Wholehouse-Fans",
+    "trace": [
+     "read FAIL no matching HTML value"
+    ]
+   },
+   {
+    "page": "https://productsearch.tpicorp.com/Ventilation/Ceiling-Fans/industrial-ceiling-fans/industrial-ceiling-fans",
+    "trace": [
+     "read FAIL no matching HTML value"
+    ]
+   },
+   {
+    "page": "https://productsearch.tpicorp.com/Ventilation/circulators/24-inches-and-30-inches-assembled-heads-and-mounts/industrial-assembled-circulator-heads",
+    "trace": [
+     "read FAIL no matching HTML value"
+    ]
+   }
+  ],
+  "TPI catalog detail.submittal_tool": [
+   {
+    "page": "https://productsearch.tpicorp.com/Ventilation/Attic-Fans/Roof-Domes-Gable-Fans-Attic-Fans/Belt-Drive-Wholehouse-Fans",
+    "trace": [
+     "read FAIL no matching HTML value"
+    ]
+   },
+   {
+    "page": "https://productsearch.tpicorp.com/Ventilation/Ceiling-Fans/industrial-ceiling-fans/industrial-ceiling-fans",
+    "trace": [
+     "read FAIL no matching HTML value"
+    ]
+   },
+   {
+    "page": "https://productsearch.tpicorp.com/Ventilation/circulators/24-inches-and-30-inches-assembled-heads-and-mounts/industrial-assembled-circulator-heads",
+    "trace": [
+     "read FAIL no matching HTML value"
+    ]
+   }
+  ],
+  "TPI catalog detail.installation": [
+   {
+    "page": "https://productsearch.tpicorp.com/Ventilation/Attic-Fans/Roof-Domes-Gable-Fans-Attic-Fans/Belt-Drive-Wholehouse-Fans",
+    "trace": [
+     "read FAIL no matching HTML value"
+    ]
+   },
+   {
+    "page": "https://productsearch.tpicorp.com/Ventilation/Ceiling-Fans/industrial-ceiling-fans/industrial-ceiling-fans",
+    "trace": [
+     "read FAIL no matching HTML value"
+    ]
+   },
+   {
+    "page": "https://productsearch.tpicorp.com/Ventilation/circulators/24-inches-and-30-inches-assembled-heads-and-mounts/industrial-assembled-circulator-heads",
+    "trace": [
+     "read FAIL no matching HTML value"
+    ]
+   }
+  ],
+  "TPI catalog detail.manual": [
+   {
+    "page": "https://productsearch.tpicorp.com/Ventilation/Attic-Fans/Roof-Domes-Gable-Fans-Attic-Fans/Belt-Drive-Wholehouse-Fans",
+    "trace": [
+     "read FAIL no matching HTML value"
+    ]
+   },
+   {
+    "page": "https://productsearch.tpicorp.com/Ventilation/Ceiling-Fans/industrial-ceiling-fans/industrial-ceiling-fans",
+    "trace": [
+     "read FAIL no matching HTML value"
+    ]
+   },
+   {
+    "page": "https://productsearch.tpicorp.com/Ventilation/circulators/24-inches-and-30-inches-assembled-heads-and-mounts/industrial-assembled-circulator-heads",
+    "trace": [
+     "read FAIL no matching HTML value"
+    ]
+   }
+  ],
+  "TPI catalog detail.drawing_cad": [
+   {
+    "page": "https://productsearch.tpicorp.com/Ventilation/Attic-Fans/Roof-Domes-Gable-Fans-Attic-Fans/Belt-Drive-Wholehouse-Fans",
+    "trace": [
+     "read FAIL no matching HTML value"
+    ]
+   },
+   {
+    "page": "https://productsearch.tpicorp.com/Ventilation/Ceiling-Fans/industrial-ceiling-fans/industrial-ceiling-fans",
+    "trace": [
+     "read FAIL no matching HTML value"
+    ]
+   },
+   {
+    "page": "https://productsearch.tpicorp.com/Ventilation/circulators/24-inches-and-30-inches-assembled-heads-and-mounts/industrial-assembled-circulator-heads",
+    "trace": [
+     "read FAIL no matching HTML value"
+    ]
+   }
+  ],
+  "TPI catalog detail.certificate": [
+   {
+    "page": "https://productsearch.tpicorp.com/Ventilation/Attic-Fans/Roof-Domes-Gable-Fans-Attic-Fans/Belt-Drive-Wholehouse-Fans",
+    "trace": [
+     "read FAIL no matching HTML value"
+    ]
+   },
+   {
+    "page": "https://productsearch.tpicorp.com/Ventilation/Ceiling-Fans/industrial-ceiling-fans/industrial-ceiling-fans",
+    "trace": [
+     "read FAIL no matching HTML value"
+    ]
+   },
+   {
+    "page": "https://productsearch.tpicorp.com/Ventilation/circulators/24-inches-and-30-inches-assembled-heads-and-mounts/industrial-assembled-circulator-heads",
+    "trace": [
+     "read FAIL no matching HTML value"
+    ]
+   }
+  ],
+  "TPI catalog detail.sds": [
+   {
+    "page": "https://productsearch.tpicorp.com/Ventilation/Attic-Fans/Roof-Domes-Gable-Fans-Attic-Fans/Belt-Drive-Wholehouse-Fans",
+    "trace": [
+     "read FAIL no matching HTML value"
+    ]
+   },
+   {
+    "page": "https://productsearch.tpicorp.com/Ventilation/Ceiling-Fans/industrial-ceiling-fans/industrial-ceiling-fans",
+    "trace": [
+     "read FAIL no matching HTML value"
+    ]
+   },
+   {
+    "page": "https://productsearch.tpicorp.com/Ventilation/circulators/24-inches-and-30-inches-assembled-heads-and-mounts/industrial-assembled-circulator-heads",
+    "trace": [
+     "read FAIL no matching HTML value"
+    ]
+   }
+  ],
+  "TPI catalog detail.catalog": [
+   {
+    "page": "https://productsearch.tpicorp.com/Ventilation/Attic-Fans/Roof-Domes-Gable-Fans-Attic-Fans/Belt-Drive-Wholehouse-Fans",
+    "trace": [
+     "read FAIL no matching HTML value"
+    ]
+   },
+   {
+    "page": "https://productsearch.tpicorp.com/Ventilation/Ceiling-Fans/industrial-ceiling-fans/industrial-ceiling-fans",
+    "trace": [
+     "read FAIL no matching HTML value"
+    ]
+   },
+   {
+    "page": "https://productsearch.tpicorp.com/Ventilation/circulators/24-inches-and-30-inches-assembled-heads-and-mounts/industrial-assembled-circulator-heads",
+    "trace": [
+     "read FAIL no matching HTML value"
+    ]
+   }
+  ],
+  "TPI catalog detail.lifecycle": [
+   {
+    "page": "https://productsearch.tpicorp.com/Ventilation/Attic-Fans/Roof-Domes-Gable-Fans-Attic-Fans/Belt-Drive-Wholehouse-Fans",
+    "trace": []
+   },
+   {
+    "page": "https://productsearch.tpicorp.com/Ventilation/Ceiling-Fans/industrial-ceiling-fans/industrial-ceiling-fans",
+    "trace": []
+   },
+   {
+    "page": "https://productsearch.tpicorp.com/Ventilation/circulators/24-inches-and-30-inches-assembled-heads-and-mounts/industrial-assembled-circulator-heads",
+    "trace": []
+   }
+  ],
+  "TPI catalog detail.etim": [
+   {
+    "page": "https://productsearch.tpicorp.com/Ventilation/Attic-Fans/Roof-Domes-Gable-Fans-Attic-Fans/Belt-Drive-Wholehouse-Fans",
+    "trace": []
+   },
+   {
+    "page": "https://productsearch.tpicorp.com/Ventilation/Ceiling-Fans/industrial-ceiling-fans/industrial-ceiling-fans",
+    "trace": []
+   },
+   {
+    "page": "https://productsearch.tpicorp.com/Ventilation/circulators/24-inches-and-30-inches-assembled-heads-and-mounts/industrial-assembled-circulator-heads",
+    "trace": []
+   }
+  ],
+  "TPI catalog detail.install_guide": [
+   {
+    "page": "https://productsearch.tpicorp.com/Ventilation/Attic-Fans/Roof-Domes-Gable-Fans-Attic-Fans/Belt-Drive-Wholehouse-Fans",
+    "trace": [
+     "read FAIL no matching HTML value"
+    ]
+   },
+   {
+    "page": "https://productsearch.tpicorp.com/Ventilation/Ceiling-Fans/industrial-ceiling-fans/industrial-ceiling-fans",
+    "trace": [
+     "read FAIL no matching HTML value"
+    ]
+   },
+   {
+    "page": "https://productsearch.tpicorp.com/Ventilation/circulators/24-inches-and-30-inches-assembled-heads-and-mounts/industrial-assembled-circulator-heads",
+    "trace": [
+     "read FAIL no matching HTML value"
+    ]
+   }
+  ],
+  "TPI catalog detail.certificates": [
+   {
+    "page": "https://productsearch.tpicorp.com/Ventilation/Attic-Fans/Roof-Domes-Gable-Fans-Attic-Fans/Belt-Drive-Wholehouse-Fans",
+    "trace": [
+     "read FAIL no matching HTML value"
+    ]
+   },
+   {
+    "page": "https://productsearch.tpicorp.com/Ventilation/Ceiling-Fans/industrial-ceiling-fans/industrial-ceiling-fans",
+    "trace": [
+     "read FAIL no matching HTML value"
+    ]
+   },
+   {
+    "page": "https://productsearch.tpicorp.com/Ventilation/circulators/24-inches-and-30-inches-assembled-heads-and-mounts/industrial-assembled-circulator-heads",
+    "trace": [
+     "read FAIL no matching HTML value"
+    ]
+   }
+  ],
+  "TPI catalog detail.part_images": [
+   {
+    "page": "https://productsearch.tpicorp.com/Ventilation/Attic-Fans/Roof-Domes-Gable-Fans-Attic-Fans/Belt-Drive-Wholehouse-Fans",
+    "trace": [
+     "read FAIL no matching HTML value"
+    ]
+   },
+   {
+    "page": "https://productsearch.tpicorp.com/heating/unit-heaters/2600/2600-series-downflow-unit-heater",
+    "trace": [
+     "read FAIL no matching HTML value"
+    ]
+   },
+   {
+    "page": "https://productsearch.tpicorp.com/heating/unit-heaters/5100/5100-series-3-kw-50-kw-suspended-fan-forced-unit-heater",
+    "trace": [
+     "read FAIL no matching HTML value"
+    ]
+   }
+  ],
+  "TPI catalog detail.technical_sku": [
+   {
+    "page": "https://productsearch.tpicorp.com/heating/unit-heaters/5100/5100-series-60-kw-100-kw-suspended-fan-forced-unit-heater",
+    "trace": [
+     "read FAIL no matching HTML value"
+    ]
+   }
+  ],
+  "TPI catalog detail.specs": [
+   {
+    "page": "https://productsearch.tpicorp.com/heating/unit-heaters/5100/5100-series-60-kw-100-kw-suspended-fan-forced-unit-heater",
+    "trace": [
+     "read FAIL no matching HTML value"
+    ]
+   }
+  ],
+  "TPI catalog detail.children": [
+   {
+    "page": "https://productsearch.tpicorp.com/heating/unit-heaters/5100/5100-series-60-kw-100-kw-suspended-fan-forced-unit-heater",
+    "trace": [
+     "read FAIL no matching HTML value"
+    ]
+   }
+  ]
+ },
+ "missing_instructions": [],
+ "html_only": true,
+ "page_and_robots_requests": 0,
+ "stopped": "",
+ "unattempted": 0,
+ "families": {
+  "listed": 13
+ },
+ "parts_with_parent": 0,
+ "spec_sources": {
+  "none": 14
+ }
+}

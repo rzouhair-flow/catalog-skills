@@ -1,0 +1,1 @@
+pass: hand survey (browser fetch, 15 pages): server HTML = loaded HTML for fields; h1 name, meta description, product image under /uploadedImages/Main_Site/Images/Products/, typed documentation listing (li a.title + type span), tech-specs text. No JSON-LD.

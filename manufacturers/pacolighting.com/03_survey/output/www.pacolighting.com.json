@@ -1,0 +1,362 @@
+{
+ "site": "https://www.pacolighting.com",
+ "surveyed": "2026-12-11",
+ "sample_size": 30,
+ "fetch_failures": {},
+ "product_url_marker": "/products/",
+ "page_kinds": {
+  "product": 30
+ },
+ "not_product_pages": {},
+ "family_pages": {
+  "count": 0,
+  "of": 30,
+  "examples": {}
+ },
+ "page_type": "js_app_shell",
+ "document_sections_seen": [
+  "Technical Files",
+  "Download",
+  "Specification Sheets",
+  "Customize your configured specsheet:",
+  "Downloads",
+  "Installation Instructions",
+  "Revit Files",
+  "Low Profile Surface Luminaire"
+ ],
+ "site_furniture_documents": [],
+ "site_furniture_routes": [
+  {
+   "field": "sku",
+   "how": "embedded JSON key \"catalog_number\"",
+   "value": "Catalog Number"
+  }
+ ],
+ "fields": {
+  "sku": {
+   "routes": [
+    {
+     "type": "css",
+     "how": "h1 .u-mr-1",
+     "proof": "30/30 (hand route; series code)",
+     "status": "partial"
+    }
+   ],
+   "coverage": "30/30 (series code)",
+   "status": "partial",
+   "browser_instructions": "No orderable code on any page: the H1 prints the series code (e.g. MDI4, PRCD, RAPP-W-ASY45); the 'Product Configurator' shows 'Your Product Code MDI4-__-__-...' (a grammar with blanks, not a part). embedded \"catalog_number\" is the label 'Catalog Number' (site furniture). sku = series code; orderable codes = configurator grammar, never composed.",
+   "verify": "equals the code printed on the page heading or spec table, not a page id",
+   "pitfalls": [
+    "\"catalog_number\" JSON key = label text 'Catalog Number' on every page",
+    "H1 also holds a 'NEW' tag (span.tag--title): read .u-mr-1 only"
+   ],
+   "not_available_when": "all products: configurable families",
+   "sku_kind": "series"
+  },
+  "name": {
+   "routes": [
+    {
+     "type": "css",
+     "how": "h1 .u-mr-1",
+     "proof": "30/30 (hand route)",
+     "status": "proven"
+    },
+    {
+     "type": "css",
+     "how": "h1",
+     "proof": "30/30",
+     "status": "proven",
+     "examples": [
+      {
+       "page": "https://www.pacolighting.com/products/158/mrga1",
+       "value": "MRGA1"
+      },
+      {
+       "page": "https://www.pacolighting.com/products/344/pusu",
+       "value": "PUSU"
+      },
+      {
+       "page": "https://www.pacolighting.com/products/369/vt4a",
+       "value": "VT4A"
+      }
+     ]
+    }
+   ],
+   "coverage": "30/30",
+   "status": "proven",
+   "browser_instructions": "",
+   "verify": "value present and belongs to this product",
+   "pitfalls": [
+    "h1 text also carries the 'NEW' tag on 8/100 pages: read h1 .u-mr-1"
+   ],
+   "not_available_when": ""
+  },
+  "category": {
+   "routes": [
+    {
+     "type": "css",
+     "how": "#spectypes_web .sm-1-2:has(> h2:-soup-contains(\"Types\")) p.products-details-spec",
+     "proof": "hand route (soupsieve :-soup-contains, html-only)",
+     "status": "partial"
+    }
+   ],
+   "coverage": "see survey-check",
+   "status": "partial",
+   "browser_instructions": "Box below the configurator (#spectypes_web), heading 'Types' (e.g. 'Downlight', 'Recessed', 'Troffer'). No breadcrumb. 95/100 pages have it. Site-level groups (Medical / Behavioral Health, Security / Anti-Vandal, Architectural, Commercial / Industrial) are listing filters only.",
+   "verify": "the page breadcrumb, without Home/Products",
+   "pitfalls": [],
+   "not_available_when": "5/100 pages have no 'Types' block"
+  },
+  "image": {
+   "routes": [
+    {
+     "type": "css",
+     "how": "meta[property=\"og:image\"]@content",
+     "proof": "30/30",
+     "status": "proven",
+     "examples": [
+      {
+       "page": "https://www.pacolighting.com/products/158/mrga1",
+       "value": "https://www.pacolighting.com/files/formats/large/73/c/78d21_mrga1-listing-2880x1799.jpg"
+      },
+      {
+       "page": "https://www.pacolighting.com/products/344/pusu",
+       "value": "https://www.pacolighting.com/files/formats/large/fd/9/3526a_pusu-listing-2880x1799.jpg"
+      },
+      {
+       "page": "https://www.pacolighting.com/products/369/vt4a",
+       "value": "https://www.pacolighting.com/files/formats/large/9d/4/1e6fc_vt4a-listing-2880x1799.jpg"
+      }
+     ]
+    }
+   ],
+   "coverage": "30/30",
+   "status": "proven",
+   "browser_instructions": "",
+   "verify": "a product photo URL, not a logo or placeholder",
+   "pitfalls": [],
+   "not_available_when": ""
+  },
+  "specs": {
+   "routes": [
+    {
+     "type": "css",
+     "how": "#spectypes_web .sm-1-2",
+     "proof": "hand route",
+     "status": "partial"
+    }
+   ],
+   "coverage": "see survey-check",
+   "status": "partial",
+   "browser_instructions": "Box #spectypes_web: blocks with H2 'Series', 'Certifications', 'Types', 'Finishes'/'FINISHES'/'Trim Finishes', 'Reflector Options' + p.products-details-spec values. Also 'Features & Benefits' (#features) list and the configurator option table (Series/Lumens/CRI/CCT/Voltage...).",
+   "verify": "value present and belongs to this product",
+   "pitfalls": [],
+   "not_available_when": "never seen missing (Series 100/100, Certifications 99/100)"
+  },
+  "spec_sheet": {
+   "routes": [
+    {
+     "type": "page_state",
+     "how": "#downloads[data-initial-data] JSON: list[].category == \"Specification Sheets\" -> files[].file.url",
+     "proof": "99/100 pages have the category",
+     "status": "proven"
+    },
+    {
+     "type": "page_state",
+     "how": "PDF in embedded JSON",
+     "proof": "29/30",
+     "status": "proven",
+     "examples": [
+      {
+       "page": "https://www.pacolighting.com/products/158/mrga1",
+       "value": "https://storage.googleapis.com/paco-medias/prod/document/products-158-specsheet-fullspecsheet-na-en-imperial.pdf"
+      },
+      {
+       "page": "https://www.pacolighting.com/products/344/pusu",
+       "value": "https://storage.googleapis.com/paco-medias/prod/document/products-344-specsheet-fullspecsheet-na-en-imperial.pdf"
+      },
+      {
+       "page": "https://www.pacolighting.com/products/369/vt4a",
+       "value": "https://storage.googleapis.com/paco-medias/prod/document/products-369-specsheet-fullspecsheet-na-en-imperial.pdf"
+      }
+     ],
+     "label_variants": [
+      "eet - Imperial&quot; &quot;file&quot; &quot;url&quot; &quot;"
+     ]
+    }
+   ],
+   "coverage": "29/30",
+   "status": "proven",
+   "browser_instructions": "Downloads > 'Specification Sheets': 'Complete Specsheet - Imperial' (storage.googleapis.com/paco-medias/prod/document/products-<id>-specsheet-fullspecsheet-na-en-imperial.pdf; 98/100). Some pages add 'MRI Filter Spec Sheet' / 'Driver Cabinet Spec Sheet'. Record only.",
+   "verify": "the PDF prints this product's code on a row with ratings (spec_resolve matcher); a family sheet must list this code",
+   "pitfalls": [
+    "?t= cache-buster query on the URL",
+    "1/100 page (pspe) has no Specification Sheets category"
+   ],
+   "not_available_when": ""
+  },
+  "installation": {
+   "routes": [
+    {
+     "type": "page_state",
+     "how": "#downloads[data-initial-data] JSON: list[].category == \"Installation Instructions\" -> files[].file.url",
+     "proof": "90/100 pages have the category",
+     "status": "proven"
+    }
+   ],
+   "coverage": "28/30",
+   "status": "proven",
+   "browser_instructions": "Downloads > 'Installation Instructions' (URLs /files/view-file/supportfiles/...).",
+   "verify": "value present and belongs to this product",
+   "pitfalls": [],
+   "not_available_when": ""
+  },
+  "manual": {
+   "routes": [],
+   "coverage": "0/30",
+   "status": "not published",
+   "browser_instructions": "no manual category; installation instructions cover it",
+   "verify": "value present and belongs to this product",
+   "pitfalls": [],
+   "not_available_when": ""
+  },
+  "drawing_cad": {
+   "routes": [
+    {
+     "type": "page_state",
+     "how": "#downloads[data-initial-data] JSON: list[].category == \"Revit Files\" -> files[].file.url",
+     "proof": "39/100",
+     "status": "partial"
+    }
+   ],
+   "coverage": "39/100 pages",
+   "status": "partial",
+   "browser_instructions": "Downloads > 'Revit Files'.",
+   "verify": "value present and belongs to this product",
+   "pitfalls": [],
+   "not_available_when": "61/100 pages"
+  },
+  "certificate": {
+   "routes": [],
+   "coverage": "0/30",
+   "status": "not published",
+   "browser_instructions": "certifications are a spec block (#spectypes_web Certifications), no certificate files",
+   "verify": "value present and belongs to this product",
+   "pitfalls": [],
+   "not_available_when": ""
+  },
+  "sds": {
+   "routes": [],
+   "coverage": "0/30",
+   "status": "not published",
+   "browser_instructions": "not a chemical product",
+   "verify": "value present and belongs to this product",
+   "pitfalls": [],
+   "not_available_when": ""
+  },
+  "catalog": {
+   "routes": [
+    {
+     "type": "page_state",
+     "how": "#downloads[data-initial-data] JSON: list[].category == \"Brochures\" -> files[].file.url",
+     "proof": "7/100",
+     "status": "partial"
+    }
+   ],
+   "coverage": "7/100 pages",
+   "status": "partial",
+   "browser_instructions": "Downloads > 'Brochures'.",
+   "verify": "value present and belongs to this product",
+   "pitfalls": [],
+   "not_available_when": "93/100 pages"
+  },
+  "lifecycle": {
+   "routes": [
+    {
+     "type": "css",
+     "how": "h1 .tag--title",
+     "proof": "hand route",
+     "status": "partial"
+    }
+   ],
+   "coverage": "8/100 ('NEW')",
+   "status": "partial",
+   "browser_instructions": "Only a 'NEW' tag next to the H1 (8/100). No discontinued marking seen.",
+   "verify": "value present and belongs to this product",
+   "pitfalls": [],
+   "not_available_when": "92/100 pages"
+  },
+  "children": {
+   "routes": [],
+   "coverage": "0/30",
+   "status": "not published",
+   "browser_instructions": "configurable families: no child list; configurator grammar only",
+   "verify": "every child code has its own row/page (family_explode)",
+   "pitfalls": [],
+   "not_available_when": ""
+  },
+  "etim": {
+   "routes": [],
+   "coverage": "0/30",
+   "status": "not published",
+   "browser_instructions": "no ETIM code on pages",
+   "verify": "value present and belongs to this product",
+   "pitfalls": [],
+   "not_available_when": ""
+  },
+  "photometry": {
+   "routes": [
+    {
+     "type": "page_state",
+     "how": "#downloads[data-initial-data] JSON: list[].category == \"Technical Files\" -> files[].file.url",
+     "proof": "99/100",
+     "status": "proven"
+    }
+   ],
+   "coverage": "99/100",
+   "status": "proven",
+   "browser_instructions": "Downloads > 'Technical Files' (IES ZIPs, e.g. IES-Files-MDI4-W5). Record only.",
+   "verify": "file title names this series",
+   "pitfalls": [
+    "some pages list IES of a sibling series (MDI4 lists MDA4 files)"
+   ],
+   "not_available_when": "1/100"
+  }
+ },
+ "rules": [
+  "Never compose or guess a URL: every value comes from a listed route or the browser instructions.",
+  "A route below 90% of the sample is partial: try the next route, then the browser instructions, then record not_available_when."
+ ],
+ "sample_urls": [
+  "https://www.pacolighting.com/products/158/mrga1",
+  "https://www.pacolighting.com/products/344/pusu",
+  "https://www.pacolighting.com/products/369/vt4a",
+  "https://www.pacolighting.com/products/365/ac700",
+  "https://www.pacolighting.com/products/300/vp2",
+  "https://www.pacolighting.com/products/332/prpa",
+  "https://www.pacolighting.com/products/346/puma",
+  "https://www.pacolighting.com/products/359/mrgal",
+  "https://www.pacolighting.com/products/333/prta",
+  "https://www.pacolighting.com/products/352/puac-a",
+  "https://www.pacolighting.com/products/273/puac-d",
+  "https://www.pacolighting.com/products/374/prj",
+  "https://www.pacolighting.com/products/330/mrp4",
+  "https://www.pacolighting.com/products/318/prcls",
+  "https://www.pacolighting.com/products/361/mrgl",
+  "https://www.pacolighting.com/products/208/rapp-p-25deg",
+  "https://www.pacolighting.com/products/377/prclr",
+  "https://www.pacolighting.com/products/215/rapp-w-asy45",
+  "https://www.pacolighting.com/products/366/mrga3",
+  "https://www.pacolighting.com/products/297/vr4",
+  "https://www.pacolighting.com/products/235/pspe",
+  "https://www.pacolighting.com/products/319/prclo",
+  "https://www.pacolighting.com/products/358/prcd",
+  "https://www.pacolighting.com/products/211/rapp-s-25deg",
+  "https://www.pacolighting.com/products/323/mda4",
+  "https://www.pacolighting.com/products/355/prpl",
+  "https://www.pacolighting.com/products/334/pucsa",
+  "https://www.pacolighting.com/products/288/vw2",
+  "https://www.pacolighting.com/products/247/mrp6",
+  "https://www.pacolighting.com/products/171/mrpa3"
+ ]
+}

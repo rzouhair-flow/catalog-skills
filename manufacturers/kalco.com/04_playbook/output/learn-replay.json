@@ -1,0 +1,464 @@
+{
+ "report": {
+  "site": "https://www.kalco.com",
+  "pages": 6,
+  "unmatched_pages": [],
+  "variants": {
+   "product": {
+    "pages": 6,
+    "fields": {
+     "sku": "6/6",
+     "name": "6/6",
+     "description": "6/6",
+     "category": "6/6",
+     "image": "6/6",
+     "specs": "6/6",
+     "installation": "3/6"
+    }
+   }
+  },
+  "failing": {
+   "product.installation": [
+    {
+     "page": "https://www.kalco.com/product/crescent-18-in-pearlized-antique-brass-table",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    },
+    {
+     "page": "https://www.kalco.com/product/colorways-36in-mirror",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    },
+    {
+     "page": "https://www.kalco.com/product/bradbury-24-inch-pendant",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    }
+   ]
+  },
+  "missing_instructions": [],
+  "html_only": true,
+  "page_and_robots_requests": 6,
+  "stopped": "",
+  "unattempted": 0,
+  "families": {},
+  "parts_with_parent": 0,
+  "spec_sources": {
+   "none": 6
+  }
+ },
+ "results": [
+  {
+   "url": "https://www.kalco.com/product/crescent-18-in-pearlized-antique-brass-table",
+   "variant": "product",
+   "children_kind": null,
+   "fields": {
+    "sku": [
+     "802004"
+    ],
+    "name": [
+     "Crescent 18-in Pearlized Antique Brass Table"
+    ],
+    "description": [
+     "The Crescent Collection is inspired by a butterfly swarm over water. This collection features beautiful natural capiz shells cut in half moon shapes and connected at angles in a clean modern pattern. The simple repeated geometric pattern offers a spectacular visual effect that is quite complex and natural. Finished in Oxidized Gold Leaf."
+    ],
+    "category": [
+     "Category: Table",
+     "Collection: Crecent"
+    ],
+    "image": [
+     "https://www.kalco.com/wp-content/uploads/2026/09/802004.jpg",
+     "https://www.kalco.com/wp-content/uploads/2026/09/802004_LS.jpg"
+    ],
+    "specs": [
+     "Collection Crecent",
+     "Fixture Dimensions (in) D: 18 H: 18.25",
+     "Finish Pearlized Antique Brass",
+     "Rating Dry",
+     "Introduction Date 202310",
+     "Country of Origin Philippines",
+     "Shipping Time 3 Days",
+     "Prop 65 WARNING:  This product can expose you to chemicals including CHLORAL which is known to the State of California to cause cancer and LEAD which is known to the State of California to cause birth defects or other reproductive harm. For more information go to www.P65WARNINGS.ca.gov"
+    ],
+    "installation": []
+   },
+   "trace": {
+    "sku": [
+     "read ok"
+    ],
+    "name": [
+     "read ok"
+    ],
+    "description": [
+     "read ok"
+    ],
+    "category": [
+     "read ok"
+    ],
+    "image": [
+     "read ok"
+    ],
+    "specs": [
+     "read ok"
+    ],
+    "installation": [
+     "read FAIL no matching HTML value"
+    ]
+   }
+  },
+  {
+   "url": "https://www.kalco.com/product/colorways-36in-mirror",
+   "variant": "product",
+   "children_kind": null,
+   "fields": {
+    "sku": [
+     "803505"
+    ],
+    "name": [
+     "Colorways 36-in True Brass Mirror"
+    ],
+    "description": [
+     "Transform your space with a touch of elegance and craftsmanship! The Colorways mirror in a stunning True Brass finish, adorned with two dazzling dichroic glass rounds, is a masterpiece that adds a sophisticated flair to any room.  Perfect for those who appreciate find design, this mirror not only reflects light but also enhances the beauty of your home.  Constructed from high-quality materials, this mirror is both durable and stylish.  The 36 inch diameter is perfect for making a bold statement without overwhelming your space.  Ideal for living rooms, entryways, or bedrooms, it provides both functionality and a decorative accent that can enhance any interior design.  Easy to mount, it will reflect light beautifully, brightening up your home effortlessly."
+    ],
+    "category": [
+     "Category: Mirror",
+     "Collection: Colorways"
+    ],
+    "image": [
+     "https://www.kalco.com/wp-content/uploads/2024/03/803505_B.jpg",
+     "https://www.kalco.com/wp-content/uploads/2024/03/803505__Detail-5.jpg",
+     "https://www.kalco.com/wp-content/uploads/2024/03/803505_Detail-3.jpg",
+     "https://www.kalco.com/wp-content/uploads/2024/03/803505_Detail-4.jpg",
+     "https://www.kalco.com/wp-content/uploads/2026/02/803505_LS.jpg"
+    ],
+    "specs": [
+     "Collection Colorways",
+     "Fixture Dimensions (in) W: 36 H: 40 EXT: 3",
+     "Canopy Dimensions (in) D: 20 H: 1",
+     "Finish True Brass",
+     "Rating Damp",
+     "Introduction Date 202506",
+     "Country of Origin China",
+     "Shipping Time 3 Days",
+     "Prop 65 WARNING:  This product can expose you to chemicals including Nickel (Metallic) which is known to the State of California to cause cancer and LEAD which is known to the State of California to cause birth defects or other reproductive harm. For more information go to www.P65WARNINGS.ca.gov"
+    ],
+    "installation": []
+   },
+   "trace": {
+    "sku": [
+     "read ok"
+    ],
+    "name": [
+     "read ok"
+    ],
+    "description": [
+     "read ok"
+    ],
+    "category": [
+     "read ok"
+    ],
+    "image": [
+     "read ok"
+    ],
+    "specs": [
+     "read ok"
+    ],
+    "installation": [
+     "read FAIL no matching HTML value"
+    ]
+   }
+  },
+  {
+   "url": "https://www.kalco.com/product/fractal-flush-mount",
+   "variant": "product",
+   "children_kind": null,
+   "fields": {
+    "sku": [
+     "522645OL"
+    ],
+    "name": [
+     "Fractal 14-in 1 Light Oxidized Gold Leaf Flush Mount"
+    ],
+    "description": [
+     "Drawing inspiration from origami, geometric designs, and the natural elegance of crystal cuts, the Fractal Flush Mount showcases a captivating zig-zag frame pattern mirrored in the capiz shade’s form. It emanates a gentle, warm glow that beautifully highlights its intricate design and understated shape. The piece is completed with a hand-applied Oxidized Gold Leaf finish, adding a touch of refined artistry."
+    ],
+    "category": [
+     "Category: Flush Mount",
+     "Collection: Fractal"
+    ],
+    "image": [
+     "https://www.kalco.com/wp-content/uploads/2024/09/522645OL.jpg",
+     "https://www.kalco.com/wp-content/uploads/2024/09/522645OL_ALT1.jpg",
+     "https://www.kalco.com/wp-content/uploads/2024/09/522645OL_ALT2.jpg",
+     "https://www.kalco.com/wp-content/uploads/2024/09/522645OL_Detail-1.jpg",
+     "https://www.kalco.com/wp-content/uploads/2024/09/522645OL_BOTTOM.jpg"
+    ],
+    "specs": [
+     "Collection Fractal",
+     "Fixture Dimensions (in) D: 14 H: 8.5",
+     "Canopy Dimensions (in) D: 10 H: 1",
+     "Finish Oxidized Gold Leaf (OL)",
+     "Rating Dry",
+     "Number of Lights 1",
+     "Light Type Socket",
+     "Bulb Info 40W E26 Medium Base",
+     "Bulbs Included No",
+     "Voltage 120",
+     "Dimming Info Yes, Refer to bulb manufacturer",
+     "ADA No",
+     "UL Yes",
+     "ETL No",
+     "Energy Star No",
+     "Introduction Date 202410",
+     "Country of Origin Philippines",
+     "Shipping Time 3 Days",
+     "Prop 65 WARNING:  This product can expose you to chemicals including CHLORAL which is known to the State of California to cause cancer and LEAD which is known to the State of California to cause birth defects or other reproductive harm. For more information go to www.P65WARNINGS.ca.gov"
+    ],
+    "installation": [
+     "https://s3.us-west-2.amazonaws.com/catsy.1153/522645_InstallSheet.pdf"
+    ]
+   },
+   "trace": {
+    "sku": [
+     "read ok"
+    ],
+    "name": [
+     "read ok"
+    ],
+    "description": [
+     "read ok"
+    ],
+    "category": [
+     "read ok"
+    ],
+    "image": [
+     "read ok"
+    ],
+    "specs": [
+     "read ok"
+    ],
+    "installation": [
+     "read ok"
+    ]
+   }
+  },
+  {
+   "url": "https://www.kalco.com/product/anastasia-outdoor-1-light-small-wall-bracket",
+   "variant": "product",
+   "children_kind": null,
+   "fields": {
+    "sku": [
+     "9411MB"
+    ],
+    "name": [
+     "Anastasia 17-in 1 Light Matte Black Outdoor Wall Sconce"
+    ],
+    "description": [
+     "The Anastasia Outdoor collection combines eye-catching Art Nouveau scrollwork with traditional lantern design. The delicate curves of this design are highlighted by Kalco’s exclusive Outdoor finishes and our Clear Hammered Glass creates a flickering effect to the eletric lights. This combination is sure to add a touch of whimsical elegance to any outdoor space."
+    ],
+    "category": [
+     "Category: Outdoor Wall Sconce",
+     "Collection: Anastasia Outdoor"
+    ],
+    "image": [
+     "https://www.kalco.com/wp-content/uploads/2023/05/9411MB-2.jpg"
+    ],
+    "specs": [
+     "Collection Anastasia Outdoor",
+     "Fixture Dimensions (in) W: 9.5 H: 17 EXT: 10.5",
+     "Canopy Dimensions (in) L: 0 W: 4.63 H: 10.13",
+     "Mounting Height 9.5 in",
+     "Wire Length 6 in",
+     "Finish Matte Black (MB)",
+     "Rating Dry",
+     "Number of Lights 1",
+     "Light Type Socket",
+     "Bulb Info 100W E26 Medium Base",
+     "Bulbs Included No",
+     "Voltage 120",
+     "Dimming Info Yes, Refer to bulb manufacturer",
+     "ADA No",
+     "UL No",
+     "ETL Yes",
+     "Energy Star No",
+     "Introduction Date 200601",
+     "Country of Origin China",
+     "Shipping Time 3 Days",
+     "Prop 65 WARNING:  This product can expose you to chemicals including Nickel (Metallic) which is known to the State of California to cause cancer and LEAD which is known to the State of California to cause birth defects or other reproductive harm. For more information go to www.P65WARNINGS.ca.gov"
+    ],
+    "installation": [
+     "https://s3.us-west-2.amazonaws.com/catsy.1153/9411_InstallSheet.pdf"
+    ]
+   },
+   "trace": {
+    "sku": [
+     "read ok"
+    ],
+    "name": [
+     "read ok"
+    ],
+    "description": [
+     "read ok"
+    ],
+    "category": [
+     "read ok"
+    ],
+    "image": [
+     "read ok"
+    ],
+    "specs": [
+     "read ok"
+    ],
+    "installation": [
+     "read ok"
+    ]
+   }
+  },
+  {
+   "url": "https://www.kalco.com/product/somers-2-light-ada-sconce",
+   "variant": "product",
+   "children_kind": null,
+   "fields": {
+    "sku": [
+     "508220HB"
+    ],
+    "name": [
+     "Somers 14-in 2 Light Heirloom Bronze Wall Sconce"
+    ],
+    "description": [
+     "Whimsical and romantic, the  Somers Collection features an open lantern design, simply crafted scroll detail, recycled steel constructio and a versatile Heriloom Bronze finish."
+    ],
+    "category": [
+     "Category: Wall Sconce",
+     "Collection: Somers"
+    ],
+    "image": [
+     "https://www.kalco.com/wp-content/uploads/2023/05/508220HB-2.jpg"
+    ],
+    "specs": [
+     "Collection Somers",
+     "Fixture Dimensions (in) W: 8 H: 14 EXT: 4",
+     "Canopy Dimensions (in) L: 1 W: 8 H: 14",
+     "Overall Height 7 in",
+     "Wire Length 6 in",
+     "Finish Heirloom Bronze (HB)",
+     "Rating Dry",
+     "Number of Lights 2",
+     "Light Type Socket",
+     "Bulb Info 60W E12 Candelabra",
+     "Bulbs Included No",
+     "Voltage 120",
+     "Dimming Info Yes, Refer to bulb manufacturer",
+     "ADA No",
+     "UL No",
+     "ETL No",
+     "Energy Star No",
+     "Introduction Date 201806",
+     "Country of Origin Philippines",
+     "Shipping Time 3 Days",
+     "Prop 65 WARNING:  This product can expose you to chemicals including CHLORAL which is known to the State of California to cause cancer and LEAD which is known to the State of California to cause birth defects or other reproductive harm. For more information go to www.P65WARNINGS.ca.gov"
+    ],
+    "installation": [
+     "https://s3.us-west-2.amazonaws.com/catsy.1153/508220_InstallSheet.pdf"
+    ]
+   },
+   "trace": {
+    "sku": [
+     "read ok"
+    ],
+    "name": [
+     "read ok"
+    ],
+    "description": [
+     "read ok"
+    ],
+    "category": [
+     "read ok"
+    ],
+    "image": [
+     "read ok"
+    ],
+    "specs": [
+     "read ok"
+    ],
+    "installation": [
+     "read ok"
+    ]
+   }
+  },
+  {
+   "url": "https://www.kalco.com/product/bradbury-24-inch-pendant",
+   "variant": "product",
+   "children_kind": null,
+   "fields": {
+    "sku": [
+     "312552PN"
+    ],
+    "name": [
+     "Bradbury 24-in 4 Light Polished Nickel Pendant"
+    ],
+    "description": [
+     "The tight woven light rope details are highlighted with the Polished Nickel Finish to make this collection a the highlight of any setting. Rope wrapped stems keep the design flowing all the way to the ceiling."
+    ],
+    "category": [
+     "Category: Pendant",
+     "Collection: Bradbury"
+    ],
+    "image": [
+     "https://www.kalco.com/wp-content/uploads/2023/05/312552PN-2.jpg"
+    ],
+    "specs": [
+     "Collection Bradbury",
+     "Fixture Dimensions (in) D: 24 H: 28",
+     "Canopy Dimensions (in) L: 0 W: 5 D: 24 H: 1.25",
+     "Overall Height 70 in",
+     "Wire Length 96 in",
+     "Stem Kit (1) 6\"\" (1) 12\"\" (1) 24\"\"",
+     "Finish Polished Nickel (PN)",
+     "Rating Dry",
+     "Number of Lights 4",
+     "Light Type Socket",
+     "Bulb Info 40W E12 Candelabra",
+     "Bulbs Included No",
+     "Voltage 120",
+     "Dimming Info Yes, Refer to bulb manufacturer",
+     "ADA No",
+     "UL No",
+     "ETL No",
+     "Energy Star No",
+     "Introduction Date 201601",
+     "Country of Origin China",
+     "Shipping Time 3 Days",
+     "Prop 65 WARNING:  This product can expose you to chemicals including Nickel (Metallic) which is known to the State of California to cause cancer and LEAD which is known to the State of California to cause birth defects or other reproductive harm. For more information go to www.P65WARNINGS.ca.gov"
+    ],
+    "installation": []
+   },
+   "trace": {
+    "sku": [
+     "read ok"
+    ],
+    "name": [
+     "read ok"
+    ],
+    "description": [
+     "read ok"
+    ],
+    "category": [
+     "read ok"
+    ],
+    "image": [
+     "read ok"
+    ],
+    "specs": [
+     "read ok"
+    ],
+    "installation": [
+     "read FAIL no matching HTML value"
+    ]
+   }
+  }
+ ]
+}

@@ -1,0 +1,1 @@
+pass (playbook = 06_run/output/lighting-capture/capture.js: fetch-based __NEXT_DATA__; spec = Specsheets + primary_spec_sheet, install = Install Guides, catalog = Sell Sheets, ies = Photometry .IES, cert = not published (badges only))

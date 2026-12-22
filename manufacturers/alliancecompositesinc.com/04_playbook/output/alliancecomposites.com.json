@@ -1,0 +1,21 @@
+{
+  "site": "https://alliancecomposites.com",
+  "learned": "2026-12-11 sample-icm alliance agent: curl read of round-tapered-fiberglass-light-poles",
+  "navigation": {
+    "start": ["https://alliancecomposites.com/products/"],
+    "product_links": {"do": "read", "css": "a[href*=\"/products/\"]", "attr": "href", "all": true},
+    "instructions": "/products/ lists the two pole families (round tapered, square). Old alliancecompositesinc.com URLs 301 here."
+  },
+  "not_published": {"sku": "family pages; model codes only as per-model PDF file names"},
+  "variants": [
+    {
+      "name": "family",
+      "match": {"url": "/products/[^/]+/"},
+      "fields": {
+        "name": {"steps": [{"do": "read", "css": "title", "extract": "^(?:High Quality )?(.+?)\\s*-\\s*Alliance"}], "instructions": "Family name from <title> ('High Quality Round Tapered Fiberglass Light Pole - Alliance'); no h1.", "verify": "matches slug", "pitfalls": [], "not_available_when": "never seen"},
+        "spec_sheet": {"steps": [{"do": "read", "css": "a.qbutton", "text": "Spec Sheet", "attr": "href", "all": true}], "instructions": "qbutton links 'Round Tapered Direct Bury Spec Sheet' / 'Anchor Base Spec Sheet' (family PDFs). Record URLs only.", "verify": "Spec-Sheet in file name", "pitfalls": [], "not_available_when": "never seen"},
+        "children": {"steps": [{"do": "read", "css": "a[href$=\".pdf\"]", "text": "Download PDF", "attr": "href", "all": true}], "instructions": "Per-model 'Download PDF' links in the duty tables; the model code is the file name (D3TE15F00X1XGXHH.pdf). pdf_listed family. Record URLs only.", "verify": "code-shaped file names", "pitfalls": [], "not_available_when": "never seen"}
+      }
+    }
+  ]
+}

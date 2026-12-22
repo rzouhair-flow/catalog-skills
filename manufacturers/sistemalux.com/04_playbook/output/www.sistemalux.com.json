@@ -1,0 +1,199 @@
+{
+ "site": "https://www.sistemalux.com",
+ "learned": "2026-12-11, subagent (sample gap-fill brief), rung 1 plain HTTP, Squarespace 7.0 server HTML; pages appeal (ext wall), basik (downlight, accordion layout), faretto (track projector), studio (track/pendant), surf (ceiling), titan (pendant), linear-recessed, 5cento (wall), linear-laserblade-pendant, linear-small-laser-blade-xs-pendant, v-series, poster (pole). Shape: iguzzini.com playbook layout, steps rewritten (CSS reads, soupsieve :-soup-contains/:has). Round 2 (05 trace): sku regex widened for letter prefixes/dash (look-wood-bollard SL9206, shift-bollard SSHF4-1), sku also read from text blocks (fly 'Model: 1230'), name drops ' | ' SEO tail. Round 3 (06 REF compare): spec_sheet also takes caption links labelled Integral/Remote (shift-bollard, shift-pole). Round 4 (06 trace): sku 'Models:' + letter codes (ghost SGHO-SQS); spec_sheet also from 'Spec' links in text blocks (walker).",
+ "navigation": {
+  "start": [
+   "https://www.sistemalux.com/view-all-interiors",
+   "https://www.sistemalux.com/view-all-exteriors",
+   "https://www.sistemalux.com/ceiling",
+   "https://www.sistemalux.com/downlights",
+   "https://www.sistemalux.com/pendants",
+   "https://www.sistemalux.com/wall-mounted"
+  ],
+  "product_links": {
+   "do": "read",
+   "css": "a[href]",
+   "attr": "href",
+   "all": true
+  },
+  "instructions": "Products are flat single-segment slugs (/appeal) linked as image/text cards from /view-all-interiors and /view-all-exteriors; 7 more (linear-laserblade-*, linear-small-laser-blade-xs-*, 5cento) only on category pages /ceiling, /downlights, /pendants, /wall-mounted. Drop menu links (every page's header: about-us, agents, category pages, quick-ship, lutron-athena, organic-response ...). The sitemap also lists project*, agents-list/*, news and unlinked orphans (studio-wall-washer, nanoled-wall-mounted, *-old, *-copy): not products. Never compose a URL.",
+  "not_products": [
+   "/about-us",
+   "/agents",
+   "/all-projects",
+   "/careers",
+   "/contacts",
+   "/news1",
+   "/quick-ship",
+   "/lutron-athena",
+   "/organic-response",
+   "/introducingministudio"
+  ]
+ },
+ "variants": [
+  {
+   "name": "product_page",
+   "match": {
+    "url": "^https://www\\.sistemalux\\.com/[a-z0-9-]+$",
+    "css": "div.sqs-html-content"
+   },
+   "fields": {
+    "name": {
+     "steps": [
+      {
+       "do": "read",
+       "css": "meta[property=\"og:title\"]",
+       "attr": "content",
+       "extract": "^(.*?)(?:\\s+\\|[^—]*)?\\s+—\\s+Sistemalux\\s*$"
+      }
+     ],
+     "instructions": "og:title / browser tab title minus the ' — Sistemalux' suffix (e.g. 'Appeal'). The page h1 elements are section labels (OVERVIEW, FEATURES, SPECIFICATIONS): never the name. Some titles carry an SEO tail after ' | ' (e.g. 'Pivot | Oudoor Spotlight'): drop it.",
+     "pitfalls": [
+      "h1 = 'OVERVIEW' on every page"
+     ]
+    },
+    "sku": {
+     "steps": [
+      {
+       "do": "read",
+       "css": "div.image-caption p:not(:-soup-contains(\"Circuit Track\")), div.sqs-html-content p:not(:-soup-contains(\"Circuit Track\"))",
+       "text": "Models?:",
+       "extract": "Models?:\\s*([A-Z0-9][A-Z0-9.\\-]*[A-Z0-9](?:\\s*&\\s*[A-Z0-9][A-Z0-9.\\-]*[A-Z0-9])?)",
+       "all": true
+      }
+     ],
+     "sku_kind": "series",
+     "instructions": "Model code printed in each model card caption after 'Model:' (e.g. S6400 on /appeal, 1590 and 1690 on /faretto, 1174S/M/L on /titan, '3650 & 3660' on the laser blade pendant). It is a model/series code, not a full order code: order codes are built only in the external iGuzzini configurator (Configure Product -> configure-sistemalux.iguzzini.com), never composed here. Codes may carry letter prefixes and a dash suffix (SL9206, SSHF4-1). On accordion pages the line 'Model: 1230' can sit in the DOWNLOADS text (/fly). Plural label 'Models:' and letter codes occur (/ghost: 'Models: SGHO-SQS'). Codes after 'ALSO AVAILABLE AS' (S.4655N) belong to the related product: ignore.",
+     "pitfalls": [
+      "Track accessory cards ('1 or 2 Circuit Track Recessed ... Model: 3702/3705') on studio/faretto pages are excluded: their links belong to the accessory.",
+      "V-series caption 'V68 Model: V68'"
+     ],
+     "not_available_when": "pages whose only 'Model:' lines are the track accessory cards (/echo) or with only Configure Product (/basik): no code printed"
+    },
+    "category": {
+     "steps": [],
+     "instructions": "Not published on product pages (no breadcrumb). Category is the listing page that links the product (/downlights, /wall-mounted, /bollards, /pendants, /track-projectors, /inground ...); not read per page.",
+     "not_available_when": "all product pages"
+    },
+    "image": {
+     "steps": [
+      {
+       "do": "read",
+       "css": ".sqs-block img[data-src*=\"images.squarespace-cdn.com\"]",
+       "attr": "data-src",
+       "all": false
+      }
+     ],
+     "instructions": "First body image (gallery slide or model card), an images.squarespace-cdn.com/content/v1/... URL in data-src. og:image exists on about half the pages only. Header logo (Sistemalux.png) is not in a .sqs-block."
+    },
+    "specs": {
+     "steps": [
+      {
+       "do": "read",
+       "css": "div.sqs-html-content:has(> h1:-soup-contains(\"SPECIFICATIONS\")) p",
+       "attr": "text",
+       "all": true
+      }
+     ],
+     "instructions": "Text block headed SPECIFICATIONS: lines '<label> <value>' with the label in bold: Power, Output, Distribution, Color, Cri, Controls, Lumen maintenance (+ footnote). FEATURES bullets above it are prose.",
+     "not_available_when": "a few pages (v-series) carry specs only in the sheet"
+    },
+    "spec_sheet": {
+     "steps": [
+      {
+       "do": "read",
+       "css": "div.image-caption:not(:-soup-contains(\"Circuit Track\")) a:-soup-contains(\"Spec\"), div.sqs-html-content:not(:-soup-contains(\"Circuit Track\")) a:-soup-contains-own(\"Spec\"):not([href=\"/fullspectrum\"]), div.image-caption:not(:-soup-contains(\"Circuit Track\")) a:-soup-contains(\"Integral\"), div.image-caption:not(:-soup-contains(\"Circuit Track\")) a:-soup-contains(\"Remote\"), li.accordion-item:has(.accordion-item__title:-soup-contains-own(\"SPEC SHEETS\")) a[href]",
+       "attr": "href",
+       "all": true
+      }
+     ],
+     "instructions": "Spec sheet links. Two layouts. (a) MODELS / DOWNLOADS (or 'MODEL & DOWNLOAD'): one image card per model, caption '<variant> Model: <code>' followed by links 'Spec', 'IES', 'CAD' (or 'IES/CAD', 'Ies/Cad'), 'Revit', 'Instructions'. (b) DOWNLOADS accordion (Squarespace accordion, static HTML, all items in the page source): items 'SPEC SHEETS', 'INSTALLATION SHEETS', 'IES', '2D-3D', 'REVIT', 'BROCHURE', each a list of file-name links. Hosts: www.sistemalux.com/s/<file>, dam.iguzzini.com/adaptivemedia/rendition?id=<sha1>, static1.squarespace.com. Links only, never download. Labels: 'Spec', 'Spec (Trim)', 'Spec (Grid Ceiling)', '<code>_<name>-Spec Sheet', 'Titan Remote Spec sheet (Static White)'; accordion item 'SPEC SHEETS'. Take all (one per model / driver option). Shift bollard/pole cards label their sheets 'Shift Bollard 4-1 Integral' / '... Remote' (no word Spec): take those too. Oldest layout (/walker): 'Model: S6320 Spec ►' in a plain text block, not a caption.",
+     "pitfalls": [
+      "Track accessory cards ('1 or 2 Circuit Track Recessed ... Model: 3702/3705') on studio/faretto pages are excluded: their links belong to the accessory.",
+      "menu link 'Full Spectrum' contains 'Spec': only links inside model captions or the SPEC SHEETS item count"
+     ],
+     "verify": "the sheet prints this model code"
+    },
+    "installation": {
+     "steps": [
+      {
+       "do": "read",
+       "css": "div.image-caption:not(:-soup-contains(\"Circuit Track\")) a:-soup-contains(\"Instruction\"), li.accordion-item:has(.accordion-item__title:-soup-contains-own(\"INSTALLATION SHEETS\")) a[href]",
+       "attr": "href",
+       "all": true
+      }
+     ],
+     "instructions": "Installation sheet links ('Instructions', 'Instructions (Trim)', 'INS-xxx' files; accordion 'INSTALLATION SHEETS'). Two layouts. (a) MODELS / DOWNLOADS (or 'MODEL & DOWNLOAD'): one image card per model, caption '<variant> Model: <code>' followed by links 'Spec', 'IES', 'CAD' (or 'IES/CAD', 'Ies/Cad'), 'Revit', 'Instructions'. (b) DOWNLOADS accordion (Squarespace accordion, static HTML, all items in the page source): items 'SPEC SHEETS', 'INSTALLATION SHEETS', 'IES', '2D-3D', 'REVIT', 'BROCHURE', each a list of file-name links. Hosts: www.sistemalux.com/s/<file>, dam.iguzzini.com/adaptivemedia/rendition?id=<sha1>, static1.squarespace.com. Links only, never download.",
+     "pitfalls": [
+      "Track accessory cards ('1 or 2 Circuit Track Recessed ... Model: 3702/3705') on studio/faretto pages are excluded: their links belong to the accessory."
+     ]
+    },
+    "ies": {
+     "steps": [
+      {
+       "do": "read",
+       "css": "div.image-caption:not(:-soup-contains(\"Circuit Track\")) a:-soup-contains(\"IES\"), div.image-caption:not(:-soup-contains(\"Circuit Track\")) a:-soup-contains(\"Ies\"), li.accordion-item:has(.accordion-item__title:-soup-contains-own(\"IES\")) a[href]",
+       "attr": "href",
+       "all": true
+      }
+     ],
+     "instructions": "Photometry links: caption 'IES', 'IES/CAD', 'Ies/Cad' (often one zip with CAD), accordion item 'IES'. Two layouts. (a) MODELS / DOWNLOADS (or 'MODEL & DOWNLOAD'): one image card per model, caption '<variant> Model: <code>' followed by links 'Spec', 'IES', 'CAD' (or 'IES/CAD', 'Ies/Cad'), 'Revit', 'Instructions'. (b) DOWNLOADS accordion (Squarespace accordion, static HTML, all items in the page source): items 'SPEC SHEETS', 'INSTALLATION SHEETS', 'IES', '2D-3D', 'REVIT', 'BROCHURE', each a list of file-name links. Hosts: www.sistemalux.com/s/<file>, dam.iguzzini.com/adaptivemedia/rendition?id=<sha1>, static1.squarespace.com. Links only, never download.",
+     "pitfalls": [
+      "Track accessory cards ('1 or 2 Circuit Track Recessed ... Model: 3702/3705') on studio/faretto pages are excluded: their links belong to the accessory."
+     ]
+    },
+    "drawing_cad": {
+     "steps": [
+      {
+       "do": "read",
+       "css": "div.image-caption:not(:-soup-contains(\"Circuit Track\")) a:-soup-contains(\"CAD\"), div.image-caption:not(:-soup-contains(\"Circuit Track\")) a:-soup-contains(\"Cad\"), li.accordion-item:has(.accordion-item__title:-soup-contains-own(\"2D-3D\")) a[href]",
+       "attr": "href",
+       "all": true
+      }
+     ],
+     "instructions": "2D/3D drawing links: caption 'CAD', 'IES/CAD', 'Ies/Cad', accordion item '2D-3D'. Two layouts. (a) MODELS / DOWNLOADS (or 'MODEL & DOWNLOAD'): one image card per model, caption '<variant> Model: <code>' followed by links 'Spec', 'IES', 'CAD' (or 'IES/CAD', 'Ies/Cad'), 'Revit', 'Instructions'. (b) DOWNLOADS accordion (Squarespace accordion, static HTML, all items in the page source): items 'SPEC SHEETS', 'INSTALLATION SHEETS', 'IES', '2D-3D', 'REVIT', 'BROCHURE', each a list of file-name links. Hosts: www.sistemalux.com/s/<file>, dam.iguzzini.com/adaptivemedia/rendition?id=<sha1>, static1.squarespace.com. Links only, never download.",
+     "pitfalls": [
+      "Track accessory cards ('1 or 2 Circuit Track Recessed ... Model: 3702/3705') on studio/faretto pages are excluded: their links belong to the accessory."
+     ]
+    },
+    "bim": {
+     "steps": [
+      {
+       "do": "read",
+       "css": "div.image-caption:not(:-soup-contains(\"Circuit Track\")) a:-soup-contains(\"Revit\"), li.accordion-item:has(.accordion-item__title:-soup-contains-own(\"REVIT\")) a[href]",
+       "attr": "href",
+       "all": true
+      }
+     ],
+     "instructions": "Revit family links: caption 'Revit', accordion item 'REVIT'. Two layouts. (a) MODELS / DOWNLOADS (or 'MODEL & DOWNLOAD'): one image card per model, caption '<variant> Model: <code>' followed by links 'Spec', 'IES', 'CAD' (or 'IES/CAD', 'Ies/Cad'), 'Revit', 'Instructions'. (b) DOWNLOADS accordion (Squarespace accordion, static HTML, all items in the page source): items 'SPEC SHEETS', 'INSTALLATION SHEETS', 'IES', '2D-3D', 'REVIT', 'BROCHURE', each a list of file-name links. Hosts: www.sistemalux.com/s/<file>, dam.iguzzini.com/adaptivemedia/rendition?id=<sha1>, static1.squarespace.com. Links only, never download.",
+     "pitfalls": [
+      "Track accessory cards ('1 or 2 Circuit Track Recessed ... Model: 3702/3705') on studio/faretto pages are excluded: their links belong to the accessory."
+     ]
+    },
+    "catalog": {
+     "steps": [
+      {
+       "do": "read",
+       "css": "div.sqs-html-content a:-soup-contains(\"Brochure\"), li.accordion-item:has(.accordion-item__title:-soup-contains-own(\"BROCHURE\")) a[href]",
+       "attr": "href",
+       "all": true
+      }
+     ],
+     "instructions": "Brochure link under the OVERVIEW text ('Brochure ►') or accordion item 'BROCHURE'.",
+     "not_available_when": "most pages have no brochure"
+    },
+    "configurator": {
+     "steps": [
+      {
+       "do": "read",
+       "css": "a[href*=\"configure-sistemalux.iguzzini.com\"]",
+       "attr": "href",
+       "all": false
+      }
+     ],
+     "instructions": "'Configure Product ►' link to the iGuzzini-run configurator (configure-sistemalux.iguzzini.com/configure?json={...productid:N}). Record the link only; never open or drive it (order codes live there)."
+    }
+   }
+  }
+ ]
+}

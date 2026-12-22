@@ -1,0 +1,1 @@
+pass (check-12 res-000.json: 12/12 200, sku/name/desc/image/features/specs 12/12, spec sheet 12/12, install 12/12, IES 10/12, catalog 11/12, cert 0/12 = not published (BAA/UL924/Chicago Plenum logo badges only); 0 blocks, 2 tabs, 2 s)

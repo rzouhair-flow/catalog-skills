@@ -1,0 +1,186 @@
+{
+  "site": "https://lightart.com",
+  "learned": "2026-12-11, lightart ICM agent (sample gap-fill), plain HTTP rung 1, shape after blackjacklighting.com playbook. Craft CMS. Walk-through of HTML: radielle-candlestick, somari-stack, clear-coil-m6, ribbon-drum, lightart-acoustic-box-lighting, five-x-pivot-circular-03-lighting, plus the 30-page survey sample and 20 unseen.",
+  "navigation": {
+    "start": [
+      "https://lightart.com/sitemaps-1-section-products-1-sitemap.xml"
+    ],
+    "product_links": {
+      "do": "read",
+      "css": "url > loc",
+      "attr": "text",
+      "all": true
+    },
+    "instructions": "robots names the Craft index /sitemaps-1-sitemap.xml; its products section sitemap lists 157 /product/<slug> pages (plus image:loc and S3 PDF locs: skip those). /products links 139 of them, no pager.",
+    "not_products": [
+      "/products/families/",
+      "/products/types/",
+      "/products/family",
+      "/products/type",
+      "s3.us-west-2.amazonaws.com"
+    ]
+  },
+  "variants": [
+    {
+      "name": "product",
+      "match": {
+        "url": "/product/[^/]+$",
+        "css": "h1.gallery-title"
+      },
+      "fields": {
+        "sku": {
+          "steps": [
+            {
+              "do": "read",
+              "css": "product-action-block",
+              "attr": "entry-sku"
+            }
+          ],
+          "instructions": "Attribute entry-sku of the <product-action-block> element (Configure / quote block beside the gallery), e.g. COL-RAD-CAND, ART-RIBB-DRUM.",
+          "verify": "upper-case dash code with a family prefix (COL-, ART-, FIVX-, LA2-, ACC-, CLF-)",
+          "pitfalls": [
+            "series code of a configurable product, not an orderable part number; size variants share it (clear-coil-m1/m5/m6 = COL-COIL-PENM)",
+            "finish codes under Available Stock Materials (OBS, SLA, PEW) are finishes, not SKUs"
+          ],
+          "not_available_when": "never seen",
+          "sku_kind": "series"
+        },
+        "name": {
+          "steps": [
+            {
+              "do": "read",
+              "css": "h1.gallery-title"
+            }
+          ],
+          "instructions": "Gallery heading h1.gallery-title (e.g. 'Radielle Candlestick'). A second h1.statement-title further down is a marketing slogan: ignore.",
+          "verify": "product name, matches <product-action-block title>",
+          "pitfalls": [
+            "h1.statement-title ('Stand alone. Layer together.') is not the name"
+          ],
+          "not_available_when": "never seen"
+        },
+        "description": {
+          "steps": [
+            {
+              "do": "read",
+              "css": ".resources.details li, .resources.details p:not(:empty)",
+              "all": true
+            }
+          ],
+          "instructions": "Block \"Product Details\" (h5) beside the gallery: bullet list or paragraphs of prose (radielle-candlestick, clear-coil-m6 use <p>).",
+          "verify": "prose about this product",
+          "pitfalls": [],
+          "not_available_when": "never seen"
+        },
+        "category": {
+          "steps": [
+            {
+              "do": "read",
+              "css": "h2.gallery-subtitle"
+            }
+          ],
+          "instructions": "Family subtitle h2.gallery-subtitle right under the h1 (e.g. 'Radielle', 'Artisan', 'Five X', 'Coil').",
+          "verify": "a LightArt family name",
+          "pitfalls": [
+            "JSON-LD breadcrumb is 'Homepage > <name>' on every page: site furniture"
+          ],
+          "not_available_when": "never seen"
+        },
+        "image": {
+          "steps": [
+            {
+              "do": "read",
+              "css": "meta[property=\"og:image\"]",
+              "attr": "content"
+            }
+          ],
+          "instructions": "og:image (S3 lightart-web-live 1200x630 crop of the hero). Gallery cells carry lazy imgix URLs in data-flickity-lazyload-src. Record URLs; never download.",
+          "verify": "s3.us-west-2.amazonaws.com/lightart-web-live/ image URL",
+          "pitfalls": [],
+          "not_available_when": "never seen"
+        },
+        "spec_sheet": {
+          "steps": [
+            {
+              "do": "read",
+              "css": ".resources.downloads li:-soup-contains(\"Spec Sheet\") a.link",
+              "attr": "href",
+              "all": true
+            }
+          ],
+          "instructions": "Block 'Available Resources' (h5): item labelled 'Spec Sheet' with a 'Download pdf' link. Record href; never open.",
+          "verify": "PDF on s3.us-west-2.amazonaws.com/lightart-web-live/resources/ named *spec-sheet*",
+          "pitfalls": [],
+          "not_available_when": "some Artisan pages list no Spec Sheet (winter-pendant, crinoline-drum)"
+        },
+        "installation": {
+          "steps": [
+            {
+              "do": "read",
+              "css": ".resources.downloads li:-soup-contains(\"Installation\") a.link",
+              "attr": "href",
+              "all": true
+            }
+          ],
+          "instructions": "Available Resources item 'Installation Instructions' (Download pdf).",
+          "verify": "PDF on S3 lightart-web-live/resources/",
+          "pitfalls": [],
+          "not_available_when": "about a third of pages list none (Artisan, Five X)"
+        },
+        "drawing_cad": {
+          "steps": [
+            {
+              "do": "read",
+              "css": ".resources.downloads li:-soup-contains(\"Revit\") a.link, .resources.downloads li:-soup-contains(\"SketchUp\") a.link",
+              "attr": "href",
+              "all": true
+            }
+          ],
+          "instructions": "Available Resources items 'Revit' and 'SketchUp' (Download zip). Record URLs only.",
+          "verify": "ZIP on S3 lightart-web-live/resources/",
+          "pitfalls": [],
+          "not_available_when": "about a quarter of pages (Artisan, Somari)"
+        },
+        "photometrics": {
+          "steps": [
+            {
+              "do": "read",
+              "css": ".resources.downloads li:-soup-contains(\"Photometric\") a.link",
+              "attr": "href",
+              "all": true
+            }
+          ],
+          "instructions": "Available Resources item 'Photometric' (IES zip). Record URL only.",
+          "verify": "ZIP on S3 lightart-web-live/resources/",
+          "pitfalls": [],
+          "not_available_when": "many pages list none"
+        },
+        "catalog": {
+          "steps": [
+            {
+              "do": "read",
+              "css": ".resources.downloads li:-soup-contains(\"Brochure\") a.link",
+              "attr": "href",
+              "all": true
+            }
+          ],
+          "instructions": "Available Resources item 'Brochure' (family brochure pdf).",
+          "verify": "PDF on S3 lightart-web-live/resources/",
+          "pitfalls": [
+            "family brochure shared by every product of the family"
+          ],
+          "not_available_when": "rare"
+        }
+      }
+    }
+  ],
+  "not_published": {
+    "specs": "no spec table: Product Details is prose, Available Sizes lists dimensions; data lives in the Spec Sheet PDF",
+    "manual": "none (only installation instructions)",
+    "certificate": "none (a 'Sustainability' Declare label PDF on some pages)",
+    "sds": "none",
+    "lifecycle": "not stated",
+    "children": "none: Related Products cards are sibling products",
+    "etim": "not on site"
+  }
+}

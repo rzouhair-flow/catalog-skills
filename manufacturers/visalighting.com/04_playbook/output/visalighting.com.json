@@ -1,0 +1,197 @@
+{
+  "site": "https://visalighting.com",
+  "learned": "2026-12-13, lighting TBD lead (fixed proxy), rung 2 (playwright_proxy, same-origin fetch of Drupal server HTML; fetch = loaded DOM, 34/34 doc links on celest-hx). Walk-through of cached HTML: air-foil, celest-hx, avatar, scope-outdoor-fixture, symmetry-overbed-lights, unity-table-lamps (lines 2, 9, 126, 153, 157 of lighting-ref-urls.txt + celest-hx). One product template: h1 line name, Description accordion, Downloads accordion = .download-spec-sheets ul > li per model (h6 code, p size, Spec Sheet / Install / IES / Revit links under /sites/default/files/), Technical Specs = .spec-block per model. Listing first (rules 3.11): families/* and category pages state only name, image and link: 0 product pages drop out.",
+  "navigation": {
+    "start": [
+      "https://visalighting.com/sitemap.xml",
+      "https://visalighting.com/families"
+    ],
+    "product_links": {
+      "do": "read",
+      "css": "a[href*=\"-lighting/\"]",
+      "attr": "href",
+      "all": true
+    },
+    "instructions": "sitemap.xml (Drupal simple_sitemap, one urlset) lists 163 product pages under /(architectural|healthcare|behavioral-health)-lighting/<section>/<slug>; families/*, section and category listing pages add 84 more (same product shown under healthcare and architectural paths = separate pages). Category pages (indoor/ceiling, healthcare-lighting/patient-room/*, general-use/*) add none.",
+    "not_products": [
+      "/families/",
+      "/gallery/",
+      "/company/",
+      "/sales/",
+      "/blog/",
+      "/markets/",
+      "/resources/",
+      "/innovation-and-technology/"
+    ]
+  },
+  "variants": [
+    {
+      "name": "product",
+      "match": {
+        "url": "/(architectural|healthcare|behavioral-health)-lighting(/[^/]+){2,3}$",
+        "css": ".product-details-container h1"
+      },
+      "fields": {
+        "sku": {
+          "steps": [
+            {
+              "do": "read",
+              "css": ".download-spec-sheets li h6",
+              "all": true
+            }
+          ],
+          "instructions": "Downloads accordion, 'MODELS:' list: each li starts with an h6 model code (CP6102, CM1930, OW5303). A page is a product line; every h6 is one model. No orderable option code on the page (only in the spec sheet ordering table).",
+          "verify": "uppercase letters+digits code, differs per page",
+          "pitfalls": [],
+          "not_available_when": "accessory pages (low-voltage-controller-with-dimming) have no model list",
+          "sku_kind": "series"
+        },
+        "name": {
+          "steps": [
+            {
+              "do": "read",
+              "css": ".product-details-container h1"
+            }
+          ],
+          "instructions": "Page h1 = line name + sub-title span, e.g. 'AIR FOIL Pendants', 'CELEST HX Large Venue and Acoustic Lights'. JSON-LD Product.name says the same.",
+          "verify": "line name, not a code",
+          "pitfalls": [],
+          "not_available_when": "never seen"
+        },
+        "description": {
+          "steps": [
+            {
+              "do": "read",
+              "css": ".product-details-container .accordion-content p"
+            }
+          ],
+          "instructions": "First paragraph of the open 'Description' accordion under the h1 (prose). meta description is a shorter SEO line.",
+          "verify": "prose about this line",
+          "pitfalls": [],
+          "not_available_when": "never seen"
+        },
+        "category": {
+          "steps": [
+            {
+              "do": "read",
+              "css": ".breadcrumbs li a",
+              "all": true
+            }
+          ],
+          "instructions": "Breadcrumb links after Home: e.g. Architectural Lighting > Indoor > Ceiling (JSON-LD Product.category has the same path).",
+          "verify": "site section path, not the product name",
+          "pitfalls": [],
+          "not_available_when": "never seen"
+        },
+        "image": {
+          "steps": [
+            {
+              "do": "read",
+              "css": "#product-slides-sav .item img",
+              "attr": "src"
+            }
+          ],
+          "instructions": "First thumbnail of the product gallery (#product-slides-sav): /sites/default/files/<yyyy-mm>/<model>-<name>.jpg; JSON-LD Product.image is the 1200px variant. Record URL, never download.",
+          "verify": "jpg under /sites/default/files/",
+          "pitfalls": [],
+          "not_available_when": "a few pages show only the hero image: read .product-details-container img then"
+        },
+        "specs": {
+          "steps": [
+            {
+              "do": "read",
+              "css": ".spec-block li",
+              "all": true
+            }
+          ],
+          "instructions": "Technical Specs section: one .spec-block per model, ul of li pairs (strong label: CCT, Lumens, Watts, Driver, Control, Listings; next li = values).",
+          "verify": "label/value pairs (CCT, Lumens, Watts)",
+          "pitfalls": [],
+          "not_available_when": "accessory pages have none"
+        },
+        "spec_sheet": {
+          "steps": [
+            {
+              "do": "read",
+              "css": ".download-spec-sheets li a.icon-spec-sheet",
+              "attr": "href",
+              "all": true,
+              "text": "^\\s*Spec Sheet\\s*$"
+            }
+          ],
+          "instructions": "Per model li: link text 'Spec Sheet' -> /sites/default/files/<yyyy-mm>/<model>...SPEC.pdf. The list repeats lower on the page (same hrefs). Record hrefs; never open.",
+          "verify": "PDF under /sites/default/files/ naming the model",
+          "pitfalls": [],
+          "not_available_when": "accessory pages: only Install"
+        },
+        "installation": {
+          "steps": [
+            {
+              "do": "read",
+              "css": ".download-spec-sheets li a.icon-spec-sheet",
+              "attr": "href",
+              "all": true,
+              "text": "^\\s*Install\\s*$"
+            }
+          ],
+          "instructions": "Per model li: link text 'Install' -> install instructions PDF (762363XX-revA.pdf style numbers). Record hrefs; never open.",
+          "verify": "PDF under /sites/default/files/",
+          "pitfalls": [],
+          "not_available_when": "some models show no Install link"
+        },
+        "drawing_cad": {
+          "steps": [
+            {
+              "do": "read",
+              "css": ".download-spec-sheets li a.icon-spec-sheet",
+              "attr": "href",
+              "all": true,
+              "text": "^\\s*(IES|Revit)\\s*$"
+            }
+          ],
+          "instructions": "Per model li: 'IES' -> <model>_IES.zip, 'Revit' -> <model>-rfa.zip. Record hrefs; never open.",
+          "verify": "zip under /sites/default/files/",
+          "pitfalls": [],
+          "not_available_when": "portable lamps and accessories have no IES"
+        },
+        "catalog": {
+          "steps": [
+            {
+              "do": "read",
+              "css": ".product-details-container a[href$=\".pdf\"], .component-content a[href$=\".pdf\"]",
+              "attr": "href",
+              "all": true,
+              "text": "(?i)guide|catalog|brochure"
+            }
+          ],
+          "instructions": "Line brochures/design guides linked in the page body, e.g. 'ACOUSTIC DESIGN GUIDE' on Celest pages. Site-wide catalogs are on /media/online-catalogs (not per product).",
+          "verify": "PDF named guide/catalog",
+          "pitfalls": [],
+          "not_available_when": "most pages: none (not_available_when)"
+        },
+        "certificate": {
+          "steps": [
+            {
+              "do": "read",
+              "css": ".download-spec-sheets a[href*=\"certif\" i]",
+              "attr": "href",
+              "all": true
+            }
+          ],
+          "instructions": "Not published as documents: listings are text in the Technical Specs 'Listings' row (Damp, Wet). Record as not published.",
+          "verify": "PDF certificate",
+          "pitfalls": [],
+          "not_available_when": "always (not published)"
+        }
+      }
+    }
+  ],
+  "not_published": {
+    "certificate": "listings are text only (spec-block 'Listings': Damp/Wet)",
+    "manual": "none",
+    "sds": "none",
+    "lifecycle": "not stated",
+    "children": "model rows are listed as sku series; orderable codes only in spec sheets",
+    "etim": "not on site"
+  }
+}

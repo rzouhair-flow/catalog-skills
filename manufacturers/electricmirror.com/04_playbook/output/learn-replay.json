@@ -1,0 +1,586 @@
+{
+ "report": {
+  "site": "https://electricmirror.com",
+  "pages": 6,
+  "unmatched_pages": [],
+  "variants": {
+   "product": {
+    "pages": 6,
+    "fields": {
+     "sku": "1/6",
+     "name": "6/6",
+     "category": "6/6",
+     "description": "6/6",
+     "image": "6/6",
+     "specs": "6/6",
+     "spec_sheet": "6/6",
+     "drawing_cad": "2/6"
+    }
+   }
+  },
+  "failing": {
+   "product.sku": [
+    {
+     "page": "https://electricmirror.com/luna-lighted-mirror-hospitality/",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    },
+    {
+     "page": "https://electricmirror.com/ambiance-led-mirrored-cabinet-residential/",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    },
+    {
+     "page": "https://electricmirror.com/element-lighted-mirror-hospitality/",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    }
+   ],
+   "product.drawing_cad": [
+    {
+     "page": "https://electricmirror.com/luna-lighted-mirror-hospitality/",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    },
+    {
+     "page": "https://electricmirror.com/ambiance-led-mirrored-cabinet-residential/",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    },
+    {
+     "page": "https://electricmirror.com/be2005-frame-lit-mirror-hospitality/",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    }
+   ]
+  },
+  "missing_instructions": [],
+  "html_only": true,
+  "page_and_robots_requests": 0,
+  "stopped": "",
+  "unattempted": 0,
+  "families": {},
+  "parts_with_parent": 0,
+  "spec_sources": {
+   "linked_spec_sheet_unproven": 6
+  }
+ },
+ "results": [
+  {
+   "url": "https://electricmirror.com/luna-lighted-mirror-hospitality/",
+   "variant": "product",
+   "children_kind": null,
+   "fields": {
+    "sku": [],
+    "name": [
+     "Luna™ Lighted Mirror"
+    ],
+    "category": [
+     "Hospitality"
+    ],
+    "description": [
+     "Experience the Luna™ LED Lighted Mirror by Electric Mirror® for hospitality—ambient glow, elegance, and grandeur for unforgettable spaces."
+    ],
+    "image": [
+     "https://electricmirror.com/wp-content/uploads/Luna-Lighted-Vanity-Mirror-72-01-living-space-lifestyle-3.webp"
+    ],
+    "specs": [
+     "Industry-leading lumen output for better lighting",
+     "Superior color rendering (CRI) for more natural, flattering, and softer light quality",
+     "High-density linear LED design for even light distribution",
+     "High-efficiency LEDs for best-in-class energy savings",
+     "Perimeter wall-glow ambient lighting with diffuser for a finished side view",
+     "OmegaMirror ™ corrosion-resistant, 480-hour CASS-tested proprietary mirror glass",
+     "Environmentally-leading, lead-free, copper-free mirror glass composition",
+     "Fast lead times",
+     "Easy installation",
+     "ADA compliant",
+     "JA8-2022 compliant",
+     "10-year limited warranty",
+     "Patent: www.electricmirror.com/patents",
+     "Made in America with U.S. and global components",
+     "Title 24 compliance 1 ",
+     "Ava ™ touch-tunable white + dimming technology 2, 3",
+     "Keen ™ one-touch energy-saving dimming technology 2, 3",
+     "Polaris ™ wire-free motion sensor nightlight technology 2, 3",
+     "Seamless ™ LED clock technology 2, 3",
+     "Vive ™ streaming audio technology 2, 3",
+     "Defogger 4",
+     "CCT: 2,700K / 3,000K / 3,500K / 4,000K / 5,000K 2",
+     "0-10V, phase/triac, or Dali dimming 2, 4",
+     "120VAC, 220—240VAC, or 277VAC power 2, 4",
+     "Custom sizes 2",
+     "1 Title 24 compliance requires 0-10V or forward-phase/triac dimming 2 Minimum order quantity required 3 See technology specification sheets for more details 4 May not be compatible with all upgrades and options",
+     "30” DIA x 1.63” D (762mm DIA x 41mm D)",
+     "36” DIA x 1.63” D (914mm DIA x 41mm D)",
+     "42” DIA x 1.63” D (1,067mm DIA x 41mm D)",
+     "48” DIA x 1.63” D (1,219mm DIA x 41mm D)",
+     "60” DIA x 1.63” D (1,524mm DIA x 41mm D)",
+     "Additional Notes: All mirrors must be installed in the W x H (width x height) orientation listed above; they cannot be installed in any other direction."
+    ],
+    "spec_sheet": [
+     "https://electricmirror.com/wp-content/uploads/Luna-Lighted-Vanity-Mirror-Spec-Sheet-v5.3-H.pdf"
+    ],
+    "drawing_cad": []
+   },
+   "trace": {
+    "sku": [
+     "read FAIL no matching HTML value"
+    ],
+    "name": [
+     "read ok"
+    ],
+    "category": [
+     "read ok"
+    ],
+    "description": [
+     "read ok"
+    ],
+    "image": [
+     "read ok"
+    ],
+    "specs": [
+     "read ok"
+    ],
+    "spec_sheet": [
+     "read ok"
+    ],
+    "drawing_cad": [
+     "read FAIL no matching HTML value"
+    ]
+   },
+   "spec_source": {
+    "source": "linked_spec_sheet_unproven",
+    "url": "https://electricmirror.com/wp-content/uploads/Luna-Lighted-Vanity-Mirror-Spec-Sheet-v5.3-H.pdf"
+   }
+  },
+  {
+   "url": "https://electricmirror.com/ambiance-led-mirrored-cabinet-residential/",
+   "variant": "product",
+   "children_kind": null,
+   "fields": {
+    "sku": [],
+    "name": [
+     "Ambiance™ LED Mirrored Cabinet"
+    ],
+    "category": [
+     "Residential"
+    ],
+    "description": [
+     "Ambiance™ Mirrored Cabinet by Electric Mirror® combines modern design, polished edges, and functionality for residential bathrooms."
+    ],
+    "image": [
+     "https://electricmirror.com/wp-content/uploads/EM-Ambiance-Mirrored-Cabinet-AMB-2340-RT.001.webp"
+    ],
+    "specs": [
+     "Copper-free, corrosion-resistant OmegaMirror™",
+     "Forward-facing task lighting in the mirror door",
+     "Forward-phase dimming",
+     "Matte silver aluminum cabinet body",
+     "Wide 140° door swing for optimized usage",
+     "Edge-guard protective trim around entire mirror door",
+     "Soft close, adjustable damping, and quiet landing",
+     "Easy-mount hinge system for simple installation",
+     "Mirrored interior with automatic top light",
+     "Integrated defogger and integrated night light",
+     "Adjustable glass shelves",
+     "Magnetic strip for small personal grooming tools",
+     "Surface mounting kit included",
+     "Two (2) electrical outlets with two (2) USB Type-A ports inside cabinet",
+     "400-hour CASS testing ensures suitability for high-moisture environments",
+     "Environmentally sustainable",
+     "Energy efficient",
+     "Easy installation",
+     "Title 24 compliant",
+     "3-year limited warranty",
+     "Patent: www.electricmirror.com/patents",
+     "Designed in America and sourced globally",
+     "Ganging Kit for installation of side-by-side mirrored cabinets",
+     "Right or left door swing",
+     "23.25″ W x 30.00″ H x 4.65″ D (590mm W x 762mm H x 118mm D)",
+     "AMB-2330-LT $2,387",
+     "AMB-2330-RT $2,387",
+     "23.25″ W x 40.00″ H x 4.65″ D (590mm W x 1,016mm H x 118mm D)",
+     "AMB-2340-LT $2,608",
+     "AMB-2340-RT $2,608",
+     "Additional Notes: All mirrors must be installed in the W x H (width x height) orientation listed above; they cannot be installed in any other direction.”"
+    ],
+    "spec_sheet": [
+     "https://electricmirror.com/wp-content/uploads/Ambiance-Spec-Sheet-v13.2-R.pdf"
+    ],
+    "drawing_cad": []
+   },
+   "trace": {
+    "sku": [
+     "read FAIL no matching HTML value"
+    ],
+    "name": [
+     "read ok"
+    ],
+    "category": [
+     "read ok"
+    ],
+    "description": [
+     "read ok"
+    ],
+    "image": [
+     "read ok"
+    ],
+    "specs": [
+     "read ok"
+    ],
+    "spec_sheet": [
+     "read ok"
+    ],
+    "drawing_cad": [
+     "read FAIL no matching HTML value"
+    ]
+   },
+   "spec_source": {
+    "source": "linked_spec_sheet_unproven",
+    "url": "https://electricmirror.com/wp-content/uploads/Ambiance-Spec-Sheet-v13.2-R.pdf"
+   }
+  },
+  {
+   "url": "https://electricmirror.com/be2005-frame-lit-mirror-hospitality/",
+   "variant": "product",
+   "children_kind": null,
+   "fields": {
+    "sku": [
+     "BE2005"
+    ],
+    "name": [
+     "BE2005"
+    ],
+    "category": [
+     "Hospitality",
+     "Bespoke Frame-Lit Mirrors"
+    ],
+    "description": [
+     "BE2005 Frame-Lit Mirror offers bespoke luxury for hospitality spaces with vivid illumination, custom frames, and energy efficiency."
+    ],
+    "image": [
+     "https://www.electricmirror.com/wp-content/uploads/BE2005-Frame-Lit-Mirror.webp"
+    ],
+    "specs": [
+     "Product ID: BE2005 Size: See spec sheet Frame finish shown: Antique Gold Leaf",
+     "Unmatched Longevity: OmegaMirror ™ glass protects for years against corrosion and black spots",
+     "Most Accurate Lighting: 90+ CRI provides the most accurate light color output available",
+     "Optimal Task Lighting: inward-facing task lighting for brilliant facial illumination",
+     "Eco-Friendly: lead-free and copper-free mirror",
+     "Highest Lux & Energy Saving: high-efficiency LED technology provides greater illuminance with half the power consumption of traditional LED lighted mirrors",
+     "Long Lifespan: LEDs deliver 54,000+ hours of light output",
+     "Easy Installation : uses power whip connected to a junction box controlled by a wall switch",
+     "Longest Warranty: 10-year limited warranty standard",
+     "Custom sizes",
+     "Touch dimming technology 1",
+     "Wall-glow ambient lighting",
+     "LED clock technology 1",
+     "Defogger",
+     "0-10V dimming",
+     "Forward-phase dimming 2",
+     "277V available 2",
+     "Title 24 compliance available",
+     "1 See technology specification sheets for more details. 2 May not be compatible with all upgrades and options."
+    ],
+    "spec_sheet": [
+     "https://electricmirror.com/wp-content/uploads/electricmirror.com-be2005-spec-sheet-mc-v1.1-1.pdf"
+    ],
+    "drawing_cad": []
+   },
+   "trace": {
+    "sku": [
+     "read ok"
+    ],
+    "name": [
+     "read ok"
+    ],
+    "category": [
+     "read ok"
+    ],
+    "description": [
+     "read ok"
+    ],
+    "image": [
+     "read ok"
+    ],
+    "specs": [
+     "read ok"
+    ],
+    "spec_sheet": [
+     "read ok"
+    ],
+    "drawing_cad": [
+     "read FAIL no matching HTML value"
+    ]
+   },
+   "spec_source": {
+    "source": "linked_spec_sheet_unproven",
+    "url": "https://electricmirror.com/wp-content/uploads/electricmirror.com-be2005-spec-sheet-mc-v1.1-1.pdf"
+   }
+  },
+  {
+   "url": "https://electricmirror.com/element-lighted-mirror-hospitality/",
+   "variant": "product",
+   "children_kind": null,
+   "fields": {
+    "sku": [],
+    "name": [
+     "Element™ Lighted Mirror"
+    ],
+    "category": [
+     "Hospitality"
+    ],
+    "description": [
+     "Element™ by Electric Mirror® is a hospitality lighted mirror with vertical LED bands, sleek ceiling mount, and modern design for lasting performance."
+    ],
+    "image": [
+     "https://electricmirror.com/wp-content/uploads/ELEMENT-scaled.webp"
+    ],
+    "specs": [
+     "Industry-leading lumen output for better task lighting",
+     "Superior color rendering (CRI) for more natural, flattering, and softer light quality",
+     "High-density linear LED design for even light distribution",
+     "High-efficiency LEDs for best-in-class energy savings",
+     "Forward-facing task lighting for ideal makeup application and grooming",
+     "OmegaMirror ™ corrosion-resistant, 480-hour CASS tested proprietary mirror glass",
+     "Environmentally-leading, lead-free, copper-free mirror glass composition",
+     "Adjustable bottom mounting bracket",
+     "Fast lead times",
+     "Easy installation",
+     "ADA compliant",
+     "JA8-2022 compliant",
+     "10-year limited warranty",
+     "Patent: www.electricmirror.com/patents",
+     "Made in America with U.S. and global components",
+     "Title 24 compliance 1",
+     "Keen™ one-touch energy-saving dimming technology 2, 3",
+     "Seamless™ LED clock technology 2, 3",
+     "Defogger",
+     "CCT: 2,700K",
+     "0-10V dimming",
+     "Forward-phase/triac dimming",
+     "277VAC power 4",
+     "Standard drop for 8’ or 9’ ceiling height 5",
+     "Custom drop length from ceiling 2",
+     "1 Title 24 compliance requires 0-10V or forward-phase/triac dimming 2 Minimum order quantity required 3 See technology specification sheets for more details 4 May not be compatible with all upgrades and options",
+     "24″ W x 36″ H x 2.75″ D (610mm W x 914mm H x 70mm D) 60” assembly height for 8’ ceiling**",
+     "24″ W x 36″ H x 2.75″ D (610mm W x 914mm H x 70mm D) 72” assembly height for 9’ ceiling**",
+     "30″ W x 42″ H x 2.75″ D (762mm W x 1,067mm H x 70mm D) 60” assembly height for 8’ ceiling**",
+     "30″ W x 42″ H x 2.75″ D (762mm W x 1,067mm H x 70mm D) 72” assembly height for 9’ ceiling**",
+     "Additional Notes: All mirrors must be installed in the W x H (width x height) orientation listed above; they cannot be installed in any other direction.",
+     "Element™ | 24″x36″ | IES file Element™ | 30″x42″ | IES file",
+     "Best-in-class illumination: 853 initial lumens/foot",
+     "Superior color rendering: 90+ CRI",
+     "High-density design: 54 LEDs/foot",
+     "High efficacy: 140 lumens/watt",
+     "Color temperature (CCT): 3,000K",
+     "LED L70 Lifespan: 52,000-hours",
+     "Extended longevity: replaceable LEDs"
+    ],
+    "spec_sheet": [
+     "https://electricmirror.com/wp-content/uploads/electricmirror.com-element-spec-sheet-h-v8.5.pdf"
+    ],
+    "drawing_cad": [
+     "https://electricmirror.com/wp-content/uploads/ELEMENT-24X36-D1-LSE-30K_IESNA2002-1.zip",
+     "https://electricmirror.com/wp-content/uploads/ELEMENT-30X42-LSE_IESNA2002.zip"
+    ]
+   },
+   "trace": {
+    "sku": [
+     "read FAIL no matching HTML value"
+    ],
+    "name": [
+     "read ok"
+    ],
+    "category": [
+     "read ok"
+    ],
+    "description": [
+     "read ok"
+    ],
+    "image": [
+     "read ok"
+    ],
+    "specs": [
+     "read ok"
+    ],
+    "spec_sheet": [
+     "read ok"
+    ],
+    "drawing_cad": [
+     "read ok"
+    ]
+   },
+   "spec_source": {
+    "source": "linked_spec_sheet_unproven",
+    "url": "https://electricmirror.com/wp-content/uploads/electricmirror.com-element-spec-sheet-h-v8.5.pdf"
+   }
+  },
+  {
+   "url": "https://electricmirror.com/ellura-lighted-mirror-commercial/",
+   "variant": "product",
+   "children_kind": null,
+   "fields": {
+    "sku": [],
+    "name": [
+     "Ellura™ Lighted Mirror"
+    ],
+    "category": [
+     "Commercial",
+     "Lighted Mirrors"
+    ],
+    "description": [
+     "Ellura™ Lighted Mirror adds soft illumination and sleek style to commercial bathrooms. Available in multiple sizes for modern vanity spaces."
+    ],
+    "image": [
+     "https://www.electricmirror.com/wp-content/uploads/Ellura-Lighted-Mirror-Commercial.webp"
+    ],
+    "specs": [
+     "Industry-leading lumen output for better lighting",
+     "Superior color rendering (CRI) for more natural, flattering, and softer light quality",
+     "High-density linear LED design for even light distribution",
+     "High-efficiency LEDs for best-in-class energy savings",
+     "Perimeter wall-glow ambient lighting with diffuser for a finished side view",
+     "OmegaMirror ™ corrosion-resistant, 480-hour CASS-tested proprietary mirror glass",
+     "Environmentally-leading, lead-free, copper-free mirror glass composition",
+     "Fast lead times",
+     "Easy installation",
+     "ADA compliant",
+     "JA8-2022 compliant",
+     "10-year limited warranty",
+     "Patent: www.electricmirror.com/patents",
+     "Made in America with U.S. and global components",
+     "Title 24 compliance 1",
+     "Ava ™ touch-tunable white + dimming technology 2, 3, 4",
+     "Keen ™ one-touch energy-saving dimming technology 2,3",
+     "Polaris ™ wire-free motion sensor nightlight technology 2, 3",
+     "Seamless ™ LED clock technology 2, 3",
+     "Vive ™ streaming audio technology 2, 3",
+     "Defogger 4",
+     "CCT: 2,700K / 3,000K / 3,500K / 4,000K / 5,000K 2",
+     "0-10V, phase/triac, or Dali dimming 2, 4",
+     "120VAC, 220—240VAC, or 277VAC power 4",
+     "Custom sizes 2",
+     "1 Title 24 compliance requires 0-10V or forward-phase/triac dimming. 2 Minimum order quantity required. 3 See technology specification sheets for more details. 4 May not be compatible with all upgrades and options.",
+     "20” W x 48” H x 1.63” D (508mm W x 1,219mm H x 41mm D)",
+     "20” W x 60” H x 1.63” D (508mm W x 1,524mm H x 41mm D)",
+     "Additional Notes: All mirrors must be installed in the W x H (width x height) orientation listed above; they cannot be installed in any other direction.",
+     "Ellura™ | 20″x48″ | IES file Ellura™ | 20″x60″ | IES file"
+    ],
+    "spec_sheet": [
+     "https://electricmirror.com/wp-content/uploads/Ellura-Lighted-Vanity-Mirror-Spec-Sheet-v1.5-C.pdf"
+    ],
+    "drawing_cad": [
+     "https://electricmirror.com/wp-content/uploads/ELLURA-20X48_IESNA2002.zip",
+     "https://electricmirror.com/wp-content/uploads/ELLURA-20X60_IESNA2002.zip"
+    ]
+   },
+   "trace": {
+    "sku": [
+     "read FAIL no matching HTML value"
+    ],
+    "name": [
+     "read ok"
+    ],
+    "category": [
+     "read ok"
+    ],
+    "description": [
+     "read ok"
+    ],
+    "image": [
+     "read ok"
+    ],
+    "specs": [
+     "read ok"
+    ],
+    "spec_sheet": [
+     "read ok"
+    ],
+    "drawing_cad": [
+     "read ok"
+    ]
+   },
+   "spec_source": {
+    "source": "linked_spec_sheet_unproven",
+    "url": "https://electricmirror.com/wp-content/uploads/Ellura-Lighted-Vanity-Mirror-Spec-Sheet-v1.5-C.pdf"
+   }
+  },
+  {
+   "url": "https://electricmirror.com/grace-makeup-mirror-hospitality/",
+   "variant": "product",
+   "children_kind": null,
+   "fields": {
+    "sku": [],
+    "name": [
+     "Grace™ Makeup Mirror"
+    ],
+    "category": [
+     "Hospitality"
+    ],
+    "description": [
+     "Grace™ by Electric Mirror® blends purity, simplicity, and elegance in a makeup mirror with 5X magnification for hospitality spaces."
+    ],
+    "image": [
+     "https://electricmirror.com/wp-content/uploads/Grace-Makeup-Mirror-H-C.webp"
+    ],
+    "specs": [
+     "Corrosion-resistant mirror glass",
+     "Up-and-down tilt",
+     "Side-to-side swivel with full pivot (wall mount only)",
+     "5X magnification",
+     "Suitable for damp bathroom environments",
+     "Easy installation",
+     "1-year limited warranty",
+     "Designed in the USA",
+     "Polished stainless finish standard, brushed stainless finish available",
+     "Wall mount standard; countertop available",
+     "1 Title 24 compliance requires 0-10V or forward-phase/triac dimming 2 Minimum order quantity required 3 See technology specification sheets for more details 4 May not be compatible with all upgrades and options",
+     "8″ W x 8″ H (203mm W x 203mm H)",
+     "Additional Notes: All mirrors must be installed in the W x H (width x height) orientation listed above; they cannot be installed in any other direction.”"
+    ],
+    "spec_sheet": [
+     "https://electricmirror.com/wp-content/uploads/Grace-Lighted-Makeup-Mirror-Spec-Sheet-v5.5-H.pdf"
+    ],
+    "drawing_cad": []
+   },
+   "trace": {
+    "sku": [
+     "read FAIL no matching HTML value"
+    ],
+    "name": [
+     "read ok"
+    ],
+    "category": [
+     "read ok"
+    ],
+    "description": [
+     "read ok"
+    ],
+    "image": [
+     "read ok"
+    ],
+    "specs": [
+     "read ok"
+    ],
+    "spec_sheet": [
+     "read ok"
+    ],
+    "drawing_cad": [
+     "read FAIL no matching HTML value"
+    ]
+   },
+   "spec_source": {
+    "source": "linked_spec_sheet_unproven",
+    "url": "https://electricmirror.com/wp-content/uploads/Grace-Lighted-Makeup-Mirror-Spec-Sheet-v5.5-H.pdf"
+   }
+  }
+ ]
+}

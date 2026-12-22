@@ -1,0 +1,67 @@
+{
+ "site": "https://www.southwire.com",
+ "pages": 7,
+ "unmatched_pages": [],
+ "variants": {
+  "Southwire part": {
+   "pages": 4,
+   "fields": {
+    "name": "4/4",
+    "category": "4/4",
+    "image": "4/4",
+    "specs": "2/4",
+    "spec_sheet": "4/4",
+    "sku": "4/4"
+   }
+  },
+  "Southwire family": {
+   "pages": 3,
+   "fields": {
+    "name": "3/3",
+    "category": "3/3",
+    "image": "3/3",
+    "specs": "3/3",
+    "spec_sheet": "3/3",
+    "sku": "3/3",
+    "children": "2/3",
+    "spec_rows": "3/3"
+   }
+  }
+ },
+ "failing": {
+  "Southwire family.children": [
+   {
+    "page": "https://www.southwire.com/wire-cable/bare-aluminum-overhead-transmission-distribution/acsr/p/SPEC80100",
+    "trace": [
+     "read FAIL no matching HTML value"
+    ]
+   }
+  ],
+  "Southwire part.specs": [
+   {
+    "page": "https://www.southwire.com/wire-cable/building-wire/rw90-copper-circuit-sizes-14-12-10-awg-/p/55791701",
+    "trace": [
+     "read FAIL no matching HTML value"
+    ]
+   },
+   {
+    "page": "https://www.southwire.com/wire-cable/building-wire/simpull-sup-sup-rwu90-copper-1000-volt/p/55697816",
+    "trace": [
+     "read FAIL no matching HTML value"
+    ]
+   }
+  ]
+ },
+ "missing_instructions": [],
+ "html_only": true,
+ "page_and_robots_requests": 0,
+ "stopped": "",
+ "unattempted": 0,
+ "families": {
+  "listed": 2
+ },
+ "parts_with_parent": 0,
+ "spec_sources": {
+  "linked_spec_sheet_unproven": 7
+ }
+}

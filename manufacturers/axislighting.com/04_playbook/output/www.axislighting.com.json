@@ -1,0 +1,195 @@
+{
+ "site": "https://www.axislighting.com",
+ "learned": "2026-12-13, lighting TBD lead (fixed proxy, Claude). Written from the 03 recipe (30 cached pages) and a walk-through of edge-2-pendant (Linear), sculpt-patterns (Patterns), beam-4-surface (QuickShip), cylinder-55 (Track insert, rendered: IES), stencil-creative-collection, sketch-overbed-surface (no install sheets). Category from the 54 family pages (02_discover/output/family-map.csv; no product page needed for it). IES Files are filled by the page's own script after load: only rendered captures carry them (skill-gaps G1).",
+ "navigation": {
+  "start": [
+   "https://www.axislighting.com/sitemaps-1-product-axisProducts-1-sitemap.xml"
+  ],
+  "product_links": {
+   "do": "read",
+   "css": "a[href*='/products/']",
+   "attr": "href",
+   "all": true
+  },
+  "instructions": "Product pages /products/<slug> are all in sitemaps-1-product-axisProducts-1-sitemap.xml (262; the same file lists 2075 cdn2 documents: skip them). Family pages /product-family/<slug> (54, productFamily sitemap) link 257 products; 1 (mri-flexible-ambient-1x1) is only on a family page. /fr/ is the French mirror: out of scope."
+ },
+ "variants": [
+  {
+   "name": "product",
+   "match": {
+    "url": "/products/[^/]+$",
+    "css": ".product-data__documents"
+   },
+   "fields": {
+    "sku": {
+     "steps": [
+      {
+       "do": "read",
+       "css": "script[type='application/ld+json']",
+       "extract": "\"sku\":\"([^\"]+)\""
+      }
+     ],
+     "instructions": "JSON-LD Product.sku (read the ld+json script text): the Axis series catalog prefix, e.g. ED2 (Edge 2 Pendant), CUBWLED (Cubic Wall), BBRLED. Orderable codes are built in the spec sheet ordering grid.",
+     "verify": "uppercase code that differs per page",
+     "pitfalls": [
+      "not a full orderable catalog number"
+     ],
+     "not_available_when": "never seen (30/30)",
+     "sku_kind": "series"
+    },
+    "name": {
+     "steps": [
+      {
+       "do": "read",
+       "css": ".product-data__title"
+      }
+     ],
+     "instructions": "Product title .product-data__title (the page has no h1), e.g. 'Edge 2 Pendant'; same as JSON-LD Product.name.",
+     "verify": "product name, not 'Axis Lighting'",
+     "pitfalls": [],
+     "not_available_when": "never seen"
+    },
+    "description": {
+     "steps": [
+      {
+       "do": "read",
+       "css": "script[type='application/ld+json']",
+       "extract": "\"@type\":\"Product\",\"description\":\"((?:[^\"\\\\]|\\\\.)+)\""
+      }
+     ],
+     "instructions": "JSON-LD Product.description (ld+json script text; one marketing paragraph, the untruncated meta description).",
+     "verify": "prose about this product",
+     "pitfalls": [],
+     "not_available_when": "never seen"
+    },
+    "category": {
+     "steps": [
+      {
+       "do": "read",
+       "css": ".product-data__subtitle"
+      },
+      {
+       "do": "read",
+       "css": ".product-data__categories-item",
+       "all": true
+      }
+     ],
+     "instructions": "Subtitle under the title is the product type (e.g. 'Linear'); category chips (Indoor / Outdoor / Healthcare). The family comes from family-map.csv (family page that links the product). BreadcrumbList is site furniture (Homepage > product).",
+     "verify": "type word and Indoor/Outdoor chip",
+     "pitfalls": [
+      "breadcrumb holds no category"
+     ],
+     "not_available_when": "6 accessory pages are in no family"
+    },
+    "image": {
+     "steps": [
+      {
+       "do": "read",
+       "css": "meta[property='og:image']",
+       "attr": "content",
+       "extract": "^([^?]+)"
+      }
+     ],
+     "instructions": "og:image = JSON-LD Product.image.url (cdn2 /image/Products/Product-images/<Family>/Thumbnails/_1200x630_.../<file>.jpg, query dropped). Record the URL; never download.",
+     "verify": "cdn2 product image URL naming the family",
+     "pitfalls": [
+      "feature icons (warranty, PoE logos) are not the product image"
+     ],
+     "not_available_when": "never seen"
+    },
+    "specs": {
+     "steps": [
+      {
+       "do": "read",
+       "css": ".product-data__key-spec--item",
+       "all": true
+      }
+     ],
+     "instructions": "'Key Specifications' list items: each li = name span + desc span (Light Distribution Direct, Indirect; Output Direct Up to 1000 lm/ft; Efficacy ...). Split name/desc on the two spans when parsing.",
+     "verify": "label + value about this product",
+     "pitfalls": [
+      "survey's th/td search misses it (skill-gaps G2)"
+     ],
+     "not_available_when": "accessory pages may have none"
+    },
+    "spec_sheet": {
+     "steps": [
+      {
+       "do": "read",
+       "css": ".product-data__documents a[href*='/Spec-Sheets/']",
+       "attr": "href",
+       "all": true
+      }
+     ],
+     "instructions": "Documents > Specification Sheets: cdn2 /Documentation/Spec-Sheets/<Family>/<CODE>.SPEC.pdf (several on some pages). Record hrefs; never open.",
+     "verify": "PDF under /Spec-Sheets/",
+     "pitfalls": [],
+     "not_available_when": "never seen"
+    },
+    "installation": {
+     "steps": [
+      {
+       "do": "read",
+       "css": ".product-data__documents a[href*='/Installation-Sheets/'], .product-data__documents a[href*='MOUNT.GUIDE']",
+       "attr": "href",
+       "all": true
+      }
+     ],
+     "instructions": "Documents > Installation Sheets (cdn2 /Documentation/Installation-Sheets/<Family>/...INST.pdf) plus mount guides listed under Related Documents (PENDANT.MOUNT.GUIDE, SEISMIC.MOUNT.GUIDE).",
+     "verify": "PDF under /Installation-Sheets/ or a *MOUNT.GUIDE.pdf",
+     "pitfalls": [
+      "BSL10LST / Bodine CSL10T3 emergency battery instruction sheets sit under Related Documents on most pages: option documents, not this product's install sheet"
+     ],
+     "not_available_when": "about 1 in 30 pages has no Installation Sheets group (e.g. sketch-overbed-surface)"
+    },
+    "catalog": {
+     "steps": [
+      {
+       "do": "read",
+       "css": ".product-data__documents a[href*='/Brochures/']",
+       "attr": "href",
+       "all": true
+      }
+     ],
+     "instructions": "Documents > Brochures: family brochure (cdn2 /Documentation/Brochures/<Family>.pdf) and the QuickShip+ catalogue on QuickShip products.",
+     "verify": "PDF under /Brochures/ inside .product-data__documents",
+     "pitfalls": [
+      "the header link 'QuickShip+ Catagolue' is on every page: read only inside .product-data__documents"
+     ],
+     "not_available_when": "about 1 in 4 pages"
+    },
+    "drawing_cad": {
+     "steps": [
+      {
+       "do": "read",
+       "css": "#iesResults [data-url], .product-data__documents [data-url*='/BIM-Files/']",
+       "attr": "data-url",
+       "all": true
+      }
+     ],
+     "instructions": "IES Files list (#iesResults, buttons with data-url = cdn2 /Documentation/IES-Files/<Family>/<...>.ies; filled by the page's script after load, so only rendered captures carry it) and BIM File (cdn2 /Documentation/BIM-Files/<Family>/<...>_Revit.zip).",
+     "verify": ".ies or Revit .zip under cdn2 /Documentation/",
+     "pitfalls": [
+      "fetched (unrendered) HTML shows a loader and no IES links: not proof of absence"
+     ],
+     "not_available_when": "IES on about 1 in 3 rendered pages; BIM on 25/30"
+    },
+    "certificate": {
+     "steps": [],
+     "instructions": "not published per product: only a site-wide Certifications page in the menu; no UL/CSA/declaration document in any product's documents.",
+     "verify": "none",
+     "pitfalls": [],
+     "not_available_when": "always"
+    }
+   }
+  }
+ ],
+ "not_published": {
+  "certificate": "no per-product certificate document (site-wide /certifications page only)",
+  "manual": "none",
+  "sds": "none",
+  "lifecycle": "not stated",
+  "children": "no part list; options in the spec sheet ordering grid",
+  "etim": "not on site"
+ }
+}

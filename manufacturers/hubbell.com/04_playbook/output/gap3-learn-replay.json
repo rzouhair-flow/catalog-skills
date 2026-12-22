@@ -1,0 +1,1848 @@
+{
+ "report": {
+  "site": "https://www.hubbell.com",
+  "pages": 34,
+  "unmatched_pages": [
+   "https://www.hubbell.com/hubbell/en/products/data-communications/antennaapenclosure-mounts/pole-mount-kits/c/15647862",
+   "https://www.hubbell.com/hubbell/en/products/data-communications/antennaapenclosure-mounts/tripod-mounts/c/15647861"
+  ],
+  "variants": {
+   "single_part": {
+    "pages": 8,
+    "fields": {
+     "sku": "8/8",
+     "name": "8/8",
+     "category": "8/8",
+     "image": "8/8",
+     "specs": "8/8",
+     "spec_sheet": "8/8",
+     "installation": "5/8",
+     "drawing_cad": "2/8",
+     "certificate": "1/8",
+     "sds": "1/8",
+     "catalog": "5/8",
+     "description": "8/8"
+    }
+   },
+   "category_landing": {
+    "pages": 20,
+    "fields": {
+     "name": "20/20",
+     "description": "0/20"
+    }
+   },
+   "family": {
+    "pages": 4,
+    "fields": {
+     "name": "4/4",
+     "spec_sheet": "4/4",
+     "children": "0/4",
+     "image": "4/4",
+     "category": "4/4",
+     "specs": "4/4",
+     "installation": "3/4",
+     "drawing_cad": "0/4",
+     "certificate": "3/4",
+     "sds": "2/4",
+     "catalog": "3/4",
+     "description": "4/4"
+    }
+   }
+  },
+  "failing": {
+   "single_part.installation": [
+    {
+     "page": "https://www.hubbell.com/acceltex/en/products/universal-ap-l-bracket-wall-mount-with-cover-v4-white/p/17888724",
+     "trace": [
+      "read FAIL no matching HTML value",
+      "read FAIL no matching HTML value"
+     ]
+    },
+    {
+     "page": "https://www.hubbell.com/bryant/en/products/switches-and-lighting-controls-industrial-grade-toggle-switches-manual-motor-controllers-three-pole-60a-600v-ac-front-wired-black/p/157002",
+     "trace": [
+      "read FAIL no matching HTML value",
+      "read FAIL no matching HTML value"
+     ]
+    },
+    {
+     "page": "https://www.hubbell.com/hubbellpowersystems/en/products/replacement-cutter-head-for-c4030689-and-c4030690/p/3208412",
+     "trace": [
+      "read FAIL no matching HTML value",
+      "read FAIL no matching HTML value"
+     ]
+    }
+   ],
+   "single_part.drawing_cad": [
+    {
+     "page": "https://www.hubbell.com/acceltex/en/products/universal-ap-l-bracket-wall-mount-with-cover-v4-white/p/17888724",
+     "trace": [
+      "read FAIL no matching HTML value",
+      "read FAIL no matching HTML value"
+     ]
+    },
+    {
+     "page": "https://www.hubbell.com/bryant/en/products/switches-and-lighting-controls-industrial-grade-toggle-switches-manual-motor-controllers-three-pole-60a-600v-ac-front-wired-black/p/157002",
+     "trace": [
+      "read FAIL no matching HTML value",
+      "read FAIL no matching HTML value"
+     ]
+    },
+    {
+     "page": "https://www.hubbell.com/gai-tronics/en/products/pageparty-series-plant-pagingintercom-station/p/2142673",
+     "trace": [
+      "read FAIL no matching HTML value",
+      "read FAIL no matching HTML value"
+     ]
+    }
+   ],
+   "single_part.certificate": [
+    {
+     "page": "https://www.hubbell.com/acceltex/en/products/universal-ap-l-bracket-wall-mount-with-cover-v4-white/p/17888724",
+     "trace": [
+      "read FAIL no matching HTML value",
+      "read FAIL no matching HTML value"
+     ]
+    },
+    {
+     "page": "https://www.hubbell.com/bryant/en/products/switches-and-lighting-controls-industrial-grade-toggle-switches-manual-motor-controllers-three-pole-60a-600v-ac-front-wired-black/p/157002",
+     "trace": [
+      "read FAIL no matching HTML value",
+      "read FAIL no matching HTML value"
+     ]
+    },
+    {
+     "page": "https://www.hubbell.com/gai-tronics/en/products/pageparty-series-plant-pagingintercom-station/p/2142673",
+     "trace": [
+      "read FAIL no matching HTML value",
+      "read FAIL no matching HTML value"
+     ]
+    }
+   ],
+   "single_part.sds": [
+    {
+     "page": "https://www.hubbell.com/acceltex/en/products/universal-ap-l-bracket-wall-mount-with-cover-v4-white/p/17888724",
+     "trace": [
+      "read FAIL no matching HTML value",
+      "read FAIL no matching HTML value"
+     ]
+    },
+    {
+     "page": "https://www.hubbell.com/bryant/en/products/switches-and-lighting-controls-industrial-grade-toggle-switches-manual-motor-controllers-three-pole-60a-600v-ac-front-wired-black/p/157002",
+     "trace": [
+      "read FAIL no matching HTML value",
+      "read FAIL no matching HTML value"
+     ]
+    },
+    {
+     "page": "https://www.hubbell.com/gai-tronics/en/products/pageparty-series-plant-pagingintercom-station/p/2142673",
+     "trace": [
+      "read FAIL no matching HTML value",
+      "read FAIL no matching HTML value"
+     ]
+    }
+   ],
+   "single_part.catalog": [
+    {
+     "page": "https://www.hubbell.com/acceltex/en/products/universal-ap-l-bracket-wall-mount-with-cover-v4-white/p/17888724",
+     "trace": [
+      "read FAIL no matching HTML value",
+      "read FAIL no matching HTML value"
+     ]
+    },
+    {
+     "page": "https://www.hubbell.com/gai-tronics/en/products/pageparty-series-plant-pagingintercom-station/p/2142673",
+     "trace": [
+      "read FAIL no matching HTML value",
+      "read FAIL no matching HTML value"
+     ]
+    },
+    {
+     "page": "https://www.hubbell.com/hubbell/en/products/ev-charging-cable-overhead-retractable-reel/p/12519756",
+     "trace": [
+      "read FAIL no matching HTML value",
+      "read FAIL no matching HTML value"
+     ]
+    }
+   ],
+   "category_landing.description": [
+    {
+     "page": "https://www.hubbell.com/bryant/en/products/electrical-electronic/marine-products/cl/2144290",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    },
+    {
+     "page": "https://www.hubbell.com/bryant/en/products/electrical-electronic/wiring-devices/residential-devices/special-use-products/c/2266250",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    },
+    {
+     "page": "https://www.hubbell.com/hubbell/en/products/data-communications/adss-hardware/suspensions/c/2862177",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    }
+   ],
+   "family.children": [
+    {
+     "page": "https://www.hubbell.com/hawke/en/products/121-cable-gland/p/3913704",
+     "trace": []
+    },
+    {
+     "page": "https://www.hubbell.com/hawke/en/products/501453univ-ex-d-ex-e-cable-gland/p/3913696",
+     "trace": []
+    },
+    {
+     "page": "https://www.hubbell.com/hawke/en/products/753-cable-gland-for-north-america/p/3913720",
+     "trace": []
+    }
+   ],
+   "family.drawing_cad": [
+    {
+     "page": "https://www.hubbell.com/hawke/en/products/121-cable-gland/p/3913704",
+     "trace": [
+      "read FAIL no matching HTML value",
+      "read FAIL no matching HTML value"
+     ]
+    },
+    {
+     "page": "https://www.hubbell.com/hawke/en/products/501453univ-ex-d-ex-e-cable-gland/p/3913696",
+     "trace": [
+      "read FAIL no matching HTML value",
+      "read FAIL no matching HTML value"
+     ]
+    },
+    {
+     "page": "https://www.hubbell.com/hawke/en/products/753-cable-gland-for-north-america/p/3913720",
+     "trace": [
+      "read FAIL no matching HTML value",
+      "read FAIL no matching HTML value"
+     ]
+    }
+   ],
+   "family.sds": [
+    {
+     "page": "https://www.hubbell.com/hawke/en/products/501453univ-ex-d-ex-e-cable-gland/p/3913696",
+     "trace": [
+      "read FAIL no matching HTML value",
+      "read FAIL no matching HTML value"
+     ]
+    },
+    {
+     "page": "https://www.hubbell.com/hubbellpowersystems/en/products/double-center-side-break-switch-aluminum-atr/p/2359098",
+     "trace": [
+      "read FAIL no matching HTML value",
+      "read FAIL no matching HTML value"
+     ]
+    }
+   ],
+   "family.installation": [
+    {
+     "page": "https://www.hubbell.com/hubbellpowersystems/en/products/double-center-side-break-switch-aluminum-atr/p/2359098",
+     "trace": [
+      "read FAIL no matching HTML value",
+      "read FAIL no matching HTML value"
+     ]
+    }
+   ],
+   "family.certificate": [
+    {
+     "page": "https://www.hubbell.com/hubbellpowersystems/en/products/double-center-side-break-switch-aluminum-atr/p/2359098",
+     "trace": [
+      "read FAIL no matching HTML value",
+      "read FAIL no matching HTML value"
+     ]
+    }
+   ],
+   "family.catalog": [
+    {
+     "page": "https://www.hubbell.com/hubbellpowersystems/en/products/double-center-side-break-switch-aluminum-atr/p/2359098",
+     "trace": [
+      "read FAIL no matching HTML value",
+      "read FAIL no matching HTML value"
+     ]
+    }
+   ]
+  },
+  "missing_instructions": [],
+  "html_only": true,
+  "page_and_robots_requests": 0,
+  "stopped": "",
+  "unattempted": 0,
+  "families": {},
+  "parts_with_parent": 0,
+  "spec_sources": {
+   "linked_spec_sheet_unproven": 12,
+   "none": 22
+  }
+ },
+ "results": [
+  {
+   "url": "https://www.hubbell.com/acceltex/en/products/universal-ap-l-bracket-wall-mount-with-cover-v4-white/p/17888724",
+   "variant": "single_part",
+   "children_kind": null,
+   "fields": {
+    "sku": [
+     "ATS-04268"
+    ],
+    "name": [
+     "Universal AP L-Bracket Wall Mount with Cover, V4, White"
+    ],
+    "category": [
+     "Data & Communications",
+     "Antenna/AP/Enclosure Mounts",
+     "AP Mounts"
+    ],
+    "image": [
+     "https://hubbellcdn.com/prodimage515/ATS_ATS04268_APLBracketWHT_PRIMARY_515.webp"
+    ],
+    "specs": [
+     "Application Indoors",
+     "Catalog Number ATS-04268",
+     "Color White",
+     "Compatibility Arista C-230 Arista C-330 Arista C-360 Arista C-460 Aruba/HP AP-535 Aruba/HP AP-555 Aruba/HP AP615 Aruba/HP AP-635 Aruba/HP AP-655 Aruba/HP AP-735 Cisco Catalyst 9120AXI Cisco Catalyst 9130AXI Cisco Catalyst 9136i Cisco CW9164 Cisco CW9166 Cisco Meraki MR46 Cisco MR56 Cisco MR57 Mist AP24 Mist AP32 Mist AP34 Mist AP45 Mist AP47 Mist AP47D",
+     "Material Steel",
+     "UPC 662620447230",
+     "Dimensions 9.8 in x 7.4 in x 5.2 in",
+     "Height 5.2 in",
+     "Length 9.8 in",
+     "Weight 2.45 lb",
+     "Width 7.4 in"
+    ],
+    "spec_sheet": [
+     "https:\\u002F\\u002Fhubbellcdn.com\\u002Fspecsheet\\u002FEP-ACC-SPEC-EN-03650.pdf"
+    ],
+    "installation": [],
+    "drawing_cad": [],
+    "certificate": [],
+    "sds": [],
+    "catalog": [],
+    "description": [
+     "ATS-04268 (former catalog number ATS-APLBKT-COV-UNIV1-V4-WHT). The AccelTex Solutions AP L-Bracket Wall Mount with Cover allows an AP to be mounted on a wall while still maintaining the preferred horizontal orientation to the ground. The cover is easily removed and hides cabling and power cords running to the AP - creating a very aesthetically pleasing solution for indoor AP mounting. The AP snaps into place by fitting the AP mounting feed into pre-defined keyholes in the mount."
+    ]
+   },
+   "trace": {
+    "sku": [
+     "read ok"
+    ],
+    "name": [
+     "read ok"
+    ],
+    "category": [
+     "read ok"
+    ],
+    "image": [
+     "read ok"
+    ],
+    "specs": [
+     "read ok"
+    ],
+    "spec_sheet": [
+     "read FAIL no matching HTML value",
+     "read ok"
+    ],
+    "installation": [
+     "read FAIL no matching HTML value",
+     "read FAIL no matching HTML value"
+    ],
+    "drawing_cad": [
+     "read FAIL no matching HTML value",
+     "read FAIL no matching HTML value"
+    ],
+    "certificate": [
+     "read FAIL no matching HTML value",
+     "read FAIL no matching HTML value"
+    ],
+    "sds": [
+     "read FAIL no matching HTML value",
+     "read FAIL no matching HTML value"
+    ],
+    "catalog": [
+     "read FAIL no matching HTML value",
+     "read FAIL no matching HTML value"
+    ],
+    "description": [
+     "read ok"
+    ]
+   },
+   "spec_source": {
+    "source": "linked_spec_sheet_unproven",
+    "url": "https:\\u002F\\u002Fhubbellcdn.com\\u002Fspecsheet\\u002FEP-ACC-SPEC-EN-03650.pdf"
+   }
+  },
+  {
+   "url": "https://www.hubbell.com/bryant/en/products/electrical-electronic/marine-products/cl/2144290",
+   "variant": "category_landing",
+   "children_kind": null,
+   "fields": {
+    "name": [
+     "Marine Products"
+    ],
+    "description": []
+   },
+   "trace": {
+    "name": [
+     "read ok"
+    ],
+    "description": [
+     "read FAIL no matching HTML value"
+    ]
+   }
+  },
+  {
+   "url": "https://www.hubbell.com/bryant/en/products/electrical-electronic/wiring-devices/residential-devices/special-use-products/c/2266250",
+   "variant": "category_landing",
+   "children_kind": null,
+   "fields": {
+    "name": [
+     "Special Use Products"
+    ],
+    "description": []
+   },
+   "trace": {
+    "name": [
+     "read ok"
+    ],
+    "description": [
+     "read FAIL no matching HTML value"
+    ]
+   }
+  },
+  {
+   "url": "https://www.hubbell.com/bryant/en/products/switches-and-lighting-controls-industrial-grade-toggle-switches-manual-motor-controllers-three-pole-60a-600v-ac-front-wired-black/p/157002",
+   "variant": "single_part",
+   "children_kind": null,
+   "fields": {
+    "sku": [
+     "60003FWD"
+    ],
+    "name": [
+     "Switches and Lighting Controls, Industrial Grade, Toggle Switches, Manual Motor Controllers, Three Pole, 60A 600V AC, Front Wired, Black"
+    ],
+    "category": [
+     "Electrical & Electronic",
+     "Wiring Devices",
+     "Switched Disconnects",
+     "Box or Panel Mount"
+    ],
+    "image": [
+     "https://hubbellcdn.com/prodimage515/WBP_60003FWD_PRODIMAGE_515.webp"
+    ],
+    "specs": [
+     "Catalog Number 60003FWD",
+     "Environmental Conditions Indoor Dry Unless Protected By Additional Means",
+     "Item Type Open Switch",
+     "Load Capacity Inductive",
+     "Material - Mounting Hardware Screw Mounting",
+     "OEM Brand Name Hubbell Bryant",
+     "Operating Cycles 10,000 Cycles Minimum",
+     "Operating Temperature Minimum Continuous -40 Deg C without Impact",
+     "Product Family Standard Toggle",
+     "Style Motor Controller/Disconnect",
+     "Type Front Wire",
+     "UPC 781786631755",
+     "Display Size Standard Sized Product",
+     "Amperage Rating 60 A",
+     "Connectivity Pressure Terminal Screws",
+     "Current / Amperage Rating 60 A",
+     "Current Rating 60 A",
+     "Phase Three Phase",
+     "Voltage Rating 600V AC kV",
+     "Voltage Rating Description 600V AC kV",
+     "Wattage 36000 W",
+     "Number Of Poles 3 Pole",
+     "Carton Quantity 10"
+    ],
+    "spec_sheet": [
+     "https:\\u002F\\u002Fhubbellcdn.com\\u002Fspecsheet\\u002FBRY-60003FWD-SPEC-EN.pdf"
+    ],
+    "installation": [],
+    "drawing_cad": [],
+    "certificate": [],
+    "sds": [],
+    "catalog": [
+     "https:\\u002F\\u002Fhubbellcdn.com\\u002Fcatalogfull\\u002FBRY_Bryant_FullCatalog.pdf"
+    ],
+    "description": [
+     "Switches and Lighting Controls, Industrial Grade, Toggle Switches, Manual Motor Controllers, Three Pole, 60A 600V AC, Front Wired, Black"
+    ]
+   },
+   "trace": {
+    "sku": [
+     "read ok"
+    ],
+    "name": [
+     "read ok"
+    ],
+    "category": [
+     "read ok"
+    ],
+    "image": [
+     "read ok"
+    ],
+    "specs": [
+     "read ok"
+    ],
+    "spec_sheet": [
+     "read FAIL no matching HTML value",
+     "read ok"
+    ],
+    "installation": [
+     "read FAIL no matching HTML value",
+     "read FAIL no matching HTML value"
+    ],
+    "drawing_cad": [
+     "read FAIL no matching HTML value",
+     "read FAIL no matching HTML value"
+    ],
+    "certificate": [
+     "read FAIL no matching HTML value",
+     "read FAIL no matching HTML value"
+    ],
+    "sds": [
+     "read FAIL no matching HTML value",
+     "read FAIL no matching HTML value"
+    ],
+    "catalog": [
+     "read FAIL no matching HTML value",
+     "read ok"
+    ],
+    "description": [
+     "read ok"
+    ]
+   },
+   "spec_source": {
+    "source": "linked_spec_sheet_unproven",
+    "url": "https:\\u002F\\u002Fhubbellcdn.com\\u002Fspecsheet\\u002FBRY-60003FWD-SPEC-EN.pdf"
+   }
+  },
+  {
+   "url": "https://www.hubbell.com/gai-tronics/en/products/pageparty-series-plant-pagingintercom-station/p/2142673",
+   "variant": "single_part",
+   "children_kind": null,
+   "fields": {
+    "sku": [
+     "7105-104"
+    ],
+    "name": [
+     "Page/Party® Station, Subset/Deskedge, Multi-Party, 120 VAC"
+    ],
+    "category": [
+     "Data & Communications",
+     "Paging & Intercom",
+     "Page/Party®",
+     "Page/Party Desk-edge Stations"
+    ],
+    "image": [
+     "https://hubbellcdn.com/prodimage515/SKU-7105-104_515.webp"
+    ],
+    "specs": [
+     "Catalog Number 7105-104",
+     "Color Gray",
+     "Material Steel",
+     "Output Level Speaker 8 / 16 Ohm",
+     "Power 12 W",
+     "Product Type Remote Deskedge Handset/Speaker Stations",
+     "Series Page/Party® Series",
+     "Signal Type Analog",
+     "Weather Rating Indoor",
+     "Weight 14.1 lb",
+     "Input Voltage 120 VAC",
+     "Signal 33 Ohm",
+     "Certified Listed UL",
+     "Hazardous Rating(s) UL Div 2"
+    ],
+    "spec_sheet": [
+     "https:\\u002F\\u002Fhubbellcdn.com\\u002Fspecsheet\\u002FGTC-7105104-SPEC-EN.pdf"
+    ],
+    "installation": [
+     "https:\\u002F\\u002Fhubbellcdn.com\\u002Finstallationmanuals\\u002FGTC_42004-139_IOM_EN.pdf"
+    ],
+    "drawing_cad": [],
+    "certificate": [],
+    "sds": [],
+    "catalog": [],
+    "description": [
+     "Desk-Edge Handset/Speaker Station, Multi-Party; consists of: Amplifier (Model 723-001), Enclosure (Model 7245-004), Subset (Model 7115-102)"
+    ]
+   },
+   "trace": {
+    "sku": [
+     "read ok"
+    ],
+    "name": [
+     "read ok"
+    ],
+    "category": [
+     "read ok"
+    ],
+    "image": [
+     "read ok"
+    ],
+    "specs": [
+     "read ok"
+    ],
+    "spec_sheet": [
+     "read FAIL no matching HTML value",
+     "read ok"
+    ],
+    "installation": [
+     "read FAIL no matching HTML value",
+     "read ok"
+    ],
+    "drawing_cad": [
+     "read FAIL no matching HTML value",
+     "read FAIL no matching HTML value"
+    ],
+    "certificate": [
+     "read FAIL no matching HTML value",
+     "read FAIL no matching HTML value"
+    ],
+    "sds": [
+     "read FAIL no matching HTML value",
+     "read FAIL no matching HTML value"
+    ],
+    "catalog": [
+     "read FAIL no matching HTML value",
+     "read FAIL no matching HTML value"
+    ],
+    "description": [
+     "read ok"
+    ]
+   },
+   "spec_source": {
+    "source": "linked_spec_sheet_unproven",
+    "url": "https:\\u002F\\u002Fhubbellcdn.com\\u002Fspecsheet\\u002FGTC-7105104-SPEC-EN.pdf"
+   }
+  },
+  {
+   "url": "https://www.hubbell.com/hawke/en/products/121-cable-gland/p/3913704",
+   "variant": "family",
+   "children_kind": "listed",
+   "fields": {
+    "name": [
+     "ICG/653/UNIV/L | Ex d & Ex e | Cable Gland"
+    ],
+    "spec_sheet": [
+     "https:\\u002F\\u002Fhubbellcdn.com\\u002Fspecsheet\\u002FHHI-HKE-SPEC-UK-03958.pdf"
+    ],
+    "children": [],
+    "image": [
+     "https://hubbellcdn.com/prodimage515/ICG 653 UNIV Full_515.jpg"
+    ],
+    "category": [
+     "Electrical & Electronic",
+     "Cable Glands",
+     "Hazardous Location"
+    ],
+    "specs": [
+     "Application Hazardous Areas Zone 1, Zone 21, Zone 2, Zone 22",
+     "Ingress Protection IP66, IP67, IP68 (30 metres for 7 days, special instruction apply) IP69 to IEC/EN 60529 NEMA 4X Deluge Protection to DTS01",
+     "Material Manufactured in Brass, Nickel Plated Brass or 316L Stainless Steel",
+     "Operating Temperature -60°C to +80 °C",
+     "Series Cable Glands for Group II Hazardous Areas Series",
+     "ATEX File Number CML 18ATEX1268X, CML 19ATEX4507 (Ex nR)",
+     "Certification ATEX: CML 18ATEX1268X / CML 19ATEX4507 (Ex nR) CCC: 2020312313000317 cCSAus: 1024328 DNV: TAE0000BS EAC: KZ 7100841.01.01.03125 EQM: 20-11-27224/Q20-11-000979/NB0007 IECEx: CML 18.0131X / CML 21.0012X (Ex nR) Inmetro: IEx 14.0272X KCs: 17-KA4BO-0159X to 0167X PESO: P450038 SONCAP: LCOGB049552-0500 UKEx: CML 21UKEX1132X / CML 21UKEX4133X (Ex nR)",
+     "CSA File Number 1024328",
+     "Hazardous Rating(s) Ex II 2GD Ex db IIC Gb Ex eb IIC Gb Ex nR IIC Gc Ex tb IIIC Db Class I Div 1 ABCD Class II Div 2 EFG and Class III Class I, Zone I, AEx db IIC Gb AEx eb IIC Gb Zone 21, AEx tb IIIC Db",
+     "IECEx File Number CML 18.0131X",
+     "Industry Standard(s) IEC/EN 62444 (Anchorage Type D) IEC/EN 60079-0, 1, 7, 15, 31 CSA 60079-0, 1, 7, 31 CSA C22.2 No. 0-10, CSA C22.2 No. 174-18 UL2225 UL1203 UL514B",
+     "Ratings IK10 to IEC 62262"
+    ],
+    "installation": [
+     "https:\\u002F\\u002Fhubbellcdn.com\\u002Finstallationmanuals\\u002FAI2028_Drain_Wire_Prep.pdf"
+    ],
+    "drawing_cad": [],
+    "certificate": [
+     "https:\\u002F\\u002Fhubbellcdn.com\\u002Fcertificationdoc\\u002FABS_19-LD1876514-1-PDA.pdf"
+    ],
+    "sds": [
+     "https:\\u002F\\u002Fhubbellcdn.com\\u002Fmsds\\u002FMSDS Express Resin Part A.pdf"
+    ],
+    "catalog": [
+     "https:\\u002F\\u002Fhubbellcdn.com\\u002Fcatalogfull\\u002FHHI-HKE-Mult-CABLE-GLANDS-PART-CODE-LOGIC-SUPPLEMENT-BR-2022 STAND ALONE.pdf"
+    ],
+    "description": [
+     "The ICG/653/Universal Cable Gland is a Group II certified barrier cable gland suitable for installation in Zone 1/21 and Zone 2/22 hazardous areas.Dual Certified ATEX/IECEx (along with many more) for use in Increased Safety (Exe), Flameproof (Exd), Restricted Breathing (ExnR) and Dust (Ext) Zone protection concepts. Integral grounding ring suitable for single wire armour ‘W’, wire braid ‘X’ and tape armour ‘Z’. Suitable for both elastomer and plastic insulated cables, and particularly for cables which have a lead inner sheath. The gland features a unique fully inspectable transparent elastomeric compound chamber The gland also provides an elastomeric seal on the cable inner sheath, and a low smoke, zero halogen IP and retention seal onto the cable outer sheath."
+    ]
+   },
+   "trace": {
+    "name": [
+     "read ok"
+    ],
+    "spec_sheet": [
+     "read FAIL no matching HTML value",
+     "read ok"
+    ],
+    "children": [],
+    "image": [
+     "read ok"
+    ],
+    "category": [
+     "read ok"
+    ],
+    "specs": [
+     "read ok"
+    ],
+    "installation": [
+     "read FAIL no matching HTML value",
+     "read ok"
+    ],
+    "drawing_cad": [
+     "read FAIL no matching HTML value",
+     "read FAIL no matching HTML value"
+    ],
+    "certificate": [
+     "read FAIL no matching HTML value",
+     "read ok"
+    ],
+    "sds": [
+     "read FAIL no matching HTML value",
+     "read ok"
+    ],
+    "catalog": [
+     "read FAIL no matching HTML value",
+     "read ok"
+    ],
+    "description": [
+     "read ok"
+    ]
+   },
+   "spec_source": {
+    "source": "linked_spec_sheet_unproven",
+    "url": "https:\\u002F\\u002Fhubbellcdn.com\\u002Fspecsheet\\u002FHHI-HKE-SPEC-UK-03958.pdf"
+   }
+  },
+  {
+   "url": "https://www.hubbell.com/hawke/en/products/153rac-industrial-cable-gland/p/7005673",
+   "variant": "single_part",
+   "children_kind": null,
+   "fields": {
+    "sku": [
+     "153/RAC"
+    ],
+    "name": [
+     "153/RAC Industrial Cable Gland"
+    ],
+    "category": [
+     "Electrical & Electronic",
+     "Cable Glands",
+     "Industrial Location"
+    ],
+    "image": [
+     "https://hubbellcdn.com/prodimage515/153 RAC Full_515.jpg"
+    ],
+    "specs": [
+     "Application Industrial Applications",
+     "Catalog Number 153/RAC",
+     "Ingress Protection IP66, IP67 to IEC/EN 60529 NEMA 4X Deluge Protection to DTS01",
+     "Material Manufactured in Brass, Nickel Plated Brass or 316L Stainless Steel",
+     "Operating Temperature -60°C to +100 °C",
+     "Series Industrial Cable Glands Series",
+     "Certification Ingress Protection: IP66, IP67 to IEC/EN 60529 and NEMA 4X Enclosure Protection: IK10 to IEC 62262 Deluge Protection: DTS01 Construction & Test Standards: IEC/EN 62444 (Anchorage Type D)",
+     "Industry Standard(s) IEC/EN 62444 (Anchorage Type D)",
+     "Non Hazardous Location BS EN 62444:2013, BS 6121: Part 1 Type E1W, E1X, E1Y and E1Z",
+     "Ratings IK10 to IEC 62262"
+    ],
+    "spec_sheet": [
+     "https:\\u002F\\u002Fhubbellcdn.com\\u002Fspecsheet\\u002FHHI-HKE-SPEC-UK-02522.pdf"
+    ],
+    "installation": [
+     "https:\\u002F\\u002Fhubbellcdn.com\\u002Finstallationmanuals\\u002FAI399_153_RAC.pdf"
+    ],
+    "drawing_cad": [],
+    "certificate": [
+     "https:\\u002F\\u002Fhubbellcdn.com\\u002Fcertificationdoc\\u002F25-0354369-PDA.pdf"
+    ],
+    "sds": [],
+    "catalog": [
+     "https:\\u002F\\u002Fhubbellcdn.com\\u002Fcatalogfull\\u002FHHI-HKE-Mult-CABLE-GLANDS-PART-CODE-LOGIC-SUPPLEMENT-BR-2022 STAND ALONE.pdf"
+    ],
+    "description": [
+     "The 153/RAC Cable Gland is a robust industrial cable gland for indoor or outdoor use. Designed for use with single wire armour, wire braid, steel tape armour, elastomer and plastic insulated cables. The gland provides a low smoke, zero halogen IP and retention seal onto the cable outer sheath."
+    ]
+   },
+   "trace": {
+    "sku": [
+     "read ok"
+    ],
+    "name": [
+     "read ok"
+    ],
+    "category": [
+     "read ok"
+    ],
+    "image": [
+     "read ok"
+    ],
+    "specs": [
+     "read ok"
+    ],
+    "spec_sheet": [
+     "read FAIL no matching HTML value",
+     "read ok"
+    ],
+    "installation": [
+     "read FAIL no matching HTML value",
+     "read ok"
+    ],
+    "drawing_cad": [
+     "read FAIL no matching HTML value",
+     "read FAIL no matching HTML value"
+    ],
+    "certificate": [
+     "read FAIL no matching HTML value",
+     "read ok"
+    ],
+    "sds": [
+     "read FAIL no matching HTML value",
+     "read FAIL no matching HTML value"
+    ],
+    "catalog": [
+     "read FAIL no matching HTML value",
+     "read ok"
+    ],
+    "description": [
+     "read ok"
+    ]
+   },
+   "spec_source": {
+    "source": "linked_spec_sheet_unproven",
+    "url": "https:\\u002F\\u002Fhubbellcdn.com\\u002Fspecsheet\\u002FHHI-HKE-SPEC-UK-02522.pdf"
+   }
+  },
+  {
+   "url": "https://www.hubbell.com/hawke/en/products/501453univ-ex-d-ex-e-cable-gland/p/3913696",
+   "variant": "family",
+   "children_kind": "listed",
+   "fields": {
+    "name": [
+     "501/453/UNIV | Ex d & Ex e | Cable Gland"
+    ],
+    "spec_sheet": [
+     "https:\\u002F\\u002Fhubbellcdn.com\\u002Fspecsheet\\u002FHHI-HKE-SPEC-UK-03959.pdf"
+    ],
+    "children": [],
+    "image": [
+     "https://hubbellcdn.com/prodimage515/501 453 UNIV Full_515.webp"
+    ],
+    "category": [
+     "Electrical & Electronic",
+     "Cable Glands",
+     "Hazardous Location"
+    ],
+    "specs": [
+     "Application Hazardous Areas Zone 1, Zone 21, Zone 2, Zone 22",
+     "Color Bronze Finish",
+     "Ingress Protection IP66, IP67 IP68 (30 metres for 7 days, special conditions may apply) and IP69 to IEC/EN 60529 NEMA 4X Deluge Protection to DTS01",
+     "Material Manufactured in Brass, Nickel Plated Brass or 316L Stainless Steel",
+     "Operating Temperature -60°C to +80 °C",
+     "Series Cable Glands for Group II Hazardous Areas Series",
+     "ATEX File Number CML 18ATEX1268X, CML 19ATEX4507 (Ex nR)",
+     "Certification ATEX: CML 18ATEX1268X / CML 19ATEX4507 (Ex nR) CCC: 2020312313000318 cCSAus: 1015065 DNV: TAE0000BS EAC: KZ 7100841.01.01.03125 EQM: 20-11-27224/Q20-11-000979/NB0007 IECEx: CML 18.0131X / CML 21.0012X (Ex nR) Inmetro: IEx 14.0272X KCs: 17-KA4BO-0631X to 0633X PESO: P450038 SONCAP: LCOGB049552-0500 UKEx: CML 21UKEX1132X / CML 21UKEX4133X (Ex nR)",
+     "CSA File Number 1015065",
+     "Hazardous Rating(s) Ex II 2GD Ex db eb IIC Gb Ex nR IIC Gc Ex tb IIIC Db Class I, Zone I, AEx eb IIC Gb Zone 21, AEx tb IIIC Db Class I Div 2 ABCD Class II Div 2 EFG Class III",
+     "IECEx File Number IECEx CML 18.0131X",
+     "Industry Standard(s) IEC/EN 62444 (Anchorage Type D) IEC/EN 60079-0, 1, 7, 15, 31 CSA 60079-0, 1, 7, 31 CSA C22.2 No. 0-10, CSA C22.2 No. 174-18 UL 60079-0, 7, 31 UL2225 UL1203 UL514B",
+     "Ratings IK10 to IEC 62262"
+    ],
+    "installation": [
+     "https:\\u002F\\u002Fhubbellcdn.com\\u002Finstallationmanuals\\u002FAI2000_501_453_UNIV.pdf"
+    ],
+    "drawing_cad": [],
+    "certificate": [
+     "https:\\u002F\\u002Fhubbellcdn.com\\u002Fcertificationdoc\\u002F23-2419600-PDA.pdf"
+    ],
+    "sds": [],
+    "catalog": [
+     "https:\\u002F\\u002Fhubbellcdn.com\\u002Fcatalogfull\\u002FHHI-HKE-Mult-CABLE-GLANDS-PART-CODE-LOGIC-SUPPLEMENT-BR-2022 STAND ALONE.pdf"
+    ],
+    "description": [
+     "The 501/453/Universal Cable Gland is a Group II certified double seal cable gland suitable for installation in Zone 1/21 and Zone 2/22 hazardous areas. Dual Certified ATEX/IECEx (along with many more) for use in Increased Safety (Exe), Flameproof (Exd), Restricted Breathing (ExnR) and Dust (Ext) protection concepts. Integral grounding ring suitable for single wire armour ‘W’, wire braid ‘X’ and tape armour ‘Z’. Suitable for both elastomer and plastic insulated cables, and particularly for cables which exhibit 'cold flow' characteristics on the inner sheath. The gland also provides an elastomeric seal on the cable inner sheath, and a low smoke, zero halogen IP and retention seal onto the cable outer sheath."
+    ]
+   },
+   "trace": {
+    "name": [
+     "read ok"
+    ],
+    "spec_sheet": [
+     "read FAIL no matching HTML value",
+     "read ok"
+    ],
+    "children": [],
+    "image": [
+     "read ok"
+    ],
+    "category": [
+     "read ok"
+    ],
+    "specs": [
+     "read ok"
+    ],
+    "installation": [
+     "read FAIL no matching HTML value",
+     "read ok"
+    ],
+    "drawing_cad": [
+     "read FAIL no matching HTML value",
+     "read FAIL no matching HTML value"
+    ],
+    "certificate": [
+     "read FAIL no matching HTML value",
+     "read ok"
+    ],
+    "sds": [
+     "read FAIL no matching HTML value",
+     "read FAIL no matching HTML value"
+    ],
+    "catalog": [
+     "read FAIL no matching HTML value",
+     "read ok"
+    ],
+    "description": [
+     "read ok"
+    ]
+   },
+   "spec_source": {
+    "source": "linked_spec_sheet_unproven",
+    "url": "https:\\u002F\\u002Fhubbellcdn.com\\u002Fspecsheet\\u002FHHI-HKE-SPEC-UK-03959.pdf"
+   }
+  },
+  {
+   "url": "https://www.hubbell.com/hawke/en/products/753-cable-gland-for-north-america/p/3913720",
+   "variant": "family",
+   "children_kind": "listed",
+   "fields": {
+    "name": [
+     "753 Cable Gland for North America"
+    ],
+    "spec_sheet": [
+     "https:\\u002F\\u002Fhubbellcdn.com\\u002Fspecsheet\\u002FHHI-HKE-SPEC-UK-03552.pdf"
+    ],
+    "children": [],
+    "image": [
+     "https://hubbellcdn.com/prodimage515/HKE_753_STANDARD_PRODIMAGE_R_ST_45DEG_515.webp"
+    ],
+    "category": [
+     "Electrical & Electronic",
+     "Cable Glands",
+     "NEC Series"
+    ],
+    "specs": [
+     "Application Suitable for use in North America Division 1, Division 2, Zone 1, Zone 21, Zone 2 and Zone 22",
+     "Ingress Protection IP66, IP67, IP68, IP69 to IEC/EN 60529 Type 4X Deluge Protection to DTS01",
+     "Material Manufactured in Brass, Nickel Plated Brass or 316L Stainless Steel",
+     "Operating Temperature -50°C to +80 °C",
+     "Series Cable Glands for North America Series",
+     "ATEX File Number CML 18ATEX1268X, CML 19ATEX4507 (Ex nR)",
+     "Certification ATEX: CML 18ATEX1268X / CML 19ATEX4507 (Ex nR) DNV: TAE0000BS EAC: KZ 7100841.01.01.03125 EQM: 20-11-27224/Q20-11-000979/NB0007 IECEx: CML 18.0131X / CML 21.0012X (Ex nR) Inmetro: IEx 14.0272X PESO: P450038 UKEx: CML 21UKEX1132X / CML 21UKEX4133X (Ex nR) cULus: E84940",
+     "Hazardous Rating(s) Ex II 2GD Ex db IIC Gb Ex eb IIC Gb Ex nR IIC Gc Ex tb IIIC Db Class I Div 1 ABCD Class II Div 1 EFG Class III Class I Div 2 ABCD Class II Div 2 FG Class III Div 2 Class I, Zone 1, AEx d IIC AEx e IIC Zone 21, AEx tb IIIC Cable Types: TC, TC-ER, TC-ER-HL, PLTC, PLTC-ER, ITC, ITC-ER, Type P",
+     "IECEx File Number CML 18.0131X",
+     "Industry Standard(s) IEC/EN 62444 (Anchorage Type D) IEC/EN 60079-0, 1, 7, 15, 31 CSA/UL 60079-0, 1, 7, 31 UL2225 UL514B CSA C22.2 No. 18.3-12",
+     "Ratings IK10 to IEC 62262",
+     "UL File Number E84940"
+    ],
+    "installation": [
+     "https:\\u002F\\u002Fhubbellcdn.com\\u002Finstallationmanuals\\u002FAI2026_753_X.pdf"
+    ],
+    "drawing_cad": [],
+    "certificate": [
+     "https:\\u002F\\u002Fhubbellcdn.com\\u002Fcertificationdoc\\u002F23-2419600-PDA.pdf"
+    ],
+    "sds": [
+     "https:\\u002F\\u002Fhubbellcdn.com\\u002Fmsds\\u002FMSDS Express Resin Part A.pdf"
+    ],
+    "catalog": [
+     "https:\\u002F\\u002Fhubbellcdn.com\\u002Fcatalogfull\\u002FHHI-HKE-Mult-CABLE-GLANDS-PART-CODE-LOGIC-SUPPLEMENT-BR-2022 STAND ALONE.pdf"
+    ],
+    "description": [
+     "The753 Cable Gland is a Division and Zone approved barrier cable gland for North American applications.UL approved for use in Increased Safety (Exe), Flameproof (Exd) and Dust (Ext) Zone protection concepts, along with North American C1 Div 1 Explosion Proof. For use with braid armoured marine shipboard jacketed or non-jacketed cables. UL listed for use with ICT and PLT cable. The gland features the worlds only NEC compliant fully inspectable transparent elastomeric compound chamber The gland also provides an elastomeric seal on the cable inner sheath, and a low smoke, zero halogen IP and retention seal onto the cable outer sheath."
+    ]
+   },
+   "trace": {
+    "name": [
+     "read ok"
+    ],
+    "spec_sheet": [
+     "read FAIL no matching HTML value",
+     "read ok"
+    ],
+    "children": [],
+    "image": [
+     "read ok"
+    ],
+    "category": [
+     "read ok"
+    ],
+    "specs": [
+     "read ok"
+    ],
+    "installation": [
+     "read FAIL no matching HTML value",
+     "read ok"
+    ],
+    "drawing_cad": [
+     "read FAIL no matching HTML value",
+     "read FAIL no matching HTML value"
+    ],
+    "certificate": [
+     "read FAIL no matching HTML value",
+     "read ok"
+    ],
+    "sds": [
+     "read FAIL no matching HTML value",
+     "read ok"
+    ],
+    "catalog": [
+     "read FAIL no matching HTML value",
+     "read ok"
+    ],
+    "description": [
+     "read ok"
+    ]
+   },
+   "spec_source": {
+    "source": "linked_spec_sheet_unproven",
+    "url": "https:\\u002F\\u002Fhubbellcdn.com\\u002Fspecsheet\\u002FHHI-HKE-SPEC-UK-03552.pdf"
+   }
+  },
+  {
+   "url": "https://www.hubbell.com/hubbell/en/products/4-in-square-exposed-work-cover-1-toggle-switch/p/142241",
+   "variant": "single_part",
+   "children_kind": null,
+   "fields": {
+    "sku": [
+     "800C"
+    ],
+    "name": [
+     "4 in. Square Exposed Work Cover, 1-Toggle Switch"
+    ],
+    "category": [
+     "Electrical & Electronic",
+     "Boxes",
+     "Crush Corner Covers"
+    ],
+    "image": [
+     "https://hubbellcdn.com/prodimage515/RACO_800C_PRODIMAGE_0DEG_515.webp"
+    ],
+    "specs": [
+     "Catalog Number 800C",
+     "Material Steel",
+     "Paintable/Stainable No",
+     "Product Family 4 in. Square Exposed Work/Surface Covers",
+     "Product Type Cover",
+     "Size 4 in",
+     "Type Exposed Cover",
+     "UPC 050169999721",
+     "Cubic Capacity 6.5 cu.in",
+     "Dimensions 0.563 in x 4.125 in x 4.125 in",
+     "Height 4.125 in",
+     "Length 0.563 in",
+     "Raised Height 0.5 in",
+     "Weight 0.38 lb",
+     "Width 4.125 in",
+     "Buy America(n) Qualified Contact Manufacturer",
+     "Certified Listed cULus Listed",
+     "Carton Quantity 10",
+     "Minimum Pack Quantity 10",
+     "Packaging Type Polybag",
+     "Pallet Quantity 3780"
+    ],
+    "spec_sheet": [
+     "https:\\u002F\\u002Fhubbellcdn.com\\u002Fspecsheet\\u002FRACO-800C-SPEC-EN.pdf"
+    ],
+    "installation": [
+     "https:\\u002F\\u002Fhubbellcdn.com\\u002Finstallationmanuals\\u002FRA-362_Instr.pdf"
+    ],
+    "drawing_cad": [
+     "https:\\u002F\\u002Fhubbellcdn.com\\u002Fsalesdrawings\\u002FRTB_800C_CUSTDWG_EN.pdf"
+    ],
+    "certificate": [],
+    "sds": [
+     "https:\\u002F\\u002Fhubbellcdn.com\\u002Fmsds\\u002FHCC_SDS.pdf"
+    ],
+    "catalog": [
+     "https:\\u002F\\u002Fhubbellcdn.com\\u002Fcatalogfull\\u002FRACO_TayMac_Bell_FullCatalog.pdf"
+    ],
+    "description": [
+     "4 in. Square Exposed Work Cover, 1-Toggle Switch"
+    ]
+   },
+   "trace": {
+    "sku": [
+     "read ok"
+    ],
+    "name": [
+     "read ok"
+    ],
+    "category": [
+     "read ok"
+    ],
+    "image": [
+     "read ok"
+    ],
+    "specs": [
+     "read ok"
+    ],
+    "spec_sheet": [
+     "read FAIL no matching HTML value",
+     "read ok"
+    ],
+    "installation": [
+     "read FAIL no matching HTML value",
+     "read ok"
+    ],
+    "drawing_cad": [
+     "read FAIL no matching HTML value",
+     "read ok"
+    ],
+    "certificate": [
+     "read FAIL no matching HTML value",
+     "read FAIL no matching HTML value"
+    ],
+    "sds": [
+     "read FAIL no matching HTML value",
+     "read ok"
+    ],
+    "catalog": [
+     "read FAIL no matching HTML value",
+     "read ok"
+    ],
+    "description": [
+     "read ok"
+    ]
+   },
+   "spec_source": {
+    "source": "linked_spec_sheet_unproven",
+    "url": "https:\\u002F\\u002Fhubbellcdn.com\\u002Fspecsheet\\u002FRACO-800C-SPEC-EN.pdf"
+   }
+  },
+  {
+   "url": "https://www.hubbell.com/hubbell/en/products/data-communications/adss-hardware/suspensions/c/2862177",
+   "variant": "category_landing",
+   "children_kind": null,
+   "fields": {
+    "name": [
+     "Suspensions"
+    ],
+    "description": []
+   },
+   "trace": {
+    "name": [
+     "read ok"
+    ],
+    "description": [
+     "read FAIL no matching HTML value"
+    ]
+   }
+  },
+  {
+   "url": "https://www.hubbell.com/hubbell/en/products/data-communications/adss-hardware/vibration-control/c/2862178",
+   "variant": "category_landing",
+   "children_kind": null,
+   "fields": {
+    "name": [
+     "Vibration Control"
+    ],
+    "description": []
+   },
+   "trace": {
+    "name": [
+     "read ok"
+    ],
+    "description": [
+     "read FAIL no matching HTML value"
+    ]
+   }
+  },
+  {
+   "url": "https://www.hubbell.com/hubbell/en/products/data-communications/antennaapenclosure-mounts/antenna-mounts/c/15647856",
+   "variant": "category_landing",
+   "children_kind": null,
+   "fields": {
+    "name": [
+     "Antenna Mounts"
+    ],
+    "description": []
+   },
+   "trace": {
+    "name": [
+     "read ok"
+    ],
+    "description": [
+     "read FAIL no matching HTML value"
+    ]
+   }
+  },
+  {
+   "url": "https://www.hubbell.com/hubbell/en/products/data-communications/antennaapenclosure-mounts/pole-mount-kits/c/15647862",
+   "variant": null,
+   "fields": {},
+   "http_status": 200,
+   "trace": {
+    "page": [
+     "http 200"
+    ]
+   }
+  },
+  {
+   "url": "https://www.hubbell.com/hubbell/en/products/data-communications/antennaapenclosure-mounts/suspended-ceiling-enclosure-mounts/c/15647860",
+   "variant": "category_landing",
+   "children_kind": null,
+   "fields": {
+    "name": [
+     "Suspended Ceiling Enclosure Mounts"
+    ],
+    "description": []
+   },
+   "trace": {
+    "name": [
+     "read ok"
+    ],
+    "description": [
+     "read FAIL no matching HTML value"
+    ]
+   }
+  },
+  {
+   "url": "https://www.hubbell.com/hubbell/en/products/data-communications/antennaapenclosure-mounts/tripod-mounts/c/15647861",
+   "variant": null,
+   "fields": {},
+   "http_status": 200,
+   "trace": {
+    "page": [
+     "http 200"
+    ]
+   }
+  },
+  {
+   "url": "https://www.hubbell.com/hubbell/en/products/data-communications/antennas/gpsltewi-fi-antennas/cl/14464646",
+   "variant": "category_landing",
+   "children_kind": null,
+   "fields": {
+    "name": [
+     "GPS/LTE/Wi-Fi Antennas"
+    ],
+    "description": []
+   },
+   "trace": {
+    "name": [
+     "read ok"
+    ],
+    "description": [
+     "read FAIL no matching HTML value"
+    ]
+   }
+  },
+  {
+   "url": "https://www.hubbell.com/hubbell/en/products/data-communications/audiovideo/connectors/cl/2198323",
+   "variant": "category_landing",
+   "children_kind": null,
+   "fields": {
+    "name": [
+     "Connectors"
+    ],
+    "description": []
+   },
+   "trace": {
+    "name": [
+     "read ok"
+    ],
+    "description": [
+     "read FAIL no matching HTML value"
+    ]
+   }
+  },
+  {
+   "url": "https://www.hubbell.com/hubbell/en/products/data-communications/audiovideo/cords/c/2198324",
+   "variant": "category_landing",
+   "children_kind": null,
+   "fields": {
+    "name": [
+     "Cords"
+    ],
+    "description": []
+   },
+   "trace": {
+    "name": [
+     "read ok"
+    ],
+    "description": [
+     "read FAIL no matching HTML value"
+    ]
+   }
+  },
+  {
+   "url": "https://www.hubbell.com/hubbell/en/products/data-communications/audiovideo/modules/cl/2198325",
+   "variant": "category_landing",
+   "children_kind": null,
+   "fields": {
+    "name": [
+     "Modules"
+    ],
+    "description": []
+   },
+   "trace": {
+    "name": [
+     "read ok"
+    ],
+    "description": [
+     "read FAIL no matching HTML value"
+    ]
+   }
+  },
+  {
+   "url": "https://www.hubbell.com/hubbell/en/products/data-communications/cabinets-and-racks/iframe-columns/c/2198305",
+   "variant": "category_landing",
+   "children_kind": null,
+   "fields": {
+    "name": [
+     "iFrame Columns"
+    ],
+    "description": []
+   },
+   "trace": {
+    "name": [
+     "read ok"
+    ],
+    "description": [
+     "read FAIL no matching HTML value"
+    ]
+   }
+  },
+  {
+   "url": "https://www.hubbell.com/hubbell/en/products/data-communications/cabinets-and-racks/relay-racks/c/2403922",
+   "variant": "category_landing",
+   "children_kind": null,
+   "fields": {
+    "name": [
+     "Relay racks"
+    ],
+    "description": []
+   },
+   "trace": {
+    "name": [
+     "read ok"
+    ],
+    "description": [
+     "read FAIL no matching HTML value"
+    ]
+   }
+  },
+  {
+   "url": "https://www.hubbell.com/hubbell/en/products/data-communications/cabinets-and-racks/wall-mount-brackets-and-frames/c/2403944",
+   "variant": "category_landing",
+   "children_kind": null,
+   "fields": {
+    "name": [
+     "Wall Mount Brackets and Frames"
+    ],
+    "description": []
+   },
+   "trace": {
+    "name": [
+     "read ok"
+    ],
+    "description": [
+     "read FAIL no matching HTML value"
+    ]
+   }
+  },
+  {
+   "url": "https://www.hubbell.com/hubbell/en/products/data-communications/cabinets-and-racks/wall-mount-cabinets/cl/2198308",
+   "variant": "category_landing",
+   "children_kind": null,
+   "fields": {
+    "name": [
+     "Wall Mount Cabinets"
+    ],
+    "description": []
+   },
+   "trace": {
+    "name": [
+     "read ok"
+    ],
+    "description": [
+     "read FAIL no matching HTML value"
+    ]
+   }
+  },
+  {
+   "url": "https://www.hubbell.com/hubbell/en/products/data-communications/cable/fiber/cl/2197654",
+   "variant": "category_landing",
+   "children_kind": null,
+   "fields": {
+    "name": [
+     "Fiber"
+    ],
+    "description": []
+   },
+   "trace": {
+    "name": [
+     "read ok"
+    ],
+    "description": [
+     "read FAIL no matching HTML value"
+    ]
+   }
+  },
+  {
+   "url": "https://www.hubbell.com/hubbell/en/products/data-communications/connectors/boot-lace-ferrule-connectors-bare/c/2150089",
+   "variant": "category_landing",
+   "children_kind": null,
+   "fields": {
+    "name": [
+     "Boot Lace Ferrule Connectors (Bare)"
+    ],
+    "description": []
+   },
+   "trace": {
+    "name": [
+     "read ok"
+    ],
+    "description": [
+     "read FAIL no matching HTML value"
+    ]
+   }
+  },
+  {
+   "url": "https://www.hubbell.com/hubbell/en/products/data-communications/connectors/boot-lace-ferrule-connectors-insulated/c/2150090",
+   "variant": "category_landing",
+   "children_kind": null,
+   "fields": {
+    "name": [
+     "Boot Lace Ferrule Connectors (Insulated)"
+    ],
+    "description": []
+   },
+   "trace": {
+    "name": [
+     "read ok"
+    ],
+    "description": [
+     "read FAIL no matching HTML value"
+    ]
+   }
+  },
+  {
+   "url": "https://www.hubbell.com/hubbell/en/products/data-communications/connectors/insulated/c/2062221",
+   "variant": "category_landing",
+   "children_kind": null,
+   "fields": {
+    "name": [
+     "Insulated"
+    ],
+    "description": []
+   },
+   "trace": {
+    "name": [
+     "read ok"
+    ],
+    "description": [
+     "read FAIL no matching HTML value"
+    ]
+   }
+  },
+  {
+   "url": "https://www.hubbell.com/hubbell/en/products/data-communications/connectors/small-terminals/c/2062280",
+   "variant": "category_landing",
+   "children_kind": null,
+   "fields": {
+    "name": [
+     "Small Terminals"
+    ],
+    "description": []
+   },
+   "trace": {
+    "name": [
+     "read ok"
+    ],
+    "description": [
+     "read FAIL no matching HTML value"
+    ]
+   }
+  },
+  {
+   "url": "https://www.hubbell.com/hubbell/en/products/data-communications/drop-hardware/brackets/c/2862253",
+   "variant": "category_landing",
+   "children_kind": null,
+   "fields": {
+    "name": [
+     "Brackets"
+    ],
+    "description": []
+   },
+   "trace": {
+    "name": [
+     "read ok"
+    ],
+    "description": [
+     "read FAIL no matching HTML value"
+    ]
+   }
+  },
+  {
+   "url": "https://www.hubbell.com/hubbell/en/products/ev-charging-cable-overhead-retractable-reel/p/12519756",
+   "variant": "single_part",
+   "children_kind": null,
+   "fields": {
+    "sku": [
+     "DWR12-751-408-EV-1"
+    ],
+    "name": [
+     "EV Charging Cable Overhead Retractable Reel"
+    ],
+    "category": [
+     "Electrical & Electronic",
+     "Wire/Cable/Hose Management",
+     "Cable/Cord/Hose Reels",
+     "EV Charging"
+    ],
+    "image": [
+     "https://hubbellcdn.com/prodimage515/GR_06577501_SPRING_PRODIMAGE_PRIMARY_515.webp"
+    ],
+    "specs": [
+     "Catalog Number DWR12-751-408-EV-1",
+     "Charging Level 3/DC (Fast Charging)",
+     "Product Type Cable Reels"
+    ],
+    "spec_sheet": [
+     "https:\\u002F\\u002Fhubbellcdn.com\\u002Fspecsheet\\u002FGRD-DWR12751408EV1-SPEC-EN.pdf"
+    ],
+    "installation": [
+     "https:\\u002F\\u002Fhubbellcdn.com\\u002Finstallationmanuals\\u002FHHI-GR-IOM-IT-04226.pdf"
+    ],
+    "drawing_cad": [],
+    "certificate": [],
+    "sds": [],
+    "catalog": [],
+    "description": [
+     "The Spring Motor Overhead Retractable Reel for Commercial EV Charging cable is designed to support large ceiling or wall mounted EV charging cables. The reel is built for use in demanding environments, including indoor warehouses, and covered outdoor applications. The spring motor allows for an electric-free solution with multi-position, ratcheted locking for easy extraction. Safely store EV charging cables off the ground, protecting the cable from damage or abuse while allowing for easier, weight supported charging."
+    ]
+   },
+   "trace": {
+    "sku": [
+     "read ok"
+    ],
+    "name": [
+     "read ok"
+    ],
+    "category": [
+     "read ok"
+    ],
+    "image": [
+     "read ok"
+    ],
+    "specs": [
+     "read ok"
+    ],
+    "spec_sheet": [
+     "read FAIL no matching HTML value",
+     "read ok"
+    ],
+    "installation": [
+     "read FAIL no matching HTML value",
+     "read ok"
+    ],
+    "drawing_cad": [
+     "read FAIL no matching HTML value",
+     "read FAIL no matching HTML value"
+    ],
+    "certificate": [
+     "read FAIL no matching HTML value",
+     "read FAIL no matching HTML value"
+    ],
+    "sds": [
+     "read FAIL no matching HTML value",
+     "read FAIL no matching HTML value"
+    ],
+    "catalog": [
+     "read FAIL no matching HTML value",
+     "read FAIL no matching HTML value"
+    ],
+    "description": [
+     "read ok"
+    ]
+   },
+   "spec_source": {
+    "source": "linked_spec_sheet_unproven",
+    "url": "https:\\u002F\\u002Fhubbellcdn.com\\u002Fspecsheet\\u002FGRD-DWR12751408EV1-SPEC-EN.pdf"
+   }
+  },
+  {
+   "url": "https://www.hubbell.com/hubbell/en/products/ph4-arrester-60-kv-rated-2130-mm-creep-aa-hardware/p/1203080",
+   "variant": "single_part",
+   "children_kind": null,
+   "fields": {
+    "sku": [
+     "PH4072GM060AA"
+    ],
+    "name": [
+     "PH4 Arrester (60 kV Rated, 2130 mm Creep , AA Hardware)"
+    ],
+    "category": [
+     "Power & Utilities",
+     "Arresters",
+     "Substation (IEC)",
+     "Station High"
+    ],
+    "image": [
+     "https://hubbellcdn.com/prodimage515/HPS_ID_PH4_PRODIMAGE_515.webp"
+    ],
+    "specs": [
+     "Catalog Number PH4072GM060AA",
+     "Color Gray Housing",
+     "Material Silicone Polymer Housing",
+     "Product Type PH4",
+     "Type Station",
+     "UPC 096359442622",
+     "Depth 11.2 in",
+     "Height 38.1 in",
+     "Width 11.2 in",
+     "Frequency Rating 48-62 Hz",
+     "Pressure Relief Capability-Symmetrical rms (kA) 63",
+     "Industry Standard(s) IEC"
+    ],
+    "spec_sheet": [
+     "https:\\u002F\\u002Fhubbellcdn.com\\u002Fspecsheet\\u002FOB-PH4072GM060AA-SPEC-EN.pdf"
+    ],
+    "installation": [
+     "https:\\u002F\\u002Fhubbellcdn.com\\u002Finstallationmanuals\\u002F17-5155.pdf"
+    ],
+    "drawing_cad": [
+     "https:\\u002F\\u002Fhubbellcdn.com\\u002Fsalesdrawings\\u002FPH4072GM060AA.pdf"
+    ],
+    "certificate": [],
+    "sds": [],
+    "catalog": [
+     "https:\\u002F\\u002Fhubbellcdn.com\\u002Fcatalogfull\\u002FAIK-HPS-CAT-EN-03201.pdf"
+    ],
+    "description": [
+     "IEC Station High / High Quality Polymer Housed Hollow Core Surge Arrester"
+    ]
+   },
+   "trace": {
+    "sku": [
+     "read ok"
+    ],
+    "name": [
+     "read ok"
+    ],
+    "category": [
+     "read ok"
+    ],
+    "image": [
+     "read ok"
+    ],
+    "specs": [
+     "read ok"
+    ],
+    "spec_sheet": [
+     "read FAIL no matching HTML value",
+     "read ok"
+    ],
+    "installation": [
+     "read FAIL no matching HTML value",
+     "read ok"
+    ],
+    "drawing_cad": [
+     "read FAIL no matching HTML value",
+     "read ok"
+    ],
+    "certificate": [
+     "read FAIL no matching HTML value",
+     "read FAIL no matching HTML value"
+    ],
+    "sds": [
+     "read FAIL no matching HTML value",
+     "read FAIL no matching HTML value"
+    ],
+    "catalog": [
+     "read FAIL no matching HTML value",
+     "read ok"
+    ],
+    "description": [
+     "read ok"
+    ]
+   },
+   "spec_source": {
+    "source": "linked_spec_sheet_unproven",
+    "url": "https:\\u002F\\u002Fhubbellcdn.com\\u002Fspecsheet\\u002FOB-PH4072GM060AA-SPEC-EN.pdf"
+   }
+  },
+  {
+   "url": "https://www.hubbell.com/hubbellpowersystems/en/products/double-center-side-break-switch-aluminum-atr/p/2359098",
+   "variant": "family",
+   "children_kind": "listed",
+   "fields": {
+    "name": [
+     "Double Center Side Break Switch, Aluminum (ATR)"
+    ],
+    "spec_sheet": [
+     "https:\\u002F\\u002Fhubbellcdn.com\\u002Fspecsheet\\u002FTD10246E_ATR_Spec_Sheet.pdf"
+    ],
+    "children": [],
+    "image": [
+     "https://hubbellcdn.com/prodimage515/SWFU_C4500-13_PARTIALLY-OPEN_PRODIMAGE_R_ST_45DEG_515.webp"
+    ],
+    "category": [
+     "Power & Utilities",
+     "Utility Switching & Fusing",
+     "Air Break Substation Switches"
+    ],
+    "specs": [
+     "Application The ATR is commonly used in three-phase line or substation applications such as transformer or line disconnecting, breaker isolating, bypassing or bus sectionalizing. The ATR’s design allows for smaller phase spacing at high voltages, leading to reduced structure costs. Its three-bearing mechanism provides the user with maximum mechanical advantage, ensuring ease of operation and superior reliability. Operation of the ATR may be accomplished by either manual control or by motor operator.",
+     "Material Aluminum",
+     "Type Double Center Break",
+     "BIL 1800 kV 1550 kV 1470 kV 1300 kV 1050 kV 900 kV 750 kV 650 kV",
+     "Current Rating 1200 A 2000 A 3000 A 4000 A 5500 A",
+     "Voltage Rating 145 kV 170 kV 245 kV 362 kV 550 kV"
+    ],
+    "installation": [],
+    "drawing_cad": [],
+    "certificate": [],
+    "sds": [],
+    "catalog": [],
+    "description": [
+     "The ATR is a three insulator, double center break outdoor air disconnect switch constructed primarily of aluminum. Operation is accomplished by the rotation of all three insulators. Proven by years of field experience, this switch takes full advantage of unique construction methods to provide both simple operation and long-term dependability."
+    ]
+   },
+   "trace": {
+    "name": [
+     "read ok"
+    ],
+    "spec_sheet": [
+     "read FAIL no matching HTML value",
+     "read ok"
+    ],
+    "children": [],
+    "image": [
+     "read ok"
+    ],
+    "category": [
+     "read ok"
+    ],
+    "specs": [
+     "read ok"
+    ],
+    "installation": [
+     "read FAIL no matching HTML value",
+     "read FAIL no matching HTML value"
+    ],
+    "drawing_cad": [
+     "read FAIL no matching HTML value",
+     "read FAIL no matching HTML value"
+    ],
+    "certificate": [
+     "read FAIL no matching HTML value",
+     "read FAIL no matching HTML value"
+    ],
+    "sds": [
+     "read FAIL no matching HTML value",
+     "read FAIL no matching HTML value"
+    ],
+    "catalog": [
+     "read FAIL no matching HTML value",
+     "read FAIL no matching HTML value"
+    ],
+    "description": [
+     "read ok"
+    ]
+   },
+   "spec_source": {
+    "source": "linked_spec_sheet_unproven",
+    "url": "https:\\u002F\\u002Fhubbellcdn.com\\u002Fspecsheet\\u002FTD10246E_ATR_Spec_Sheet.pdf"
+   }
+  },
+  {
+   "url": "https://www.hubbell.com/hubbellpowersystems/en/products/replacement-cutter-head-for-c4030689-and-c4030690/p/3208412",
+   "variant": "single_part",
+   "children_kind": null,
+   "fields": {
+    "sku": [
+     "P4030693P"
+    ],
+    "name": [
+     "Replacement Cutter Head for C4030689 and C4030690"
+    ],
+    "category": [
+     "Power & Utilities",
+     "Tools, Dies & Accessories",
+     "Crimpers & Cutters"
+    ],
+    "image": [
+     "https://hubbellcdn.com/prodimage515/HPS_ID_P4030693P_PRODIMAGE_515.jpg"
+    ],
+    "specs": [
+     "Catalog Number P4030693P",
+     "Product Type Replacement Cutter Head",
+     "Type Cutters",
+     "UPC 096359323105"
+    ],
+    "spec_sheet": [
+     "https:\\u002F\\u002Fhubbellcdn.com\\u002Fspecsheet\\u002FCH-P4030693P-SPEC-EN.pdf"
+    ],
+    "installation": [],
+    "drawing_cad": [],
+    "certificate": [],
+    "sds": [],
+    "catalog": [
+     "https:\\u002F\\u002Fhubbellcdn.com\\u002Fcatalogfull\\u002FCENT-LTE-CAT-EN-04442.pdf"
+    ],
+    "description": [
+     "Replacement Cutter Head Only"
+    ]
+   },
+   "trace": {
+    "sku": [
+     "read ok"
+    ],
+    "name": [
+     "read ok"
+    ],
+    "category": [
+     "read ok"
+    ],
+    "image": [
+     "read ok"
+    ],
+    "specs": [
+     "read ok"
+    ],
+    "spec_sheet": [
+     "read FAIL no matching HTML value",
+     "read ok"
+    ],
+    "installation": [
+     "read FAIL no matching HTML value",
+     "read FAIL no matching HTML value"
+    ],
+    "drawing_cad": [
+     "read FAIL no matching HTML value",
+     "read FAIL no matching HTML value"
+    ],
+    "certificate": [
+     "read FAIL no matching HTML value",
+     "read FAIL no matching HTML value"
+    ],
+    "sds": [
+     "read FAIL no matching HTML value",
+     "read FAIL no matching HTML value"
+    ],
+    "catalog": [
+     "read FAIL no matching HTML value",
+     "read ok"
+    ],
+    "description": [
+     "read ok"
+    ]
+   },
+   "spec_source": {
+    "source": "linked_spec_sheet_unproven",
+    "url": "https:\\u002F\\u002Fhubbellcdn.com\\u002Fspecsheet\\u002FCH-P4030693P-SPEC-EN.pdf"
+   }
+  }
+ ]
+}

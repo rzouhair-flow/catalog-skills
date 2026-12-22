@@ -1,0 +1,5 @@
+pass sample 2/2 (fixed proxy: /en/subfamily/4438260/a-24-magnetic-track loaded + fetched: DOM 1064534 b / fetch 983920 b, 1456 = 1456 links; modalProdotto?id=4746879 fetched 27084 b): fetch_failures none, server_html (Spring/yada, no JSON-LD, no __NEXT_DATA__, no og:image).
+listing: name + hero image + family link from listing pages (grid__item); everything else needs the product page.
+walk-through: name = h1.family-info__title; description = article#collapseText; image = first /contents/immagini/subfamily/*-1920x1080 gallery image; brochure = /en/publications/downloadFile?id=<n> ("Download Brochure", some families);
+articles = Technical characteristics table (img, Product name, Code (sku), Watt, Lm, CCT, Colour, PDF data sheet /en/product/pdf/<id>/ + downloadAllFiles, both robots-closed) ;
+per-article modal (/en/product/modalProdotto?id=<article id>): .files-dropdown sections Instructions (install PDF), IES Europe/USA, LDT File/PDF, 2D/3D/BIM; FEATURES block (colour, installation, material, watt, voltage, lumen, CCT, CRI, efficacy).

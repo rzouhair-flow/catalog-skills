@@ -1,0 +1,616 @@
+{
+ "report": {
+  "site": "https://www.axislighting.com",
+  "pages": 6,
+  "unmatched_pages": [],
+  "variants": {
+   "product": {
+    "pages": 6,
+    "fields": {
+     "sku": "6/6",
+     "name": "6/6",
+     "description": "6/6",
+     "category": "6/6",
+     "image": "6/6",
+     "specs": "5/6",
+     "spec_sheet": "6/6",
+     "installation": "4/6",
+     "catalog": "3/6",
+     "drawing_cad": "5/6",
+     "certificate": "0/6"
+    }
+   }
+  },
+  "failing": {
+   "product.certificate": [
+    {
+     "page": "https://www.axislighting.com/products/edge-2-pendant",
+     "trace": []
+    },
+    {
+     "page": "https://www.axislighting.com/products/sculpt-patterns",
+     "trace": []
+    },
+    {
+     "page": "https://www.axislighting.com/products/beam-4-surface",
+     "trace": []
+    }
+   ],
+   "product.catalog": [
+    {
+     "page": "https://www.axislighting.com/products/cylinder-55",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    },
+    {
+     "page": "https://www.axislighting.com/products/stencil-creative-collection",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    },
+    {
+     "page": "https://www.axislighting.com/products/sketch-overbed-surface",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    }
+   ],
+   "product.specs": [
+    {
+     "page": "https://www.axislighting.com/products/stencil-creative-collection",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    }
+   ],
+   "product.installation": [
+    {
+     "page": "https://www.axislighting.com/products/stencil-creative-collection",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    },
+    {
+     "page": "https://www.axislighting.com/products/sketch-overbed-surface",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    }
+   ],
+   "product.drawing_cad": [
+    {
+     "page": "https://www.axislighting.com/products/sketch-overbed-surface",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    }
+   ]
+  },
+  "missing_instructions": [],
+  "html_only": true,
+  "page_and_robots_requests": 0,
+  "stopped": "",
+  "unattempted": 0,
+  "families": {},
+  "parts_with_parent": 0,
+  "spec_sources": {
+   "linked_spec_sheet_unproven": 6
+  }
+ },
+ "results": [
+  {
+   "url": "https://www.axislighting.com/products/edge-2-pendant",
+   "variant": "product",
+   "children_kind": null,
+   "fields": {
+    "sku": [
+     "ED2"
+    ],
+    "name": [
+     "Edge 2 Pendant"
+    ],
+    "description": [
+     "High-efficiency architectural luminaire with simple, soft lines and a minimalist form. It delivers pleasing LED illumination suitable in all spaces"
+    ],
+    "category": [
+     "Indoor"
+    ],
+    "image": [
+     "https://cdn2.axislighting.com/image/Products/Product-images/Edge2/Thumbnails/_1200x630_crop_center-center_82_none/THUMB_edge2_pendant_blk.jpg"
+    ],
+    "specs": [
+     "Light Distribution Direct, Indirect",
+     "Output Direct Up to 1000 lm/ft",
+     "Output Indirect Up to 1100 lm/ft",
+     "Efficacy Up to 146 lm/W",
+     "Segments 2’, 3’, 4’, 5', 6’, 7', 8’, 12’ lengths & System Run"
+    ],
+    "spec_sheet": [
+     "https://cdn2.axislighting.com/Documentation/Spec-Sheets/Edge-2/EDGE2.SPEC.pdf"
+    ],
+    "installation": [
+     "https://cdn2.axislighting.com/Documentation/Related-Documents/SEISMIC.MOUNT.GUIDE.pdf",
+     "https://cdn2.axislighting.com/Documentation/Related-Documents/PENDANT.MOUNT.GUIDE.pdf",
+     "https://cdn2.axislighting.com/Documentation/Installation-Sheets/Edge-2/EDGE2.PENDANT.INST.pdf",
+     "https://cdn2.axislighting.com/Documentation/Installation-Sheets/Edge-2/EDGE2.PENDANT.45.INST.pdf",
+     "https://cdn2.axislighting.com/Documentation/Installation-Sheets/Edge-2/EDGE2.INDIRECT.PENDANT.45.INST.pdf"
+    ],
+    "catalog": [
+     "https://cdn2.axislighting.com/Documentation/Brochures/Edge-2.pdf"
+    ],
+    "drawing_cad": [
+     "https://cdn2.axislighting.com/Documentation/BIM-Files/Edge2/Edge2_Pendant_Axis_Revit.zip"
+    ],
+    "certificate": []
+   },
+   "trace": {
+    "sku": [
+     "read ok"
+    ],
+    "name": [
+     "read ok"
+    ],
+    "description": [
+     "read ok"
+    ],
+    "category": [
+     "read ok",
+     "read ok"
+    ],
+    "image": [
+     "read ok"
+    ],
+    "specs": [
+     "read ok"
+    ],
+    "spec_sheet": [
+     "read ok"
+    ],
+    "installation": [
+     "read ok"
+    ],
+    "catalog": [
+     "read ok"
+    ],
+    "drawing_cad": [
+     "read ok"
+    ],
+    "certificate": []
+   },
+   "spec_source": {
+    "source": "linked_spec_sheet_unproven",
+    "url": "https://cdn2.axislighting.com/Documentation/Spec-Sheets/Edge-2/EDGE2.SPEC.pdf"
+   }
+  },
+  {
+   "url": "https://www.axislighting.com/products/sculpt-patterns",
+   "variant": "product",
+   "children_kind": null,
+   "fields": {
+    "sku": [
+     "SCDIPAT"
+    ],
+    "name": [
+     "Sculpt Patterns"
+    ],
+    "description": [
+     "High-efficiency architectural luminaire with simple, soft lines and a minimalist form. It delivers pleasing LED illumination suitable in all spaces"
+    ],
+    "category": [
+     "Indoor",
+     "Quickship+"
+    ],
+    "image": [
+     "https://cdn2.axislighting.com/image/Products/Product-images/Sculpt/Thumbnails/_1200x630_crop_center-center_82_none/THUMB_sculpt_patterns.jpg"
+    ],
+    "specs": [
+     "Mounting Pendant, Recessed, Surface, Wall",
+     "Output Up to 1000 lm/ft",
+     "Efficacy Up to 122 lm/W",
+     "Lengths According to total length specified"
+    ],
+    "spec_sheet": [
+     "https://cdn2.axislighting.com/Documentation/Spec-Sheets/Sculpt/SCDIPAT.SPEC.pdf",
+     "https://cdn2.axislighting.com/Documentation/Spec-Sheets/Sculpt/SCIPAT.SPEC.pdf",
+     "https://cdn2.axislighting.com/Documentation/Spec-Sheets/Sculpt/SCDPAT.SPEC.pdf",
+     "https://cdn2.axislighting.com/Documentation/Spec-Sheets/Sculpt/SCRPAT.SPEC.pdf",
+     "https://cdn2.axislighting.com/Documentation/Spec-Sheets/Sculpt/SCSPAT.SPEC.pdf",
+     "https://cdn2.axislighting.com/Documentation/Spec-Sheets/Sculpt/SCWDIPAT.SPEC.pdf",
+     "https://cdn2.axislighting.com/Documentation/Spec-Sheets/Sculpt/SCWDPAT.SPEC.pdf",
+     "https://cdn2.axislighting.com/Documentation/Spec-Sheets/Sculpt/SCWIPAT.SPEC.pdf",
+     "https://cdn2.axislighting.com/Documentation/Spec-Sheets/Sculpt/Sculpt-Perimeter_PAT.SPEC.pdf"
+    ],
+    "installation": [
+     "https://cdn2.axislighting.com/Documentation/Installation-Sheets/Sculpt/SCULPT_D-DF.pdf",
+     "https://cdn2.axislighting.com/Documentation/Installation-Sheets/Sculpt/SCULPT.WALL.pdf",
+     "https://cdn2.axislighting.com/Documentation/Installation-Sheets/Sculpt/SCULPT.VERTICAL.D-DF.DS.pdf",
+     "https://cdn2.axislighting.com/Documentation/Installation-Sheets/Sculpt/SCULPT.T-BAR.INST.pdf",
+     "https://cdn2.axislighting.com/Documentation/Installation-Sheets/Sculpt/SCULPT.SURFACE.pdf",
+     "https://cdn2.axislighting.com/Documentation/Installation-Sheets/Sculpt/SCULPT.PENDANT.STEM.pdf",
+     "https://cdn2.axislighting.com/Documentation/Installation-Sheets/Sculpt/SCULPT.PENDANT.pdf",
+     "https://cdn2.axislighting.com/Documentation/Installation-Sheets/Sculpt/SCULPT.LENS.pdf",
+     "https://cdn2.axislighting.com/Documentation/Installation-Sheets/Sculpt/SCULPT.DS.pdf",
+     "https://cdn2.axislighting.com/Documentation/Installation-Sheets/Sculpt/SCULPT.DRIVER.INST.pdf",
+     "https://cdn2.axislighting.com/Documentation/Installation-Sheets/Sculpt/SCULPT.DB.pdf",
+     "https://cdn2.axislighting.com/Documentation/Installation-Sheets/Sculpt/SCULPT.D.pdf",
+     "https://cdn2.axislighting.com/Documentation/Installation-Sheets/Sculpt/SCULPT-0.5in-2in-LENS.REPLACEMENT.pdf",
+     "https://cdn2.axislighting.com/Documentation/Installation-Sheets/Sculpt/SCULPT.PENDANT.MIKROLITE.pdf"
+    ],
+    "catalog": [
+     "https://cdn2.axislighting.com/Documentation/Brochures/Linear_LED_Portfolio_Architectural_Lighting_Innovations_Brochure.pdf",
+     "https://cdn2.axislighting.com/Documentation/Brochures/Perspectives_2_Architectural_Lighting_Innovations_Brochure.pdf",
+     "https://cdn2.axislighting.com/Documentation/Brochures/Sculpt_Accent_Adjustable_mini_Accents.pdf",
+     "https://cdn2.axislighting.com/Documentation/Brochures/Recessed_LED_Porfolio.pdf",
+     "https://cdn2.axislighting.com/Documentation/Brochures/Axis_QuickShipV10_03_Sep07optimized.pdf"
+    ],
+    "drawing_cad": [
+     "https://cdn2.axislighting.com/Documentation/BIM-Files/Sculpt/Sculpt-Pendant-Direct-Indirect-L_Shape_Axis_Revit.zip",
+     "https://cdn2.axislighting.com/Documentation/BIM-Files/Sculpt/Sculpt_Surface-U_Shape_Axis_Revit.zip",
+     "https://cdn2.axislighting.com/Documentation/BIM-Files/Sculpt/Sculpt_Surface_Square_Rectangle_Shape_Axis_Revit.zip",
+     "https://cdn2.axislighting.com/Documentation/BIM-Files/Sculpt/Sculpt_Surface_L_Shape_Axis_Revit.zip",
+     "https://cdn2.axislighting.com/Documentation/BIM-Files/Sculpt/Sculpt_Recessed_U_Shape_Axis_Revit.zip",
+     "https://cdn2.axislighting.com/Documentation/BIM-Files/Sculpt/Sculpt_Recessed_Square_and_Rectangle_Shape_Axis_Revit.zip",
+     "https://cdn2.axislighting.com/Documentation/BIM-Files/Sculpt/Sculpt_Recessed_L_Shape_Axis_Revit.zip",
+     "https://cdn2.axislighting.com/Documentation/BIM-Files/Sculpt/Sculpt_Pendant_Direct-Indirect_U_Shape_Axis_Revit.zip",
+     "https://cdn2.axislighting.com/Documentation/BIM-Files/Sculpt/Sculpt_Pendant_Direct-Indirect_Square_and_Rectangle_Shape_Axis_Revit.zip",
+     "https://cdn2.axislighting.com/Documentation/BIM-Files/Sculpt/Sculpt_Pendant_Direct_U_Shape_Axis_Revit.zip",
+     "https://cdn2.axislighting.com/Documentation/BIM-Files/Sculpt/Sculpt_Pendant_Direct_Square_and_Rectangle_Shape_Axis_Revit.zip",
+     "https://cdn2.axislighting.com/Documentation/BIM-Files/Sculpt/Sculpt_Pendant_Direct_L_Shape_Axis_Revit.zip"
+    ],
+    "certificate": []
+   },
+   "trace": {
+    "sku": [
+     "read ok"
+    ],
+    "name": [
+     "read ok"
+    ],
+    "description": [
+     "read ok"
+    ],
+    "category": [
+     "read ok",
+     "read ok"
+    ],
+    "image": [
+     "read ok"
+    ],
+    "specs": [
+     "read ok"
+    ],
+    "spec_sheet": [
+     "read ok"
+    ],
+    "installation": [
+     "read ok"
+    ],
+    "catalog": [
+     "read ok"
+    ],
+    "drawing_cad": [
+     "read ok"
+    ],
+    "certificate": []
+   },
+   "spec_source": {
+    "source": "linked_spec_sheet_unproven",
+    "url": "https://cdn2.axislighting.com/Documentation/Spec-Sheets/Sculpt/SCDIPAT.SPEC.pdf"
+   }
+  },
+  {
+   "url": "https://www.axislighting.com/products/beam-4-surface",
+   "variant": "product",
+   "children_kind": null,
+   "fields": {
+    "sku": [
+     "TB4SLED"
+    ],
+    "name": [
+     "Beam 4 Surface"
+    ],
+    "description": [
+     "Explore Axis Lighting Beam Family—high-performance linear lighting solutions with versatile mounting options for precision lighting in modern spaces."
+    ],
+    "category": [
+     "Indoor",
+     "Quickship+"
+    ],
+    "image": [
+     "https://cdn2.axislighting.com/image/Products/Product-images/Beam-4/Thumbnails/_1200x630_crop_center-center_82_none/THUMB_beam4_surface_blk.jpg"
+    ],
+    "specs": [
+     "Light Distribution Direct",
+     "Output Up to 1200 lm/ft",
+     "Efficacy Up to 144 lm/W",
+     "Lengths 2' - 12' Standalone & System Runs"
+    ],
+    "spec_sheet": [
+     "https://cdn2.axislighting.com/Documentation/Spec-Sheets/Beam-4/TB4S-LED.SPEC.pdf",
+     "https://cdn2.axislighting.com/Documentation/Spec-Sheets/Beam-4/RGBW/TB4S-RGBW.SPEC.pdf"
+    ],
+    "installation": [
+     "https://cdn2.axislighting.com/Documentation/Installation-Sheets/Beam/LED.BEAM.DRIVER.INST.pdf",
+     "https://cdn2.axislighting.com/Documentation/Installation-Sheets/Beam/LED-BEAM.LENS.REPLACEMENT.pdf",
+     "https://cdn2.axislighting.com/Documentation/Installation-Sheets/Beam/LED-BEAM3_4.SM.INST.pdf",
+     "https://cdn2.axislighting.com/Documentation/Installation-Sheets/Beam/LED-BEAM3_4.SM_T-BAR.INST.pdf"
+    ],
+    "catalog": [
+     "https://cdn2.axislighting.com/Documentation/Brochures/Axis_QuickShipV10_03_Sep07optimized.pdf",
+     "https://cdn2.axislighting.com/Documentation/Brochures/Linear_LED_Portfolio_Architectural_Lighting_Innovations_Brochure.pdf",
+     "https://cdn2.axislighting.com/Documentation/Brochures/Perspectives_1_Architectural_Lighting_Innovations_Brochure.pdf",
+     "https://cdn2.axislighting.com/Documentation/Brochures/Perspectives_2_Architectural_Lighting_Innovations_Brochure.pdf",
+     "https://cdn2.axislighting.com/Documentation/Brochures/SurroundLite-New-V3.pdf"
+    ],
+    "drawing_cad": [
+     "https://cdn2.axislighting.com/Documentation/BIM-Files/Beam4/Beam4_Surface_Acrylic_Axis_Revit.zip"
+    ],
+    "certificate": []
+   },
+   "trace": {
+    "sku": [
+     "read ok"
+    ],
+    "name": [
+     "read ok"
+    ],
+    "description": [
+     "read ok"
+    ],
+    "category": [
+     "read ok",
+     "read ok"
+    ],
+    "image": [
+     "read ok"
+    ],
+    "specs": [
+     "read ok"
+    ],
+    "spec_sheet": [
+     "read ok"
+    ],
+    "installation": [
+     "read ok"
+    ],
+    "catalog": [
+     "read ok"
+    ],
+    "drawing_cad": [
+     "read ok"
+    ],
+    "certificate": []
+   },
+   "spec_source": {
+    "source": "linked_spec_sheet_unproven",
+    "url": "https://cdn2.axislighting.com/Documentation/Spec-Sheets/Beam-4/TB4S-LED.SPEC.pdf"
+   }
+  },
+  {
+   "url": "https://www.axislighting.com/products/cylinder-55",
+   "variant": "product",
+   "children_kind": null,
+   "fields": {
+    "sku": [
+     "TDC55"
+    ],
+    "name": [
+     "Cylinder 55 Insert"
+    ],
+    "description": [
+     "Mounting  Track ( Thread ,  StencilFlex )  Lighting Distribution  Direct  Output  Up to 750 lm  Length  Individual module"
+    ],
+    "category": [
+     "Indoor"
+    ],
+    "image": [
+     "https://cdn2.axislighting.com/image/Pages/Home/_1200x630_crop_center-center_82_none/Stencil-Forms_photo_pendant_AP_EWP-Architects_02.jpg"
+    ],
+    "specs": [
+     "Mounting Track ( Thread , StencilFlex )",
+     "Light Distribution Direct",
+     "Output Up to 750 lm",
+     "Lengths Individual module"
+    ],
+    "spec_sheet": [
+     "https://cdn2.axislighting.com/Documentation/Spec-Sheets/Stencilflex/Harmonization/Stencil-Flex-TDC55P.SPEC.pdf"
+    ],
+    "installation": [
+     "https://cdn2.axislighting.com/Documentation/Installation-Sheets/Stencil-Flex/TD_PENDANT.INST.pdf"
+    ],
+    "catalog": [],
+    "drawing_cad": [
+     "https://cdn2.axislighting.com/Documentation/IES-Files/Cylinder/TDC55-750-90-35.ies",
+     "https://cdn2.axislighting.com/Documentation/BIM-Files/Track-Inserts/Axis_TrackInserts.zip"
+    ],
+    "certificate": []
+   },
+   "trace": {
+    "sku": [
+     "read ok"
+    ],
+    "name": [
+     "read ok"
+    ],
+    "description": [
+     "read ok"
+    ],
+    "category": [
+     "read ok",
+     "read ok"
+    ],
+    "image": [
+     "read ok"
+    ],
+    "specs": [
+     "read ok"
+    ],
+    "spec_sheet": [
+     "read ok"
+    ],
+    "installation": [
+     "read ok"
+    ],
+    "catalog": [
+     "read FAIL no matching HTML value"
+    ],
+    "drawing_cad": [
+     "read ok"
+    ],
+    "certificate": []
+   },
+   "spec_source": {
+    "source": "linked_spec_sheet_unproven",
+    "url": "https://cdn2.axislighting.com/Documentation/Spec-Sheets/Stencilflex/Harmonization/Stencil-Flex-TDC55P.SPEC.pdf"
+   }
+  },
+  {
+   "url": "https://www.axislighting.com/products/stencil-creative-collection",
+   "variant": "product",
+   "children_kind": null,
+   "fields": {
+    "sku": [
+     "STFDI-TDI"
+    ],
+    "name": [
+     "Stencil Forms"
+    ],
+    "description": [
+     "High-efficiency architectural luminaire with simple, soft lines and a minimalist form. It delivers pleasing LED illumination suitable in all spaces"
+    ],
+    "category": [
+     "Indoor"
+    ],
+    "image": [
+     "https://cdn2.axislighting.com/image/Products/Product-images/Stencil/Thumbnails/_1200x630_crop_center-center_82_none/THUMB_stencil_forms-collection.jpg"
+    ],
+    "specs": [],
+    "spec_sheet": [
+     "https://cdn2.axislighting.com/Documentation/Spec-Sheets/Stencil/Forms/STFDI_TR_CREATIVE_COLLECTION.SPEC.pdf",
+     "https://cdn2.axislighting.com/Documentation/Spec-Sheets/Stencil/Forms/STSZ_TR_CREATIVE_COLLECTION.SPEC.pdf",
+     "https://cdn2.axislighting.com/Documentation/Spec-Sheets/Stencil/Forms/STFDI_HEX_CREATIVE_COLLECTION.SPEC.pdf",
+     "https://cdn2.axislighting.com/Documentation/Spec-Sheets/Stencil/Forms/STSZ_HEX_CREATIVE_COLLECTION.SPEC.pdf"
+    ],
+    "installation": [],
+    "catalog": [],
+    "drawing_cad": [
+     "https://cdn2.axislighting.com/Documentation/BIM-Files/Stencil/Stencil_Creative_Collection_Axis_Revit.zip"
+    ],
+    "certificate": []
+   },
+   "trace": {
+    "sku": [
+     "read ok"
+    ],
+    "name": [
+     "read ok"
+    ],
+    "description": [
+     "read ok"
+    ],
+    "category": [
+     "read ok",
+     "read ok"
+    ],
+    "image": [
+     "read ok"
+    ],
+    "specs": [
+     "read FAIL no matching HTML value"
+    ],
+    "spec_sheet": [
+     "read ok"
+    ],
+    "installation": [
+     "read FAIL no matching HTML value"
+    ],
+    "catalog": [
+     "read FAIL no matching HTML value"
+    ],
+    "drawing_cad": [
+     "read ok"
+    ],
+    "certificate": []
+   },
+   "spec_source": {
+    "source": "linked_spec_sheet_unproven",
+    "url": "https://cdn2.axislighting.com/Documentation/Spec-Sheets/Stencil/Forms/STFDI_TR_CREATIVE_COLLECTION.SPEC.pdf"
+   }
+  },
+  {
+   "url": "https://www.axislighting.com/products/sketch-overbed-surface",
+   "variant": "product",
+   "children_kind": null,
+   "fields": {
+    "sku": [
+     "BCSK3OBS"
+    ],
+    "name": [
+     "Sketch Surface Overbed"
+    ],
+    "description": [
+     "Aperture  3″,4″  Output  Up to 1400 lm/ft   Efficacy  Up to 129 lm/w  Segment  2 foot minimum. Any curve radius over 12\\\"  Straight sections in 1.5\\\" increments"
+    ],
+    "category": [
+     "Healthcare"
+    ],
+    "image": [
+     "https://cdn2.axislighting.com/image/Products/Product-images/Sketch/Thumbnails/Overbed/_1200x630_crop_center-center_82_none/Thumb_Sketch-overbed_i2.jpg"
+    ],
+    "specs": [
+     "Aperture 3″,4″",
+     "Output Up to 1400 lm/ft",
+     "Efficacy Up to 129 lm/w",
+     "Segments 2 foot minimum. Any curve radius over 12\" Straight sections in 1.5\" increments"
+    ],
+    "spec_sheet": [
+     "https://cdn2.axislighting.com/Documentation/Spec-Sheets/Sketch-Overbed/BCSK3OBS.pdf",
+     "https://cdn2.axislighting.com/Documentation/Spec-Sheets/Sketch-Overbed/BCSK4OBS.pdf"
+    ],
+    "installation": [],
+    "catalog": [],
+    "drawing_cad": [],
+    "certificate": []
+   },
+   "trace": {
+    "sku": [
+     "read ok"
+    ],
+    "name": [
+     "read ok"
+    ],
+    "description": [
+     "read ok"
+    ],
+    "category": [
+     "read ok",
+     "read ok"
+    ],
+    "image": [
+     "read ok"
+    ],
+    "specs": [
+     "read ok"
+    ],
+    "spec_sheet": [
+     "read ok"
+    ],
+    "installation": [
+     "read FAIL no matching HTML value"
+    ],
+    "catalog": [
+     "read FAIL no matching HTML value"
+    ],
+    "drawing_cad": [
+     "read FAIL no matching HTML value"
+    ],
+    "certificate": []
+   },
+   "spec_source": {
+    "source": "linked_spec_sheet_unproven",
+    "url": "https://cdn2.axislighting.com/Documentation/Spec-Sheets/Sketch-Overbed/BCSK3OBS.pdf"
+   }
+  }
+ ]
+}

@@ -1,0 +1,1 @@
+pass (lighting lead p3: one product template (theme modernforms_2020, single product); fetch() HTML = loaded page for title, description, features, configurator table, images, Downloads incl. dynamic spec sheet link; 3/3 survey pages (wynd-60, slim, mini-vogue) same shape; fans vs lights differ only in spec sheet URL form + FTC label)

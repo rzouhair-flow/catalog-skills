@@ -1,0 +1,124 @@
+{
+ "site": "https://amftgs.com",
+ "learned": "2026-12-11 sample gap run, fixed proxy (playwright_proxy), agent small-hosts. Page: https://amftgs.com/cat-table/ (Avada WordPress, one HTML table of 1,286 catalog rows: Cat Number, Trade Size, Product Description, Product Category, UPC, Std Box Qty, Download (Data Sheet), Image 1, Image 2, Keywords).",
+ "navigation": {
+  "start": [
+   "https://amftgs.com/cat-table/"
+  ],
+  "instructions": "The Cat # Table page lists every catalog number with its data sheet and image links. Product family pages (e.g. /cord-connectors-non-metallic/) carry no SKU list. Never compose URLs.",
+  "not_products": [
+   "/wp-content/"
+  ]
+ },
+ "variants": [
+  {
+   "name": "cat_table",
+   "match": {
+    "css": "table tr td strong"
+   },
+   "fields": {
+    "name": {
+     "steps": [
+      {
+       "do": "read",
+       "css": "title"
+      }
+     ],
+     "instructions": "Page title 'Cat # Table - American Fittings'; per-row name = Product Description cell (3rd column)."
+    },
+    "sku": {
+     "steps": [
+      {
+       "do": "read",
+       "css": "table tbody tr td:nth-of-type(1)",
+       "all": true
+      }
+     ],
+     "instructions": "Cat Number cell (1st column) of every row; header row cell is 'Cat Number'. Codes print with a space (AH 50B) where REF stores AH50B: match ignoring spaces."
+    },
+    "children": {
+     "steps": [
+      {
+       "do": "read",
+       "css": "table tbody tr",
+       "all": true
+      }
+     ],
+     "instructions": "Each table row = one catalog number with its own description, category, UPC, data sheet and image links."
+    },
+    "category": {
+     "steps": [
+      {
+       "do": "read",
+       "css": "table tbody tr td:nth-of-type(4)",
+       "all": true,
+       "optional": true
+      }
+     ],
+     "instructions": "Product Category cell (4th column), e.g. Rigid, FMC."
+    },
+    "description": {
+     "steps": [
+      {
+       "do": "read",
+       "css": "table tbody tr td:nth-of-type(3)",
+       "all": true,
+       "optional": true
+      }
+     ],
+     "instructions": "Product Description cell (3rd column), a short line such as '1/2 Hub WT STL USA'. Keywords (11th column) add a trade name."
+    },
+    "spec_sheet": {
+     "steps": [
+      {
+       "do": "read",
+       "css": "table tbody tr td:nth-of-type(8) a",
+       "attr": "href",
+       "all": true,
+       "optional": true
+      }
+     ],
+     "instructions": "Download cell (8th column) 'Data Sheet' link per row. Check the file name names the row's family: row AH 50B links the AC-MC Saddle Connectors sheet while its siblings (AH 50BAL...) link AMFICO-AHB-Ground-Hubs-data-sheets-9pgs-2023.pdf."
+    },
+    "image": {
+     "steps": [
+      {
+       "do": "read",
+       "css": "table tbody tr td:nth-of-type(9) a",
+       "attr": "href",
+       "all": true,
+       "optional": true
+      }
+     ],
+     "instructions": "Image 1 cell (9th column) 'View' link (amftgs.net/wp-content/uploads/...png); Image 2 in the 10th column."
+    },
+    "installation": {
+     "steps": [
+      {
+       "do": "read",
+       "css": "table a[href$=\".pdf\"]",
+       "attr": "href",
+       "all": true,
+       "optional": true,
+       "text": "(?i)install"
+      }
+     ],
+     "instructions": "not published: the table has no installation column."
+    },
+    "certificate": {
+     "steps": [
+      {
+       "do": "read",
+       "css": "table a[href$=\".pdf\"]",
+       "attr": "href",
+       "all": true,
+       "optional": true,
+       "text": "(?i)certif|declaration|conformity|RoHS|\\bUL\\b|\\bCSA\\b"
+      }
+     ],
+     "instructions": "not published per catalog number: the table has no certificate column. Company-wide certificates (Made in USA BABAA, RoHS, REACH, LEED) sit in the header CERTS & COMPLIANCE menu on every page = site furniture, not row data."
+    }
+   }
+  }
+ ]
+}

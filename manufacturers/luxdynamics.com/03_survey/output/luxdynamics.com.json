@@ -1,0 +1,299 @@
+{
+  "site": "https://luxdynamics.com",
+  "surveyed": "2026-12-11",
+  "sample_size": 2,
+  "fetch_failures": {},
+  "product_url_marker": "",
+  "page_kinds": {
+    "product": 2,
+    "other": 1
+  },
+  "not_product_pages": {
+    "https://luxdynamics.com/wave-series/": "other"
+  },
+  "family_pages": {
+    "count": 0,
+    "of": 2,
+    "examples": {}
+  },
+  "page_type": "server_html",
+  "document_sections_seen": [
+    "DOCUMENTATION &amp; RESOURCES"
+  ],
+  "site_furniture_documents": [],
+  "site_furniture_routes": [],
+  "fields": {
+    "sku": {
+      "routes": [
+        {
+          "type": "css",
+          "how": "title before \" - Lux Dynamics\"",
+          "proof": "hand",
+          "status": "proven",
+          "examples": [
+            {
+              "page": "https://luxdynamics.com/ik10-series/",
+              "value": "IK10+"
+            }
+          ]
+        }
+      ],
+      "coverage": "hand",
+      "status": "proven",
+      "sku_kind": "series",
+      "browser_instructions": "series name (IK10+, LIT, 360+); order codes only as photometry patterns with placeholders (L-1-xx-850-2-x-CA HO5): never compose",
+      "verify": "series name",
+      "pitfalls": [],
+      "not_available_when": ""
+    },
+    "name": {
+      "routes": [],
+      "coverage": "0/2",
+      "status": "not_found_on_sample",
+      "browser_instructions": "",
+      "verify": "value present and belongs to this product",
+      "pitfalls": [],
+      "not_available_when": ""
+    },
+    "category": {
+      "routes": [
+        {
+          "type": "json_ld",
+          "how": "BreadcrumbList",
+          "proof": "2/2",
+          "status": "proven",
+          "examples": [
+            {
+              "page": "https://luxdynamics.com/lit/",
+              "value": "LIT"
+            },
+            {
+              "page": "https://luxdynamics.com/ik10-series/",
+              "value": "IK10+"
+            }
+          ]
+        }
+      ],
+      "coverage": "2/2",
+      "status": "not published",
+      "browser_instructions": "BreadcrumbList last item = series name (LIT, IK10+), no category level",
+      "verify": "the page breadcrumb, without Home/Products",
+      "pitfalls": [],
+      "not_available_when": ""
+    },
+    "image": {
+      "routes": [
+        {
+          "type": "css",
+          "how": "meta[property=\"og:image\"]@content",
+          "proof": "2/2",
+          "status": "proven",
+          "examples": [
+            {
+              "page": "https://luxdynamics.com/lit/",
+              "value": "https://luxdynamics.com/wp-content/uploads/2022/09/Listed-BADGES-LiT-1024x113.png"
+            },
+            {
+              "page": "https://luxdynamics.com/ik10-series/",
+              "value": "https://luxdynamics.com/wp-content/uploads/2022/09/Listed-BADGES-IK10P-1024x90.png"
+            }
+          ]
+        }
+      ],
+      "coverage": "2/2",
+      "status": "not published",
+      "browser_instructions": "og:image = UL Listed badges strip (furniture); Elementor imgs are menu thumbnails",
+      "verify": "a product photo URL, not a logo or placeholder",
+      "pitfalls": [],
+      "not_available_when": ""
+    },
+    "specs": {
+      "routes": [
+        {
+          "type": "css",
+          "how": "div.eael-data-table-wrap.custom-responsive-option-enable (label, value)",
+          "proof": "1/2",
+          "status": "partial",
+          "examples": [
+            {
+              "page": "https://luxdynamics.com/ik10-series/",
+              "value": "6 rows"
+            }
+          ]
+        }
+      ],
+      "coverage": "1/2",
+      "status": "partial",
+      "browser_instructions": "",
+      "verify": "value present and belongs to this product",
+      "pitfalls": [],
+      "not_available_when": ""
+    },
+    "spec_sheet": {
+      "routes": [
+        {
+          "type": "css",
+          "how": "a[href] document link",
+          "proof": "2/2",
+          "status": "proven",
+          "examples": [
+            {
+              "page": "https://luxdynamics.com/lit/",
+              "value": "https://luxdynamics.com/wp-content/uploads/2025/02/LiT-Specification-Sheet.pdf"
+            },
+            {
+              "page": "https://luxdynamics.com/ik10-series/",
+              "value": "https://luxdynamics.com/wp-content/uploads/2026/12/IK10P-L-Series-Specification.pdf"
+            }
+          ],
+          "label_variants": [
+            "LiT Specification",
+            "IK10+ L-Series Specification",
+            "IK10+ E-Series Specification"
+          ]
+        }
+      ],
+      "coverage": "2/2",
+      "status": "proven",
+      "browser_instructions": "",
+      "verify": "the PDF prints this product's code on a row with ratings (spec_resolve matcher); a family sheet must list this code",
+      "pitfalls": [],
+      "not_available_when": ""
+    },
+    "installation": {
+      "routes": [
+        {
+          "type": "css",
+          "how": "a[href] document link",
+          "proof": "2/2",
+          "status": "proven",
+          "examples": [
+            {
+              "page": "https://luxdynamics.com/lit/",
+              "value": "https://luxdynamics.com/wp-content/uploads/2024/05/LiT_Installation-Instructions.pdf"
+            },
+            {
+              "page": "https://luxdynamics.com/ik10-series/",
+              "value": "https://luxdynamics.com/wp-content/uploads/2025/11/IK10-Installation_Instructions.pdf"
+            }
+          ],
+          "label_variants": [
+            "LiT Installation Instructions",
+            "IK10+ Installation Instructions"
+          ]
+        }
+      ],
+      "coverage": "2/2",
+      "status": "proven",
+      "browser_instructions": "",
+      "verify": "value present and belongs to this product",
+      "pitfalls": [],
+      "not_available_when": ""
+    },
+    "manual": {
+      "routes": [],
+      "coverage": "0/2",
+      "status": "not_found_on_sample",
+      "browser_instructions": "",
+      "verify": "value present and belongs to this product",
+      "pitfalls": [],
+      "not_available_when": ""
+    },
+    "drawing_cad": {
+      "routes": [
+        {
+          "type": "css",
+          "how": "a[href] document link",
+          "proof": "2/2",
+          "status": "proven",
+          "examples": [
+            {
+              "page": "https://luxdynamics.com/lit/",
+              "value": "https://luxdynamics.com/wp-content/uploads/2021/10/LiT-CRN-850-x.zip"
+            },
+            {
+              "page": "https://luxdynamics.com/ik10-series/",
+              "value": "https://luxdynamics.com/wp-content/uploads/2021/09/L-1-xx-850-2-x-CA-HO5.zip"
+            }
+          ],
+          "label_variants": [
+            "LiT-CRN-850-x.ies",
+            "LiT-CRN-850-x.pdf",
+            "LiT-CRN-850-x.rfa",
+            "LiT-2-850-x.ies",
+            "LiT-2-850-x.pdf"
+          ]
+        }
+      ],
+      "coverage": "2/2",
+      "status": "partial",
+      "browser_instructions": "DOCUMENTATION table .rfa column: many rows link Missing-Document-WARNING.pdf / Coming-soon.pdf placeholders; survey example is an IES zip",
+      "verify": "value present and belongs to this product",
+      "pitfalls": [],
+      "not_available_when": ""
+    },
+    "certificate": {
+      "routes": [],
+      "coverage": "0/2",
+      "status": "not_found_on_sample",
+      "browser_instructions": "",
+      "verify": "value present and belongs to this product",
+      "pitfalls": [],
+      "not_available_when": ""
+    },
+    "sds": {
+      "routes": [],
+      "coverage": "0/2",
+      "status": "not_found_on_sample",
+      "browser_instructions": "",
+      "verify": "value present and belongs to this product",
+      "pitfalls": [],
+      "not_available_when": ""
+    },
+    "catalog": {
+      "routes": [],
+      "coverage": "0/2",
+      "status": "not_found_on_sample",
+      "browser_instructions": "",
+      "verify": "value present and belongs to this product",
+      "pitfalls": [],
+      "not_available_when": ""
+    },
+    "lifecycle": {
+      "routes": [],
+      "coverage": "0/2",
+      "status": "not_found_on_sample",
+      "browser_instructions": "",
+      "verify": "value present and belongs to this product",
+      "pitfalls": [],
+      "not_available_when": ""
+    },
+    "children": {
+      "routes": [],
+      "coverage": "0/2",
+      "status": "not_found_on_sample",
+      "browser_instructions": "",
+      "verify": "every child code has its own row/page (family_explode)",
+      "pitfalls": [],
+      "not_available_when": ""
+    },
+    "etim": {
+      "routes": [],
+      "coverage": "0/2",
+      "status": "not_found_on_sample",
+      "browser_instructions": "",
+      "verify": "value present and belongs to this product",
+      "pitfalls": [],
+      "not_available_when": ""
+    }
+  },
+  "rules": [
+    "Never compose or guess a URL: every value comes from a listed route or the browser instructions.",
+    "A route below 90% of the sample is partial: try the next route, then the browser instructions, then record not_available_when."
+  ],
+  "sample_urls": [
+    "https://luxdynamics.com/lit/",
+    "https://luxdynamics.com/ik10-series/",
+    "https://luxdynamics.com/wave-series/"
+  ]
+}

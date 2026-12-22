@@ -1,0 +1,450 @@
+{
+ "site": "https://www.crestron.com",
+ "surveyed": "2026-12-20",
+ "sample_size": 40,
+ "fetch_failures": {},
+ "product_url_marker": "/Products/Catalog/",
+ "page_kinds": {
+  "product": 40
+ },
+ "not_product_pages": {},
+ "family_pages": {
+  "count": 0,
+  "of": 40,
+  "examples": {}
+ },
+ "page_type": "server_html",
+ "document_sections_seen": [
+  "Spec Sheets",
+  "Guides & Manuals",
+  "Specifier Resources",
+  "Technical Resources",
+  "Marketing Resources",
+  "Product Certificates",
+  "Software & Firmware",
+  "Multimedia Resources"
+ ],
+ "site_furniture_documents": [],
+ "site_furniture_routes": [
+  "meta[property=\"og:image\"]@content when pointing to /Crestron/media/Crestron/GeneralSiteImages/preview-unavailable_v1_transparent.png"
+ ],
+ "fields": {
+  "sku": {
+   "routes": [
+    {
+     "type": "css",
+     "how": "script[type='application/ld+json'] extract \"sku\":\"([^\"]+)\"",
+     "proof": "40/40",
+     "status": "proven",
+     "examples": [
+      {
+       "page": "https://www.crestron.com/Products/Catalog/Lighting-and-Environmental/Integrated-Lighting-Systems/Cabinets-Enclosures/GLEX-FT-56-HC",
+       "value": "GLEX-FT-56-HC"
+      },
+      {
+       "page": "https://www.crestron.com/Products/Catalog/Lighting-and-Environmental/Horizon/Dimmer-Switch/HZ2-AUX-DRK-NKL-ENGRAVED",
+       "value": "HZ2-AUX-DRK-NKL-ENGRAVED"
+      },
+      {
+       "page": "https://www.crestron.com/Products/Catalog/Accessories/Mounting-Hardware/Plastic-Boxes/TWO-GANG",
+       "value": "TWO-GANG"
+      }
+     ]
+    }
+   ],
+   "coverage": "40/40",
+   "status": "proven",
+   "browser_instructions": "Read the canonical model code from JSON-LD Product.sku (Crestron uses 'type':'Product' without '@type'); also printed in p.model-name above p.model-title (note engraved SKUs use a space before ENGRAVED in p.model-name).",
+   "verify": "equals the code printed on p.model-name and the URL slug",
+   "pitfalls": [
+    "JSON-LD uses 'type' instead of '@type'",
+    "p.model-name prints a space instead of hyphen on some ENGRAVED models"
+   ],
+   "not_available_when": ""
+  },
+  "name": {
+   "routes": [
+    {
+     "type": "css",
+     "how": "p.model-title",
+     "proof": "40/40",
+     "status": "proven",
+     "examples": [
+      {
+       "page": "https://www.crestron.com/Products/Catalog/Lighting-and-Environmental/Climate-Control/Thermostats/DIN-1TSTAT8",
+       "value": "8-Zone Radiant Heat Thermostat, DIN Rail Mount"
+      },
+      {
+       "page": "https://www.crestron.com/Products/Catalog/Accessories/Mounting-Hardware/Plastic-Boxes/TWO-GANG",
+       "value": "Two Gang USA Plastic Box w/nails"
+      },
+      {
+       "page": "https://www.crestron.com/Products/Catalog/Control-and-Management/Cloud-Management/Licenses/SW-XIOC",
+       "value": "XiO Cloud® Provisioning and Management Service, Free XiO Cloud Subscription"
+      }
+     ]
+    }
+   ],
+   "coverage": "40/40",
+   "status": "proven",
+   "browser_instructions": "Read p.model-title right below p.model-name (also JSON-LD Product.description). Pages have no h1.",
+   "verify": "value present and belongs to this product",
+   "pitfalls": [
+    "No <h1> on product pages"
+   ],
+   "not_available_when": ""
+  },
+  "description": {
+   "routes": [
+    {
+     "type": "css",
+     "how": "div.model-short-description, #panel1 > .row > .medium-9 > div:first-child (non-empty text)",
+     "proof": "39/40",
+     "status": "proven",
+     "examples": [
+      {
+       "page": "https://www.crestron.com/Products/Catalog/Lighting-and-Environmental/Climate-Control/Thermostats/DIN-1TSTAT8",
+       "value": "Provides a DIN-rail mountable thermostat for multizone radiant heating systems."
+      },
+      {
+       "page": "https://www.crestron.com/Products/Catalog/Accessories/Mounting-Hardware/Plastic-Boxes/TWO-GANG",
+       "value": "This Two Gang Box is a back box that will fit a corresponding gang unit."
+      },
+      {
+       "page": "https://www.crestron.com/Products/Catalog/Lighting-and-Environmental/Locks/Door-Lock-Accessories/CLK-YL-AYRL200-SCKD-26",
+       "value": "The CLK-YL-AYRL Replacement Cylinders let you customize the CLK-YL-YRL220-CR and CLK-YL-YRL210-CR lever locks..."
+      }
+     ]
+    }
+   ],
+   "coverage": "39/40",
+   "status": "proven",
+   "browser_instructions": "Read div.model-short-description below Material Number; when empty, read the Overview tab body in #panel1 > .row > .medium-9 > div:first-child.",
+   "verify": "matches the printed marketing summary",
+   "pitfalls": [
+    "meta[name='description'] is empty on ~23% of pages",
+    "div.model-short-description exists in DOM even when blank"
+   ],
+   "not_available_when": "both short description and Overview tab are empty (1/40: GLA-ISP-4R-DC-RJ45A)"
+  },
+  "category": {
+   "routes": [
+    {
+     "type": "css",
+     "how": ".CMSBreadCrumbsLink",
+     "proof": "40/40",
+     "status": "proven",
+     "examples": [
+      {
+       "page": "https://www.crestron.com/Products/Catalog/Lighting-and-Environmental/Climate-Control/Thermostats/DIN-1TSTAT8",
+       "value": "Catalog > Lighting and Environmental > Climate Control > Thermostats"
+      },
+      {
+       "page": "https://www.crestron.com/Products/Catalog/Accessories/Mounting-Hardware/Plastic-Boxes/TWO-GANG",
+       "value": "Catalog > Accessories > Mounting Hardware > Plastic Boxes"
+      }
+     ]
+    }
+   ],
+   "coverage": "40/40",
+   "status": "proven",
+   "browser_instructions": "Read breadcrumb items (.CMSBreadCrumbsLink) above the product header.",
+   "verify": "the page breadcrumb, without Home/Products/Catalog",
+   "pitfalls": [],
+   "not_available_when": ""
+  },
+  "image": {
+   "routes": [
+    {
+     "type": "css",
+     "how": "a#modelImage img[src]:not([src*='preview-unavailable']), a[data-zoom-id='modelImage'] img[src]:not([src*='preview-unavailable']), img[src*='widencdn.net/img/crestron/'][src*='/600x400px/']",
+     "proof": "34/40",
+     "status": "partial",
+     "examples": [
+      {
+       "page": "https://www.crestron.com/Products/Catalog/Lighting-and-Environmental/Climate-Control/Thermostats/DIN-1TSTAT8",
+       "value": "https://embed.widencdn.net/img/crestron/zwpqoammok/600x400px/master_photo_a-DIN-1TSTAT8_Front.png?c=0"
+      },
+      {
+       "page": "https://www.crestron.com/Products/Catalog/Lighting-and-Environmental/Locks/Door-Lock-Accessories/CLK-YL-AYRL200-SCKD-26",
+       "value": "https://embed.widencdn.net/img/crestron/jtucqdvgpo/600x400px/master_photo_a-clk-yl-ayrl200.png?c=0"
+      },
+      {
+       "page": "https://www.crestron.com/Products/Catalog/Accessories/Mounting-Hardware/Plastic-Boxes/TWO-GANG",
+       "value": "https://embed.widencdn.net/img/crestron/llephdp0cy/600x400px/Master_Photo_eu-TWO-GANG.jpg?c=0"
+      }
+     ]
+    }
+   ],
+   "coverage": "34/40",
+   "status": "partial",
+   "browser_instructions": "Main product photo in the hero MagicZoom gallery (600x400px Widen CDN URL). Exclude preview-unavailable_v1_transparent.png placeholders and 261x261px related-product thumbnails.",
+   "verify": "a product photo URL, not preview-unavailable_v1_transparent.png or a related product image",
+   "pitfalls": [
+    "6/40 pages (PW-2420RUL, D3PRO, GLEX-FT-56-HC, GLA-ISP-4R-DC-RJ45A, engraved buttons) serve preview-unavailable_v1_transparent.png",
+    "og:image is lower resolution (334x240px) and also carries the placeholder URL"
+   ],
+   "not_available_when": "Crestron displays preview-unavailable_v1_transparent.png (~15% of sample)"
+  },
+  "specs": {
+   "routes": [
+    {
+     "type": "css",
+     "how": "#panel2 table tr",
+     "proof": "34/40",
+     "status": "partial",
+     "examples": [
+      {
+       "page": "https://www.crestron.com/Products/Catalog/Lighting-and-Environmental/Climate-Control/Thermostats/DIN-1TSTAT8",
+       "value": "41 spec rows"
+      },
+      {
+       "page": "https://www.crestron.com/Products/Catalog/Lighting-and-Environmental/Zum-Wired-DIN-Rail-Lighting/Load-Controller/ZUMLINK-DIN-16A-LV",
+       "value": "37 spec rows"
+      },
+      {
+       "page": "https://www.crestron.com/Products/Catalog/Lighting-and-Environmental/Integrated-Lighting-Systems/Cabinets-Enclosures/GLEX-FT-56-HC",
+       "value": "17 spec rows"
+      }
+     ]
+    }
+   ],
+   "coverage": "34/40",
+   "status": "partial",
+   "browser_instructions": "Open Specifications tab (#panel2) and read every table row (section headers in td.productSpecTDHead plus either 3-column productSpecTDName/Value rows or 2-column td pairs).",
+   "verify": "value present and belongs to this product",
+   "pitfalls": [
+    "Both 3-column legacy Kentico tables and 2-column plain td tables occur across the catalog"
+   ],
+   "not_available_when": "#panel2 explicitly states 'There are no additional specifications available for this product.' (6/40 accessory pages)"
+  },
+  "spec_sheet": {
+   "routes": [
+    {
+     "type": "css",
+     "how": "div[data-magellan-target*='section_label_Spec_Sheets'] > div.model-resource-info > div.medium-8 a[href], div[data-magellan-target*='section_label_Spec_Sheets'] > div.model-resource-info > div.medium-14 a[href]",
+     "proof": "40/40",
+     "status": "proven",
+     "examples": [
+      {
+       "page": "https://www.crestron.com/Products/Catalog/Lighting-and-Environmental/Climate-Control/Thermostats/DIN-1TSTAT8",
+       "value": "https://www.crestron.com/getmedia/50c50755-b23c-4510-9eba-e302d95458d6/ss_din-1tstat8"
+      },
+      {
+       "page": "https://www.crestron.com/Products/Catalog/Accessories/Mounting-Hardware/Plastic-Boxes/TWO-GANG",
+       "value": "https://www.crestron.com/specsheets/pdfhandler.ashx?action=generatedownload&modelnumbers=TWO-GANG"
+      },
+      {
+       "page": "https://www.crestron.com/Products/Catalog/Lighting-and-Environmental/Zum-Wired-DIN-Rail-Lighting/Load-Controller/ZUMLINK-DIN-16A-LV",
+       "value": "https://www.crestron.com/getmedia/80966d8a-fe1b-42e2-ba67-0d2618816a14/ss_ZUMLINK-DIN-16A-LV"
+      }
+     ]
+    }
+   ],
+   "coverage": "40/40",
+   "status": "proven",
+   "browser_instructions": "Resources tab (#doc-stage), section 'Spec Sheets' (data-magellan-target*='section_label_Spec_Sheets'). Use direct child combinators (> div.model-resource-info) because unclosed divs nest subsequent sections inside earlier ones. URLs are /getmedia/<guid>/ss_* (no .pdf suffix) or /specsheets/pdfhandler.ashx?action=generatedownload&modelnumbers=<SKU>.",
+   "verify": "link under section_label_Spec_Sheets matching this product or its series",
+   "pitfalls": [
+    "Unclosed divs in #doc-stage cause descendant selectors to leak Software/Firmware and Multimedia links into Spec Sheets",
+    "Curated /getmedia/<guid>/ss_* URLs have no .pdf extension, so automatic survey missed them"
+   ],
+   "not_available_when": ""
+  },
+  "installation": {
+   "routes": [
+    {
+     "type": "css",
+     "how": "div[data-magellan-target*='section_label_Guides_Manuals'] > div.model-resource-info > div.medium-8 a[href*='/mg_ig_'|/mg_io_|/mg_qs_|/mg_qsg_|/mg_pi_]",
+     "proof": "24/40",
+     "status": "partial",
+     "examples": [
+      {
+       "page": "https://www.crestron.com/Products/Catalog/Lighting-and-Environmental/Shades/Hardware/CSS-ARCH3",
+       "value": "https://www.crestron.com/getmedia/539ca732-f717-420a-bf1b-f69a53e00aca/mg_ig_csa_qmt3_series_accessories_1"
+      }
+     ]
+    }
+   ],
+   "coverage": "24/40",
+   "status": "partial",
+   "browser_instructions": "Resources tab (#doc-stage), section 'Guides & Manuals': links matching /mg_ig_, /mg_io_, /mg_qs_, /mg_qsg_, /mg_pi_ (exclude /mg_bp_).",
+   "verify": "value present and belongs to this product",
+   "pitfalls": [],
+   "not_available_when": "accessories and simple hardware publish no installation guide"
+  },
+  "manual": {
+   "routes": [
+    {
+     "type": "css",
+     "how": "div[data-magellan-target*='section_label_Guides_Manuals'] > div.model-resource-info > div.medium-8 a[href]",
+     "proof": "27/40",
+     "status": "partial",
+     "examples": [
+      {
+       "page": "https://www.crestron.com/Products/Catalog/Lighting-and-Environmental/Climate-Control/Thermostats/DIN-1TSTAT8",
+       "value": "https://www.crestron.com/getmedia/cff67781-de9c-483c-b86e-2d7158ce43e3/mg_pm_din-1tstst8"
+      }
+     ]
+    }
+   ],
+   "coverage": "27/40",
+   "status": "partial",
+   "browser_instructions": "Resources tab (#doc-stage), section 'Guides & Manuals' direct child rows.",
+   "verify": "value present and belongs to this product",
+   "pitfalls": [],
+   "not_available_when": "no Guides & Manuals section"
+  },
+  "drawing_cad": {
+   "routes": [
+    {
+     "type": "css",
+     "how": "div[data-magellan-target*='section_label_Specifier_Resources'] > div.model-resource-info > div.medium-8 a[href]",
+     "proof": "19/40",
+     "status": "partial",
+     "examples": [
+      {
+       "page": "https://www.crestron.com/Products/Catalog/Lighting-and-Environmental/Climate-Control/Thermostats/DIN-1TSTAT8",
+       "value": "https://www.crestron.com/getmedia/2232d56d-5004-4477-8509-3e2d7f0ef464/cf_cad_din-1tstat8"
+      }
+     ]
+    }
+   ],
+   "coverage": "19/40",
+   "status": "partial",
+   "browser_instructions": "Resources tab (#doc-stage), section 'Specifier Resources' direct child rows.",
+   "verify": "value present and belongs to this product",
+   "pitfalls": [],
+   "not_available_when": "no Specifier Resources section"
+  },
+  "certificate": {
+   "routes": [
+    {
+     "type": "css",
+     "how": "div[data-magellan-target*='section_label_Product_Certificates'] > div.model-resource-info > div.medium-8 a[href]",
+     "proof": "11/40",
+     "status": "partial",
+     "examples": []
+    }
+   ],
+   "coverage": "11/40",
+   "status": "partial",
+   "browser_instructions": "Resources tab (#doc-stage), section 'Product Certificates' direct child rows.",
+   "verify": "value present and belongs to this product",
+   "pitfalls": [],
+   "not_available_when": "no Product Certificates section"
+  },
+  "sds": {
+   "routes": [],
+   "coverage": "0/40",
+   "status": "not_published",
+   "browser_instructions": "Not published on crestron.com product pages (0/40).",
+   "verify": "value present and belongs to this product",
+   "pitfalls": [],
+   "not_available_when": "always (0/40)"
+  },
+  "catalog": {
+   "routes": [
+    {
+     "type": "css",
+     "how": "div[data-magellan-target*='section_label_Marketing_Resources'] > div.model-resource-info > div.medium-8 a[href]",
+     "proof": "5/40",
+     "status": "partial",
+     "examples": []
+    }
+   ],
+   "coverage": "5/40",
+   "status": "partial",
+   "browser_instructions": "Resources tab (#doc-stage), section 'Marketing Resources' direct child rows.",
+   "verify": "value present and belongs to this product",
+   "pitfalls": [],
+   "not_available_when": "no Marketing Resources section"
+  },
+  "lifecycle": {
+   "routes": [
+    {
+     "type": "css",
+     "how": "p.availability-header.discontinued",
+     "proof": "2/40",
+     "status": "partial",
+     "examples": [
+      {
+       "page": "https://www.crestron.com/Products/Catalog/Lighting-and-Environmental/Zum-Wireless-Lighting/Load-Controller/ZUMMESH-DELV-B-S",
+       "value": "Discontinued"
+      }
+     ]
+    }
+   ],
+   "coverage": "2/40",
+   "status": "partial",
+   "browser_instructions": "Check div.availability-wrapper for p.availability-header.discontinued ('Discontinued').",
+   "verify": "discontinued notice printed on page",
+   "pitfalls": [],
+   "not_available_when": "active products"
+  },
+  "children": {
+   "routes": [],
+   "coverage": "0/40",
+   "status": "not_published",
+   "browser_instructions": "Each Crestron SKU/finish/engraved variant has its own product page; no parent-child listing tables on product pages.",
+   "verify": "every child code has its own row/page",
+   "pitfalls": [],
+   "not_available_when": "always (single-part pages)"
+  },
+  "etim": {
+   "routes": [],
+   "coverage": "0/40",
+   "status": "not_published",
+   "browser_instructions": "Not published on crestron.com product pages (0/40 static HTML, 0/3 browser-rendered DOM).",
+   "verify": "official ECxxxxxx code printed on page",
+   "pitfalls": [],
+   "not_available_when": "always (not published by Crestron)"
+  }
+ },
+ "rules": [
+  "Never compose or guess a URL: every value comes from a listed route or the browser instructions.",
+  "A route below 90% of the sample is partial: try the next route, then the browser instructions, then record not_available_when."
+ ],
+ "sample_urls": [
+  "https://www.crestron.com/Products/Catalog/Lighting-and-Environmental/Shades/Power-Supplies/CSA-PWS40",
+  "https://www.crestron.com/Products/Catalog/Lighting-and-Environmental/Cameo-International/Keypad-Buttons/CLWI-BTN-SM-ANTH_ENGRAVED",
+  "https://www.crestron.com/Products/Catalog/Control-and-Management/Software/Programming-Commissioning/D3PRO",
+  "https://www.crestron.com/Products/Catalog/Lighting-and-Environmental/Horizon/Keystone-and-Receptacles/HZ2A-KEY4-W",
+  "https://www.crestron.com/Products/Catalog/Lighting-and-Environmental/Horizon/Keypad-Buttons/HZ2-BTNS-1-BR-BLK-ENGRAVED",
+  "https://www.crestron.com/Products/Catalog/Lighting-and-Environmental/Horizon/Dimmer-Switch/HZ2-AUX-DRK-NKL-ENGRAVED",
+  "https://www.crestron.com/Products/Catalog/Lighting-and-Environmental/Zum-Wired-Lighting/Load-Controller/ZUMLINK-JBOX-20A-SW",
+  "https://www.crestron.com/Products/Catalog/Lighting-and-Environmental/Sensors/Occupancy-Sensors/GLS-OIR-C-NS",
+  "https://www.crestron.com/Products/Catalog/Lighting-and-Environmental/Integrated-Lighting-Systems/Cabinets-Enclosures/GLEX-FT-56-HC",
+  "https://www.crestron.com/Products/Catalog/Lighting-and-Environmental/Accessories/Demo/KP-DEMO-CASE-HZ2",
+  "https://www.crestron.com/Products/Catalog/Lighting-and-Environmental/Horizon/Faceplates/HZ2-FP-G4-D1-W",
+  "https://www.crestron.com/Products/Catalog/Infrastructure/DigitalMedia-Cables/Bulk-Cable/DM-CBL-ULTRA-P-SP1000",
+  "https://www.crestron.com/Products/Catalog/Accessories/Power-Supplies/Power-Packs/PW-2420RUL",
+  "https://www.crestron.com/Products/Catalog/Lighting-and-Environmental/In-Ceiling-Solutions/Dimmer-Switch/CLCI-1DIMFLV2EX-W",
+  "https://www.crestron.com/Products/Catalog/Lighting-and-Environmental/Shades/Power-Supply-Accessories/CSA-PWS-TBLOCK-3",
+  "https://www.crestron.com/Products/Catalog/Lighting-and-Environmental/Integrated-Lighting-Systems/Green-Light-Express-Modules/GLXX-HDSW16-(1)",
+  "https://www.crestron.com/Products/Catalog/Lighting-and-Environmental/Cameo-International/Keypads/CLWI-KPLCN-ANTH",
+  "https://www.crestron.com/Products/Catalog/Lighting-and-Environmental/Shades/Hardware/CSS-ARCH3",
+  "https://www.crestron.com/Products/Catalog/Lighting-and-Environmental/Zum-Wireless-Lighting/Load-Controller/ZUMMESH-DELV-B-S",
+  "https://www.crestron.com/Products/Catalog/Lighting-and-Environmental/Zum-Wireless-Lighting/Sensors/ZUMMESH-PIR-OCCUPANCY-BATT",
+  "https://www.crestron.com/Products/Catalog/Lighting-and-Environmental/Shades/Samples/CSF-FABRIC-COLLECTION-HSHEER-2",
+  "https://www.crestron.com/Products/Catalog/Accessories/Mounting-Hardware/Plastic-Boxes/TWO-GANG",
+  "https://www.crestron.com/Products/Catalog/Lighting-and-Environmental/Cameo-Express/Keypad-Buttons/CB6SE-BTNB-S_ENGRAVED",
+  "https://www.crestron.com/Products/Catalog/Lighting-and-Environmental/Integrated-Lighting-Systems/Green-Light-Modules/GLXP-HSW12-LP",
+  "https://www.crestron.com/Products/Catalog/Lighting-and-Environmental/Integrated-Lighting-Systems/CLX-Modules/CLX-2DIMU8",
+  "https://www.crestron.com/Products/Catalog/Accessories/Keypad-Faceplates-Covers/1-Gang/FP-G1-B-T",
+  "https://www.crestron.com/Products/Catalog/Lighting-and-Environmental/Integrated-Lighting-Systems/DIN-Modules/DIN-4DIMU4",
+  "https://www.crestron.com/Products/Catalog/Lighting-and-Environmental/Climate-Control/Thermostats/DIN-1TSTAT8",
+  "https://www.crestron.com/Products/Catalog/Lighting-and-Environmental/Zum-Wired-Lighting/Accessories/ZUMLINK-SPLTR-RJ45",
+  "https://www.crestron.com/Products/Catalog/Lighting-and-Environmental/Locks/Door-Lock-Accessories/CLK-YL-AYRL200-SCKD-26",
+  "https://www.crestron.com/Products/Catalog/Lighting-and-Environmental/Zum-Wireless-Lighting/Accessories/ZUMMESH-KP-BATT-LM-W",
+  "https://www.crestron.com/Products/Catalog/Lighting-and-Environmental/Steinel-Products/Sensors/ZUMLINK-US-HALLWAY-DLS-RLY",
+  "https://www.crestron.com/Products/Catalog/Lighting-and-Environmental/Zum-Wireless-Lighting/Control/ZUMNET-GATEWAY",
+  "https://www.crestron.com/Products/Catalog/Lighting-and-Environmental/Climate-Control/Thermostat-Accessories/CHV-RSS",
+  "https://www.crestron.com/Products/Catalog/Lighting-and-Environmental/Zum-Wireless-Lighting/Keypads/ZUMMESH-KP10B-B-S",
+  "https://www.crestron.com/Products/Catalog/Lighting-and-Environmental/Integrated-Lighting-Systems/Accessories/GLA-ISP-4R-DC-RJ45A",
+  "https://www.crestron.com/Products/Catalog/Lighting-and-Environmental/Integrated-Lighting-Systems/SpaceBuilder/CL-SPACEBUILDER-CAEN-FT",
+  "https://www.crestron.com/Products/Catalog/Control-and-Management/Cloud-Management/Licenses/SW-XIOC",
+  "https://www.crestron.com/Products/Catalog/Lighting-and-Environmental/Zum-Wired-DIN-Rail-Lighting/Load-Controller/ZUMLINK-DIN-16A-LV",
+  "https://www.crestron.com/Products/Catalog/Lighting-and-Environmental/Zum-Wired-Lighting/Keypad-Buttons/ZUMLINK-BTN2-B-ENGRAVED"
+ ]
+}

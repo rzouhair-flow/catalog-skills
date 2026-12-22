@@ -1,0 +1,443 @@
+{
+ "site": "https://www.lumenpulse.com",
+ "surveyed": "2026-12-11",
+ "sample_size": 30,
+ "fetch_failures": {},
+ "product_url_marker": "/products/",
+ "page_kinds": {
+  "product": 30
+ },
+ "not_product_pages": {},
+ "family_pages": {
+  "count": 0,
+  "of": 30,
+  "examples": {}
+ },
+ "page_type": "js_app_shell",
+ "document_sections_seen": [
+  "Download",
+  "Specification Sheets",
+  "Services &amp; Support",
+  "Downloads",
+  "Related Documents",
+  "Installation Instructions",
+  "Technical Files",
+  "Customize your configured specsheet:"
+ ],
+ "site_furniture_documents": [
+  "https://www.lumenpulse.com/files/medias/file/original/3a/7/146415-lumenpulse-power-and-data-cable-installation-guide-5-conductor.pdf",
+  "https://www.lumenpulse.com/files/medias/file/original/f0/b/lumenpulse-tm-30-and-spectral-power-distribution-guide-2.pdf",
+  "https://www.lumenpulse.com/files/view-file/supportfiles/02b22ee5e2d9c93f5af18b9c78bb478a/5466/locale_file/lumenpulse-tm-30-and-spectral-power-distribution-guide-2&quot;,&quot;extension&quot;:&quot;pdf&quot;,&quot;is_remote&quot;:false,&quot;height&quot;:0,&quot;width&quot;:0,&quot;ratio&quot;:0,&quot;file_path&quot;:&quot;/example/files/medias/file/original/f0/b/lumenpulse-tm-30-and-spectral-power-distribution-guide-2.pdf",
+  "https://www.lumenpulse.com/files/view-file/supportfiles/ae9fda25dec69c81f3ae14341e42ab45/5110/locale_file/146415-lumenpulse-power-and-data-cable-installation-guide-5-conductor&quot;,&quot;extension&quot;:&quot;pdf&quot;,&quot;is_remote&quot;:false,&quot;height&quot;:0,&quot;width&quot;:0,&quot;ratio&quot;:0,&quot;file_path&quot;:&quot;/example/files/medias/file/original/3a/7/146415-lumenpulse-power-and-data-cable-installation-guide-5-conductor.pdf"
+ ],
+ "site_furniture_routes": [],
+ "fields": {
+  "sku": {
+   "routes": [
+    {
+     "type": "css",
+     "how": ".product-configurator-code h2",
+     "proof": "hand",
+     "status": "proven",
+     "examples": []
+    }
+   ],
+   "coverage": "22/30",
+   "status": "partial",
+   "browser_instructions": "'Product Configurator' (#configurator) prints 'Your Product Code' as a grammar with blanks (e.g. LCRN-A-FD-__-__-...). Series code = first token before '-' (LCRN, LACYN, LATSM2). Single-code accessories print a full code (e.g. 'GESA120 1C TRACK SYSTEM'). Never fill the blanks.",
+   "verify": "equals the code printed on the page heading or spec table, not a page id",
+   "pitfalls": [
+    "embedded JSON 'catalog_number' is the form label 'Catalog Number' (site furniture): never use",
+    "series code is shared by sibling mounts (LCRN = all Recessed Nano pages)",
+    "78/362 pages (discontinued/accessories) have no configurator"
+   ],
+   "not_available_when": "no #configurator (discontinued products, some accessories)",
+   "sku_kind": "series"
+  },
+  "name": {
+   "routes": [
+    {
+     "type": "css",
+     "how": "h1 .u-mr-1",
+     "proof": "hand",
+     "status": "proven",
+     "examples": []
+    }
+   ],
+   "coverage": "30/30",
+   "status": "proven",
+   "browser_instructions": "H1 first div (.u-mr-1); the H1 also holds tags (Discontinued, DarkSky Approved, EZ Ship).",
+   "verify": "value present and belongs to this product",
+   "pitfalls": [
+    "plain h1 text includes the 'Discontinued' tag"
+   ],
+   "not_available_when": ""
+  },
+  "category": {
+   "routes": [],
+   "coverage": "0/30",
+   "status": "not published",
+   "browser_instructions": "No breadcrumb, no type block on product pages; the /products listing filters (spectype_1082 types) are built by JS from robots-disallowed /api/. 19/362 pages carry a 'Meet the Collection' link (e.g. /lumencore): collection, not category.",
+   "verify": "the page breadcrumb, without Home/Products",
+   "pitfalls": [],
+   "not_available_when": "always on product pages"
+  },
+  "image": {
+   "routes": [
+    {
+     "type": "css",
+     "how": "meta[property=\"og:image\"]@content",
+     "proof": "30/30",
+     "status": "proven",
+     "examples": [
+      {
+       "page": "https://www.lumenpulse.com/products/5754",
+       "value": "https://www.lumenpulse.com/files/formats/large/c7/7/4c96c_th-loi-side-view-wh-2.jpg"
+      },
+      {
+       "page": "https://www.lumenpulse.com/products/5669",
+       "value": "https://www.lumenpulse.com/files/formats/large/ae/d/43aaf_th-lcrs-fully-adjustable-1.jpg"
+      },
+      {
+       "page": "https://www.lumenpulse.com/products/5132",
+       "value": "https://www.lumenpulse.com/files/formats/large/8b/4/ba12d_willy-xlarge-nero-1.jpg"
+      }
+     ]
+    }
+   ],
+   "coverage": "30/30",
+   "status": "proven",
+   "browser_instructions": "",
+   "verify": "a product photo URL, not a logo or placeholder",
+   "pitfalls": [],
+   "not_available_when": ""
+  },
+  "specs": {
+   "routes": [
+    {
+     "type": "css",
+     "how": "div.open-collapse.js-open-collapse-container (label, value)",
+     "proof": "25/30",
+     "status": "partial",
+     "examples": [
+      {
+       "page": "https://www.lumenpulse.com/products/5754",
+       "value": "11 rows"
+      },
+      {
+       "page": "https://www.lumenpulse.com/products/5669",
+       "value": "13 rows"
+      },
+      {
+       "page": "https://www.lumenpulse.com/products/4946",
+       "value": "8 rows"
+      }
+     ]
+    }
+   ],
+   "coverage": "25/30",
+   "status": "partial",
+   "browser_instructions": "Section 'Options' (#options, #spectypes_web): collapsible groups 'Label (n)' + n allowed values (Certifications, Control, Finish, Color and Color Temperature, Mounting, ...). Option values, not one product's fixed specs.",
+   "verify": "value present and belongs to this product",
+   "pitfalls": [],
+   "not_available_when": ""
+  },
+  "spec_sheet": {
+   "routes": [
+    {
+     "type": "page_state",
+     "how": "PDF in embedded JSON",
+     "proof": "30/30",
+     "status": "proven",
+     "examples": [
+      {
+       "page": "https://www.lumenpulse.com/products/5754",
+       "value": "https://storage.googleapis.com/lumenpulse-medias/prod/document/products-5754-specsheet-fullspecsheet-na-en-metric.pdf"
+      },
+      {
+       "page": "https://www.lumenpulse.com/products/5669",
+       "value": "https://storage.googleapis.com/lumenpulse-medias/prod/document/products-5669-specsheet-shortspecsheet-na-en-metric.pdf"
+      },
+      {
+       "page": "https://www.lumenpulse.com/products/5132",
+       "value": "https://storage.googleapis.com/lumenpulse-medias/prod/document/products-5132-specsheet-fullspecsheet-na-en-metric.pdf"
+      }
+     ],
+     "label_variants": [
+      "sheet - Metric&quot; &quot;file&quot; &quot;url&quot; &quot;",
+      "&quot; &quot;webp&quot; &quot;",
+      "plete-specsheet-na-metric-1.pdf&quot; &quot;url&quot; &quot;",
+      "3p3dlc-spec-sheet-na-metric.pdf&quot; &quot;url&quot; &quot;",
+      "plete-specsheet-na-metric-3.pdf&quot; &quot;url&quot; &quot;"
+     ]
+    }
+   ],
+   "coverage": "30/30",
+   "status": "proven",
+   "browser_instructions": "Downloads (#downloads): .js-files-support[data-initial-data] JSON list[].category 'Specification Sheets', files[].file.url. NA region page serves 'Complete Specsheet - Metric' (storage.googleapis.com/lumenpulse-medias/prod/document/products-<id>-specsheet-fullspecsheet-na-en-metric.pdf).",
+   "verify": "the PDF prints this product's code on a row with ratings (spec_resolve matcher); a family sheet must list this code",
+   "pitfalls": [],
+   "not_available_when": ""
+  },
+  "installation": {
+   "routes": [
+    {
+     "type": "page_state",
+     "how": "PDF in embedded JSON",
+     "proof": "27/30",
+     "status": "proven",
+     "examples": [
+      {
+       "page": "https://www.lumenpulse.com/products/5754",
+       "value": "https://www.lumenpulse.com/files/view-file/supportfiles/39fd77be83db1eb28129201250e62ff2/626/locale_file/117632-lumenpulse-lumenfacade-loi-blockout-installation"
+      },
+      {
+       "page": "https://www.lumenpulse.com/products/5669",
+       "value": "https://www.lumenpulse.com/files/view-file/supportfiles/c44040c8a2f14120e032c367fe1afdf7/5111/locale_file/233408-lumenpulse-lumencore-driver-replacement-install"
+      },
+      {
+       "page": "https://www.lumenpulse.com/products/5132",
+       "value": "https://www.lumenpulse.com/files/view-file/supportfiles/1baa4b7c999792291a1c13d5361906cb/5843/locale_file/157657-exenia-by-lumenpulse-willy-installation-instruc"
+      }
+     ],
+     "label_variants": [
+      "&quot; &quot;webp&quot; &quot;",
+      "installation-instructions-1.pdf&quot; &quot;url&quot; &quot;",
+      "t-installation-instructions.pdf&quot; &quot;url&quot; &quot;",
+      "x-installation-instructions.pdf&quot; &quot;url&quot; &quot;",
+      "tallation-instructions-ul-2.pdf&quot; &quot;url&quot; &quot;"
+     ]
+    }
+   ],
+   "coverage": "27/30",
+   "status": "proven",
+   "browser_instructions": "",
+   "verify": "value present and belongs to this product",
+   "pitfalls": [],
+   "not_available_when": ""
+  },
+  "manual": {
+   "routes": [
+    {
+     "type": "page_state",
+     "how": "PDF in embedded JSON",
+     "proof": "2/30",
+     "status": "partial",
+     "examples": [
+      {
+       "page": "https://www.lumenpulse.com/products/5669",
+       "value": "https://www.lumenpulse.com/files/view-file/supportfiles/d600efa010b27c041026037377257e60/1597/locale_file/ilbcpamanual&quot;,&quot;extension&quot;:&quot;pdf&quo"
+      },
+      {
+       "page": "https://www.lumenpulse.com/products/45",
+       "value": "https://www.lumenpulse.com/files/view-file/supportfiles/cdf51d65915d3acebb858dd9320b6832/573/locale_file/116307-lumenpulse-lumenstudio-software-user-manual-v2&q"
+      }
+     ],
+     "label_variants": [
+      "&quot; &quot;webp&quot; &quot;",
+      "uot;86973_b2/a/ilbcpamanual.pdf&quot; &quot;url&quot; &quot;",
+      "dio-software-user-manual-v2.pdf&quot; &quot;url&quot; &quot;"
+     ]
+    }
+   ],
+   "coverage": "2/30",
+   "status": "partial",
+   "browser_instructions": "",
+   "verify": "value present and belongs to this product",
+   "pitfalls": [],
+   "not_available_when": ""
+  },
+  "drawing_cad": {
+   "routes": [
+    {
+     "type": "page_state",
+     "how": "PDF in embedded JSON",
+     "proof": "12/30",
+     "status": "partial",
+     "examples": [
+      {
+       "page": "https://www.lumenpulse.com/products/5545",
+       "value": "https://www.lumenpulse.com/files/view-file/supportfiles/0db14f6ef867197435728a876d53b2b9/5820/locale_file/lumenpulse-lumenfacade-max-dynamic-white-photometric-g"
+      },
+      {
+       "page": "https://www.lumenpulse.com/products/5479",
+       "value": "https://www.lumenpulse.com/files/view-file/supportfiles/01af075e455629b651756a0583cc4da1/6164/locale_file/lumenpulse-lumenbeam-photometric-guide-color-changing-"
+      },
+      {
+       "page": "https://www.lumenpulse.com/products/3636",
+       "value": "https://www.lumenpulse.com/files/view-file/supportfiles/4330e8e3a7993556ab10fea2f9c7928e/5931/locale_file/exenia-by-lumenpulse-revo-spot-semi-recessed-photometr"
+      }
+     ],
+     "label_variants": [
+      "&quot; &quot;webp&quot; &quot;",
+      "metric-guide-na-en-metric-1.pdf&quot; &quot;url&quot; &quot;",
+      "otometric-guide-en-metric-3.pdf&quot; &quot;url&quot; &quot;",
+      "c-guide-color-changing-en-3.pdf&quot; &quot;url&quot; &quot;",
+      "cessed-photometric-guide-en.pdf&quot; &quot;url&quot; &quot;"
+     ]
+    }
+   ],
+   "coverage": "12/30",
+   "status": "partial",
+   "browser_instructions": "",
+   "verify": "value present and belongs to this product",
+   "pitfalls": [],
+   "not_available_when": ""
+  },
+  "certificate": {
+   "routes": [
+    {
+     "type": "page_state",
+     "how": "PDF in embedded JSON",
+     "proof": "17/30",
+     "status": "partial",
+     "examples": [
+      {
+       "page": "https://www.lumenpulse.com/products/4946",
+       "value": "https://www.lumenpulse.com/files/view-file/supportfiles/b11f17cb9703476050fb7514353246fa/702/locale_file/e325826-20121204-certificateofcompliance&quot;,&quot;ex"
+      },
+      {
+       "page": "https://www.lumenpulse.com/products/5545",
+       "value": "https://www.lumenpulse.com/files/view-file/supportfiles/6b62643042bb56b566b1d7f8da9ae96f/5841/locale_file/e325826-20231122-certificateofcompliance-20231129&quot"
+      },
+      {
+       "page": "https://www.lumenpulse.com/products/5479",
+       "value": "https://www.lumenpulse.com/files/view-file/supportfiles/536f8b924a80dc7a8b8f1349733d9cbd/743/locale_file/e325826-20110322-certificateofcompliance&quot;,&quot;ex"
+      }
+     ],
+     "label_variants": [
+      "&quot; &quot;webp&quot; &quot;",
+      "tificateofcompliance-medium.pdf&quot; &quot;url&quot; &quot;",
+      "322-certificateofcompliance.pdf&quot; &quot;url&quot; &quot;",
+      "ole-guide-csa-na-en-rev15-2.pdf&quot; &quot;url&quot; &quot;",
+      "rtificateofcompliance-small.pdf&quot; &quot;url&quot; &quot;"
+     ]
+    }
+   ],
+   "coverage": "17/30",
+   "status": "partial",
+   "browser_instructions": "",
+   "verify": "value present and belongs to this product",
+   "pitfalls": [],
+   "not_available_when": ""
+  },
+  "sds": {
+   "routes": [],
+   "coverage": "0/30",
+   "status": "not published",
+   "browser_instructions": "",
+   "verify": "value present and belongs to this product",
+   "pitfalls": [],
+   "not_available_when": "not on product pages (sample 30 + capture of 362)"
+  },
+  "catalog": {
+   "routes": [
+    {
+     "type": "page_state",
+     "how": "PDF in embedded JSON",
+     "proof": "10/30",
+     "status": "partial",
+     "examples": [
+      {
+       "page": "https://www.lumenpulse.com/products/5754",
+       "value": "https://www.lumenpulse.com/files/view-file/supportfiles/5440f01c3c011fc446aedf738b5b5bf9/601/locale_file/cat-lumenfacade-inground-brochure-na-en-2024-rev5&quot;"
+      },
+      {
+       "page": "https://www.lumenpulse.com/products/4628",
+       "value": "https://www.lumenpulse.com/files/view-file/supportfiles/3abcad640702b9edf06289c64fc3cde7/513/locale_file/lumenline-catalogue-na-en-2024-rev-3&quot;,&quot;extens"
+      },
+      {
+       "page": "https://www.lumenpulse.com/products/141",
+       "value": "https://www.lumenpulse.com/files/view-file/supportfiles/ffc0074f45d34a6b070ea1083deb147d/595/locale_file/lumenpulse-lumencove-nano-lcn-brochure&quot;,&quot;exte"
+      }
+     ],
+     "label_variants": [
+      "&quot; &quot;webp&quot; &quot;",
+      "or-plus-brochure-na-en-rev2.pdf&quot; &quot;url&quot; &quot;",
+      "-catalogue-na-en-2024-rev-3.pdf&quot; &quot;url&quot; &quot;",
+      "m-brochure-na-en-2018-rev-1.pdf&quot; &quot;url&quot; &quot;",
+      "nd-brochure-na-en-2024-rev5.pdf&quot; &quot;url&quot; &quot;"
+     ]
+    }
+   ],
+   "coverage": "10/30",
+   "status": "partial",
+   "browser_instructions": "",
+   "verify": "value present and belongs to this product",
+   "pitfalls": [],
+   "not_available_when": ""
+  },
+  "lifecycle": {
+   "routes": [
+    {
+     "type": "css",
+     "how": "h1 .tag--title",
+     "proof": "hand",
+     "status": "proven",
+     "examples": []
+    }
+   ],
+   "coverage": "77/362",
+   "status": "partial",
+   "browser_instructions": "Tag next to the H1: 'Discontinued' (77/362). Other tags: 'DarkSky Approved', 'Available for EZ Ship (North America)' are not lifecycle.",
+   "verify": "value present and belongs to this product",
+   "pitfalls": [],
+   "not_available_when": "no Discontinued tag = current"
+  },
+  "children": {
+   "routes": [],
+   "coverage": "0/30",
+   "status": "not published",
+   "browser_instructions": "",
+   "verify": "every child code has its own row/page (family_explode)",
+   "pitfalls": [],
+   "not_available_when": "not on product pages (sample 30 + capture of 362)"
+  },
+  "etim": {
+   "routes": [],
+   "coverage": "0/30",
+   "status": "not published",
+   "browser_instructions": "",
+   "verify": "value present and belongs to this product",
+   "pitfalls": [],
+   "not_available_when": "not on product pages (sample 30 + capture of 362)"
+  }
+ },
+ "rules": [
+  "Never compose or guess a URL: every value comes from a listed route or the browser instructions.",
+  "A route below 90% of the sample is partial: try the next route, then the browser instructions, then record not_available_when."
+ ],
+ "sample_urls": [
+  "https://www.lumenpulse.com/products/5754",
+  "https://www.lumenpulse.com/products/5669",
+  "https://www.lumenpulse.com/products/5132",
+  "https://www.lumenpulse.com/products/4946",
+  "https://www.lumenpulse.com/products/4628",
+  "https://www.lumenpulse.com/products/5545",
+  "https://www.lumenpulse.com/products/5479",
+  "https://www.lumenpulse.com/products/141",
+  "https://www.lumenpulse.com/products/4860",
+  "https://www.lumenpulse.com/products/5014",
+  "https://www.lumenpulse.com/products/3636",
+  "https://www.lumenpulse.com/products/4630",
+  "https://www.lumenpulse.com/products/5601",
+  "https://www.lumenpulse.com/products/5768",
+  "https://www.lumenpulse.com/products/188",
+  "https://www.lumenpulse.com/products/5606",
+  "https://www.lumenpulse.com/products/45",
+  "https://www.lumenpulse.com/products/5373",
+  "https://www.lumenpulse.com/products/5619",
+  "https://www.lumenpulse.com/products/4952",
+  "https://www.lumenpulse.com/products/5324",
+  "https://www.lumenpulse.com/products/5701",
+  "https://www.lumenpulse.com/products/5439",
+  "https://www.lumenpulse.com/products/5446",
+  "https://www.lumenpulse.com/products/5694",
+  "https://www.lumenpulse.com/products/4624",
+  "https://www.lumenpulse.com/products/5643",
+  "https://www.lumenpulse.com/products/5440",
+  "https://www.lumenpulse.com/products/4858",
+  "https://www.lumenpulse.com/products/5761"
+ ],
+ "learned_note": "2026-12-11 sample ICM: hand routes sku/name/lifecycle/category after survey on 362 browser-captured pages"
+}

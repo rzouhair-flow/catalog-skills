@@ -1,0 +1,386 @@
+{
+ "report": {
+  "site": "https://www.atkore.com",
+  "pages": 2,
+  "unmatched_pages": [],
+  "variants": {
+   "Atkore React family table": {
+    "pages": 2,
+    "fields": {
+     "name": "2/2",
+     "sku": "2/2",
+     "child_description": "2/2",
+     "specs": "2/2",
+     "image": "2/2",
+     "spec_sheet": "0/2",
+     "catalog": "1/2",
+     "category": "2/2"
+    }
+   }
+  },
+  "failing": {
+   "Atkore React family table.spec_sheet": [
+    {
+     "page": "https://www.atkore.com/products/cable-tray-systems/adjustable-horizontal-splice-plates",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    },
+    {
+     "page": "https://www.atkore.com/products/conduit-and-cable-fittings/stainless-steel-rigid-conduit-nipples-type-316",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    }
+   ],
+   "Atkore React family table.catalog": [
+    {
+     "page": "https://www.atkore.com/products/cable-tray-systems/adjustable-horizontal-splice-plates",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    }
+   ]
+  },
+  "missing_instructions": [],
+  "html_only": true,
+  "page_and_robots_requests": 0,
+  "stopped": "",
+  "unattempted": 0,
+  "families": {},
+  "parts_with_parent": 0,
+  "spec_sources": {
+   "none": 2
+  }
+ },
+ "results": [
+  {
+   "url": "https://www.atkore.com/products/cable-tray-systems/adjustable-horizontal-splice-plates",
+   "variant": "Atkore React family table",
+   "children_kind": null,
+   "fields": {
+    "name": [
+     "Fiberglass - Horizontal Adjustable Splice Plates"
+    ],
+    "sku": [
+     "H12",
+     "H12V"
+    ],
+    "child_description": [
+     "H12",
+     "H12V"
+    ],
+    "specs": [
+     "H12 Add to Project More Share Product Master Spec Packaging Options Fiberglass",
+     "H12V Add to Project More Share Product Master Spec Packaging Options Fiberglass"
+    ],
+    "image": [
+     "https://images.salsify.com/images/w_500,h_500,c_pad/f8f4w77qumpsljig77zc/glas_adj-horiz-splice_lp.webp"
+    ],
+    "spec_sheet": [],
+    "catalog": [],
+    "category": [
+     "Cable Tray Systems"
+    ]
+   },
+   "trace": {
+    "name": [
+     "read ok"
+    ],
+    "sku": [
+     "read ok"
+    ],
+    "child_description": [
+     "read ok"
+    ],
+    "specs": [
+     "read ok"
+    ],
+    "image": [
+     "read ok"
+    ],
+    "spec_sheet": [
+     "read FAIL no matching HTML value"
+    ],
+    "catalog": [
+     "read FAIL no matching HTML value"
+    ],
+    "category": [
+     "read ok"
+    ]
+   }
+  },
+  {
+   "url": "https://www.atkore.com/products/conduit-and-cable-fittings/stainless-steel-rigid-conduit-nipples-type-316",
+   "variant": "Atkore React family table",
+   "children_kind": null,
+   "fields": {
+    "name": [
+     "Stainless Steel Rigid Conduit Nipples - Type 316"
+    ],
+    "sku": [
+     "S60530CN00",
+     "S60525CN00",
+     "S60550CN00",
+     "S60555CN00",
+     "S60545CN00",
+     "S60535CN00",
+     "S60560CN00",
+     "S60540CN00",
+     "S605CLCN00",
+     "S60520CN00",
+     "S60515CN00",
+     "S60725CN00",
+     "S60745CN00",
+     "S60750CN00",
+     "S60730CN00",
+     "S60720CN00",
+     "S607CLCN00",
+     "S60735CN00",
+     "S60760CN00",
+     "S60755CN00",
+     "S60740CN00",
+     "S60715CN00",
+     "S61050CN00",
+     "S61055CN00",
+     "S61025CN00",
+     "S610CLCN00",
+     "S61035CN00",
+     "S61060CN00",
+     "S61040CN00",
+     "S61045CN00",
+     "S61020CN00",
+     "S61030CN00",
+     "S612CLCN00",
+     "S61255CN00",
+     "S61225CN00",
+     "S61245CN00",
+     "S61220CN00",
+     "S61240CN00",
+     "S61230CN00",
+     "S61260CN00",
+     "S61250CN00",
+     "S61235CN00",
+     "S61540CN00",
+     "S61555CN00",
+     "S61530CN00",
+     "S61545CN00",
+     "S61535CN00",
+     "S61550CN00",
+     "S61520CN00",
+     "S61560CN00",
+     "S615CLCN00",
+     "S61525CN00",
+     "S62060CN00",
+     "S62055CN00",
+     "S62045CN00",
+     "S620CLCN00",
+     "S62050CN00",
+     "S62030CN00",
+     "S62035CN00",
+     "S62040CN00",
+     "S625CLCN00",
+     "S62560CN00",
+     "S62550CN00",
+     "S62555CN00",
+     "S630CLCN00",
+     "S63050CN00",
+     "S63055CN00",
+     "S63060CN00",
+     "S64060CN00",
+     "S64050CN00",
+     "S640CLCN00"
+    ],
+    "child_description": [
+     "1/2\" X 3\" Rigid Stainless Steel 316 Conduit Nipple",
+     "1/2\" X 2-1/2\" Rigid Stainless Steel 316 Conduit Nipple",
+     "1/2\" X 5\" Rigid Stainless Steel 316 Conduit Nipple",
+     "1/2\" X 5-1/2\" Rigid Stainless Steel 316 Conduit Nipple",
+     "1/2\" X 4-1/2\" Rigid Stainless Steel 316 Conduit Nipple",
+     "1/2\" X 3-1/2\" Rigid Stainless Steel 316 Conduit Nipple",
+     "1/2\" X 6\" Rigid Stainless Steel 316 Conduit Nipple",
+     "1/2\" X 4\" Rigid Stainless Steel 316 Conduit Nipple",
+     "1/2\" X Close Rigid Stainless Steel 316 Conduit Nipple",
+     "1/2\" X 2\" Rigid Stainless Steel 316 Conduit Nipple",
+     "1/2\" X 1-1/2\" Rigid Stainless Steel 316 Conduit Nipple",
+     "3/4\" X 2-1/2\" Rigid Stainless Steel 316 Conduit Nipple",
+     "3/4\" X 4-1/2\" Rigid Stainless Steel 316 Conduit Nipple",
+     "3/4\" X 5\" Rigid Stainless Steel 316 Conduit Nipple",
+     "3/4\" X 3\" Rigid Stainless Steel 316 Conduit Nipple",
+     "3/4\" X 2\" Rigid Stainless Steel 316 Conduit Nipple",
+     "3/4\" X Close Rigid Stainless Steel 316 Conduit Nipple",
+     "3/4\" X 3-1/2\" Rigid Stainless Steel 316 Conduit Nipple",
+     "3/4\" X 6\" Rigid Stainless Steel 316 Conduit Nipple",
+     "3/4\" X 5-1/2\" Rigid Stainless Steel 316 Conduit Nipple",
+     "3/4\" X 4\" Rigid Stainless Steel 316 Conduit Nipple",
+     "3/4\" X 1-1/2\" Rigid Stainless Steel 316 Conduit Nipple",
+     "1\" X 5\" Rigid Stainless Steel 316 Conduit Nipple",
+     "1\" X 5-1/2\" Rigid Stainless Steel 316 Conduit Nipple",
+     "1\" X 2-1/2\" Rigid Stainless Steel 316 Conduit Nipple",
+     "1\" X Close Rigid Stainless Steel 316 Conduit Nipple",
+     "1\" X 3-1/2\" Rigid Stainless Steel 316 Conduit Nipple",
+     "1\" X 6\" Rigid Stainless Steel 316 Conduit Nipple",
+     "1\" X 4\" Rigid Stainless Steel 316 Conduit Nipple",
+     "1\" X 4-1/2\" Rigid Stainless Steel 316 Conduit Nipple",
+     "1\" X 2\" Rigid Stainless Steel 316 Conduit Nipple",
+     "1\" X 3\" Rigid Stainless Steel 316 Conduit Nipple",
+     "1-1/4\" X Close Rigid Stainless Steel 316 Conduit Nipple",
+     "1-1/4\" X 5-1/2\" Rigid Stainless Steel 316 Conduit Nipple",
+     "1-1/4\" X 2-1/2\" Rigid Stainless Steel 316 Conduit Nipple",
+     "1-1/4\" X 4-1/2\" Rigid Stainless Steel 316 Conduit Nipple",
+     "1-1/4\" X 2\" Rigid Stainless Steel 316 Conduit Nipple",
+     "1-1/4\" X 4\" Rigid Stainless Steel 316 Conduit Nipple",
+     "1-1/4\" X 3\" Rigid Stainless Steel 316 Conduit Nipple",
+     "1-1/4\" X 6\" Rigid Stainless Steel 316 Conduit Nipple",
+     "1-1/4\" X 5\" Rigid Stainless Steel 316 Conduit Nipple",
+     "1-1/4\" X 3-1/2\" Rigid Stainless Steel 316 Conduit Nipple",
+     "1-1/2\" X 4\" Rigid Stainless Steel 316 Conduit Nipple",
+     "1-1/2\" X 5-1/2\" Rigid Stainless Steel 316 Conduit Nipple",
+     "1-1/2\" X 3\" Rigid Stainless Steel 316 Conduit Nipple",
+     "1-1/2\" X 4-1/2\" Rigid Stainless Steel 316 Conduit Nipple",
+     "1-1/2\" X 3-1/2\" Rigid Stainless Steel 316 Conduit Nipple",
+     "1-1/2\" X 5\" Rigid Stainless Steel 316 Conduit Nipple",
+     "1-1/2\" X 2\" Rigid Stainless Steel 316 Conduit Nipple",
+     "1-1/2\" X 6\" Rigid Stainless Steel 316 Conduit Nipple",
+     "1-1/2\" X Close Rigid Stainless Steel 316 Conduit Nipple",
+     "1-1/2\" X 2-1/2\" Rigid Stainless Steel 316 Conduit Nipple",
+     "2\" X 6\" Rigid Stainless Steel 316 Conduit Nipple",
+     "2\" X 5-1/2\" Rigid Stainless Steel 316 Conduit Nipple",
+     "2\" X 4-1/2\" Rigid Stainless Steel 316 Conduit Nipple",
+     "2\" X Close Rigid Stainless Steel 316 Conduit Nipple",
+     "2\" X 5\" Rigid Stainless Steel 316 Conduit Nipple",
+     "2\" X 3\" Rigid Stainless Steel 316 Conduit Nipple",
+     "2\" X 3-1/2\" Rigid Stainless Steel 316 Conduit Nipple",
+     "2\" X 4\" Rigid Stainless Steel 316 Conduit Nipple",
+     "2-1/2\" X Close Rigid Stainless Steel 316 Conduit Nipple",
+     "2-1/2\" X 6\" Rigid Stainless Steel 316 Conduit Nipple",
+     "2-1/2\" X 5\" Rigid Stainless Steel 316 Conduit Nipple",
+     "2-1/2\" X 5-1/2\" Rigid Stainless Steel 316 Conduit Nipple",
+     "3\" X Close Rigid Stainless Steel 316 Conduit Nipple",
+     "3\" X 5\" Rigid Stainless Steel 316 Conduit Nipple",
+     "3\" X 5-1/2\" Rigid Stainless Steel 316 Conduit Nipple",
+     "3\" X 6\" Rigid Stainless Steel 316 Conduit Nipple",
+     "4\" X 6\" Rigid Stainless Steel 316 Conduit Nipple",
+     "4\" X 5\" Rigid Stainless Steel 316 Conduit Nipple",
+     "4\" X Close Rigid Stainless Steel 316 Conduit Nipple"
+    ],
+    "specs": [
+     "S60530CN00* Add to Project More Share Product Master Spec Packaging Options 1/2 0.840 0.110 0.18 50 9",
+     "S60525CN00* Add to Project More Share Product Master Spec Packaging Options 1/2 0.840 0.110 0.14 50 7",
+     "S60550CN00* Add to Project More Share Product Master Spec Packaging Options 1/2 0.840 0.110 0.30 25 8",
+     "S60555CN00* Add to Project More Share Product Master Spec Packaging Options 1/2 0.840 0.110 0.35 25 9",
+     "S60545CN00* Add to Project More Share Product Master Spec Packaging Options 1/2 0.840 0.110 0.28 25 7",
+     "S60535CN00* Add to Project More Share Product Master Spec Packaging Options 1/2 0.840 0.110 0.22 25 6",
+     "S60560CN00* Add to Project More Share Product Master Spec Packaging Options 1/2 0.840 0.110 0.40 25 10",
+     "S60540CN00* Add to Project More Share Product Master Spec Packaging Options 1/2 0.840 0.110 0.24 25 6",
+     "S605CLCN00* Add to Project More Share Product Master Spec Packaging Options 1/2 0.840 0.110 0.05 50 3",
+     "S60520CN00* Add to Project More Share Product Master Spec Packaging Options 1/2 0.840 0.110 0.10 50 5",
+     "S60515CN00* Add to Project More Share Product Master Spec Packaging Options 1/2 0.840 0.110 0.08 50 4",
+     "S60725CN00* Add to Project More Share Product Master Spec Packaging Options 3/4 1.050 0.115 0.19 25 5",
+     "S60745CN00* Add to Project More Share Product Master Spec Packaging Options 3/4 1.050 0.115 0.38 25 10",
+     "S60750CN00* Add to Project More Share Product Master Spec Packaging Options 3/4 1.050 0.115 0.40 10 4",
+     "S60730CN00* Add to Project More Share Product Master Spec Packaging Options 3/4 1.050 0.115 0.23 25 6",
+     "S60720CN00* Add to Project More Share Product Master Spec Packaging Options 3/4 1.050 0.115 0.13 25 3",
+     "S607CLCN00* Add to Project More Share Product Master Spec Packaging Options 3/4 1.050 0.115 0.08 50 4",
+     "S60735CN00* Add to Project More Share Product Master Spec Packaging Options 3/4 1.050 0.115 0.28 25 7",
+     "S60760CN00* Add to Project More Share Product Master Spec Packaging Options 3/4 1.050 0.115 0.50 10 5",
+     "S60755CN00* Add to Project More Share Product Master Spec Packaging Options 3/4 1.050 0.115 0.45 10 5",
+     "S60740CN00* Add to Project More Share Product Master Spec Packaging Options 3/4 1.050 0.115 0.33 25 8",
+     "S60715CN00* Add to Project More Share Product Master Spec Packaging Options 3/4 1.050 0.115 0.09 50 5",
+     "S61050CN00* Add to Project More Share Product Master Spec Packaging Options 1 1.315 0.132 0.63 10 6",
+     "S61055CN00* Add to Project More Share Product Master Spec Packaging Options 1 1.315 0.132 0.68 10 7",
+     "S61025CN00* Add to Project More Share Product Master Spec Packaging Options 1 1.315 0.132 0.27 25 7",
+     "S610CLCN00* Add to Project More Share Product Master Spec Packaging Options 1 1.315 0.132 0.16 25 4",
+     "S61035CN00* Add to Project More Share Product Master Spec Packaging Options 1 1.315 0.132 0.41 10 4",
+     "S61060CN00* Add to Project More Share Product Master Spec Packaging Options 1 1.315 0.132 0.75 10 8",
+     "S61040CN00* Add to Project More Share Product Master Spec Packaging Options 1 1.315 0.132 0.47 10 5",
+     "S61045CN00* Add to Project More Share Product Master Spec Packaging Options 1 1.315 0.132 0.53 10 5",
+     "S61020CN00* Add to Project More Share Product Master Spec Packaging Options 1 1.315 0.132 0.20 25 5",
+     "S61030CN00* Add to Project More Share Product Master Spec Packaging Options 1 1.315 0.132 0.34 10 3",
+     "S612CLCN00* Add to Project More Share Product Master Spec Packaging Options 1-1/4 1.660 0.140 0.19 25 5",
+     "S61255CN00* Add to Project More Share Product Master Spec Packaging Options 1-1/4 1.660 0.140 0.90 5 5",
+     "S61225CN00* Add to Project More Share Product Master Spec Packaging Options 1-1/4 1.660 0.140 0.34 10 3",
+     "S61245CN00* Add to Project More Share Product Master Spec Packaging Options 1-1/4 1.660 0.140 0.80 5 4",
+     "S61220CN00* Add to Project More Share Product Master Spec Packaging Options 1-1/4 1.660 0.140 0.25 10 3",
+     "S61240CN00* Add to Project More Share Product Master Spec Packaging Options 1-1/4 1.660 0.140 0.62 10 6",
+     "S61230CN00* Add to Project More Share Product Master Spec Packaging Options 1-1/4 1.660 0.140 0.44 10 4",
+     "S61260CN00* Add to Project More Share Product Master Spec Packaging Options 1-1/4 1.660 0.140 1.00 5 5",
+     "S61250CN00* Add to Project More Share Product Master Spec Packaging Options 1-1/4 1.660 0.140 0.80 5 4",
+     "S61235CN00* Add to Project More Share Product Master Spec Packaging Options 1-1/4 1.660 0.140 0.55 10 6",
+     "S61540CN00* Add to Project More Share Product Master Spec Packaging Options 1-1/2 1.900 0.145 0.77 5 4",
+     "S61555CN00* Add to Project More Share Product Master Spec Packaging Options 1-1/2 1.900 0.145 1.05 5 5",
+     "S61530CN00* Add to Project More Share Product Master Spec Packaging Options 1-1/2 1.900 0.145 0.48 5 2",
+     "S61545CN00* Add to Project More Share Product Master Spec Packaging Options 1-1/2 1.900 0.145 0.88 5 4",
+     "S61535CN00* Add to Project More Share Product Master Spec Packaging Options 1-1/2 1.900 0.145 0.68 5 3",
+     "S61550CN00* Add to Project More Share Product Master Spec Packaging Options 1-1/2 1.900 0.145 0.97 5 5",
+     "S61520CN00* Add to Project More Share Product Master Spec Packaging Options 1-1/2 1.900 0.145 0.28 10 3",
+     "S61560CN00* Add to Project More Share Product Master Spec Packaging Options 1-1/2 1.900 0.145 1.13 5 6",
+     "S615CLCN00* Add to Project More Share Product Master Spec Packaging Options 1-1/2 1.900 0.145 0.24 10 2",
+     "S61525CN00* Add to Project More Share Product Master Spec Packaging Options 1-1/2 1.900 0.145 0.36 10 4",
+     "S62060CN00* Add to Project More Share Product Master Spec Packaging Options 2 2.375 0.153 1.46 2 3",
+     "S62055CN00* Add to Project More Share Product Master Spec Packaging Options 2 2.375 0.153 1.39 2 3",
+     "S62045CN00* Add to Project More Share Product Master Spec Packaging Options 2 2.375 0.153 0.90 2 2",
+     "S620CLCN00* Add to Project More Share Product Master Spec Packaging Options 2 2.375 0.153 0.38 10 4",
+     "S62050CN00* Add to Project More Share Product Master Spec Packaging Options 2 2.375 0.153 1.32 2 3",
+     "S62030CN00* Add to Project More Share Product Master Spec Packaging Options 2 2.375 0.153 0.59 5 3",
+     "S62035CN00* Add to Project More Share Product Master Spec Packaging Options 2 2.375 0.153 0.62 5 3",
+     "S62040CN00* Add to Project More Share Product Master Spec Packaging Options 2 2.375 0.153 0.88 5 4",
+     "S625CLCN00* Add to Project More Share Product Master Spec Packaging Options 2-1/2 2.875 0.202 0.84 2 2",
+     "S62560CN00* Add to Project More Share Product Master Spec Packaging Options 2-1/2 2.875 0.202 2.40 2 5",
+     "S62550CN00* Add to Project More Share Product Master Spec Packaging Options 2-1/2 2.875 0.202 1.97 2 4",
+     "S62555CN00* Add to Project More Share Product Master Spec Packaging Options 2-1/2 2.875 0.202 2.15 2 4",
+     "S630CLCN00* Add to Project More Share Product Master Spec Packaging Options 3 3.500 0.215 1.18 2 2",
+     "S63050CN00* Add to Project More Share Product Master Spec Packaging Options 3 3.500 0.215 2.60 1 3",
+     "S63055CN00* Add to Project More Share Product Master Spec Packaging Options 3 3.500 0.215 2.75 1 3",
+     "S63060CN00* Add to Project More Share Product Master Spec Packaging Options 3 3.500 0.215 3.00 1 3",
+     "S64060CN00* Add to Project More Share Product Master Spec Packaging Options 4 4.500 0.235 4.40 1 4",
+     "S64050CN00* Add to Project More Share Product Master Spec Packaging Options 4 4.500 0.235 3.80 1 4",
+     "S640CLCN00* Add to Project More Share Product Master Spec Packaging Options 4 4.500 0.235 1.80 1 2"
+    ],
+    "image": [
+     "https://images.salsify.com/images/w_500,h_500,c_pad/swyz5ejg6semhw5lcphj/RMC_NPL_PSS_Primary_Image.webp"
+    ],
+    "spec_sheet": [],
+    "catalog": [
+     "https://images.salsify.com/images/krhxqxys962rhapsqhwp/Calbrite Product Catalog.pdf",
+     "https://images.salsify.com/images/78aee6c6eac35d4c8b3101b4c31b434d72e41a13/Shipbuilding and Marine Catalog.pdf",
+     "https://images.salsify.com/images/df3beee6e4a1ed19da503e3bc8e7f105c53e2f81/Stainless Steel Chemical Market Catalog.pdf",
+     "https://images.salsify.com/images/ff39ce8e7abcc0e4f5e782115c3a4b0469389bb4/Stainless Steel Food and Beverage Market Catalog.pdf",
+     "https://images.salsify.com/images/746f50dd74263f7374cb017ec1238aac1b570209/Stainless Steel Petrochemical Market Catalog.pdf",
+     "https://images.salsify.com/images/f5e4e6ea5b3d6a700d5174d23b1504f383790b7f/Stainless Steel Pharmaceutical Market Catalog.pdf",
+     "https://images.salsify.com/images/bfa7ce29c9a53bc149e3bfc426d848095bc63ff8/Stainless Steel Transportation and Infrastructure Market Catalog.pdf",
+     "https://images.salsify.com/images/940e47e100bd152d907636ef90292d8e2cd1d98e/Stainless Steel Waste Water Treatment Plants Market Catalog.pdf"
+    ],
+    "category": [
+     "Conduit and Cable Fittings"
+    ]
+   },
+   "trace": {
+    "name": [
+     "read ok"
+    ],
+    "sku": [
+     "read ok"
+    ],
+    "child_description": [
+     "read ok"
+    ],
+    "specs": [
+     "read ok"
+    ],
+    "image": [
+     "read ok"
+    ],
+    "spec_sheet": [
+     "read FAIL no matching HTML value"
+    ],
+    "catalog": [
+     "read ok"
+    ],
+    "category": [
+     "read ok"
+    ]
+   }
+  }
+ ]
+}

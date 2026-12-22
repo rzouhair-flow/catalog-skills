@@ -1,0 +1,117 @@
+{
+  "site": "https://greenfrogsystems.com.au",
+  "learned": "2026-12-11 sample-icm greenfrog agent: recipe + sample pages msl-50, nomad-4, skybase-1000, anti-climbing-spike-collar",
+  "navigation": {
+    "start": [
+      "https://greenfrogsystems.com.au/"
+    ],
+    "product_links": {
+      "do": "read",
+      "css": "nav a[href]",
+      "attr": "href",
+      "all": true
+    },
+    "instructions": "WooCommerce flat permalinks /<slug>/ (engine discovery reads them via the WooCommerce source: 30). Home menu Products lists the lighting ranges. Energy Storage (-es) products out of scope."
+  },
+  "not_published": {
+    "children": "one model per page"
+  },
+  "variants": [
+    {
+      "name": "product",
+      "match": {
+        "css": "h1.product_title"
+      },
+      "fields": {
+        "name": {
+          "steps": [
+            {
+              "do": "read",
+              "css": "h1.product_title"
+            }
+          ],
+          "instructions": "WooCommerce product title h1, e.g. 'MSL-50', 'NOMAD 4', 'Anti Climbing Spike Collar'.",
+          "verify": "model name",
+          "pitfalls": [],
+          "not_available_when": "never seen"
+        },
+        "sku": {
+          "sku_kind": "series",
+          "steps": [
+            {
+              "do": "read",
+              "css": "h1.product_title",
+              "extract": "^([A-Z]{2,}[A-Z0-9]*(?:[- ][A-Z0-9.]+)*)$"
+            }
+          ],
+          "instructions": "Model code = the h1 when it is an upper-case model (MSL-50, GFS-200, NOMAD 4, SKYBASE-1000, ST-900); accessory pages print a plain name, no code. No orderable part numbers.",
+          "verify": "upper-case model code",
+          "pitfalls": [
+            "Aeromax/Aspire/Defender/Explorer titles are mixed case: series name, still the printed model",
+            "extract that does not match keeps the whole h1 (engine): accessory pages return their plain name as series"
+          ],
+          "not_available_when": "accessory pages with plain-word names"
+        },
+        "category": {
+          "steps": [
+            {
+              "do": "read",
+              "css": ".woocommerce-breadcrumb a",
+              "all": true
+            }
+          ],
+          "instructions": "Breadcrumb 'Home > <range> > <model>': range = Shelter, Pathway, Street, Road, Temporary, Options.",
+          "verify": "range name; drop 'Home'",
+          "pitfalls": [
+            "first link is Home"
+          ],
+          "not_available_when": "never seen"
+        },
+        "image": {
+          "steps": [
+            {
+              "do": "read",
+              "css": "script[type=\"application/ld+json\"]",
+              "text": "\"@type\":\"Product\"",
+              "extract": "\"image\":\\[?\"([^\"]+)\""
+            }
+          ],
+          "instructions": "JSON-LD Product image (greenfrogsystems.sirv.com; the page gallery is a JS sirv viewer). Read from the ld+json script text. og:image is the generic GFS-SEO.jpg: site furniture.",
+          "verify": "sirv image named after the model",
+          "pitfalls": [
+            "og:image GFS-SEO.jpg on every page"
+          ],
+          "not_available_when": "never seen"
+        },
+        "spec_sheet": {
+          "steps": [
+            {
+              "do": "read",
+              "css": ".woocommerce-product-details__short-description a[href$=\".pdf\"]",
+              "attr": "href",
+              "all": true
+            }
+          ],
+          "instructions": "Download links in the short description: \"Download <model> Data Sheet\" / \"Download NOMAD 4 Single LED PDF\" (one per variant). Record URLs only.",
+          "verify": "PDF named after the model",
+          "pitfalls": [
+            "GFS-Product-Warranty-Summary.pdf in the Technical tab is on every page: furniture"
+          ],
+          "not_available_when": "accessory pages (spike collar: video only)"
+        },
+        "specs": {
+          "steps": [
+            {
+              "do": "read",
+              "css": ".woocommerce-Tabs-panel--technical table"
+            }
+          ],
+          "instructions": "Technical tab table (th/td pairs: solar panel, battery, LED, lumens).",
+          "verify": "spec rows",
+          "pitfalls": [],
+          "not_available_when": "accessory pages"
+        }
+      }
+    }
+  ]
+}

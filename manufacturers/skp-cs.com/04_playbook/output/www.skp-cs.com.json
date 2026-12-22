@@ -1,0 +1,25 @@
+{
+  "site": "https://www.skp-cs.com",
+  "learned": "2026-12-11 sample-icm skp agent: curl reads of round-tapered-poles, hinged-poles, h-frame-arms, pole-top-extensions, accessories, decorative-product-selector",
+  "navigation": {
+    "start": ["https://www.skp-cs.com/"],
+    "product_links": {"do": "read", "css": "a[href^=\"/products/lighting-products/\"], a[href^=\"/products/utility-poles-and-accessories/\"], a[href^=\"/products/utility-crossarms\"]", "attr": "href", "all": true},
+    "instructions": "Home nav lists the pole-type pages; sitemap.xml is Valmont's shared sitemap (no skp pages). t-d-poles and pole-top-extensions are live but linked only from rep sites."
+  },
+  "not_published": {
+    "sku": "pole-type pages; series codes (S-Series, AS-Series) only as spec link texts; ordering grammar in PDFs",
+    "image": "hero = generic shakespeare_banner.gif on every page"
+  },
+  "variants": [
+    {
+      "name": "pole_type",
+      "match": {"url": "/products/", "css": "h1"},
+      "fields": {
+        "name": {"steps": [{"do": "read", "css": "h1"}], "instructions": "Hero h1, e.g. 'Round Tapered Poles', 'Shakespeare H-Frame composite arms'.", "verify": "page title words", "pitfalls": [], "not_available_when": "never seen"},
+        "children": {"steps": [{"do": "read", "css": "a[href*=\"specification-pages\"]", "all": true}], "instructions": "Light-pole pages list one spec page per series ('S-Series - Round Tapered, Direct Burial Light Poles'): the series = children (pdf_listed family).", "verify": "series names", "pitfalls": [], "not_available_when": "utility, accessory, arm and selector pages"},
+        "spec_sheet": {"steps": [{"do": "read", "css": "a[href*=\"specification-pages\"]", "attr": "href", "all": true}], "instructions": "Per-series spec PDFs under librariesprovider33/lighting-specification-pages---pdf-files on Valmont's CDN. Record URLs only.", "verify": "spcNNNN-shakespeare-<series>.pdf", "pitfalls": [], "not_available_when": "utility, accessory, arm and selector pages"},
+        "catalog": {"steps": [{"do": "read", "css": "a[href*=\"product-literature\"], a[href*=\"/crossarms/\"]", "attr": "href", "all": true}], "instructions": "Brochures, catalogs and ordering matrices ('Download the ... PDF') under lighting-product-literature / utility-product-literature / librariesprovider108/crossarms. Record URLs only.", "verify": "PDF literature link in page content", "pitfalls": [], "not_available_when": "accessories and selector pages"}
+      }
+    }
+  ]
+}

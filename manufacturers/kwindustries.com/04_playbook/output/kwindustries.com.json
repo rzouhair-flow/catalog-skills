@@ -1,0 +1,22 @@
+{
+  "site": "https://kwindustries.com",
+  "learned": "2026-12-11 sample-icm kw agent: browser-captured rsp (area), cxa (adaptor), slt-platform (sports)",
+  "navigation": {
+    "start": ["https://kwindustries.com/"],
+    "product_links": {"do": "read", "css": "a[href^=\"https://kwindustries.com/products/\"]", "attr": "href", "all": true},
+    "instructions": "Home Products menu lists /products/<series>/<model>/ pages. Crawl-delay 20: capture in the browser (rung 2, 5 s)."
+  },
+  "not_published": {"spec_sheet": "no spec PDF link; 'Export PDF' is a JS grid export"},
+  "variants": [
+    {
+      "name": "series",
+      "match": {"url": "/products/[^/]+/[^/]+/"},
+      "fields": {
+        "name": {"steps": [{"do": "read", "css": "h1"}], "instructions": "h1 = series name/code (RSP, CXA, SLT Platform).", "verify": "matches URL slug", "pitfalls": [], "not_available_when": "never seen"},
+        "sku": {"steps": [{"do": "read", "css": "h1"}], "instructions": "Series code = h1 (sku_kind series); orderable catalog numbers are the grid rows (children).", "verify": "uppercase code", "pitfalls": [], "not_available_when": "never seen"},
+        "children": {"steps": [{"do": "read", "css": ".wj-cell.wj-frozen-col[role=\"gridcell\"]", "all": true, "optional": true}], "instructions": "Wijmo grid 'Catalog Number' column (RSP10-4.0-11...), JS-rendered: read in the browser-captured DOM; virtualised rows may be partial.", "verify": "codes start with the series", "pitfalls": ["grid virtualised"], "not_available_when": "pages without a grid"},
+        "image": {"steps": [{"do": "read", "css": "meta[property=\"og:image\"]", "attr": "content"}], "instructions": "og:image (wp-content/uploads/.../kw-<family>-<series>.jpg).", "verify": "file name holds the series", "pitfalls": [], "not_available_when": "never seen"}
+      }
+    }
+  ]
+}

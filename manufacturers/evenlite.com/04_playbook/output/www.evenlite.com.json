@@ -1,0 +1,200 @@
+{
+ "site": "https://www.evenlite.com",
+ "learned": "2026-12-11, evenlite ICM agent (sample gap-fill), plain HTTP rung 1, Lighting Exchange (lex-cms) Next.js SSR pages. Walk-through of cached HTML: 42442-razor-mk3, 319659-telesis-texz, 336650-ev650c-2, 319653-sentry-cdw, plus the 30-page survey sample.",
+ "navigation": {
+  "start": [
+   "https://www.evenlite.com/lex-cms/sitemap.xml.gz",
+   "https://www.evenlite.com/lex-cms/products/discontinued/index"
+  ],
+  "instructions": "Products: /lex-cms/sitemap.xml.gz (nested in WP sitemap.xml; 123 = /lex-cms/products/all total_count). Discontinued (24) only via /lex-cms/products/discontinued/index pager (JS, 3 pages). Old WP slugs 301 to /lex-cms/product/<id>-<slug>.",
+  "not_products": [
+   "/lex-cms/collections/",
+   "/lex-cms/products/",
+   "/lex-cms/downloads/"
+  ]
+ },
+ "variants": [
+  {
+   "name": "product",
+   "match": {
+    "url": "/lex-cms/product/\\d+-"
+   },
+   "children_kind": "configurable",
+   "fields": {
+    "name": {
+     "steps": [
+      {
+       "do": "read",
+       "css": ".lexcms-product-details-container h2.lexcms-product-name"
+      }
+     ],
+     "instructions": "H2 at top of the details column, above the H1 tagline (e.g. \"Razor MK3\", \"Telesis TEXZ\", \"EV650C-2\").",
+     "verify": "equals <title> product part",
+     "pitfalls": [
+      "H1 .lexcms-product-subname is the tagline",
+      "related tiles repeat .lexcms-product-tile-name"
+     ],
+     "not_available_when": "never seen"
+    },
+    "description": {
+     "steps": [
+      {
+       "do": "read",
+       "css": ".lexcms-product-details-container .lexcms-product-description-area"
+      }
+     ],
+     "instructions": "Paragraph under the H1 tagline in the details column.",
+     "verify": "value present and belongs to this product",
+     "pitfalls": [],
+     "not_available_when": "rare: empty description"
+    },
+    "category": {
+     "steps": [
+      {
+       "do": "read",
+       "css": ".lexcms-product-collections-section h3.lexcms-product-section-heading"
+      }
+     ],
+     "instructions": "Bottom section heading \"<Collection> Collection\" (e.g. \"Exit Signs & Combos Collection\"); first one. No breadcrumb on the site.",
+     "verify": "value present and belongs to this product",
+     "pitfalls": [
+      "\"BAA/TAA Compliant Collection\" is a compliance collection"
+     ],
+     "not_available_when": "~10% of pages list no collection"
+    },
+    "image": {
+     "steps": [
+      {
+       "do": "read",
+       "css": "img.image-gallery-image",
+       "attr": "src",
+       "all": true
+      }
+     ],
+     "instructions": "Main gallery images (first = primary), s3.amazonaws.com/lex-images or lex-files-public. Record URLs only.",
+     "verify": "image URL on lex-images / lex-files-public",
+     "pitfalls": [
+      "cert logos (_next/image ... lexcms-product-cert-image) are icons",
+      "tile images are other products"
+     ],
+     "not_available_when": "never seen"
+    },
+    "specs": {
+     "steps": [
+      {
+       "do": "read",
+       "css": ".lexcms-product-attribute-container",
+       "all": true
+      }
+     ],
+     "instructions": "Resources > attribute blocks: h4 heading (e.g. \"Color / Finish\", \"Mounting\", \"Voltage\") + li values.",
+     "verify": "value present and belongs to this product",
+     "pitfalls": [],
+     "not_available_when": "~12% of pages (some accessories/discontinued) have no attributes"
+    },
+    "spec_sheet": {
+     "steps": [
+      {
+       "do": "read",
+       "css": ".lexcms-product-details-container a.lexcms-spec-sheet-button",
+       "attr": "href"
+      }
+     ],
+     "instructions": "Button \"Specification Sheet\" under the description; same file as Resources > Specsheets. href /lex-cms/download_referral/m-129/<hash>/<name>.pdf (redirects to www.lighting.exchange/downloads/m-129/<hash>/...). Record only.",
+     "verify": "file name carries this product name/code + \"Specification\"",
+     "pitfalls": [
+      "related tiles carry other products' .lexcms-product-tile-spec-sheet-button links"
+     ],
+     "not_available_when": "never seen"
+    },
+    "installation": {
+     "steps": [
+      {
+       "do": "read",
+       "css": "#download-cateogry-install-guides a",
+       "attr": "href",
+       "all": true
+      }
+     ],
+     "instructions": "Resources > \"Install Guides\" list (note the site id typo \"cateogry\").",
+     "verify": "value present and belongs to this product",
+     "pitfalls": [
+      "EVENLITE_Conductor-Size-For-Remote-Loads.pdf is a generic guide"
+     ],
+     "not_available_when": "~25% of products"
+    },
+    "drawing_cad": {
+     "steps": [
+      {
+       "do": "read",
+       "css": "#download-cateogry-bim-and-cad-files a",
+       "attr": "href",
+       "all": true
+      }
+     ],
+     "instructions": "Resources > \"BIM & CAD Files\" (Revit .rfa).",
+     "verify": "value present and belongs to this product",
+     "pitfalls": [],
+     "not_available_when": "most products (8/50 have one)"
+    },
+    "catalog": {
+     "steps": [
+      {
+       "do": "read",
+       "css": "#download-cateogry-sell-sheets a[href*=\"sell-sheet\"]",
+       "attr": "href",
+       "all": true,
+       "optional": true
+      }
+     ],
+     "instructions": "Resources > \"Sell Sheets\": only files named *Sell-Sheet* are product brochures (COLOR-SELECT, RAY-MANTA). Same list is in /lex-cms/downloads/product-assets __NEXT_DATA__ products[].downloads (rule 3.11: 4 listing pages cover the 123 active products).",
+     "verify": "file name carries this product (family) name + Sell-Sheet",
+     "pitfalls": [
+      "Sell Sheets also holds white papers, comparison sheets, Tritium return/information notices: not catalogs"
+     ],
+     "not_available_when": "most products (5/123 active have a sell sheet)"
+    },
+    "photometry": {
+     "steps": [
+      {
+       "do": "read",
+       "css": "#download-cateogry-photometry a",
+       "attr": "href",
+       "all": true
+      }
+     ],
+     "instructions": "Resources > \"Photometry\" (IES).",
+     "verify": "value present and belongs to this product",
+     "pitfalls": [],
+     "not_available_when": "most products (5/30)"
+    },
+    "lifecycle": {
+     "steps": [
+      {
+       "do": "read",
+       "css": ".lexcms-product-details-container .lexcms-product-tile-discontinued-product"
+      }
+     ],
+     "instructions": "Badge \"Discontinued Product\" under the H2 name on discontinued products; else active (some active pages say \"(Discontinued)\" in the tagline).",
+     "verify": "value present and belongs to this product",
+     "pitfalls": [],
+     "not_available_when": "active products"
+    },
+    "sku": {
+     "steps": [
+      {
+       "do": "read",
+       "css": ".lexcms-product-details-container .lexcms-product-model",
+       "optional": true
+      }
+     ],
+     "instructions": "Not published: no orderable code or model code on any page (__NEXT_DATA__ product.model_code null). Ordering codes only in the spec sheet ordering table; never compose.",
+     "verify": "no code",
+     "pitfalls": [],
+     "not_available_when": "always",
+     "sku_kind": "not published"
+    }
+   }
+  }
+ ]
+}

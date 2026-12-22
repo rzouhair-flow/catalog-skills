@@ -1,0 +1,4134 @@
+{
+ "report": {
+  "site": "https://www.jescolighting.com",
+  "pages": 40,
+  "unmatched_pages": [],
+  "variants": {
+   "product": {
+    "pages": 23,
+    "fields": {
+     "sku": "23/23",
+     "name": "23/23",
+     "category": "23/23",
+     "image": "23/23",
+     "description": "23/23",
+     "spec_sheet": "22/23",
+     "installation": "16/23",
+     "catalog": "21/23",
+     "drawing_cad": "11/23",
+     "certificate": "0/23",
+     "specs": "23/23",
+     "etim": "0/23"
+    }
+   },
+   "family_or_category": {
+    "pages": 12,
+    "fields": {
+     "name": "12/12",
+     "category": "12/12",
+     "image": "12/12",
+     "description": "7/12",
+     "children": "11/12",
+     "spec_sheet": "0/12",
+     "specs": "0/12",
+     "etim": "0/12"
+    }
+   },
+   "multi_component_specs": {
+    "pages": 1,
+    "fields": {
+     "name": "1/1",
+     "category": "1/1",
+     "image": "1/1",
+     "description": "1/1",
+     "spec_sheet": "0/1",
+     "specs": "1/1",
+     "etim": "0/1"
+    }
+   },
+   "multi_component_list": {
+    "pages": 3,
+    "fields": {
+     "name": "3/3",
+     "category": "3/3",
+     "image": "3/3",
+     "description": "3/3",
+     "spec_sheet": "3/3",
+     "specs": "2/3",
+     "etim": "0/3"
+    }
+   },
+   "overstock_product": {
+    "pages": 1,
+    "fields": {
+     "sku": "1/1",
+     "name": "1/1",
+     "category": "1/1",
+     "image": "1/1",
+     "description": "0/1",
+     "spec_sheet": "1/1",
+     "installation": "0/1",
+     "specs": "0/1",
+     "etim": "0/1"
+    }
+   }
+  },
+  "failing": {
+   "product.installation": [
+    {
+     "page": "https://www.jescolighting.com/portfolio/dl-ps-40-24-hw-dim/",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    },
+    {
+     "page": "https://www.jescolighting.com/portfolio/ch-sm-36/",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    },
+    {
+     "page": "https://www.jescolighting.com/portfolio/ma-ta-h/",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    }
+   ],
+   "product.drawing_cad": [
+    {
+     "page": "https://www.jescolighting.com/portfolio/dl-ps-40-24-hw-dim/",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    },
+    {
+     "page": "https://www.jescolighting.com/portfolio/ch-sm-36/",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    },
+    {
+     "page": "https://www.jescolighting.com/portfolio/dl-flex2-sel/",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    }
+   ],
+   "product.certificate": [
+    {
+     "page": "https://www.jescolighting.com/portfolio/dl-ps-40-24-hw-dim/",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    },
+    {
+     "page": "https://www.jescolighting.com/portfolio/ch-sm-36/",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    },
+    {
+     "page": "https://www.jescolighting.com/portfolio/l516l/",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    }
+   ],
+   "product.etim": [
+    {
+     "page": "https://www.jescolighting.com/portfolio/dl-ps-40-24-hw-dim/",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    },
+    {
+     "page": "https://www.jescolighting.com/portfolio/ch-sm-36/",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    },
+    {
+     "page": "https://www.jescolighting.com/portfolio/l516l/",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    }
+   ],
+   "product.catalog": [
+    {
+     "page": "https://www.jescolighting.com/portfolio/ch-sm-36/",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    },
+    {
+     "page": "https://www.jescolighting.com/portfolio/ch6-b/",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    }
+   ],
+   "family_or_category.children": [
+    {
+     "page": "https://www.jescolighting.com/portfolio/outdoor/",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    }
+   ],
+   "family_or_category.spec_sheet": [
+    {
+     "page": "https://www.jescolighting.com/portfolio/outdoor/",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    },
+    {
+     "page": "https://www.jescolighting.com/portfolio/rough-in-mounting-channels/",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    },
+    {
+     "page": "https://www.jescolighting.com/portfolio/j1-single-circuit-track/",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    }
+   ],
+   "family_or_category.specs": [
+    {
+     "page": "https://www.jescolighting.com/portfolio/outdoor/",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    },
+    {
+     "page": "https://www.jescolighting.com/portfolio/rough-in-mounting-channels/",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    },
+    {
+     "page": "https://www.jescolighting.com/portfolio/j1-single-circuit-track/",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    }
+   ],
+   "family_or_category.etim": [
+    {
+     "page": "https://www.jescolighting.com/portfolio/outdoor/",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    },
+    {
+     "page": "https://www.jescolighting.com/portfolio/rough-in-mounting-channels/",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    },
+    {
+     "page": "https://www.jescolighting.com/portfolio/j1-single-circuit-track/",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    }
+   ],
+   "family_or_category.description": [
+    {
+     "page": "https://www.jescolighting.com/portfolio/rough-in-mounting-channels/",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    },
+    {
+     "page": "https://www.jescolighting.com/portfolio/j1-single-circuit-track/",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    },
+    {
+     "page": "https://www.jescolighting.com/portfolio/rgb-controllers/",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    }
+   ],
+   "multi_component_specs.spec_sheet": [
+    {
+     "page": "https://www.jescolighting.com/portfolio/msd-483-lb-stem-mount-accessories/",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    }
+   ],
+   "multi_component_specs.etim": [
+    {
+     "page": "https://www.jescolighting.com/portfolio/msd-483-lb-stem-mount-accessories/",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    }
+   ],
+   "multi_component_list.specs": [
+    {
+     "page": "https://www.jescolighting.com/portfolio/j1-t-bar-ceiling/",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    }
+   ],
+   "multi_component_list.etim": [
+    {
+     "page": "https://www.jescolighting.com/portfolio/j1-t-bar-ceiling/",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    },
+    {
+     "page": "https://www.jescolighting.com/portfolio/j1-fixture-extensions/",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    },
+    {
+     "page": "https://www.jescolighting.com/portfolio/led-medium-base-lamps/",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    }
+   ],
+   "product.spec_sheet": [
+    {
+     "page": "https://www.jescolighting.com/portfolio/ma-ta-h/",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    }
+   ],
+   "overstock_product.description": [
+    {
+     "page": "https://www.jescolighting.com/portfolio/esg-led/",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    }
+   ],
+   "overstock_product.installation": [
+    {
+     "page": "https://www.jescolighting.com/portfolio/esg-led/",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    }
+   ],
+   "overstock_product.specs": [
+    {
+     "page": "https://www.jescolighting.com/portfolio/esg-led/",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    }
+   ],
+   "overstock_product.etim": [
+    {
+     "page": "https://www.jescolighting.com/portfolio/esg-led/",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    }
+   ]
+  },
+  "missing_instructions": [],
+  "html_only": true,
+  "page_and_robots_requests": 0,
+  "stopped": "",
+  "unattempted": 0,
+  "families": {
+   "listed": 11
+  },
+  "parts_with_parent": 0,
+  "spec_sources": {
+   "linked_spec_sheet_unproven": 26,
+   "none": 14
+  }
+ },
+ "results": [
+  {
+   "url": "https://www.jescolighting.com/portfolio/dl-ps-40-24-hw-dim/",
+   "variant": "product",
+   "children_kind": null,
+   "fields": {
+    "sku": [
+     "DL-PS-40/24-HW-DIM"
+    ],
+    "name": [
+     "40W Dimmable Hardwire 24V Power Supplies DL-PS-40/24-HW-DIM"
+    ],
+    "category": [
+     "Home > Products > Power Supplies > 24V LED Power Supplies > DL-PS-40/24-HW-DIM"
+    ],
+    "image": [
+     "https://www.jescolighting.com/wp-content/uploads/2019/04/DL-PS-40-24-HW-DIM-c-BK.jpg"
+    ],
+    "description": [
+     "Class 2, Dimmable Hardwire LED Power Supplies"
+    ],
+    "spec_sheet": [
+     "https://www.jescolighting.com/wp-content/specsheets/DL-PS-xx-24-HW-DIM_Specs.pdf"
+    ],
+    "installation": [],
+    "catalog": [
+     "https://www.jescolighting.com/3d-flip-book/controls-power-supplies/"
+    ],
+    "drawing_cad": [],
+    "certificate": [],
+    "specs": [
+     "Input 120V AC",
+     "Output 24V DC",
+     "Wattage 40W",
+     "Dimming TRIAC",
+     "Protection Auto-reset",
+     "Dimensions 5\" L × 2\" W × ¾\" H",
+     "Certifications c-UR-us Recognized. Class 2. IP 67",
+     "Environment Indoor - dry"
+    ],
+    "etim": []
+   },
+   "trace": {
+    "sku": [
+     "read ok"
+    ],
+    "name": [
+     "read ok"
+    ],
+    "category": [
+     "read ok"
+    ],
+    "image": [
+     "read ok"
+    ],
+    "description": [
+     "read ok"
+    ],
+    "spec_sheet": [
+     "read ok"
+    ],
+    "installation": [
+     "read FAIL no matching HTML value"
+    ],
+    "catalog": [
+     "read ok"
+    ],
+    "drawing_cad": [
+     "read FAIL no matching HTML value"
+    ],
+    "certificate": [
+     "read FAIL no matching HTML value"
+    ],
+    "specs": [
+     "read ok"
+    ],
+    "etim": [
+     "read FAIL no matching HTML value"
+    ]
+   },
+   "spec_source": {
+    "source": "linked_spec_sheet_unproven",
+    "url": "https://www.jescolighting.com/wp-content/specsheets/DL-PS-xx-24-HW-DIM_Specs.pdf"
+   }
+  },
+  {
+   "url": "https://www.jescolighting.com/portfolio/ch-sm-36/",
+   "variant": "product",
+   "children_kind": null,
+   "fields": {
+    "sku": [
+     "CH-SM-36-FR"
+    ],
+    "name": [
+     "45° Narrow Small Profile Extrusion CH-SM-36"
+    ],
+    "category": [
+     "Home > Products > Accessories > Extrusions > Small Profile > CH-SM-36"
+    ],
+    "image": [
+     "https://www.jescolighting.com/wp-content/uploads/2021/07/CH-SM-36-d2.jpg"
+    ],
+    "description": [
+     "45° Narrow Small Profile Extrusion"
+    ],
+    "spec_sheet": [
+     "https://www.jescolighting.com/wp-content/specsheets/CH-SM-36_Specs.pdf"
+    ],
+    "installation": [],
+    "catalog": [],
+    "drawing_cad": [],
+    "certificate": [],
+    "specs": [
+     "Lens Options: FR - Frosted, 80% Light Transmittance",
+     "Full Diffusion: NPX",
+     "Dimensions: ⅜\" H × ⅜\" W × 6 ½\" L",
+     "Max LED Width: ¼\"",
+     "Inner Width ¼\" (6.2mm)",
+     "Beam Spread: 120°",
+     "Mounting: Surface Mounting with Clip",
+     "Environment Indoor – Dry"
+    ],
+    "etim": []
+   },
+   "trace": {
+    "sku": [
+     "read ok"
+    ],
+    "name": [
+     "read ok"
+    ],
+    "category": [
+     "read ok"
+    ],
+    "image": [
+     "read ok"
+    ],
+    "description": [
+     "read ok"
+    ],
+    "spec_sheet": [
+     "read ok"
+    ],
+    "installation": [
+     "read FAIL no matching HTML value"
+    ],
+    "catalog": [
+     "read FAIL no matching HTML value"
+    ],
+    "drawing_cad": [
+     "read FAIL no matching HTML value"
+    ],
+    "certificate": [
+     "read FAIL no matching HTML value"
+    ],
+    "specs": [
+     "read ok"
+    ],
+    "etim": [
+     "read FAIL no matching HTML value"
+    ]
+   },
+   "spec_source": {
+    "source": "linked_spec_sheet_unproven",
+    "url": "https://www.jescolighting.com/wp-content/specsheets/CH-SM-36_Specs.pdf"
+   }
+  },
+  {
+   "url": "https://www.jescolighting.com/portfolio/outdoor/",
+   "variant": "family_or_category",
+   "children_kind": "listed",
+   "fields": {
+    "name": [
+     "Outdoor applications"
+    ],
+    "category": [
+     "Home > Applications > Outdoor"
+    ],
+    "image": [
+     "https://www.jescolighting.com/wp-content/uploads/2025/01/shutterstock_434219701.jpg"
+    ],
+    "description": [
+     "Explore JESCO Outdoor Lighting, including INFINA®, 24V Outdoor Flexible Linear, NEON, BEAM, Architectural Linear fixtures, and Wall Washers."
+    ],
+    "children": [],
+    "spec_sheet": [],
+    "specs": [],
+    "etim": []
+   },
+   "trace": {
+    "name": [
+     "read ok"
+    ],
+    "category": [
+     "read ok"
+    ],
+    "image": [
+     "read ok"
+    ],
+    "description": [
+     "read ok"
+    ],
+    "children": [
+     "read FAIL no matching HTML value"
+    ],
+    "spec_sheet": [
+     "read FAIL no matching HTML value"
+    ],
+    "specs": [
+     "read FAIL no matching HTML value"
+    ],
+    "etim": [
+     "read FAIL no matching HTML value"
+    ]
+   }
+  },
+  {
+   "url": "https://www.jescolighting.com/portfolio/rough-in-mounting-channels/",
+   "variant": "family_or_category",
+   "children_kind": "listed",
+   "fields": {
+    "name": [
+     "Rough‑in Mounting Extrusions CH-RI"
+    ],
+    "category": [
+     "Home > Products > Accessories > Extrusions > Rough‑in"
+    ],
+    "image": [
+     "https://www.jescolighting.com/wp-content/uploads/2021/06/CH-RI-19-d2.jpg"
+    ],
+    "description": [],
+    "children": [
+     "https://www.jescolighting.com/portfolio/ch-ri-17/",
+     "https://www.jescolighting.com/portfolio/ch-ri-18/",
+     "https://www.jescolighting.com/portfolio/ch-ri-19/"
+    ],
+    "spec_sheet": [],
+    "specs": [],
+    "etim": []
+   },
+   "trace": {
+    "name": [
+     "read ok"
+    ],
+    "category": [
+     "read ok"
+    ],
+    "image": [
+     "read ok"
+    ],
+    "description": [
+     "read FAIL no matching HTML value"
+    ],
+    "children": [
+     "read ok"
+    ],
+    "spec_sheet": [
+     "read FAIL no matching HTML value"
+    ],
+    "specs": [
+     "read FAIL no matching HTML value"
+    ],
+    "etim": [
+     "read FAIL no matching HTML value"
+    ]
+   },
+   "family": {
+    "kind": "listed",
+    "children": [
+     {
+      "code": "",
+      "url": "https://www.jescolighting.com/portfolio/ch-ri-17/"
+     },
+     {
+      "code": "",
+      "url": "https://www.jescolighting.com/portfolio/ch-ri-18/"
+     },
+     {
+      "code": "",
+      "url": "https://www.jescolighting.com/portfolio/ch-ri-19/"
+     }
+    ]
+   }
+  },
+  {
+   "url": "https://www.jescolighting.com/portfolio/l516l/",
+   "variant": "product",
+   "children_kind": null,
+   "fields": {
+    "sku": [
+     "L516L"
+    ],
+    "name": [
+     "LED Spot Trackhead L516L 120V • 3700Lm • 49W"
+    ],
+    "category": [
+     "Home > Products > Track Lighting > LED Track Heads > L516L"
+    ],
+    "image": [
+     "https://www.jescolighting.com/wp-content/uploads/2021/04/L516L-W-e2.jpg"
+    ],
+    "description": [
+     "49W 3700 Lm LED Spot Trackhead",
+     "Line voltage LED track fixture suitable for retail, commercial, and hospitality general lighting, accent, and display applications."
+    ],
+    "spec_sheet": [
+     "https://www.jescolighting.com/wp-content/specsheets/L516L_Specs.pdf"
+    ],
+    "installation": [
+     "https://www.jescolighting.com/wp-content/installation/L516L_Install.pdf"
+    ],
+    "catalog": [
+     "https://www.jescolighting.com/3d-flip-book/track-lighting/"
+    ],
+    "drawing_cad": [
+     "https://www.jescolighting.com/downloads/photometric/photometrics-led-trackheads/#ies-516L"
+    ],
+    "certificate": [],
+    "specs": [
+     "Input 120V AC",
+     "Wattage 49W",
+     "Lumen 3773 Lm",
+     "Efficacy 77 Lm/W",
+     "CCTs* 2700K, 3000K, 3500K, 4000K",
+     "CRI* 80, 90, 97",
+     "Beam Angle 18°, 42°, 60°",
+     "Dimensions 5 ⅝\" L × 4 ⅞\" Ø × 9 ¾\" Ext",
+     "Dimming ELV, TRIAC",
+     "LM80 50,000 hours",
+     "Certifications c-ETL-us",
+     "Environment Indoor - Dry",
+     "Limited Warranty 5 years"
+    ],
+    "etim": []
+   },
+   "trace": {
+    "sku": [
+     "read ok"
+    ],
+    "name": [
+     "read ok"
+    ],
+    "category": [
+     "read ok"
+    ],
+    "image": [
+     "read ok"
+    ],
+    "description": [
+     "read ok"
+    ],
+    "spec_sheet": [
+     "read ok"
+    ],
+    "installation": [
+     "read ok"
+    ],
+    "catalog": [
+     "read ok"
+    ],
+    "drawing_cad": [
+     "read ok"
+    ],
+    "certificate": [
+     "read FAIL no matching HTML value"
+    ],
+    "specs": [
+     "read ok"
+    ],
+    "etim": [
+     "read FAIL no matching HTML value"
+    ]
+   },
+   "spec_source": {
+    "source": "linked_spec_sheet_unproven",
+    "url": "https://www.jescolighting.com/wp-content/specsheets/L516L_Specs.pdf"
+   }
+  },
+  {
+   "url": "https://www.jescolighting.com/portfolio/dl-flex2-lndb-dtw/",
+   "variant": "product",
+   "children_kind": null,
+   "fields": {
+    "sku": [
+     "DL-FLEX2-LNDB-DTW"
+    ],
+    "name": [
+     "NEON Dual-Bending Outdoor Dim-to-Warm DL-FLEX2-LNDB-DTW24V • 120 Lm/Ft • 3 W/Ft"
+    ],
+    "category": [
+     "Home > Products > Flexible Linear > Low Voltage > DL-FLEX2-LNDB-DTW"
+    ],
+    "image": [
+     "https://www.jescolighting.com/wp-content/uploads/2026/10/DL-FLEX2-LNDB-DTW-k2.webp"
+    ],
+    "description": [
+     "NEON Dual-Bending Outdoor Dim-to-Warm",
+     "JESCO Lighting’s new FLEX2 NEON mimics the aesthetics of traditional neon lighting. Its unique construction, with non-pixelated light diffusion, enables the product to be freely bent in any direction, vertically and horizontally. The product is IP65 rated for both indoor and outdoor applications. Multiple wiring methods are available.",
+     "Dim-to-Warm 3000K to 1800K",
+     "Bendable along both the horizontal and vertical axes",
+     "Dimmable",
+     "Can be used in direct sunlight",
+     "Smooth light output with no dark spots",
+     "Die-cast silicone sheath",
+     "Silicone is much more resistant to yellowing compared to PVC",
+     "Strong impact resistance and high weather resistance compared to traditional glass neon",
+     "3-Step MacAdam LED binning for uniformity in both color and intensity",
+     "Easy installation with clips, fixed channel, and bendable channel",
+     "Flat lens",
+     "Compatible with Lutron AWN.",
+     "TUYA and CASAMBI ready."
+    ],
+    "spec_sheet": [
+     "https://www.jescolighting.com/wp-content/specsheets/DL-FLEX2-LNDB-DTW_Specs.pdf"
+    ],
+    "installation": [
+     "https://www.jescolighting.com/wp-content/installation/dl-flex2-lndb_install.pdf"
+    ],
+    "catalog": [
+     "https://www.jescolighting.com/3d-flip-book/neo-series-flexible-linear-brochure/"
+    ],
+    "drawing_cad": [
+     "https://www.jescolighting.com/resources/photometric/photometrics-flex2-neon/#ies-lndb"
+    ],
+    "certificate": [],
+    "specs": [
+     "Input 24V DC",
+     "Wattage 3.05 W/Ft",
+     "Lumen 120 Lm/Ft @4000K",
+     "CCTs 3000K to 1800K",
+     "CRI 90+",
+     "Color Consistency 3 Steps MacAdam",
+     "Beam Angle 120°",
+     "Dimensions ⅝\"W × ⅝\"H (16 × 16mm)",
+     "Max Run / Min Cut 16.4\" / 2\"",
+     "Min Bending 5\"Ø Vertical, 12\"Ø Horizontal",
+     "Dimming 0-10V, MLV, TRIAC, ELV, C•L TUYA, Wi-Fi, CASAMBI, Lutron AWN",
+     "LM80 50,000 hours",
+     "Certifications c-UL-us",
+     "Environment Indoor/Outdoor Dry, Damp, Wet (IP65)",
+     "Limited Warranty 5 years"
+    ],
+    "etim": []
+   },
+   "trace": {
+    "sku": [
+     "read ok"
+    ],
+    "name": [
+     "read ok"
+    ],
+    "category": [
+     "read ok"
+    ],
+    "image": [
+     "read ok"
+    ],
+    "description": [
+     "read ok"
+    ],
+    "spec_sheet": [
+     "read ok"
+    ],
+    "installation": [
+     "read ok"
+    ],
+    "catalog": [
+     "read ok"
+    ],
+    "drawing_cad": [
+     "read ok"
+    ],
+    "certificate": [
+     "read FAIL no matching HTML value"
+    ],
+    "specs": [
+     "read ok"
+    ],
+    "etim": [
+     "read FAIL no matching HTML value"
+    ]
+   },
+   "spec_source": {
+    "source": "linked_spec_sheet_unproven",
+    "url": "https://www.jescolighting.com/wp-content/specsheets/DL-FLEX2-LNDB-DTW_Specs.pdf"
+   }
+  },
+  {
+   "url": "https://www.jescolighting.com/portfolio/j1-single-circuit-track/",
+   "variant": "family_or_category",
+   "children_kind": "listed",
+   "fields": {
+    "name": [
+     "J1 Single Circuit Track"
+    ],
+    "category": [
+     "Home > Products > Track Lighting > Track Systems > J1 Single Circuit Track"
+    ],
+    "image": [
+     "https://www.jescolighting.com/wp-content/uploads/2019/03/J1TR-WH-c2.jpg"
+    ],
+    "description": [],
+    "children": [
+     "https://www.jescolighting.com/portfolio/j1-track-single-circuit/",
+     "https://www.jescolighting.com/portfolio/j1-power-feeds-and-connectors/",
+     "https://www.jescolighting.com/portfolio/j1-suspension/",
+     "https://www.jescolighting.com/portfolio/j1-track-accessories/",
+     "https://www.jescolighting.com/portfolio/j1-fixture-extensions/",
+     "https://www.jescolighting.com/portfolio/j1-t-bar-ceiling/",
+     "https://www.jescolighting.com/portfolio/j1-j2-recessed-track-channels/"
+    ],
+    "spec_sheet": [],
+    "specs": [],
+    "etim": []
+   },
+   "trace": {
+    "name": [
+     "read ok"
+    ],
+    "category": [
+     "read ok"
+    ],
+    "image": [
+     "read ok"
+    ],
+    "description": [
+     "read FAIL no matching HTML value"
+    ],
+    "children": [
+     "read ok"
+    ],
+    "spec_sheet": [
+     "read FAIL no matching HTML value"
+    ],
+    "specs": [
+     "read FAIL no matching HTML value"
+    ],
+    "etim": [
+     "read FAIL no matching HTML value"
+    ]
+   },
+   "family": {
+    "kind": "listed",
+    "children": [
+     {
+      "code": "",
+      "url": "https://www.jescolighting.com/portfolio/j1-track-single-circuit/"
+     },
+     {
+      "code": "",
+      "url": "https://www.jescolighting.com/portfolio/j1-power-feeds-and-connectors/"
+     },
+     {
+      "code": "",
+      "url": "https://www.jescolighting.com/portfolio/j1-suspension/"
+     },
+     {
+      "code": "",
+      "url": "https://www.jescolighting.com/portfolio/j1-track-accessories/"
+     },
+     {
+      "code": "",
+      "url": "https://www.jescolighting.com/portfolio/j1-fixture-extensions/"
+     },
+     {
+      "code": "",
+      "url": "https://www.jescolighting.com/portfolio/j1-t-bar-ceiling/"
+     },
+     {
+      "code": "",
+      "url": "https://www.jescolighting.com/portfolio/j1-j2-recessed-track-channels/"
+     }
+    ]
+   }
+  },
+  {
+   "url": "https://www.jescolighting.com/portfolio/dl-flex2-sel/",
+   "variant": "product",
+   "children_kind": null,
+   "fields": {
+    "sku": [
+     "DL-FLEX2-SEL"
+    ],
+    "name": [
+     "Single Edge-Lit DL-FLEX2-SEL24V • 237 Lm/Ft • 2.9 W/Ft"
+    ],
+    "category": [
+     "Home > Products > Flexible Linear > Low Voltage > DL-FLEX2-SEL"
+    ],
+    "image": [
+     "https://www.jescolighting.com/wp-content/uploads/2020/06/DL-FLEX2-SEL-b4.jpg"
+    ],
+    "description": [
+     "Single Edge-Lit",
+     "DL-FLEX2-SEL is JESCO Lighting’s Single Edge-Lit flexible LED tape. The edge-lit design allows for unique designs that can not be achieved using standard flexible tapes. With 72 LEDs per foot (36 each side), this high-density tape provides a uniform beam pattern. Sold by the reel or by the foot. The tape is Triac dimmable using our standard dimmable drivers or 0-10V dimmable using our LC-DIM-5A. Standard mounting with hi-bond adhesive tape. Also can be mounted using mounting clips.",
+     "Compatible with Lutron AWN. TUYA and CASAMBI ready.",
+     "High-Density Strips Side-by-Side Comparison"
+    ],
+    "spec_sheet": [
+     "https://www.jescolighting.com/wp-content/specsheets/DL-FLEX2-SEL_Specs.pdf"
+    ],
+    "installation": [
+     "https://www.jescolighting.com/wp-content/installation/DL-FLEX2_Install.pdf"
+    ],
+    "catalog": [
+     "https://www.jescolighting.com/3d-flip-book/flex-catalog/"
+    ],
+    "drawing_cad": [],
+    "certificate": [],
+    "specs": [
+     "Input 24V DC",
+     "Wattage 2.9 W/Ft",
+     "Lumen 237 Lm @4000K",
+     "Efficacy 81 Lm/W @4000K",
+     "CCTs 2700K, 3000K, 3500K, 4000K, 5000K, 6500K",
+     "CRI 80+",
+     "Max Run/Min Cut 30'/~2\"",
+     "Dimensions ⅜″W x ⅛″H (8mm W x 2mm H)",
+     "Beam Angle 120°",
+     "LED/Ft 36",
+     "Dimming 0-10V, MLV, ELV, TRIAC, CL, CASAMBI, Lutron AWN",
+     "LM80 50,000 hours",
+     "Certifications c-UL-us",
+     "Environment Indoor - Dry"
+    ],
+    "etim": []
+   },
+   "trace": {
+    "sku": [
+     "read ok"
+    ],
+    "name": [
+     "read ok"
+    ],
+    "category": [
+     "read ok"
+    ],
+    "image": [
+     "read ok"
+    ],
+    "description": [
+     "read ok"
+    ],
+    "spec_sheet": [
+     "read ok"
+    ],
+    "installation": [
+     "read ok"
+    ],
+    "catalog": [
+     "read ok"
+    ],
+    "drawing_cad": [
+     "read FAIL no matching HTML value"
+    ],
+    "certificate": [
+     "read FAIL no matching HTML value"
+    ],
+    "specs": [
+     "read ok"
+    ],
+    "etim": [
+     "read FAIL no matching HTML value"
+    ]
+   },
+   "spec_source": {
+    "source": "linked_spec_sheet_unproven",
+    "url": "https://www.jescolighting.com/wp-content/specsheets/DL-FLEX2-SEL_Specs.pdf"
+   }
+  },
+  {
+   "url": "https://www.jescolighting.com/portfolio/rgb-controllers/",
+   "variant": "family_or_category",
+   "children_kind": "listed",
+   "fields": {
+    "name": [
+     "RGB, RGBW & RGRWW Controllers"
+    ],
+    "category": [
+     "Home > Products > Accessories > Controllers > RGB, RGBW & RGRWW Controllers"
+    ],
+    "image": [
+     "https://www.jescolighting.com/wp-content/uploads/2019/03/LC-RF-400H-RGB-b2.webp"
+    ],
+    "description": [],
+    "children": [
+     "https://www.jescolighting.com/portfolio/lc-550-int/",
+     "https://www.jescolighting.com/portfolio/lc-rf-400-tuya-rcv/",
+     "https://www.jescolighting.com/portfolio/lc-rf-600h-rgbw/",
+     "https://www.jescolighting.com/portfolio/lc-rf-400h-rgb/",
+     "https://www.jescolighting.com/portfolio/lc-rf-510w-rgbww/",
+     "https://www.jescolighting.com/portfolio/lc-rf-410w-rgb/",
+     "https://www.jescolighting.com/portfolio/lc-ir-300/",
+     "https://www.jescolighting.com/portfolio/lc-rf-300/",
+     "https://www.jescolighting.com/portfolio/lc-500-int/",
+     "https://www.jescolighting.com/portfolio/rgb_rgbw_rgbww-graphic-representation/"
+    ],
+    "spec_sheet": [],
+    "specs": [],
+    "etim": []
+   },
+   "trace": {
+    "name": [
+     "read ok"
+    ],
+    "category": [
+     "read ok"
+    ],
+    "image": [
+     "read ok"
+    ],
+    "description": [
+     "read FAIL no matching HTML value"
+    ],
+    "children": [
+     "read ok"
+    ],
+    "spec_sheet": [
+     "read FAIL no matching HTML value"
+    ],
+    "specs": [
+     "read FAIL no matching HTML value"
+    ],
+    "etim": [
+     "read FAIL no matching HTML value"
+    ]
+   },
+   "family": {
+    "kind": "listed",
+    "children": [
+     {
+      "code": "",
+      "url": "https://www.jescolighting.com/portfolio/lc-550-int/"
+     },
+     {
+      "code": "",
+      "url": "https://www.jescolighting.com/portfolio/lc-rf-400-tuya-rcv/"
+     },
+     {
+      "code": "",
+      "url": "https://www.jescolighting.com/portfolio/lc-rf-600h-rgbw/"
+     },
+     {
+      "code": "",
+      "url": "https://www.jescolighting.com/portfolio/lc-rf-400h-rgb/"
+     },
+     {
+      "code": "",
+      "url": "https://www.jescolighting.com/portfolio/lc-rf-510w-rgbww/"
+     },
+     {
+      "code": "",
+      "url": "https://www.jescolighting.com/portfolio/lc-rf-410w-rgb/"
+     },
+     {
+      "code": "",
+      "url": "https://www.jescolighting.com/portfolio/lc-ir-300/"
+     },
+     {
+      "code": "",
+      "url": "https://www.jescolighting.com/portfolio/lc-rf-300/"
+     },
+     {
+      "code": "",
+      "url": "https://www.jescolighting.com/portfolio/lc-500-int/"
+     },
+     {
+      "code": "",
+      "url": "https://www.jescolighting.com/portfolio/rgb_rgbw_rgbww-graphic-representation/"
+     }
+    ]
+   }
+  },
+  {
+   "url": "https://www.jescolighting.com/portfolio/rlf-e4/",
+   "variant": "product",
+   "children_kind": null,
+   "fields": {
+    "sku": [
+     "RLF-E4"
+    ],
+    "name": [
+     "4\" E-Series Round / Square RLF-E4 1700-2000Lm • 20-25W • 24°-50°"
+    ],
+    "category": [
+     "Home > Products > Downlights > Commercial Downlights > RLF-E4"
+    ],
+    "image": [
+     "https://www.jescolighting.com/wp-content/uploads/2026/05/E4-cover2.jpg"
+    ],
+    "description": [
+     "4\" E-Series Recessed Downlight",
+     "The JESCO E Series 4″ Recessed Downlights deliver architectural-grade illumination in a compact, efficient form. Designed for performance and visual comfort, the series offers contemporary styling, high color accuracy, and broad application versatility across residential, commercial, and hospitality settings.",
+     "5-level CCT switch",
+     "Remote driver included",
+     "Suitable for wet locations",
+     "IC rated and Airtight",
+     "TRIAC, 0-10V dimmable",
+     "Title 24 JA8 Compliant",
+     "e-series, e series, eseries, e4"
+    ],
+    "spec_sheet": [
+     "https://www.jescolighting.com/wp-content/specsheets/RLF-E4_Specs.pdf"
+    ],
+    "installation": [
+     "https://www.jescolighting.com/wp-content/installation/RLF-Ex_Install.pdf"
+    ],
+    "catalog": [
+     "https://www.jescolighting.com/3d-flip-book/led-recessed-downlights/"
+    ],
+    "drawing_cad": [
+     "https://www.jescolighting.com/resources/photometric/photometrics-recessed-downlights/#ies-e-series"
+    ],
+    "certificate": [],
+    "specs": [
+     "Input 120-277V AC",
+     "Wattage See Performance Chart",
+     "Lumen See Performance Chart",
+     "CCTs Switchable: 2700K/3000K/3500K/4000K/5000K",
+     "CRI 90+ | 3 Steps MacAdam",
+     "Beam Angle 24º, 32º, 50º",
+     "Dimensions Ø5\" × 4 ⅝\" H",
+     "Ceiling Cutout Ø4 ¼\"",
+     "Control TRIAC, 0-10V (5%-100%)",
+     "Ratings IC Airtight",
+     "Certifications c-ETL-us, Title 24 JA8 Compliant",
+     "LM70 50,000 hours",
+     "Environment Damp when using Adjustable Wet (under covered ceilings) when using Downlight or Wall Wash"
+    ],
+    "etim": []
+   },
+   "trace": {
+    "sku": [
+     "read ok"
+    ],
+    "name": [
+     "read ok"
+    ],
+    "category": [
+     "read ok"
+    ],
+    "image": [
+     "read ok"
+    ],
+    "description": [
+     "read ok"
+    ],
+    "spec_sheet": [
+     "read ok"
+    ],
+    "installation": [
+     "read ok"
+    ],
+    "catalog": [
+     "read ok"
+    ],
+    "drawing_cad": [
+     "read ok"
+    ],
+    "certificate": [
+     "read FAIL no matching HTML value"
+    ],
+    "specs": [
+     "read ok"
+    ],
+    "etim": [
+     "read FAIL no matching HTML value"
+    ]
+   },
+   "spec_source": {
+    "source": "linked_spec_sheet_unproven",
+    "url": "https://www.jescolighting.com/wp-content/specsheets/RLF-E4_Specs.pdf"
+   }
+  },
+  {
+   "url": "https://www.jescolighting.com/portfolio/msd-483-lb-stem-mount-accessories/",
+   "variant": "multi_component_specs",
+   "children_kind": null,
+   "fields": {
+    "name": [
+     "MSD-483-LB MAGNETRAX™ MINI Showcase Stem Mount Components"
+    ],
+    "category": [
+     "Home > Products > MAGNETRAX™ MINI > MSD-483-LB Stem Mount Components"
+    ],
+    "image": [
+     "https://www.jescolighting.com/wp-content/uploads/2020/06/MLB-483-ECM_PC-a2.webp"
+    ],
+    "description": [
+     "Stem Mount Components – Linear Applications",
+     "MSD-483-ECPC End Cap Joint with Power Feed For Stem Mount Finish: Silver, Black*, White*",
+     "MSD-483-EC End Cap Joint for Stem Mount Finish: Silver, Black*, White*",
+     "Stem Mount Components – L, U & Rectangle Applications",
+     "MSD-483-LCPC L connector conductive with power feed for stem mount Finish: Silver, Black*, White*",
+     "MSD-483-LCC L connector conductive for stem mount Finish: Silver, Black*, White*",
+     "MSD-483-LCNC L connector nonconductive for stem mount (for closed circuits – used in one corner) Finish: Silver, Black*, White*",
+     "Stem for Mounting Through Table/Wall",
+     "MSD-483-SWB-08 8 ½” Stem with base (8 ⅞” OFH) MSD-483-SWB-12 12 ½” Stem with base (12 ⅞” OFH) MSD-483-SWB-24 24 ½” Stem with base (24 ⅞” OFH)",
+     "Stem with Base (one for each L connector/end cap) Finish: Silver, Black*, White*",
+     "MSD-483-SWB-08SH-xx¹ Special OFH up to 9″ MSD-483-SWB-12SH-xx¹ Special OFH – 9″ to 13″ MSD-483-SWB24SH-xx¹ Special OFH – 13″ to 25″",
+     "OFH = Overall Fixture Height from the tabletop to the top of the End Cap/ L Connector. ¹ Must specify the required overall fixture height (OFH). JESCO will determine stem length and cut the stem to size ±1/16” to the order. * Custom option. Consult Factory for Details and Lead Time."
+    ],
+    "spec_sheet": [],
+    "specs": [
+     "MSD-483-ECPC End Cap Joint with Power Feed For Stem Mount Finish: Silver, Black*, White*",
+     "MSD-483-EC End Cap Joint for Stem Mount Finish: Silver, Black*, White*",
+     "MSD-483-LCPC L connector conductive with power feed for stem mount Finish: Silver, Black*, White*",
+     "MSD-483-LCC L connector conductive for stem mount Finish: Silver, Black*, White*",
+     "MSD-483-LCNC L connector nonconductive for stem mount (for closed circuits – used in one corner) Finish: Silver, Black*, White*",
+     "Stem with Base (one for each L connector/end cap) Finish: Silver, Black*, White*"
+    ],
+    "etim": []
+   },
+   "trace": {
+    "name": [
+     "read ok"
+    ],
+    "category": [
+     "read ok"
+    ],
+    "image": [
+     "read ok"
+    ],
+    "description": [
+     "read ok"
+    ],
+    "spec_sheet": [
+     "read FAIL no matching HTML value"
+    ],
+    "specs": [
+     "read ok"
+    ],
+    "etim": [
+     "read FAIL no matching HTML value"
+    ]
+   }
+  },
+  {
+   "url": "https://www.jescolighting.com/portfolio/j1-t-bar-ceiling/",
+   "variant": "multi_component_list",
+   "children_kind": null,
+   "fields": {
+    "name": [
+     "J1 T-Bar Ceiling"
+    ],
+    "category": [
+     "Home > Products > Track Lighting > Track Systems > J1 Single Circuit Track > J1 T-Bar Ceiling"
+    ],
+    "image": [
+     "https://www.jescolighting.com/wp-content/uploads/2019/04/TBC-a2.jpg"
+    ],
+    "description": [
+     "Direct wiring through ceiling tile with BX when T-Bar is directly above the track. Accepts ⅜” or ½” (trade size) electrical fittings. Reversed polarity available upon request."
+    ],
+    "spec_sheet": [
+     "https://www.jescolighting.com/wp-content/specsheets/Track-J1_Specs.pdf"
+    ],
+    "specs": [],
+    "etim": []
+   },
+   "trace": {
+    "name": [
+     "read ok"
+    ],
+    "category": [
+     "read ok"
+    ],
+    "image": [
+     "read ok"
+    ],
+    "description": [
+     "read ok"
+    ],
+    "spec_sheet": [
+     "read ok"
+    ],
+    "specs": [
+     "read FAIL no matching HTML value"
+    ],
+    "etim": [
+     "read FAIL no matching HTML value"
+    ]
+   },
+   "spec_source": {
+    "source": "linked_spec_sheet_unproven",
+    "url": "https://www.jescolighting.com/wp-content/specsheets/Track-J1_Specs.pdf"
+   }
+  },
+  {
+   "url": "https://www.jescolighting.com/portfolio/value-series/",
+   "variant": "family_or_category",
+   "children_kind": "listed",
+   "fields": {
+    "name": [
+     "Value Series"
+    ],
+    "category": [
+     "Home > Products > Flexible Linear > Low Voltage > Value Series"
+    ],
+    "image": [
+     "https://www.jescolighting.com/wp-content/uploads/2020/06/DL-FLEX2-UP-ULTRA-NIC-b4.jpg"
+    ],
+    "description": [
+     "Explore JESCO Value Series 24V flexible LED lighting, featuring cost-effective solutions for indoor and outdoor applications. Choose from standard and high-output static white, no-pixel COB, and RGB color-changing LED strips."
+    ],
+    "children": [
+     "https://www.jescolighting.com/portfolio/jesco-cvx-cob-flexible-led-tape-continuous-light-dimmable-16ft/",
+     "https://www.jescolighting.com/portfolio/dl-flex2-up-ultra-nic/",
+     "https://www.jescolighting.com/portfolio/cvx-cob/",
+     "https://www.jescolighting.com/portfolio/cvx-st-non-ic-controlled-standard-output-static/",
+     "https://www.jescolighting.com/portfolio/cvx-st/",
+     "https://www.jescolighting.com/portfolio/dl-flex-wetcc/",
+     "https://www.jescolighting.com/portfolio/dl-flex-wetcc-ho/",
+     "https://www.jescolighting.com/portfolio/dl-flex-wetcc-rgb/",
+     "https://www.jescolighting.com/portfolio/dl-flex2-up-ultra-nic-r/"
+    ],
+    "spec_sheet": [],
+    "specs": [],
+    "etim": []
+   },
+   "trace": {
+    "name": [
+     "read ok"
+    ],
+    "category": [
+     "read ok"
+    ],
+    "image": [
+     "read ok"
+    ],
+    "description": [
+     "read ok"
+    ],
+    "children": [
+     "read ok"
+    ],
+    "spec_sheet": [
+     "read FAIL no matching HTML value"
+    ],
+    "specs": [
+     "read FAIL no matching HTML value"
+    ],
+    "etim": [
+     "read FAIL no matching HTML value"
+    ]
+   },
+   "family": {
+    "kind": "listed",
+    "children": [
+     {
+      "code": "",
+      "url": "https://www.jescolighting.com/portfolio/jesco-cvx-cob-flexible-led-tape-continuous-light-dimmable-16ft/"
+     },
+     {
+      "code": "",
+      "url": "https://www.jescolighting.com/portfolio/dl-flex2-up-ultra-nic/"
+     },
+     {
+      "code": "",
+      "url": "https://www.jescolighting.com/portfolio/cvx-cob/"
+     },
+     {
+      "code": "",
+      "url": "https://www.jescolighting.com/portfolio/cvx-st-non-ic-controlled-standard-output-static/"
+     },
+     {
+      "code": "",
+      "url": "https://www.jescolighting.com/portfolio/cvx-st/"
+     },
+     {
+      "code": "",
+      "url": "https://www.jescolighting.com/portfolio/dl-flex-wetcc/"
+     },
+     {
+      "code": "",
+      "url": "https://www.jescolighting.com/portfolio/dl-flex-wetcc-ho/"
+     },
+     {
+      "code": "",
+      "url": "https://www.jescolighting.com/portfolio/dl-flex-wetcc-rgb/"
+     },
+     {
+      "code": "",
+      "url": "https://www.jescolighting.com/portfolio/dl-flex2-up-ultra-nic-r/"
+     }
+    ]
+   }
+  },
+  {
+   "url": "https://www.jescolighting.com/portfolio/dl-ac-flex2-lndb-rgbw/",
+   "variant": "product",
+   "children_kind": null,
+   "fields": {
+    "sku": [
+     "DL-AC-FLEX2-LNDB-RGBW"
+    ],
+    "name": [
+     "INFINA® 2.0 Dual-Bending RGBW NEON DL-AC-FLEX2-LNDB-RGBW120V • 90 Lm/Ft • 4.3 W/Ft"
+    ],
+    "category": [
+     "Home > Products > Flexible Linear > INFINA® > Color Changing > Dual-Bending RGBW NEON"
+    ],
+    "image": [
+     "https://www.jescolighting.com/wp-content/uploads/2024/03/DL-AC-FLEX2-LNDB-RGBW-c11.jpg"
+    ],
+    "description": [
+     "INFINA® 2.0  Dual-Bending RGBW NEON",
+     "INFINA® NEON LNDB Dual Bending RGBW mimics the aesthetics of traditional neon lighting. Its unique construction, with non-pixelated light diffusion, enables the product to be freely bent vertically up to a 7” radius, and horizontally up to a 12” radius, to fit any surface. The product can be exposed to sunlight. Perfect for accentuating architectural elements, adding visual interest to spaces, creating captivating signage, or illuminating indoor and outdoor pathways, INFINA® NEON LNDB creates a continuous neon-like line of light in any desired pattern or shape. With the use of JESCO’s DMX controls, the INFINA® NEON LNDB can be programmed to achieve millions of colors to match any specific corporate color for branding.",
+     "Perfect for accentuating architectural elements, adding visual interest to spaces, or illuminating indoor and outdoor pathways, INFINA ® NEON LNDB Dual Bending creates a continuous neon-like line of light in any desired pattern or shape.",
+     "Constant Current integrated LEDs provide uniform intensity over the entire run without loss of output at the end of runs",
+     "Built-in thermal protection to ensure LED performance & longevity",
+     "Can be used in direct sunlight",
+     "Line voltage – No power supplies are required",
+     "Max run the length of 130′ at 12″ increments",
+     "Multiple mounting options and accessories are available",
+     "DMX RF & WiFi Smart Control",
+     "Consult factory. Lead time 3-4 weeks."
+    ],
+    "spec_sheet": [
+     "https://www.jescolighting.com/wp-content/specsheets/DL-AC-FLEX2-LNDB-RGBW_Specs.pdf"
+    ],
+    "installation": [
+     "https://www.jescolighting.com/wp-content/installation/DL-AC-FLEX2-LNDB_RGBW_install.pdf"
+    ],
+    "catalog": [
+     "https://www.jescolighting.com/3d-flip-book/infina-catalog/"
+    ],
+    "drawing_cad": [
+     "https://www.jescolighting.com/resources/photometric/photometrics-infina/#ies-infina-neo"
+    ],
+    "certificate": [],
+    "specs": [
+     "Input 120V AC",
+     "Wattage 4.3 W/Ft",
+     "Lumens Max. 90 Lm/Ft RGB + 3000K",
+     "CCTs RGB + 3000K",
+     "CRI 90+ (3000K)",
+     "Dimensions ⅞” W × ⅞” H (23 × 23 mm)",
+     "Max Run / Min Cut 130' / 12\"",
+     "Min Bending 7\"Ø Vertical, 12\"Ø Horizontal",
+     "Beam Angle 120°",
+     "Dimming DMX, RF & Wifi Smart Control",
+     "LM70 50,000 hours",
+     "Certifications c-ETLus",
+     "Environment Indoor/Outdoor - Dry, Damp, Wet (IP65)"
+    ],
+    "etim": []
+   },
+   "trace": {
+    "sku": [
+     "read ok"
+    ],
+    "name": [
+     "read ok"
+    ],
+    "category": [
+     "read ok"
+    ],
+    "image": [
+     "read ok"
+    ],
+    "description": [
+     "read ok"
+    ],
+    "spec_sheet": [
+     "read ok"
+    ],
+    "installation": [
+     "read ok"
+    ],
+    "catalog": [
+     "read ok"
+    ],
+    "drawing_cad": [
+     "read ok"
+    ],
+    "certificate": [
+     "read FAIL no matching HTML value"
+    ],
+    "specs": [
+     "read ok"
+    ],
+    "etim": [
+     "read FAIL no matching HTML value"
+    ]
+   },
+   "spec_source": {
+    "source": "linked_spec_sheet_unproven",
+    "url": "https://www.jescolighting.com/wp-content/specsheets/DL-AC-FLEX2-LNDB-RGBW_Specs.pdf"
+   }
+  },
+  {
+   "url": "https://www.jescolighting.com/portfolio/dl-ac-flex2-fs/",
+   "variant": "product",
+   "children_kind": null,
+   "fields": {
+    "sku": [
+     "DL-AC-FLEX2-FS"
+    ],
+    "name": [
+     "INFINA® 2.0 Full Spectrum DL-AC-FLEX2-FS120V • 269 Lm/Ft • 4.0 W/Ft"
+    ],
+    "category": [
+     "Home > Products > Flexible Linear > INFINA® > Static > Full Spectrum"
+    ],
+    "image": [
+     "https://www.jescolighting.com/wp-content/uploads/2020/02/DL-AC-FLEX2-FS-roll-c3.jpg"
+    ],
+    "description": [
+     "INFINA® 2.0 Full Spectrum",
+     "INFINA® 2 FS series is the next generation of specification-grade, full-spectrum color output, flexible lighting system that incorporates JESCO’s exclusive, constant current, Driverless AC LED technology which operates directly off of line voltage – no additional power source required and no drivers to hide. With an increment of 12 inches to a max run length of 164 ft, the product can be dimmed with an ELV dimmer. The product is mounted either in a channel or with snap-in mounting clips. INFINA® is designed for dry, damp and wet locations. The LEDs are embedded within a flexible, optically clear thermoplastic jacket. For easy installation, JESCO offers a full complement of connectors, Runs can include as many sections and connections as required without any extra setup fees. Each run is made to order, sealed, and tested prior to shipping in either our New York or Los Angeles warehouses.",
+     "Full-spectrum color output 95+ CRI with high R values",
+     "Constant current integrated chip provide uniform intensity over the entire run",
+     "Line voltage – No power supplies to hide",
+     "Run length of 164 feet with 12 in increments",
+     "3 Step MacAdam 1 bin LEDs for color consistency",
+     "Multiple mounting options and accessories available"
+    ],
+    "spec_sheet": [
+     "https://www.jescolighting.com/wp-content/specsheets/DL-AC-FLEX2-FS_Specs.pdf"
+    ],
+    "installation": [
+     "https://www.jescolighting.com/wp-content/installation/DL-AC-FLEX2_install.pdf"
+    ],
+    "catalog": [
+     "https://www.jescolighting.com/3d-flip-book/infina-catalog/"
+    ],
+    "drawing_cad": [
+     "https://www.jescolighting.com/resources/photometric/photometrics-infina/#ies-infina-ja8"
+    ],
+    "certificate": [],
+    "specs": [
+     "Input 120V AC",
+     "Wattage 4.0 W/Ft",
+     "Lumen 269 Lm @4000K",
+     "Efficacy 68 Lm/W",
+     "CCTs* 1800K*, 2100K*, 2300K*, 2700K*, 3000K, 3500K, 4000K*",
+     "CRI 95+",
+     "Max Run / Min Cut 164' / 12\"",
+     "Dimensions ⅝\" W × ¼\" H",
+     "Beam Angle 120°",
+     "LED/Ft 36",
+     "Color Consistency Precise 3-Step MacAdam Single Bin LEDs",
+     "Dimming ELV",
+     "LM80 50,000 hours",
+     "Certifications ETL-us",
+     "Environment Indoor - Dry, Damp, Wet (IP65)",
+     "* Non-stocking product, lead time apply, consult factory."
+    ],
+    "etim": []
+   },
+   "trace": {
+    "sku": [
+     "read ok"
+    ],
+    "name": [
+     "read ok"
+    ],
+    "category": [
+     "read ok"
+    ],
+    "image": [
+     "read ok"
+    ],
+    "description": [
+     "read ok"
+    ],
+    "spec_sheet": [
+     "read ok"
+    ],
+    "installation": [
+     "read ok"
+    ],
+    "catalog": [
+     "read ok"
+    ],
+    "drawing_cad": [
+     "read ok"
+    ],
+    "certificate": [
+     "read FAIL no matching HTML value"
+    ],
+    "specs": [
+     "read ok"
+    ],
+    "etim": [
+     "read FAIL no matching HTML value"
+    ]
+   },
+   "spec_source": {
+    "source": "linked_spec_sheet_unproven",
+    "url": "https://www.jescolighting.com/wp-content/specsheets/DL-AC-FLEX2-FS_Specs.pdf"
+   }
+  },
+  {
+   "url": "https://www.jescolighting.com/portfolio/dl-ps-xx-24-jb-od-s/",
+   "variant": "product",
+   "children_kind": null,
+   "fields": {
+    "sku": [
+     "DL-PS-30/24-JB-OD-S DL-PS-60/24-JB-OD-S DL-PS-96/24-JB-OD-S"
+    ],
+    "name": [
+     "Outdoor Universal Non-Dimming Power Supply in Metal Inclosure DL-PS-xx/24-JB-OD-S 24V DC • 30W, 60W, 96W"
+    ],
+    "category": [
+     "Home > Products > Power Supplies > 24V LED Power Supplies > DL-PS-xx/24-JB-OD-S"
+    ],
+    "image": [
+     "https://www.jescolighting.com/wp-content/uploads/2022/05/DL-PS-96-24-JB-OD-S-a2.jpg"
+    ],
+    "description": [
+     "Outdoor Universal Non-Dimming 24V Power Supply in Metal Inclosure 30W, 60W, 96W",
+     "With 24V DC, 30W LED driver, and universal input voltage – 100 to 277V AC, this driver is IP66, indoor/outdoor – for dry, damp, and wet locations, with cooling by free air convection and short circuit, over-temperature and overloading protection. Made with a metal enclosure with (4) ⅞” knockouts, have Efficiency > 82% @120V AC and a Built-in PFC function with a Power Factor > 0.99 @120V AC. Certified with UL8750 and UL1310 Listed. Class 2 and Class P power units weigh 0.95 kg (2.1 lb).",
+     "Universal input voltage – 100 to 277V AC",
+     "IP66, indoor/outdoor – for dry, damp, and wet locations",
+     "Cooling by free air convection",
+     "Short circuit, over-temperature, and overloading protection",
+     "Efficiency > 83% @120V AC",
+     "Built-in PFC function, Power Factor > 0.99 @120V AC",
+     "UL8750 Listed",
+     "Class 2 and Class P power unit",
+     "Metal enclosure with ⅞” knockouts",
+     "Replaces DL-PS-xx/24-JBA"
+    ],
+    "spec_sheet": [
+     "https://www.jescolighting.com/wp-content/specsheets/DL-PS-30-24-JB-OD-S_Specs.pdf",
+     "https://www.jescolighting.com/wp-content/specsheets/DL-PS-60-24-JB-OD-S_Specs.pdf",
+     "https://www.jescolighting.com/wp-content/specsheets/DL-PS-96-24-JB-OD-S_Specs.pdf"
+    ],
+    "installation": [
+     "https://www.jescolighting.com/wp-content/installation/DL-PS-XX-24-JB-OD-S_Install.pdf"
+    ],
+    "catalog": [
+     "https://www.jescolighting.com/3d-flip-book/controls-power-supplies/"
+    ],
+    "drawing_cad": [],
+    "certificate": [],
+    "specs": [
+     "Input 100 - 277V AC",
+     "Output 24V DC",
+     "Wattage 30W, 60W, 96W",
+     "Protection Short circuit, Over-temperature, Overloading",
+     "Dimensions 6 ¾\"L × 3 ¾\" W × 1 ¾\" H (30W) 7 ⅝\"L × 3 ¾\"W × 1 ¾\"H (60W) 8 ⅞\"L × 3 ¾\" W × 1 ¾\" H (96W)",
+     "Certifications c-UL-us Listed. Class 2, Class P",
+     "Environment Indoor/Outdoor - Dry, Damp, Wet (IP66)"
+    ],
+    "etim": []
+   },
+   "trace": {
+    "sku": [
+     "read ok"
+    ],
+    "name": [
+     "read ok"
+    ],
+    "category": [
+     "read ok"
+    ],
+    "image": [
+     "read ok"
+    ],
+    "description": [
+     "read ok"
+    ],
+    "spec_sheet": [
+     "read ok"
+    ],
+    "installation": [
+     "read ok"
+    ],
+    "catalog": [
+     "read ok"
+    ],
+    "drawing_cad": [
+     "read FAIL no matching HTML value"
+    ],
+    "certificate": [
+     "read FAIL no matching HTML value"
+    ],
+    "specs": [
+     "read ok"
+    ],
+    "etim": [
+     "read FAIL no matching HTML value"
+    ]
+   },
+   "spec_source": {
+    "source": "linked_spec_sheet_unproven",
+    "url": "https://www.jescolighting.com/wp-content/specsheets/DL-PS-30-24-JB-OD-S_Specs.pdf"
+   }
+  },
+  {
+   "url": "https://www.jescolighting.com/portfolio/cylinder-lights/",
+   "variant": "family_or_category",
+   "children_kind": "listed",
+   "fields": {
+    "name": [
+     "Cylinders"
+    ],
+    "category": [
+     "Home > Products > Cylinders"
+    ],
+    "image": [
+     "https://www.jescolighting.com/wp-content/uploads/2026/06/CYL25-AC-BK-ico2.webp"
+    ],
+    "description": [
+     "JESCO's architectural LED pendants offer customizable sizes, shades, finishes, and accessories for elegant residential and commercial interiors."
+    ],
+    "children": [
+     "https://www.jescolighting.com/portfolio/cyl25/",
+     "https://www.jescolighting.com/portfolio/cyl25-dtw/",
+     "https://www.jescolighting.com/portfolio/cyl40/",
+     "https://www.jescolighting.com/portfolio/cyl40-dtw/",
+     "https://www.jescolighting.com/portfolio/cyl60/"
+    ],
+    "spec_sheet": [],
+    "specs": [],
+    "etim": []
+   },
+   "trace": {
+    "name": [
+     "read ok"
+    ],
+    "category": [
+     "read ok"
+    ],
+    "image": [
+     "read ok"
+    ],
+    "description": [
+     "read ok"
+    ],
+    "children": [
+     "read ok"
+    ],
+    "spec_sheet": [
+     "read FAIL no matching HTML value"
+    ],
+    "specs": [
+     "read FAIL no matching HTML value"
+    ],
+    "etim": [
+     "read FAIL no matching HTML value"
+    ]
+   },
+   "family": {
+    "kind": "listed",
+    "children": [
+     {
+      "code": "",
+      "url": "https://www.jescolighting.com/portfolio/cyl25/"
+     },
+     {
+      "code": "",
+      "url": "https://www.jescolighting.com/portfolio/cyl25-dtw/"
+     },
+     {
+      "code": "",
+      "url": "https://www.jescolighting.com/portfolio/cyl40/"
+     },
+     {
+      "code": "",
+      "url": "https://www.jescolighting.com/portfolio/cyl40-dtw/"
+     },
+     {
+      "code": "",
+      "url": "https://www.jescolighting.com/portfolio/cyl60/"
+     }
+    ]
+   }
+  },
+  {
+   "url": "https://www.jescolighting.com/portfolio/ma-ta-h/",
+   "variant": "product",
+   "children_kind": null,
+   "fields": {
+    "sku": [
+     "MA-TA-H"
+    ],
+    "name": [
+     "MA-TA-H Low Voltage Track Adaptor for H-Track System"
+    ],
+    "category": [
+     "Home > Products > Overstock > Envisage > MA-TA-H"
+    ],
+    "image": [
+     "https://www.jescolighting.com/wp-content/uploads/2019/04/qa-2.jpg"
+    ],
+    "description": [
+     "Low Voltage Track Adaptor for H-Track System",
+     "WHILE SUPPLIES LAST JESCO adapters make updates to existing track systems simple. Without the installation of a new track, you can easily add our decorative Quick Adapt Pendants on existing or new standard line -voltage tracks. Low-Voltage track adapters fit most standard “H-Track” Systems, house technically advanced electronic components, and are offered in Black, White or Satin Chrome finishes"
+    ],
+    "spec_sheet": [],
+    "installation": [],
+    "catalog": [
+     "https://www.jescolighting.com/wp-content/uploads/2018/12/LCAT-ENVISAGE-6-2.pdf"
+    ],
+    "drawing_cad": [],
+    "certificate": [],
+    "specs": [
+     "Input 120V AC",
+     "Output 12V DC",
+     "Wattage 50 W",
+     "Dimensions 1\" W × 4 ⅔\" L × 2 ¼\" H",
+     "Environment Indoor - dry",
+     "Limited Warranty 5 years"
+    ],
+    "etim": []
+   },
+   "trace": {
+    "sku": [
+     "read ok"
+    ],
+    "name": [
+     "read ok"
+    ],
+    "category": [
+     "read ok"
+    ],
+    "image": [
+     "read ok"
+    ],
+    "description": [
+     "read ok"
+    ],
+    "spec_sheet": [
+     "read FAIL no matching HTML value"
+    ],
+    "installation": [
+     "read FAIL no matching HTML value"
+    ],
+    "catalog": [
+     "read ok"
+    ],
+    "drawing_cad": [
+     "read FAIL no matching HTML value"
+    ],
+    "certificate": [
+     "read FAIL no matching HTML value"
+    ],
+    "specs": [
+     "read ok"
+    ],
+    "etim": [
+     "read FAIL no matching HTML value"
+    ]
+   }
+  },
+  {
+   "url": "https://www.jescolighting.com/portfolio/4-lin4-linear/",
+   "variant": "family_or_category",
+   "children_kind": "listed",
+   "fields": {
+    "name": [
+     "4\" LIN4 Linear Direct & Direct/Indirect"
+    ],
+    "category": [
+     "Home > Products > LIN > LIN4"
+    ],
+    "image": [
+     "https://www.jescolighting.com/wp-content/uploads/2026/11/LIN4-ico.webp"
+    ],
+    "description": [
+     "Explore JESCO’s 4-inch LIN4 Linear Luminaires in LIN4-D direct and LIN4-DI direct/indirect configurations."
+    ],
+    "children": [
+     "https://www.jescolighting.com/portfolio/lin4-d/",
+     "https://www.jescolighting.com/portfolio/lin4-di/"
+    ],
+    "spec_sheet": [],
+    "specs": [],
+    "etim": []
+   },
+   "trace": {
+    "name": [
+     "read ok"
+    ],
+    "category": [
+     "read ok"
+    ],
+    "image": [
+     "read ok"
+    ],
+    "description": [
+     "read ok"
+    ],
+    "children": [
+     "read ok"
+    ],
+    "spec_sheet": [
+     "read FAIL no matching HTML value"
+    ],
+    "specs": [
+     "read FAIL no matching HTML value"
+    ],
+    "etim": [
+     "read FAIL no matching HTML value"
+    ]
+   },
+   "family": {
+    "kind": "listed",
+    "children": [
+     {
+      "code": "",
+      "url": "https://www.jescolighting.com/portfolio/lin4-d/"
+     },
+     {
+      "code": "",
+      "url": "https://www.jescolighting.com/portfolio/lin4-di/"
+     }
+    ]
+   }
+  },
+  {
+   "url": "https://www.jescolighting.com/portfolio/rlh-65xxn/",
+   "variant": "product",
+   "children_kind": null,
+   "fields": {
+    "sku": [
+     "RLH-65xxN"
+    ],
+    "name": [
+     "6\" New Construction LED Downlights 22W, 33W, 43W 2926Lm Max RLH-65xxN"
+    ],
+    "category": [
+     "Home > Products > Overstock > Recessed Downlights > RLH-65xxN"
+    ],
+    "image": [
+     "https://www.jescolighting.com/wp-content/uploads/2019/06/RLH-6530N-a2.jpg"
+    ],
+    "description": [
+     "6” New Construction Commercial LED Downlights 22W, 33W, 43W 2926Lm Max",
+     "Designed for commercial new construction applications, the dedicated 6” specification-grade LED downlight is available in 20W, 30W and 40W non-IC configurations. Each version is designed with our high-lumen, high-efficacy COB LED. The integrated LED combined with the dimmable driver and high-transmission optical diffuser ensures a uniform light output. Available options include reflectors and stepped baffles. RLH-6520N, RLH-6530N, RLH-6540N"
+    ],
+    "spec_sheet": [
+     "https://www.jescolighting.com/wp-content/specsheets/RLH-65XXN_Specs.pdf"
+    ],
+    "installation": [
+     "https://www.jescolighting.com/wp-content/installation/RLH-65XXN%20LIGHT%20ENGINE_INSTALL.pdf",
+     "https://www.jescolighting.com/wp-content/installation/RLH-65XXN%20HOUSING_INSTALL.pdf"
+    ],
+    "catalog": [
+     "https://www.jescolighting.com/wp-content/uploads/2018/12/LCAT-RECESSED2.pdf"
+    ],
+    "drawing_cad": [],
+    "certificate": [],
+    "specs": [
+     "LED COB",
+     "Input 120V-277V AC",
+     "Wattage 22W, 33W, 43W",
+     "Lumen 2926.2 Lm @4000K, 33W",
+     "Efficacy 88.7 Lm/W",
+     "CCTs 2700K, 3500K, 4000K",
+     "CRI 90+",
+     "Beam Angle 56.4°",
+     "Dimensions 12 ⁷⁄₁₆\" L × 7 ⅝\" W × 5 ⅝\" H",
+     "Cutout 6 ½\" Ø",
+     "Control TRIAC, ELV, CFL/LED, or 0-10V (see specs)",
+     "Certifications c-ETL-us, ES",
+     "Environment Indoor - dry",
+     "LM80 50,000 hours"
+    ],
+    "etim": []
+   },
+   "trace": {
+    "sku": [
+     "read ok"
+    ],
+    "name": [
+     "read ok"
+    ],
+    "category": [
+     "read ok"
+    ],
+    "image": [
+     "read ok"
+    ],
+    "description": [
+     "read ok"
+    ],
+    "spec_sheet": [
+     "read ok"
+    ],
+    "installation": [
+     "read ok"
+    ],
+    "catalog": [
+     "read ok"
+    ],
+    "drawing_cad": [
+     "read FAIL no matching HTML value"
+    ],
+    "certificate": [
+     "read FAIL no matching HTML value"
+    ],
+    "specs": [
+     "read ok"
+    ],
+    "etim": [
+     "read FAIL no matching HTML value"
+    ]
+   },
+   "spec_source": {
+    "source": "linked_spec_sheet_unproven",
+    "url": "https://www.jescolighting.com/wp-content/specsheets/RLH-65XXN_Specs.pdf"
+   }
+  },
+  {
+   "url": "https://www.jescolighting.com/portfolio/p22-25-dtw/",
+   "variant": "product",
+   "children_kind": null,
+   "fields": {
+    "sku": [
+     "P22-25-DTW"
+    ],
+    "name": [
+     "2.5\" Specification Dim-to-Warm P22-25-DTW 530-1200Lm • 8-18W • 20°-50°"
+    ],
+    "category": [
+     "Home > Products > Downlights > Specification Downlights > P22-25-DTW"
+    ],
+    "image": [
+     "https://www.jescolighting.com/wp-content/uploads/2024/10/P22-25-cover6.webp"
+    ],
+    "description": [
+     "2.5\" Dim-to-Warm Specification Downlight 18W 1200Lm Max",
+     "JESCO LIGHTING expands its Spec-Grade, High-Performance P22 Series LED Downlights , designed for high-end residential, hospitality, retail, and commercial applications. With advancements in LED technology, P22 downlights deliver higher light output with lower wattage while maintaining exceptional color accuracy, exceeding 90CRI. 2-Step MacAdam ellipse single-binned LEDs ensure consistent, high-quality white light. Now available in four aperture sizes – 1.5”, 2.5″, 3.5″, and 4.5”, the modular P22 system supports New Construction and Remodel applications with multiple configurations to meet project specifications. The system is JA8 Title 24 compliant.",
+     "The P22 Series features die-cast Round and Square trims in various configurations, including Fixed Downlight, Adjustable Downlight, Adjustable Gimbal, Adjustable Pinhole, Adjustable Snoot, and Wall Wash Baffle. Finish options include Matte Black, Matte White, Matte Silver, and custom RAL powder coat finishes, with a Trimless option for ultra-modern spaces.",
+     "A Dim-To-Warm option is also available in the 1.5″ & 3.5″. When dimmed, the fixture mimics the smooth dimming curve of incandescent lamps, providing 3000K at full brightness and dimming to a warm 1800K with no hotspots. The P22 system is JA8 Title 24 compliant.",
+     "Built to your specifications, P22 downlights ship quickly from our NY and CA facilities, ready for installation."
+    ],
+    "spec_sheet": [
+     "https://www.jescolighting.com/wp-content/specsheets/P22-25_DTW_Round_Specs.pdf",
+     "https://www.jescolighting.com/wp-content/specsheets/P22-25_DTW_Square_Specs.pdf"
+    ],
+    "installation": [
+     "https://www.jescolighting.com/wp-content/installation/P22-NC_Install.pdf",
+     "https://www.jescolighting.com/wp-content/installation/P22-IC_Install.pdf",
+     "https://www.jescolighting.com/wp-content/installation/P22-RM_Install.pdf",
+     "https://www.jescolighting.com/wp-content/installation/P22-Millwork_Install.pdf"
+    ],
+    "catalog": [
+     "https://www.jescolighting.com/3d-flip-book/p22-series-led-recessed-downlights/"
+    ],
+    "drawing_cad": [
+     "https://www.jescolighting.com/resources/photometric/photometrics-p22-series-recessed-downlights/#p22-25"
+    ],
+    "certificate": [],
+    "specs": [
+     "Input 120V AC (TRIAC, ELV) 120V-277V AC (0-10V, DALI)",
+     "Wattage 8W, 10W, 14W, 18W",
+     "Lumens 530Lm (8W), 670Lm (10W), 930Lm (14W),1200Lm (18W)",
+     "CCTs 3000K-1800K",
+     "CRI 92",
+     "Binning 3-Step MacAdam",
+     "Mounting New Construction, IC New Construction, Remodel",
+     "Trimming Trimmed, Trimless, Millwork",
+     "Dimensions See Specs",
+     "Ceiling Cutout 3⅛\" Ø (Round) 3⅛\" × 3⅛\" (Square)",
+     "Beam Angle 20°, 40°, 50°",
+     "Dimming TRIAC, ELV, 0-10V, DALI,  CASAMBI, eldoLED",
+     "LM80 50,000 hours",
+     "Certifications c-ETL-us, Title 24 JA8 Compliant",
+     "Environment Damp when using Adjustable Wet (under covered ceilings) when using Downlight or Wall Wash"
+    ],
+    "etim": []
+   },
+   "trace": {
+    "sku": [
+     "read ok"
+    ],
+    "name": [
+     "read ok"
+    ],
+    "category": [
+     "read ok"
+    ],
+    "image": [
+     "read ok"
+    ],
+    "description": [
+     "read ok"
+    ],
+    "spec_sheet": [
+     "read ok"
+    ],
+    "installation": [
+     "read ok"
+    ],
+    "catalog": [
+     "read ok"
+    ],
+    "drawing_cad": [
+     "read ok"
+    ],
+    "certificate": [
+     "read FAIL no matching HTML value"
+    ],
+    "specs": [
+     "read ok"
+    ],
+    "etim": [
+     "read FAIL no matching HTML value"
+    ]
+   },
+   "spec_source": {
+    "source": "linked_spec_sheet_unproven",
+    "url": "https://www.jescolighting.com/wp-content/specsheets/P22-25_DTW_Round_Specs.pdf"
+   }
+  },
+  {
+   "url": "https://www.jescolighting.com/portfolio/dl-flex2-up-static-white-series/",
+   "variant": "family_or_category",
+   "children_kind": "listed",
+   "fields": {
+    "name": [
+     "24V Static White Series"
+    ],
+    "category": [
+     "Home > Products > Flexible Linear > Low Voltage > Static White"
+    ],
+    "image": [
+     "https://www.jescolighting.com/wp-content/uploads/2026/10/DL-FLEX2-OMNI-a4.webp"
+    ],
+    "description": [
+     "DL-FLEX2-UP - The \"go-to\" Static White Series constant current strip providing 95%+ output at end of runs with quick connectors every 12\" for easy installation. DL-FLEX2 - Our newest LED strips featuring 36 to 90 LEDs/ft. with choices of full-color spectrum LEDs, side-emitting LEDs, 3/8\" cut length - at every LED, 1110 lumen super-high output and more."
+    ],
+    "children": [
+     "https://www.jescolighting.com/portfolio/dl-flex2-lndb-lr30/",
+     "https://www.jescolighting.com/portfolio/dl-flex2-lndb-dtw/",
+     "https://www.jescolighting.com/portfolio/dl-flex2-lndb-ho/",
+     "https://www.jescolighting.com/portfolio/dl-flex2-omni/",
+     "https://www.jescolighting.com/portfolio/dl-flex2-omni-wet/",
+     "https://www.jescolighting.com/portfolio/dl-flex2-lntb-sho/",
+     "https://www.jescolighting.com/portfolio/dl-flex2-lndb-bk/",
+     "https://www.jescolighting.com/portfolio/dl-flex2-lntb-ho/",
+     "https://www.jescolighting.com/portfolio/dl-flex2-lnsb-usl/",
+     "https://www.jescolighting.com/portfolio/dl-flex2-lndbsl/",
+     "https://www.jescolighting.com/portfolio/dl-flex2-lndb/",
+     "https://www.jescolighting.com/portfolio/dl-flex2-npxcc-he-wet/",
+     "https://www.jescolighting.com/portfolio/dl-flex2-npxcc-he/",
+     "https://www.jescolighting.com/portfolio/dl-flex2-npxcc/",
+     "https://www.jescolighting.com/portfolio/dl-flex2-npx/",
+     "https://www.jescolighting.com/portfolio/dl-flex2-npxsl/",
+     "https://www.jescolighting.com/portfolio/dl-flex2-beam-db/",
+     "https://www.jescolighting.com/portfolio/dl-flex2-beam/",
+     "https://www.jescolighting.com/portfolio/dl-flex2-beam-3030/",
+     "https://www.jescolighting.com/portfolio/dl-flex2-beam-asy45/",
+     "https://www.jescolighting.com/portfolio/dl-flex2-up-3d/",
+     "https://www.jescolighting.com/portfolio/dl-flex2-up/",
+     "https://www.jescolighting.com/portfolio/dl-flex2-up-ho/",
+     "https://www.jescolighting.com/portfolio/dl-flex2-up-ultra/",
+     "https://www.jescolighting.com/portfolio/dl-flex2-3d/",
+     "https://www.jescolighting.com/portfolio/dl-flex2-dtw/",
+     "https://www.jescolighting.com/portfolio/dl-flex2-she-ho/",
+     "https://www.jescolighting.com/portfolio/dl-flex2-she/",
+     "https://www.jescolighting.com/portfolio/dl-flex2-hd-cv/",
+     "https://www.jescolighting.com/portfolio/dl-flex2-lr62/",
+     "https://www.jescolighting.com/portfolio/dl-flex2-fs/",
+     "https://www.jescolighting.com/portfolio/dl-flex2-shd/",
+     "https://www.jescolighting.com/portfolio/dl-flex2-sc/",
+     "https://www.jescolighting.com/portfolio/dl-flex2-sho/",
+     "https://www.jescolighting.com/portfolio/dl-flex2-del/",
+     "https://www.jescolighting.com/portfolio/dl-flex2-sel/",
+     "https://www.jescolighting.com/portfolio/dl-flex2-up-ultra-nic/",
+     "https://www.jescolighting.com/portfolio/dl-flex2-fbl/",
+     "https://www.jescolighting.com/portfolio/flextile-flexible-led-sheet-dl-flex2-tile/",
+     "https://www.jescolighting.com/portfolio/npx-strip-side-by-side-comparison/",
+     "https://www.jescolighting.com/portfolio/high-density-strips-side-by-side-comparison/",
+     "https://www.jescolighting.com/portfolio/ic-chip-controlled-led-strips-comparison/",
+     "https://www.jescolighting.com/portfolio/dimmers/"
+    ],
+    "spec_sheet": [],
+    "specs": [],
+    "etim": []
+   },
+   "trace": {
+    "name": [
+     "read ok"
+    ],
+    "category": [
+     "read ok"
+    ],
+    "image": [
+     "read ok"
+    ],
+    "description": [
+     "read ok"
+    ],
+    "children": [
+     "read ok"
+    ],
+    "spec_sheet": [
+     "read FAIL no matching HTML value"
+    ],
+    "specs": [
+     "read FAIL no matching HTML value"
+    ],
+    "etim": [
+     "read FAIL no matching HTML value"
+    ]
+   },
+   "family": {
+    "kind": "listed",
+    "children": [
+     {
+      "code": "",
+      "url": "https://www.jescolighting.com/portfolio/dl-flex2-lndb-lr30/"
+     },
+     {
+      "code": "",
+      "url": "https://www.jescolighting.com/portfolio/dl-flex2-lndb-dtw/"
+     },
+     {
+      "code": "",
+      "url": "https://www.jescolighting.com/portfolio/dl-flex2-lndb-ho/"
+     },
+     {
+      "code": "",
+      "url": "https://www.jescolighting.com/portfolio/dl-flex2-omni/"
+     },
+     {
+      "code": "",
+      "url": "https://www.jescolighting.com/portfolio/dl-flex2-omni-wet/"
+     },
+     {
+      "code": "",
+      "url": "https://www.jescolighting.com/portfolio/dl-flex2-lntb-sho/"
+     },
+     {
+      "code": "",
+      "url": "https://www.jescolighting.com/portfolio/dl-flex2-lndb-bk/"
+     },
+     {
+      "code": "",
+      "url": "https://www.jescolighting.com/portfolio/dl-flex2-lntb-ho/"
+     },
+     {
+      "code": "",
+      "url": "https://www.jescolighting.com/portfolio/dl-flex2-lnsb-usl/"
+     },
+     {
+      "code": "",
+      "url": "https://www.jescolighting.com/portfolio/dl-flex2-lndbsl/"
+     },
+     {
+      "code": "",
+      "url": "https://www.jescolighting.com/portfolio/dl-flex2-lndb/"
+     },
+     {
+      "code": "",
+      "url": "https://www.jescolighting.com/portfolio/dl-flex2-npxcc-he-wet/"
+     },
+     {
+      "code": "",
+      "url": "https://www.jescolighting.com/portfolio/dl-flex2-npxcc-he/"
+     },
+     {
+      "code": "",
+      "url": "https://www.jescolighting.com/portfolio/dl-flex2-npxcc/"
+     },
+     {
+      "code": "",
+      "url": "https://www.jescolighting.com/portfolio/dl-flex2-npx/"
+     },
+     {
+      "code": "",
+      "url": "https://www.jescolighting.com/portfolio/dl-flex2-npxsl/"
+     },
+     {
+      "code": "",
+      "url": "https://www.jescolighting.com/portfolio/dl-flex2-beam-db/"
+     },
+     {
+      "code": "",
+      "url": "https://www.jescolighting.com/portfolio/dl-flex2-beam/"
+     },
+     {
+      "code": "",
+      "url": "https://www.jescolighting.com/portfolio/dl-flex2-beam-3030/"
+     },
+     {
+      "code": "",
+      "url": "https://www.jescolighting.com/portfolio/dl-flex2-beam-asy45/"
+     },
+     {
+      "code": "",
+      "url": "https://www.jescolighting.com/portfolio/dl-flex2-up-3d/"
+     },
+     {
+      "code": "",
+      "url": "https://www.jescolighting.com/portfolio/dl-flex2-up/"
+     },
+     {
+      "code": "",
+      "url": "https://www.jescolighting.com/portfolio/dl-flex2-up-ho/"
+     },
+     {
+      "code": "",
+      "url": "https://www.jescolighting.com/portfolio/dl-flex2-up-ultra/"
+     },
+     {
+      "code": "",
+      "url": "https://www.jescolighting.com/portfolio/dl-flex2-3d/"
+     },
+     {
+      "code": "",
+      "url": "https://www.jescolighting.com/portfolio/dl-flex2-dtw/"
+     },
+     {
+      "code": "",
+      "url": "https://www.jescolighting.com/portfolio/dl-flex2-she-ho/"
+     },
+     {
+      "code": "",
+      "url": "https://www.jescolighting.com/portfolio/dl-flex2-she/"
+     },
+     {
+      "code": "",
+      "url": "https://www.jescolighting.com/portfolio/dl-flex2-hd-cv/"
+     },
+     {
+      "code": "",
+      "url": "https://www.jescolighting.com/portfolio/dl-flex2-lr62/"
+     },
+     {
+      "code": "",
+      "url": "https://www.jescolighting.com/portfolio/dl-flex2-fs/"
+     },
+     {
+      "code": "",
+      "url": "https://www.jescolighting.com/portfolio/dl-flex2-shd/"
+     },
+     {
+      "code": "",
+      "url": "https://www.jescolighting.com/portfolio/dl-flex2-sc/"
+     },
+     {
+      "code": "",
+      "url": "https://www.jescolighting.com/portfolio/dl-flex2-sho/"
+     },
+     {
+      "code": "",
+      "url": "https://www.jescolighting.com/portfolio/dl-flex2-del/"
+     },
+     {
+      "code": "",
+      "url": "https://www.jescolighting.com/portfolio/dl-flex2-sel/"
+     },
+     {
+      "code": "",
+      "url": "https://www.jescolighting.com/portfolio/dl-flex2-up-ultra-nic/"
+     },
+     {
+      "code": "",
+      "url": "https://www.jescolighting.com/portfolio/dl-flex2-fbl/"
+     },
+     {
+      "code": "",
+      "url": "https://www.jescolighting.com/portfolio/flextile-flexible-led-sheet-dl-flex2-tile/"
+     },
+     {
+      "code": "",
+      "url": "https://www.jescolighting.com/portfolio/npx-strip-side-by-side-comparison/"
+     },
+     {
+      "code": "",
+      "url": "https://www.jescolighting.com/portfolio/high-density-strips-side-by-side-comparison/"
+     },
+     {
+      "code": "",
+      "url": "https://www.jescolighting.com/portfolio/ic-chip-controlled-led-strips-comparison/"
+     },
+     {
+      "code": "",
+      "url": "https://www.jescolighting.com/portfolio/dimmers/"
+     }
+    ]
+   }
+  },
+  {
+   "url": "https://www.jescolighting.com/portfolio/lc-rf-600h-rgbw/",
+   "variant": "product",
+   "children_kind": null,
+   "fields": {
+    "sku": [
+     "LC-RF-600H-RGBW"
+    ],
+    "name": [
+     "Handheld Radio Frequency RGBW Controller with 8 Zones LC-RF-600H-RGBW"
+    ],
+    "category": [
+     "Home > Products > Accessories > Controllers > RGB, RGBW & RGRWW Controllers > LC-RF-600H-RGBW"
+    ],
+    "image": [
+     "https://www.jescolighting.com/wp-content/uploads/2021/08/LC-RF-600H-RGBW-e2.webp"
+    ],
+    "description": [
+     "Handheld Radio Frequency RGBW Controller with 8 Zones",
+     "Touch-enabled color wheel for quick color adjustment",
+     "Individual R, G, B, W channel light intensity calibration",
+     "One-touch white color mixing with RGB for WW, NW, and CW",
+     "8 zone control; control up to 8 DMX controllers / RF receivers",
+     "Built-in 10 dynamic color fading options",
+     "Compatible with: LC-PC-600 , LC-RF-400-TUYA-RCV"
+    ],
+    "spec_sheet": [
+     "https://www.jescolighting.com/wp-content/specsheets/LC-RF-400-TUYA-RCV_Specs.pdf"
+    ],
+    "installation": [],
+    "catalog": [
+     "https://www.jescolighting.com/3d-flip-book/controls-power-supplies/"
+    ],
+    "drawing_cad": [],
+    "certificate": [],
+    "specs": [
+     "Power 4.5V DC (3 × AAA batteries)",
+     "Frequency 69.5 / 916.5 / 434 MHz",
+     "Channels 8",
+     "Dimensions 5\" L × 1 ¾\" W × ¾\" H",
+     "Environment Indoor - Dry"
+    ],
+    "etim": []
+   },
+   "trace": {
+    "sku": [
+     "read ok"
+    ],
+    "name": [
+     "read ok"
+    ],
+    "category": [
+     "read ok"
+    ],
+    "image": [
+     "read ok"
+    ],
+    "description": [
+     "read ok"
+    ],
+    "spec_sheet": [
+     "read ok"
+    ],
+    "installation": [
+     "read FAIL no matching HTML value"
+    ],
+    "catalog": [
+     "read ok"
+    ],
+    "drawing_cad": [
+     "read FAIL no matching HTML value"
+    ],
+    "certificate": [
+     "read FAIL no matching HTML value"
+    ],
+    "specs": [
+     "read ok"
+    ],
+    "etim": [
+     "read FAIL no matching HTML value"
+    ]
+   },
+   "spec_source": {
+    "source": "linked_spec_sheet_unproven",
+    "url": "https://www.jescolighting.com/wp-content/specsheets/LC-RF-400-TUYA-RCV_Specs.pdf"
+   }
+  },
+  {
+   "url": "https://www.jescolighting.com/portfolio/rlet-p355-rlh-p355/",
+   "variant": "product",
+   "children_kind": null,
+   "fields": {
+    "sku": [
+     "RLET-P355 + RLH-P355"
+    ],
+    "name": [
+     "3.5\" Square RLET-P355 + RLH-P355 670Lm • 15W • 15°-38°"
+    ],
+    "category": [
+     "Home > Products > Downlights > Commercial Downlights > RLET-P355 + RLH-P355"
+    ],
+    "image": [
+     "https://www.jescolighting.com/wp-content/uploads/2022/04/RLET-P405.jpg"
+    ],
+    "description": [
+     "3.5\" Square Premier Adjustable LED Recessed Downlight 15W 774Lm",
+     "Designed for new construction applications, this 3 ½” square commercial grade LED downlight is available in 15W in IC and Non-IC configurations. It is designed with a high lumen, COB LED, and available with three different beam angles, and three different trims – fixed, aimable beam and wallwash. The integrated high-efficacy LED, combined with the dimmable driver and high-transmission optical diffuser ensures a uniform light output."
+    ],
+    "spec_sheet": [
+     "https://www.jescolighting.com/wp-content/specsheets/RLH-P355-15_Specs.pdf"
+    ],
+    "installation": [
+     "https://www.jescolighting.com/wp-content/installation/RLH-P355_LIGHT_ENGINE_INSTALL.pdf",
+     "https://www.jescolighting.com/wp-content/installation/RLH-P355_HOUSING_INSTALL.pdf"
+    ],
+    "catalog": [
+     "https://www.jescolighting.com/wp-content/uploads/2018/12/LCAT-RECESSED2.pdf"
+    ],
+    "drawing_cad": [
+     "https://www.jescolighting.com/downloads/photometric/photometrics-recessed-downlights/"
+    ],
+    "certificate": [],
+    "specs": [
+     "Input 120V or 277V AC",
+     "Wattage 15W",
+     "Lumens 773.8 Lm @4000K",
+     "Efficacy 51.6 Lm/W",
+     "CCTs 2700K, 3000K, 3500K, 4000K",
+     "CRI 90+",
+     "Dimensions 4\" L x 4\" W x 5 ⅝\" H",
+     "Ceiling Cutout 3 ¾\" x 3 ¾\"",
+     "Beam Angle 15° (N), 24° (M), 38° (W), Wall Wash (F)",
+     "Dimming TRIAC, ELV, CFL/LED, 0-10V (see specs)",
+     "LM80 50,000 hours",
+     "Certifications c-CSA-us",
+     "Environment Indoor - Dry, Damp"
+    ],
+    "etim": []
+   },
+   "trace": {
+    "sku": [
+     "read ok"
+    ],
+    "name": [
+     "read ok"
+    ],
+    "category": [
+     "read ok"
+    ],
+    "image": [
+     "read ok"
+    ],
+    "description": [
+     "read ok"
+    ],
+    "spec_sheet": [
+     "read ok"
+    ],
+    "installation": [
+     "read ok"
+    ],
+    "catalog": [
+     "read ok"
+    ],
+    "drawing_cad": [
+     "read ok"
+    ],
+    "certificate": [
+     "read FAIL no matching HTML value"
+    ],
+    "specs": [
+     "read ok"
+    ],
+    "etim": [
+     "read FAIL no matching HTML value"
+    ]
+   },
+   "spec_source": {
+    "source": "linked_spec_sheet_unproven",
+    "url": "https://www.jescolighting.com/wp-content/specsheets/RLH-P355-15_Specs.pdf"
+   }
+  },
+  {
+   "url": "https://www.jescolighting.com/portfolio/esg-led/",
+   "variant": "overstock_product",
+   "children_kind": null,
+   "fields": {
+    "sku": [
+     "ESG-LED"
+    ],
+    "name": [
+     "ESG-LED - FIXED LED SLEEK ULTRA"
+    ],
+    "category": [
+     "Home > Products > Overstock > LED Rigid Linear > ESG-LED"
+    ],
+    "image": [
+     "https://www.jescolighting.com/wp-content/uploads/2019/05/SGA-LED-a-e1648490220765.jpg"
+    ],
+    "description": [],
+    "spec_sheet": [
+     "https://www.jescolighting.com/wp-content/specsheets/ESG-LED_Specs.pdf"
+    ],
+    "installation": [],
+    "specs": [],
+    "etim": []
+   },
+   "trace": {
+    "sku": [
+     "read ok"
+    ],
+    "name": [
+     "read ok"
+    ],
+    "category": [
+     "read ok"
+    ],
+    "image": [
+     "read ok"
+    ],
+    "description": [
+     "read FAIL no matching HTML value"
+    ],
+    "spec_sheet": [
+     "read ok"
+    ],
+    "installation": [
+     "read FAIL no matching HTML value"
+    ],
+    "specs": [
+     "read FAIL no matching HTML value"
+    ],
+    "etim": [
+     "read FAIL no matching HTML value"
+    ]
+   },
+   "spec_source": {
+    "source": "linked_spec_sheet_unproven",
+    "url": "https://www.jescolighting.com/wp-content/specsheets/ESG-LED_Specs.pdf"
+   }
+  },
+  {
+   "url": "https://www.jescolighting.com/portfolio/qac-1r/",
+   "variant": "product",
+   "children_kind": null,
+   "fields": {
+    "sku": [
+     "QAC-1R"
+    ],
+    "name": [
+     "Ceiling Canopy with Single Quick Adapt Jack QAC-1R"
+    ],
+    "category": [
+     "Home > Products > Overstock > Envisage > QAC-1R"
+    ],
+    "image": [
+     "https://www.jescolighting.com/wp-content/uploads/2019/04/QAC1R.jpg"
+    ],
+    "description": [
+     "Ceiling Canopy with Single Quick Adapt Jack",
+     "Surface-mounted rectangular ceiling canopy with a single Quick Adapt Jack connection. Using the Quick Adapt Jack, any pendant may be easily inserted, locked into place, and ready to use. Integrated 50W 12V transformer concealed within the housing. Supplied with a junction box cover plate."
+    ],
+    "spec_sheet": [
+     "https://www.jescolighting.com/wp-content/specsheets/QAC-1R_Specs.pdf"
+    ],
+    "installation": [
+     "https://www.jescolighting.com/wp-content/installation/QAC%20install.pdf"
+    ],
+    "catalog": [
+     "https://www.jescolighting.com/wp-content/uploads/2018/12/LCAT-ENVISAGE-6-2.pdf"
+    ],
+    "drawing_cad": [],
+    "certificate": [],
+    "specs": [
+     "Input 12V DC",
+     "Wattage 50 W",
+     "Finish Satin Nickel",
+     "Connector Quick Adapt Jack",
+     "Dimensions 5 ⅛\" L × 3 ½\" W × 1 ⅞\" H",
+     "Certifications c-ETL-us",
+     "Environment Indoor - dry"
+    ],
+    "etim": []
+   },
+   "trace": {
+    "sku": [
+     "read ok"
+    ],
+    "name": [
+     "read ok"
+    ],
+    "category": [
+     "read ok"
+    ],
+    "image": [
+     "read ok"
+    ],
+    "description": [
+     "read ok"
+    ],
+    "spec_sheet": [
+     "read ok"
+    ],
+    "installation": [
+     "read ok"
+    ],
+    "catalog": [
+     "read ok"
+    ],
+    "drawing_cad": [
+     "read FAIL no matching HTML value"
+    ],
+    "certificate": [
+     "read FAIL no matching HTML value"
+    ],
+    "specs": [
+     "read ok"
+    ],
+    "etim": [
+     "read FAIL no matching HTML value"
+    ]
+   },
+   "spec_source": {
+    "source": "linked_spec_sheet_unproven",
+    "url": "https://www.jescolighting.com/wp-content/specsheets/QAC-1R_Specs.pdf"
+   }
+  },
+  {
+   "url": "https://www.jescolighting.com/portfolio/ml-p22-dtw-dim-to-warm/",
+   "variant": "product",
+   "children_kind": null,
+   "fields": {
+    "sku": [
+     "ML-P22"
+    ],
+    "name": [
+     "Recessed Multiples 1-3 Light Dim-to-Warm ML-P22-DTW 530-3600Lm • 8-60W • 20°-50°"
+    ],
+    "category": [
+     "Home > Products > Downlights > Modulinear > ML-P22 DTW"
+    ],
+    "image": [
+     "https://www.jescolighting.com/wp-content/uploads/2023/09/LED-ML22-ico3.webp"
+    ],
+    "description": [
+     "Dim-to-Warm Recessed Multiples",
+     "As an expansion of our modular P22 Downlights, JESCO Lighting is pleased to introduce our ML-P22 Series Modulinear multiples in 1-, 2-, and 3-light configurations. As with the P22, the ML-P22 features high-spec, high-performance multiple downlights for high-end residential, hospitality, retail, and commercial venues.",
+     "With the rapid advancement in LED technology, the ML-P22 Modulinear Downlights produce a greater light output with less wattage, all while providing high color renditions that exceed 90CRI. 3 Step MacAdam ellipse single binned LEDs ensure exceptionally color-consistent beautiful white light, field-selectable from 2700K to 4000K.",
+     "The Dim-to-Warm version smoothly mimics the dimming curve of an incandescent lamp, providing 3000K at full brightness, and dims to a warm 1800K with no hotspots. Also available is a standard dimming version with choices of Triac, ELV, 0-10V, or Dali dimming protocols. Both are offered lumen packages ranging from 8W 720Lm per spot to 28W 2300Lm per spot, with emergency options. Designed for New Construction, as well as Remodel applications, these multiple downlights offer millions of variations and options to meet your specifications.",
+     "The ML-P22 Series LED Downlights feature die-cast round configurations in an Adjustable Downlight, an Adjustable Gimbal Downlight, an Adjustable Snoot Downlight, and a Wall Wash option, in Black and White trims, as well as any custom finish. The minimalist Trimless option is available for ultra-modern luxury residential, hospitality, and retail spaces.",
+     "Specify the number of lights per fixture, wattage/lumen package, housing type, dimming protocol, fixture color temperature, optics, and the perfect lens accessory. We will build the fixture to your exact specifications in our NY and CA facilities, and ship complete, ready to install. p22, 15″, 15in, dtw, dim-to-warm"
+    ],
+    "spec_sheet": [
+     "https://www.jescolighting.com/wp-content/specsheets/ML-P22-DTW_specs.pdf"
+    ],
+    "installation": [
+     "https://www.jescolighting.com/wp-content/installation/ML-P22_Install.pdf"
+    ],
+    "catalog": [
+     "https://www.jescolighting.com/3d-flip-book/ml-p22-led-recessed-multiples/"
+    ],
+    "drawing_cad": [
+     "https://www.jescolighting.com/resources/photometric/photometrics-led-recessed-modulinear/#ies-ml-p22"
+    ],
+    "certificate": [],
+    "specs": [
+     "Input 120V AC (TRIAC, ELV) 120V-277V AC (0-10V, DALI)",
+     "Wattage / Light 8W, 10W, 14W, 18W",
+     "Lumens / Light 530 Lm (8W), 670 Lm (10W), 930 Lm (14W), 1200Lm (18W)",
+     "Eficacy 67 Lm/W @10W",
+     "CCTs 3000K to 1800K",
+     "CRI 90+",
+     "Binning 3-Step MacAdam",
+     "Construction New Construction, Remodel",
+     "Rotation / Tilt 360° / 30°*",
+     "Dimensions See specs",
+     "Ceiling Cutout See specs",
+     "Beam Angle 20°, 40°, 50°",
+     "Dimming TRIAC, ELV, (120V AC) 0-10V, DALI (120-277V AC) CASAMBI ready¹",
+     "LM80 50,000 hours",
+     "Certifications c-ETL-us",
+     "Environment Indoor - Damp (adjustable baffles*) Indoor - Wet (Downlight, Wall Wash)",
+     "* Adjustable, Gimbal Adjustable, Snoot Adjustable, Pinhole Adjustable ¹ Consult factory for CASAMBI network design"
+    ],
+    "etim": []
+   },
+   "trace": {
+    "sku": [
+     "read ok"
+    ],
+    "name": [
+     "read ok"
+    ],
+    "category": [
+     "read ok"
+    ],
+    "image": [
+     "read ok"
+    ],
+    "description": [
+     "read ok"
+    ],
+    "spec_sheet": [
+     "read ok"
+    ],
+    "installation": [
+     "read ok"
+    ],
+    "catalog": [
+     "read ok"
+    ],
+    "drawing_cad": [
+     "read ok"
+    ],
+    "certificate": [
+     "read FAIL no matching HTML value"
+    ],
+    "specs": [
+     "read ok"
+    ],
+    "etim": [
+     "read FAIL no matching HTML value"
+    ]
+   },
+   "spec_source": {
+    "source": "linked_spec_sheet_unproven",
+    "url": "https://www.jescolighting.com/wp-content/specsheets/ML-P22-DTW_specs.pdf"
+   }
+  },
+  {
+   "url": "https://www.jescolighting.com/portfolio/l562l/",
+   "variant": "product",
+   "children_kind": null,
+   "fields": {
+    "sku": [
+     "L562L"
+    ],
+    "name": [
+     "LED Spot Trackhead L562L 120V • 2700Lm • 36W"
+    ],
+    "category": [
+     "Home > Products > Track Lighting > LED Track Heads > L562L"
+    ],
+    "image": [
+     "https://www.jescolighting.com/wp-content/uploads/2022/04/L562L-a2.jpg"
+    ],
+    "description": [
+     "36W 2700 Lm LED Spot Trackhead",
+     "The L562 series is a high-output LED track luminaire that features an adjustable head allowing the optimum positioning of light within a 90° vertical head rotation and a 330° horizontal rotation. It has a modern cylindrical design with no exposed wiring and no separate power supply housing. It is made from premium die-cast aluminum. Available in a black or white finish and multiple optics for different beam angles."
+    ],
+    "spec_sheet": [
+     "https://www.jescolighting.com/wp-content/specsheets/L562L_Specs.pdf"
+    ],
+    "installation": [
+     "https://www.jescolighting.com/wp-content/installation/L526X_Install.pdf"
+    ],
+    "catalog": [
+     "https://www.jescolighting.com/3d-flip-book/track-lighting/"
+    ],
+    "drawing_cad": [
+     "https://www.jescolighting.com/resources/photometric/photometrics-led-trackheads/"
+    ],
+    "certificate": [],
+    "specs": [
+     "Input 120V AC",
+     "Wattage 36W",
+     "Lumen 2700 Lm @4000K",
+     "Efficacy 83 Lm/W",
+     "CCTs 2700K, 3000K, 4000K, 5000K",
+     "CRI 90+",
+     "Beam Angle 15º, 24º, 38º",
+     "Dimensions 3 ⅞\" Ø × 8 ½” L (96.5 mm x 216 mm)",
+     "Horizontal Aim 330º",
+     "Vertical Aim 90°",
+     "Color Consistency 2-Step MacAdam",
+     "Dimming TRIAC",
+     "LM80 50,000 hours",
+     "Certifications c-ETL-us, JA8 Title 24",
+     "Environment Indoor - Dry",
+     "Limited Warranty 5 years"
+    ],
+    "etim": []
+   },
+   "trace": {
+    "sku": [
+     "read ok"
+    ],
+    "name": [
+     "read ok"
+    ],
+    "category": [
+     "read ok"
+    ],
+    "image": [
+     "read ok"
+    ],
+    "description": [
+     "read ok"
+    ],
+    "spec_sheet": [
+     "read ok"
+    ],
+    "installation": [
+     "read ok"
+    ],
+    "catalog": [
+     "read ok"
+    ],
+    "drawing_cad": [
+     "read ok"
+    ],
+    "certificate": [
+     "read FAIL no matching HTML value"
+    ],
+    "specs": [
+     "read ok"
+    ],
+    "etim": [
+     "read FAIL no matching HTML value"
+    ]
+   },
+   "spec_source": {
+    "source": "linked_spec_sheet_unproven",
+    "url": "https://www.jescolighting.com/wp-content/specsheets/L562L_Specs.pdf"
+   }
+  },
+  {
+   "url": "https://www.jescolighting.com/portfolio/controllers/",
+   "variant": "family_or_category",
+   "children_kind": "listed",
+   "fields": {
+    "name": [
+     "Dimmers, Color Controls & DMX"
+    ],
+    "category": [
+     "Home > Products > Accessories > Controllers"
+    ],
+    "image": [
+     "https://www.jescolighting.com/wp-content/uploads/2025/06/DL-PC-500-ico.webp"
+    ],
+    "description": [
+     "Explore JESCO Dimmers, Color-Tuning and RGB Controls, DMX Controllers, Casambi wireless devices, and Line-Voltage Controls."
+    ],
+    "children": [
+     "https://www.jescolighting.com/portfolio/lc-cbu-xpress/",
+     "https://www.jescolighting.com/portfolio/lc-cbu-pwm4-4/",
+     "https://www.jescolighting.com/portfolio/dimmers/",
+     "https://www.jescolighting.com/portfolio/cta-controllers/",
+     "https://www.jescolighting.com/portfolio/rgb-controllers/",
+     "https://www.jescolighting.com/portfolio/dmx-controllers/",
+     "https://www.jescolighting.com/portfolio/line-voltage-controls/"
+    ],
+    "spec_sheet": [],
+    "specs": [],
+    "etim": []
+   },
+   "trace": {
+    "name": [
+     "read ok"
+    ],
+    "category": [
+     "read ok"
+    ],
+    "image": [
+     "read ok"
+    ],
+    "description": [
+     "read ok"
+    ],
+    "children": [
+     "read ok"
+    ],
+    "spec_sheet": [
+     "read FAIL no matching HTML value"
+    ],
+    "specs": [
+     "read FAIL no matching HTML value"
+    ],
+    "etim": [
+     "read FAIL no matching HTML value"
+    ]
+   },
+   "family": {
+    "kind": "listed",
+    "children": [
+     {
+      "code": "",
+      "url": "https://www.jescolighting.com/portfolio/lc-cbu-xpress/"
+     },
+     {
+      "code": "",
+      "url": "https://www.jescolighting.com/portfolio/lc-cbu-pwm4-4/"
+     },
+     {
+      "code": "",
+      "url": "https://www.jescolighting.com/portfolio/dimmers/"
+     },
+     {
+      "code": "",
+      "url": "https://www.jescolighting.com/portfolio/cta-controllers/"
+     },
+     {
+      "code": "",
+      "url": "https://www.jescolighting.com/portfolio/rgb-controllers/"
+     },
+     {
+      "code": "",
+      "url": "https://www.jescolighting.com/portfolio/dmx-controllers/"
+     },
+     {
+      "code": "",
+      "url": "https://www.jescolighting.com/portfolio/line-voltage-controls/"
+     }
+    ]
+   }
+  },
+  {
+   "url": "https://www.jescolighting.com/portfolio/j1-fixture-extensions/",
+   "variant": "multi_component_list",
+   "children_kind": null,
+   "fields": {
+    "name": [
+     "J1 Fixture Extensions"
+    ],
+    "category": [
+     "Home > Products > Track Lighting > Track Systems > J1 Single Circuit Track > J1 Fixture Extensions"
+    ],
+    "image": [
+     "https://www.jescolighting.com/wp-content/uploads/2019/04/H2HVFE12-BK2.jpg"
+    ],
+    "description": [
+     "Line Voltage Fixture Extension"
+    ],
+    "spec_sheet": [
+     "https://www.jescolighting.com/wp-content/specsheets/Track-J1_Specs.pdf"
+    ],
+    "specs": [
+     "Finish: BK – Black, WH – White."
+    ],
+    "etim": []
+   },
+   "trace": {
+    "name": [
+     "read ok"
+    ],
+    "category": [
+     "read ok"
+    ],
+    "image": [
+     "read ok"
+    ],
+    "description": [
+     "read ok"
+    ],
+    "spec_sheet": [
+     "read ok"
+    ],
+    "specs": [
+     "read ok"
+    ],
+    "etim": [
+     "read FAIL no matching HTML value"
+    ]
+   },
+   "spec_source": {
+    "source": "linked_spec_sheet_unproven",
+    "url": "https://www.jescolighting.com/wp-content/specsheets/Track-J1_Specs.pdf"
+   }
+  },
+  {
+   "url": "https://www.jescolighting.com/portfolio/qap410/",
+   "variant": "product",
+   "children_kind": null,
+   "fields": {
+    "sku": [
+     "QAP410"
+    ],
+    "name": [
+     "Handcrafted Faceted Cased Frosted Glass with White Accent Pendant QAP410"
+    ],
+    "category": [
+     "Home > Products > Overstock > Envisage > QAP410"
+    ],
+    "image": [
+     "https://www.jescolighting.com/wp-content/uploads/2019/04/QAP410-WHAM_hr.jpg"
+    ],
+    "description": [
+     "Handcrafted Faceted Cased Frosted Glass with White Accent Pendant",
+     "Add visual interest to any room with this hand-blown artisan glass sphere-shaped pendant. Distinct, all-over geometric patterns, engraved grooves, and textures are created from a detailed, hand-chiseled technique. Patterns may vary slightly due to the handmade process. Includes a Quick Adapt Jack, 8′ cable, socket assembly, and 12V 50W Xenon Bi-Pin lamp. Also available as a Line Voltage Pendant ."
+    ],
+    "spec_sheet": [
+     "https://www.jescolighting.com/wp-content/specsheets/QAP410_Specs.pdf"
+    ],
+    "installation": [
+     "https://www.jescolighting.com/wp-content/installation/QAP-Quick%20Connect%20Adaptor%20Field%20Cut_Install.pdf",
+     "https://www.jescolighting.com/wp-content/installation/QAC%20install.pdf"
+    ],
+    "catalog": [
+     "https://www.jescolighting.com/wp-content/uploads/2018/12/LCAT-ENVISAGE-6-2.pdf"
+    ],
+    "drawing_cad": [],
+    "certificate": [],
+    "specs": [
+     "Input 12V DC",
+     "Wattage 50 W",
+     "Socket GY6.35",
+     "Lamp Xenon (included)",
+     "Cable Length Quick Adapt Jack with 8' cable (included)",
+     "Dimensions 3 ½\" W × 10\" H",
+     "Certifications c-ETL-us",
+     "Environment Indoor - dry"
+    ],
+    "etim": []
+   },
+   "trace": {
+    "sku": [
+     "read ok"
+    ],
+    "name": [
+     "read ok"
+    ],
+    "category": [
+     "read ok"
+    ],
+    "image": [
+     "read ok"
+    ],
+    "description": [
+     "read ok"
+    ],
+    "spec_sheet": [
+     "read ok"
+    ],
+    "installation": [
+     "read ok"
+    ],
+    "catalog": [
+     "read ok"
+    ],
+    "drawing_cad": [
+     "read FAIL no matching HTML value"
+    ],
+    "certificate": [
+     "read FAIL no matching HTML value"
+    ],
+    "specs": [
+     "read ok"
+    ],
+    "etim": [
+     "read FAIL no matching HTML value"
+    ]
+   },
+   "spec_source": {
+    "source": "linked_spec_sheet_unproven",
+    "url": "https://www.jescolighting.com/wp-content/specsheets/QAP410_Specs.pdf"
+   }
+  },
+  {
+   "url": "https://www.jescolighting.com/portfolio/modulinear-overstocked/",
+   "variant": "family_or_category",
+   "children_kind": "listed",
+   "fields": {
+    "name": [
+     "Modulinear - Overstock"
+    ],
+    "category": [
+     "Home > Products > Overstock > Modulinear"
+    ],
+    "image": [
+     "https://www.jescolighting.com/wp-content/uploads/2023/03/ML2-ico.webp"
+    ],
+    "description": [
+     "Browse JESCO Overstock Modulinear Downlights for directional Accent and Display Lighting."
+    ],
+    "children": [
+     "https://www.jescolighting.com/portfolio/mmg-mh1639/",
+     "https://www.jescolighting.com/portfolio/mgmh3039/",
+     "https://www.jescolighting.com/portfolio/mhmy38/",
+     "https://www.jescolighting.com/portfolio/mhmy30/",
+     "https://www.jescolighting.com/portfolio/mgmh2020/",
+     "https://www.jescolighting.com/portfolio/my38/",
+     "https://www.jescolighting.com/portfolio/my30/",
+     "https://www.jescolighting.com/portfolio/mgp38-mgrp38/",
+     "https://www.jescolighting.com/portfolio/mgp30-mgrp30/",
+     "https://www.jescolighting.com/portfolio/mgp20-mgrp20/",
+     "https://www.jescolighting.com/portfolio/mga175-mgra175/",
+     "https://www.jescolighting.com/portfolio/mg1650/",
+     "https://www.jescolighting.com/portfolio/mini-modulinear-2/",
+     "https://www.jescolighting.com/portfolio/ml4-housing-trim-unit-led-unit/"
+    ],
+    "spec_sheet": [],
+    "specs": [],
+    "etim": []
+   },
+   "trace": {
+    "name": [
+     "read ok"
+    ],
+    "category": [
+     "read ok"
+    ],
+    "image": [
+     "read ok"
+    ],
+    "description": [
+     "read ok"
+    ],
+    "children": [
+     "read ok"
+    ],
+    "spec_sheet": [
+     "read FAIL no matching HTML value"
+    ],
+    "specs": [
+     "read FAIL no matching HTML value"
+    ],
+    "etim": [
+     "read FAIL no matching HTML value"
+    ]
+   },
+   "family": {
+    "kind": "listed",
+    "children": [
+     {
+      "code": "",
+      "url": "https://www.jescolighting.com/portfolio/mmg-mh1639/"
+     },
+     {
+      "code": "",
+      "url": "https://www.jescolighting.com/portfolio/mgmh3039/"
+     },
+     {
+      "code": "",
+      "url": "https://www.jescolighting.com/portfolio/mhmy38/"
+     },
+     {
+      "code": "",
+      "url": "https://www.jescolighting.com/portfolio/mhmy30/"
+     },
+     {
+      "code": "",
+      "url": "https://www.jescolighting.com/portfolio/mgmh2020/"
+     },
+     {
+      "code": "",
+      "url": "https://www.jescolighting.com/portfolio/my38/"
+     },
+     {
+      "code": "",
+      "url": "https://www.jescolighting.com/portfolio/my30/"
+     },
+     {
+      "code": "",
+      "url": "https://www.jescolighting.com/portfolio/mgp38-mgrp38/"
+     },
+     {
+      "code": "",
+      "url": "https://www.jescolighting.com/portfolio/mgp30-mgrp30/"
+     },
+     {
+      "code": "",
+      "url": "https://www.jescolighting.com/portfolio/mgp20-mgrp20/"
+     },
+     {
+      "code": "",
+      "url": "https://www.jescolighting.com/portfolio/mga175-mgra175/"
+     },
+     {
+      "code": "",
+      "url": "https://www.jescolighting.com/portfolio/mg1650/"
+     },
+     {
+      "code": "",
+      "url": "https://www.jescolighting.com/portfolio/mini-modulinear-2/"
+     },
+     {
+      "code": "",
+      "url": "https://www.jescolighting.com/portfolio/ml4-housing-trim-unit-led-unit/"
+     }
+    ]
+   }
+  },
+  {
+   "url": "https://www.jescolighting.com/portfolio/rs5500r/",
+   "variant": "product",
+   "children_kind": null,
+   "fields": {
+    "sku": [
+     "RS5500R"
+    ],
+    "name": [
+     "5\" Remodel Non-IC RS5500R 120V E26 • 75W max"
+    ],
+    "category": [
+     "Home > Products > Downlights > Legacy > RS5500R"
+    ],
+    "image": [
+     "https://www.jescolighting.com/wp-content/uploads/2024/04/RS5500RICA-2.jpg"
+    ],
+    "description": [
+     "5\" Line Voltage Non-IC Remodel Housing",
+     "Thermally protected, listed for damp locations.",
+     "UL listed for feed-through branch circuit wiring.",
+     "Dimmable with standard line-voltage incandescent dimmers.",
+     "Remodeling housing models allow wiring below the ceiling plane.",
+     "J-box accessible through ceiling cut-out.",
+     "5-inch remodeling and Non-IC housings fit into tight 6-inch joist ceiling spaces.",
+     "Non-IC units require a 3-inch clearance on all sides.",
+     "Lamps sold separately."
+    ],
+    "spec_sheet": [
+     "https://www.jescolighting.com/wp-content/specsheets/RS5500R.pdf"
+    ],
+    "installation": [],
+    "catalog": [
+     "https://www.jescolighting.com/wp-content/uploads/2018/12/LCAT-RECESSED2.pdf"
+    ],
+    "drawing_cad": [],
+    "certificate": [],
+    "specs": [
+     "Input 120V AC",
+     "Wattage Max. 75W",
+     "Lamping PAR20/30, R20/30, A19 120V",
+     "Ratings Non-IC",
+     "Dimming Based on lamp selected",
+     "Dimensions 6 ⅛\" W × 13 ½\" L × 7 ¼\" H",
+     "Ceiling Cutout Ø 5 ½\"",
+     "LM80 50,000 hours",
+     "Certifications c-UL-us",
+     "Environment Indoor - Dry, Damp"
+    ],
+    "etim": []
+   },
+   "trace": {
+    "sku": [
+     "read ok"
+    ],
+    "name": [
+     "read ok"
+    ],
+    "category": [
+     "read ok"
+    ],
+    "image": [
+     "read ok"
+    ],
+    "description": [
+     "read ok"
+    ],
+    "spec_sheet": [
+     "read ok"
+    ],
+    "installation": [
+     "read FAIL no matching HTML value"
+    ],
+    "catalog": [
+     "read ok"
+    ],
+    "drawing_cad": [
+     "read FAIL no matching HTML value"
+    ],
+    "certificate": [
+     "read FAIL no matching HTML value"
+    ],
+    "specs": [
+     "read ok"
+    ],
+    "etim": [
+     "read FAIL no matching HTML value"
+    ]
+   },
+   "spec_source": {
+    "source": "linked_spec_sheet_unproven",
+    "url": "https://www.jescolighting.com/wp-content/specsheets/RS5500R.pdf"
+   }
+  },
+  {
+   "url": "https://www.jescolighting.com/portfolio/led-medium-base-lamps/",
+   "variant": "multi_component_list",
+   "children_kind": null,
+   "fields": {
+    "name": [
+     "LED Medium Base Lamps"
+    ],
+    "category": [
+     "Home > Products > Accessories > Lamps > LED Medium Base Lamps"
+    ],
+    "image": [
+     "https://www.jescolighting.com/wp-content/uploads/2019/02/PAR30-LED-3-b2.jpg"
+    ],
+    "description": [
+     "LL-P20-7W-36 7W COB LED 120V AC PAR20 Lamp"
+    ],
+    "spec_sheet": [
+     "https://www.jescolighting.com/wp-content/specsheets/LL-Pxx_Specs.pdf",
+     "https://www.jescolighting.com/wp-content/specsheets/LL-BR_Specs.pdf"
+    ],
+    "specs": [
+     "Input: 120V AC Socket Base: Medium Wattage: 7W (50W equivalent) CCT: 2700K, 3000K, 4000K CRI: 80+ Dimensions: 2.52″ Ø × 3.43″ H Beam: 35° Lumen: 550 Lm @3000K Dimming: ELV LM80: 25,000 hours Certifications: c-UL-us Listed, FCC, EnergyStar Environment: Indoor – Dry",
+     "Input: 120V AC Socket Base: Medium Wattage: 7W (50W equivalent) CCT: 2700K, 3000K, 4000K CRI: 80+ Dimensions: 2.48″ Ø × 3.42″ H Beam: 100° Lumen: 550 Lm @3000K Dimming: ELV LM80: 25,000 hours Certifications: c-UL-us Listed, FCC, EnergyStar Environment: Indoor – Dry",
+     "Input: 120V AC Socket Base: Medium Wattage: 12W (75W equivalent) CCT: 2700K, 3000K, 4000K CRI: 80+ Dimensions: 3.78″ Ø × 4.61″ H Beam: 40° Lumen: 950 Lm @3000K Dimming: ELV LM80: 25,000 hours Certifications: c-UL-us Listed, FCC, EnergyStar Environment: Indoor – Dry",
+     "Input: 120V AC Socket Base: Medium Wattage: 12W (75W equivalent) CCT: 2700K, 3000K, 4000K CRI: 80+ Dimensions: 3.78″ Ø × 4.64″ H Beam: 100° Lumen: 1000 Lm @3000K Dimming: ELV LM80: 25,000 hours Certifications: c-UL-us Listed, FCC, EnergyStar Environment: Indoor – Dry",
+     "Input: 120V AC Socket Base: Medium Wattage: 16W (100W equivalent) CCT: 2700K, 3000K, 4000K CRI: 80+ Dimensions: 4.80″ Ø × 5.15″ H Beam: 40° Lumen: 1250 Lm @3000K Dimming: ELV LM80: 25,000 hours Certifications: c-UL-us Listed, FCC, EnergyStar Environment: Indoor – Dry"
+    ],
+    "etim": []
+   },
+   "trace": {
+    "name": [
+     "read ok"
+    ],
+    "category": [
+     "read ok"
+    ],
+    "image": [
+     "read ok"
+    ],
+    "description": [
+     "read ok"
+    ],
+    "spec_sheet": [
+     "read ok"
+    ],
+    "specs": [
+     "read ok"
+    ],
+    "etim": [
+     "read FAIL no matching HTML value"
+    ]
+   },
+   "spec_source": {
+    "source": "linked_spec_sheet_unproven",
+    "url": "https://www.jescolighting.com/wp-content/specsheets/LL-Pxx_Specs.pdf"
+   }
+  },
+  {
+   "url": "https://www.jescolighting.com/portfolio/dl-flex2-npxcc/",
+   "variant": "product",
+   "children_kind": null,
+   "fields": {
+    "sku": [
+     "DL-FLEX2-NPXCC"
+    ],
+    "name": [
+     "Constant Current No-Pixel DL-FLEX2-NPXCC24V • 271-595 Lm/Ft • 3.3-6.2 W/Ft"
+    ],
+    "category": [
+     "Home > Products > Flexible Linear > Low Voltage > DL-FLEX2-NPXCC"
+    ],
+    "image": [
+     "https://www.jescolighting.com/wp-content/uploads/2024/11/DL-FLEX2-NPXCC-a4.jpg"
+    ],
+    "description": [
+     "Constant Current No-Pixel Flexible",
+     "DL-FLEX2-NPX is the perfected flexible LED strip .",
+     "Constant current IC component ensures consistent color temperature and even light output from the start to the end of the run without any lumen loss.",
+     "A continuous band of flawless non-pixelated light output with no hot spots, even if installed without a lens.",
+     "3-Step MacAdam LED binning for uniformity in both color and intensity.",
+     "Gold-plated solder pads provide exceptional electrical connectivity and are corrosion-free.",
+     "Industry-leading 3oz. PCB thickness ensures optimal thermal management and durability.",
+     "Field-cuttable.",
+     "Cut-ends can be linked with connectors. No soldering is required.",
+     "Easy installation with 3M® adhesive backing.",
+     "Dimmable with TRIAC, ELV, 0-10V, and RF using JESCO’s various dimming options.",
+     "Extensive selection of aluminum mounting channels and lens options.",
+     "Each reel comes with an input hardwire power connector pre‑assembled to one end of the reel.",
+     "Compatible with Lutron AWN.",
+     "TUYA and CASAMBI ready.",
+     "California JA8 Title 24 compliant."
+    ],
+    "spec_sheet": [
+     "https://www.jescolighting.com/wp-content/specsheets/DL-FLEX2-NPXCC-xW_Specs.pdf"
+    ],
+    "installation": [
+     "https://www.jescolighting.com/wp-content/installation/DL-FLEX2-NPXCC_Install.pdf"
+    ],
+    "catalog": [
+     "https://www.jescolighting.com/3d-flip-book/npx-non-pixelated-perfectly-diffused-flexible-led/"
+    ],
+    "drawing_cad": [
+     "https://www.jescolighting.com/resources/photometric/photometrics-npx-series/#ies-npxcc"
+    ],
+    "certificate": [],
+    "specs": [
+     "Input 24V DC",
+     "Watts 3.3 / 4.3 / 5.5 / 6.2 W/Ft",
+     "Lumen See Performance Chart",
+     "Efficacy See Performance Chart",
+     "CCTs 2700K, 3000K, 3500K, 4000K",
+     "CRI 90+",
+     "Color Consistency 3 Steps MacAdam",
+     "Max Run / Min Cut See Performance Chart / 1\"",
+     "Dimensions ⅜\" W × ⅛\" H",
+     "Beam Angle 120°",
+     "Dimming 0-10V, MLV, ELV, TRIAC, CL, TUYA, CASAMBI, Lutron AWN",
+     "LM70 50,000 hours",
+     "Certifications c-UL-us, Title24 JA8",
+     "Environment Indoor - Damp"
+    ],
+    "etim": []
+   },
+   "trace": {
+    "sku": [
+     "read ok"
+    ],
+    "name": [
+     "read ok"
+    ],
+    "category": [
+     "read ok"
+    ],
+    "image": [
+     "read ok"
+    ],
+    "description": [
+     "read ok"
+    ],
+    "spec_sheet": [
+     "read ok"
+    ],
+    "installation": [
+     "read ok"
+    ],
+    "catalog": [
+     "read ok"
+    ],
+    "drawing_cad": [
+     "read ok"
+    ],
+    "certificate": [
+     "read FAIL no matching HTML value"
+    ],
+    "specs": [
+     "read ok"
+    ],
+    "etim": [
+     "read FAIL no matching HTML value"
+    ]
+   },
+   "spec_source": {
+    "source": "linked_spec_sheet_unproven",
+    "url": "https://www.jescolighting.com/wp-content/specsheets/DL-FLEX2-NPXCC-xW_Specs.pdf"
+   }
+  },
+  {
+   "url": "https://www.jescolighting.com/portfolio/cvx-cob/",
+   "variant": "product",
+   "children_kind": null,
+   "fields": {
+    "sku": [
+     "CVX-COB"
+    ],
+    "name": [
+     "No-Pixel Chip on Board CVX-COB24V • 380 Lm/Ft • 4.6 W/Ft"
+    ],
+    "category": [
+     "Home > Products > Flexible Linear > Low Voltage > CVX-COB"
+    ],
+    "image": [
+     "https://www.jescolighting.com/wp-content/uploads/2022/09/CVX-COB-b4.jpg"
+    ],
+    "description": [
+     "No-Pixel Chip on Board",
+     "JESCO Lighting’s CVX-COB is a value-engineered flexible COB tape with a continuous band of flawless light output with no pixelated hot spots – even without a lens. CVX-COB strip is field-cuttable for shorter runs. Cut ends can be linked with connectors (sold separately). Easy installation to most surfaces by using pre-attached 3M® double-sided tape. The tape is dimmable using JESCO’s various dimming options. CVX-COB is sold in a 16ft reel. TUYA and CASAMBI ready."
+    ],
+    "spec_sheet": [
+     "https://www.jescolighting.com/wp-content/specsheets/CVX-COB_Specs.pdf"
+    ],
+    "installation": [],
+    "catalog": [
+     "https://www.jescolighting.com/3d-flip-book/value-series-brochure/"
+    ],
+    "drawing_cad": [],
+    "certificate": [],
+    "specs": [
+     "Input 24V DC",
+     "Wattage 4.6 W/Ft",
+     "Lumen 380 Lm @4000K",
+     "Efficacy 83 Lm/W @4000K",
+     "CCTs 2700K, 3000K, 3500K, 4000K, 5000K",
+     "CRI 90+",
+     "Max Run / Min Cut 16' / 2 ½\"",
+     "Dimensions ½\" L × ⅛\" W",
+     "Color Consistency 5 Steps MacAdam",
+     "Beam Angle 120°",
+     "Dimming 0-10V, MLV, ELV, TRIAC, C•L, TUYA and CASAMBI ready",
+     "Warranty 3 Years",
+     "Certifications c-UL-us",
+     "Environment Indoor - Dry"
+    ],
+    "etim": []
+   },
+   "trace": {
+    "sku": [
+     "read ok"
+    ],
+    "name": [
+     "read ok"
+    ],
+    "category": [
+     "read ok"
+    ],
+    "image": [
+     "read ok"
+    ],
+    "description": [
+     "read ok"
+    ],
+    "spec_sheet": [
+     "read ok"
+    ],
+    "installation": [
+     "read FAIL no matching HTML value"
+    ],
+    "catalog": [
+     "read ok"
+    ],
+    "drawing_cad": [
+     "read FAIL no matching HTML value"
+    ],
+    "certificate": [
+     "read FAIL no matching HTML value"
+    ],
+    "specs": [
+     "read ok"
+    ],
+    "etim": [
+     "read FAIL no matching HTML value"
+    ]
+   },
+   "spec_source": {
+    "source": "linked_spec_sheet_unproven",
+    "url": "https://www.jescolighting.com/wp-content/specsheets/CVX-COB_Specs.pdf"
+   }
+  },
+  {
+   "url": "https://www.jescolighting.com/portfolio/envisage-wall-ceiling-fixtures/",
+   "variant": "family_or_category",
+   "children_kind": "listed",
+   "fields": {
+    "name": [
+     "Envisage Wall & Ceiling Fixtures"
+    ],
+    "category": [
+     "Home > Products > Overstock > Envisage > Wall & Ceiling Fixtures"
+    ],
+    "image": [
+     "https://www.jescolighting.com/wp-content/uploads/2022/09/WAS1194-CL-c.jpg"
+    ],
+    "description": [],
+    "children": [
+     "https://www.jescolighting.com/portfolio/pd832/",
+     "https://www.jescolighting.com/portfolio/qap405/",
+     "https://www.jescolighting.com/portfolio/qap404/",
+     "https://www.jescolighting.com/portfolio/qap409/",
+     "https://www.jescolighting.com/portfolio/qap410/",
+     "https://www.jescolighting.com/portfolio/qap411/",
+     "https://www.jescolighting.com/portfolio/qap407/",
+     "https://www.jescolighting.com/portfolio/qap408/",
+     "https://www.jescolighting.com/portfolio/qap402/",
+     "https://www.jescolighting.com/portfolio/qap403/",
+     "https://www.jescolighting.com/portfolio/qap401/",
+     "https://www.jescolighting.com/portfolio/qap406/",
+     "https://www.jescolighting.com/portfolio/qap500/",
+     "https://www.jescolighting.com/portfolio/qap705/",
+     "https://www.jescolighting.com/portfolio/pd412/",
+     "https://www.jescolighting.com/portfolio/pd465/",
+     "https://www.jescolighting.com/portfolio/pd407/",
+     "https://www.jescolighting.com/portfolio/pd408/",
+     "https://www.jescolighting.com/portfolio/pd409/",
+     "https://www.jescolighting.com/portfolio/pd414/",
+     "https://www.jescolighting.com/portfolio/pd402/",
+     "https://www.jescolighting.com/portfolio/pd411/",
+     "https://www.jescolighting.com/portfolio/ma-ta-h/",
+     "https://www.jescolighting.com/portfolio/qap222/",
+     "https://www.jescolighting.com/portfolio/envisage-series-301-302-304/",
+     "https://www.jescolighting.com/portfolio/envisage-series-305-306-307-322/",
+     "https://www.jescolighting.com/portfolio/envisage-series-501-502-503-504-505/",
+     "https://www.jescolighting.com/portfolio/envisage-series-601-602-603-604-607-608/",
+     "https://www.jescolighting.com/portfolio/envisage-series-617-618-630-631-632-633-661-665/",
+     "https://www.jescolighting.com/portfolio/envisage-series-634-637-645-648-657-659-660-copy/"
+    ],
+    "spec_sheet": [],
+    "specs": [],
+    "etim": []
+   },
+   "trace": {
+    "name": [
+     "read ok"
+    ],
+    "category": [
+     "read ok"
+    ],
+    "image": [
+     "read ok"
+    ],
+    "description": [
+     "read FAIL no matching HTML value"
+    ],
+    "children": [
+     "read ok"
+    ],
+    "spec_sheet": [
+     "read FAIL no matching HTML value"
+    ],
+    "specs": [
+     "read FAIL no matching HTML value"
+    ],
+    "etim": [
+     "read FAIL no matching HTML value"
+    ]
+   },
+   "family": {
+    "kind": "listed",
+    "children": [
+     {
+      "code": "",
+      "url": "https://www.jescolighting.com/portfolio/pd832/"
+     },
+     {
+      "code": "",
+      "url": "https://www.jescolighting.com/portfolio/qap405/"
+     },
+     {
+      "code": "",
+      "url": "https://www.jescolighting.com/portfolio/qap404/"
+     },
+     {
+      "code": "",
+      "url": "https://www.jescolighting.com/portfolio/qap409/"
+     },
+     {
+      "code": "",
+      "url": "https://www.jescolighting.com/portfolio/qap410/"
+     },
+     {
+      "code": "",
+      "url": "https://www.jescolighting.com/portfolio/qap411/"
+     },
+     {
+      "code": "",
+      "url": "https://www.jescolighting.com/portfolio/qap407/"
+     },
+     {
+      "code": "",
+      "url": "https://www.jescolighting.com/portfolio/qap408/"
+     },
+     {
+      "code": "",
+      "url": "https://www.jescolighting.com/portfolio/qap402/"
+     },
+     {
+      "code": "",
+      "url": "https://www.jescolighting.com/portfolio/qap403/"
+     },
+     {
+      "code": "",
+      "url": "https://www.jescolighting.com/portfolio/qap401/"
+     },
+     {
+      "code": "",
+      "url": "https://www.jescolighting.com/portfolio/qap406/"
+     },
+     {
+      "code": "",
+      "url": "https://www.jescolighting.com/portfolio/qap500/"
+     },
+     {
+      "code": "",
+      "url": "https://www.jescolighting.com/portfolio/qap705/"
+     },
+     {
+      "code": "",
+      "url": "https://www.jescolighting.com/portfolio/pd412/"
+     },
+     {
+      "code": "",
+      "url": "https://www.jescolighting.com/portfolio/pd465/"
+     },
+     {
+      "code": "",
+      "url": "https://www.jescolighting.com/portfolio/pd407/"
+     },
+     {
+      "code": "",
+      "url": "https://www.jescolighting.com/portfolio/pd408/"
+     },
+     {
+      "code": "",
+      "url": "https://www.jescolighting.com/portfolio/pd409/"
+     },
+     {
+      "code": "",
+      "url": "https://www.jescolighting.com/portfolio/pd414/"
+     },
+     {
+      "code": "",
+      "url": "https://www.jescolighting.com/portfolio/pd402/"
+     },
+     {
+      "code": "",
+      "url": "https://www.jescolighting.com/portfolio/pd411/"
+     },
+     {
+      "code": "",
+      "url": "https://www.jescolighting.com/portfolio/ma-ta-h/"
+     },
+     {
+      "code": "",
+      "url": "https://www.jescolighting.com/portfolio/qap222/"
+     },
+     {
+      "code": "",
+      "url": "https://www.jescolighting.com/portfolio/envisage-series-301-302-304/"
+     },
+     {
+      "code": "",
+      "url": "https://www.jescolighting.com/portfolio/envisage-series-305-306-307-322/"
+     },
+     {
+      "code": "",
+      "url": "https://www.jescolighting.com/portfolio/envisage-series-501-502-503-504-505/"
+     },
+     {
+      "code": "",
+      "url": "https://www.jescolighting.com/portfolio/envisage-series-601-602-603-604-607-608/"
+     },
+     {
+      "code": "",
+      "url": "https://www.jescolighting.com/portfolio/envisage-series-617-618-630-631-632-633-661-665/"
+     },
+     {
+      "code": "",
+      "url": "https://www.jescolighting.com/portfolio/envisage-series-634-637-645-648-657-659-660-copy/"
+     }
+    ]
+   }
+  },
+  {
+   "url": "https://www.jescolighting.com/portfolio/ps-for-dl-flex2-dtw/",
+   "variant": "family_or_category",
+   "children_kind": "listed",
+   "fields": {
+    "name": [
+     "Power Supplies Recommended for DL-FLEX2-DTW"
+    ],
+    "category": [
+     "Home > Products > Power Supplies > 24V LED Power Supplies > Power Supplies for DL-FLEX2-DTW"
+    ],
+    "image": [
+     "https://www.jescolighting.com/wp-content/uploads/2019/10/DL-PS-3024-JB-OD-DIM-d.jpg"
+    ],
+    "description": [],
+    "children": [
+     "https://www.jescolighting.com/portfolio/dl-ps-96-24-jb-od-uni-dim-ja8/",
+     "https://www.jescolighting.com/portfolio/dl-ps-96-24-347v-jb-od-dim/",
+     "https://www.jescolighting.com/portfolio/dl-ps-xx-24-jb-od-s/",
+     "https://www.jescolighting.com/portfolio/dl-ps-xx-24-jb-od-uni-dim/",
+     "https://www.jescolighting.com/portfolio/dl-ps-l3dxx/"
+    ],
+    "spec_sheet": [],
+    "specs": [],
+    "etim": []
+   },
+   "trace": {
+    "name": [
+     "read ok"
+    ],
+    "category": [
+     "read ok"
+    ],
+    "image": [
+     "read ok"
+    ],
+    "description": [
+     "read FAIL no matching HTML value"
+    ],
+    "children": [
+     "read ok"
+    ],
+    "spec_sheet": [
+     "read FAIL no matching HTML value"
+    ],
+    "specs": [
+     "read FAIL no matching HTML value"
+    ],
+    "etim": [
+     "read FAIL no matching HTML value"
+    ]
+   },
+   "family": {
+    "kind": "listed",
+    "children": [
+     {
+      "code": "",
+      "url": "https://www.jescolighting.com/portfolio/dl-ps-96-24-jb-od-uni-dim-ja8/"
+     },
+     {
+      "code": "",
+      "url": "https://www.jescolighting.com/portfolio/dl-ps-96-24-347v-jb-od-dim/"
+     },
+     {
+      "code": "",
+      "url": "https://www.jescolighting.com/portfolio/dl-ps-xx-24-jb-od-s/"
+     },
+     {
+      "code": "",
+      "url": "https://www.jescolighting.com/portfolio/dl-ps-xx-24-jb-od-uni-dim/"
+     },
+     {
+      "code": "",
+      "url": "https://www.jescolighting.com/portfolio/dl-ps-l3dxx/"
+     }
+    ]
+   }
+  },
+  {
+   "url": "https://www.jescolighting.com/portfolio/p22-35s-vortex/",
+   "variant": "product",
+   "children_kind": null,
+   "fields": {
+    "sku": [
+     "P22-35S Vortex"
+    ],
+    "name": [
+     "3.5\" Specification P22-35S Vortex720-1700Lm • 8-20W • 20°-55°"
+    ],
+    "category": [
+     "Home > Products > Downlights > Specification Downlights > P22-35S Vortex"
+    ],
+    "image": [
+     "https://www.jescolighting.com/wp-content/uploads/2023/12/P22-Vortex1.webp"
+    ],
+    "description": [
+     "3.5\" Specification Downlight 20W 1700 Lm Max.",
+     "JESCO LIGHTING expands its Spec-Grade, High-Performance P22 Series LED Downlights , designed for high-end residential, hospitality, retail, and commercial applications. With advancements in LED technology, P22 downlights deliver higher light output with lower wattage while maintaining exceptional color accuracy, exceeding 90CRI. 2-Step MacAdam ellipse single-binned LEDs ensure consistent, high-quality white light. Now available in four aperture sizes – 1.5”, 2.5″, 3.5″, and 4.5”, the modular P22 system supports New Construction and Remodel applications with multiple configurations to meet project specifications. The system is JA8 Title 24 compliant.",
+     "The P22 Series features die-cast Round and Square trims in various configurations, including Fixed Downlight, Adjustable Downlight, Adjustable Gimbal, Adjustable Pinhole, Adjustable Snoot, and Wall Wash Baffle. Finish options include Matte Black, Matte White, Matte Silver, and custom RAL powder coat finishes, with a Trimless option for ultra-modern spaces. The 3.5” Aperture Shallow for low plenums with Dim-To-Warm Option – Mimics the warm dimming curve of incandescent lamps, transitioning from 3000K at full brightness to a cozy 1800K with smooth, flicker-free dimming. 3.5″ Vortex Baffle Technology delivers uniform, comfortable illumination without harsh shadows and is available in Trim and Trimless versions, with an optional decorative trim ring in Black, White, Brass, Copper, and Satin Nickel.",
+     "Built to your specifications, P22 downlights ship quickly from our NY and CA facilities, ready for installation."
+    ],
+    "spec_sheet": [
+     "https://www.jescolighting.com/wp-content/specsheets/P22-35S_VORTEX_Specs.pdf"
+    ],
+    "installation": [
+     "https://www.jescolighting.com/wp-content/installation/P22-NC_Install.pdf",
+     "https://www.jescolighting.com/wp-content/installation/P22-IC_Install.pdf",
+     "https://www.jescolighting.com/wp-content/installation/P22-RM_Install.pdf"
+    ],
+    "catalog": [
+     "https://www.jescolighting.com/3d-flip-book/p22-series-led-recessed-downlights/"
+    ],
+    "drawing_cad": [
+     "https://www.jescolighting.com/resources/photometric/photometrics-p22-series-recessed-downlights/#p22-35s"
+    ],
+    "certificate": [],
+    "specs": [
+     "Input 120V AC (TRIAC, ELV) 120V-277V AC (0-10V, DALI)",
+     "Wattage 8W, 10W, 14W, 20W",
+     "Lumens 720Lm (8W), 900Lm (10W), 1200Lm (14W),1700Lm (20W)",
+     "CCTs 2000K, 2200K, 2400K, 2700K, 3000K, 3500K, 4000K",
+     "CRI 90+",
+     "Binning 2-Step MacAdam",
+     "Mounting New Construction, IC New Construction, Remodel",
+     "Trimming Trimmed, Trimless",
+     "Dimensions See Specs",
+     "Ceiling Cutout 4\"Ø",
+     "Beam Angle 20°, 30°, 45°, 55°",
+     "Dimming TRIAC, ELV, 0-10V, DALI,  CASAMBI, eldoLED",
+     "LM80 50,000 hours",
+     "Certifications c-ETL-us, Title 24 JA8 Compliant",
+     "Environment Wet (under covered ceilings)"
+    ],
+    "etim": []
+   },
+   "trace": {
+    "sku": [
+     "read ok"
+    ],
+    "name": [
+     "read ok"
+    ],
+    "category": [
+     "read ok"
+    ],
+    "image": [
+     "read ok"
+    ],
+    "description": [
+     "read ok"
+    ],
+    "spec_sheet": [
+     "read ok"
+    ],
+    "installation": [
+     "read ok"
+    ],
+    "catalog": [
+     "read ok"
+    ],
+    "drawing_cad": [
+     "read ok"
+    ],
+    "certificate": [
+     "read FAIL no matching HTML value"
+    ],
+    "specs": [
+     "read ok"
+    ],
+    "etim": [
+     "read FAIL no matching HTML value"
+    ]
+   },
+   "spec_source": {
+    "source": "linked_spec_sheet_unproven",
+    "url": "https://www.jescolighting.com/wp-content/specsheets/P22-35S_VORTEX_Specs.pdf"
+   }
+  },
+  {
+   "url": "https://www.jescolighting.com/portfolio/ch6-b/",
+   "variant": "product",
+   "children_kind": null,
+   "fields": {
+    "sku": [
+     "DL-FLEX-CH6-B"
+    ],
+    "name": [
+     "6' Aluminum Mounting Extrusion DL-FLEX-CH6-B"
+    ],
+    "category": [
+     "Home > Products > Accessories > Extrusions > Basic Series > DL-FLEX-CH6-B"
+    ],
+    "image": [
+     "https://www.jescolighting.com/wp-content/uploads/2019/04/DL-FLEX-CH6-B-a.jpg"
+    ],
+    "description": [
+     "6' Aluminum Mounting Extrusion",
+     "Field cuttable aluminum channel without lens."
+    ],
+    "spec_sheet": [
+     "https://www.jescolighting.com/wp-content/specsheets/CH-MASTER_Spec.pdf"
+    ],
+    "installation": [],
+    "catalog": [],
+    "drawing_cad": [],
+    "certificate": [],
+    "specs": [
+     "Length: 6'",
+     "Width: ¾\"",
+     "Height ½\"",
+     "Inside Space ⅝\""
+    ],
+    "etim": []
+   },
+   "trace": {
+    "sku": [
+     "read ok"
+    ],
+    "name": [
+     "read ok"
+    ],
+    "category": [
+     "read ok"
+    ],
+    "image": [
+     "read ok"
+    ],
+    "description": [
+     "read ok"
+    ],
+    "spec_sheet": [
+     "read ok"
+    ],
+    "installation": [
+     "read FAIL no matching HTML value"
+    ],
+    "catalog": [
+     "read FAIL no matching HTML value"
+    ],
+    "drawing_cad": [
+     "read FAIL no matching HTML value"
+    ],
+    "certificate": [
+     "read FAIL no matching HTML value"
+    ],
+    "specs": [
+     "read ok"
+    ],
+    "etim": [
+     "read FAIL no matching HTML value"
+    ]
+   },
+   "spec_source": {
+    "source": "linked_spec_sheet_unproven",
+    "url": "https://www.jescolighting.com/wp-content/specsheets/CH-MASTER_Spec.pdf"
+   }
+  }
+ ]
+}

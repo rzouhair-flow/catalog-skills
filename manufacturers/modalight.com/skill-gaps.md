@@ -1,0 +1,13 @@
+# Skill gaps: <slug>
+
+Rule 5.2 in [rules.md](../../_shared/rules.md): when a command falls short, add a row, write
+`fail: gap G<n>` in that stage's `check.md`, and stop that step.
+
+| # | stage | command | expected | actual | evidence URL | proposed fix |
+|---|---|---|---|---|---|---|
+| G1 | 02 | scrape.py --discover-only | product URLs from sitemap | `filter: product_path`, 1 URL (/products): Wix flat slugs have no product path | https://www.modalight.com/pages-sitemap.xml | fixed here: `--include` regex of slugs linked on the site's own family listings -> 68; +29 listing-linked URLs absent from the sitemap added by hand (all 200). Pack: discovery should follow family listings (link_crawl depth 2) when the sitemap has no product path |
+| G2 | 03 | site_survey survey | product pages recognised | all 30 "other", sample 0 (Wix: no JSON-LD, no h1, og:* template junk) | https://www.modalight.com/minicovewhitelight | fixed here: routes hand-written, proven with `site_survey check --cache-only` (30 + 20). Pack: survey should accept title/name-only pages with document links as products |
+| G3 | 03 | site_survey / site_playbook --html-only | document links in HTML | Specs/Installs/Product Guide/Revit/CAD icons mostly have no href: a JS lightbox lists the PDFs; icon<->label pairing is by screen position only (DOM order differs) | https://www.modalight.com/starflex | fixed here: browser capture (rung 2, 1 tab, 5 s) paired each label with the icon drawn above it, clicked href-less icons, and stored the links as hidden `div[data-moda-doc=<label>]` in the captured HTML; playbook reads those. A first capture pass that paired by DOM parent picked wrong icons on flat-template pages (starflex Specs<->Installs): recaptured all 97. Pack: a capture recipe step ("open lightbox by label, keep links") in browser-capture.md / G6 `--html-dir` |
+| G4 | 03 | site_survey check | comma-union CSS route with `@attr` | `a@href, b@href` partitions at the first `@` -> invalid selector, 0 hits | - | fixed here: split into two routes (Revit, CAD). Pack: `_selector_hit` should split unions or take attr once |
+| G6 | 06 | browser capture | `--html-dir` | stopgap import into engine cache | - | used `_tools/import_browser_pages.py` (13+13 batches of <=8) |
+| G7 | 06 | REF compare | REF URLs are product pages | 44/62 REF rows are not current product pages: 17 old SPA hash routes (`modalight.com/#/int-star`), 12 direct `_files/ugd` PDFs not linked from any current listing (HEAD 301), 7 old `/resources/Specification/...pdf`, 8 family/listing pages | runs/firm-sample/by-host/modalight.com.json | not composed; listed in REPORT. Pack: REF clean-up maps hash rows to current pages by name (14/17 name-match) |

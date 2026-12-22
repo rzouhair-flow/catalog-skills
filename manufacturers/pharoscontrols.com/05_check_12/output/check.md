@@ -1,0 +1,2 @@
+pass (12 product pages, 0 blocks, 12/12 200): name 12/12, description 12/12 meta, image 12/12, spec sheet 12/12 (datasheet + specifications), install 0/12 on product pages (in listing pages: directory has Installation Instructions for TPS 5/8, LPC X S3, VLC S2, VLC+ M, RIO 84/D4/G4, Repeat, Switch, Express Control/Touch 5/8 + Pharos Installation Guide), cert 0/12, IES 0/12 (n/a), sku 0/12 (models from doc titles).
+not published on product pages (rule 3.10): install guide, certificate, IES, catalog -> listing pages only.

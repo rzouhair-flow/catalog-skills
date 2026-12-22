@@ -1,0 +1,1 @@
+pass (check-12 res-000 (lines 0-5) + res-001 (102-107): 12/12 200, name/desc/image/spec/install 12/12, models 12/12 (codes), IES 8/12, catalog 0/12 + cert 0/12 = not published on product pages (rule 3.11.4); name spacing fixed after check (res patched); 0 blocks)

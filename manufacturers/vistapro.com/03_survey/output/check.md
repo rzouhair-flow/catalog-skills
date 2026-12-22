@@ -1,0 +1,1 @@
+pass (LEX CMS Next.js SSR template: __NEXT_DATA__ props.pageProps.product holds name/sub_name/long_description/image/attributes/downloads by category; fetch HTML = goto HTML; rendered page shows 3 of N photometry files, JSON all)

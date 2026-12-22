@@ -1,0 +1,891 @@
+{
+ "report": {
+  "site": "https://www.rplighting.com",
+  "pages": 8,
+  "unmatched_pages": [],
+  "variants": {
+   "product": {
+    "pages": 8,
+    "fields": {
+     "sku": "8/8",
+     "name": "8/8",
+     "description": "5/8",
+     "category": "6/8",
+     "image": "7/8",
+     "specs": "7/8",
+     "spec_sheet": "6/8",
+     "installation": "4/8",
+     "drawing_cad": "3/8",
+     "children": "2/8",
+     "manual": "0/8",
+     "catalog": "0/8",
+     "lifecycle": "0/8"
+    }
+   }
+  },
+  "failing": {
+   "product.drawing_cad": [
+    {
+     "page": "https://www.rplighting.com/rpl_product/1052/",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    },
+    {
+     "page": "https://www.rplighting.com/rpl_product/wet-listed-ceiling-fan-1016w/",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    },
+    {
+     "page": "https://www.rplighting.com/rpl_product/bath-fan-light-50-cfm/",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    }
+   ],
+   "product.children": [
+    {
+     "page": "https://www.rplighting.com/rpl_product/1052/",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    },
+    {
+     "page": "https://www.rplighting.com/rpl_product/wet-listed-ceiling-fan-1016w/",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    },
+    {
+     "page": "https://www.rplighting.com/rpl_product/bath-fan-light-50-cfm/",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    }
+   ],
+   "product.manual": [
+    {
+     "page": "https://www.rplighting.com/rpl_product/1052/",
+     "trace": []
+    },
+    {
+     "page": "https://www.rplighting.com/rpl_product/4126-linear-4-strip-led-light/",
+     "trace": []
+    },
+    {
+     "page": "https://www.rplighting.com/rpl_product/wet-listed-ceiling-fan-1016w/",
+     "trace": []
+    }
+   ],
+   "product.catalog": [
+    {
+     "page": "https://www.rplighting.com/rpl_product/1052/",
+     "trace": []
+    },
+    {
+     "page": "https://www.rplighting.com/rpl_product/4126-linear-4-strip-led-light/",
+     "trace": []
+    },
+    {
+     "page": "https://www.rplighting.com/rpl_product/wet-listed-ceiling-fan-1016w/",
+     "trace": []
+    }
+   ],
+   "product.lifecycle": [
+    {
+     "page": "https://www.rplighting.com/rpl_product/1052/",
+     "trace": []
+    },
+    {
+     "page": "https://www.rplighting.com/rpl_product/4126-linear-4-strip-led-light/",
+     "trace": []
+    },
+    {
+     "page": "https://www.rplighting.com/rpl_product/wet-listed-ceiling-fan-1016w/",
+     "trace": []
+    }
+   ],
+   "product.installation": [
+    {
+     "page": "https://www.rplighting.com/rpl_product/4126-linear-4-strip-led-light/",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    },
+    {
+     "page": "https://www.rplighting.com/rpl_product/7621t/",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    },
+    {
+     "page": "https://www.rplighting.com/rpl_product/4352-12-slim-edge-lit-12-led-disc/",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    }
+   ],
+   "product.description": [
+    {
+     "page": "https://www.rplighting.com/rpl_product/7621t/",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    },
+    {
+     "page": "https://www.rplighting.com/rpl_product/rh20/",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    },
+    {
+     "page": "https://www.rplighting.com/rpl_product/8652-trim/",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    }
+   ],
+   "product.spec_sheet": [
+    {
+     "page": "https://www.rplighting.com/rpl_product/7621t/",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    },
+    {
+     "page": "https://www.rplighting.com/rpl_product/8652-trim/",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    }
+   ],
+   "product.category": [
+    {
+     "page": "https://www.rplighting.com/rpl_product/4352-12-slim-edge-lit-12-led-disc/",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    },
+    {
+     "page": "https://www.rplighting.com/rpl_product/8652-trim/",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    }
+   ],
+   "product.image": [
+    {
+     "page": "https://www.rplighting.com/rpl_product/8652-trim/",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    }
+   ],
+   "product.specs": [
+    {
+     "page": "https://www.rplighting.com/rpl_product/8652-trim/",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    }
+   ]
+  },
+  "missing_instructions": [],
+  "html_only": true,
+  "page_and_robots_requests": 0,
+  "stopped": "",
+  "unattempted": 0,
+  "families": {
+   "listed": 2
+  },
+  "parts_with_parent": 0,
+  "spec_sources": {
+   "linked_spec_sheet_unproven": 6,
+   "none": 2
+  }
+ },
+ "results": [
+  {
+   "url": "https://www.rplighting.com/rpl_product/1052/",
+   "variant": "product",
+   "children_kind": "listed",
+   "fields": {
+    "sku": [
+     "1052 Series"
+    ],
+    "name": [
+     "1052 – Royal Star, 5-Blade, 52” Sweep Builder Fan"
+    ],
+    "description": [
+     "The charming, traditional style of the Royal Star ceiling fan will leave your home feeling cozy and inviting! The Royal Star is perfect for your foyer, living room, bedroom, or even the man cave. The 52″ blade span will leave your home cool and comfortable during those hot, summer nights! The Royal Star features five MDF blades, a 3-speed reversible motor, and standard pull chain. Constructed of steel, light kit adaptable, and available in multiple finishes."
+    ],
+    "category": [
+     "ceiling-fans"
+    ],
+    "image": [
+     "https://www.rplighting.com/wp-content/uploads/2016/08/1052bn.jpg"
+    ],
+    "specs": [
+     "1052; Royal Star- 5-Blade, 52″ Sweep Ceiling Fan;",
+     "120V |  3-speed | reversible;",
+     "AC Motor;",
+     "Pull Chain Standard;",
+     "Optional Remote and Wall Controls Available;",
+     "Fan Motor: Limited Lifetime Warranty;",
+     "Non-Electrical: 1 Year Limited Warranty;",
+     "Associated Products: 1053, 1054;",
+     "FTC Guide_1052",
+     "Installation Instructions",
+     "Downrod Compatibility Sheet"
+    ],
+    "spec_sheet": [
+     "https://www.rplighting.com/wp-content/uploads/2016/08/1052_specsheet.pdf"
+    ],
+    "installation": [
+     "https://www.rplighting.com/wp-content/uploads/2016/08/1052-1051-Installation-Instructions.pdf"
+    ],
+    "drawing_cad": [],
+    "children": [],
+    "manual": [],
+    "catalog": [],
+    "lifecycle": []
+   },
+   "trace": {
+    "sku": [
+     "read ok"
+    ],
+    "name": [
+     "read ok"
+    ],
+    "description": [
+     "read ok"
+    ],
+    "category": [
+     "read ok"
+    ],
+    "image": [
+     "read ok"
+    ],
+    "specs": [
+     "read ok"
+    ],
+    "spec_sheet": [
+     "read ok"
+    ],
+    "installation": [
+     "read ok"
+    ],
+    "drawing_cad": [
+     "read FAIL no matching HTML value"
+    ],
+    "children": [
+     "read FAIL no matching HTML value"
+    ],
+    "manual": [],
+    "catalog": [],
+    "lifecycle": []
+   },
+   "spec_source": {
+    "source": "linked_spec_sheet_unproven",
+    "url": "https://www.rplighting.com/wp-content/uploads/2016/08/1052_specsheet.pdf"
+   }
+  },
+  {
+   "url": "https://www.rplighting.com/rpl_product/4126-linear-4-strip-led-light/",
+   "variant": "product",
+   "children_kind": "listed",
+   "fields": {
+    "sku": [
+     "4126"
+    ],
+    "name": [
+     "4126: Linear 4′  Strip LED Light"
+    ],
+    "description": [
+     "The 4′ Strip Light is a 4-foot LED linear strip light designed for interior commercial applications requiring both performance and flexibility. This ultra-slim 3.0″ profile fixture features field-selectable wattage (15W/20W/25W) and correlated color temperatures (3500K/4000K/5000K), delivering up to 6,500 lumens at 80+ CRI for crisp, efficient illumination. Built with durable SPCC steel and polycarbonate construction, it supports hardwired installation on 120–277V circuits and operates reliably in damp locations. With a 50,000-hour rated lifespan and ETL listing, the 4′ Strip Light offers dependable, maintenance-free lighting, ideal for offices, retail, utility rooms, and other general-purpose settings."
+    ],
+    "category": [
+     "lights"
+    ],
+    "image": [
+     "https://www.rplighting.com/wp-content/uploads/2025/11/4126WH-3W-3CCT-MS-EM_Main-scaled.jpg"
+    ],
+    "specs": [
+     "The 4′ Strip Light is a versatile and durable lighting solution for commercial and light commercial applications.",
+     "Featuring field-selectable wattage, ( 30,40,50) this LED provides a powerful 6500 delivered lumens.",
+     "3CCT capable (3500,4000,5000 ) for easy mood lighting control.",
+     "Intended for indoor and or covered patio use.",
+     "50,000 rated life hours.",
+     "UL listed for Damp locations.",
+     "1 year-limited manufacturer’s warranty."
+    ],
+    "spec_sheet": [
+     "https://www.rplighting.com/wp-content/uploads/2026/07/4126WH-3W-3CCT_Specifications.pdf",
+     "https://www.rplighting.com/wp-content/uploads/2026/07/4126WH-3W-3CCT-EM_Specifications.pdf",
+     "https://www.rplighting.com/wp-content/uploads/2026/07/4126WH-3W-3CCT-MS_Specifications.pdf",
+     "https://www.rplighting.com/wp-content/uploads/2026/07/4126WH-3W-3CCT-MS-EM_Specifications.pdf"
+    ],
+    "installation": [],
+    "drawing_cad": [
+     "https://www.rplighting.com/wp-content/uploads/2025/11/4126_Photometric.pdf",
+     "https://www.rplighting.com/wp-content/uploads/2025/11/4126_IES.zip"
+    ],
+    "children": [
+     "4126WH-3W-3CCT",
+     "4126WH-3W-3CCT-EM",
+     "4126WH-3W-3CCT-MS",
+     "4126WH-3W-3CCT-MS-EM"
+    ],
+    "manual": [],
+    "catalog": [],
+    "lifecycle": []
+   },
+   "trace": {
+    "sku": [
+     "read ok"
+    ],
+    "name": [
+     "read ok"
+    ],
+    "description": [
+     "read ok"
+    ],
+    "category": [
+     "read ok"
+    ],
+    "image": [
+     "read ok"
+    ],
+    "specs": [
+     "read ok"
+    ],
+    "spec_sheet": [
+     "read ok"
+    ],
+    "installation": [
+     "read FAIL no matching HTML value"
+    ],
+    "drawing_cad": [
+     "read ok"
+    ],
+    "children": [
+     "read ok"
+    ],
+    "manual": [],
+    "catalog": [],
+    "lifecycle": []
+   },
+   "spec_source": {
+    "source": "linked_spec_sheet_unproven",
+    "url": "https://www.rplighting.com/wp-content/uploads/2026/07/4126WH-3W-3CCT_Specifications.pdf"
+   },
+   "family": {
+    "kind": "listed",
+    "children": [
+     {
+      "code": "",
+      "url": "4126WH-3W-3CCT"
+     },
+     {
+      "code": "",
+      "url": "4126WH-3W-3CCT-EM"
+     },
+     {
+      "code": "",
+      "url": "4126WH-3W-3CCT-MS"
+     },
+     {
+      "code": "",
+      "url": "4126WH-3W-3CCT-MS-EM"
+     }
+    ]
+   }
+  },
+  {
+   "url": "https://www.rplighting.com/rpl_product/wet-listed-ceiling-fan-1016w/",
+   "variant": "product",
+   "children_kind": "listed",
+   "fields": {
+    "sku": [
+     "1016W Series"
+    ],
+    "name": [
+     "1016W – Sunset II 5-Blade, 42” Sweep, Wet Listed Ceiling Fan"
+    ],
+    "description": [
+     "The charming, traditional style of the Sunset wet listed ceiling fan will leave your home feeling cozy and inviting! The Sunset is perfect for your indoor and outdoor living spaces with its wet-listed certification. The 42″ blade span will leave your home cool and comfortable during those hot, summer nights! The Sunset features five ABS waterproof blades, a 3-speed reversible motor, and standard pull chain. Constructed of steel, light kit adaptable, and available in multiple finishes."
+    ],
+    "category": [
+     "ceiling-fans"
+    ],
+    "image": [
+     "https://www.rplighting.com/wp-content/uploads/2016/08/1016W-Featured-Image.jpg"
+    ],
+    "specs": [
+     "1016W; Sunset II 5-Blade, 42” Sweep, Wet Listed;",
+     "120V |  3-speed | reversible;",
+     "AC Motor;",
+     "Pull Chain Standard;",
+     "Optional Remote and Wall Controls Available;",
+     "Associated Products: 1015W, 1018W 1067, 1068, 1069, 1RP69LED;",
+     "Fan Motor: Limited Lifetime Warranty;",
+     "Non-Electrical: 1 Year Limited Warranty;",
+     "Compliance FTC Energy Guide_1016W",
+     "Installation Instructions",
+     "Downrod Compatibility Sheet"
+    ],
+    "spec_sheet": [
+     "https://www.rplighting.com/wp-content/uploads/2016/08/1016W_Specsheet.pdf"
+    ],
+    "installation": [
+     "https://www.rplighting.com/wp-content/uploads/2016/08/Installation-Instructions_1015W-1016W.pdf"
+    ],
+    "drawing_cad": [],
+    "children": [],
+    "manual": [],
+    "catalog": [],
+    "lifecycle": []
+   },
+   "trace": {
+    "sku": [
+     "read ok"
+    ],
+    "name": [
+     "read ok"
+    ],
+    "description": [
+     "read ok"
+    ],
+    "category": [
+     "read ok"
+    ],
+    "image": [
+     "read ok"
+    ],
+    "specs": [
+     "read ok"
+    ],
+    "spec_sheet": [
+     "read ok"
+    ],
+    "installation": [
+     "read ok"
+    ],
+    "drawing_cad": [
+     "read FAIL no matching HTML value"
+    ],
+    "children": [
+     "read FAIL no matching HTML value"
+    ],
+    "manual": [],
+    "catalog": [],
+    "lifecycle": []
+   },
+   "spec_source": {
+    "source": "linked_spec_sheet_unproven",
+    "url": "https://www.rplighting.com/wp-content/uploads/2016/08/1016W_Specsheet.pdf"
+   }
+  },
+  {
+   "url": "https://www.rplighting.com/rpl_product/bath-fan-light-50-cfm/",
+   "variant": "product",
+   "children_kind": "listed",
+   "fields": {
+    "sku": [
+     "BVF50L"
+    ],
+    "name": [
+     "Bath Fan Light – 50 CFM"
+    ],
+    "description": [
+     "Transform your bathroom into a sanctuary of freshness and tranquility with the Emerson Bath Exhaust Fan. Designed to blend seamlessly into your space, its sleek white recessed design offers a modern, minimalist touch that complements any décor. Crafted from durable steel, polypropylene, and polystyrene, this fan is built to last, providing reliable performance with every use. With a sloped ceiling compatibility, 50 CFM, and the included safety cable, installation is effortless, ensuring your fan works efficiently, no matter your space’s layout. Its damp-listed rating means you can count on it to perform beautifully in even the most humid environments, maintaining comfort and air quality throughout your home. Energy-efficient and thoughtfully engineered, the Emerson Bath Exhaust Fan combines form, function, and peace of mind. Whether you’re enhancing your bathroom’s airflow or elevating the ambiance, this fan provides the perfect balance of style and practicality, keeping your space fresh and serene."
+    ],
+    "category": [
+     "bath-fans"
+    ],
+    "image": [
+     "https://www.rplighting.com/wp-content/uploads/2024/08/BVF50L_01-Jay-Jay-scaled.jpg"
+    ],
+    "specs": [
+     "Galvanized Steel Bath Fan Light Combo",
+     "Plastic or Polymeric Resign Grille",
+     "CFM: 50",
+     "Sones: 4.5",
+     "4” Detachable Exhaust Polymeric Collar Included",
+     "Built-in Overload Disconnect",
+     "11W | 880 lms | 4000K",
+     "ETL Listed",
+     "HVI Certified",
+     "Installation Guide English",
+     "Installation Guide Spanish",
+     "Installation Guide French"
+    ],
+    "spec_sheet": [
+     "https://www.rplighting.com/wp-content/uploads/2025/01/BVF50L_Specifications_EN.pdf"
+    ],
+    "installation": [
+     "https://www.rplighting.com/wp-content/uploads/2025/01/BVF50L_InstallationGuide_EN.pdf",
+     "https://www.rplighting.com/wp-content/uploads/2025/01/BVF50L_InstallationGuide_SPAN.pdf",
+     "https://www.rplighting.com/wp-content/uploads/2025/01/BVF50L_InstallationGuide_FR.pdf"
+    ],
+    "drawing_cad": [],
+    "children": [],
+    "manual": [],
+    "catalog": [],
+    "lifecycle": []
+   },
+   "trace": {
+    "sku": [
+     "read ok"
+    ],
+    "name": [
+     "read ok"
+    ],
+    "description": [
+     "read ok"
+    ],
+    "category": [
+     "read ok"
+    ],
+    "image": [
+     "read ok"
+    ],
+    "specs": [
+     "read ok"
+    ],
+    "spec_sheet": [
+     "read ok"
+    ],
+    "installation": [
+     "read ok"
+    ],
+    "drawing_cad": [
+     "read FAIL no matching HTML value"
+    ],
+    "children": [
+     "read FAIL no matching HTML value"
+    ],
+    "manual": [],
+    "catalog": [],
+    "lifecycle": []
+   },
+   "spec_source": {
+    "source": "linked_spec_sheet_unproven",
+    "url": "https://www.rplighting.com/wp-content/uploads/2025/01/BVF50L_Specifications_EN.pdf"
+   }
+  },
+  {
+   "url": "https://www.rplighting.com/rpl_product/7621t/",
+   "variant": "product",
+   "children_kind": "listed",
+   "fields": {
+    "sku": [
+     "7621T"
+    ],
+    "name": [
+     "Track Lighting Accessories"
+    ],
+    "description": [],
+    "category": [
+     "accessories-track-lighting"
+    ],
+    "image": [
+     "https://www.rplighting.com/wp-content/uploads/2016/09/7621T.jpg"
+    ],
+    "specs": [
+     "7621T",
+     "Description: Live End-Feed for T-Bar",
+     "Color: WH, BK"
+    ],
+    "spec_sheet": [],
+    "installation": [],
+    "drawing_cad": [],
+    "children": [],
+    "manual": [],
+    "catalog": [],
+    "lifecycle": []
+   },
+   "trace": {
+    "sku": [
+     "read ok"
+    ],
+    "name": [
+     "read ok"
+    ],
+    "description": [
+     "read FAIL no matching HTML value"
+    ],
+    "category": [
+     "read ok"
+    ],
+    "image": [
+     "read ok"
+    ],
+    "specs": [
+     "read ok"
+    ],
+    "spec_sheet": [
+     "read FAIL no matching HTML value"
+    ],
+    "installation": [
+     "read FAIL no matching HTML value"
+    ],
+    "drawing_cad": [
+     "read FAIL no matching HTML value"
+    ],
+    "children": [
+     "read FAIL no matching HTML value"
+    ],
+    "manual": [],
+    "catalog": [],
+    "lifecycle": []
+   }
+  },
+  {
+   "url": "https://www.rplighting.com/rpl_product/rh20/",
+   "variant": "product",
+   "children_kind": "listed",
+   "fields": {
+    "sku": [
+     "RH20 Series"
+    ],
+    "name": [
+     "Double Wet Location Remote Heads"
+    ],
+    "description": [],
+    "category": [
+     "accessories-exit"
+    ],
+    "image": [
+     "https://www.rplighting.com/wp-content/uploads/2022/11/RH20-HD-image-1024x783.png"
+    ],
+    "specs": [
+     "RH20 – Double Wet Location Remote Heads",
+     "Rated 3-12V DC Input",
+     "Operating Temp.: -25 o C to +50 o C",
+     "For use with REL22-1, REL6LED or REL6LED-SD, RXEL25, RXEL39, RXEL39-1 Units",
+     "UL Listed for wet location",
+     "Associated Products: RH18, RH19, REL6LED",
+     "RH19_RH20 Installation Instructions",
+     "Spacing Guide"
+    ],
+    "spec_sheet": [
+     "https://www.rplighting.com/wp-content/uploads/2022/11/RH20_Specsheet-1.pdf"
+    ],
+    "installation": [
+     "https://www.rplighting.com/wp-content/uploads/2022/11/RH19_RH20-Installation-Instructions.pdf"
+    ],
+    "drawing_cad": [
+     "https://www.rplighting.com/wp-content/uploads/2022/11/RH19_RH20_single-head-Photometrics-3.pdf",
+     "https://www.rplighting.com/wp-content/uploads/2022/11/RH19_RH20-Single-Head-Photometrics-IES.zip"
+    ],
+    "children": [],
+    "manual": [],
+    "catalog": [],
+    "lifecycle": []
+   },
+   "trace": {
+    "sku": [
+     "read ok"
+    ],
+    "name": [
+     "read ok"
+    ],
+    "description": [
+     "read FAIL no matching HTML value"
+    ],
+    "category": [
+     "read ok"
+    ],
+    "image": [
+     "read ok"
+    ],
+    "specs": [
+     "read ok"
+    ],
+    "spec_sheet": [
+     "read ok"
+    ],
+    "installation": [
+     "read ok"
+    ],
+    "drawing_cad": [
+     "read ok"
+    ],
+    "children": [
+     "read FAIL no matching HTML value"
+    ],
+    "manual": [],
+    "catalog": [],
+    "lifecycle": []
+   },
+   "spec_source": {
+    "source": "linked_spec_sheet_unproven",
+    "url": "https://www.rplighting.com/wp-content/uploads/2022/11/RH20_Specsheet-1.pdf"
+   }
+  },
+  {
+   "url": "https://www.rplighting.com/rpl_product/4352-12-slim-edge-lit-12-led-disc/",
+   "variant": "product",
+   "children_kind": "listed",
+   "fields": {
+    "sku": [
+     "4352"
+    ],
+    "name": [
+     "4352-12-5CCT : Slim Edge-lit 12″ LED Disc"
+    ],
+    "description": [
+     "The 12″ Slim Edge-lit 5CCT Selectable Disc Light is an ultra-slim, round edge-lit disc light designed to offer superior energy efficiency. This fixture features 5CCT selectable options (2700K–5000K) with an integrated LED delivering 1600 lumens. The 22W fixture displays 90 CRI for excellent color rendering, and Triac dimming for customizable ambiance. Its low-profile 1” depth makes it perfect for modern spaces. Available in durable white, brushed nickel, and matte black polycarbonate finishes. This Title 24 compliant fixture is rated for damp locations, making it ideal for residential or light commercial use in kitchens, hallways, and bathrooms. With a 50,000-hour rated life and hardwired installation, the 12″ Slim Edge-lit 5CCT Selectable Disc Light is a dependable and flexible lighting solution."
+    ],
+    "category": [],
+    "image": [
+     "https://www.rplighting.com/wp-content/uploads/2025/11/4352BN-12-5CCT_Main-scaled.jpg"
+    ],
+    "specs": [
+     "The 12″ Slim Edge-lit Disc offers an ultra slim profile that surface mounts for a stylish and seamless application.",
+     "This 22-watt LED provides 1600 delivered lumens.",
+     "5CCT capable (2700,3000,3500,4000,5000 ) for easy mood lighting control.",
+     "Perfect for use in kitchens, bathrooms, dining rooms, foyers, and living rooms.",
+     "Title 24 compliant.",
+     "ETL listed for Damp locations.",
+     "1 year-limited manufacturer’s warranty."
+    ],
+    "spec_sheet": [
+     "https://www.rplighting.com/wp-content/uploads/2025/11/4352WH-12-5CCT_Specification_EN.pdf",
+     "https://www.rplighting.com/wp-content/uploads/2025/11/4352BN-12-5CCT_Specification_EN.pdf",
+     "https://www.rplighting.com/wp-content/uploads/2025/11/4352MBK-12-5CCT_Specification_EN.pdf"
+    ],
+    "installation": [],
+    "drawing_cad": [
+     "https://www.rplighting.com/wp-content/uploads/2025/11/4352XXX-12-5CCT_Photometric.pdf",
+     "https://www.rplighting.com/wp-content/uploads/2025/11/4352XXX-12-5CCT-CFR12-21-5CCT_IES.ies"
+    ],
+    "children": [
+     "4352WH-12-5CCT",
+     "4352BN-12-5CCT",
+     "4352MBK-12-5CCT"
+    ],
+    "manual": [],
+    "catalog": [],
+    "lifecycle": []
+   },
+   "trace": {
+    "sku": [
+     "read ok"
+    ],
+    "name": [
+     "read ok"
+    ],
+    "description": [
+     "read ok"
+    ],
+    "category": [
+     "read FAIL no matching HTML value"
+    ],
+    "image": [
+     "read ok"
+    ],
+    "specs": [
+     "read ok"
+    ],
+    "spec_sheet": [
+     "read ok"
+    ],
+    "installation": [
+     "read FAIL no matching HTML value"
+    ],
+    "drawing_cad": [
+     "read ok"
+    ],
+    "children": [
+     "read ok"
+    ],
+    "manual": [],
+    "catalog": [],
+    "lifecycle": []
+   },
+   "spec_source": {
+    "source": "linked_spec_sheet_unproven",
+    "url": "https://www.rplighting.com/wp-content/uploads/2025/11/4352WH-12-5CCT_Specification_EN.pdf"
+   },
+   "family": {
+    "kind": "listed",
+    "children": [
+     {
+      "code": "",
+      "url": "4352WH-12-5CCT"
+     },
+     {
+      "code": "",
+      "url": "4352BN-12-5CCT"
+     },
+     {
+      "code": "",
+      "url": "4352MBK-12-5CCT"
+     }
+    ]
+   }
+  },
+  {
+   "url": "https://www.rplighting.com/rpl_product/8652-trim/",
+   "variant": "product",
+   "children_kind": "listed",
+   "fields": {
+    "sku": [
+     "8652"
+    ],
+    "name": [
+     "8652 Trim"
+    ],
+    "description": [],
+    "category": [],
+    "image": [],
+    "specs": [],
+    "spec_sheet": [],
+    "installation": [],
+    "drawing_cad": [],
+    "children": [],
+    "manual": [],
+    "catalog": [],
+    "lifecycle": []
+   },
+   "trace": {
+    "sku": [
+     "read ok"
+    ],
+    "name": [
+     "read ok"
+    ],
+    "description": [
+     "read FAIL no matching HTML value"
+    ],
+    "category": [
+     "read FAIL no matching HTML value"
+    ],
+    "image": [
+     "read FAIL no matching HTML value"
+    ],
+    "specs": [
+     "read FAIL no matching HTML value"
+    ],
+    "spec_sheet": [
+     "read FAIL no matching HTML value"
+    ],
+    "installation": [
+     "read FAIL no matching HTML value"
+    ],
+    "drawing_cad": [
+     "read FAIL no matching HTML value"
+    ],
+    "children": [
+     "read FAIL no matching HTML value"
+    ],
+    "manual": [],
+    "catalog": [],
+    "lifecycle": []
+   }
+  }
+ ]
+}

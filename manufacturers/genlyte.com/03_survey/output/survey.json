@@ -1,0 +1,22 @@
+{
+ "recipe": "manufacturers/genlyte.com/03_survey/output/www.genlyte.com.json",
+ "sample": 30,
+ "page_type": "js_app_shell",
+ "fields": {
+  "sku": "23/30 partial",
+  "name": "30/30 proven",
+  "category": "30/30 proven",
+  "image": "7/30 partial",
+  "specs": "17/30 partial",
+  "spec_sheet": "17/30 partial",
+  "installation": "14/30 partial",
+  "manual": "0/30 not_found_on_sample",
+  "drawing_cad": "9/30 partial",
+  "certificate": "3/30 partial",
+  "sds": "0/30 not_found_on_sample",
+  "catalog": "6/30 partial",
+  "lifecycle": "0/30 not_found_on_sample",
+  "children": "0/30 not_found_on_sample",
+  "etim": "0/30 not_found_on_sample"
+ }
+}

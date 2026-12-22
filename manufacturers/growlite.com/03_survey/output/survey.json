@@ -1,0 +1,22 @@
+{
+ "recipe": "manufacturers/growlite.com/03_survey/output/growlite.com.json",
+ "sample": 13,
+ "page_type": "server_html",
+ "fields": {
+  "sku": "0/13 not_found_on_sample",
+  "name": "0/13 not_found_on_sample",
+  "category": "13/13 proven",
+  "image": "13/13 proven",
+  "specs": "13/13 proven",
+  "spec_sheet": "12/13 proven",
+  "installation": "8/13 partial",
+  "manual": "0/13 not_found_on_sample",
+  "drawing_cad": "0/13 not_found_on_sample",
+  "certificate": "1/13 partial",
+  "sds": "0/13 not_found_on_sample",
+  "catalog": "0/13 not_found_on_sample",
+  "lifecycle": "0/13 not_found_on_sample",
+  "children": "0/13 not_found_on_sample",
+  "etim": "0/13 not_found_on_sample"
+ }
+}

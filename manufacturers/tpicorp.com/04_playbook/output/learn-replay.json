@@ -1,0 +1,1436 @@
+{
+ "report": {
+  "site": "https://productsearch.tpicorp.com",
+  "pages": 3,
+  "unmatched_pages": [],
+  "variants": {
+   "TPI catalog detail": {
+    "pages": 3,
+    "fields": {
+     "name": "3/3",
+     "sku": "3/3",
+     "technical_sku": "2/3",
+     "replacement_sku": "2/3",
+     "category": "0/3",
+     "image": "3/3",
+     "specs": "2/3",
+     "spec_sheet": "0/3",
+     "submittal_tool": "2/3",
+     "installation": "1/3",
+     "manual": "2/3",
+     "drawing_cad": "1/3",
+     "certificate": "0/3",
+     "sds": "0/3",
+     "catalog": "0/3",
+     "lifecycle": "0/3",
+     "children": "2/3",
+     "etim": "0/3"
+    }
+   }
+  },
+  "failing": {
+   "TPI catalog detail.technical_sku": [
+    {
+     "page": "https://productsearch.tpicorp.com/thermostats/GuardsAccessories/Guards/TG-Series-Thermostat-Guards",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    }
+   ],
+   "TPI catalog detail.replacement_sku": [
+    {
+     "page": "https://productsearch.tpicorp.com/thermostats/GuardsAccessories/Guards/TG-Series-Thermostat-Guards",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    }
+   ],
+   "TPI catalog detail.category": [
+    {
+     "page": "https://productsearch.tpicorp.com/thermostats/GuardsAccessories/Guards/TG-Series-Thermostat-Guards",
+     "trace": []
+    },
+    {
+     "page": "https://productsearch.tpicorp.com/heating/electric-infrared-heaters/och/och-series-outdoor-indoor-rated-quartz-electric-infrared-heater",
+     "trace": []
+    },
+    {
+     "page": "https://productsearch.tpicorp.com/heating/architectural-sill-line/RadiusFrontBottomIntake-9100-9300/9100DraftBarrier",
+     "trace": []
+    }
+   ],
+   "TPI catalog detail.specs": [
+    {
+     "page": "https://productsearch.tpicorp.com/thermostats/GuardsAccessories/Guards/TG-Series-Thermostat-Guards",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    }
+   ],
+   "TPI catalog detail.spec_sheet": [
+    {
+     "page": "https://productsearch.tpicorp.com/thermostats/GuardsAccessories/Guards/TG-Series-Thermostat-Guards",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    },
+    {
+     "page": "https://productsearch.tpicorp.com/heating/electric-infrared-heaters/och/och-series-outdoor-indoor-rated-quartz-electric-infrared-heater",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    },
+    {
+     "page": "https://productsearch.tpicorp.com/heating/architectural-sill-line/RadiusFrontBottomIntake-9100-9300/9100DraftBarrier",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    }
+   ],
+   "TPI catalog detail.submittal_tool": [
+    {
+     "page": "https://productsearch.tpicorp.com/thermostats/GuardsAccessories/Guards/TG-Series-Thermostat-Guards",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    }
+   ],
+   "TPI catalog detail.installation": [
+    {
+     "page": "https://productsearch.tpicorp.com/thermostats/GuardsAccessories/Guards/TG-Series-Thermostat-Guards",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    },
+    {
+     "page": "https://productsearch.tpicorp.com/heating/electric-infrared-heaters/och/och-series-outdoor-indoor-rated-quartz-electric-infrared-heater",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    }
+   ],
+   "TPI catalog detail.manual": [
+    {
+     "page": "https://productsearch.tpicorp.com/thermostats/GuardsAccessories/Guards/TG-Series-Thermostat-Guards",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    }
+   ],
+   "TPI catalog detail.drawing_cad": [
+    {
+     "page": "https://productsearch.tpicorp.com/thermostats/GuardsAccessories/Guards/TG-Series-Thermostat-Guards",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    },
+    {
+     "page": "https://productsearch.tpicorp.com/heating/electric-infrared-heaters/och/och-series-outdoor-indoor-rated-quartz-electric-infrared-heater",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    }
+   ],
+   "TPI catalog detail.certificate": [
+    {
+     "page": "https://productsearch.tpicorp.com/thermostats/GuardsAccessories/Guards/TG-Series-Thermostat-Guards",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    },
+    {
+     "page": "https://productsearch.tpicorp.com/heating/electric-infrared-heaters/och/och-series-outdoor-indoor-rated-quartz-electric-infrared-heater",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    },
+    {
+     "page": "https://productsearch.tpicorp.com/heating/architectural-sill-line/RadiusFrontBottomIntake-9100-9300/9100DraftBarrier",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    }
+   ],
+   "TPI catalog detail.sds": [
+    {
+     "page": "https://productsearch.tpicorp.com/thermostats/GuardsAccessories/Guards/TG-Series-Thermostat-Guards",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    },
+    {
+     "page": "https://productsearch.tpicorp.com/heating/electric-infrared-heaters/och/och-series-outdoor-indoor-rated-quartz-electric-infrared-heater",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    },
+    {
+     "page": "https://productsearch.tpicorp.com/heating/architectural-sill-line/RadiusFrontBottomIntake-9100-9300/9100DraftBarrier",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    }
+   ],
+   "TPI catalog detail.catalog": [
+    {
+     "page": "https://productsearch.tpicorp.com/thermostats/GuardsAccessories/Guards/TG-Series-Thermostat-Guards",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    },
+    {
+     "page": "https://productsearch.tpicorp.com/heating/electric-infrared-heaters/och/och-series-outdoor-indoor-rated-quartz-electric-infrared-heater",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    },
+    {
+     "page": "https://productsearch.tpicorp.com/heating/architectural-sill-line/RadiusFrontBottomIntake-9100-9300/9100DraftBarrier",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    }
+   ],
+   "TPI catalog detail.lifecycle": [
+    {
+     "page": "https://productsearch.tpicorp.com/thermostats/GuardsAccessories/Guards/TG-Series-Thermostat-Guards",
+     "trace": []
+    },
+    {
+     "page": "https://productsearch.tpicorp.com/heating/electric-infrared-heaters/och/och-series-outdoor-indoor-rated-quartz-electric-infrared-heater",
+     "trace": []
+    },
+    {
+     "page": "https://productsearch.tpicorp.com/heating/architectural-sill-line/RadiusFrontBottomIntake-9100-9300/9100DraftBarrier",
+     "trace": []
+    }
+   ],
+   "TPI catalog detail.etim": [
+    {
+     "page": "https://productsearch.tpicorp.com/thermostats/GuardsAccessories/Guards/TG-Series-Thermostat-Guards",
+     "trace": []
+    },
+    {
+     "page": "https://productsearch.tpicorp.com/heating/electric-infrared-heaters/och/och-series-outdoor-indoor-rated-quartz-electric-infrared-heater",
+     "trace": []
+    },
+    {
+     "page": "https://productsearch.tpicorp.com/heating/architectural-sill-line/RadiusFrontBottomIntake-9100-9300/9100DraftBarrier",
+     "trace": []
+    }
+   ],
+   "TPI catalog detail.children": [
+    {
+     "page": "https://productsearch.tpicorp.com/heating/architectural-sill-line/RadiusFrontBottomIntake-9100-9300/9100DraftBarrier",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    }
+   ]
+  },
+  "missing_instructions": [],
+  "html_only": true,
+  "page_and_robots_requests": 0,
+  "stopped": "",
+  "unattempted": 0,
+  "families": {
+   "listed": 2
+  },
+  "parts_with_parent": 0,
+  "spec_sources": {
+   "none": 3
+  }
+ },
+ "results": [
+  {
+   "url": "https://productsearch.tpicorp.com/thermostats/GuardsAccessories/Guards/TG-Series-Thermostat-Guards",
+   "variant": "TPI catalog detail",
+   "children_kind": "listed",
+   "fields": {
+    "name": [
+     "TG Series Thermostat Guards"
+    ],
+    "sku": [
+     "05236102",
+     "TG4",
+     "05236202",
+     "TG5",
+     "05236302",
+     "TG6",
+     "05891002",
+     "TG1B",
+     "05891102",
+     "TG3",
+     "05891202",
+     "TG1",
+     "05891302",
+     "TG2",
+     "05891702",
+     "TG3B"
+    ],
+    "technical_sku": [],
+    "replacement_sku": [],
+    "category": [],
+    "image": [
+     "https://productsearch.tpicorp.com/i/Thermostat/TG/TG-Series.jpg?width=300&height=300"
+    ],
+    "specs": [],
+    "spec_sheet": [],
+    "submittal_tool": [],
+    "installation": [],
+    "manual": [],
+    "drawing_cad": [],
+    "certificate": [],
+    "sds": [],
+    "catalog": [],
+    "lifecycle": [],
+    "children": [
+     "05236102",
+     "05236202",
+     "05236302",
+     "05891002",
+     "05891102",
+     "05891202",
+     "05891302",
+     "05891702"
+    ],
+    "etim": []
+   },
+   "trace": {
+    "name": [
+     "read ok"
+    ],
+    "sku": [
+     "read ok"
+    ],
+    "technical_sku": [
+     "read FAIL no matching HTML value"
+    ],
+    "replacement_sku": [
+     "read FAIL no matching HTML value"
+    ],
+    "category": [],
+    "image": [
+     "read ok"
+    ],
+    "specs": [
+     "read FAIL no matching HTML value"
+    ],
+    "spec_sheet": [
+     "read FAIL no matching HTML value"
+    ],
+    "submittal_tool": [
+     "read FAIL no matching HTML value"
+    ],
+    "installation": [
+     "read FAIL no matching HTML value"
+    ],
+    "manual": [
+     "read FAIL no matching HTML value"
+    ],
+    "drawing_cad": [
+     "read FAIL no matching HTML value"
+    ],
+    "certificate": [
+     "read FAIL no matching HTML value"
+    ],
+    "sds": [
+     "read FAIL no matching HTML value"
+    ],
+    "catalog": [
+     "read FAIL no matching HTML value"
+    ],
+    "lifecycle": [],
+    "children": [
+     "read ok"
+    ],
+    "etim": []
+   },
+   "family": {
+    "kind": "listed",
+    "children": [
+     {
+      "code": "",
+      "url": "05236102"
+     },
+     {
+      "code": "",
+      "url": "05236202"
+     },
+     {
+      "code": "",
+      "url": "05236302"
+     },
+     {
+      "code": "",
+      "url": "05891002"
+     },
+     {
+      "code": "",
+      "url": "05891102"
+     },
+     {
+      "code": "",
+      "url": "05891202"
+     },
+     {
+      "code": "",
+      "url": "05891302"
+     },
+     {
+      "code": "",
+      "url": "05891702"
+     }
+    ]
+   }
+  },
+  {
+   "url": "https://productsearch.tpicorp.com/heating/electric-infrared-heaters/och/och-series-outdoor-indoor-rated-quartz-electric-infrared-heater",
+   "variant": "TPI catalog detail",
+   "children_kind": "listed",
+   "fields": {
+    "name": [
+     "OCH Series Outdoor / Indoor Rated Quartz Electric Infrared Heater"
+    ],
+    "sku": [
+     "04804402",
+     "OCH-46-120VE",
+     "04804502",
+     "OCH-46-208VE",
+     "04804602",
+     "OCH-46-240VE",
+     "04804702",
+     "OCH-46-277VE",
+     "04804802",
+     "OCH-57-240VE",
+     "04804902",
+     "OCH-57-208VE",
+     "04805002",
+     "OCH-57-277VE",
+     "04805102",
+     "OCH-57-480VE",
+     "04859702",
+     "OCH-46-120VCE",
+     "04859802",
+     "OCH-57-208VCE",
+     "04859902",
+     "OCH-57-240VCE",
+     "04805202",
+     "OCH-46-120V-SSE",
+     "04805302",
+     "OCH-46-208V-SSE",
+     "04805402",
+     "OCH-46-240V-SSE",
+     "04805502",
+     "OCH-46-277V-SSE",
+     "04805602",
+     "OCH-57-240V-SSE",
+     "04805702",
+     "OCH-57-208V-SSE",
+     "04805802",
+     "OCH-57-277V-SSE",
+     "04805902",
+     "OCH-57-480V-SSE",
+     "04808802",
+     "OCHWG-46",
+     "04808902",
+     "OCHWG-57",
+     "08811239",
+     "VMB-41-SS",
+     "04459402",
+     "VHC-15",
+     "04853502",
+     "VHC-32",
+     "04414702",
+     "671-3786",
+     "04416602",
+     "671-5060",
+     "04418002",
+     "671-3785",
+     "04418102",
+     "671-5061",
+     "04419302",
+     "671-5018",
+     "04419402",
+     "671-5059",
+     "04419502",
+     "671-5058",
+     "04432302",
+     "671-3784",
+     "08560401",
+     "08561801",
+     "32264003",
+     "32264004",
+     "32264005"
+    ],
+    "technical_sku": [
+     "04804402",
+     "OCH-46-120VE",
+     "04804502",
+     "OCH-46-208VE",
+     "04804602",
+     "OCH-46-240VE",
+     "04804702",
+     "OCH-46-277VE",
+     "04804802",
+     "OCH-57-240VE",
+     "04804902",
+     "OCH-57-208VE",
+     "04805002",
+     "OCH-57-277VE",
+     "04805102",
+     "OCH-57-480VE",
+     "04859702",
+     "OCH-46-120VCE",
+     "04859802",
+     "OCH-57-208VCE",
+     "04859902",
+     "OCH-57-240VCE",
+     "04805202",
+     "OCH-46-120V-SSE",
+     "04805302",
+     "OCH-46-208V-SSE",
+     "04805402",
+     "OCH-46-240V-SSE",
+     "04805502",
+     "OCH-46-277V-SSE",
+     "04805602",
+     "OCH-57-240V-SSE",
+     "04805702",
+     "OCH-57-208V-SSE",
+     "04805802",
+     "OCH-57-277V-SSE",
+     "04805902",
+     "OCH-57-480V-SSE"
+    ],
+    "replacement_sku": [
+     "08560401",
+     "08561801",
+     "32264003",
+     "32264004",
+     "32264005"
+    ],
+    "category": [],
+    "image": [
+     "https://productsearch.tpicorp.com/i/Heat/Heater_Infrared/OCH-57.png?width=300&height=300"
+    ],
+    "specs": [
+     "04804402 OCH-46-120VE ETL-CUS Hardwired 7' - 9' 1500 5120 120 12.5 1 Yes Frosted Quartz 1 04432302 48 5.375 6.5 10",
+     "04804502 OCH-46-208VE ETL-CUS Hardwired 7' - 9' 2000 6826 208 9.6 1 Yes Frosted Quartz 1 04418102 48 5.375 6.5 10",
+     "04804602 OCH-46-240VE ETL-CUS Hardwired 7' - 9' 2000 6826 240 8.3 1 Yes Frosted Quartz 1 04418002 48 5.375 6.5 10",
+     "04804702 OCH-46-277VE ETL-CUS Hardwired 7' - 9' 2000 6826 277 7.2 1 Yes Frosted Quartz 1 04419302 48 5.375 6.5 10",
+     "04804802 OCH-57-240VE ETL-CUS Hardwired 8' - 10' 3000 10239 240 12.5 1 Yes Frosted Quartz 1 04414702 59 5.375 6.5 12",
+     "04804902 OCH-57-208VE ETL-CUS Hardwired 8' - 10' 3000 10239 208 14.4 1 Yes Frosted Quartz 1 04416602 59 5.375 6.5 12",
+     "04805002 OCH-57-277VE ETL-CUS Hardwired 8' - 10' 3000 10239 277 10.8 1 Yes Frosted Quartz 1 04419402 59 5.375 6.5 12",
+     "04805102 OCH-57-480VE ETL-CUS Hardwired 8' - 10' 2250 7679 480 4.7 1 Yes Frosted Quartz 1 04419502 59 5.375 6.5 12",
+     "04859702 OCH-46-120VCE ETL-CUS Corded 7' - 9' 1500 5120 120 12.5 1 Yes Frosted Quartz 6' 1 04432302 48 5.375 6.5 11",
+     "04859802 OCH-57-208VCE ETL-CUS Corded 8' - 10' 3000 10239 208 14.4 1 Yes Frosted Quartz 6' 1 04416602 59 5.375 6.5 13",
+     "04859902 OCH-57-240VCE ETL-CUS Corded 8' - 10' 3000 10239 240 12.5 1 Yes Frosted Quartz 6' 1 04414702 59 5.375 6.5 13",
+     "04805202 OCH-46-120V-SSE ETL-CUS Hardwired 7' - 9' 1500 5120 120 12.5 1 Yes Frosted Quartz 1 04432302 48 5.375 6.5 10",
+     "04805302 OCH-46-208V-SSE ETL-CUS Hardwired 7' - 9' 2000 6826 208 9.6 1 Yes Frosted Quartz 1 04418102 48 5.375 6.5 10",
+     "04805402 OCH-46-240V-SSE ETL-CUS Hardwired 7' - 9' 2000 6826 240 8.3 1 Yes Frosted Quartz 1 04418002 48 5.375 6.5 10",
+     "04805502 OCH-46-277V-SSE ETL-CUS Hardwired 7' - 9' 2000 6826 277 7.2 1 Yes Frosted Quartz 1 04419302 48 5.375 6.5 10",
+     "04805602 OCH-57-240V-SSE ETL-CUS Hardwired 8' - 10' 3000 10239 240 12.5 1 Yes Frosted Quartz 1 04414702 59 5.375 6.5 12",
+     "04805702 OCH-57-208V-SSE ETL-CUS Hardwired 8' - 10' 3000 10239 208 14.4 1 Yes Frosted Quartz 1 04416602 59 5.375 6.5 12",
+     "04805802 OCH-57-277V-SSE ETL-CUS Hardwired 8' - 10' 3000 10239 277 10.8 1 Yes Frosted Quartz 1 04419402 59 5.375 6.5 12",
+     "04805902 OCH-57-480V-SSE ETL-CUS Hardwired 8' - 10' 2250 7679 480 4.7 1 Yes Frosted Quartz 1 04419502 59 5.375 6.5 12"
+    ],
+    "spec_sheet": [],
+    "submittal_tool": [
+     "https://productsearch.tpicorp.com/heating/electric-infrared-heaters/och/och-series-outdoor-indoor-rated-quartz-electric-infrared-heater/-/documentation?submittal=true"
+    ],
+    "installation": [],
+    "manual": [
+     "https://www.tpicorp.com/uploads/2/2/3/3/22337256/8303_oipm_och_series.pdf",
+     "https://www.tpicorp.com/uploads/2/2/3/3/22337256/8304_oipm_och-sse.pdf",
+     "https://www.tpicorp.com/uploads/2/2/3/3/22337256/8305_oipm_och_series_direct_wired_units.pdf",
+     "https://www.tpicorp.com/uploads/2/2/3/3/22337256/9756_caution_-_wiring_sheet.pdf"
+    ],
+    "drawing_cad": [],
+    "certificate": [],
+    "sds": [],
+    "catalog": [],
+    "lifecycle": [],
+    "children": [
+     "04804402",
+     "04804502",
+     "04804602",
+     "04804702",
+     "04804802",
+     "04804902",
+     "04805002",
+     "04805102",
+     "04859702",
+     "04859802",
+     "04859902",
+     "04805202",
+     "04805302",
+     "04805402",
+     "04805502",
+     "04805602",
+     "04805702",
+     "04805802",
+     "04805902"
+    ],
+    "etim": []
+   },
+   "trace": {
+    "name": [
+     "read ok"
+    ],
+    "sku": [
+     "read ok"
+    ],
+    "technical_sku": [
+     "read ok"
+    ],
+    "replacement_sku": [
+     "read ok"
+    ],
+    "category": [],
+    "image": [
+     "read ok"
+    ],
+    "specs": [
+     "read ok"
+    ],
+    "spec_sheet": [
+     "read FAIL no matching HTML value"
+    ],
+    "submittal_tool": [
+     "read ok"
+    ],
+    "installation": [
+     "read FAIL no matching HTML value"
+    ],
+    "manual": [
+     "read ok"
+    ],
+    "drawing_cad": [
+     "read FAIL no matching HTML value"
+    ],
+    "certificate": [
+     "read FAIL no matching HTML value"
+    ],
+    "sds": [
+     "read FAIL no matching HTML value"
+    ],
+    "catalog": [
+     "read FAIL no matching HTML value"
+    ],
+    "lifecycle": [],
+    "children": [
+     "read ok"
+    ],
+    "etim": []
+   },
+   "family": {
+    "kind": "listed",
+    "children": [
+     {
+      "code": "",
+      "url": "04804402"
+     },
+     {
+      "code": "",
+      "url": "04804502"
+     },
+     {
+      "code": "",
+      "url": "04804602"
+     },
+     {
+      "code": "",
+      "url": "04804702"
+     },
+     {
+      "code": "",
+      "url": "04804802"
+     },
+     {
+      "code": "",
+      "url": "04804902"
+     },
+     {
+      "code": "",
+      "url": "04805002"
+     },
+     {
+      "code": "",
+      "url": "04805102"
+     },
+     {
+      "code": "",
+      "url": "04859702"
+     },
+     {
+      "code": "",
+      "url": "04859802"
+     },
+     {
+      "code": "",
+      "url": "04859902"
+     },
+     {
+      "code": "",
+      "url": "04805202"
+     },
+     {
+      "code": "",
+      "url": "04805302"
+     },
+     {
+      "code": "",
+      "url": "04805402"
+     },
+     {
+      "code": "",
+      "url": "04805502"
+     },
+     {
+      "code": "",
+      "url": "04805602"
+     },
+     {
+      "code": "",
+      "url": "04805702"
+     },
+     {
+      "code": "",
+      "url": "04805802"
+     },
+     {
+      "code": "",
+      "url": "04805902"
+     }
+    ]
+   }
+  },
+  {
+   "url": "https://productsearch.tpicorp.com/heating/architectural-sill-line/RadiusFrontBottomIntake-9100-9300/9100DraftBarrier",
+   "variant": "TPI catalog detail",
+   "children_kind": "listed",
+   "fields": {
+    "name": [
+     "9100 Series Radius Front Heater 3.125\" Depth - Bottom Intake"
+    ],
+    "sku": [
+     "9128",
+     "9136",
+     "9148",
+     "9160",
+     "9172",
+     "9184",
+     "9196",
+     "91108",
+     "91120",
+     "91BS012",
+     "91BS024",
+     "91BS036",
+     "91BS048",
+     "91BS060",
+     "91BS072",
+     "91BS084",
+     "91BS096",
+     "91BS108",
+     "91BS120",
+     "9100-SP",
+     "9100-ICS",
+     "9100-OCS",
+     "9100-EC",
+     "63800052",
+     "ELEMENT",
+     "63800064",
+     "63800074",
+     "63800300",
+     "63800305",
+     "63800309",
+     "63800313",
+     "63800317",
+     "63800321",
+     "63800325",
+     "63800329",
+     "63800333",
+     "63800337",
+     "63800341",
+     "63800345",
+     "63800349",
+     "63800353",
+     "63800357",
+     "63800361",
+     "63800365",
+     "63800373",
+     "63800377",
+     "63800381",
+     "63800385",
+     "63800389",
+     "63800393",
+     "63800397",
+     "63800401",
+     "63800405",
+     "63800409",
+     "63800413",
+     "63800417",
+     "63800425",
+     "63800429",
+     "63800431",
+     "63800433",
+     "63800437",
+     "63800441",
+     "63800445",
+     "63800449",
+     "63800453",
+     "63800457",
+     "63800461",
+     "63800465",
+     "63800469",
+     "63800473",
+     "63800477",
+     "63800481",
+     "63800485",
+     "63800489",
+     "63800493",
+     "63800497",
+     "63800639",
+     "63800651",
+     "63800655",
+     "63800659",
+     "63800663",
+     "63800667",
+     "63800671",
+     "63800672",
+     "63800673",
+     "63800674",
+     "63800053",
+     "63800065",
+     "63800075",
+     "63800079",
+     "63800083",
+     "63800087",
+     "63800091",
+     "63800301",
+     "63800306",
+     "63800310",
+     "63800314",
+     "63800318",
+     "63800322",
+     "63800326",
+     "63800330",
+     "63800334",
+     "63800338",
+     "63800342",
+     "63800346",
+     "63800350",
+     "63800354",
+     "63800358",
+     "63800362",
+     "63800366",
+     "63800370",
+     "63800374",
+     "63800378",
+     "63800382",
+     "63800386",
+     "63800390",
+     "63800394",
+     "63800398",
+     "63800402",
+     "63800406",
+     "63800414",
+     "63800418",
+     "63800422",
+     "63800426",
+     "63800430",
+     "63800434",
+     "63800438",
+     "63800442",
+     "63800446",
+     "63800450",
+     "63800454",
+     "63800458",
+     "63800462",
+     "63800466",
+     "63800470",
+     "63800474",
+     "63800478",
+     "63800482",
+     "63800486",
+     "63800490",
+     "63800494",
+     "63800498",
+     "63800652",
+     "63800656",
+     "63800660",
+     "63800664",
+     "63800668",
+     "63800054",
+     "63800066",
+     "63800076",
+     "63800080",
+     "63800084",
+     "63800088",
+     "63800092",
+     "63800302",
+     "63800307",
+     "63800311",
+     "63800315",
+     "63800319",
+     "63800323",
+     "63800327",
+     "63800331",
+     "63800335",
+     "63800339",
+     "63800343",
+     "63800347",
+     "63800351",
+     "63800355",
+     "63800359",
+     "63800363",
+     "63800367",
+     "63800375",
+     "63800379",
+     "63800383",
+     "63800387",
+     "63800391",
+     "63800395",
+     "63800399",
+     "63800403",
+     "63800407",
+     "63800411",
+     "63800415",
+     "63800419",
+     "63800423",
+     "63800427",
+     "63800435",
+     "63800439",
+     "63800443",
+     "63800447",
+     "63800451",
+     "63800455",
+     "63800459",
+     "63800463",
+     "63800467",
+     "63800471",
+     "63800475",
+     "63800479",
+     "63800483",
+     "63800487",
+     "63800491",
+     "63800495",
+     "63800499",
+     "63800653",
+     "63800657",
+     "63800661",
+     "63800665",
+     "63800669",
+     "63800055",
+     "63800067",
+     "63800077",
+     "63800081",
+     "63800089",
+     "63800093",
+     "63800304",
+     "63800308",
+     "63800312",
+     "63800316",
+     "63800320",
+     "63800324",
+     "63800328",
+     "63800332",
+     "63800336",
+     "63800340",
+     "63800344",
+     "63800348",
+     "63800352",
+     "63800356",
+     "63800360",
+     "63800364",
+     "63800368",
+     "63800372",
+     "63800376",
+     "63800380",
+     "63800384",
+     "63800388",
+     "63800392",
+     "63800396",
+     "63800400",
+     "63800404",
+     "63800408",
+     "63800412",
+     "63800416",
+     "63800420",
+     "63800424",
+     "63800428",
+     "63800432",
+     "63800436",
+     "63800440",
+     "63800444",
+     "63800448",
+     "63800452",
+     "63800456",
+     "63800460",
+     "63800464",
+     "63800468",
+     "63800472",
+     "63800476",
+     "63800480",
+     "63800484",
+     "63800488",
+     "63800492",
+     "63800496",
+     "63800650",
+     "63800654",
+     "63800658",
+     "63800662",
+     "63800666",
+     "63800670",
+     "41800006K",
+     "44223002",
+     "44223003",
+     "44147001",
+     "44147002",
+     "58627001",
+     "58627002",
+     "58627003",
+     "58627004",
+     "58627005",
+     "58627006",
+     "58627007",
+     "58627008",
+     "58627009",
+     "70792101",
+     "70792102",
+     "70792103",
+     "70792104",
+     "70792105",
+     "70792106",
+     "70792107",
+     "70792108",
+     "70792109",
+     "70787101",
+     "70787102",
+     "70787103",
+     "70787104",
+     "70787105",
+     "70787106",
+     "70787107",
+     "70787108",
+     "70787109",
+     "70788101",
+     "70788102",
+     "70788103",
+     "70788104",
+     "70788105",
+     "70788106",
+     "70788107",
+     "70788108",
+     "70788109",
+     "58633101"
+    ],
+    "technical_sku": [
+     "9128",
+     "9136",
+     "9148",
+     "9160",
+     "9172",
+     "9184",
+     "9196",
+     "91108",
+     "91120",
+     "91BS012",
+     "91BS024",
+     "91BS036",
+     "91BS048",
+     "91BS060",
+     "91BS072",
+     "91BS084",
+     "91BS096",
+     "91BS108",
+     "91BS120"
+    ],
+    "replacement_sku": [
+     "63800052",
+     "ELEMENT",
+     "63800064",
+     "63800074",
+     "63800300",
+     "63800305",
+     "63800309",
+     "63800313",
+     "63800317",
+     "63800321",
+     "63800325",
+     "63800329",
+     "63800333",
+     "63800337",
+     "63800341",
+     "63800345",
+     "63800349",
+     "63800353",
+     "63800357",
+     "63800361",
+     "63800365",
+     "63800373",
+     "63800377",
+     "63800381",
+     "63800385",
+     "63800389",
+     "63800393",
+     "63800397",
+     "63800401",
+     "63800405",
+     "63800409",
+     "63800413",
+     "63800417",
+     "63800425",
+     "63800429",
+     "63800431",
+     "63800433",
+     "63800437",
+     "63800441",
+     "63800445",
+     "63800449",
+     "63800453",
+     "63800457",
+     "63800461",
+     "63800465",
+     "63800469",
+     "63800473",
+     "63800477",
+     "63800481",
+     "63800485",
+     "63800489",
+     "63800493",
+     "63800497",
+     "63800639",
+     "63800651",
+     "63800655",
+     "63800659",
+     "63800663",
+     "63800667",
+     "63800671",
+     "63800672",
+     "63800673",
+     "63800674",
+     "63800053",
+     "63800065",
+     "63800075",
+     "63800079",
+     "63800083",
+     "63800087",
+     "63800091",
+     "63800301",
+     "63800306",
+     "63800310",
+     "63800314",
+     "63800318",
+     "63800322",
+     "63800326",
+     "63800330",
+     "63800334",
+     "63800338",
+     "63800342",
+     "63800346",
+     "63800350",
+     "63800354",
+     "63800358",
+     "63800362",
+     "63800366",
+     "63800370",
+     "63800374",
+     "63800378",
+     "63800382",
+     "63800386",
+     "63800390",
+     "63800394",
+     "63800398",
+     "63800402",
+     "63800406",
+     "63800414",
+     "63800418",
+     "63800422",
+     "63800426",
+     "63800430",
+     "63800434",
+     "63800438",
+     "63800442",
+     "63800446",
+     "63800450",
+     "63800454",
+     "63800458",
+     "63800462",
+     "63800466",
+     "63800470",
+     "63800474",
+     "63800478",
+     "63800482",
+     "63800486",
+     "63800490",
+     "63800494",
+     "63800498",
+     "63800652",
+     "63800656",
+     "63800660",
+     "63800664",
+     "63800668",
+     "63800054",
+     "63800066",
+     "63800076",
+     "63800080",
+     "63800084",
+     "63800088",
+     "63800092",
+     "63800302",
+     "63800307",
+     "63800311",
+     "63800315",
+     "63800319",
+     "63800323",
+     "63800327",
+     "63800331",
+     "63800335",
+     "63800339",
+     "63800343",
+     "63800347",
+     "63800351",
+     "63800355",
+     "63800359",
+     "63800363",
+     "63800367",
+     "63800375",
+     "63800379",
+     "63800383",
+     "63800387",
+     "63800391",
+     "63800395",
+     "63800399",
+     "63800403",
+     "63800407",
+     "63800411",
+     "63800415",
+     "63800419",
+     "63800423",
+     "63800427",
+     "63800435",
+     "63800439",
+     "63800443",
+     "63800447",
+     "63800451",
+     "63800455",
+     "63800459",
+     "63800463",
+     "63800467",
+     "63800471",
+     "63800475",
+     "63800479",
+     "63800483",
+     "63800487",
+     "63800491",
+     "63800495",
+     "63800499",
+     "63800653",
+     "63800657",
+     "63800661",
+     "63800665",
+     "63800669",
+     "63800055",
+     "63800067",
+     "63800077",
+     "63800081",
+     "63800089",
+     "63800093",
+     "63800304",
+     "63800308",
+     "63800312",
+     "63800316",
+     "63800320",
+     "63800324",
+     "63800328",
+     "63800332",
+     "63800336",
+     "63800340",
+     "63800344",
+     "63800348",
+     "63800352",
+     "63800356",
+     "63800360",
+     "63800364",
+     "63800368",
+     "63800372",
+     "63800376",
+     "63800380",
+     "63800384",
+     "63800388",
+     "63800392",
+     "63800396",
+     "63800400",
+     "63800404",
+     "63800408",
+     "63800412",
+     "63800416",
+     "63800420",
+     "63800424",
+     "63800428",
+     "63800432",
+     "63800436",
+     "63800440",
+     "63800444",
+     "63800448",
+     "63800452",
+     "63800456",
+     "63800460",
+     "63800464",
+     "63800468",
+     "63800472",
+     "63800476",
+     "63800480",
+     "63800484",
+     "63800488",
+     "63800492",
+     "63800496",
+     "63800650",
+     "63800654",
+     "63800658",
+     "63800662",
+     "63800666",
+     "63800670",
+     "41800006K",
+     "44223002",
+     "44223003",
+     "44147001",
+     "44147002",
+     "58627001",
+     "58627002",
+     "58627003",
+     "58627004",
+     "58627005",
+     "58627006",
+     "58627007",
+     "58627008",
+     "58627009",
+     "70792101",
+     "70792102",
+     "70792103",
+     "70792104",
+     "70792105",
+     "70792106",
+     "70792107",
+     "70792108",
+     "70792109",
+     "70787101",
+     "70787102",
+     "70787103",
+     "70787104",
+     "70787105",
+     "70787106",
+     "70787107",
+     "70787108",
+     "70787109",
+     "70788101",
+     "70788102",
+     "70788103",
+     "70788104",
+     "70788105",
+     "70788106",
+     "70788107",
+     "70788108",
+     "70788109",
+     "58633101"
+    ],
+    "category": [],
+    "image": [
+     "https://productsearch.tpicorp.com/i/Heat/Heater_DraftBarrier/9100/9100SERIES?width=300&height=300"
+    ],
+    "specs": [
+     "9128 28\" Bankers Bronze",
+     "9136 36\" Bankers Bronze",
+     "9148 48\" Bankers Bronze",
+     "9160 60\" Bankers Bronze",
+     "9172 72\" Bankers Bronze",
+     "9184 84\" Bankers Bronze",
+     "9196 96\" Bankers Bronze",
+     "91108 108\" Bankers Bronze",
+     "91120 120\" Bankers Bronze",
+     "91BS012 12\" Bankers Bronze",
+     "91BS024 24\" Bankers Bronze",
+     "91BS036 36\" Bankers Bronze",
+     "91BS048 48\" Bankers Bronze",
+     "91BS060 60\" Bankers Bronze",
+     "91BS072 72\" Bankers Bronze",
+     "91BS084 84\" Bankers Bronze",
+     "91BS096 96\" Bankers Bronze",
+     "91BS108 108\" Bankers Bronze",
+     "91BS120 120\" Bankers Bronze"
+    ],
+    "spec_sheet": [],
+    "submittal_tool": [
+     "https://productsearch.tpicorp.com/heating/architectural-sill-line/RadiusFrontBottomIntake-9100-9300/9100DraftBarrier/-/Documentation?submittal=true"
+    ],
+    "installation": [
+     "https://www.tpicorp.com/uploads/2/2/3/3/22337256/8307_installation_instructions_9100_series.pdf"
+    ],
+    "manual": [
+     "https://www.tpicorp.com/uploads/2/2/3/3/22337256/8307_installation_instructions_9100_series.pdf"
+    ],
+    "drawing_cad": [
+     "https://productsearch.tpicorp.com/d/Heat/Draft_Barrier/9100%20Series.pdf"
+    ],
+    "certificate": [],
+    "sds": [],
+    "catalog": [],
+    "lifecycle": [],
+    "children": [],
+    "etim": []
+   },
+   "trace": {
+    "name": [
+     "read ok"
+    ],
+    "sku": [
+     "read ok"
+    ],
+    "technical_sku": [
+     "read ok"
+    ],
+    "replacement_sku": [
+     "read ok"
+    ],
+    "category": [],
+    "image": [
+     "read ok"
+    ],
+    "specs": [
+     "read ok"
+    ],
+    "spec_sheet": [
+     "read FAIL no matching HTML value"
+    ],
+    "submittal_tool": [
+     "read ok"
+    ],
+    "installation": [
+     "read ok"
+    ],
+    "manual": [
+     "read ok"
+    ],
+    "drawing_cad": [
+     "read ok"
+    ],
+    "certificate": [
+     "read FAIL no matching HTML value"
+    ],
+    "sds": [
+     "read FAIL no matching HTML value"
+    ],
+    "catalog": [
+     "read FAIL no matching HTML value"
+    ],
+    "lifecycle": [],
+    "children": [
+     "read FAIL no matching HTML value"
+    ],
+    "etim": []
+   }
+  }
+ ]
+}

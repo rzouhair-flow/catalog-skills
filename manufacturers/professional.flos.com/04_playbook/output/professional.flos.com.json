@@ -1,0 +1,130 @@
+{
+  "site": "https://professional.flos.com",
+  "learned": "2026-12-11, subagent walk-through over plain HTTP (rung 1), en-US/us model pages: Johnny 80 Semi-Recessed (downlight), Caule Bollard (outdoor), Miss K (decorative table), UT Downlight 86 (downlight), Clessidra (decorative wall/ceiling), Spot Module (systems). Shape copied from nvent.com (listed family). Pages are Nuxt SSR: every field is in the static HTML. lighting 2026-12-13: description added (div.subtitle-02 p, 12/12 cached check pages). Catalog = family leaflet PDF (subfamily.leaflet in __NUXT_DATA__, \\u002F-escaped, no <a>): not readable by html-only replay (G6/G10), captured by the lighting browser capture. Installation instructions: not on model pages (label 'Installation instructions' belongs to /product/ code pages).",
+  "navigation": {
+    "start": [
+      "https://professional.flos.com/en-US/us/"
+    ],
+    "product_links": {
+      "do": "read",
+      "css": "a[href*='/en-US/us/model/']",
+      "attr": "href",
+      "all": true
+    },
+    "instructions": "Products are model pages /en-US/us/model/<slug>-model<N>/ listed in the publisher sitemap sitemap_CatalogModel.xml (en-US entries) and linked from subfamily pages. Only en-US/us. Order-code pages /en-US/us/product/<slug>-<code>/ are the children of a model. Never compose a URL; never open a robots Disallow path (/search/, */v-*, /categories=*).",
+    "not_products": [
+      "/subfamily/",
+      "/family/",
+      "/categories/",
+      "/all-products/",
+      "/stories/",
+      "/projects/"
+    ]
+  },
+  "variants": [
+    {
+      "name": "model",
+      "match": {
+        "url": "/en-US/us/model/"
+      },
+      "fields": {
+        "name": {
+          "steps": [
+            {
+              "do": "read",
+              "css": "h1"
+            }
+          ],
+          "instructions": "Page heading (h1) at the top beside the gallery, e.g. 'UT Downlight Ø86'. A trailing 'New' badge can join the text ('Luce Orizzontale New'). Ignore the tab title ('Browse all ... products | Flos').",
+          "pitfalls": [
+            "'New' badge text is inside the h1 on new models"
+          ]
+        },
+        "description": {
+          "steps": [
+            {
+              "do": "read",
+              "css": "div.subtitle-02 p"
+            }
+          ],
+          "instructions": "Model text block under the heading and 'Designed by' line (div.subtitle-02 > p), e.g. 'Suspension lamp composed of a slender horizontal disc ...'. Served in the SSR HTML. Ignore meta description (template: 'Discover all Flos ... products about X family').",
+          "pitfalls": [
+            "meta/og description is a site template, not the product text"
+          ]
+        },
+        "category": {
+          "steps": [
+            {
+              "do": "read",
+              "css": "a[href*='/categories/']"
+            }
+          ],
+          "instructions": "Category tag link under the heading, href /en-US/us/categories/<x>/ (e.g. 'Downlights', 'Wall/Ceiling', 'Bollard', 'Systems'). Model pages have no breadcrumb.",
+          "pitfalls": [
+            "no breadcrumb list on model pages: the tag link is the only category"
+          ]
+        },
+        "image": {
+          "steps": [
+            {
+              "do": "read",
+              "css": "img[data-nuxt-pic]",
+              "attr": "src"
+            }
+          ],
+          "instructions": "First picture of the hero gallery at the top of the page (img with data-nuxt-pic, host flos-assets.imgix.net or flos-pim.imgix.net). Take its src; never download it.",
+          "pitfalls": [
+            "src carries imgix crop/size query parameters: keep the URL as the page states it"
+          ]
+        },
+        "spec_sheet": {
+          "steps": [
+            {
+              "do": "read",
+              "css": "td.download-col a[href*='tech-spec-prod']",
+              "attr": "href",
+              "all": true
+            }
+          ],
+          "instructions": "Accordion product table (header 'Code | Name | Power (W) | ...'): each code row ends with a download icon (td.download-col) linking flospro.s3.../tech-spec-prod/tech-spec-<name>-<code>_us-en-US.pdf. That is the order code's own tech spec sheet. Take every link, in table order. Record links only.",
+          "pitfalls": [
+            "one sheet per order code, not one per model",
+            "the code is in the file name: proof needs the code printed inside the sheet (07/08)"
+          ],
+          "not_available_when": "model with no code rows (about 1 in 20 pages)"
+        },
+        "children": {
+          "steps": [
+            {
+              "do": "read",
+              "css": "td.sku-col span",
+              "all": true
+            }
+          ],
+          "instructions": "Same product table: first column 'Code' (td.sku-col) prints each order code, e.g. 09.4918.30A9S, FU158418, 03.4191.GL.UQ, and links to its /en-US/us/product/<slug>-<code>/ page. Every row is a child of this model.",
+          "verify": "child code is the heading code on its /product/ page",
+          "pitfalls": [
+            "codes print uppercase; URLs use lowercase",
+            "row link appears several times per row (one per cell): read the span, not the links"
+          ],
+          "not_available_when": "model with no code rows"
+        },
+        "specs": {
+          "steps": [
+            {
+              "do": "read",
+              "css": "tr:has(td.sku-col)",
+              "all": true,
+              "optional": true
+            }
+          ],
+          "instructions": "Specs are per code, in the product table rows: columns under the header row (Code, Name, Power (W), System flux (lm), CCT (K), CRI>, Beam angle, Mounting, ...). Read each row's cells against the header.",
+          "pitfalls": [
+            "column set differs per model (decorative vs architectural)"
+          ],
+          "not_available_when": "model with no code rows"
+        }
+      }
+    }
+  ]
+}

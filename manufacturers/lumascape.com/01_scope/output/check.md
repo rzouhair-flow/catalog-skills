@@ -1,0 +1,1 @@
+pass (lighting TBD lead p1 2026-12-13: host confirmed 5 product names (Vedita VE4 LS9404LED, Centria C1 LS2010, Grevillea LS192LED, Lumago, Erden E8 LS3080), bot tier guarded (Cloudflare managed challenge, browser passes), robots open for /products)

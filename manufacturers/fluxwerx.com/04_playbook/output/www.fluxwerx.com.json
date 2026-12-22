@@ -1,0 +1,247 @@
+{
+ "site": "https://www.fluxwerx.com",
+ "learned": "2026-12-11, fluxwerx ICM agent (sample gap-fill), rung 2 browser capture (Crawl-delay 300), LMPG platform like lumenpulse.com. Walk-through of cached HTML: 6/inbox, 22/view, 37/splice, 23/lines-cantilever, 20/rails. | 2026-12-13 lighting: catalog field added ('Other Files' rows titled '... | Product Catalog'), variant match moved off the JS-filled .js-files-support text (empty in served HTML) to url + h1; proved on 12 cached pages.",
+ "navigation": {
+  "start": [
+   "https://www.fluxwerx.com/"
+  ],
+  "product_links": {
+   "do": "read",
+   "css": "a[href*='/products/']",
+   "attr": "href",
+   "all": true
+  },
+  "instructions": "Home/products menu links 31 /products/<id>/<slug>; sitemap.xml lists /products/<id> (30, 31 302 to 22/view, 25/view-mini). Old fluxwerx.com/products/<slug>/ 302 to new. Skip /fr/. Crawl-delay 300: browser at 5 s.",
+  "not_products": [
+   "/products?",
+   "/technologies",
+   "/agent/",
+   "/fr/"
+  ]
+ },
+ "variants": [
+  {
+   "name": "product",
+   "match": {
+    "url": "/products/\\d+/",
+    "css": "#downloads h2, h1"
+   },
+   "children_kind": "configurable",
+   "fields": {
+    "sku": {
+     "steps": [
+      {
+       "do": "read",
+       "css": ".product-configurator-code h2",
+       "optional": true
+      }
+     ],
+     "instructions": "Not published: no configurator code, model code or part table on any page (30/30). Ordering grammar only in the spec sheet; never compose.",
+     "verify": "no code",
+     "pitfalls": [],
+     "not_available_when": "always",
+     "sku_kind": "not published"
+    },
+    "name": {
+     "steps": [
+      {
+       "do": "read",
+       "css": "h1"
+      }
+     ],
+     "instructions": "Single H1 in the hero (e.g. 'Inbox', 'Lines Onwall', 'Splice'); equals the <title> part before ' - Products'.",
+     "verify": "equals <title> product part",
+     "pitfalls": [
+      "H2s below are taglines"
+     ],
+     "not_available_when": "never seen"
+    },
+    "description": {
+     "steps": [
+      {
+       "do": "read",
+       "css": "meta[name='description']",
+       "attr": "content"
+      }
+     ],
+     "instructions": "Meta description (product summary).",
+     "verify": "names this product",
+     "pitfalls": [
+      "some pages (Splice) carry the generic site description"
+     ],
+     "not_available_when": "generic on a few pages"
+    },
+    "category": {
+     "steps": [
+      {
+       "do": "read",
+       "css": ".breadcrumb a",
+       "optional": true
+      }
+     ],
+     "instructions": "Not published on the product page: product type (Pendant/Recessed/Surface/Suspended/Wall) only as the menu filter /products?spectype_214=...; no breadcrumb.",
+     "verify": "none",
+     "pitfalls": [
+      "menu 'Product Type' list is site furniture"
+     ],
+     "not_available_when": "always"
+    },
+    "image": {
+     "steps": [
+      {
+       "do": "read",
+       "css": "meta[property='og:image']",
+       "attr": "content"
+      }
+     ],
+     "instructions": "og:image = the product tile image (/files/formats/large/...). Record URL only.",
+     "verify": "file name carries the product slug",
+     "pitfalls": [
+      "header/application images in picture sources"
+     ],
+     "not_available_when": "never seen"
+    },
+    "specs": {
+     "steps": [
+      {
+       "do": "read",
+       "css": "table:not(.product-data-table) td",
+       "all": true
+      }
+     ],
+     "instructions": "Performance table under 'Performance': label cell then value cell (CCT, Colour Accuracy, Chromaticity, Longevity, Efficacy, Outputs, TM65/TM66).",
+     "verify": "label/value pairs for this product",
+     "pitfalls": [
+      "table.product-data-table is application layouts (rooms, spacing), not specs"
+     ],
+     "not_available_when": "never seen"
+    },
+    "spec_sheet": {
+     "steps": [
+      {
+       "do": "read",
+       "css": ".js-files-support",
+       "attr": "data-initial-data",
+       "json_select": {
+        "groups": "list",
+        "label_key": "category",
+        "label": "^Specification Sheets$",
+        "items": "files",
+        "values": "file.url"
+       }
+      }
+     ],
+     "instructions": "Section 'Downloads' (#downloads). JSON in data-initial-data of .js-files-support: list[].category, files[].title, files[].file.url (/files/view-file/supportfiles/...). Category 'Specification Sheets' (first = main sheet; View lists 5 per mount). Record URLs only.",
+     "verify": "file title names this product",
+     "pitfalls": [],
+     "not_available_when": "never seen"
+    },
+    "installation": {
+     "steps": [
+      {
+       "do": "read",
+       "css": ".js-files-support",
+       "attr": "data-initial-data",
+       "json_select": {
+        "groups": "list",
+        "label_key": "category",
+        "label": "^Installation Documents$",
+        "items": "files",
+        "values": "file.url"
+       }
+      }
+     ],
+     "instructions": "Section 'Downloads' (#downloads). JSON in data-initial-data of .js-files-support: list[].category, files[].title, files[].file.url (/files/view-file/supportfiles/...). Category 'Installation Documents'. Record URLs only.",
+     "verify": "file title names this product",
+     "pitfalls": [],
+     "not_available_when": "rare"
+    },
+    "photometry": {
+     "steps": [
+      {
+       "do": "read",
+       "css": ".js-files-support",
+       "attr": "data-initial-data",
+       "json_select": {
+        "groups": "list",
+        "label_key": "category",
+        "label": "^Photometry Files$",
+        "items": "files",
+        "values": "file.url"
+       }
+      }
+     ],
+     "instructions": "Section 'Downloads' (#downloads). JSON in data-initial-data of .js-files-support: list[].category, files[].title, files[].file.url (/files/view-file/supportfiles/...). Category 'Photometry Files' (IES). Record URLs only.",
+     "verify": "file title names this product",
+     "pitfalls": [],
+     "not_available_when": "rare"
+    },
+    "drawing_cad": {
+     "steps": [
+      {
+       "do": "read",
+       "css": ".js-files-support",
+       "attr": "data-initial-data",
+       "json_select": {
+        "groups": "list",
+        "label_key": "category",
+        "label": "^BIM/CAD Files$",
+        "items": "files",
+        "values": "file.url"
+       }
+      }
+     ],
+     "instructions": "Section 'Downloads' (#downloads). JSON in data-initial-data of .js-files-support: list[].category, files[].title, files[].file.url (/files/view-file/supportfiles/...). Category 'BIM/CAD Files' (Revit). Record URLs only.",
+     "verify": "file title names this product",
+     "pitfalls": [],
+     "not_available_when": "some products"
+    },
+    "other_docs": {
+     "steps": [
+      {
+       "do": "read",
+       "css": ".js-files-support",
+       "attr": "data-initial-data",
+       "json_select": {
+        "groups": "list",
+        "label_key": "category",
+        "label": "^Other Files$",
+        "items": "files",
+        "values": "file.url"
+       }
+      }
+     ],
+     "instructions": "Section 'Downloads' (#downloads). JSON in data-initial-data of .js-files-support: list[].category, files[].title, files[].file.url (/files/view-file/supportfiles/...). Category 'Other Files' (compliance references, lookbooks, layout summaries). Record URLs only.",
+     "verify": "file title names this product",
+     "pitfalls": [],
+     "not_available_when": "some products"
+    },
+    "catalog": {
+     "steps": [
+      {
+       "do": "read",
+       "css": ".js-files-support",
+       "attr": "data-initial-data",
+       "json_select": {
+        "groups": "list",
+        "label_key": "category",
+        "label": "^Other Files$",
+        "items": "files",
+        "item_key": "title",
+        "item_label": "catalog|catalogue|brochure",
+        "values": "file.url"
+       }
+      }
+     ],
+     "instructions": "Section 'Downloads' (#downloads), group 'Other Files': the row titled '<Family> | Product Catalog | Fluxwerx' (digital catalog / brochure spreads PDF). Record URL only.",
+     "verify": "file title names this product's family and 'Product Catalog'",
+     "pitfalls": [
+      "'Look Book' rows are project imagery, not the catalog",
+      "catalogs are shared per family (Notch 1/2/4, Lines, Profile/Profile Mini)"
+     ],
+     "not_available_when": "family with no catalog row (e.g. Fold, Inbox, Portal, Speak)"
+    }
+   }
+  }
+ ]
+}

@@ -1,0 +1,22 @@
+{
+ "recipe": "manufacturers/barronltg.com/03_survey/output/barronltg.com.json",
+ "sample": 28,
+ "page_type": "server_html",
+ "fields": {
+  "sku": "28/28 proven",
+  "name": "28/28 proven",
+  "category": "28/28 proven",
+  "image": "0/28 not_found_on_sample",
+  "specs": "11/28 partial",
+  "spec_sheet": "28/28 proven",
+  "installation": "4/28 partial",
+  "manual": "3/28 partial",
+  "drawing_cad": "12/28 partial",
+  "certificate": "0/28 not_found_on_sample",
+  "sds": "0/28 not_found_on_sample",
+  "catalog": "5/28 partial",
+  "lifecycle": "0/28 not_found_on_sample",
+  "children": "0/28 not_found_on_sample",
+  "etim": "0/28 not_found_on_sample"
+ }
+}

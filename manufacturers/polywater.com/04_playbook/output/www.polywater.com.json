@@ -1,0 +1,172 @@
+{
+ "site": "https://www.polywater.com",
+ "learned": "2026-12-11, sample gap lead agent (fixed proxy, playwright_proxy browser). Written from the 03 recipe (39 sampled /en/ + /it/ product pages, cached from the browser) and a walk-through of the AFT, Prelube 2000, UPR, BonDuit (it), ZipSeal and Type S-1 pages plus the /en/products/lubricants listing. WordPress site: every product page has the same template; documents sit in the 'Related Resources' accordion (#singleProductRelatedResourcesPanel), grouped Product Information / Technical Information (Italian: Informazioni sul prodotto / Informazioni tecniche). Technical data sheets are mostly HTML landing pages under /<lang>/technical-data-sheet/<slug>/ (a few are direct PDFs under /wp-content/uploads/); links only.",
+ "navigation": {
+  "start": [
+   "https://www.polywater.com/en/products/"
+  ],
+  "product_links": {
+   "do": "read",
+   "css": "a[href*='/product/']",
+   "attr": "href",
+   "all": true
+  },
+  "instructions": "Products menu -> a category (lubricants, cleaners, sealants...) lists product cards; each card links to /<lang>/product/<slug>/. The product-sitemap.xml lists every product page per locale. Never compose a URL. Robots disallows the Polywater G, A and PR product pages: never open them.",
+  "not_products": [
+   "/sds/",
+   "/technical-data-sheet/",
+   "/resource/",
+   "/knowledge-hub/",
+   "/pull-planner"
+  ]
+ },
+ "variants": [
+  {
+   "name": "category_listing",
+   "match": {
+    "url": "/products/[a-z-]+",
+    "css": "h1"
+   },
+   "children_kind": "listed",
+   "fields": {
+    "name": {
+     "steps": [
+      {
+       "do": "read",
+       "css": "h1"
+      }
+     ],
+     "instructions": "The listing heading (e.g. 'Lubricants'). A category page, not a product: it has no data sheet, description block or Related Resources."
+    },
+    "children": {
+     "steps": [
+      {
+       "do": "read",
+       "css": "a[href*='/product/']",
+       "attr": "href",
+       "all": true,
+       "optional": true
+      }
+     ],
+     "instructions": "Product cards on the listing; each links to a /product/ page. Filters (?industry=) only narrow the cards."
+    }
+   }
+  },
+  {
+   "name": "product",
+   "match": {
+    "url": "/product/[a-z0-9-]+",
+    "css": "h1"
+   },
+   "fields": {
+    "name": {
+     "steps": [
+      {
+       "do": "read",
+       "css": "h1"
+      }
+     ],
+     "instructions": "The large heading at the top of the product hero, e.g. 'Polywater® AFT™ Spray Foam Sealant'. Not the browser tab title."
+    },
+    "sku": {
+     "steps": [
+      {
+       "do": "read",
+       "css": "h1",
+       "extract": "Polywater\\W*\\s*(?:Type\\s+)?([A-Z0-9][A-Za-z0-9-]*(?:\\s+\\d+)?)",
+       "optional": true
+      }
+     ],
+     "sku_kind": "series",
+     "instructions": "Not published: product pages show no orderable catalog number (part numbers are only in the data sheet / flyer). The product line code in the heading (AFT, F, Prelube 2000, Type HP...) is the series.",
+     "not_available_when": "every page: no catalog number printed"
+    },
+    "image": {
+     "steps": [
+      {
+       "do": "read",
+       "css": "meta[property='og:image']",
+       "attr": "content"
+      }
+     ],
+     "instructions": "The first hero-slider photo; same URL as the og:image meta tag (wp-content/uploads). Not the video thumbnails under Related Resources."
+    },
+    "description": {
+     "steps": [
+      {
+       "do": "read",
+       "css": ".pxblock--featured-product-slider__content .wysiwyg h2, .pxblock--featured-product-slider__content .wysiwyg p:not(:has(button)):not(:has(a.button))",
+       "all": true
+      }
+     ],
+     "instructions": "Text under the product heading: a bold one-line summary (h2) then 1-3 paragraphs, ending above the 'Request a Quote' / 'How to Buy' buttons. Do not take the 'Overview' feature tiles.",
+     "not_available_when": "never seen missing on 39 sampled pages"
+    },
+    "spec_sheet": {
+     "steps": [
+      {
+       "do": "read",
+       "css": "#singleProductRelatedResourcesPanel a[href*='/technical-data-sheet/'], #singleProductRelatedResourcesPanel a[href*='TDS'], #singleProductRelatedResourcesPanel a[href*='_tds'], #singleProductRelatedResourcesPanel a:-soup-contains('Technical Data Sheet', 'Tech Data Sheet', 'Technical Brief', 'Scheda tecnica')",
+       "attr": "href",
+       "all": true,
+       "optional": true
+      }
+     ],
+     "instructions": "Related Resources > Technical Information (Italian: Informazioni tecniche) > 'Technical Data Sheet' / 'Scheda tecnica' / 'Technical Brief'. Usually an HTML page /<lang>/technical-data-sheet/<slug>/ that shows the sheet; some products link the PDF directly (wp-content/uploads/...TDS.pdf). Links only. SDS and Product Flyer are not the spec sheet.",
+     "verify": "the link title names a technical data sheet for this product line",
+     "not_available_when": "wipes, towels, kits and some cleaners publish only SDS + flyer",
+     "pitfalls": [
+      "html-only replay: a `label` regex matches the whole <p> group (all links pass), so the route selects by href / link text instead"
+     ]
+    },
+    "installation": {
+     "steps": [
+      {
+       "do": "read",
+       "css": "#singleProductRelatedResourcesPanel a:-soup-contains('nstruction', 'struzioni', 'Installation', 'Guida all', 'Guide')",
+       "attr": "href",
+       "all": true,
+       "optional": true
+      }
+     ],
+     "instructions": "Related Resources > Technical Information: 'Application Instructions', 'Use Instructions', '... Installation Guide' (Italian 'Istruzioni per l'applicazione', 'Guida all'applicazione'). Links only; videos are not documents.",
+     "not_available_when": "many products: no instructions document",
+     "pitfalls": [
+      "html-only replay: a `label` regex matches the whole <p> group (all links pass), so the route selects by href / link text instead"
+     ]
+    },
+    "certificate": {
+     "steps": [
+      {
+       "do": "read",
+       "css": "#singleProductRelatedResourcesPanel a:-soup-contains('UL ', ' UL', 'CSA', 'ertific', 'ompliance', 'onformit', 'eclaration', 'ichiarazione', 'RoHS', 'REACH', 'Approval', 'Approvazione', 'Approvazioni', 'NSF')",
+       "attr": "href",
+       "all": true,
+       "optional": true
+      }
+     ],
+     "instructions": "Related Resources: links titled UL ... Report / Certificate, CSA, compliance or declaration (e.g. 'UL 746A Recognition Test Report' on BonDuit). Links only. Also third-party approvals (e.g. 'Salisbury Approval for RBG'). Includes 'Cable Manufacturer Approvals' / 'Approvazioni dei produttori di cavi' and NSF/ANSI 61 listings.",
+     "not_available_when": "most products publish none",
+     "pitfalls": [
+      "html-only replay: a `label` regex matches the whole <p> group (all links pass), so the route selects by href / link text instead"
+     ]
+    },
+    "sds": {
+     "steps": [
+      {
+       "do": "read",
+       "css": "#singleProductRelatedResourcesPanel a[href*='/sds/']",
+       "attr": "href",
+       "all": true,
+       "optional": true
+      }
+     ],
+     "instructions": "Related Resources > Product Information: 'SDS' (one per grade/package). The 'SDS' menu link in the header is site-wide: skip it.",
+     "pitfalls": [
+      "html-only replay: a `label` regex matches the whole <p> group (all links pass), so the route selects by href / link text instead"
+     ]
+    }
+   }
+  }
+ ]
+}

@@ -1,0 +1,938 @@
+{
+ "report": {
+  "site": "https://lsicorp.com",
+  "pages": 7,
+  "unmatched_pages": [],
+  "variants": {
+   "product": {
+    "pages": 7,
+    "fields": {
+     "sku": "7/7",
+     "name": "7/7",
+     "description": "7/7",
+     "category": "7/7",
+     "image": "7/7",
+     "specs": "7/7",
+     "lumens": "4/7",
+     "cct": "4/7",
+     "spec_sheet": "7/7",
+     "installation": "6/7",
+     "brochure": "4/7",
+     "ies": "4/7",
+     "bim": "4/7",
+     "sensors": "4/7"
+    }
+   }
+  },
+  "failing": {
+   "product.lumens": [
+    {
+     "page": "https://lsicorp.com/lighting/product/16amp-power-pack/",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    },
+    {
+     "page": "https://lsicorp.com/lighting/product/4-round-straight-steel-direct-burial-pole/",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    },
+    {
+     "page": "https://lsicorp.com/lighting/product/15-16-inch-t-bar-surface-mounting-clip-for-deep-tile/",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    }
+   ],
+   "product.cct": [
+    {
+     "page": "https://lsicorp.com/lighting/product/16amp-power-pack/",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    },
+    {
+     "page": "https://lsicorp.com/lighting/product/4-round-straight-steel-direct-burial-pole/",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    },
+    {
+     "page": "https://lsicorp.com/lighting/product/15-16-inch-t-bar-surface-mounting-clip-for-deep-tile/",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    }
+   ],
+   "product.installation": [
+    {
+     "page": "https://lsicorp.com/lighting/product/16amp-power-pack/",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    }
+   ],
+   "product.brochure": [
+    {
+     "page": "https://lsicorp.com/lighting/product/16amp-power-pack/",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    },
+    {
+     "page": "https://lsicorp.com/lighting/product/advantage-linear/",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    },
+    {
+     "page": "https://lsicorp.com/lighting/product/commercial-bollard-2/",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    }
+   ],
+   "product.ies": [
+    {
+     "page": "https://lsicorp.com/lighting/product/16amp-power-pack/",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    },
+    {
+     "page": "https://lsicorp.com/lighting/product/4-round-straight-steel-direct-burial-pole/",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    },
+    {
+     "page": "https://lsicorp.com/lighting/product/15-16-inch-t-bar-surface-mounting-clip-for-deep-tile/",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    }
+   ],
+   "product.bim": [
+    {
+     "page": "https://lsicorp.com/lighting/product/16amp-power-pack/",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    },
+    {
+     "page": "https://lsicorp.com/lighting/product/4-round-straight-steel-direct-burial-pole/",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    },
+    {
+     "page": "https://lsicorp.com/lighting/product/15-16-inch-t-bar-surface-mounting-clip-for-deep-tile/",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    }
+   ],
+   "product.sensors": [
+    {
+     "page": "https://lsicorp.com/lighting/product/4-round-straight-steel-direct-burial-pole/",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    },
+    {
+     "page": "https://lsicorp.com/lighting/product/15-16-inch-t-bar-surface-mounting-clip-for-deep-tile/",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    },
+    {
+     "page": "https://lsicorp.com/lighting/product/commercial-bollard-2/",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    }
+   ]
+  },
+  "missing_instructions": [],
+  "html_only": true,
+  "page_and_robots_requests": 0,
+  "stopped": "",
+  "unattempted": 0,
+  "families": {},
+  "parts_with_parent": 0,
+  "spec_sources": {
+   "linked_spec_sheet_unproven": 7
+  }
+ },
+ "results": [
+  {
+   "url": "https://lsicorp.com/lighting/product/advantage-high-bay/",
+   "variant": "product",
+   "children_kind": null,
+   "fields": {
+    "sku": [
+     "AHB"
+    ],
+    "name": [
+     "Advantage Series High Bay"
+    ],
+    "description": [
+     "The Advantage Series High Bay is the commercial-grade LED fixture designed to help budget-minded facility managers optimize the illumination in their high bay work environments, enhance safety and lower their energy costs.  This high-quality unit is compact for easy installation and delivers outstanding output for general industrial applications at an affordable price point.  End users can further take advantage of savings with the addition of occupancy and daylight harvesting sensor options.",
+     "Ideal Applications: Warehouse lighting, distribution center lighting, gym lighting, automotive service bay lighting, factory lighting",
+     "Who sells our products? Various lighting sales agents, lighting manufacturer’s representatives, lighting distributors.  See our Sales Representative Locator ."
+    ],
+    "category": [
+     "Indoor Lighting",
+     "Industrial",
+     "High Bay Warehouse Lighting"
+    ],
+    "image": [
+     "https://lsicorp.com/lighting/wp-content/uploads/sites/2/images/products/AHB_1200x1200-72dpi.jpg",
+     "https://lsicorp.com/lighting/wp-content/uploads/sites/2/images/products/AHB-2_1200x1200-72dpi.jpg",
+     "https://lsicorp.com/lighting/wp-content/uploads/sites/2/48L-60L-4FT-5-scaled.jpg",
+     "https://lsicorp.com/lighting/wp-content/uploads/sites/2/48L-60L-4FT-4-scaled.jpg",
+     "https://lsicorp.com/lighting/wp-content/uploads/sites/2/48L-60L-4FT-3-scaled.jpg",
+     "https://lsicorp.com/lighting/wp-content/uploads/sites/2/48L-60L-4FT-2-scaled.jpg",
+     "https://lsicorp.com/lighting/wp-content/uploads/sites/2/ahb-QCMS35-Sensor-026-LR.jpg",
+     "https://lsicorp.com/lighting/wp-content/uploads/sites/2/ahb-QCMS35-Sensor-072-HR.png"
+    ],
+    "specs": [
+     "Available in 4000K or 5000K",
+     "Available in 2ft (18L, 24L, 30L) 4ft (48L, 60L)",
+     "2ft (18L, 24L, 30L)",
+     "4ft (48L, 60L)",
+     "Standard mounting with included V hooks",
+     "Optional external or integral passive infrared occupancy sensor available",
+     "Optional integral Bluetooth programmable daylight harvesting sensor available",
+     "Pendant mount options available",
+     "Complete Warranty Terms",
+     "List for UL 1598 and UL 8750",
+     "Suitable for damp locations",
+     "State of California Title 24 compliant",
+     "DLC qualified product. Not all versions of this product may be DLC qualified. Please check the DLC Qualified Products List at www.designlights.org/QPL to confirm which versions are qualified.",
+     "60000",
+     "18000",
+     "External PIR Sensor",
+     "Integral PIR Sensor",
+     "Integral PIR/Daylight Harvesting Sensor",
+     "4000",
+     "5000"
+    ],
+    "lumens": [
+     "60000",
+     "18000"
+    ],
+    "cct": [
+     "4000",
+     "5000"
+    ],
+    "spec_sheet": [
+     "https://lsicorp.com/lighting/wp-content/uploads/sites/2/AHB-Gen2-Specsheet-102825.pdf",
+     "https://lsicorp.com/lighting/wp-content/uploads/sites/2/documents/products/AHB-Specsheet-Gen-1-Public.pdf",
+     "https://lsicorp.com/lighting/wp-content/uploads/sites/2/documents/products/ahb_oms_sensor_specsheet.pdf",
+     "https://lsicorp.com/lighting/wp-content/uploads/sites/2/QCMS35-specsheet.pdf",
+     "https://lsicorp.com/lighting/wp-content/uploads/sites/2/QCALBMSD35-specsheet.pdf",
+     "https://lsicorp.com/lighting/wp-content/uploads/sites/2/IMSBTxL-Specsheet.pdf"
+    ],
+    "installation": [
+     "https://lsicorp.com/lighting/wp-content/uploads/sites/2/documents/products/AHB Installation Guide.pdf",
+     "https://lsicorp.com/lighting/wp-content/uploads/sites/2/documents/products/LSI-HighBay-Position-Guide-111025.pdf"
+    ],
+    "brochure": [
+     "https://lsicorp.com/lighting/wp-content/uploads/sites/2/2020/10/Warehouse_Brochure.pdf"
+    ],
+    "ies": [
+     "https://lsicorp.com/lighting/wp-content/uploads/sites/2/TDS/TDS_IES_Files/AHB_Photometric_Files.zip"
+    ],
+    "bim": [
+     "https://productsite.bimobject.com/en-US/embed/lsi-industries/product/lsi-ahb/lsi-industries-1"
+    ],
+    "sensors": [
+     "External PIR Sensor",
+     "Integral PIR Sensor",
+     "Integral PIR/Daylight Harvesting Sensor"
+    ]
+   },
+   "trace": {
+    "sku": [
+     "read ok"
+    ],
+    "name": [
+     "read ok"
+    ],
+    "description": [
+     "read ok"
+    ],
+    "category": [
+     "read ok"
+    ],
+    "image": [
+     "read ok"
+    ],
+    "specs": [
+     "read ok"
+    ],
+    "lumens": [
+     "read ok"
+    ],
+    "cct": [
+     "read ok"
+    ],
+    "spec_sheet": [
+     "read ok"
+    ],
+    "installation": [
+     "read ok"
+    ],
+    "brochure": [
+     "read ok"
+    ],
+    "ies": [
+     "read ok"
+    ],
+    "bim": [
+     "read ok"
+    ],
+    "sensors": [
+     "read ok"
+    ]
+   },
+   "spec_source": {
+    "source": "linked_spec_sheet_unproven",
+    "url": "https://lsicorp.com/lighting/wp-content/uploads/sites/2/AHB-Gen2-Specsheet-102825.pdf"
+   }
+  },
+  {
+   "url": "https://lsicorp.com/lighting/product/16amp-power-pack/",
+   "variant": "product",
+   "children_kind": null,
+   "fields": {
+    "sku": [
+     "AL-16A-PP"
+    ],
+    "name": [
+     "AirLink Indoor 16AMP Power Pack"
+    ],
+    "description": [
+     "The 16AMP power pack is a radio frequency (RF) device that controls up to 16A of general-purpose load based on input from wireless switches and ceiling-mounted wireless occupancy and daylight sensors. An optional low-voltage dry contact closure output is available to communicate occupancy status to 3rd-party systems such as HVAC controllers. Communication with RF input devices, such as wireless switches and ceiling-mounted wireless sensors, is accomplished using Lutron Clear Connect RF Technology."
+    ],
+    "category": [
+     "Discontinued"
+    ],
+    "image": [
+     "https://lsicorp.com/lighting/wp-content/uploads/sites/2/1577723393-al-16a-pp.png"
+    ],
+    "specs": [
+     "Receives wireless inputs from up to 10 wireless switches, 10 ceiling-mounted wireless occupancy/vacancy sensors & 1 ceiling-mounted wireless daylight sensor",
+     "Capable of switching 16A of general-purpose loads.",
+     "LED status indicator shows current load status & provides programming feedback.",
+     "Power failure memory: If power is interrupted, connected loads will return to the previous level prior to interruption.",
+     "Daylighting can be overriden by pressing the ON button on any associated wireless switch. Daylighting is re-enabled after 2 hours or after the room become unoccupie",
+     "Mounts to a junction box through a standard half-inch (NPT trade size) knockout.",
+     "Optional low-voltage dry contact closure output provides integration to building management systems, HVAC, VAV, etc.",
+     "Power Pack"
+    ],
+    "lumens": [],
+    "cct": [],
+    "spec_sheet": [
+     "https://lsicorp.com/lighting/wp-content/uploads/sites/2/documents/products/AL-16A-PP-power-pack-specsheet.pdf"
+    ],
+    "installation": [],
+    "brochure": [],
+    "ies": [],
+    "bim": [],
+    "sensors": [
+     "Power Pack"
+    ]
+   },
+   "trace": {
+    "sku": [
+     "read ok"
+    ],
+    "name": [
+     "read ok"
+    ],
+    "description": [
+     "read ok"
+    ],
+    "category": [
+     "read ok"
+    ],
+    "image": [
+     "read ok"
+    ],
+    "specs": [
+     "read ok"
+    ],
+    "lumens": [
+     "read FAIL no matching HTML value"
+    ],
+    "cct": [
+     "read FAIL no matching HTML value"
+    ],
+    "spec_sheet": [
+     "read ok"
+    ],
+    "installation": [
+     "read FAIL no matching HTML value"
+    ],
+    "brochure": [
+     "read FAIL no matching HTML value"
+    ],
+    "ies": [
+     "read FAIL no matching HTML value"
+    ],
+    "bim": [
+     "read FAIL no matching HTML value"
+    ],
+    "sensors": [
+     "read ok"
+    ]
+   },
+   "spec_source": {
+    "source": "linked_spec_sheet_unproven",
+    "url": "https://lsicorp.com/lighting/wp-content/uploads/sites/2/documents/products/AL-16A-PP-power-pack-specsheet.pdf"
+   }
+  },
+  {
+   "url": "https://lsicorp.com/lighting/product/4-round-straight-steel-direct-burial-pole/",
+   "variant": "product",
+   "children_kind": null,
+   "fields": {
+    "sku": [
+     "4RPDB/5RPDB"
+    ],
+    "name": [
+     "Round Straight Steel – Direct Burial Pole"
+    ],
+    "description": [
+     "LSI Lighting Solutions offers a full line of poles and brackets to complete your lighting assembly. We apply the same high-quality standards to our outdoor lighting poles and brackets as we do our lighting fixtures."
+    ],
+    "category": [
+     "Light Poles, Pole Bases, and Brackets",
+     "Steel Poles"
+    ],
+    "image": [
+     "https://lsicorp.com/lighting/wp-content/uploads/sites/2/images/products/5rpdb-image.png"
+    ],
+    "specs": [
+     "Direct Burial steel straight 5″ square poles.",
+     "Pole shaft is electro-welded ASTM-A500 Grade C steel tubing with a minimum yield strength of 50,000 psi.",
+     "Multiple high-strength pipe tenon mount steel poles available.",
+     "Standard hand-hole location is 12” above ground line.",
+     "Every pole is provided with the DuraGrip® Protection System and a 5-year limited warranty. NOTE: This warranty only applies to the exterior finish.",
+     "When the top-of-the line DuraGrip® Plus Protection System is selected, in addition to the DuraGrip® Protection System, a non-porous, automotive grade corrosion coating is applied to the lower portion of the pole interior, sealing and further protecting it from corrosion. This option extends the limited warranty to 7 years. NOTE: This warranty only applies to the exterior finish.",
+     "For structural warranty information click here: Link"
+    ],
+    "lumens": [],
+    "cct": [],
+    "spec_sheet": [
+     "https://lsicorp.com/lighting/wp-content/uploads/sites/2/documents/products/steel-round-directburial-specsheet.pdf",
+     "https://lsicorp.com/lighting/wp-content/uploads/sites/2/2020/05/updated-windspeedmap-datasheet.pdf"
+    ],
+    "installation": [
+     "https://lsicorp.com/lighting/wp-content/uploads/sites/2/documents/products/pole-basics-final.pdf",
+     "https://lsicorp.com/lighting/wp-content/uploads/sites/2/2020/10/LSI-Pole-Vibration-AppGuidelines.pdf"
+    ],
+    "brochure": [
+     "https://lsicorp.com/lighting/wp-content/uploads/sites/2/all/Poles-brochure.pdf",
+     "https://lsicorp.com/lighting/wp-content/uploads/sites/2/2021/01/DuraGrip-Flyer.pdf"
+    ],
+    "ies": [],
+    "bim": [],
+    "sensors": []
+   },
+   "trace": {
+    "sku": [
+     "read ok"
+    ],
+    "name": [
+     "read ok"
+    ],
+    "description": [
+     "read ok"
+    ],
+    "category": [
+     "read ok"
+    ],
+    "image": [
+     "read ok"
+    ],
+    "specs": [
+     "read ok"
+    ],
+    "lumens": [
+     "read FAIL no matching HTML value"
+    ],
+    "cct": [
+     "read FAIL no matching HTML value"
+    ],
+    "spec_sheet": [
+     "read ok"
+    ],
+    "installation": [
+     "read ok"
+    ],
+    "brochure": [
+     "read ok"
+    ],
+    "ies": [
+     "read FAIL no matching HTML value"
+    ],
+    "bim": [
+     "read FAIL no matching HTML value"
+    ],
+    "sensors": [
+     "read FAIL no matching HTML value"
+    ]
+   },
+   "spec_source": {
+    "source": "linked_spec_sheet_unproven",
+    "url": "https://lsicorp.com/lighting/wp-content/uploads/sites/2/documents/products/steel-round-directburial-specsheet.pdf"
+   }
+  },
+  {
+   "url": "https://lsicorp.com/lighting/product/15-16-inch-t-bar-surface-mounting-clip-for-deep-tile/",
+   "variant": "product",
+   "children_kind": null,
+   "fields": {
+    "sku": [
+     "DTBMC"
+    ],
+    "name": [
+     "15/16 Inch T-Bar Surface Mounting Clip for Deep Tile"
+    ],
+    "description": [
+     "The 15/16 Inch T-Bar Surface Mounting Clip for Deep Tile provides a convenient solution for surface mounting track sections directly to a 15/16″ T-bar grid with deep tile.",
+     "The clip fits into the channel along the backside of the track, creating a secure mounting connection without requiring additional mounting hardware.",
+     "Clips may be spaced up to 4′ apart to provide flexible installation for track runs.",
+     "Designed for use with the TR 2 Two-Circuit Track System ."
+    ],
+    "category": [
+     "Indoor Lighting",
+     "Commercial",
+     "Track",
+     "Components & Accessories"
+    ],
+    "image": [
+     "https://lsicorp.com/lighting/wp-content/uploads/sites/2/W37X-scaled.png"
+    ],
+    "specs": [
+     "Designed for use with the TR 2 Two-Circuit Track System",
+     "Surface mounts track sections directly to deep 15/16″ T-bar grids",
+     "Fits into the channel along the backside of the track",
+     "Clips may be spaced up to 4′ apart"
+    ],
+    "lumens": [],
+    "cct": [],
+    "spec_sheet": [
+     "https://lsicorp.com/lighting/wp-content/uploads/sites/2/TR2-Specsheet-111226.pdf"
+    ],
+    "installation": [
+     "https://lsicorp.com/lighting/wp-content/uploads/sites/2/Track-System-Install-Guide-100726.pdf"
+    ],
+    "brochure": [
+     "https://lsicorp.com/lighting/wp-content/uploads/sites/2/LSI-Track-Lighting_Sell-Sheet.pdf"
+    ],
+    "ies": [],
+    "bim": [],
+    "sensors": []
+   },
+   "trace": {
+    "sku": [
+     "read ok"
+    ],
+    "name": [
+     "read ok"
+    ],
+    "description": [
+     "read ok"
+    ],
+    "category": [
+     "read ok"
+    ],
+    "image": [
+     "read ok"
+    ],
+    "specs": [
+     "read ok"
+    ],
+    "lumens": [
+     "read FAIL no matching HTML value"
+    ],
+    "cct": [
+     "read FAIL no matching HTML value"
+    ],
+    "spec_sheet": [
+     "read ok"
+    ],
+    "installation": [
+     "read ok"
+    ],
+    "brochure": [
+     "read ok"
+    ],
+    "ies": [
+     "read FAIL no matching HTML value"
+    ],
+    "bim": [
+     "read FAIL no matching HTML value"
+    ],
+    "sensors": [
+     "read FAIL no matching HTML value"
+    ]
+   },
+   "spec_source": {
+    "source": "linked_spec_sheet_unproven",
+    "url": "https://lsicorp.com/lighting/wp-content/uploads/sites/2/TR2-Specsheet-111226.pdf"
+   }
+  },
+  {
+   "url": "https://lsicorp.com/lighting/product/advantage-linear/",
+   "variant": "product",
+   "children_kind": null,
+   "fields": {
+    "sku": [
+     "ALN"
+    ],
+    "name": [
+     "Advantage Linear"
+    ],
+    "description": [
+     "Advantage Linear ( ALN ) is an affordable, contractor-friendly linear offering.  With a sleek profile, Advantage Linear is ideal for shallow plenum installations. With integrated field selectability , CCT and lumen output settings can be changed at any time with the flick of a switch.",
+     "The quick-ship ready ALN provides light outputs up to 9,200 lumens and is available in 2ft., 4ft., 6ft., and 8ft. lengths.",
+     "ALN covers a broad range of mounting options including recessed, surface, stem or cable suspension . Quick controls ( LLLC ) ensure compliance to the latest building codes and maximize energy savings.",
+     "Options for ALN include factory- integrated or remote battery backup for standby lighting and various mounting accessories.",
+     "ALN is UL listed for 120-347V input voltage. ALN complies with Trade Agreements Act (TAA) requirements and is DLC listed for State and Utility rebates where available."
+    ],
+    "category": [
+     "Indoor Lighting",
+     "Commercial",
+     "Commercial Linears"
+    ],
+    "image": [
+     "https://lsicorp.com/lighting/wp-content/uploads/sites/2/ALN-product-image-2-8.png",
+     "https://lsicorp.com/lighting/wp-content/uploads/sites/2/aln-surface-box-042-web.jpg",
+     "https://lsicorp.com/lighting/wp-content/uploads/sites/2/aln-surface-box-018-web.jpg",
+     "https://lsicorp.com/lighting/wp-content/uploads/sites/2/aln-surface-box-009-web.jpg",
+     "https://lsicorp.com/lighting/wp-content/uploads/sites/2/aln-surface-box-010-web.jpg",
+     "https://lsicorp.com/lighting/wp-content/uploads/sites/2/aln-surface-box-007-web.jpg",
+     "https://lsicorp.com/lighting/wp-content/uploads/sites/2/ALN-4FT-3-4-Top-Right-web.jpg",
+     "https://lsicorp.com/lighting/wp-content/uploads/sites/2/ALN-4FT-Bottom-View-web.jpg",
+     "https://lsicorp.com/lighting/wp-content/uploads/sites/2/ALN-4FT-ISO-Bottom-web.jpg",
+     "https://lsicorp.com/lighting/wp-content/uploads/sites/2/ALN-4FT-Front-View-web.jpg",
+     "https://lsicorp.com/lighting/wp-content/uploads/sites/2/aln-surface-box-051-web.jpg",
+     "https://lsicorp.com/lighting/wp-content/uploads/sites/2/aln-surface-box-047-web.jpg"
+    ],
+    "specs": [
+     "9,200",
+     "1,200",
+     "AirLink Blue",
+     "3500K",
+     "4000K",
+     "5000K"
+    ],
+    "lumens": [
+     "9,200",
+     "1,200"
+    ],
+    "cct": [
+     "3500K",
+     "4000K",
+     "5000K"
+    ],
+    "spec_sheet": [
+     "https://lsicorp.com/lighting/wp-content/uploads/sites/2/ALN-Field-Selectable-Specification-Sheet.pdf",
+     "https://lsicorp.com/lighting/wp-content/uploads/sites/2/ALN-Specsheet.pdf"
+    ],
+    "installation": [
+     "https://lsicorp.com/lighting/wp-content/uploads/sites/2/ALN-Recessed-Install-Guide.pdf",
+     "https://lsicorp.com/lighting/wp-content/uploads/sites/2/ALN-Surface-Stem-Suspension-Install-Guide.pdf",
+     "https://lsicorp.com/lighting/wp-content/uploads/sites/2/documents/products/em-high-voltage-install.pdf",
+     "https://lsicorp.com/lighting/wp-content/uploads/sites/2/Flange-Kit-Installation-Instructions.pdf",
+     "https://lsicorp.com/lighting/wp-content/uploads/sites/2/ALN-Continuous-Run-Installation-Instructions.pdf"
+    ],
+    "brochure": [],
+    "ies": [
+     "https://lsicorp.com/lighting/wp-content/uploads/sites/2/TDS/TDS_IES_Files/ALN_FS1_Photometric_Files.zip",
+     "https://lsicorp.com/lighting/wp-content/uploads/sites/2/TDS/TDS_IES_Files/ALN_Photometric_files.zip"
+    ],
+    "bim": [
+     "https://productsite.bimobject.com/en-US/embed/lsi-industries/product/lsi-aln/lsi-industries-1"
+    ],
+    "sensors": [
+     "AirLink Blue"
+    ]
+   },
+   "trace": {
+    "sku": [
+     "read ok"
+    ],
+    "name": [
+     "read ok"
+    ],
+    "description": [
+     "read ok"
+    ],
+    "category": [
+     "read ok"
+    ],
+    "image": [
+     "read ok"
+    ],
+    "specs": [
+     "read ok"
+    ],
+    "lumens": [
+     "read ok"
+    ],
+    "cct": [
+     "read ok"
+    ],
+    "spec_sheet": [
+     "read ok"
+    ],
+    "installation": [
+     "read ok"
+    ],
+    "brochure": [
+     "read FAIL no matching HTML value"
+    ],
+    "ies": [
+     "read ok"
+    ],
+    "bim": [
+     "read ok"
+    ],
+    "sensors": [
+     "read ok"
+    ]
+   },
+   "spec_source": {
+    "source": "linked_spec_sheet_unproven",
+    "url": "https://lsicorp.com/lighting/wp-content/uploads/sites/2/ALN-Field-Selectable-Specification-Sheet.pdf"
+   }
+  },
+  {
+   "url": "https://lsicorp.com/lighting/product/commercial-bollard-2/",
+   "variant": "product",
+   "children_kind": null,
+   "fields": {
+    "sku": [
+     "CBR8"
+    ],
+    "name": [
+     "Commercial Bollard"
+    ],
+    "description": [
+     "The CBR8 Commercial Bollard is a commercial-grade LED Bollard designed for retrofits and new construction. Recommended for a wide variety of commercial and industrial applications, such as parking lots, strip malls, automotive dealerships and for general low-level lighting. Multiple CCTs, lumen packages and distributions are available to meet most lighting requirements."
+    ],
+    "category": [
+     "Outdoor Lighting",
+     "Lighted Bollards"
+    ],
+    "image": [
+     "https://lsicorp.com/lighting/wp-content/uploads/sites/2/Flat-Top-CBR8.png",
+     "https://lsicorp.com/lighting/wp-content/uploads/sites/2/Dome-Top-CBR8.png",
+     "https://lsicorp.com/lighting/wp-content/uploads/sites/2/Flat-Top-CBR8-with-Louver.png",
+     "https://lsicorp.com/lighting/wp-content/uploads/sites/2/Dome-Top-CBR8-with-Louver.png",
+     "https://lsicorp.com/lighting/wp-content/uploads/sites/2/CBR8-Application-Shot-.png"
+    ],
+    "specs": [
+     "8” dia housing with standard height of 36”",
+     "Cone reflector with optional louvers",
+     "Two paint finishes:  Black or Bronze",
+     "3000, 4000 & 5000k CCT",
+     "0-10V dimming drivers",
+     "5-year warranty",
+     "4000",
+     "2000",
+     "3000",
+     "5000"
+    ],
+    "lumens": [
+     "4000",
+     "2000"
+    ],
+    "cct": [
+     "3000",
+     "4000",
+     "5000"
+    ],
+    "spec_sheet": [
+     "https://lsicorp.com/lighting/wp-content/uploads/sites/2/documents/products/CBR8-Specsheet-With-Louvers.pdf"
+    ],
+    "installation": [
+     "https://lsicorp.com/lighting/wp-content/uploads/sites/2/documents/products/cbr8-installation.pdf"
+    ],
+    "brochure": [],
+    "ies": [
+     "https://lsicorp.com/lighting/wp-content/uploads/sites/2/TDS/TDS_IES_Files/CBR8_photometric_files.zip"
+    ],
+    "bim": [
+     "https://productsite.bimobject.com/en-US/embed/lsi-industries/product/lsi-cbr8/lsi-industries-1"
+    ],
+    "sensors": []
+   },
+   "trace": {
+    "sku": [
+     "read ok"
+    ],
+    "name": [
+     "read ok"
+    ],
+    "description": [
+     "read ok"
+    ],
+    "category": [
+     "read ok"
+    ],
+    "image": [
+     "read ok"
+    ],
+    "specs": [
+     "read ok"
+    ],
+    "lumens": [
+     "read ok"
+    ],
+    "cct": [
+     "read ok"
+    ],
+    "spec_sheet": [
+     "read ok"
+    ],
+    "installation": [
+     "read ok"
+    ],
+    "brochure": [
+     "read FAIL no matching HTML value"
+    ],
+    "ies": [
+     "read ok"
+    ],
+    "bim": [
+     "read ok"
+    ],
+    "sensors": [
+     "read FAIL no matching HTML value"
+    ]
+   },
+   "spec_source": {
+    "source": "linked_spec_sheet_unproven",
+    "url": "https://lsicorp.com/lighting/wp-content/uploads/sites/2/documents/products/CBR8-Specsheet-With-Louvers.pdf"
+   }
+  },
+  {
+   "url": "https://lsicorp.com/lighting/product/parking-garage-fixture/",
+   "variant": "product",
+   "children_kind": null,
+   "fields": {
+    "sku": [
+     "XPG4"
+    ],
+    "name": [
+     "Parking Garage Lighting Fixture XPG"
+    ],
+    "description": [
+     "Packed with performance choices, LSI’s XPG4 parking garage fixture delivers uniform lighting with vertical illumination, full cutoff and low glare for maximum “seeability” for drivers and pedestrians. In addition, the LEDs work very well with security and surveillance video cameras to create an even greater sense of safety. The XPG4 fixtures include a number of features to save energy, installation and maintenance costs. The XPG4 has a minimum of 60,000 to 100,000 hours of expected life, depending on the ambient temperature of the installation. The Universal Quick Mounting plate ensures easy installation and accurate alignment. Polycarbonate vandal shield and bird guard accessories are available.",
+     "Who sells our products? Various lighting sales agents, lighting manufacturer’s representatives, lighting distributors.  See our Sales Representative Locator ."
+    ],
+    "category": [
+     "Outdoor Lighting"
+    ],
+    "image": [
+     "https://lsicorp.com/lighting/wp-content/uploads/sites/2/2020/05/1576010848-xpg4.jpg"
+    ],
+    "specs": [
+     "Housing is die-formed aluminum with a gasketed clear flat tempered glass lens providing a water-resistant seal. Housing is painted after fabrication following treatment with a phosphate rust inhibitor.",
+     "High efficiency optics provide solid performance for typical spacings and heights, exceptional uniformity and full cutoff.",
+     "Lumen packages of 3K, 5K, 7K and 10K.",
+     "Direct surface mount to 4”(102mm) octagon box (box by others) or rigid 3/4” pendant mount.  Direct surface mount features standard quick mount plate with elongated key hole slots to allow alignment of fixtures.",
+     "Meets Buy American Act requirements.",
+     "10000",
+     "3000",
+     "Standalone Motion Sensor",
+     "4000",
+     "5000"
+    ],
+    "lumens": [
+     "10000",
+     "3000"
+    ],
+    "cct": [
+     "4000",
+     "5000"
+    ],
+    "spec_sheet": [
+     "https://lsicorp.com/lighting/wp-content/uploads/sites/2/documents/products/XPG4-Specsheet.pdf"
+    ],
+    "installation": [
+     "https://lsicorp.com/lighting/wp-content/uploads/sites/2/2020/05/xpg-install-guide.pdf",
+     "https://lsicorp.com/lighting/wp-content/uploads/sites/2/documents/products/parking-deck-position-guide.pdf"
+    ],
+    "brochure": [
+     "https://lsicorp.com/lighting/wp-content/uploads/sites/2/2020/05/parking-garage-brochure.pdf"
+    ],
+    "ies": [
+     "https://lsicorp.com/lighting/wp-content/uploads/sites/2/TDS/TDS_IES_Files/XPG4_photometric_files.zip"
+    ],
+    "bim": [
+     "https://productsite.bimobject.com/en-US/embed/lsi-industries/product/lsi-out-pkg-gar-xpg4/lsi-industries-1"
+    ],
+    "sensors": [
+     "Standalone Motion Sensor"
+    ]
+   },
+   "trace": {
+    "sku": [
+     "read ok"
+    ],
+    "name": [
+     "read ok"
+    ],
+    "description": [
+     "read ok"
+    ],
+    "category": [
+     "read ok"
+    ],
+    "image": [
+     "read ok"
+    ],
+    "specs": [
+     "read ok"
+    ],
+    "lumens": [
+     "read ok"
+    ],
+    "cct": [
+     "read ok"
+    ],
+    "spec_sheet": [
+     "read ok"
+    ],
+    "installation": [
+     "read ok"
+    ],
+    "brochure": [
+     "read ok"
+    ],
+    "ies": [
+     "read ok"
+    ],
+    "bim": [
+     "read ok"
+    ],
+    "sensors": [
+     "read ok"
+    ]
+   },
+   "spec_source": {
+    "source": "linked_spec_sheet_unproven",
+    "url": "https://lsicorp.com/lighting/wp-content/uploads/sites/2/documents/products/XPG4-Specsheet.pdf"
+   }
+  }
+ ]
+}

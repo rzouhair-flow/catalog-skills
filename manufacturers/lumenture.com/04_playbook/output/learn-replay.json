@@ -1,0 +1,271 @@
+{
+ "report": {
+  "site": "https://lumenture.com",
+  "pages": 3,
+  "unmatched_pages": [],
+  "variants": {
+   "family": {
+    "pages": 3,
+    "fields": {
+     "name": "3/3",
+     "category": "2/3",
+     "image": "3/3",
+     "spec_sheet": "3/3",
+     "installation": "3/3",
+     "children": "1/3"
+    }
+   }
+  },
+  "failing": {
+   "family.category": [
+    {
+     "page": "https://lumenture.com/products/downlights/",
+     "trace": [
+      "read ok"
+     ]
+    }
+   ],
+   "family.children": [
+    {
+     "page": "https://lumenture.com/products/track-systems/k-beam/",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    },
+    {
+     "page": "https://lumenture.com/products/track-heads/t40/",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    }
+   ]
+  },
+  "missing_instructions": [],
+  "html_only": true,
+  "page_and_robots_requests": 0,
+  "stopped": "",
+  "unattempted": 0,
+  "families": {
+   "listed": 1
+  },
+  "parts_with_parent": 0,
+  "spec_sources": {
+   "linked_spec_sheet_unproven": 3
+  }
+ },
+ "results": [
+  {
+   "url": "https://lumenture.com/products/downlights/",
+   "variant": "family",
+   "children_kind": "listed",
+   "fields": {
+    "name": [
+     "Downlights"
+    ],
+    "category": [],
+    "image": [
+     "https://lumenture.com/wp-content/uploads/2021/01/downlight-banner-3.png"
+    ],
+    "spec_sheet": [
+     "https://lumenture.com/wp-content/uploads/Lumenture-SDLA70-Downlights.pdf",
+     "https://lumenture.com/wp-content/uploads/Lumenture-DL35-Downlights.pdf",
+     "https://lumenture.com/wp-content/uploads/Lumenture-DL60-Downlights.pdf",
+     "https://lumenture.com/wp-content/uploads/Lumenture-DLA60-Downlights.pdf",
+     "https://lumenture.com/wp-content/uploads/Lumenture-DL75-Downlights.pdf",
+     "https://lumenture.com/wp-content/uploads/Lumenture-DLA75-Downlights.pdf",
+     "https://lumenture.com/wp-content/uploads/Lumenture-DLW75-Downlights.pdf",
+     "https://lumenture.com/wp-content/uploads/Lumenture-DL100-Downlights.pdf",
+     "https://lumenture.com/wp-content/uploads/2020/06/RH100_INSTALLATION-INSTRUCTIONS.pdf",
+     "https://lumenture.com/wp-content/uploads/Lumenture-DLA100-Downlights.pdf",
+     "https://lumenture.com/wp-content/uploads/Lumenture-DLW100-Downlights.pdf"
+    ],
+    "installation": [
+     "https://lumenture.com/wp-content/uploads/Lumenture-SDLA70-Installation-Instructions.pdf",
+     "https://lumenture.com/wp-content/uploads/DL35-Downlights-Installation-Instructions.pdf",
+     "https://lumenture.com/wp-content/uploads/Lumenture-Recessed-Installation-Instructions.pdf"
+    ],
+    "children": [
+     "SDLA70",
+     "DL35",
+     "DL60",
+     "DLA60",
+     "DL75",
+     "DLA75",
+     "DLW75",
+     "DL100",
+     "DLA100",
+     "DLW100"
+    ]
+   },
+   "trace": {
+    "name": [
+     "read ok"
+    ],
+    "category": [
+     "read ok"
+    ],
+    "image": [
+     "read ok"
+    ],
+    "spec_sheet": [
+     "read ok"
+    ],
+    "installation": [
+     "read ok"
+    ],
+    "children": [
+     "read ok"
+    ]
+   },
+   "spec_source": {
+    "source": "linked_spec_sheet_unproven",
+    "url": "https://lumenture.com/wp-content/uploads/Lumenture-SDLA70-Downlights.pdf"
+   },
+   "family": {
+    "kind": "listed",
+    "children": [
+     {
+      "code": "",
+      "url": "SDLA70"
+     },
+     {
+      "code": "",
+      "url": "DL35"
+     },
+     {
+      "code": "",
+      "url": "DL60"
+     },
+     {
+      "code": "",
+      "url": "DLA60"
+     },
+     {
+      "code": "",
+      "url": "DL75"
+     },
+     {
+      "code": "",
+      "url": "DLA75"
+     },
+     {
+      "code": "",
+      "url": "DLW75"
+     },
+     {
+      "code": "",
+      "url": "DL100"
+     },
+     {
+      "code": "",
+      "url": "DLA100"
+     },
+     {
+      "code": "",
+      "url": "DLW100"
+     }
+    ]
+   }
+  },
+  {
+   "url": "https://lumenture.com/products/track-systems/k-beam/",
+   "variant": "family",
+   "children_kind": "listed",
+   "fields": {
+    "name": [
+     "K-Beam"
+    ],
+    "category": [
+     "Track Lighting Systems"
+    ],
+    "image": [
+     "https://lumenture.com/wp-content/uploads/2021/02/KBbanner.png"
+    ],
+    "spec_sheet": [
+     "https://lumenture.com/wp-content/uploads/Lumenture-K-Beam-Suspended-Track-System.pdf",
+     "https://lumenture.com/wp-content/uploads/Lumenture-Canopy_Two-Circuit-Current-Limiter.pdf",
+     "https://lumenture.com/wp-content/uploads/Lumenture-JT-Two-Circuit-Track.pdf",
+     "https://lumenture.com/wp-content/uploads/2020/06/Track_INSTALLATION-INSTRUCTIONS.pdf",
+     "https://lumenture.com/wp-content/uploads/Lumenture-Single-Circuit-Track.pdf",
+     "https://lumenture.com/wp-content/uploads/Lumenture-JA-26JA-27JA-28-Current-Limiters.pdf",
+     "https://lumenture.com/wp-content/uploads/Lumenture-GTEK-Global-Trac.pdf"
+    ],
+    "installation": [
+     "https://lumenture.com/wp-content/uploads/K-Beam-Suspended-Track-System-Installation-Instructions.pdf"
+    ],
+    "children": []
+   },
+   "trace": {
+    "name": [
+     "read ok"
+    ],
+    "category": [
+     "read ok"
+    ],
+    "image": [
+     "read ok"
+    ],
+    "spec_sheet": [
+     "read ok"
+    ],
+    "installation": [
+     "read ok"
+    ],
+    "children": [
+     "read FAIL no matching HTML value"
+    ]
+   },
+   "spec_source": {
+    "source": "linked_spec_sheet_unproven",
+    "url": "https://lumenture.com/wp-content/uploads/Lumenture-K-Beam-Suspended-Track-System.pdf"
+   }
+  },
+  {
+   "url": "https://lumenture.com/products/track-heads/t40/",
+   "variant": "family",
+   "children_kind": "listed",
+   "fields": {
+    "name": [
+     "T40 Track Fixtures"
+    ],
+    "category": [
+     "Track Heads"
+    ],
+    "image": [
+     "https://lumenture.com/wp-content/uploads/T40-Launch-5-scaled.jpg"
+    ],
+    "spec_sheet": [
+     "https://lumenture.com/wp-content/uploads/Lumenture-T40-Track-Heads.pdf"
+    ],
+    "installation": [
+     "https://lumenture.com/wp-content/uploads/T-Series-Track-Heads-Installation-Instructions.pdf"
+    ],
+    "children": []
+   },
+   "trace": {
+    "name": [
+     "read ok"
+    ],
+    "category": [
+     "read ok"
+    ],
+    "image": [
+     "read ok"
+    ],
+    "spec_sheet": [
+     "read ok"
+    ],
+    "installation": [
+     "read ok"
+    ],
+    "children": [
+     "read FAIL no matching HTML value"
+    ]
+   },
+   "spec_source": {
+    "source": "linked_spec_sheet_unproven",
+    "url": "https://lumenture.com/wp-content/uploads/Lumenture-T40-Track-Heads.pdf"
+   }
+  }
+ ]
+}

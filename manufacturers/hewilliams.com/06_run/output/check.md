@@ -1,0 +1,1 @@
+pass (lighting capture: 249/249 product pages 200 via same-origin fetch, lead p2 lines 0-129 + 190-248, split-1 p1 lines 130-189; 0 blocks; merged by lighting-capture/build-results.py; dupcheck GATE PASS 249 url keys, 0 repeated, 0 shared)

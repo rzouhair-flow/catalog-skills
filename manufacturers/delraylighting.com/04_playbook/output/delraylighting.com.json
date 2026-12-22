@@ -1,0 +1,360 @@
+{
+ "site": "https://delraylighting.com",
+ "learned": "2026-12-11, delray ICM agent (sample gap-fill), plain HTTP rung 1 (no Crawl-delay). WordPress + WooCommerce, Bootstrap accordion 'Product Options/Downloads' (div ids SpecSheets, trimsDetail, photometryIES, bimProjects, instructionSheet, pGallery) and a 'Model Number' table (.additional_details). Shape after mercltg.com playbook. Pages: 30-page survey sample (cached) incl. stick-slt7, dusk-ag950, cylindro-670, dos-grande, luma, uno-circular-io-in-out. Round 2 (05): pages without the Model Number table (media-squares, textura-iltc1-2-3) moved to variant product_no_model_table (sku from h1 code when printed). lighting 2026-12-13: description mapped (.single_main_content > p, first). catalog mapped to #SpecSheets brochure PDFs.",
+ "navigation": {
+  "start": [
+   "https://delraylighting.com/product-sitemap.xml"
+  ],
+  "product_links": {
+   "do": "read",
+   "css": "loc",
+   "attr": "text",
+   "all": true
+  },
+  "instructions": "Yoast /sitemap_index.xml -> product-sitemap.xml = 61 /product/ pages (+ /products/). Category listings (/product-category/..., 33 in product_cat-sitemap.xml) show 58 of them, none extra.",
+  "not_products": [
+   "/product-category/",
+   "/products/",
+   "/wp-content/uploads/"
+  ]
+ },
+ "variants": [
+  {
+   "name": "product",
+   "match": {
+    "url": "/product/[^/]+/?$",
+    "css": ".additional_details tbody tr td:first-child"
+   },
+   "fields": {
+    "sku": {
+     "steps": [
+      {
+       "do": "read",
+       "css": ".additional_details tbody tr td:first-child"
+      }
+     ],
+     "instructions": "Product Description tab: table under the description, header 'Model Number' (then Length or Diameter, Watts, Delivered Lumens). The first row's Model Number cell, as printed (e.g. 'SLT72 LO', 'AG950', '6713 LO white'). Series/model code (sku_kind series): the full order code adds LED colour (W30/W35/W40) and driver options from the spec sheet and is not printed on the page.",
+     "verify": "code printed in the page's Model Number table",
+     "pitfalls": [
+      "uno-linear-direct-2 prints a generic 'UL–direct' on every row; uno-circular-helix repeats UC3HELIX",
+      "option words follow the code ('6713 LO white', 'IL792 Prismatic')"
+     ],
+     "not_available_when": "no Model Number table (dos-grande, armature-system, 2/30 in survey; 3/20 in survey check)"
+    },
+    "children": {
+     "steps": [
+      {
+       "do": "read",
+       "css": ".additional_details tbody tr td:first-child",
+       "all": true
+      }
+     ],
+     "instructions": "Every Model Number cell of that table = one listed model on this page (children_kind listed). Never build order codes from the spec sheet options.",
+     "verify": "count equals the table rows",
+     "pitfalls": [],
+     "not_available_when": "no Model Number table (see sku)"
+    },
+    "specs": {
+     "steps": [
+      {
+       "do": "read",
+       "css": ".additional_details tbody tr",
+       "all": true
+      }
+     ],
+     "instructions": "Each row of the Model Number table: model | Length or Diameter | Watts | Delivered Lumens (header row in thead). The CONSTRUCTION / WHITE LEDs / DRIVER paragraphs above are free text, not label/value specs.",
+     "verify": "",
+     "pitfalls": [],
+     "not_available_when": "no Model Number table (see sku)"
+    },
+    "name": {
+     "steps": [
+      {
+       "do": "read",
+       "css": "h1.page-title"
+      }
+     ],
+     "instructions": "Page heading (h1 'page-title'), e.g. 'Stick SLT9', 'Dusk AG950'; same as the breadcrumb's last item.",
+     "verify": "product name, not 'Products'",
+     "pitfalls": [],
+     "not_available_when": "never seen"
+    },
+    "category": {
+     "steps": [
+      {
+       "do": "read",
+       "css": ".woocommerce-breadcrumb a[href*=\"/product-category/\"]",
+       "all": true
+      }
+     ],
+     "instructions": "Breadcrumb 'Home > <category> > <product>': the /product-category/ link(s), e.g. 'Stick System Linear', 'Circles'.",
+     "verify": "WooCommerce category name",
+     "pitfalls": [
+      "breadcrumb is printed twice (desktop + mobile): same value"
+     ],
+     "not_available_when": "never seen"
+    },
+    "image": {
+     "steps": [
+      {
+       "do": "read",
+       "css": "meta[property=\"og:image\"]",
+       "attr": "content"
+      }
+     ],
+     "instructions": "Main product image = og:image (/wp-content/uploads/...jpg). Record URL only. More images in the 'Images' accordion (div#pGallery).",
+     "verify": "named after the product, not the logo",
+     "pitfalls": [],
+     "not_available_when": "never seen"
+    },
+    "spec_sheet": {
+     "steps": [
+      {
+       "do": "read",
+       "css": "#SpecSheets a[href], #trimsDetail a[href$=\".pdf\"]",
+       "attr": "href",
+       "all": true
+      }
+     ],
+     "instructions": "Tab 'Product Options/Downloads' -> accordion 'Spec Sheet and Brochure' (div#SpecSheets): rows 'Spec Sheet' (product sheet) and brochure rows (e.g. 'Stick System Linear LED'). Stick/Swing pages also have accordion 'Trims' (div#trimsDetail) with a 'Spec Sheet' PDF per trim. Record URLs only; each row has an eye (view) and a download icon linking the same file.",
+     "verify": "PDF under /wp-content/uploads/ named after the product (e.g. stick_slt9_led-bare_delray.pdf)",
+     "pitfalls": [
+      "the mega menu's RAL_Color_Chart_Delray.pdf is site furniture: never read outside #SpecSheets"
+     ],
+     "not_available_when": "luma landing page (links Luma E26 / LED pages; no download accordions)"
+    },
+    "installation": {
+     "steps": [
+      {
+       "do": "read",
+       "css": "#instructionSheet a[href]",
+       "attr": "href",
+       "all": true
+      }
+     ],
+     "instructions": "Accordion 'Instruction Sheets' (div#instructionSheet): rows named after the mounting (e.g. 'Stick SLT9 Standard Rail Install'). Record URLs only; each row has an eye (view) and a download icon linking the same file.",
+     "verify": "",
+     "pitfalls": [],
+     "not_available_when": "5/30 survey pages (luma, luma-e26-socket, uno-circular-helix, uno-circular-vertical, armature-system)"
+    },
+    "photometrics": {
+     "steps": [
+      {
+       "do": "read",
+       "css": "#photometryIES a[href]",
+       "attr": "href",
+       "all": true
+      }
+     ],
+     "instructions": "Accordion 'Photometry (IES file)' (div#photometryIES): 'IES File' row, .zip or .ies (download icon only). Trims accordion rows also carry a 'Photometry (IES file)' link per trim. Record URLs only; each row has an eye (view) and a download icon linking the same file.",
+     "verify": "",
+     "pitfalls": [],
+     "not_available_when": "9/30 survey pages"
+    },
+    "drawing_cad": {
+     "steps": [
+      {
+       "do": "read",
+       "css": "#bimProjects a[href]",
+       "attr": "href",
+       "all": true
+      }
+     ],
+     "instructions": "Accordion 'Revit Files' (div#bimProjects): 'Revit File' rows (.rfa/.zip). Record URLs only; each row has an eye (view) and a download icon linking the same file.",
+     "verify": "",
+     "pitfalls": [],
+     "not_available_when": "18/30 survey pages list none"
+    },
+    "description": {
+     "steps": [
+      {
+       "do": "read",
+       "css": ".single_main_content > p"
+      }
+     ],
+     "instructions": "Product Description column (div.single_main_content): the first paragraph of the marketing text (e.g. 'Our redesigned 4-inch Series Tube Light fixtures ...'). The following paragraphs (WHITE LEDs, DIMMING, MOUNTING, LABELS) are option text, not the description. Same text, shortened, in meta name=description.",
+     "verify": "a sentence about the product, not an option list",
+     "pitfalls": [
+      "the pdf-print button div sits before the first paragraph: use the child p selector"
+     ],
+     "not_available_when": "never seen (lighting 2026-12-13)"
+    },
+    "catalog": {
+     "steps": [
+      {
+       "do": "read",
+       "css": "#SpecSheets a[href*=\"brochure\"]",
+       "attr": "href",
+       "all": true
+      }
+     ],
+     "instructions": "Accordion 'Spec Sheet and Brochure' (div#SpecSheets): the product-family brochure rows ('Brochure', 'LED Circles', 'Stick System Linear LED', 'Linear LED'), whose PDF names contain 'brochure'. Record URLs only. 'Finishes + Textures' is a finish guide, not a catalog.",
+     "verify": "PDF file name contains brochure",
+     "pitfalls": [
+      "the same rows are also read by spec_sheet (union): catalog keeps only the brochure PDFs"
+     ],
+     "not_available_when": "no brochure row (about 12/61 pages, e.g. draft-circles, luma)"
+    }
+   }
+  },
+  {
+   "name": "product_no_model_table",
+   "match": {
+    "url": "/product/[^/]+/?$",
+    "css": "h1.page-title"
+   },
+   "fields": {
+    "sku": {
+     "steps": [
+      {
+       "do": "read",
+       "css": "h1.page-title",
+       "extract": "\\b([A-Z]{2,}[A-Z]*\\d+[A-Z0-9-]*(?:\\s*,\\s*\\d+)*)"
+      }
+     ],
+     "instructions": "No 'Model Number' table on this page (e.g. Textura, Media Linear Configs, Dos Grande, Armature System). Take the series code printed in the h1 heading when there is one (e.g. 'Textura ILTC1, 2, 3' -> 'ILTC1, 2, 3'). Headings with no code (Media Linear Configs., Dos Grande Modular, Armature System, Luma): sku not published on this page; order codes are only in the spec sheet.",
+     "verify": "code printed in the heading",
+     "pitfalls": [
+      "never take a code from the spec sheet file name"
+     ],
+     "not_available_when": "heading without a code: media-squares, dos-grande, armature-system, luma"
+    },
+    "name": {
+     "steps": [
+      {
+       "do": "read",
+       "css": "h1.page-title"
+      }
+     ],
+     "instructions": "Page heading (h1 'page-title'), e.g. 'Stick SLT9', 'Dusk AG950'; same as the breadcrumb's last item.",
+     "verify": "product name, not 'Products'",
+     "pitfalls": [],
+     "not_available_when": "never seen"
+    },
+    "category": {
+     "steps": [
+      {
+       "do": "read",
+       "css": ".woocommerce-breadcrumb a[href*=\"/product-category/\"]",
+       "all": true
+      }
+     ],
+     "instructions": "Breadcrumb 'Home > <category> > <product>': the /product-category/ link(s), e.g. 'Stick System Linear', 'Circles'.",
+     "verify": "WooCommerce category name",
+     "pitfalls": [
+      "breadcrumb is printed twice (desktop + mobile): same value"
+     ],
+     "not_available_when": "never seen"
+    },
+    "image": {
+     "steps": [
+      {
+       "do": "read",
+       "css": "meta[property=\"og:image\"]",
+       "attr": "content"
+      }
+     ],
+     "instructions": "Main product image = og:image (/wp-content/uploads/...jpg). Record URL only. More images in the 'Images' accordion (div#pGallery).",
+     "verify": "named after the product, not the logo",
+     "pitfalls": [],
+     "not_available_when": "never seen"
+    },
+    "spec_sheet": {
+     "steps": [
+      {
+       "do": "read",
+       "css": "#SpecSheets a[href], #trimsDetail a[href$=\".pdf\"]",
+       "attr": "href",
+       "all": true
+      }
+     ],
+     "instructions": "Tab 'Product Options/Downloads' -> accordion 'Spec Sheet and Brochure' (div#SpecSheets): rows 'Spec Sheet' (product sheet) and brochure rows (e.g. 'Stick System Linear LED'). Stick/Swing pages also have accordion 'Trims' (div#trimsDetail) with a 'Spec Sheet' PDF per trim. Record URLs only; each row has an eye (view) and a download icon linking the same file.",
+     "verify": "PDF under /wp-content/uploads/ named after the product (e.g. stick_slt9_led-bare_delray.pdf)",
+     "pitfalls": [
+      "the mega menu's RAL_Color_Chart_Delray.pdf is site furniture: never read outside #SpecSheets"
+     ],
+     "not_available_when": "luma landing page (links Luma E26 / LED pages; no download accordions)"
+    },
+    "installation": {
+     "steps": [
+      {
+       "do": "read",
+       "css": "#instructionSheet a[href]",
+       "attr": "href",
+       "all": true
+      }
+     ],
+     "instructions": "Accordion 'Instruction Sheets' (div#instructionSheet): rows named after the mounting (e.g. 'Stick SLT9 Standard Rail Install'). Record URLs only; each row has an eye (view) and a download icon linking the same file.",
+     "verify": "",
+     "pitfalls": [],
+     "not_available_when": "5/30 survey pages (luma, luma-e26-socket, uno-circular-helix, uno-circular-vertical, armature-system)"
+    },
+    "photometrics": {
+     "steps": [
+      {
+       "do": "read",
+       "css": "#photometryIES a[href]",
+       "attr": "href",
+       "all": true
+      }
+     ],
+     "instructions": "Accordion 'Photometry (IES file)' (div#photometryIES): 'IES File' row, .zip or .ies (download icon only). Trims accordion rows also carry a 'Photometry (IES file)' link per trim. Record URLs only; each row has an eye (view) and a download icon linking the same file.",
+     "verify": "",
+     "pitfalls": [],
+     "not_available_when": "9/30 survey pages"
+    },
+    "drawing_cad": {
+     "steps": [
+      {
+       "do": "read",
+       "css": "#bimProjects a[href]",
+       "attr": "href",
+       "all": true
+      }
+     ],
+     "instructions": "Accordion 'Revit Files' (div#bimProjects): 'Revit File' rows (.rfa/.zip). Record URLs only; each row has an eye (view) and a download icon linking the same file.",
+     "verify": "",
+     "pitfalls": [],
+     "not_available_when": "18/30 survey pages list none"
+    },
+    "description": {
+     "steps": [
+      {
+       "do": "read",
+       "css": ".single_main_content > p"
+      }
+     ],
+     "instructions": "Product Description column (div.single_main_content): the first paragraph of the marketing text (e.g. 'Our redesigned 4-inch Series Tube Light fixtures ...'). The following paragraphs (WHITE LEDs, DIMMING, MOUNTING, LABELS) are option text, not the description. Same text, shortened, in meta name=description.",
+     "verify": "a sentence about the product, not an option list",
+     "pitfalls": [
+      "the pdf-print button div sits before the first paragraph: use the child p selector"
+     ],
+     "not_available_when": "never seen (lighting 2026-12-13)"
+    },
+    "catalog": {
+     "steps": [
+      {
+       "do": "read",
+       "css": "#SpecSheets a[href*=\"brochure\"]",
+       "attr": "href",
+       "all": true
+      }
+     ],
+     "instructions": "Accordion 'Spec Sheet and Brochure' (div#SpecSheets): the product-family brochure rows ('Brochure', 'LED Circles', 'Stick System Linear LED', 'Linear LED'), whose PDF names contain 'brochure'. Record URLs only. 'Finishes + Textures' is a finish guide, not a catalog.",
+     "verify": "PDF file name contains brochure",
+     "pitfalls": [
+      "the same rows are also read by spec_sheet (union): catalog keeps only the brochure PDFs"
+     ],
+     "not_available_when": "no brochure row (about 12/61 pages, e.g. draft-circles, luma)"
+    }
+   }
+  }
+ ],
+ "not_published": {
+  "manual": "none beyond instruction sheets",
+  "certificate": "none (cUL listing stated in description text only)",
+  "sds": "none",
+  "lifecycle": "not stated",
+  "etim": "not on site"
+ }
+}

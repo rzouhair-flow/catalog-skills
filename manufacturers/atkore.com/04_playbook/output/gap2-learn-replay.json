@@ -1,0 +1,1438 @@
+{
+ "report": {
+  "site": "https://www.atkore.com",
+  "pages": 17,
+  "unmatched_pages": [
+   "https://www.atkore.com/products/water-plumbing-and-gas-pipe",
+   "https://www.atkore.com/products/strut-and-fittings/P1003",
+   "https://www.atkore.com/Products/Water-Plumbing-and-Gas-Pipe",
+   "https://www.atkore.com/Products/Strut-and-Fittings",
+   "https://www.atkore.com/Products/Cable-Tray-Systems",
+   "https://www.atkore.com/Products/Pre-Wired-and-Modular-Devices"
+  ],
+  "variants": {
+   "Atkore product family page": {
+    "pages": 11,
+    "fields": {
+     "name": "11/11",
+     "sku": "7/11",
+     "child_description": "7/11",
+     "specs": "7/11",
+     "image": "11/11",
+     "spec_sheet": "0/11",
+     "catalog": "11/11",
+     "category": "11/11",
+     "description": "11/11",
+     "install_guide": "0/11",
+     "certificates": "5/11"
+    }
+   }
+  },
+  "failing": {
+   "Atkore product family page.sku": [
+    {
+     "page": "https://www.atkore.com/de-eu/products/cable-management-systems/d",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    },
+    {
+     "page": "https://www.atkore.com/en-gb/products/cable-management-systems/cover-clip",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    },
+    {
+     "page": "https://www.atkore.com/en-gb/products/cable-management-systems/hsp",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    }
+   ],
+   "Atkore product family page.child_description": [
+    {
+     "page": "https://www.atkore.com/de-eu/products/cable-management-systems/d",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    },
+    {
+     "page": "https://www.atkore.com/en-gb/products/cable-management-systems/cover-clip",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    },
+    {
+     "page": "https://www.atkore.com/en-gb/products/cable-management-systems/hsp",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    }
+   ],
+   "Atkore product family page.specs": [
+    {
+     "page": "https://www.atkore.com/de-eu/products/cable-management-systems/d",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    },
+    {
+     "page": "https://www.atkore.com/en-gb/products/cable-management-systems/cover-clip",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    },
+    {
+     "page": "https://www.atkore.com/en-gb/products/cable-management-systems/hsp",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    }
+   ],
+   "Atkore product family page.spec_sheet": [
+    {
+     "page": "https://www.atkore.com/de-eu/products/cable-management-systems/d",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    },
+    {
+     "page": "https://www.atkore.com/de-eu/products/cable-management-systems/dkbs",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    },
+    {
+     "page": "https://www.atkore.com/de-eu/products/cable-management-systems/dkg",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    }
+   ],
+   "Atkore product family page.install_guide": [
+    {
+     "page": "https://www.atkore.com/de-eu/products/cable-management-systems/d",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    },
+    {
+     "page": "https://www.atkore.com/de-eu/products/cable-management-systems/dkbs",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    },
+    {
+     "page": "https://www.atkore.com/de-eu/products/cable-management-systems/dkg",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    }
+   ],
+   "Atkore product family page.certificates": [
+    {
+     "page": "https://www.atkore.com/en-gb/products/cable-management-systems/cover-clip",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    },
+    {
+     "page": "https://www.atkore.com/en-gb/products/cable-management-systems/hdb-ladder",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    },
+    {
+     "page": "https://www.atkore.com/en-gb/products/cable-management-systems/hsp",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    }
+   ]
+  },
+  "missing_instructions": [],
+  "html_only": true,
+  "page_and_robots_requests": 2,
+  "stopped": "",
+  "unattempted": 0,
+  "families": {},
+  "parts_with_parent": 0,
+  "spec_sources": {
+   "none": 17
+  }
+ },
+ "results": [
+  {
+   "url": "https://www.atkore.com/products/water-plumbing-and-gas-pipe",
+   "variant": null,
+   "fields": {},
+   "http_status": 200,
+   "trace": {
+    "page": [
+     "http 200"
+    ]
+   }
+  },
+  {
+   "url": "https://www.atkore.com/products/strut-and-fittings/P1003",
+   "variant": null,
+   "fields": {},
+   "http_status": 301,
+   "trace": {
+    "page": [
+     "http 301"
+    ]
+   }
+  },
+  {
+   "url": "https://www.atkore.com/Products/Water-Plumbing-and-Gas-Pipe",
+   "variant": null,
+   "fields": {},
+   "http_status": 200,
+   "trace": {
+    "page": [
+     "http 200"
+    ]
+   }
+  },
+  {
+   "url": "https://www.atkore.com/Products/Strut-and-Fittings",
+   "variant": null,
+   "fields": {},
+   "http_status": 200,
+   "trace": {
+    "page": [
+     "http 200"
+    ]
+   }
+  },
+  {
+   "url": "https://www.atkore.com/Products/Cable-Tray-Systems",
+   "variant": null,
+   "fields": {},
+   "http_status": 200,
+   "trace": {
+    "page": [
+     "http 200"
+    ]
+   }
+  },
+  {
+   "url": "https://www.atkore.com/Products/Pre-Wired-and-Modular-Devices",
+   "variant": null,
+   "fields": {},
+   "http_status": 200,
+   "trace": {
+    "page": [
+     "http 200"
+    ]
+   }
+  },
+  {
+   "url": "https://www.atkore.com/de-eu/products/cable-management-systems/d",
+   "variant": "Atkore product family page",
+   "children_kind": null,
+   "fields": {
+    "name": [
+     "D - Universalabdeckung"
+    ],
+    "sku": [],
+    "child_description": [],
+    "specs": [],
+    "image": [
+     "https://images.salsify.com/images/w_500,h_500,c_pad/ired0w6qp1yabzlr7ycv/D.webp"
+    ],
+    "spec_sheet": [],
+    "catalog": [
+     "https://images.salsify.com/images/dy8ttnuhfdye9uujro8k/Atkore Vergokan Catalogue DE.pdf",
+     "https://images.salsify.com/images/axsqfz8cunsq7fx4dlzn/Vergokan Solutions Brochure DE.pdf",
+     "https://images.salsify.com/images/vq5uje1tt5a41hglxlrn/Nuclear Solutions Brochure EN.pdf",
+     "https://images.salsify.com/images/movfoutznjsppofq6a2m/Data Centre Solutions Brochure EU.pdf",
+     "https://images.salsify.com/images/unpai3nzzvm4awx5ducm/Defence Solutions Brochure.pdf",
+     "https://images.salsify.com/images/lew88drbkcu00yvdbgn6/Vergokan - Konformitätserklärung - Kabelmanagementsysteme.pdf",
+     "https://images.salsify.com/images/bd7xkmalpzxdciagrt84/Vergokan - Konformitätserklärung - Kabelmanagementsysteme.pdf",
+     "https://images.salsify.com/images/krchqih4qmthxesf1qnv/Vergokan - Zertifizierungen - Qualitätserklärung.pdf",
+     "https://online.flippingbook.com/view/406182305/"
+    ],
+    "category": [
+     "Kabelmanagementsysteme"
+    ],
+    "description": [
+     "Diese universelle Abdeckung passt auf unsere Kabelbahnen, Kabeltrassen und KL(L)-Kabelleiter. Erhältlich in Sendzimir oder Defender, hilft diese Abdeckung, Ihre Kabel noch besser zu schützen."
+    ],
+    "install_guide": [],
+    "certificates": [
+     "https://images.salsify.com/images/lew88drbkcu00yvdbgn6/Vergokan - Konformitätserklärung - Kabelmanagementsysteme.pdf",
+     "https://images.salsify.com/images/bd7xkmalpzxdciagrt84/Vergokan - Konformitätserklärung - Kabelmanagementsysteme.pdf",
+     "https://images.salsify.com/images/krchqih4qmthxesf1qnv/Vergokan - Zertifizierungen - Qualitätserklärung.pdf"
+    ]
+   },
+   "trace": {
+    "name": [
+     "read ok"
+    ],
+    "sku": [
+     "read FAIL no matching HTML value"
+    ],
+    "child_description": [
+     "read FAIL no matching HTML value"
+    ],
+    "specs": [
+     "read FAIL no matching HTML value"
+    ],
+    "image": [
+     "read ok"
+    ],
+    "spec_sheet": [
+     "read FAIL no matching HTML value"
+    ],
+    "catalog": [
+     "read ok"
+    ],
+    "category": [
+     "read ok"
+    ],
+    "description": [
+     "read ok"
+    ],
+    "install_guide": [
+     "read FAIL no matching HTML value"
+    ],
+    "certificates": [
+     "read ok"
+    ]
+   }
+  },
+  {
+   "url": "https://www.atkore.com/de-eu/products/cable-management-systems/dkbs",
+   "variant": "Atkore product family page",
+   "children_kind": null,
+   "fields": {
+    "name": [
+     "DKBS - Doppelte konsole (BS)"
+    ],
+    "sku": [
+     "DKBS100",
+     "DKBS150",
+     "DKBS200",
+     "DKBS250",
+     "DKBS300",
+     "HDDKBS100",
+     "HDDKBS150",
+     "HDDKBS200",
+     "HDDKBS250",
+     "HDDKBS300"
+    ],
+    "child_description": [
+     "Doppelte Konsole - B=291, Sendzimir, pro 12 Stk",
+     "Doppelte Konsole - B=391, Sendzimir, pro 6 Stk",
+     "Doppelte Konsole - B=491, Sendzimir, pro 6 Stk",
+     "Doppelte Konsole - B=591, Sendzimir, pro 6 Stk",
+     "Doppelte Konsole - B=691, Sendzimir, pro 6 Stk",
+     "Doppelte Konsole (BS) - B=291, Tauchfeuerverzinkt, pro 12 Stk",
+     "Doppelte Konsole (BS) - B=391, Tauchfeuerverzinkt, pro 6 Stk",
+     "Doppelte Konsole (BS) - B=491, Tauchfeuerverzinkt, pro 6 Stk",
+     "Doppelte Konsole (BS) - B=591, Tauchfeuerverzinkt, pro 6 Stk",
+     "Doppelte Konsole (BS) - B=691, Tauchfeuerverzinkt, pro 6 Stk"
+    ],
+    "specs": [
+     "DKBS100 Zum Projekt hinzufügen Mehr Produkt teilen Master-Spezifikation Verpackungsoptionen Stahl Sendzimir",
+     "DKBS150 Zum Projekt hinzufügen Mehr Produkt teilen Master-Spezifikation Verpackungsoptionen Stahl Sendzimir",
+     "DKBS200 Zum Projekt hinzufügen Mehr Produkt teilen Master-Spezifikation Verpackungsoptionen Stahl Sendzimir",
+     "DKBS250 Zum Projekt hinzufügen Mehr Produkt teilen Master-Spezifikation Verpackungsoptionen Stahl Sendzimir",
+     "DKBS300 Zum Projekt hinzufügen Mehr Produkt teilen Master-Spezifikation Verpackungsoptionen Stahl Sendzimir",
+     "HDDKBS100 Zum Projekt hinzufügen Mehr Produkt teilen Master-Spezifikation Verpackungsoptionen Stahl Feuerverzinkt",
+     "HDDKBS150 Zum Projekt hinzufügen Mehr Produkt teilen Master-Spezifikation Verpackungsoptionen Stahl Feuerverzinkt",
+     "HDDKBS200 Zum Projekt hinzufügen Mehr Produkt teilen Master-Spezifikation Verpackungsoptionen Stahl Feuerverzinkt",
+     "HDDKBS250 Zum Projekt hinzufügen Mehr Produkt teilen Master-Spezifikation Verpackungsoptionen Stahl Feuerverzinkt",
+     "HDDKBS300 Zum Projekt hinzufügen Mehr Produkt teilen Master-Spezifikation Verpackungsoptionen Stahl Feuerverzinkt"
+    ],
+    "image": [
+     "https://images.salsify.com/images/w_500,h_500,c_pad/ilimvteaxsos2tscdfdn/DKBS.webp"
+    ],
+    "spec_sheet": [],
+    "catalog": [
+     "https://images.salsify.com/images/dy8ttnuhfdye9uujro8k/Atkore Vergokan Catalogue DE.pdf",
+     "https://images.salsify.com/images/axsqfz8cunsq7fx4dlzn/Vergokan Solutions Brochure DE.pdf",
+     "https://images.salsify.com/images/vq5uje1tt5a41hglxlrn/Nuclear Solutions Brochure EN.pdf",
+     "https://images.salsify.com/images/movfoutznjsppofq6a2m/Data Centre Solutions Brochure EU.pdf",
+     "https://images.salsify.com/images/unpai3nzzvm4awx5ducm/Defence Solutions Brochure.pdf",
+     "https://images.salsify.com/images/lew88drbkcu00yvdbgn6/Vergokan - Konformitätserklärung - Kabelmanagementsysteme.pdf",
+     "https://images.salsify.com/images/bd7xkmalpzxdciagrt84/Vergokan - Konformitätserklärung - Kabelmanagementsysteme.pdf",
+     "https://images.salsify.com/images/krchqih4qmthxesf1qnv/Vergokan - Zertifizierungen - Qualitätserklärung.pdf",
+     "https://online.flippingbook.com/view/406182305/"
+    ],
+    "category": [
+     "Kabelmanagementsysteme"
+    ],
+    "description": [
+     "Für Befestigung an den Hängestiel HSMES."
+    ],
+    "install_guide": [],
+    "certificates": [
+     "https://images.salsify.com/images/lew88drbkcu00yvdbgn6/Vergokan - Konformitätserklärung - Kabelmanagementsysteme.pdf",
+     "https://images.salsify.com/images/bd7xkmalpzxdciagrt84/Vergokan - Konformitätserklärung - Kabelmanagementsysteme.pdf",
+     "https://images.salsify.com/images/krchqih4qmthxesf1qnv/Vergokan - Zertifizierungen - Qualitätserklärung.pdf"
+    ]
+   },
+   "trace": {
+    "name": [
+     "read ok"
+    ],
+    "sku": [
+     "read ok"
+    ],
+    "child_description": [
+     "read ok"
+    ],
+    "specs": [
+     "read ok"
+    ],
+    "image": [
+     "read ok"
+    ],
+    "spec_sheet": [
+     "read FAIL no matching HTML value"
+    ],
+    "catalog": [
+     "read ok"
+    ],
+    "category": [
+     "read ok"
+    ],
+    "description": [
+     "read ok"
+    ],
+    "install_guide": [
+     "read FAIL no matching HTML value"
+    ],
+    "certificates": [
+     "read ok"
+    ]
+   }
+  },
+  {
+   "url": "https://www.atkore.com/de-eu/products/cable-management-systems/dkg",
+   "variant": "Atkore product family page",
+   "children_kind": null,
+   "fields": {
+    "name": [
+     "DKG - Spezifische Deckel für KG110"
+    ],
+    "sku": [
+     "ZMDKG600",
+     "ZMDKG500",
+     "ZMDKG400",
+     "DKG500",
+     "DKG400",
+     "DKG600"
+    ],
+    "child_description": [
+     "Spezifische Deckel für KG110 - L=2000, B=612, H=10, D=0.9, Defender (Zink-Magnesium), Pro 2 Meter",
+     "Spezifische Deckel für KG110 - L=2000, B=512, H=10, D=0.9, Defender (Zink-Magnesium), Pro 2 Meter",
+     "Spezifische Deckel für KG110 - L=2000, B=412, H=10, D=0.9, Defender (Zink-Magnesium), Pro 2 Meter",
+     "Spezifische Deckel für KG110 - L=2000, B=512, H=10, D=0.9, Sendzimir, Pro 2 Meter",
+     "Spezifische Deckel für KG110 - L=2000, B=412, H=10, D=0.9, Sendzimir, Pro 2 Meter",
+     "Spezifische Deckel für KG110 - L=2000, B=612, H=10, D=0.9, Sendzimir, Pro 2 Meter"
+    ],
+    "specs": [
+     "ZMDKG600 Zum Projekt hinzufügen Mehr Produkt teilen Master-Spezifikation Verpackungsoptionen Stahl Zink-Magnesium",
+     "ZMDKG500 Zum Projekt hinzufügen Mehr Produkt teilen Master-Spezifikation Verpackungsoptionen Stahl Zink-Magnesium",
+     "ZMDKG400 Zum Projekt hinzufügen Mehr Produkt teilen Master-Spezifikation Verpackungsoptionen Stahl Zink-Magnesium",
+     "DKG500 Zum Projekt hinzufügen Mehr Produkt teilen Master-Spezifikation Verpackungsoptionen Stahl Sendzimir",
+     "DKG400 Zum Projekt hinzufügen Mehr Produkt teilen Master-Spezifikation Verpackungsoptionen Stahl Sendzimir",
+     "DKG600 Zum Projekt hinzufügen Mehr Produkt teilen Master-Spezifikation Verpackungsoptionen Stahl Sendzimir"
+    ],
+    "image": [
+     "https://images.salsify.com/images/w_500,h_500,c_pad/ired0w6qp1yabzlr7ycv/D.webp"
+    ],
+    "spec_sheet": [],
+    "catalog": [
+     "https://images.salsify.com/images/dy8ttnuhfdye9uujro8k/Atkore Vergokan Catalogue DE.pdf",
+     "https://images.salsify.com/images/axsqfz8cunsq7fx4dlzn/Vergokan Solutions Brochure DE.pdf",
+     "https://images.salsify.com/images/vq5uje1tt5a41hglxlrn/Nuclear Solutions Brochure EN.pdf",
+     "https://images.salsify.com/images/movfoutznjsppofq6a2m/Data Centre Solutions Brochure EU.pdf",
+     "https://images.salsify.com/images/unpai3nzzvm4awx5ducm/Defence Solutions Brochure.pdf",
+     "https://images.salsify.com/images/lew88drbkcu00yvdbgn6/Vergokan - Konformitätserklärung - Kabelmanagementsysteme.pdf",
+     "https://images.salsify.com/images/bd7xkmalpzxdciagrt84/Vergokan - Konformitätserklärung - Kabelmanagementsysteme.pdf",
+     "https://images.salsify.com/images/krchqih4qmthxesf1qnv/Vergokan - Zertifizierungen - Qualitätserklärung.pdf"
+    ],
+    "category": [
+     "Kabelmanagementsysteme"
+    ],
+    "description": [
+     "Deckel für KG110.400/500/600"
+    ],
+    "install_guide": [],
+    "certificates": [
+     "https://images.salsify.com/images/lew88drbkcu00yvdbgn6/Vergokan - Konformitätserklärung - Kabelmanagementsysteme.pdf",
+     "https://images.salsify.com/images/bd7xkmalpzxdciagrt84/Vergokan - Konformitätserklärung - Kabelmanagementsysteme.pdf",
+     "https://images.salsify.com/images/krchqih4qmthxesf1qnv/Vergokan - Zertifizierungen - Qualitätserklärung.pdf"
+    ]
+   },
+   "trace": {
+    "name": [
+     "read ok"
+    ],
+    "sku": [
+     "read ok"
+    ],
+    "child_description": [
+     "read ok"
+    ],
+    "specs": [
+     "read ok"
+    ],
+    "image": [
+     "read ok"
+    ],
+    "spec_sheet": [
+     "read FAIL no matching HTML value"
+    ],
+    "catalog": [
+     "read ok"
+    ],
+    "category": [
+     "read ok"
+    ],
+    "description": [
+     "read ok"
+    ],
+    "install_guide": [
+     "read FAIL no matching HTML value"
+    ],
+    "certificates": [
+     "read ok"
+    ]
+   }
+  },
+  {
+   "url": "https://www.atkore.com/de-eu/products/cable-management-systems/dki",
+   "variant": "Atkore product family page",
+   "children_kind": null,
+   "fields": {
+    "name": [
+     "DKI - Abdeckklammer für HDKLIE"
+    ],
+    "sku": [
+     "DKI",
+     "PEDKI"
+    ],
+    "child_description": [
+     "Deckelklemme für HDKLIE - Sendzimir, pro 20",
+     "Deckelklemme für HDKLIE - PE Satin, pro 20"
+    ],
+    "specs": [
+     "DKI Zum Projekt hinzufügen Mehr Produkt teilen Master-Spezifikation Verpackungsoptionen Stahl Sendzimir",
+     "PEDKI Zum Projekt hinzufügen Mehr Produkt teilen Master-Spezifikation Verpackungsoptionen Stahl Pulverbeschichtet"
+    ],
+    "image": [
+     "https://images.salsify.com/images/w_500,h_500,c_pad/pv0zy8lypqz3lxfijk7r/DKI.webp"
+    ],
+    "spec_sheet": [],
+    "catalog": [
+     "https://images.salsify.com/images/dy8ttnuhfdye9uujro8k/Atkore Vergokan Catalogue DE.pdf",
+     "https://images.salsify.com/images/axsqfz8cunsq7fx4dlzn/Vergokan Solutions Brochure DE.pdf",
+     "https://images.salsify.com/images/vq5uje1tt5a41hglxlrn/Nuclear Solutions Brochure EN.pdf",
+     "https://images.salsify.com/images/movfoutznjsppofq6a2m/Data Centre Solutions Brochure EU.pdf",
+     "https://images.salsify.com/images/unpai3nzzvm4awx5ducm/Defence Solutions Brochure.pdf",
+     "https://images.salsify.com/images/lew88drbkcu00yvdbgn6/Vergokan - Konformitätserklärung - Kabelmanagementsysteme.pdf",
+     "https://images.salsify.com/images/bd7xkmalpzxdciagrt84/Vergokan - Konformitätserklärung - Kabelmanagementsysteme.pdf",
+     "https://images.salsify.com/images/krchqih4qmthxesf1qnv/Vergokan - Zertifizierungen - Qualitätserklärung.pdf",
+     "https://images.salsify.com/images/v6i41nh3mgbup8rdbt4s/Vergokan - Potentialausgleich Zertifizierungen - KLW.pdf",
+     "https://images.salsify.com/images/t6eyl1r9jvcm5s4afwcj/Vergokan - Potentialausgleich Zertifizierungen - KL.pdf",
+     "https://online.flippingbook.com/view/406182305/"
+    ],
+    "category": [
+     "Kabelmanagementsysteme"
+    ],
+    "description": [
+     "Entwickelt, um die Abdeckung bei HDKS- und HDKLIE-Systemen sicher zu befestigen und eine stabile und zuverlässige Installation zu gewährleisten."
+    ],
+    "install_guide": [],
+    "certificates": [
+     "https://images.salsify.com/images/lew88drbkcu00yvdbgn6/Vergokan - Konformitätserklärung - Kabelmanagementsysteme.pdf",
+     "https://images.salsify.com/images/bd7xkmalpzxdciagrt84/Vergokan - Konformitätserklärung - Kabelmanagementsysteme.pdf",
+     "https://images.salsify.com/images/krchqih4qmthxesf1qnv/Vergokan - Zertifizierungen - Qualitätserklärung.pdf",
+     "https://images.salsify.com/images/v6i41nh3mgbup8rdbt4s/Vergokan - Potentialausgleich Zertifizierungen - KLW.pdf",
+     "https://images.salsify.com/images/t6eyl1r9jvcm5s4afwcj/Vergokan - Potentialausgleich Zertifizierungen - KL.pdf"
+    ]
+   },
+   "trace": {
+    "name": [
+     "read ok"
+    ],
+    "sku": [
+     "read ok"
+    ],
+    "child_description": [
+     "read ok"
+    ],
+    "specs": [
+     "read ok"
+    ],
+    "image": [
+     "read ok"
+    ],
+    "spec_sheet": [
+     "read FAIL no matching HTML value"
+    ],
+    "catalog": [
+     "read ok"
+    ],
+    "category": [
+     "read ok"
+    ],
+    "description": [
+     "read ok"
+    ],
+    "install_guide": [
+     "read FAIL no matching HTML value"
+    ],
+    "certificates": [
+     "read ok"
+    ]
+   }
+  },
+  {
+   "url": "https://www.atkore.com/de-eu/products/cable-management-systems/dklm125vb",
+   "variant": "Atkore product family page",
+   "children_kind": null,
+   "fields": {
+    "name": [
+     "DKLM125VB - Deckel Leiter Fallstück 45°/90°"
+    ],
+    "sku": [
+     "ZMDKLM125VB45.800",
+     "ZMDKLM125VB150",
+     "DKLM125VB800",
+     "ZMDKLM125VB800",
+     "DKLM125VB45.900",
+     "DKLM125VB45.1000",
+     "DKLM125VB900",
+     "ZMDKLM125VB45.300",
+     "DKLM125VB45.450",
+     "DKLM125VB150",
+     "ZMDKLM125VB600",
+     "DKLM125VB300",
+     "ZMDKLM125VB750",
+     "DKLM125VB45.500",
+     "ZMDKLM125VB450",
+     "ZMDKLM125VB45.1000",
+     "DKLM125VB1000",
+     "DKLM125VB45.300",
+     "ZMDKLM125VB500",
+     "ZMDKLM125VB300",
+     "DKLM125VB45.800",
+     "ZMDKLM125VB45.200",
+     "ZMDKLM125VB1000",
+     "DKLM125VB500",
+     "ZMDKLM125VB45.600",
+     "DKLM125VB45.400",
+     "DKLM125VB200",
+     "DKLM125VB750",
+     "DKLM125VB450",
+     "DKLM125VB45.600",
+     "ZMDKLM125VB400",
+     "DKLM125VB600",
+     "ZMDKLM125VB45.400",
+     "ZMDKLM125VB45.750",
+     "ZMDKLM125VB200",
+     "ZMDKLM125VB45.900",
+     "DKLM125VB400",
+     "ZMDKLM125VB900",
+     "ZMDKLM125VB45.450",
+     "DKLM125VB45.150",
+     "ZMDKLM125VB45.150",
+     "ZMDKLM125VB45.500",
+     "DKLM125VB45.200",
+     "DKLM125VB45.750"
+    ],
+    "child_description": [
+     "Deckel Leiter Fallstück 45° - B=806, H=15, D=1.25, 45°, Defender (Zink-Magnesium)",
+     "Deckel Leiter Fallstück 90° - B=156, H=15, D=0.9, 90°, Defender (Zink-Magnesium)",
+     "Deckel Leiter Fallstück 90° - B=806, H=15, D=1.25, 90°, Sendzimir",
+     "Deckel Leiter Fallstück 90° - B=806, H=15, D=1.25, 90°, Defender (Zink-Magnesium)",
+     "Deckel Leiter Fallstück 45° - B=906, H=15, D=1.25, 45°, Sendzimir",
+     "Deckel Leiter Fallstück 45° - B=1006, H=15, D=1.25, 45°, Sendzimir",
+     "Deckel Leiter Fallstück 90° - B=906, H=15, D=1.25, 90°, Sendzimir",
+     "Deckel Leiter Fallstück 45° - B=306, H=15, D=0.9, 45°, Defender (Zink-Magnesium)",
+     "Deckel Leiter Fallstück 45° - B=456, H=15, D=0.9, 45°, Sendzimir",
+     "Deckel Leiter Fallstück 90° - B=156, H=15, D=0.9, 90°, Sendzimir",
+     "Deckel Leiter Fallstück 90° - B=606, H=15, D=0.9, 90°, Defender (Zink-Magnesium)",
+     "Deckel Leiter Fallstück 90° - B=306, H=15, D=0.9, 90°, Sendzimir",
+     "Deckel Leiter Fallstück 90° - B=756, H=15, D=1.25, 90°, Defender (Zink-Magnesium)",
+     "Deckel Leiter Fallstück 45° - B=506, H=15, D=0.9, 45°, Sendzimir",
+     "Deckel Leiter Fallstück 90° - B=456, H=15, D=0.9, 90°, Defender (Zink-Magnesium)",
+     "Deckel Leiter Fallstück 45° - B=1006, H=15, D=1.25, 45°, Defender (Zink-Magnesium)",
+     "Deckel Leiter Fallstück 90° - B=1006, H=15, D=1.25, 90°, Sendzimir",
+     "Deckel Leiter Fallstück 45° - B=306, H=15, D=0.9, 45°, Sendzimir",
+     "Deckel Leiter Fallstück 90° - B=506, H=15, D=0.9, 90°, Defender (Zink-Magnesium)",
+     "Deckel Leiter Fallstück 90° - B=306, H=15, D=0.9, 90°, Defender (Zink-Magnesium)",
+     "Deckel Leiter Fallstück 45° - B=806, H=15, D=1.25, 45°, Sendzimir",
+     "Deckel Leiter Fallstück 45° - B=206, H=15, D=0.9, 45°, Defender (Zink-Magnesium)",
+     "Deckel Leiter Fallstück 90° - B=1006, H=15, D=1.25, 90°, Defender (Zink-Magnesium)",
+     "Deckel Leiter Fallstück 90° - B=506, H=15, D=0.9, 90°, Sendzimir",
+     "Deckel Leiter Fallstück 45° - B=606, H=15, D=0.9, 45°, Defender (Zink-Magnesium)",
+     "Deckel Leiter Fallstück 45° - B=406, H=15, D=0.9, 45°, Sendzimir",
+     "Deckel Leiter Fallstück 90° - B=206, H=15, D=0.9, 90°, Sendzimir",
+     "Deckel Leiter Fallstück 90° - B=756, H=15, D=1.25, 90°, Sendzimir",
+     "Deckel Leiter Fallstück 90° - B=456, H=15, D=0.9, 90°, Sendzimir",
+     "Deckel Leiter Fallstück 45° - B=606, H=15, D=0.9, 45°, Sendzimir",
+     "Deckel Leiter Fallstück 90° - B=406, H=15, D=0.9, 90°, Defender (Zink-Magnesium)",
+     "Deckel Leiter Fallstück 90° - B=606, H=15, D=0.9, 90°, Sendzimir",
+     "Deckel Leiter Fallstück 45° - B=406, H=15, D=0.9, 45°, Defender (Zink-Magnesium)",
+     "Deckel Leiter Fallstück 45° - B=756, H=15, D=1.25, 45°, Defender (Zink-Magnesium)",
+     "Deckel Leiter Fallstück 90° - B=206, H=15, D=0.9, 90°, Defender (Zink-Magnesium)",
+     "Deckel Leiter Fallstück 45° - B=906, H=15, D=1.25, 45°, Defender (Zink-Magnesium)",
+     "Deckel Leiter Fallstück 90° - B=406, H=15, D=0.9, 90°, Sendzimir",
+     "Deckel Leiter Fallstück 90° - B=906, H=15, D=1.25, 90°, Defender (Zink-Magnesium)",
+     "Deckel Leiter Fallstück 45° - B=456, H=15, D=0.9, 45°, Defender (Zink-Magnesium)",
+     "Deckel Leiter Fallstück 45° - B=156, H=15, D=0.9, 45°, Sendzimir",
+     "Deckel Leiter Fallstück 45° - B=156, H=15, D=0.9, 45°, Defender (Zink-Magnesium)",
+     "Deckel Leiter Fallstück 45° - B=506, H=15, D=0.9, 45°, Defender (Zink-Magnesium)",
+     "Deckel Leiter Fallstück 45° - B=206, H=15, D=0.9, 45°, Sendzimir",
+     "Deckel Leiter Fallstück 45° - B=756, H=15, D=1.25, 45°, Sendzimir"
+    ],
+    "specs": [
+     "ZMDKLM125VB45.800 Zum Projekt hinzufügen Mehr Produkt teilen Master-Spezifikation Verpackungsoptionen Stahl Zink-Magnesium",
+     "ZMDKLM125VB150 Zum Projekt hinzufügen Mehr Produkt teilen Master-Spezifikation Verpackungsoptionen Stahl Zink-Magnesium",
+     "DKLM125VB800 Zum Projekt hinzufügen Mehr Produkt teilen Master-Spezifikation Verpackungsoptionen Stahl Sendzimir",
+     "ZMDKLM125VB800 Zum Projekt hinzufügen Mehr Produkt teilen Master-Spezifikation Verpackungsoptionen Stahl Zink-Magnesium",
+     "DKLM125VB45.900 Zum Projekt hinzufügen Mehr Produkt teilen Master-Spezifikation Verpackungsoptionen Stahl Sendzimir",
+     "DKLM125VB45.1000 Zum Projekt hinzufügen Mehr Produkt teilen Master-Spezifikation Verpackungsoptionen Stahl Sendzimir",
+     "DKLM125VB900 Zum Projekt hinzufügen Mehr Produkt teilen Master-Spezifikation Verpackungsoptionen Stahl Sendzimir",
+     "ZMDKLM125VB45.300 Zum Projekt hinzufügen Mehr Produkt teilen Master-Spezifikation Verpackungsoptionen Stahl Zink-Magnesium",
+     "DKLM125VB45.450 Zum Projekt hinzufügen Mehr Produkt teilen Master-Spezifikation Verpackungsoptionen Stahl Sendzimir",
+     "DKLM125VB150 Zum Projekt hinzufügen Mehr Produkt teilen Master-Spezifikation Verpackungsoptionen Stahl Sendzimir",
+     "ZMDKLM125VB600 Zum Projekt hinzufügen Mehr Produkt teilen Master-Spezifikation Verpackungsoptionen Stahl Zink-Magnesium",
+     "DKLM125VB300 Zum Projekt hinzufügen Mehr Produkt teilen Master-Spezifikation Verpackungsoptionen Stahl Sendzimir",
+     "ZMDKLM125VB750 Zum Projekt hinzufügen Mehr Produkt teilen Master-Spezifikation Verpackungsoptionen Stahl Zink-Magnesium",
+     "DKLM125VB45.500 Zum Projekt hinzufügen Mehr Produkt teilen Master-Spezifikation Verpackungsoptionen Stahl Sendzimir",
+     "ZMDKLM125VB450 Zum Projekt hinzufügen Mehr Produkt teilen Master-Spezifikation Verpackungsoptionen Stahl Zink-Magnesium",
+     "ZMDKLM125VB45.1000 Zum Projekt hinzufügen Mehr Produkt teilen Master-Spezifikation Verpackungsoptionen Stahl Zink-Magnesium",
+     "DKLM125VB1000 Zum Projekt hinzufügen Mehr Produkt teilen Master-Spezifikation Verpackungsoptionen Stahl Sendzimir",
+     "DKLM125VB45.300 Zum Projekt hinzufügen Mehr Produkt teilen Master-Spezifikation Verpackungsoptionen Stahl Sendzimir",
+     "ZMDKLM125VB500 Zum Projekt hinzufügen Mehr Produkt teilen Master-Spezifikation Verpackungsoptionen Stahl Zink-Magnesium",
+     "ZMDKLM125VB300 Zum Projekt hinzufügen Mehr Produkt teilen Master-Spezifikation Verpackungsoptionen Stahl Zink-Magnesium",
+     "DKLM125VB45.800 Zum Projekt hinzufügen Mehr Produkt teilen Master-Spezifikation Verpackungsoptionen Stahl Sendzimir",
+     "ZMDKLM125VB45.200 Zum Projekt hinzufügen Mehr Produkt teilen Master-Spezifikation Verpackungsoptionen Stahl Zink-Magnesium",
+     "ZMDKLM125VB1000 Zum Projekt hinzufügen Mehr Produkt teilen Master-Spezifikation Verpackungsoptionen Stahl Zink-Magnesium",
+     "DKLM125VB500 Zum Projekt hinzufügen Mehr Produkt teilen Master-Spezifikation Verpackungsoptionen Stahl Sendzimir",
+     "ZMDKLM125VB45.600 Zum Projekt hinzufügen Mehr Produkt teilen Master-Spezifikation Verpackungsoptionen Stahl Zink-Magnesium",
+     "DKLM125VB45.400 Zum Projekt hinzufügen Mehr Produkt teilen Master-Spezifikation Verpackungsoptionen Stahl Sendzimir",
+     "DKLM125VB200 Zum Projekt hinzufügen Mehr Produkt teilen Master-Spezifikation Verpackungsoptionen Stahl Sendzimir",
+     "DKLM125VB750 Zum Projekt hinzufügen Mehr Produkt teilen Master-Spezifikation Verpackungsoptionen Stahl Sendzimir",
+     "DKLM125VB450 Zum Projekt hinzufügen Mehr Produkt teilen Master-Spezifikation Verpackungsoptionen Stahl Sendzimir",
+     "DKLM125VB45.600 Zum Projekt hinzufügen Mehr Produkt teilen Master-Spezifikation Verpackungsoptionen Stahl Sendzimir",
+     "ZMDKLM125VB400 Zum Projekt hinzufügen Mehr Produkt teilen Master-Spezifikation Verpackungsoptionen Stahl Zink-Magnesium",
+     "DKLM125VB600 Zum Projekt hinzufügen Mehr Produkt teilen Master-Spezifikation Verpackungsoptionen Stahl Sendzimir",
+     "ZMDKLM125VB45.400 Zum Projekt hinzufügen Mehr Produkt teilen Master-Spezifikation Verpackungsoptionen Stahl Zink-Magnesium",
+     "ZMDKLM125VB45.750 Zum Projekt hinzufügen Mehr Produkt teilen Master-Spezifikation Verpackungsoptionen Stahl Zink-Magnesium",
+     "ZMDKLM125VB200 Zum Projekt hinzufügen Mehr Produkt teilen Master-Spezifikation Verpackungsoptionen Stahl Zink-Magnesium",
+     "ZMDKLM125VB45.900 Zum Projekt hinzufügen Mehr Produkt teilen Master-Spezifikation Verpackungsoptionen Stahl Zink-Magnesium",
+     "DKLM125VB400 Zum Projekt hinzufügen Mehr Produkt teilen Master-Spezifikation Verpackungsoptionen Stahl Sendzimir",
+     "ZMDKLM125VB900 Zum Projekt hinzufügen Mehr Produkt teilen Master-Spezifikation Verpackungsoptionen Stahl Zink-Magnesium",
+     "ZMDKLM125VB45.450 Zum Projekt hinzufügen Mehr Produkt teilen Master-Spezifikation Verpackungsoptionen Stahl Zink-Magnesium",
+     "DKLM125VB45.150 Zum Projekt hinzufügen Mehr Produkt teilen Master-Spezifikation Verpackungsoptionen Stahl Sendzimir",
+     "ZMDKLM125VB45.150 Zum Projekt hinzufügen Mehr Produkt teilen Master-Spezifikation Verpackungsoptionen Stahl Zink-Magnesium",
+     "ZMDKLM125VB45.500 Zum Projekt hinzufügen Mehr Produkt teilen Master-Spezifikation Verpackungsoptionen Stahl Zink-Magnesium",
+     "DKLM125VB45.200 Zum Projekt hinzufügen Mehr Produkt teilen Master-Spezifikation Verpackungsoptionen Stahl Sendzimir",
+     "DKLM125VB45.750 Zum Projekt hinzufügen Mehr Produkt teilen Master-Spezifikation Verpackungsoptionen Stahl Sendzimir"
+    ],
+    "image": [
+     "https://images.salsify.com/images/w_500,h_500,c_pad/ilcujs8nurgwlbqrlaxe/DKLMZWVB - 50094.webp"
+    ],
+    "spec_sheet": [],
+    "catalog": [
+     "https://images.salsify.com/images/dy8ttnuhfdye9uujro8k/Atkore Vergokan Catalogue DE.pdf",
+     "https://images.salsify.com/images/axsqfz8cunsq7fx4dlzn/Vergokan Solutions Brochure DE.pdf",
+     "https://images.salsify.com/images/vq5uje1tt5a41hglxlrn/Nuclear Solutions Brochure EN.pdf",
+     "https://images.salsify.com/images/movfoutznjsppofq6a2m/Data Centre Solutions Brochure EU.pdf",
+     "https://images.salsify.com/images/unpai3nzzvm4awx5ducm/Defence Solutions Brochure.pdf",
+     "https://images.salsify.com/images/lew88drbkcu00yvdbgn6/Vergokan - Konformitätserklärung - Kabelmanagementsysteme.pdf",
+     "https://images.salsify.com/images/bd7xkmalpzxdciagrt84/Vergokan - Konformitätserklärung - Kabelmanagementsysteme.pdf",
+     "https://images.salsify.com/images/krchqih4qmthxesf1qnv/Vergokan - Zertifizierungen - Qualitätserklärung.pdf",
+     "https://images.salsify.com/images/v6i41nh3mgbup8rdbt4s/Vergokan - Potentialausgleich Zertifizierungen - KLW.pdf",
+     "https://images.salsify.com/images/t6eyl1r9jvcm5s4afwcj/Vergokan - Potentialausgleich Zertifizierungen - KL.pdf"
+    ],
+    "category": [
+     "Kabelmanagementsysteme"
+    ],
+    "description": [
+     "Die DKLM125VB-Kabelleiterabdeckung ist für absteigende 45°- und 90°-Bögen in Kabelleitersystemen ausgelegt. Sie sorgt für einen sauberen, durchgängigen Abschluss, schützt die verlegten Kabel und unterstützt ein professionelles Erscheinungsbild des Kabeltragsystems."
+    ],
+    "install_guide": [],
+    "certificates": [
+     "https://images.salsify.com/images/lew88drbkcu00yvdbgn6/Vergokan - Konformitätserklärung - Kabelmanagementsysteme.pdf",
+     "https://images.salsify.com/images/bd7xkmalpzxdciagrt84/Vergokan - Konformitätserklärung - Kabelmanagementsysteme.pdf",
+     "https://images.salsify.com/images/krchqih4qmthxesf1qnv/Vergokan - Zertifizierungen - Qualitätserklärung.pdf",
+     "https://images.salsify.com/images/v6i41nh3mgbup8rdbt4s/Vergokan - Potentialausgleich Zertifizierungen - KLW.pdf",
+     "https://images.salsify.com/images/t6eyl1r9jvcm5s4afwcj/Vergokan - Potentialausgleich Zertifizierungen - KL.pdf"
+    ]
+   },
+   "trace": {
+    "name": [
+     "read ok"
+    ],
+    "sku": [
+     "read ok"
+    ],
+    "child_description": [
+     "read ok"
+    ],
+    "specs": [
+     "read ok"
+    ],
+    "image": [
+     "read ok"
+    ],
+    "spec_sheet": [
+     "read FAIL no matching HTML value"
+    ],
+    "catalog": [
+     "read ok"
+    ],
+    "category": [
+     "read ok"
+    ],
+    "description": [
+     "read ok"
+    ],
+    "install_guide": [
+     "read FAIL no matching HTML value"
+    ],
+    "certificates": [
+     "read ok"
+    ]
+   }
+  },
+  {
+   "url": "https://www.atkore.com/en-gb/products/cable-management-systems/cover-clip",
+   "variant": "Atkore product family page",
+   "children_kind": null,
+   "fields": {
+    "name": [
+     "Cover Clip"
+    ],
+    "sku": [],
+    "child_description": [],
+    "specs": [],
+    "image": [
+     "https://images.salsify.com/images/w_500,h_500,c_pad/y3v6kcuopf6ttuco8wyj/CL_ACC_CVRCLIP_HDG_Primary_Image.webp"
+    ],
+    "spec_sheet": [],
+    "catalog": [
+     "https://images.salsify.com/images/oebwjamoerutkwyi1kjm/Atkore Unistrut & Marco Digital Product Catalogue.pdf"
+    ],
+    "category": [
+     "Cable Management Systems"
+    ],
+    "description": [
+     "Atkore Unistrut have custom fit covers for the entire range of lengths and fittings and can provide custom sizes if required for unique jobs."
+    ],
+    "install_guide": [],
+    "certificates": []
+   },
+   "trace": {
+    "name": [
+     "read ok"
+    ],
+    "sku": [
+     "read FAIL no matching HTML value"
+    ],
+    "child_description": [
+     "read FAIL no matching HTML value"
+    ],
+    "specs": [
+     "read FAIL no matching HTML value"
+    ],
+    "image": [
+     "read ok"
+    ],
+    "spec_sheet": [
+     "read FAIL no matching HTML value"
+    ],
+    "catalog": [
+     "read ok"
+    ],
+    "category": [
+     "read ok"
+    ],
+    "description": [
+     "read ok"
+    ],
+    "install_guide": [
+     "read FAIL no matching HTML value"
+    ],
+    "certificates": [
+     "read FAIL no matching HTML value"
+    ]
+   }
+  },
+  {
+   "url": "https://www.atkore.com/en-gb/products/cable-management-systems/hdb-ladder",
+   "variant": "Atkore product family page",
+   "children_kind": null,
+   "fields": {
+    "name": [
+     "HDB - 100mm H/D Bracket"
+    ],
+    "sku": [
+     "U10/HDB/S",
+     "U12/HDB/DF",
+     "U10/HDB/DF",
+     "U10/HDB/H",
+     "U15/HDB/H",
+     "U10/HDB/PG",
+     "U12/HDB/PG",
+     "U12/HDB/DH",
+     "U15/HDB/PG",
+     "U10/HDB/DH",
+     "U12/HDB/S",
+     "U15/HDB/S",
+     "U15/HDB/DH",
+     "U12/HDB/H",
+     "U15/HDB/DF"
+    ],
+    "child_description": [
+     "100 mm Hold Down Bracket SS",
+     "125 mm Hold Down Bracket DF",
+     "100 mm Hold Down Bracket DF",
+     "100 mm Hold Down Bracket HG",
+     "150 mm Hold Down Bracket HG",
+     "100 mm Hold Down Bracket PG",
+     "125 mm Hold Down Bracket PG",
+     "125 mm Hold Down Bracket DH",
+     "150 mm Hold Down Bracket PG",
+     "100 mm Hold Down Bracket DH",
+     "125 mm Hold Down Bracket SS",
+     "150 mm Hold Down Bracket SS",
+     "150 mm Hold Down Bracket DH",
+     "125 mm Hold Down Bracket HG",
+     "150 mm Hold Down Bracket DF"
+    ],
+    "specs": [
+     "U10/HDB/S Add to Project More Share Product Master Spec Packaging Options Stainless Steel",
+     "U12/HDB/DF Add to Project More Share Product Master Spec Packaging Options Steel",
+     "U10/HDB/DF Add to Project More Share Product Master Spec Packaging Options Steel Defender",
+     "U10/HDB/H Add to Project More Share Product Master Spec Packaging Options Steel Hot-Dip Galvanised",
+     "U15/HDB/H Add to Project More Share Product Master Spec Packaging Options Steel Hot-Dip Galvanised",
+     "U10/HDB/PG Add to Project More Share Product Master Spec Packaging Options Steel Pre-Galvanised",
+     "U12/HDB/PG Add to Project More Share Product Master Spec Packaging Options Steel Pre-Galvanised",
+     "U12/HDB/DH Add to Project More Share Product Master Spec Packaging Options Steel Hot-Dip Galvanised",
+     "U15/HDB/PG Add to Project More Share Product Master Spec Packaging Options Steel Pre-Galvanised",
+     "U10/HDB/DH Add to Project More Share Product Master Spec Packaging Options Steel Hot-Dip Galvanised",
+     "U12/HDB/S Add to Project More Share Product Master Spec Packaging Options Stainless Steel",
+     "U15/HDB/S Add to Project More Share Product Master Spec Packaging Options Stainless Steel",
+     "U15/HDB/DH Add to Project More Share Product Master Spec Packaging Options Steel Hot-Dip Galvanised",
+     "U12/HDB/H Add to Project More Share Product Master Spec Packaging Options Steel Hot-Dip Galvanised",
+     "U15/HDB/DF Add to Project More Share Product Master Spec Packaging Options Steel"
+    ],
+    "image": [
+     "https://images.salsify.com/images/w_500,h_500,c_pad/vinatwdvwiuzbvsh4czk/UK-U10_HDB_DF_Primary_Image.webp"
+    ],
+    "spec_sheet": [],
+    "catalog": [
+     "https://images.salsify.com/images/oebwjamoerutkwyi1kjm/Atkore Unistrut & Marco Digital Product Catalogue.pdf"
+    ],
+    "category": [
+     "Cable Management Systems"
+    ],
+    "description": [
+     "Accessory for Unistrut Cable Ladder. HDB - 100Mm H/D Bracket"
+    ],
+    "install_guide": [],
+    "certificates": []
+   },
+   "trace": {
+    "name": [
+     "read ok"
+    ],
+    "sku": [
+     "read ok"
+    ],
+    "child_description": [
+     "read ok"
+    ],
+    "specs": [
+     "read ok"
+    ],
+    "image": [
+     "read ok"
+    ],
+    "spec_sheet": [
+     "read FAIL no matching HTML value"
+    ],
+    "catalog": [
+     "read ok"
+    ],
+    "category": [
+     "read ok"
+    ],
+    "description": [
+     "read ok"
+    ],
+    "install_guide": [
+     "read FAIL no matching HTML value"
+    ],
+    "certificates": [
+     "read FAIL no matching HTML value"
+    ]
+   }
+  },
+  {
+   "url": "https://www.atkore.com/en-gb/products/cable-management-systems/hsp",
+   "variant": "Atkore product family page",
+   "children_kind": null,
+   "fields": {
+    "name": [
+     "HSP - 100mm Horiz Couplers"
+    ],
+    "sku": [],
+    "child_description": [],
+    "specs": [],
+    "image": [
+     "https://images.salsify.com/images/w_500,h_500,c_pad/ix7jxvn8qht10cuckj7g/UK-U10_HSP_DF_Primary_Image.webp"
+    ],
+    "spec_sheet": [],
+    "catalog": [
+     "https://images.salsify.com/images/oebwjamoerutkwyi1kjm/Atkore Unistrut & Marco Digital Product Catalogue.pdf"
+    ],
+    "category": [
+     "Cable Management Systems"
+    ],
+    "description": [
+     "Accessory for Unistrut Cable Ladder. 100Mm Horiz Couplers."
+    ],
+    "install_guide": [],
+    "certificates": []
+   },
+   "trace": {
+    "name": [
+     "read ok"
+    ],
+    "sku": [
+     "read FAIL no matching HTML value"
+    ],
+    "child_description": [
+     "read FAIL no matching HTML value"
+    ],
+    "specs": [
+     "read FAIL no matching HTML value"
+    ],
+    "image": [
+     "read ok"
+    ],
+    "spec_sheet": [
+     "read FAIL no matching HTML value"
+    ],
+    "catalog": [
+     "read ok"
+    ],
+    "category": [
+     "read ok"
+    ],
+    "description": [
+     "read ok"
+    ],
+    "install_guide": [
+     "read FAIL no matching HTML value"
+    ],
+    "certificates": [
+     "read FAIL no matching HTML value"
+    ]
+   }
+  },
+  {
+   "url": "https://www.atkore.com/en-gb/products/cable-management-systems/mc30",
+   "variant": "Atkore product family page",
+   "children_kind": null,
+   "fields": {
+    "name": [
+     "MC30 - Steel Wire Cable Tray - 30mm Straight"
+    ],
+    "sku": [
+     "MCM30400ZA",
+     "MCM30200EZ",
+     "MCM30500PC",
+     "MC30100PG",
+     "MCM30500EZ",
+     "MC30100HG",
+     "MCM30200ZA",
+     "MC30450PG",
+     "MC3050HG",
+     "MCM30150ZA",
+     "MCM30300ZA",
+     "MCM30500ZA",
+     "MCM30100PC",
+     "MC3050EZ",
+     "MCM3050ZA",
+     "MC30450HG",
+     "MCM30100ZA",
+     "MC30100PC",
+     "MC30400ZA",
+     "MC30400HG",
+     "MC30200ZA",
+     "MCM30150PC",
+     "MC30150HG",
+     "MC30200EZ",
+     "MCM30450EZ",
+     "MC30200HG",
+     "MC30500EZ",
+     "MC30500ZA",
+     "MC30150PC",
+     "MC30450PC",
+     "MCM3050EZ",
+     "MC30500PC",
+     "MCM30450PC",
+     "MC30150EZ",
+     "MC30200PG",
+     "MCM30400EZ",
+     "MC30300HG",
+     "MC30400PC",
+     "MC30300PC",
+     "MCM30300PC",
+     "MC30100ZA",
+     "MCM3050PC",
+     "MC30400EZ",
+     "MC30200PC",
+     "MC30150ZA",
+     "MC30300EZ",
+     "MC3050ZA",
+     "MC30100EZ",
+     "MC30500HG",
+     "MCM30300EZ",
+     "MCM30100EZ",
+     "MCM30400PC",
+     "MC30450EZ",
+     "MC30450ZA",
+     "MC3050PG",
+     "MC3050PC",
+     "MC30400PG",
+     "MC30300PG",
+     "MC30300ZA",
+     "MCM30450ZA",
+     "MC30500PG",
+     "MC30150PG",
+     "MCM30150EZ",
+     "MCM30200PC"
+    ],
+    "child_description": [
+     "Light Duty Quik-Clik SWCT 30mm High  - 400mm Wide - Zinc Aluminium - 3000 mm Long",
+     "Light Duty Quik-Clik SWCT 30mm High  - 200mm Wide - Electro Zinc - 3000 mm Long",
+     "Light Duty Quik-Clik SWCT 30mm High  - 500mm Wide - Powder Coated - 3000 mm Long",
+     "Light Duty SWCT 30mm High  - 100mm Wide - Pre Galv - 3000 mm Long",
+     "Light Duty Quik-Clik SWCT 30mm High  - 500mm Wide - Electro Zinc - 3000 mm Long",
+     "Light Duty SWCT 30mm High  - 100mm Wide - Hot Dipped Galvanised - 3000 mm Long",
+     "Light Duty Quik-Clik SWCT 30mm High  - 200mm Wide - Zinc Aluminium - 3000 mm Long",
+     "Light Duty SWCT 30mm High  - 450mm Wide - Pre Galv - 3000 mm Long",
+     "Light Duty SWCT 30mm High  - 50mm Wide - Hot Dipped Galvanised - 3000 mm Long",
+     "Light Duty Quik-Clik SWCT 30mm High  - 150mm Wide - Zinc Aluminium - 3000 mm Long",
+     "Light Duty Quik-Clik SWCT 30mm High  - 300mm Wide - Zinc Aluminium - 3000 mm Long",
+     "Light Duty Quik-Clik SWCT 30mm High  - 500mm Wide - Zinc Aluminium - 3000 mm Long",
+     "Light Duty Quik-Clik SWCT 30mm High  - 100mm Wide - Powder Coated - 3000 mm Long",
+     "Light Duty SWCT 30mm High  - 50mm Wide - Electro Zinc - 3000 mm Long",
+     "Light Duty Quik-Clik SWCT 30mm High  - 50mm Wide - Zinc Aluminium - 3000 mm Long",
+     "Light Duty SWCT 30mm High  - 450mm Wide - Hot Dipped Galvanised - 3000 mm Long",
+     "Light Duty Quik-Clik SWCT 30mm High  - 100mm Wide - Zinc Aluminium - 3000 mm Long",
+     "Light Duty SWCT 30mm High  - 100mm Wide - Powder Coated - 3000 mm Long",
+     "Light Duty SWCT 30mm High  - 400mm Wide - Zinc Aluminium - 3000 mm Long",
+     "Light Duty SWCT 30mm High  - 400mm Wide - Hot Dipped Galvanised - 3000 mm Long",
+     "Light Duty SWCT 30mm High  - 200mm Wide - Zinc Aluminium - 3000 mm Long",
+     "Light Duty Quik-Clik SWCT 30mm High  - 150mm Wide - Powder Coated - 3000 mm Long",
+     "Light Duty SWCT 30mm High  - 150mm Wide - Hot Dipped Galvanised - 3000 mm Long",
+     "Light Duty SWCT 30mm High  - 200mm Wide - Electro Zinc - 3000 mm Long",
+     "Light Duty Quik-Clik SWCT 30mm High  - 450mm Wide - Electro Zinc - 3000 mm Long",
+     "Light Duty SWCT 30mm High  - 200mm Wide - Hot Dipped Galvanised - 3000 mm Long",
+     "Light Duty SWCT 30mm High  - 500mm Wide - Electro Zinc - 3000 mm Long",
+     "Light Duty SWCT 30mm High  - 500mm Wide - Zinc Aluminium - 3000 mm Long",
+     "Light Duty SWCT 30mm High  - 150mm Wide - Powder Coated - 3000 mm Long",
+     "Light Duty SWCT 30mm High  - 450mm Wide - Powder Coated - 3000 mm Long",
+     "Light Duty Quik-Clik SWCT 30mm High  - 50mm Wide - Electro Zinc - 3000 mm Long",
+     "Light Duty SWCT 30mm High  - 500mm Wide - Powder Coated - 3000 mm Long",
+     "Light Duty Quik-Clik SWCT 30mm High  - 450mm Wide - Powder Coated - 3000 mm Long",
+     "Light Duty SWCT 30mm High  - 150mm Wide - Electro Zinc - 3000 mm Long",
+     "Light Duty SWCT 30mm High  - 200mm Wide - Pre Galv - 3000 mm Long",
+     "Light Duty Quik-Clik SWCT 30mm High  - 400mm Wide - Electro Zinc - 3000 mm Long",
+     "Light Duty SWCT 30mm High  - 300mm Wide - Hot Dipped Galvanised - 3000 mm Long",
+     "Light Duty SWCT 30mm High  - 400mm Wide - Powder Coated - 3000 mm Long",
+     "Light Duty SWCT 30mm High  - 300mm Wide - Powder Coated - 3000 mm Long",
+     "Light Duty Quik-Clik SWCT 30mm High  - 300mm Wide - Powder Coated - 3000 mm Long",
+     "Light Duty SWCT 30mm High  - 100mm Wide - Zinc Aluminium - 3000 mm Long",
+     "Light Duty Quik-Clik SWCT 30mm High  - 50mm Wide - Powder Coated - 3000 mm Long",
+     "Light Duty SWCT 30mm High  - 400mm Wide - Electro Zinc - 3000 mm Long",
+     "Light Duty SWCT 30mm High  - 200mm Wide - Powder Coated - 3000 mm Long",
+     "Light Duty SWCT 30mm High  - 150mm Wide - Zinc Aluminium - 3000 mm Long",
+     "Light Duty SWCT 30mm High  - 300mm Wide - Electro Zinc - 3000 mm Long",
+     "Light Duty SWCT 30mm High  - 50mm Wide - Zinc Aluminium - 3000 mm Long",
+     "Light Duty SWCT 30mm High  - 100mm Wide - Electro Zinc - 3000 mm Long",
+     "Light Duty SWCT 30mm High  - 500mm Wide - Hot Dipped Galvanised - 3000 mm Long",
+     "Light Duty Quik-Clik SWCT 30mm High  - 300mm Wide - Electro Zinc - 3000 mm Long",
+     "Light Duty Quik-Clik SWCT 30mm High  - 100mm Wide - Electro Zinc - 3000 mm Long",
+     "Light Duty Quik-Clik SWCT 30mm High  - 400mm Wide - Powder Coated - 3000 mm Long",
+     "Light Duty SWCT 30mm High  - 450mm Wide - Electro Zinc - 3000 mm Long",
+     "Light Duty SWCT 30mm High  - 450mm Wide - Zinc Aluminium - 3000 mm Long",
+     "Light Duty SWCT 30mm High  - 50mm Wide - Pre Galv - 3000 mm Long",
+     "Light Duty SWCT 30mm High  - 50mm Wide - Powder Coated - 3000 mm Long",
+     "Light Duty SWCT 30mm High  - 400mm Wide - Pre Galv - 3000 mm Long",
+     "Light Duty SWCT 30mm High  - 300mm Wide - Pre Galv - 3000 mm Long",
+     "Light Duty SWCT 30mm High  - 300mm Wide - Zinc Aluminium - 3000 mm Long",
+     "Light Duty Quik-Clik SWCT 30mm High  - 450mm Wide - Zinc Aluminium - 3000 mm Long",
+     "Light Duty SWCT 30mm High  - 500mm Wide - Pre Galv - 3000 mm Long",
+     "Light Duty SWCT 30mm High  - 150mm Wide - Pre Galv - 3000 mm Long",
+     "Light Duty Quik-Clik SWCT 30mm High  - 150mm Wide - Electro Zinc - 3000 mm Long",
+     "Light Duty Quik-Clik SWCT 30mm High  - 200mm Wide - Powder Coated - 3000 mm Long"
+    ],
+    "specs": [
+     "MCM30400ZA Add to Project More Share Product Master Spec Packaging Options 3 Steel Zinc Aluminium",
+     "MCM30200EZ Add to Project More Share Product Master Spec Packaging Options 3 Steel Electrogalvanised",
+     "MCM30500PC Add to Project More Share Product Master Spec Packaging Options 3 Steel Powder Coated",
+     "MC30100PG Add to Project More Share Product Master Spec Packaging Options 3 Steel Pre-Galvanised",
+     "MCM30500EZ Add to Project More Share Product Master Spec Packaging Options 3 Steel Electrogalvanised",
+     "MC30100HG Add to Project More Share Product Master Spec Packaging Options 3 Steel Hot-Dip Galvanised",
+     "MCM30200ZA Add to Project More Share Product Master Spec Packaging Options 3 Steel Zinc Aluminium",
+     "MC30450PG Add to Project More Share Product Master Spec Packaging Options 3 Steel Pre-Galvanised",
+     "MC3050HG Add to Project More Share Product Master Spec Packaging Options 3 Steel Hot-Dip Galvanised",
+     "MCM30150ZA Add to Project More Share Product Master Spec Packaging Options 3 Steel Zinc Aluminium",
+     "MCM30300ZA Add to Project More Share Product Master Spec Packaging Options 3 Steel Zinc Aluminium",
+     "MCM30500ZA Add to Project More Share Product Master Spec Packaging Options 3 Steel Zinc Aluminium",
+     "MCM30100PC Add to Project More Share Product Master Spec Packaging Options 3 Steel Powder Coated",
+     "MC3050EZ Add to Project More Share Product Master Spec Packaging Options 3 Steel Electrogalvanised",
+     "MCM3050ZA Add to Project More Share Product Master Spec Packaging Options 3 Steel Zinc Aluminium",
+     "MC30450HG Add to Project More Share Product Master Spec Packaging Options 3 Steel Hot-Dip Galvanised",
+     "MCM30100ZA Add to Project More Share Product Master Spec Packaging Options 3 Steel Zinc Aluminium",
+     "MC30100PC Add to Project More Share Product Master Spec Packaging Options 3 Steel Powder Coated",
+     "MC30400ZA Add to Project More Share Product Master Spec Packaging Options 3 Steel Zinc Aluminium",
+     "MC30400HG Add to Project More Share Product Master Spec Packaging Options 3 Steel Hot-Dip Galvanised",
+     "MC30200ZA Add to Project More Share Product Master Spec Packaging Options 3 Steel Zinc Aluminium",
+     "MCM30150PC Add to Project More Share Product Master Spec Packaging Options 3 Steel Powder Coated",
+     "MC30150HG Add to Project More Share Product Master Spec Packaging Options 3 Steel Hot-Dip Galvanised",
+     "MC30200EZ Add to Project More Share Product Master Spec Packaging Options 3 Steel Electrogalvanised",
+     "MCM30450EZ Add to Project More Share Product Master Spec Packaging Options 3 Steel Electrogalvanised",
+     "MC30200HG Add to Project More Share Product Master Spec Packaging Options 3 Steel Hot-Dip Galvanised",
+     "MC30500EZ Add to Project More Share Product Master Spec Packaging Options 3 Steel Electrogalvanised",
+     "MC30500ZA Add to Project More Share Product Master Spec Packaging Options 3 Steel Zinc Aluminium",
+     "MC30150PC Add to Project More Share Product Master Spec Packaging Options 3 Steel Powder Coated",
+     "MC30450PC Add to Project More Share Product Master Spec Packaging Options 3 Steel Powder Coated",
+     "MCM3050EZ Add to Project More Share Product Master Spec Packaging Options 3 Steel Electrogalvanised",
+     "MC30500PC Add to Project More Share Product Master Spec Packaging Options 3 Steel Powder Coated",
+     "MCM30450PC Add to Project More Share Product Master Spec Packaging Options 3 Steel Powder Coated",
+     "MC30150EZ Add to Project More Share Product Master Spec Packaging Options 3 Steel Electrogalvanised",
+     "MC30200PG Add to Project More Share Product Master Spec Packaging Options 3 Steel Pre-Galvanised",
+     "MCM30400EZ Add to Project More Share Product Master Spec Packaging Options 3 Steel Electrogalvanised",
+     "MC30300HG Add to Project More Share Product Master Spec Packaging Options 3 Steel Hot-Dip Galvanised",
+     "MC30400PC Add to Project More Share Product Master Spec Packaging Options 3 Steel Powder Coated",
+     "MC30300PC Add to Project More Share Product Master Spec Packaging Options 3 Steel Powder Coated",
+     "MCM30300PC Add to Project More Share Product Master Spec Packaging Options 3 Steel Powder Coated",
+     "MC30100ZA Add to Project More Share Product Master Spec Packaging Options 3 Steel Zinc Aluminium",
+     "MCM3050PC Add to Project More Share Product Master Spec Packaging Options 3 Steel Powder Coated",
+     "MC30400EZ Add to Project More Share Product Master Spec Packaging Options 3 Steel Electrogalvanised",
+     "MC30200PC Add to Project More Share Product Master Spec Packaging Options 3 Steel Powder Coated",
+     "MC30150ZA Add to Project More Share Product Master Spec Packaging Options 3 Steel Zinc Aluminium",
+     "MC30300EZ Add to Project More Share Product Master Spec Packaging Options 3 Steel Electrogalvanised",
+     "MC3050ZA Add to Project More Share Product Master Spec Packaging Options 3 Steel Zinc Aluminium",
+     "MC30100EZ Add to Project More Share Product Master Spec Packaging Options 3 Steel Electrogalvanised",
+     "MC30500HG Add to Project More Share Product Master Spec Packaging Options 3 Steel Hot-Dip Galvanised",
+     "MCM30300EZ Add to Project More Share Product Master Spec Packaging Options 3 Steel Electrogalvanised",
+     "MCM30100EZ Add to Project More Share Product Master Spec Packaging Options 3 Steel Electrogalvanised",
+     "MCM30400PC Add to Project More Share Product Master Spec Packaging Options 3 Steel Powder Coated",
+     "MC30450EZ Add to Project More Share Product Master Spec Packaging Options 3 Steel Electrogalvanised",
+     "MC30450ZA Add to Project More Share Product Master Spec Packaging Options 3 Steel Zinc Aluminium",
+     "MC3050PG Add to Project More Share Product Master Spec Packaging Options 3 Steel Pre-Galvanised",
+     "MC3050PC Add to Project More Share Product Master Spec Packaging Options 3 Steel Powder Coated",
+     "MC30400PG Add to Project More Share Product Master Spec Packaging Options 3 Steel Pre-Galvanised",
+     "MC30300PG Add to Project More Share Product Master Spec Packaging Options 3 Steel Pre-Galvanised",
+     "MC30300ZA Add to Project More Share Product Master Spec Packaging Options 3 Steel Zinc Aluminium",
+     "MCM30450ZA Add to Project More Share Product Master Spec Packaging Options 3 Steel Zinc Aluminium",
+     "MC30500PG Add to Project More Share Product Master Spec Packaging Options 3 Steel Pre-Galvanised",
+     "MC30150PG Add to Project More Share Product Master Spec Packaging Options 3 Steel Pre-Galvanised",
+     "MCM30150EZ Add to Project More Share Product Master Spec Packaging Options 3 Steel Electrogalvanised",
+     "MCM30200PC Add to Project More Share Product Master Spec Packaging Options 3 Steel Powder Coated"
+    ],
+    "image": [
+     "https://images.salsify.com/images/w_500,h_500,c_pad/87e2653803f91d6a90ec6a574d7ae038e606274d/resizeCrop.webp"
+    ],
+    "spec_sheet": [],
+    "catalog": [
+     "https://images.salsify.com/images/oebwjamoerutkwyi1kjm/Atkore Unistrut & Marco Digital Product Catalogue.pdf"
+    ],
+    "category": [
+     "Cable Management Systems"
+    ],
+    "description": [
+     "Atkore Marco's Steel Wire Cable Tray in 30mm depth. Steel Wire Cable Tray is adaptable and lightweight, enabling users to easily modify the tray on-site without compromising its strength or performance."
+    ],
+    "install_guide": [],
+    "certificates": []
+   },
+   "trace": {
+    "name": [
+     "read ok"
+    ],
+    "sku": [
+     "read ok"
+    ],
+    "child_description": [
+     "read ok"
+    ],
+    "specs": [
+     "read ok"
+    ],
+    "image": [
+     "read ok"
+    ],
+    "spec_sheet": [
+     "read FAIL no matching HTML value"
+    ],
+    "catalog": [
+     "read ok"
+    ],
+    "category": [
+     "read ok"
+    ],
+    "description": [
+     "read ok"
+    ],
+    "install_guide": [
+     "read FAIL no matching HTML value"
+    ],
+    "certificates": [
+     "read FAIL no matching HTML value"
+    ]
+   }
+  },
+  {
+   "url": "https://www.atkore.com/en-gb/products/cable-management-systems/mc55",
+   "variant": "Atkore product family page",
+   "children_kind": null,
+   "fields": {
+    "name": [
+     "MC55 - Steel Wire Cable Tray - 55mm Straight"
+    ],
+    "sku": [],
+    "child_description": [],
+    "specs": [],
+    "image": [
+     "https://images.salsify.com/images/w_500,h_500,c_pad/87e2653803f91d6a90ec6a574d7ae038e606274d/resizeCrop.webp"
+    ],
+    "spec_sheet": [],
+    "catalog": [
+     "https://images.salsify.com/images/oebwjamoerutkwyi1kjm/Atkore Unistrut & Marco Digital Product Catalogue.pdf"
+    ],
+    "category": [
+     "Cable Management Systems"
+    ],
+    "description": [
+     "Atkore Marco's Steel Wire Cable Tray in 55mm depth. Steel Wire Cable Tray is adaptable and lightweight, enabling users to easily modify the tray on-site without compromising its strength or performance."
+    ],
+    "install_guide": [],
+    "certificates": []
+   },
+   "trace": {
+    "name": [
+     "read ok"
+    ],
+    "sku": [
+     "read FAIL no matching HTML value"
+    ],
+    "child_description": [
+     "read FAIL no matching HTML value"
+    ],
+    "specs": [
+     "read FAIL no matching HTML value"
+    ],
+    "image": [
+     "read ok"
+    ],
+    "spec_sheet": [
+     "read FAIL no matching HTML value"
+    ],
+    "catalog": [
+     "read ok"
+    ],
+    "category": [
+     "read ok"
+    ],
+    "description": [
+     "read ok"
+    ],
+    "install_guide": [
+     "read FAIL no matching HTML value"
+    ],
+    "certificates": [
+     "read FAIL no matching HTML value"
+    ]
+   }
+  },
+  {
+   "url": "https://www.atkore.com/en-gb/products/cable-management-systems/mcamp",
+   "variant": "Atkore product family page",
+   "children_kind": null,
+   "fields": {
+    "name": [
+     "MCAMP - Wall Bracket ACC Mounting Plate for Cable Trays MC30, MC55, MC106."
+    ],
+    "sku": [
+     "MCAMP"
+    ],
+    "child_description": [
+     "Wall Bracket / ACC Mounting Plate"
+    ],
+    "specs": [
+     "MCAMP Add to Project More Share Product Master Spec Packaging Options Steel Pre-Galvanised"
+    ],
+    "image": [
+     "https://images.salsify.com/images/w_500,h_500,c_pad/d5a00bc9b70c1d97025fb7ba63b6a9a6abc1a0b5/marco_mcamp.webp"
+    ],
+    "spec_sheet": [],
+    "catalog": [
+     "https://images.salsify.com/images/oebwjamoerutkwyi1kjm/Atkore Unistrut & Marco Digital Product Catalogue.pdf"
+    ],
+    "category": [
+     "Cable Management Systems"
+    ],
+    "description": [
+     "Wall Bracket ACC Mounting Plate for Cable Trays MC30, MC55, MC106."
+    ],
+    "install_guide": [],
+    "certificates": []
+   },
+   "trace": {
+    "name": [
+     "read ok"
+    ],
+    "sku": [
+     "read ok"
+    ],
+    "child_description": [
+     "read ok"
+    ],
+    "specs": [
+     "read ok"
+    ],
+    "image": [
+     "read ok"
+    ],
+    "spec_sheet": [
+     "read FAIL no matching HTML value"
+    ],
+    "catalog": [
+     "read ok"
+    ],
+    "category": [
+     "read ok"
+    ],
+    "description": [
+     "read ok"
+    ],
+    "install_guide": [
+     "read FAIL no matching HTML value"
+    ],
+    "certificates": [
+     "read FAIL no matching HTML value"
+    ]
+   }
+  }
+ ]
+}

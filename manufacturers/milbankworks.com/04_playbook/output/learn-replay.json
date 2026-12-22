@@ -1,0 +1,653 @@
+{
+ "report": {
+  "site": "https://www.milbankworks.com",
+  "pages": 5,
+  "unmatched_pages": [],
+  "variants": {
+   "catalog detail": {
+    "pages": 5,
+    "fields": {
+     "sku": "5/5",
+     "name": "5/5",
+     "category": "5/5",
+     "specs": "5/5",
+     "image": "5/5",
+     "spec_sheet": "4/5",
+     "catalog": "3/5",
+     "installation": "0/5",
+     "manual": "0/5",
+     "drawing_cad": "0/5",
+     "certificate": "0/5",
+     "sds": "0/5",
+     "lifecycle": "0/5",
+     "children": "0/5",
+     "etim": "0/5"
+    }
+   }
+  },
+  "failing": {
+   "catalog detail.installation": [
+    {
+     "page": "https://www.milbankworks.com/products/catalog/U4664-X-8502",
+     "trace": []
+    },
+    {
+     "page": "https://www.milbankworks.com/products/catalog/U4664-X-8507",
+     "trace": []
+    },
+    {
+     "page": "https://www.milbankworks.com/products/catalog/U6585-X-2-200-K3L",
+     "trace": []
+    }
+   ],
+   "catalog detail.manual": [
+    {
+     "page": "https://www.milbankworks.com/products/catalog/U4664-X-8502",
+     "trace": []
+    },
+    {
+     "page": "https://www.milbankworks.com/products/catalog/U4664-X-8507",
+     "trace": []
+    },
+    {
+     "page": "https://www.milbankworks.com/products/catalog/U6585-X-2-200-K3L",
+     "trace": []
+    }
+   ],
+   "catalog detail.drawing_cad": [
+    {
+     "page": "https://www.milbankworks.com/products/catalog/U4664-X-8502",
+     "trace": []
+    },
+    {
+     "page": "https://www.milbankworks.com/products/catalog/U4664-X-8507",
+     "trace": []
+    },
+    {
+     "page": "https://www.milbankworks.com/products/catalog/U6585-X-2-200-K3L",
+     "trace": []
+    }
+   ],
+   "catalog detail.certificate": [
+    {
+     "page": "https://www.milbankworks.com/products/catalog/U4664-X-8502",
+     "trace": []
+    },
+    {
+     "page": "https://www.milbankworks.com/products/catalog/U4664-X-8507",
+     "trace": []
+    },
+    {
+     "page": "https://www.milbankworks.com/products/catalog/U6585-X-2-200-K3L",
+     "trace": []
+    }
+   ],
+   "catalog detail.sds": [
+    {
+     "page": "https://www.milbankworks.com/products/catalog/U4664-X-8502",
+     "trace": []
+    },
+    {
+     "page": "https://www.milbankworks.com/products/catalog/U4664-X-8507",
+     "trace": []
+    },
+    {
+     "page": "https://www.milbankworks.com/products/catalog/U6585-X-2-200-K3L",
+     "trace": []
+    }
+   ],
+   "catalog detail.lifecycle": [
+    {
+     "page": "https://www.milbankworks.com/products/catalog/U4664-X-8502",
+     "trace": []
+    },
+    {
+     "page": "https://www.milbankworks.com/products/catalog/U4664-X-8507",
+     "trace": []
+    },
+    {
+     "page": "https://www.milbankworks.com/products/catalog/U6585-X-2-200-K3L",
+     "trace": []
+    }
+   ],
+   "catalog detail.children": [
+    {
+     "page": "https://www.milbankworks.com/products/catalog/U4664-X-8502",
+     "trace": []
+    },
+    {
+     "page": "https://www.milbankworks.com/products/catalog/U4664-X-8507",
+     "trace": []
+    },
+    {
+     "page": "https://www.milbankworks.com/products/catalog/U6585-X-2-200-K3L",
+     "trace": []
+    }
+   ],
+   "catalog detail.etim": [
+    {
+     "page": "https://www.milbankworks.com/products/catalog/U4664-X-8502",
+     "trace": []
+    },
+    {
+     "page": "https://www.milbankworks.com/products/catalog/U4664-X-8507",
+     "trace": []
+    },
+    {
+     "page": "https://www.milbankworks.com/products/catalog/U6585-X-2-200-K3L",
+     "trace": []
+    }
+   ],
+   "catalog detail.spec_sheet": [
+    {
+     "page": "https://www.milbankworks.com/products/catalog/U6585-X-2-200-K3L",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    }
+   ],
+   "catalog detail.catalog": [
+    {
+     "page": "https://www.milbankworks.com/products/catalog/U6585-X-2-200-K3L",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    },
+    {
+     "page": "https://www.milbankworks.com/products/catalog/U5882-X-2-200-KK-K3-DPL",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    }
+   ]
+  },
+  "missing_instructions": [],
+  "html_only": true,
+  "page_and_robots_requests": 0,
+  "stopped": "",
+  "unattempted": 0,
+  "families": {},
+  "parts_with_parent": 0,
+  "spec_sources": {
+   "linked_spec_sheet_unproven": 4,
+   "none": 1
+  }
+ },
+ "results": [
+  {
+   "url": "https://www.milbankworks.com/products/catalog/U4664-X-8502",
+   "variant": "catalog detail",
+   "children_kind": "listed",
+   "fields": {
+    "sku": [
+     "U4664-X-8502"
+    ],
+    "name": [
+     "4 Terminal Bolt-in Large Closing Plate Link Bypass Configuration 8502"
+    ],
+    "category": [
+     "Meter Socket"
+    ],
+    "specs": [
+     "Amperage Rating 480 Continuous Ampere",
+     "Application Meter Socket",
+     "Brand Name Milbank",
+     "Bypass Provision Link Bypass",
+     "Cable Entry Overhead or Underground",
+     "Main Breaker Size No Main Breaker",
+     "Material G90 Galvanized Steel with Powder Coat Finish",
+     "Equipment Ground Triplex Ground",
+     "Frequency Rating 60 Hertz",
+     "Hub/Closing Plate Large Closing Plate",
+     "Insulation Glass Polyester",
+     "Number of Jaws 4 Terminal",
+     "Knockouts True",
+     "Line Side Wire Range Two 6 AWG - 350 kcmil",
+     "Load Side Wire Range Two 6 AWG - 350 kcmil",
+     "Mounting Surface Mount",
+     "Number of Main Breakers 0",
+     "Number of Meter Positions 1 Position",
+     "Number Of Receptacles 0",
+     "Phase 1 Phase",
+     "Size 6L x 17.75W x 36H",
+     "Standard UL Listed;Type 3R",
+     "Terminal 1/2 Inch Stud Line Side",
+     "Type Bolt On Meter Socket",
+     "Voltage Rating 300 Volts Alternating Current",
+     "Height 36.0 IN",
+     "Length 6.0 IN",
+     "Width 17.75 IN"
+    ],
+    "image": [
+     "https://www.milbankworks.com/datasyncimg/1002523_Left.png"
+    ],
+    "spec_sheet": [
+     "https://www.milbankworks.com/specsheets/1002523_SS.pdf"
+    ],
+    "catalog": [
+     "https://www.milbankworks.com/getmedia/066915b1-c211-49f2-b7a3-32055c2c0514/WAC-10-26.pdf"
+    ],
+    "installation": [],
+    "manual": [],
+    "drawing_cad": [],
+    "certificate": [],
+    "sds": [],
+    "lifecycle": [],
+    "children": [],
+    "etim": []
+   },
+   "trace": {
+    "sku": [
+     "read ok"
+    ],
+    "name": [
+     "read ok"
+    ],
+    "category": [
+     "read ok"
+    ],
+    "specs": [
+     "read ok"
+    ],
+    "image": [
+     "read ok"
+    ],
+    "spec_sheet": [
+     "read ok"
+    ],
+    "catalog": [
+     "read ok"
+    ],
+    "installation": [],
+    "manual": [],
+    "drawing_cad": [],
+    "certificate": [],
+    "sds": [],
+    "lifecycle": [],
+    "children": [],
+    "etim": []
+   },
+   "spec_source": {
+    "source": "linked_spec_sheet_unproven",
+    "url": "https://www.milbankworks.com/specsheets/1002523_SS.pdf"
+   }
+  },
+  {
+   "url": "https://www.milbankworks.com/products/catalog/U4664-X-8507",
+   "variant": "catalog detail",
+   "children_kind": "listed",
+   "fields": {
+    "sku": [
+     "U4664-X-8507"
+    ],
+    "name": [
+     "4 Terminal Bolt-in Large Closing Plate Link Bypass Configuration 8507"
+    ],
+    "category": [
+     "Meter Socket"
+    ],
+    "specs": [
+     "Amperage Rating 480 Continuous Ampere",
+     "Application Meter Socket",
+     "Brand Name Milbank",
+     "Bypass Provision Link Bypass",
+     "Cable Entry Overhead or Underground",
+     "Main Breaker Size No Main Breaker",
+     "Material G90 Galvanized Steel with Powder Coat Finish",
+     "Equipment Ground Triplex Ground",
+     "Frequency Rating 60 Hertz",
+     "Hub/Closing Plate Large Closing Plate",
+     "Insulation Glass Polyester",
+     "Number of Jaws 4 Terminal",
+     "Knockouts True",
+     "Mounting Surface Mount",
+     "Number of Main Breakers 0",
+     "Number of Meter Positions 1 Position",
+     "Number Of Receptacles 0",
+     "Phase 1 Phase",
+     "Size 6L x 17.75W x 36H",
+     "Standard UL Listed;Type 3R",
+     "Terminal 1/2 Inch Stud Line Side",
+     "Type Bolt On Meter Socket",
+     "Voltage Rating 300 Volts Alternating Current",
+     "Height 36.0 IN",
+     "Length 6.0 IN",
+     "Width 17.75 IN"
+    ],
+    "image": [
+     "https://www.milbankworks.com/datasyncimg/1002522_Left.png"
+    ],
+    "spec_sheet": [
+     "https://www.milbankworks.com/specsheets/1002522_SS.pdf"
+    ],
+    "catalog": [
+     "https://www.milbankworks.com/getmedia/835af1ce-7681-4a56-84ca-a3ba8fd3ea93/georgia-alabama-area-catalog.pdf",
+     "https://www.milbankworks.com/getmedia/066915b1-c211-49f2-b7a3-32055c2c0514/WAC-10-26.pdf"
+    ],
+    "installation": [],
+    "manual": [],
+    "drawing_cad": [],
+    "certificate": [],
+    "sds": [],
+    "lifecycle": [],
+    "children": [],
+    "etim": []
+   },
+   "trace": {
+    "sku": [
+     "read ok"
+    ],
+    "name": [
+     "read ok"
+    ],
+    "category": [
+     "read ok"
+    ],
+    "specs": [
+     "read ok"
+    ],
+    "image": [
+     "read ok"
+    ],
+    "spec_sheet": [
+     "read ok"
+    ],
+    "catalog": [
+     "read ok"
+    ],
+    "installation": [],
+    "manual": [],
+    "drawing_cad": [],
+    "certificate": [],
+    "sds": [],
+    "lifecycle": [],
+    "children": [],
+    "etim": []
+   },
+   "spec_source": {
+    "source": "linked_spec_sheet_unproven",
+    "url": "https://www.milbankworks.com/specsheets/1002522_SS.pdf"
+   }
+  },
+  {
+   "url": "https://www.milbankworks.com/products/catalog/U6585-X-2-200-K3L",
+   "variant": "catalog detail",
+   "children_kind": "listed",
+   "fields": {
+    "sku": [
+     "U6585-X-2/200-K3L"
+    ],
+    "name": [
+     "4 Terminal Ringless Large Closing Plate Lever Bypass 2-200 Ampere Main Breaker Single Connector Locking 4-600kcmil"
+    ],
+    "category": [
+     "Meter Socket With Main"
+    ],
+    "specs": [
+     "Amperage Rating 320 Continuous Ampere",
+     "Application Meter Socket With Main",
+     "Brand Name Milbank",
+     "Bypass Provision Lever Bypass",
+     "Cable Entry Overhead or Underground",
+     "Material G90 Galvanized Steel with Powder Coat Finish",
+     "Equipment Ground Ground Bar",
+     "Hub/Closing Plate Large Closing Plate",
+     "Insulation Glass Polyester",
+     "Number of Jaws 4 Terminal",
+     "Knockouts True",
+     "Line Side Wire Range 4 AWG - 600 kcmil or Two 1/0 AWG - 250 kcmil",
+     "Load Side Wire Range 1 AWG - 300 kcmil",
+     "Mounting Surface Mount",
+     "Number of Meter Positions 1 Position",
+     "Number Of Receptacles 0",
+     "Phase 1 Phase",
+     "Size 4.844L x 20.25W x 45H",
+     "Standard UL Listed;Type 3R",
+     "Terminal Single Mechanical",
+     "Type Ringless Meter Socket",
+     "Voltage Rating Up to 240 Volts Alternating Current",
+     "Height 45.0 IN",
+     "Length 5.0 IN",
+     "Width 20.25 IN"
+    ],
+    "image": [
+     "https://www.milbankworks.com/datasyncimg/1230672_Configuration_No Deadfronts.png"
+    ],
+    "spec_sheet": [],
+    "catalog": [],
+    "installation": [],
+    "manual": [],
+    "drawing_cad": [],
+    "certificate": [],
+    "sds": [],
+    "lifecycle": [],
+    "children": [],
+    "etim": []
+   },
+   "trace": {
+    "sku": [
+     "read ok"
+    ],
+    "name": [
+     "read ok"
+    ],
+    "category": [
+     "read ok"
+    ],
+    "specs": [
+     "read ok"
+    ],
+    "image": [
+     "read ok"
+    ],
+    "spec_sheet": [
+     "read FAIL no matching HTML value"
+    ],
+    "catalog": [
+     "read FAIL no matching HTML value"
+    ],
+    "installation": [],
+    "manual": [],
+    "drawing_cad": [],
+    "certificate": [],
+    "sds": [],
+    "lifecycle": [],
+    "children": [],
+    "etim": []
+   }
+  },
+  {
+   "url": "https://www.milbankworks.com/products/catalog/U5882-X-2-200-KK-K3-DPL",
+   "variant": "catalog detail",
+   "children_kind": "listed",
+   "fields": {
+    "sku": [
+     "U5882-X-2/200-KK-K3-DPL"
+    ],
+    "name": [
+     "4 Terminal Ringless Large Closing Plate Horn Bypass 2 Position 2-200 Ampere Main Breaker Double Connector 6-350kcmil Delmarva Power And Light"
+    ],
+    "category": [
+     "Meter Socket With Main"
+    ],
+    "specs": [
+     "Amperage Rating 200 Continuous Ampere",
+     "Application Meter Socket With Main",
+     "Brand Name Milbank",
+     "Bypass Provision Horn Bypass",
+     "Cable Entry Overhead or Underground",
+     "Main Breaker Size Two 200 Ampere Main Breakers",
+     "Material G90 Galvanized Steel with Powder Coat Finish",
+     "Equipment Ground Ground Lug",
+     "Frequency Rating 60 Hertz",
+     "Hub/Closing Plate Large Closing Plate",
+     "Insulation Glass Polyester",
+     "Number of Jaws 4 Terminal",
+     "Knockouts True",
+     "Line Side Wire Range 4 AWG - 600 kcmil or Two 1/0 AWG - 250 kcmil",
+     "Mounting Surface Mount",
+     "Number of Main Breakers 2",
+     "Number of Meter Positions 2 Positions",
+     "Number Of Receptacles 0",
+     "Phase 1 Phase",
+     "Size 5.125L x 26.5W x 30H",
+     "Standard UL Listed;Type 3R",
+     "Terminal Single Mechanical",
+     "Type Ringless Meter Socket",
+     "Voltage Rating Up to 240 Volts Alternating Current",
+     "Height 30.0 IN",
+     "Length 5.125 IN",
+     "Width 26.5 IN"
+    ],
+    "image": [
+     "https://www.milbankworks.com/datasyncimg/1173036_Left.png"
+    ],
+    "spec_sheet": [
+     "https://www.milbankworks.com/specsheets/CD-5882.pdf"
+    ],
+    "catalog": [],
+    "installation": [],
+    "manual": [],
+    "drawing_cad": [],
+    "certificate": [],
+    "sds": [],
+    "lifecycle": [],
+    "children": [],
+    "etim": []
+   },
+   "trace": {
+    "sku": [
+     "read ok"
+    ],
+    "name": [
+     "read ok"
+    ],
+    "category": [
+     "read ok"
+    ],
+    "specs": [
+     "read ok"
+    ],
+    "image": [
+     "read ok"
+    ],
+    "spec_sheet": [
+     "read ok"
+    ],
+    "catalog": [
+     "read FAIL no matching HTML value"
+    ],
+    "installation": [],
+    "manual": [],
+    "drawing_cad": [],
+    "certificate": [],
+    "sds": [],
+    "lifecycle": [],
+    "children": [],
+    "etim": []
+   },
+   "spec_source": {
+    "source": "linked_spec_sheet_unproven",
+    "url": "https://www.milbankworks.com/specsheets/CD-5882.pdf"
+   }
+  },
+  {
+   "url": "https://www.milbankworks.com/products/catalog/U5883-X-KK-K1",
+   "variant": "catalog detail",
+   "children_kind": "listed",
+   "fields": {
+    "sku": [
+     "U5883-X-KK-K1"
+    ],
+    "name": [
+     "4 Terminal Ringless Large Closing Plate Horn Bypass 3 Position 3-200 Ampere Main Breaker Provision Single Connector 6-350kcmil"
+    ],
+    "category": [
+     "Meter Socket With Main"
+    ],
+    "specs": [
+     "Amperage Rating 200 Continuous Ampere",
+     "Application Meter Socket With Main",
+     "Brand Name Milbank",
+     "Bypass Provision Horn Bypass",
+     "Cable Entry Overhead or Underground",
+     "Main Breaker Size Breaker Provision",
+     "Material G90 Galvanized Steel with Powder Coat Finish",
+     "Equipment Ground Ground Lug",
+     "Frequency Rating 60 Hertz",
+     "Hub/Closing Plate Large Closing Plate",
+     "Insulation Glass Polyester",
+     "Number of Jaws 4 Terminal",
+     "Knockouts True",
+     "Line Side Wire Range 6 AWG - 350 kcmil",
+     "Mounting Surface Mount",
+     "Number Branch Circuits 3",
+     "Number of Main Breakers 0",
+     "Number of Meter Positions 3 Positions",
+     "Number Of Receptacles 0",
+     "Phase 1 Phase",
+     "Size 5.125L x 34.563W x 30H",
+     "Standard UL Listed;Type 3R",
+     "Terminal Single Mechanical",
+     "Type Ringless Meter Socket",
+     "Voltage Rating Up to 240 Volts Alternating Current",
+     "Height 30.0 IN",
+     "Length 5.125 IN",
+     "Width 34.563 IN"
+    ],
+    "image": [
+     "https://www.milbankworks.com/datasyncimg/1152775_Left.png"
+    ],
+    "spec_sheet": [
+     "https://www.milbankworks.com/specsheets/CD-5883.pdf"
+    ],
+    "catalog": [
+     "https://www.milbankworks.com/getmedia/983e8826-aae6-4553-b035-36c9633d3027/northern-indiana-public-service-co-web.pdf"
+    ],
+    "installation": [],
+    "manual": [],
+    "drawing_cad": [],
+    "certificate": [],
+    "sds": [],
+    "lifecycle": [],
+    "children": [],
+    "etim": []
+   },
+   "trace": {
+    "sku": [
+     "read ok"
+    ],
+    "name": [
+     "read ok"
+    ],
+    "category": [
+     "read ok"
+    ],
+    "specs": [
+     "read ok"
+    ],
+    "image": [
+     "read ok"
+    ],
+    "spec_sheet": [
+     "read ok"
+    ],
+    "catalog": [
+     "read ok"
+    ],
+    "installation": [],
+    "manual": [],
+    "drawing_cad": [],
+    "certificate": [],
+    "sds": [],
+    "lifecycle": [],
+    "children": [],
+    "etim": []
+   },
+   "spec_source": {
+    "source": "linked_spec_sheet_unproven",
+    "url": "https://www.milbankworks.com/specsheets/CD-5883.pdf"
+   }
+  }
+ ]
+}

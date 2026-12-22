@@ -1,0 +1,3 @@
+pass flagged: sku not published
+etim: not published; listing: spec_sheet and children from single /datasheets directory page (1,261 active PDFs; fetch once, match by ?spec= / SKU)
+Rung 1 plain HTTP succeeded with 0 blocks (15/15 /datasheets?spec=* HTTP 200; 15/15 /resources/datasheets?spec=* HTTP 404). PDF-first site with no per-SKU product pages: hand-updated recipe to page_type=pdf_first (logged G1 in skill-gaps.md). Image, description, specs, and ETIM are not published in HTML on /datasheets (all 0/15); spec_sheet and children proven via .section .description a[href*='.pdf'] (15/15 live directory pages).

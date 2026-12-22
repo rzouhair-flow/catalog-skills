@@ -1,0 +1,260 @@
+{
+  "site": "https://www.valmontstructures.com",
+  "surveyed": "2026-12-11",
+  "sample_size": 0,
+  "fetch_failures": {},
+  "product_url_marker": "",
+  "page_kinds": {
+    "other": 30
+  },
+  "not_product_pages": {
+    "https://www.valmontstructures.com/product-catalog/us/poles-and-posts/wood/lempea": "other",
+    "https://www.valmontstructures.com/product-catalog/us/brackets/aluminum/bullhorn-bracket-triple-top-mount-model-3b120": "other",
+    "https://www.valmontstructures.com/product-catalog/us/poles-and-posts/steel/dsf20-dsf35-internal-hinged-pole": "other",
+    "https://www.valmontstructures.com/product-catalog/us/accessories/cast-base-with-nut-cover": "other",
+    "https://www.valmontstructures.com/product-catalog/us/base-covers/composite/classic-low-4b-composite-base-cover": "other",
+    "https://www.valmontstructures.com/product-catalog/us/pole-assemblies/aluminum/rta-8-single-davit-arm-assembly": "other",
+    "https://www.valmontstructures.com/product-catalog/us/brackets/steel/bullhorn-bracket-triple-top-mount-md103": "other",
+    "https://www.valmontstructures.com/product-catalog/us/base-covers/aluminum/armstrong-5m-cast-clam-shell-base-cover": "other",
+    "https://www.valmontstructures.com/product-catalog/us/arms/steel/merganser": "other",
+    "https://www.valmontstructures.com/product-catalog/us/poles-and-posts/aluminum-posts/rta-avenue-30-post": "other",
+    "https://www.valmontstructures.com/product-catalog/us/base-covers/plastic/plastic-clam-shell-base-cover-round-non-tapered-poles": "other",
+    "https://www.valmontstructures.com/product-catalog/us/pole-assemblies/steel/ds250-rts-3-rise-pipe-arm-assembly": "other",
+    "https://www.valmontstructures.com/product-catalog/us/poles-and-posts/aluminum/rta-idyline-curve-pole-15-26": "other",
+    "https://www.valmontstructures.com/product-catalog/us/arms/aluminum/clarksville-single-or-double-arms": "other",
+    "https://www.valmontstructures.com/product-catalog/us/poles-and-posts/wood/koli": "other",
+    "https://www.valmontstructures.com/product-catalog/us/brackets/aluminum/bullhorn-bracket-quad-square-top-mount-model-4b180q": "other",
+    "https://www.valmontstructures.com/product-catalog/us/poles-and-posts/steel/ds340-round-non-tapered-steel-pole": "other",
+    "https://www.valmontstructures.com/product-catalog/us/accessories/tuscaloosa-finial": "other",
+    "https://www.valmontstructures.com/product-catalog/us/base-covers/composite/harrisburg-3t-composite-base-cover": "other",
+    "https://www.valmontstructures.com/product-catalog/us/pole-assemblies/aluminum/rta-8-single-elliptical-hub-mount-arm-assembly": "other",
+    "https://www.valmontstructures.com/product-catalog/us/brackets/steel/spoke-bracket-double-top-mount-md402": "other",
+    "https://www.valmontstructures.com/product-catalog/us/base-covers/aluminum/reinhardt-3e-cast-clam-shell-base-cover": "other",
+    "https://www.valmontstructures.com/product-catalog/us/arms/steel/paseo-1-single-or-double-steel-arms": "other",
+    "https://www.valmontstructures.com/product-catalog/us/poles-and-posts/aluminum-posts/rnta-dorchester-8-in--post": "other",
+    "https://www.valmontstructures.com/product-catalog/us/base-covers/plastic/plastic-clam-shell-base-cover-round-tapered-poles": "other",
+    "https://www.valmontstructures.com/product-catalog/us/pole-assemblies/steel/ds56-rts-variable-rise-round-tapered-arm-assembly-30-35": "other",
+    "https://www.valmontstructures.com/product-catalog/us/poles-and-posts/aluminum/rta-custom-shapes-danforth-pole": "other",
+    "https://www.valmontstructures.com/product-catalog/us/arms/aluminum/remo-single-or-double-arms": "other",
+    "https://www.valmontstructures.com/product-catalog/us/poles-and-posts/wood/inari": "other",
+    "https://www.valmontstructures.com/product-catalog/us/brackets/aluminum/tenon-bracket-single-side-mount": "other"
+  },
+  "family_pages": {
+    "count": 0,
+    "of": 0,
+    "examples": {}
+  },
+  "page_type": "server_html",
+  "document_sections_seen": [],
+  "site_furniture_documents": [],
+  "site_furniture_routes": [],
+  "fields": {
+    "sku": {
+      "routes": [],
+      "coverage": "0",
+      "status": "not published",
+      "browser_instructions": "pages name a series (DS210) or model (Merganser); orderable reference numbers in #divForm = children",
+      "verify": "",
+      "pitfalls": [],
+      "not_available_when": "always"
+    },
+    "name": {
+      "routes": [
+        {
+          "type": "css",
+          "how": "h1",
+          "proof": "hand",
+          "status": "proven",
+          "examples": [
+            {
+              "page": "https://www.valmontstructures.com/product-catalog/us/poles-and-posts/steel/ds210-round-tapered-steel-pole-20-50",
+              "value": "DS210 Round Tapered Steel Pole (20'-50')"
+            }
+          ]
+        }
+      ],
+      "coverage": "hand",
+      "status": "proven",
+      "browser_instructions": "h1",
+      "verify": "",
+      "pitfalls": [],
+      "not_available_when": ""
+    },
+    "category": {
+      "routes": [],
+      "coverage": "0/0",
+      "status": "no_product_pages_in_sample",
+      "browser_instructions": "",
+      "verify": "the page breadcrumb, without Home/Products",
+      "pitfalls": [],
+      "not_available_when": ""
+    },
+    "image": {
+      "routes": [
+        {
+          "type": "css",
+          "how": ".feature-content-inner-image img",
+          "proof": "hand",
+          "status": "proven"
+        }
+      ],
+      "coverage": "hand",
+      "status": "proven",
+      "browser_instructions": "",
+      "verify": "",
+      "pitfalls": [],
+      "not_available_when": ""
+    },
+    "specs": {
+      "routes": [],
+      "coverage": "0/0",
+      "status": "no_product_pages_in_sample",
+      "browser_instructions": "",
+      "verify": "value present and belongs to this product",
+      "pitfalls": [],
+      "not_available_when": ""
+    },
+    "spec_sheet": {
+      "routes": [
+        {
+          "type": "css",
+          "how": "a.product-line-list-btn (Download Specification Sheet) -> showpad share",
+          "proof": "hand",
+          "status": "proven"
+        }
+      ],
+      "coverage": "hand",
+      "status": "proven",
+      "browser_instructions": "",
+      "verify": "",
+      "pitfalls": [
+        "Showpad viewer, not a direct PDF"
+      ],
+      "not_available_when": ""
+    },
+    "installation": {
+      "routes": [],
+      "coverage": "0/0",
+      "status": "no_product_pages_in_sample",
+      "browser_instructions": "",
+      "verify": "value present and belongs to this product",
+      "pitfalls": [],
+      "not_available_when": ""
+    },
+    "manual": {
+      "routes": [],
+      "coverage": "0/0",
+      "status": "no_product_pages_in_sample",
+      "browser_instructions": "",
+      "verify": "value present and belongs to this product",
+      "pitfalls": [],
+      "not_available_when": ""
+    },
+    "drawing_cad": {
+      "routes": [],
+      "coverage": "0/0",
+      "status": "no_product_pages_in_sample",
+      "browser_instructions": "",
+      "verify": "value present and belongs to this product",
+      "pitfalls": [],
+      "not_available_when": ""
+    },
+    "certificate": {
+      "routes": [],
+      "coverage": "0/0",
+      "status": "no_product_pages_in_sample",
+      "browser_instructions": "",
+      "verify": "value present and belongs to this product",
+      "pitfalls": [],
+      "not_available_when": ""
+    },
+    "sds": {
+      "routes": [],
+      "coverage": "0/0",
+      "status": "no_product_pages_in_sample",
+      "browser_instructions": "",
+      "verify": "value present and belongs to this product",
+      "pitfalls": [],
+      "not_available_when": ""
+    },
+    "catalog": {
+      "routes": [],
+      "coverage": "0/0",
+      "status": "no_product_pages_in_sample",
+      "browser_instructions": "",
+      "verify": "value present and belongs to this product",
+      "pitfalls": [],
+      "not_available_when": ""
+    },
+    "lifecycle": {
+      "routes": [],
+      "coverage": "0/0",
+      "status": "no_product_pages_in_sample",
+      "browser_instructions": "",
+      "verify": "value present and belongs to this product",
+      "pitfalls": [],
+      "not_available_when": ""
+    },
+    "children": {
+      "routes": [
+        {
+          "type": "css",
+          "how": "#divForm p",
+          "proof": "hand",
+          "status": "partial"
+        }
+      ],
+      "coverage": "hand",
+      "status": "partial",
+      "browser_instructions": "View Reference Numbers list",
+      "verify": "",
+      "pitfalls": [],
+      "not_available_when": "accessories"
+    },
+    "etim": {
+      "routes": [],
+      "coverage": "0/0",
+      "status": "no_product_pages_in_sample",
+      "browser_instructions": "",
+      "verify": "value present and belongs to this product",
+      "pitfalls": [],
+      "not_available_when": ""
+    }
+  },
+  "rules": [
+    "Never compose or guess a URL: every value comes from a listed route or the browser instructions.",
+    "A route below 90% of the sample is partial: try the next route, then the browser instructions, then record not_available_when."
+  ],
+  "sample_urls": [
+    "https://www.valmontstructures.com/product-catalog/us/poles-and-posts/wood/lempea",
+    "https://www.valmontstructures.com/product-catalog/us/brackets/aluminum/bullhorn-bracket-triple-top-mount-model-3b120",
+    "https://www.valmontstructures.com/product-catalog/us/poles-and-posts/steel/dsf20-dsf35-internal-hinged-pole",
+    "https://www.valmontstructures.com/product-catalog/us/accessories/cast-base-with-nut-cover",
+    "https://www.valmontstructures.com/product-catalog/us/base-covers/composite/classic-low-4b-composite-base-cover",
+    "https://www.valmontstructures.com/product-catalog/us/pole-assemblies/aluminum/rta-8-single-davit-arm-assembly",
+    "https://www.valmontstructures.com/product-catalog/us/brackets/steel/bullhorn-bracket-triple-top-mount-md103",
+    "https://www.valmontstructures.com/product-catalog/us/base-covers/aluminum/armstrong-5m-cast-clam-shell-base-cover",
+    "https://www.valmontstructures.com/product-catalog/us/arms/steel/merganser",
+    "https://www.valmontstructures.com/product-catalog/us/poles-and-posts/aluminum-posts/rta-avenue-30-post",
+    "https://www.valmontstructures.com/product-catalog/us/base-covers/plastic/plastic-clam-shell-base-cover-round-non-tapered-poles",
+    "https://www.valmontstructures.com/product-catalog/us/pole-assemblies/steel/ds250-rts-3-rise-pipe-arm-assembly",
+    "https://www.valmontstructures.com/product-catalog/us/poles-and-posts/aluminum/rta-idyline-curve-pole-15-26",
+    "https://www.valmontstructures.com/product-catalog/us/arms/aluminum/clarksville-single-or-double-arms",
+    "https://www.valmontstructures.com/product-catalog/us/poles-and-posts/wood/koli",
+    "https://www.valmontstructures.com/product-catalog/us/brackets/aluminum/bullhorn-bracket-quad-square-top-mount-model-4b180q",
+    "https://www.valmontstructures.com/product-catalog/us/poles-and-posts/steel/ds340-round-non-tapered-steel-pole",
+    "https://www.valmontstructures.com/product-catalog/us/accessories/tuscaloosa-finial",
+    "https://www.valmontstructures.com/product-catalog/us/base-covers/composite/harrisburg-3t-composite-base-cover",
+    "https://www.valmontstructures.com/product-catalog/us/pole-assemblies/aluminum/rta-8-single-elliptical-hub-mount-arm-assembly",
+    "https://www.valmontstructures.com/product-catalog/us/brackets/steel/spoke-bracket-double-top-mount-md402",
+    "https://www.valmontstructures.com/product-catalog/us/base-covers/aluminum/reinhardt-3e-cast-clam-shell-base-cover",
+    "https://www.valmontstructures.com/product-catalog/us/arms/steel/paseo-1-single-or-double-steel-arms",
+    "https://www.valmontstructures.com/product-catalog/us/poles-and-posts/aluminum-posts/rnta-dorchester-8-in--post",
+    "https://www.valmontstructures.com/product-catalog/us/base-covers/plastic/plastic-clam-shell-base-cover-round-tapered-poles",
+    "https://www.valmontstructures.com/product-catalog/us/pole-assemblies/steel/ds56-rts-variable-rise-round-tapered-arm-assembly-30-35",
+    "https://www.valmontstructures.com/product-catalog/us/poles-and-posts/aluminum/rta-custom-shapes-danforth-pole",
+    "https://www.valmontstructures.com/product-catalog/us/arms/aluminum/remo-single-or-double-arms",
+    "https://www.valmontstructures.com/product-catalog/us/poles-and-posts/wood/inari",
+    "https://www.valmontstructures.com/product-catalog/us/brackets/aluminum/tenon-bracket-single-side-mount"
+  ]
+}

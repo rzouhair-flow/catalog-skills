@@ -1,0 +1,22 @@
+{
+ "recipe": "manufacturers/creelighting.com/03_survey/output/www.creelighting.com.json",
+ "sample": 30,
+ "page_type": "server_html",
+ "fields": {
+  "sku": "0/30 not_found_on_sample",
+  "name": "30/30 proven",
+  "category": "30/30 proven",
+  "image": "25/30 partial",
+  "specs": "13/30 partial",
+  "spec_sheet": "23/30 partial",
+  "installation": "10/30 partial",
+  "manual": "0/30 not_found_on_sample",
+  "drawing_cad": "0/30 not_found_on_sample",
+  "certificate": "0/30 not_found_on_sample",
+  "sds": "0/30 not_found_on_sample",
+  "catalog": "0/30 not_found_on_sample",
+  "lifecycle": "0/30 not_found_on_sample",
+  "children": "19/30 partial",
+  "etim": "0/30 not_found_on_sample"
+ }
+}

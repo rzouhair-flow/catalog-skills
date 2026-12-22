@@ -1,0 +1,172 @@
+{
+ "site": "https://leviton.com",
+ "learned": "2026-12-20, gemini-4-neon (resuming 2026-12-13 lighting workspace; proved on /products/l9575-100, www.leviton.com/en/products/DDM06-1LZ, /products/2753, /products/6h460-4y + sample.txt non-product shapes)",
+ "navigation": {
+  "start": [
+   "https://leviton.com/products"
+  ],
+  "product_links": {
+   "do": "read",
+   "css": "a[href*='/products/']",
+   "attr": "href",
+   "all": true
+  },
+  "instructions": "Canonical product pages live at https://leviton.com/products/<sku> (Adobe AEM server-rendered HTML, ~690 KB). Legacy https://www.leviton.com/en/products/<SKU> URLs 301-redirect to https://leviton.com/products/<sku>. Category pages under /products/<division>/... are Coveo JS listings without single-product specs; /led-compatibility-selector-tool/... pages are bulb-compatibility tools, not product pages; dead URLs return HTTP 200 after redirecting to /error-pages/404 (title 'Error Page') or render a soft-404 with title 'Products' and no .leviton-pd-skuid. Direct /content/dam/*.pdf and /adobe/dynamicmedia/* URLs are media assets and must never be downloaded.",
+  "not_products": [
+   "/error-pages/",
+   "/content/dam/",
+   "/adobe/dynamicmedia/",
+   "/led-compatibility-selector-tool"
+  ]
+ },
+ "variants": [
+  {
+   "name": "product",
+   "match": {
+    "css": ".leviton-pd-skuid"
+   },
+   "fields": {
+    "sku": {
+     "steps": [
+      {
+       "do": "read",
+       "css": ".leviton-pd-skuid h2, .leviton-pd-skuid .cmp-title__text"
+      }
+     ],
+     "instructions": "Catalog/part number printed directly above or under the product title inside .leviton-pd-skuid h2 (or .cmp-title__text). Matches the SKU on the page; ignore navigation links.",
+     "verify": "Printed catalog code matches the product heading/URL SKU",
+     "pitfalls": [
+      "Soft-404 pages have no .leviton-pd-skuid element"
+     ]
+    },
+    "name": {
+     "steps": [
+      {
+       "do": "read",
+       "css": "h1"
+      }
+     ],
+     "instructions": "Main product title heading (h1) at the top of the product detail page. Ignore the browser tab title ('<SKU> | Products').",
+     "pitfalls": [
+      "Do not take footer or accordion headings"
+     ]
+    },
+    "description": {
+     "steps": [
+      {
+       "do": "read",
+       "css": "#leviton-product-description"
+      }
+     ],
+     "instructions": "Full product overview and feature bullet list inside #leviton-product-description (.leviton-product-description.cmp-text). JSON-LD IndividualProduct.description holds the lead sentence only.",
+     "pitfalls": [
+      "Category and selector-tool pages have no #leviton-product-description"
+     ]
+    },
+    "category": {
+     "steps": [
+      {
+       "do": "read",
+       "css": ".cmp-breadcrumb__item",
+       "all": true
+      }
+     ],
+     "instructions": "Breadcrumb trail under the site header (.cmp-breadcrumb__item). Strip leading 'Home' and 'Products' (and trailing SKU if echoed).",
+     "pitfalls": [
+      "Some product pages omit the breadcrumb trail (~22% of catalog)"
+     ],
+     "not_available_when": "No .cmp-breadcrumb__item elements rendered on the page"
+    },
+    "image": {
+     "steps": [
+      {
+       "do": "read",
+       "css": "meta[property='og:image']",
+       "attr": "content"
+      },
+      {
+       "do": "read",
+       "css": "img.carousel-image",
+       "attr": "src",
+       "optional": true
+      }
+     ],
+     "instructions": "Primary product photo URL from meta[property='og:image'] (relative AEM DAM path /content/dam/leviton/<division>/product_images/... or /content/dam/jcc/...; resolve against https://leviton.com/). If og:image is absent or generic, use the hero gallery img.carousel-image src (Scene7 URL). Never download the image file.",
+     "pitfalls": [
+      "og:image content is site-relative (/content/dam/...) and must be resolved to https://leviton.com/content/dam/...",
+      "Skip 360-degree SVG overlay icons (/etc.clientlibs/.../360-modal-image.svg)"
+     ],
+     "not_available_when": "Neither og:image nor img.carousel-image is present (~0.6% of catalog)"
+    },
+    "spec_sheet": {
+     "steps": [
+      {
+       "do": "read",
+       "css": "a.leviton-product-spec-link-pdf__icon-link[href*='/product_specification/'], a.leviton-product-spec-link-pdf__icon-link[href*='/product-specifications/'], a.leviton-product-spec-link-pdf__icon-link[href*='/specification/'], a.leviton-product-spec-link-pdf__icon-link[href*='/data_sheet/'], a.leviton-product-spec-link-pdf__icon-link[href*='/submittal/'], a.leviton-product-spec-link-pdf__icon-link[href*='/product_bulletin/'], a.leviton-product-spec-link-pdf__icon-link[href*='/product-bulletin/'], a.leviton-product-spec-link-pdf__icon-link[title*='Product Specification' i], a.leviton-product-spec-link-pdf__icon-link[title*='Data Sheet' i], a.leviton-product-spec-link-pdf__icon-link[title*='Spec Sheet' i], a.leviton-product-spec-link-pdf__icon-link[title*='Submittal' i], a.leviton-product-spec-link-pdf__icon-link[title*='Product Bulletin' i]",
+       "attr": "href",
+       "all": true
+      }
+     ],
+     "instructions": "Downloads/Resources section: links to /content/dam/ PDFs typed by DAM folder (product_specification, product-specifications, specification, data_sheet, submittal, product_bulletin, product-bulletin) or link title ('Click here to download <Type> - ...' matching Product Specification, Data Sheet, Spec Sheet, Submittal, or Product Bulletin). Use a.leviton-product-spec-link-pdf__icon-link to avoid 3x duplicate icon/title/View anchors per document. Exclude /content/dam/leviton/support/ forced-labour PDF. Prefer English over French/Spanish when both exist.",
+     "pitfalls": [
+      "About half of Leviton SKUs publish only instruction sheets, drawings, or brochures and no spec sheet",
+      "Some SKUs list a French Canada PDF under /canada/.../product-specifications/ alongside an English product_bulletin PDF",
+      "Site-wide forced-labour PDF lives under /content/dam/leviton/support/ and must be excluded"
+     ],
+     "not_available_when": "No spec sheet, data sheet, submittal, or product bulletin link in the Downloads section (~52% of catalog)"
+    },
+    "installation": {
+     "steps": [
+      {
+       "do": "read",
+       "css": "a.leviton-product-spec-link-pdf__icon-link[href*='instruction_sheet'], a.leviton-product-spec-link-pdf__icon-link[href*='installation'], a.leviton-product-spec-link-pdf__icon-link[title*='Instruction Sheet' i], a.leviton-product-spec-link-pdf__icon-link[title*='Installation' i]",
+       "attr": "href",
+       "all": true
+      }
+     ],
+     "instructions": "Downloads/Resources section: instruction sheets and installation guides under instruction_sheet/ or titled Instruction Sheet / Installation.",
+     "not_available_when": "No instruction sheet or installation guide link on the page"
+    },
+    "catalog": {
+     "steps": [
+      {
+       "do": "read",
+       "css": "a.leviton-product-spec-link-pdf__icon-link[href*='brochure'], a.leviton-product-spec-link-pdf__icon-link[href*='line_cards'], a.leviton-product-spec-link-pdf__icon-link[href*='catalog'], a.leviton-product-spec-link-pdf__icon-link[title*='Brochure' i], a.leviton-product-spec-link-pdf__icon-link[title*='Catalog' i], a.leviton-product-spec-link-pdf__icon-link[title*='Line Card' i]",
+       "attr": "href",
+       "all": true
+      }
+     ],
+     "instructions": "Downloads/Resources section: brochures, line cards, and catalog PDFs.",
+     "not_available_when": "No brochure, catalog, or line card link on the page"
+    },
+    "certificate": {
+     "steps": [
+      {
+       "do": "read",
+       "css": "a.leviton-product-spec-link-pdf__icon-link[href*='certif'], a.leviton-product-spec-link-pdf__icon-link[href*='declaration'], a.leviton-product-spec-link-pdf__icon-link[title*='Certif' i], a.leviton-product-spec-link-pdf__icon-link[title*='Declaration' i]",
+       "attr": "href",
+       "all": true
+      }
+     ],
+     "instructions": "Downloads/Resources section: compliance certificates, declarations, UL/CSA/ETL/DLC listings. Exclude /content/dam/leviton/support/ forced-labour PDF.",
+     "not_available_when": "No certificate or compliance declaration link on the page"
+    },
+    "specs": {
+     "steps": [
+      {
+       "do": "read",
+       "css": "li.leviton-product-tech-specs-item p",
+       "text": " : ",
+       "all": true
+      }
+     ],
+     "instructions": "Technical Specifications section: each li.leviton-product-tech-specs-item contains a group heading <p> (no colon) followed by <p>Key : Value</p> rows. Keep all <p> items containing ' : ' as key/value attribute pairs.",
+     "pitfalls": [
+      "First <p> in each <li> is a section header (e.g. 'General Information', 'Electrical Specifications') without ' : ' and must be filtered out"
+     ],
+     "not_available_when": "No li.leviton-product-tech-specs-item rows on the page (~1% of catalog)"
+    }
+   }
+  }
+ ]
+}

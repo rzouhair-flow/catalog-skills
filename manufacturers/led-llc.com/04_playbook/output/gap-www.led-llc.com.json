@@ -1,0 +1,206 @@
+{
+  "site": "https://www.led-llc.com",
+  "learned": "2026-12-11, captured both scoped family pages in visible Playwright. See learned.txt. | sample gap run (fixed proxy) 2026-12-11: added family_table variant for all 8 REF family pages with description (meta), installation (instructions column, rowspan) and certificate routes.",
+  "navigation": {
+    "instructions": "Use the two scoped detail URLs from the publisher sitemap. The LumiCleanse brand landing is separate."
+  },
+  "variants": [
+    {
+      "name": "uv_c_tower_family",
+      "match": {
+        "url": "/lumicleanse-sample$",
+        "css": "#product-table thead"
+      },
+      "children_kind": "listed",
+      "fields": {
+        "name": {
+          "steps": [
+            {
+              "do": "read",
+              "css": "head title",
+              "extract": " - (.+?) [|] Light Efficient Design"
+            }
+          ],
+          "instructions": "Read the family name in the browser title."
+        },
+        "sku": {
+          "steps": [
+            {
+              "do": "read",
+              "css": "#product-table tbody .products-td",
+              "all": true
+            }
+          ],
+          "instructions": "Read each code under Products."
+        },
+        "children": {
+          "steps": [
+            {
+              "do": "read",
+              "css": "#product-table tbody .products-td",
+              "all": true
+            }
+          ],
+          "instructions": "Use each Products cell as the part code under this family URL."
+        },
+        "specs": {
+          "steps": [
+            {
+              "do": "read",
+              "css": "#product-table tbody tr",
+              "all": true
+            }
+          ],
+          "instructions": "Read W and Replaces alongside each SKU. File labels have no URLs in the ordering table."
+        },
+        "spec_sheet": {
+          "steps": [
+            {
+              "do": "read",
+              "css": "a.technical-document[href*='LED-9210_Spec_Sheet.pdf']",
+              "attr": "href"
+            }
+          ],
+          "instructions": "The Technical Documents section repeats one LED-9210 candidate. Associate it only with LED-9210. Other table sheet targets are empty."
+        },
+        "image": {
+          "steps": [],
+          "instructions": "The photos include inconsistent promotional graphics. Require an image tied to the UV-C product before recording one."
+        },
+        "description": {
+          "steps": [
+            {
+              "do": "read",
+              "css": "meta[name=\"description\"]",
+              "attr": "content"
+            }
+          ],
+          "instructions": "No visible description block; the family page's own description metadata is the only description text. It is family-level: apply to every code on the page."
+        },
+        "installation": {
+          "steps": [],
+          "instructions": "UV-C ordering-table Instructions icons have empty hrefs; none published."
+        },
+        "certificate": {
+          "steps": [
+            {
+              "do": "read",
+              "css": "a[href*='certif' i], a[href*='declaration' i], a[href*='rohs' i]",
+              "attr": "href",
+              "all": true,
+              "optional": true
+            }
+          ],
+          "instructions": "No certificate links were found on the 8 REF family pages (UL/DLC only as marks in text or images). Record none."
+        }
+      }
+    },
+    {
+      "name": "family_table",
+      "match": {
+        "url": "led-llc\\.com/[a-z0-9-]+$",
+        "css": "#product-page-html"
+      },
+      "children_kind": "listed",
+      "fields": {
+        "name": {
+          "steps": [
+            {
+              "do": "read",
+              "css": "head title",
+              "extract": " - (.+?)(?:\\s*[|]|$)"
+            }
+          ],
+          "instructions": "Family name in the browser title."
+        },
+        "sku": {
+          "steps": [
+            {
+              "do": "read",
+              "css": "#product-items [itemprop='sku'], #product-table tbody .products-td",
+              "all": true
+            }
+          ],
+          "instructions": "Stock-table item numbers, then model-table PRODUCTS codes."
+        },
+        "children": {
+          "steps": [
+            {
+              "do": "read",
+              "css": "#product-items [itemprop='sku']",
+              "all": true,
+              "optional": true
+            }
+          ],
+          "instructions": "Stock-table item numbers under this family URL."
+        },
+        "spec_sheet": {
+          "steps": [
+            {
+              "do": "read",
+              "css": "#product-table td.spec-sheets-td a[href], #product-page-html:not(:has(#product-table)) .table-note a[href*='Spec_Sheet']",
+              "attr": "href",
+              "all": true,
+              "optional": true
+            }
+          ],
+          "pitfalls": [
+            "rowspan: a model row without its own cell uses the spanning cell above",
+            "hrefs like https://@assets.led-llc.com/... resolve to assets.led-llc.com",
+            "table-note links (IR23 remote, EM Universe, Step Dim) are accessories, not the family sheet; only the note named after the family (e.g. 'LBE TAA Spec Sheet') is"
+          ],
+          "instructions": "SPEC SHEETS column per model row; family-level note link when the page has no model table (lbe-taa). A REF SKU gets a sheet only when its code matches a model row (prefix) or the page has one family sheet and no model table."
+        },
+        "installation": {
+          "steps": [
+            {
+              "do": "read",
+              "css": "#product-table td.instructions-td a[href]",
+              "attr": "href",
+              "all": true,
+              "optional": true
+            }
+          ],
+          "pitfalls": [
+            "Cells use rowspan: rows below a spanning cell share its file",
+            "lbe-taa: the 'Install Instructions' link points to the spec sheet PDF; not an install guide"
+          ],
+          "instructions": "INSTRUCTIONS column of the model table, per model row (inherit rowspan)."
+        },
+        "certificate": {
+          "steps": [
+            {
+              "do": "read",
+              "css": "a[href*='certif' i], a[href*='declaration' i], a[href*='rohs' i]",
+              "attr": "href",
+              "all": true,
+              "optional": true
+            }
+          ],
+          "instructions": "No certificate links were found on the 8 REF family pages (UL/DLC only as marks in text or images). Record none."
+        },
+        "description": {
+          "steps": [
+            {
+              "do": "read",
+              "css": "meta[name=\"description\"]",
+              "attr": "content"
+            }
+          ],
+          "instructions": "No visible description block; the family page's own description metadata is the only description text. It is family-level: apply to every code on the page."
+        },
+        "image": {
+          "steps": [
+            {
+              "do": "read",
+              "css": "meta[property='og:image']",
+              "attr": "content",
+              "optional": true
+            }
+          ],
+          "instructions": "Family image from page metadata."
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,1 @@
+pass (check-12 res-000.json: 12/12 200, name/desc/image/specs 12/12/12/12 of 12, spec sheet 12/12, install 12/12, IES 12/12, cad 12/12, catalog (flyer) 3/12, cert files 0/12 = not published (marks 12/12), config 12/12; 0 blocks)

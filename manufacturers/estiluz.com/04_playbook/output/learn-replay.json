@@ -1,0 +1,497 @@
+{
+ "report": {
+  "site": "https://www.estiluz.com",
+  "pages": 6,
+  "unmatched_pages": [],
+  "variants": {
+   "product": {
+    "pages": 6,
+    "fields": {
+     "name": "6/6",
+     "description": "3/6",
+     "category": "6/6",
+     "sku": "6/6",
+     "image": "6/6",
+     "specs": "6/6",
+     "spec_sheet": "5/6",
+     "lifecycle": "0/6"
+    }
+   }
+  },
+  "failing": {
+   "product.description": [
+    {
+     "page": "https://www.estiluz.com/en_US/wall-lights/tik-4090",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    },
+    {
+     "page": "https://www.estiluz.com/en_US/wall-lights/frame-4050-4053",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    },
+    {
+     "page": "https://www.estiluz.com/en_US/suspension-lights/cupolina-3934",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    }
+   ],
+   "product.lifecycle": [
+    {
+     "page": "https://www.estiluz.com/en_US/wall-lights/tik-4090",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    },
+    {
+     "page": "https://www.estiluz.com/en_US/wall-lights/frame-4050-4053",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    },
+    {
+     "page": "https://www.estiluz.com/en_US/wall-lights/circ-3722",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    }
+   ],
+   "product.spec_sheet": [
+    {
+     "page": "https://www.estiluz.com/en_US/wall-lights/circ-3722",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    }
+   ]
+  },
+  "missing_instructions": [],
+  "html_only": true,
+  "page_and_robots_requests": 2,
+  "stopped": "",
+  "unattempted": 0,
+  "families": {},
+  "parts_with_parent": 0,
+  "spec_sources": {
+   "linked_spec_sheet_unproven": 5,
+   "none": 1
+  }
+ },
+ "results": [
+  {
+   "url": "https://www.estiluz.com/en_US/wall-lights/tik-4090",
+   "variant": "product",
+   "children_kind": null,
+   "fields": {
+    "name": [
+     "Tik"
+    ],
+    "description": [],
+    "category": [
+     "Wall Lights"
+    ],
+    "sku": [
+     "4090"
+    ],
+    "image": [
+     "https://www.estiluz.com/assets/img/cms/01_tik_4090_wall-light_usa_estiluz.webp ",
+     "https://www.estiluz.com/assets/img/cms/02_tik_4090_wall-light_usa_estiluz.webp ",
+     "https://www.estiluz.com/assets/img/cms/03_tik_4090_wall-light_usa_estiluz.webp ",
+     "https://www.estiluz.com/assets/img/cms/04_tik_4090_wall-light_usa_estiluz.webp ",
+     "https://www.estiluz.com/assets/img/cms/05_tik_4090_wall-light_usa_estiluz.webp "
+    ],
+    "specs": [
+     "LED 6,2W (2700K / Ang. 30º / >90CRI / 300mA) 120V / Typ 652 lumens Non Dimmable",
+     "61 SATIN GOLD 96 ANTHRACITE 88 GREY STONE"
+    ],
+    "spec_sheet": [
+     "https://www.estiluz.com/assets/img/cms/estiluz_tik-tik_4090_wall-light_spec-sheet_usa.pdf"
+    ],
+    "lifecycle": []
+   },
+   "trace": {
+    "name": [
+     "read ok"
+    ],
+    "description": [
+     "read FAIL no matching HTML value"
+    ],
+    "category": [
+     "read ok"
+    ],
+    "sku": [
+     "read ok"
+    ],
+    "image": [
+     "read ok"
+    ],
+    "specs": [
+     "read ok"
+    ],
+    "spec_sheet": [
+     "read ok"
+    ],
+    "lifecycle": [
+     "read FAIL no matching HTML value"
+    ]
+   },
+   "spec_source": {
+    "source": "linked_spec_sheet_unproven",
+    "url": "https://www.estiluz.com/assets/img/cms/estiluz_tik-tik_4090_wall-light_spec-sheet_usa.pdf"
+   }
+  },
+  {
+   "url": "https://www.estiluz.com/en_US/wall-lights/frame-4050-4053",
+   "variant": "product",
+   "children_kind": null,
+   "fields": {
+    "name": [
+     "Frame"
+    ],
+    "description": [],
+    "category": [
+     "Wall Lights"
+    ],
+    "sku": [
+     "4050",
+     "4053X",
+     "4051X"
+    ],
+    "image": [
+     "https://www.estiluz.com/assets/img/cms/01_frame_a-4051x_wall-light_estiluz.webp ",
+     "https://www.estiluz.com/assets/img/cms/02_frame_a-4050_wall-light_estiluz.webp ",
+     "https://www.estiluz.com/assets/img/cms/03_frame_a-4053x_wall-light_estiluz.webp ",
+     "https://www.estiluz.com/assets/img/cms/04_frame_a-4050_wall-light_estiluz.webp ",
+     "https://www.estiluz.com/assets/img/cms/05_frame_a-4050_a-4053x_wall-light_estiluz.webp ",
+     "https://www.estiluz.com/assets/img/cms/06_frame_a-4051x_wall-light_estiluz.webp ",
+     "https://www.estiluz.com/assets/img/cms/07_frame_a-4051x_signage_wall-light_estiluz.webp ",
+     "https://www.estiluz.com/assets/img/cms/08_frame_a-4051x_wall-light_estiluz.webp ",
+     "https://www.estiluz.com/assets/img/cms/09_frame_a-4051x_signage_wall-light_estiluz.webp ",
+     "https://www.estiluz.com/assets/img/cms/10_frame_a-4051x_wall-light_estiluz.webp ",
+     "https://www.estiluz.com/assets/img/cms/11_frame_a-4051x_wall-light_estiluz.webp ",
+     "https://www.estiluz.com/assets/img/cms/12_frame_family_wall-light_estiluz.webp ",
+     "https://www.estiluz.com/assets/img/cms/13_frame_family_wall-light_estiluz.webp "
+    ],
+    "specs": [
+     "LED 6.2W (2700K / Ang. 70º / >90 CRI / 350mA) 120V / Typ* 725 lumens Non Dimmable *Transparent pyrex glass and installation surface may visually shift the light to a cooler tone.",
+     "96 ANTHRACITE 87 BRONZE"
+    ],
+    "spec_sheet": [
+     "https://www.estiluz.com/assets/img/cms/estiluz_frame_4050_4051x_4053x_wall-light_spec-sheet_usa-2.pdf"
+    ],
+    "lifecycle": []
+   },
+   "trace": {
+    "name": [
+     "read ok"
+    ],
+    "description": [
+     "read FAIL no matching HTML value"
+    ],
+    "category": [
+     "read ok"
+    ],
+    "sku": [
+     "read ok"
+    ],
+    "image": [
+     "read ok"
+    ],
+    "specs": [
+     "read ok"
+    ],
+    "spec_sheet": [
+     "read ok"
+    ],
+    "lifecycle": [
+     "read FAIL no matching HTML value"
+    ]
+   },
+   "spec_source": {
+    "source": "linked_spec_sheet_unproven",
+    "url": "https://www.estiluz.com/assets/img/cms/estiluz_frame_4050_4051x_4053x_wall-light_spec-sheet_usa-2.pdf"
+   }
+  },
+  {
+   "url": "https://www.estiluz.com/en_US/wall-lights/circ-3722",
+   "variant": "product",
+   "children_kind": null,
+   "fields": {
+    "name": [
+     "Circ"
+    ],
+    "description": [
+     "Metallic wall lamp providing direct and indirect light. A-3722: Indoor locations, it is made of translucent beige polyethylene and a decorative metal ring. Available in black and satin gold finishes. A-3722X: Outdoor locations, it is made of translucent beige polyethylene and a decorative metal ring. Available in rust finish. Ideal for the bedroom, corridor, garden, terrace, bathroom, spa, hotel, retail shop and restaurant."
+    ],
+    "category": [
+     "Wall Lights"
+    ],
+    "sku": [
+     "3722X",
+     "3722"
+    ],
+    "image": [
+     "https://www.estiluz.com/assets/img/cms/01_estiluz_circ_3722_wall-lamp.webp ",
+     "https://www.estiluz.com/assets/img/cms/02_estiluz_circ_3722_wall-lamp.webp ",
+     "https://www.estiluz.com/assets/img/cms/03_estiluz_circ_3722_wall-lamp.webp ",
+     "https://www.estiluz.com/assets/img/cms/04_estiluz_circ_3722_wall-lamp.webp ",
+     "https://www.estiluz.com/assets/img/cms/05_estiluz_circ_3722_wall-lamp.webp ",
+     "https://www.estiluz.com/assets/img/cms/06_estiluz_circ_3722_wall-lamp.webp ",
+     "https://www.estiluz.com/assets/img/cms/07_estiluz_circ_3722_wall-lamp.webp ",
+     "https://www.estiluz.com/assets/img/cms/08_estiluz_circ_3722_wall-lamp.webp ",
+     "https://www.estiluz.com/assets/img/cms/09_estiluz_circ_3722_wall-lamp.webp ",
+     "https://www.estiluz.com/assets/img/cms/10_estiluz_circ_3722_wall-lamp_.webp ",
+     "https://www.estiluz.com/assets/img/cms/11_estiluz_circ_3722_wall-lamp.webp ",
+     "https://www.estiluz.com/assets/img/cms/12_estiluz_circ_3722_wall-lamp.webp ",
+     "https://www.estiluz.com/assets/img/cms/13_estiluz_circ_3722_wall-lamp.webp ",
+     "https://www.estiluz.com/assets/img/cms/14_estiluz_circ_3722_wall-lamp.webp ",
+     "https://www.estiluz.com/assets/img/cms/15_estiluz_circ_3722_wall-lamp.webp ",
+     "https://www.estiluz.com/assets/img/cms/16_estiluz_circ_3722_wall-lamp.webp ",
+     "https://www.estiluz.com/assets/img/cms/17_estiluz_circ_3722_wall-lamp.webp "
+    ],
+    "specs": [
+     "LED 8W (2700K / Ang. 120º / >80 CRI) 120V / Typ* 730 lumens Dimmable Triac Polyethylene shade",
+     "26 BLACK",
+     "LED 10W (2700K / Ang. 120º / >80 CRI) 120V / Typ* 850 lumens Dimmable Triac Glass shade",
+     "26 BLACK 61 SATIN GOLD"
+    ],
+    "spec_sheet": [],
+    "lifecycle": []
+   },
+   "trace": {
+    "name": [
+     "read ok"
+    ],
+    "description": [
+     "read ok"
+    ],
+    "category": [
+     "read ok"
+    ],
+    "sku": [
+     "read ok"
+    ],
+    "image": [
+     "read ok"
+    ],
+    "specs": [
+     "read ok"
+    ],
+    "spec_sheet": [
+     "read FAIL no matching HTML value"
+    ],
+    "lifecycle": [
+     "read FAIL no matching HTML value"
+    ]
+   }
+  },
+  {
+   "url": "https://www.estiluz.com/en_US/suspension-lights/cupolina-3934",
+   "variant": "product",
+   "children_kind": null,
+   "fields": {
+    "name": [
+     "Cupolina"
+    ],
+    "description": [],
+    "category": [
+     "Suspension lights"
+    ],
+    "sku": [
+     "3934S"
+    ],
+    "image": [
+     "https://www.estiluz.com/assets/img/cms/01_cupolina_3934s_suspension-light_estiluz_.webp ",
+     "https://www.estiluz.com/assets/img/cms/02_cupolina_3934s_suspension-light_estiluz_.webp ",
+     "https://www.estiluz.com/assets/img/cms/03_cupolina_3934s_suspension-light_estiluz_.webp ",
+     "https://www.estiluz.com/assets/img/cms/04_cupolina_3934s_suspension-light_estiluz_.webp ",
+     "https://www.estiluz.com/assets/img/cms/05_cupolina_3934s_suspension-light_estiluz_.webp ",
+     "https://www.estiluz.com/assets/img/cms/06_cupolina_3934s_suspension-light_estiluz_.webp ",
+     "https://www.estiluz.com/assets/img/cms/07_cupolina_3934s_suspension-light_family_estiluz_.webp "
+    ],
+    "specs": [
+     "LED 6.2W (2700K / Ang. 70º / >90 CRI / 350mA) 120V / Typ* 725 lumens Non dimmable",
+     "26 BLACK"
+    ],
+    "spec_sheet": [
+     "https://www.estiluz.com/assets/img/cms/estiluz_cupolina_3934_suspension-lamp_spec-sheet_usa-1.pdf"
+    ],
+    "lifecycle": []
+   },
+   "trace": {
+    "name": [
+     "read ok"
+    ],
+    "description": [
+     "read FAIL no matching HTML value"
+    ],
+    "category": [
+     "read ok"
+    ],
+    "sku": [
+     "read ok"
+    ],
+    "image": [
+     "read ok"
+    ],
+    "specs": [
+     "read ok"
+    ],
+    "spec_sheet": [
+     "read ok"
+    ],
+    "lifecycle": [
+     "read FAIL no matching HTML value"
+    ]
+   },
+   "spec_source": {
+    "source": "linked_spec_sheet_unproven",
+    "url": "https://www.estiluz.com/assets/img/cms/estiluz_cupolina_3934_suspension-lamp_spec-sheet_usa-1.pdf"
+   }
+  },
+  {
+   "url": "https://www.estiluz.com/en_US/ceiling-lights/maine-3410",
+   "variant": "product",
+   "children_kind": null,
+   "fields": {
+    "name": [
+     "Maine"
+    ],
+    "description": [
+     "Metallic ceiling lamp or wall lamp with two different diameters. Acrylic diffuser and integrated dimmable LED. Ideal for the living room, dining room, bedroom, kitchen, retail shop and corridor."
+    ],
+    "category": [
+     "Ceiling Lights"
+    ],
+    "sku": [
+     "3410L"
+    ],
+    "image": [
+     "https://www.estiluz.com/assets/img/cms/01_maine_mai_3410_wall-light_estiluz.webp ",
+     "https://www.estiluz.com/assets/img/cms/02_maine_mai_3410_wall-light_estiluz.webp ",
+     "https://www.estiluz.com/assets/img/cms/03_maine_mai_3410_wall-light_estiluz.webp ",
+     "https://www.estiluz.com/assets/img/cms/04_maine_mai_3410_wall-light_estiluz.webp ",
+     "https://www.estiluz.com/assets/img/cms/05_maine_mai_3410_wall-light_estiluz.webp ",
+     "https://www.estiluz.com/assets/img/cms/06_maine_mai_3410_wall-light_estiluz.webp "
+    ],
+    "specs": [
+     "LED 10W (2700K / Ang. 75º / >80 CRI) 120V / Typ* 820 lumens Dimmable Triac",
+     "26 BLACK 45 METALLIC COPPER"
+    ],
+    "spec_sheet": [
+     "https://www.estiluz.com/assets/img/cms/estiluz_maine_3410_wall-light_spec-sheet_usa-1.pdf"
+    ],
+    "lifecycle": []
+   },
+   "trace": {
+    "name": [
+     "read ok"
+    ],
+    "description": [
+     "read ok"
+    ],
+    "category": [
+     "read ok"
+    ],
+    "sku": [
+     "read ok"
+    ],
+    "image": [
+     "read ok"
+    ],
+    "specs": [
+     "read ok"
+    ],
+    "spec_sheet": [
+     "read ok"
+    ],
+    "lifecycle": [
+     "read FAIL no matching HTML value"
+    ]
+   },
+   "spec_source": {
+    "source": "linked_spec_sheet_unproven",
+    "url": "https://www.estiluz.com/assets/img/cms/estiluz_maine_3410_wall-light_spec-sheet_usa-1.pdf"
+   }
+  },
+  {
+   "url": "https://www.estiluz.com/en_US/outdoor/tik-4098X-4099X",
+   "variant": "product",
+   "children_kind": null,
+   "fields": {
+    "name": [
+     "Tik"
+    ],
+    "description": [
+     "Metallic outdoor bollard light available in two heights: 494 mm and 804 mm. Features a PMMA lens diffuser (60° beam angle) and integrated LED, providing direct light. The cylindrical tube encloses the light source and is non-adjustable. The remote driver must be installed in an IP65-rated box or indoors. Maximum cable length between driver and bollard: 17 meters. Double-layer coating ensures high resistance. Hard wired (no plug)."
+    ],
+    "category": [
+     "Outdoor"
+    ],
+    "sku": [
+     "4098X",
+     "4099X"
+    ],
+    "image": [
+     "https://www.estiluz.com/assets/img/cms/001_tik_a4098x-a4099x_floor-lamp.webp ",
+     "https://www.estiluz.com/assets/img/cms/002_tik_a4098x_floor-lamp.webp ",
+     "https://www.estiluz.com/assets/img/cms/003_tik_a4098x_floor-lamp.webp ",
+     "https://www.estiluz.com/assets/img/cms/004_tik_a4098x_floor-lamp.webp ",
+     "https://www.estiluz.com/assets/img/cms/005_tik_a4099x_floor-lamp.webp ",
+     "https://www.estiluz.com/assets/img/cms/006_tik_a4099x_floor-lamp.webp ",
+     "https://www.estiluz.com/assets/img/cms/007_tik_a4098x_floor-lamp.webp ",
+     "https://www.estiluz.com/assets/img/cms/008_tik_a4098x_floor-lamp.webp ",
+     "https://www.estiluz.com/assets/img/cms/009_tik_a4098x-a4099x_floor-lamp.webp ",
+     "https://www.estiluz.com/assets/img/cms/10_tik_a4098x_floor-lamp.webp ",
+     "https://www.estiluz.com/assets/img/cms/011_tik_a4096x-a4097x-a4098x-a4099x_floor-lamp-1.webp ",
+     "https://www.estiluz.com/assets/img/cms/012_tik_a4098x-a4099x_floor-lamp.webp ",
+     "https://www.estiluz.com/assets/img/cms/013_tik_a4098x_floor-lamp.webp ",
+     "https://www.estiluz.com/assets/img/cms/014_tik_a4099x_floor-lamp.webp ",
+     "https://www.estiluz.com/assets/img/cms/015_tik_a4099x_floor-lamp.webp ",
+     "https://www.estiluz.com/assets/img/cms/016_tik_family.webp "
+    ],
+    "specs": [
+     "LED 6,2W (2700K / Ang. 60º / >90 CRI / 350mA) 120V / Typ 725 lumens Non dimmable / Hard wired (no plug)",
+     "89 PALE GREEN 88 GREY STONE 96 ANTHRACITE"
+    ],
+    "spec_sheet": [
+     "https://www.estiluz.com/assets/img/cms/estiluz_tik_4098x_4099x_floor-lamp_spec-sheet_usa-1-2.pdf"
+    ],
+    "lifecycle": []
+   },
+   "trace": {
+    "name": [
+     "read ok"
+    ],
+    "description": [
+     "read ok"
+    ],
+    "category": [
+     "read ok"
+    ],
+    "sku": [
+     "read ok"
+    ],
+    "image": [
+     "read ok"
+    ],
+    "specs": [
+     "read ok"
+    ],
+    "spec_sheet": [
+     "read ok"
+    ],
+    "lifecycle": [
+     "read FAIL no matching HTML value"
+    ]
+   },
+   "spec_source": {
+    "source": "linked_spec_sheet_unproven",
+    "url": "https://www.estiluz.com/assets/img/cms/estiluz_tik_4098x_4099x_floor-lamp_spec-sheet_usa-1-2.pdf"
+   }
+  }
+ ]
+}

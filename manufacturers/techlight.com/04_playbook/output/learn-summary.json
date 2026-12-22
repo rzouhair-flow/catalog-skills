@@ -1,0 +1,37 @@
+{
+ "site": "https://www.techlight.com",
+ "pages": 3,
+ "unmatched_pages": [],
+ "variants": {
+  "pole-bracket-detail": {
+   "pages": 3,
+   "fields": {
+    "sku": "3/3",
+    "name": "3/3",
+    "image": "3/3",
+    "spec_sheet": "2/3"
+   }
+  }
+ },
+ "failing": {
+  "pole-bracket-detail.spec_sheet": [
+   {
+    "page": "https://www.techlight.com/specpage.asp?msi=1514&amenu=1335",
+    "trace": [
+     "read FAIL no matching HTML value"
+    ]
+   }
+  ]
+ },
+ "missing_instructions": [],
+ "html_only": true,
+ "page_and_robots_requests": 0,
+ "stopped": "",
+ "unattempted": 0,
+ "families": {},
+ "parts_with_parent": 0,
+ "spec_sources": {
+  "linked_spec_sheet_unproven": 2,
+  "none": 1
+ }
+}

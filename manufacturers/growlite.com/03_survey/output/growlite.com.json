@@ -1,0 +1,376 @@
+{
+ "site": "https://growlite.com",
+ "surveyed": "2026-12-11",
+ "sample_size": 13,
+ "fetch_failures": {},
+ "product_url_marker": "",
+ "page_kinds": {
+  "product": 13,
+  "other": 3
+ },
+ "not_product_pages": {
+  "https://growlite.com/8-bar-connector/": "other",
+  "https://growlite.com/varius-mounting-frame/": "other",
+  "https://growlite.com/277v-input-lamp-cord/": "other"
+ },
+ "family_pages": {
+  "count": 0,
+  "of": 13,
+  "examples": {}
+ },
+ "page_type": "server_html",
+ "document_sections_seen": [
+  "Technical Specifications",
+  "315W Mogul Base Full-Spectrum CMH Lamp",
+  "Full Spectrum",
+  "Red Spectrum LED",
+  "HIGH PERFORMANCE SPECTRUMS",
+  "Blue Spectrum LED",
+  "Full-spectrum",
+  "Installation"
+ ],
+ "site_furniture_documents": [],
+ "site_furniture_routes": [
+  {
+   "field": "name",
+   "how": "h1",
+   "value": "Features"
+  }
+ ],
+ "fields": {
+  "sku": {
+   "routes": [
+    {
+     "type": "css",
+     "how": "h3:-soup-contains(\"Ordering Information\") + div.divTable .divTableBody .divTableRow > .divTableCell:first-child",
+     "proof": "hand-added 23/28",
+     "status": "partial",
+     "examples": [
+      {
+       "page": "https://growlite.com/lamps/315w-mogul-base-ceramic-metal-halide-full-spectrum/",
+       "value": "GLL-315-CSI"
+      },
+      {
+       "page": "https://growlite.com/cloner/",
+       "value": "CLN-200L"
+      },
+      {
+       "page": "https://growlite.com/og-315/",
+       "value": "GLH-OG-315-E (first of 2)"
+      }
+     ]
+    }
+   ],
+   "coverage": "0/13",
+   "status": "partial",
+   "browser_instructions": "Section 'Ordering Information' (h3) under the product description: a table 'Part Number | Description'; the first non-empty cell of each row is an orderable part number, e.g. 'GLL-315-CSI'. Pages with several rows (systems): the first is the reflector-only part, the rest are complete kits (children). Green Exit prints 'GLE-S1 = Single-face': the code is the text before ' ='.",
+   "verify": "equals the code printed on the page heading or spec table, not a page id",
+   "pitfalls": [
+    "Table 'Compatible Lamps' also has a 'Part Number' column: those are other products (lamps), never this page's sku",
+    "A first row may hold only the note 'AVAILABLE WHILE SUPPLIES LAST' with an empty part cell: skip empty cells",
+    "BCData product_attributes.sku/mpn are null on every page"
+   ],
+   "not_available_when": "accessory pages (8 Bar Connector, 240V/277V Input Lamp Cord, Varius Mounting Frame, Stingray Bracket: 5/28) have no Ordering Information table and print no part number on the page; their spec sheet file names are not proof",
+   "sku_kind": "part_number"
+  },
+  "name": {
+   "routes": [
+    {
+     "type": "css",
+     "how": "h2.black-line-product-title",
+     "proof": "hand-added 28/28 cached pages",
+     "status": "proven",
+     "examples": [
+      {
+       "page": "https://growlite.com/og-315/",
+       "value": "OG-315-E CMH Grow Light Reflector"
+      },
+      {
+       "page": "https://growlite.com/8-bar-connector/",
+       "value": "8 Bar Connector"
+      }
+     ]
+    }
+   ],
+   "coverage": "0/13",
+   "status": "proven",
+   "browser_instructions": "Product heading right of the photo (h2 'black-line-product-title', itemprop name); same text as og:title.",
+   "verify": "value present and belongs to this product",
+   "pitfalls": [
+    "h1 on product pages is the section heading 'Features' (site furniture)"
+   ],
+   "not_available_when": ""
+  },
+  "category": {
+   "routes": [
+    {
+     "type": "css",
+     "how": "[itemtype*=BreadcrumbList] a",
+     "proof": "16/22 replayed pages (05 + learned)",
+     "status": "partial",
+     "examples": [
+      {
+       "page": "https://growlite.com/og-315/",
+       "value": "Home > HID Grow Lights"
+      }
+     ]
+    }
+   ],
+   "coverage": "13/13",
+   "status": "partial",
+   "browser_instructions": "Breadcrumb above the photo: 'Home > <Category>'; take the item after 'Home'.",
+   "verify": "the page breadcrumb, without Home/Products",
+   "pitfalls": [],
+   "not_available_when": "lamp pages (/lamps/... and real-red-double-arc): breadcrumb is 'Home' only; the survey's 13/13 counted the 'Home' crumb (site furniture)"
+  },
+  "image": {
+   "routes": [
+    {
+     "type": "css",
+     "how": "meta[property=\"og:image\"]@content",
+     "proof": "13/13",
+     "status": "proven",
+     "examples": [
+      {
+       "page": "https://growlite.com/lamps/315w-t15-mogul-base-full-spectrum-ceramic-metal-halide-lamp/",
+       "value": "https://cdn11.bigcommerce.com/s-240bm0dqez/products/189/images/682/gll-315-csi-t15_1_lg__57477.1556831438.386.513.jpg?c=2"
+      },
+      {
+       "page": "https://growlite.com/green-exit/",
+       "value": "https://cdn11.bigcommerce.com/s-240bm0dqez/products/186/images/661/gle-s_1_lg__31740.1574110078.386.513.jpg?c=2"
+      },
+      {
+       "page": "https://growlite.com/lamps/315w-mogul-base-ceramic-metal-halide-full-spectrum/",
+       "value": "https://cdn11.bigcommerce.com/s-240bm0dqez/products/116/images/422/growlite_315cmhselamp_1280x1280__90300.1547831541.386.513.jpg?c=2"
+      }
+     ]
+    }
+   ],
+   "coverage": "13/13",
+   "status": "proven",
+   "browser_instructions": "",
+   "verify": "a product photo URL, not a logo or placeholder",
+   "pitfalls": [],
+   "not_available_when": ""
+  },
+  "specs": {
+   "routes": [
+    {
+     "type": "css",
+     "how": "h3:-soup-contains(\"Technical Specifications\") + div.divTable .divTableBody .divTableRow (label, value)",
+     "proof": "hand-added 28/28 cached pages",
+     "status": "proven",
+     "examples": [
+      {
+       "page": "https://growlite.com/og-315/",
+       "value": "Wattage: 315W; Input Voltage: 120-277VAC; ..."
+      },
+      {
+       "page": "https://growlite.com/8-bar-connector/",
+       "value": "Weight: 1.00 LBS"
+      }
+     ]
+    }
+   ],
+   "coverage": "13/13",
+   "status": "proven",
+   "browser_instructions": "Section 'Technical Specifications' (h3): table 'ATTRIBUTE | DESCRIPTION', one row per spec (Wattage, Input Voltage, Amps, Weight, Dimensions...).",
+   "verify": "value present and belongs to this product",
+   "pitfalls": [
+    "dl dt/dd pairs on the page are the store's 'Maximum Purchase' / weight furniture, not specs",
+    "a second copy of the table sits inside an HTML comment (ignored by parsers)"
+   ],
+   "not_available_when": ""
+  },
+  "spec_sheet": {
+   "routes": [
+    {
+     "type": "css",
+     "how": "a.sheets-blk[href*=\"/content/pdf/spec/\"]@href",
+     "proof": "12/13 survey",
+     "status": "proven",
+     "examples": [
+      {
+       "page": "https://growlite.com/og-315/",
+       "value": "https://growlite.com/content/pdf/spec/glh-og-315-e.pdf (Spec Sheet) + glh-og-315-e-315-csi-120_277.pdf (System Spec)"
+      }
+     ]
+    },
+    {
+     "type": "css",
+     "how": "a[href] document link",
+     "proof": "12/13",
+     "status": "proven",
+     "examples": [
+      {
+       "page": "https://growlite.com/lamps/315w-t15-mogul-base-full-spectrum-ceramic-metal-halide-lamp/",
+       "value": "https://growlite.com/content/pdf/spec/gll-315-csi-t15.pdf"
+      },
+      {
+       "page": "https://growlite.com/green-exit/",
+       "value": "https://growlite.com/content/pdf/spec/gle-s.pdf"
+      },
+      {
+       "page": "https://growlite.com/lamps/315w-mogul-base-ceramic-metal-halide-full-spectrum/",
+       "value": "https://growlite.com/content/pdf/spec/GLL-315-CSI.pdf"
+      }
+     ],
+     "label_variants": [
+      "Spec Sheet",
+      "System Spec",
+      "Reflector Only Spec"
+     ]
+    }
+   ],
+   "coverage": "12/13",
+   "status": "proven",
+   "browser_instructions": "Row of document buttons under the description: 'Spec Sheet', 'System Spec' or 'Reflector Only Spec' (all under /content/pdf/spec/). Record URLs, never open.",
+   "verify": "the PDF prints this product's code on a row with ratings (spec_resolve matcher); a family sheet must list this code",
+   "pitfalls": [],
+   "not_available_when": ""
+  },
+  "installation": {
+   "routes": [
+    {
+     "type": "css",
+     "how": "a.sheets-blk[href*=\"/content/pdf/install/\"]@href",
+     "proof": "8/13 survey",
+     "status": "partial",
+     "examples": [
+      {
+       "page": "https://growlite.com/og-315/",
+       "value": "https://growlite.com/content/pdf/install/og-315-e_inst.pdf"
+      }
+     ]
+    }
+   ],
+   "coverage": "8/13",
+   "status": "partial",
+   "browser_instructions": "Document button 'Install Instructions' (/content/pdf/install/).",
+   "verify": "value present and belongs to this product",
+   "pitfalls": [],
+   "not_available_when": "lamps and accessories (no install sheet)"
+  },
+  "manual": {
+   "routes": [],
+   "coverage": "0/13",
+   "status": "not published",
+   "browser_instructions": "",
+   "verify": "value present and belongs to this product",
+   "pitfalls": [],
+   "not_available_when": "no such link or label on any of 28 cached product pages"
+  },
+  "drawing_cad": {
+   "routes": [],
+   "coverage": "0/13",
+   "status": "not published",
+   "browser_instructions": "",
+   "verify": "value present and belongs to this product",
+   "pitfalls": [],
+   "not_available_when": "no such link or label on any of 28 cached product pages"
+  },
+  "certificate": {
+   "routes": [],
+   "coverage": "1/13",
+   "status": "not published",
+   "browser_instructions": "",
+   "verify": "value present and belongs to this product",
+   "pitfalls": [],
+   "not_available_when": "no certificate documents; the survey's 1/13 hit was a generic document link"
+  },
+  "sds": {
+   "routes": [],
+   "coverage": "0/13",
+   "status": "not published",
+   "browser_instructions": "",
+   "verify": "value present and belongs to this product",
+   "pitfalls": [],
+   "not_available_when": "no such link or label on any of 28 cached product pages"
+  },
+  "catalog": {
+   "routes": [
+    {
+     "type": "css",
+     "how": "a.sheets-blk[href*=\"/content/pdf/sell/\"]@href",
+     "proof": "9/28 cached pages",
+     "status": "partial",
+     "examples": [
+      {
+       "page": "https://growlite.com/og-315/",
+       "value": "https://growlite.com/content/pdf/sell/og-315-e_system_sell_sheet.pdf"
+      }
+     ]
+    }
+   ],
+   "coverage": "0/13",
+   "status": "partial",
+   "browser_instructions": "Document button 'Sell Sheet' (/content/pdf/sell/): product sell sheet (brochure).",
+   "verify": "value present and belongs to this product",
+   "pitfalls": [],
+   "not_available_when": "most lamps and accessories"
+  },
+  "lifecycle": {
+   "routes": [],
+   "coverage": "0/13",
+   "status": "not published",
+   "browser_instructions": "",
+   "verify": "value present and belongs to this product",
+   "pitfalls": [],
+   "not_available_when": "no such link or label on any of 28 cached product pages"
+  },
+  "children": {
+   "routes": [
+    {
+     "type": "css",
+     "how": "h3:-soup-contains(\"Ordering Information\") + div.divTable .divTableBody .divTableRow > .divTableCell:first-child",
+     "proof": "6/28 pages with 2+ codes",
+     "status": "partial",
+     "examples": [
+      {
+       "page": "https://growlite.com/og/",
+       "value": "GLH-OG-8, GLH-OG-8-1000-HPS-240/277, ... (5+ codes)"
+      }
+     ]
+    }
+   ],
+   "coverage": "0/13",
+   "status": "partial",
+   "browser_instructions": "Same 'Ordering Information' table as sku: every non-empty Part Number cell; on 2+ rows they are the reflector-only part plus complete kits.",
+   "verify": "every child code has its own row/page (family_explode)",
+   "pitfalls": [],
+   "not_available_when": "single-part pages (lamps, LED fixtures) and accessories"
+  },
+  "etim": {
+   "routes": [],
+   "coverage": "0/13",
+   "status": "not published",
+   "browser_instructions": "",
+   "verify": "value present and belongs to this product",
+   "pitfalls": [],
+   "not_available_when": "no such link or label on any of 28 cached product pages"
+  }
+ },
+ "rules": [
+  "Never compose or guess a URL: every value comes from a listed route or the browser instructions.",
+  "A route below 90% of the sample is partial: try the next route, then the browser instructions, then record not_available_when."
+ ],
+ "sample_urls": [
+  "https://growlite.com/lamps/315w-t15-mogul-base-full-spectrum-ceramic-metal-halide-lamp/",
+  "https://growlite.com/green-exit/",
+  "https://growlite.com/lamps/315w-mogul-base-ceramic-metal-halide-full-spectrum/",
+  "https://growlite.com/retrofit/",
+  "https://growlite.com/lamps/real-red-double-ended-high-pressure-sodium-1000w/",
+  "https://growlite.com/hse/",
+  "https://growlite.com/lamps/real-red-mogul-base-high-pressure-sodium-600w/",
+  "https://growlite.com/germinator/",
+  "https://growlite.com/lamps/real-red-t5ho-2-fluorescent-lamp/",
+  "https://growlite.com/8-bar-connector/",
+  "https://growlite.com/varius/",
+  "https://growlite.com/og-315/",
+  "https://growlite.com/varius-mounting-frame/",
+  "https://growlite.com/315W-CMH-Electronic-Ballast/",
+  "https://growlite.com/archon-de/",
+  "https://growlite.com/277v-input-lamp-cord/"
+ ],
+ "rung": "2 (browser capture, cache-only replay)"
+}

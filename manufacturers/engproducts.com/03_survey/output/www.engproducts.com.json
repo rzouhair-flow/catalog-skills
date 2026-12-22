@@ -1,0 +1,412 @@
+{
+  "site": "https://www.engproducts.com",
+  "surveyed": "2026-12-11",
+  "sample_size": 30,
+  "fetch_failures": {},
+  "product_url_marker": "/products/",
+  "page_kinds": {
+    "product": 30
+  },
+  "not_product_pages": {},
+  "family_pages": {
+    "count": 3,
+    "of": 30,
+    "examples": {
+      "https://www.engproducts.com/products/prefabricated-whips/fixture-whips/fixture-whips-die-cast-screw-connectors/stranded-wire-1-2-die-cast-screw-fixture-whip": {
+        "why": "children listed on page",
+        "how": "parts table (child_links)"
+      },
+      "https://www.engproducts.com/products/prefabricated-whips/fixture-whips/illumination-control-fixture-whip-120-volt/stranded-wire-screw-120v-ic-fixture-whip": {
+        "why": "children listed on page",
+        "how": "parts table (child_links)"
+      },
+      "https://www.engproducts.com/products/prefabricated-whips/fixture-whips/fixture-whips-die-cast-screw-connectors/solid-wire-3-8-die-cast-screw-fixture-whip": {
+        "why": "children listed on page",
+        "how": "parts table (child_links)"
+      }
+    }
+  },
+  "page_type": "server_html",
+  "document_sections_seen": [
+    "Product Spec",
+    "How is installation handled?",
+    "What wattage lamps are supported?",
+    "What UF cable sizes are supported?",
+    "What wire sizes does this kit support?",
+    "What are the installation benefits?",
+    "Where can these luminaires be installed?",
+    "What voltage applications are supported?"
+  ],
+  "site_furniture_documents": [],
+  "site_furniture_routes": [],
+  "fields": {
+    "sku": {
+      "routes": [
+        {
+          "type": "css",
+          "how": ".field--name-field-part-numbers-cat-number .field__item (all: one per orderable part)",
+          "proof": "30/30 (hand route, 2026-12-11)",
+          "status": "proven"
+        }
+      ],
+      "coverage": "30/30",
+      "status": "proven",
+      "browser_instructions": "Part Numbers tab: each part paragraph prints its Cat. Number; the page is a family of 1-12 parts.",
+      "verify": "equals the code printed on the page heading or spec table, not a page id",
+      "pitfalls": [],
+      "not_available_when": "",
+      "sku_kind": "family_parts"
+    },
+    "name": {
+      "routes": [
+        {
+          "type": "css",
+          "how": "h1",
+          "proof": "30/30",
+          "status": "proven",
+          "examples": [
+            {
+              "page": "https://www.engproducts.com/products/prefabricated-whips/fixture-whips/fixture-whips-polycarbonate-snap-connectors/solid-wire-polycarbonate-snap-fixture-whips",
+              "value": "Solid Wire - Polycarbonate Snap-In Fixture Whips"
+            },
+            {
+              "page": "https://www.engproducts.com/products/prefabricated-whips/fixture-whips/retrofit-fixture-whips-die-cast-screw-connectors/solid-wire-retrofit-fixture-whips",
+              "value": "Solid Wire - Retrofit Fixture Whips"
+            },
+            {
+              "page": "https://www.engproducts.com/products/ground-bonding/ground-bonding-pigtails/insulated-stranded-wire-pigtails/10-insulated-stranded-wire-pigtails",
+              "value": "10\" Insulated Stranded Wire PigTails"
+            }
+          ]
+        }
+      ],
+      "coverage": "30/30",
+      "status": "proven",
+      "browser_instructions": "",
+      "verify": "value present and belongs to this product",
+      "pitfalls": [],
+      "not_available_when": ""
+    },
+    "category": {
+      "routes": [
+        {
+          "type": "css",
+          "how": "nav[class*=breadcrumb]",
+          "proof": "30/30",
+          "status": "proven",
+          "examples": [
+            {
+              "page": "https://www.engproducts.com/products/prefabricated-whips/fixture-whips/fixture-whips-polycarbonate-snap-connectors/solid-wire-polycarbonate-snap-fixture-whips",
+              "value": "All Products > Prefabricated Whips > Fixture Whips > Fixture Whips With Polycarbonate Snap-In Connectors > Solid Wire - Polycarbonate Snap-In Fixture Whips"
+            },
+            {
+              "page": "https://www.engproducts.com/products/prefabricated-whips/fixture-whips/retrofit-fixture-whips-die-cast-screw-connectors/solid-wire-retrofit-fixture-whips",
+              "value": "All Products > Prefabricated Whips > Fixture Whips > Retrofit Fixture Whips With Die Cast Screw-In Connectors > Solid Wire - Retrofit Fixture Whips"
+            },
+            {
+              "page": "https://www.engproducts.com/products/ground-bonding/ground-bonding-pigtails/insulated-stranded-wire-pigtails/10-insulated-stranded-wire-pigtails",
+              "value": "All Products > Ground Bonding > Ground Bonding PigTails™ > Insulated Stranded Wire PigTails™ > 10\" Insulated Stranded Wire PigTails"
+            }
+          ]
+        }
+      ],
+      "coverage": "30/30",
+      "status": "proven",
+      "browser_instructions": "",
+      "verify": "the page breadcrumb, without Home/Products",
+      "pitfalls": [],
+      "not_available_when": ""
+    },
+    "image": {
+      "routes": [
+        {
+          "type": "css",
+          "how": "main a.colorbox[href] (first: product gallery, larger style)",
+          "proof": "30/30 (hand route)",
+          "status": "proven"
+        }
+      ],
+      "coverage": "30/30",
+      "status": "proven",
+      "browser_instructions": "First gallery image above the title.",
+      "verify": "a product photo URL, not a logo or placeholder",
+      "pitfalls": [],
+      "not_available_when": ""
+    },
+    "specs": {
+      "routes": [
+        {
+          "type": "css",
+          "how": "div.field__label (label, value)",
+          "proof": "25/30",
+          "status": "partial",
+          "examples": [
+            {
+              "page": "https://www.engproducts.com/products/prefabricated-whips/fixture-whips/fixture-whips-polycarbonate-snap-connectors/solid-wire-polycarbonate-snap-fixture-whips",
+              "value": "64 rows"
+            },
+            {
+              "page": "https://www.engproducts.com/products/prefabricated-whips/fixture-whips/retrofit-fixture-whips-die-cast-screw-connectors/solid-wire-retrofit-fixture-whips",
+              "value": "16 rows"
+            },
+            {
+              "page": "https://www.engproducts.com/products/ground-bonding/ground-bonding-pigtails/insulated-stranded-wire-pigtails/10-insulated-stranded-wire-pigtails",
+              "value": "25 rows"
+            }
+          ]
+        },
+        {
+          "type": "css",
+          "how": "div.field__item (label, value)",
+          "proof": "5/30",
+          "status": "partial",
+          "examples": [
+            {
+              "page": "https://www.engproducts.com/products/splice-kits-and-heat-shrink-tubing/heat-shrink-tubing/bulk-thick-wall-heat-shrink-tubing/250-mcm-500-mcm-bulk-thick-wall-heat-shrink-tubing",
+              "value": "70 rows"
+            },
+            {
+              "page": "https://www.engproducts.com/products/ground-bonding/powertails-device-wiring-conductors/powertails-device-wiring-conductors/powertails-device-wiring-conductors",
+              "value": "73 rows"
+            },
+            {
+              "page": "https://www.engproducts.com/products/splice-kits-and-heat-shrink-tubing/heat-shrink-tubing/bulk-thick-wall-heat-shrink-tubing/6-awg-2-awg-bulk-thick-wall-heat-shrink-tubing",
+              "value": "80 rows"
+            }
+          ]
+        },
+        {
+          "type": "css",
+          "how": "<table> th/td pairs",
+          "proof": "1/30",
+          "status": "partial",
+          "examples": [
+            {
+              "page": "https://www.engproducts.com/products/lighting/utility-lighting/proseries-utility-luminaires/proseries-led-utility-luminaires",
+              "value": "≥5 spec values"
+            }
+          ]
+        }
+      ],
+      "coverage": "25/30",
+      "status": "partial",
+      "browser_instructions": "",
+      "verify": "value present and belongs to this product",
+      "pitfalls": [],
+      "not_available_when": ""
+    },
+    "spec_sheet": {
+      "routes": [
+        {
+          "type": "css",
+          "how": "a.btn[href*=\"/uploads/docs/\"] with text ^Data Sheet",
+          "proof": "30/30",
+          "status": "proven"
+        }
+      ],
+      "coverage": "30/30",
+      "status": "proven",
+      "browser_instructions": "",
+      "verify": "the PDF prints this product's code on a row with ratings (spec_resolve matcher); a family sheet must list this code",
+      "pitfalls": [],
+      "not_available_when": ""
+    },
+    "installation": {
+      "routes": [
+        {
+          "type": "css",
+          "how": "a.btn[href*=\"/uploads/docs/\"] with text Installation Guide",
+          "proof": "4/30",
+          "status": "partial"
+        }
+      ],
+      "coverage": "4/30",
+      "status": "partial",
+      "browser_instructions": "",
+      "verify": "value present and belongs to this product",
+      "pitfalls": [],
+      "not_available_when": "no Installation Guides button on the page (26/30)"
+    },
+    "manual": {
+      "routes": [],
+      "coverage": "0/30",
+      "status": "not published",
+      "browser_instructions": "",
+      "verify": "value present and belongs to this product",
+      "pitfalls": [],
+      "not_available_when": "not on any of 30 sampled product pages (site publishes MSDS/catalog only on /product-resources)"
+    },
+    "drawing_cad": {
+      "routes": [
+        {
+          "type": "css",
+          "how": "a[href*=\"/uploads/\"]",
+          "proof": "5/30",
+          "status": "partial",
+          "examples": [
+            {
+              "page": "https://www.engproducts.com/products/lighting/utility-lighting/proseries-utility-luminaires/proseries-junior-led-utility-luminaires",
+              "value": "https://www.engproducts.com/sites/default/files/uploads/ies/2026-01/15980%20ProSeries%20Junior%20LED%20Utility%20Lamp.ies"
+            },
+            {
+              "page": "https://www.engproducts.com/products/lighting/temporary-lighting/temporary-led-lighting/led-cordlights",
+              "value": "https://www.engproducts.com/sites/default/files/uploads/ies/2025-12/16140%20LED%20CordLights%20100-FT%20Length%2018-2%20SJTW%20Round%20Cord%201600LM%20Module.ie"
+            },
+            {
+              "page": "https://www.engproducts.com/products/lighting/temporary-lighting/temporary-led-lighting/tiger-xl-temporary-led-luminaire",
+              "value": "https://www.engproducts.com/sites/default/files/uploads/ies/2025-12/15738%20TIGER%20XL%20100-Watt%20Temporary%20LED%20Luminaire.ies"
+            }
+          ],
+          "label_variants": [
+            "15980 ProSeries Junior LED Utility Lamp.pdf",
+            "16140 LED CordLights 100-FT Length 18-2 SJTW Round Cord 1600",
+            "16143 LED CordLights 100-FT Length 18-3 SJTW Round Cord 1600",
+            "16145 LED CordLights 50-FT Length 18-2 SJTW Round Cord 1600L",
+            "15980 ProSeries Junior LED Utility Lamp.ies"
+          ]
+        }
+      ],
+      "coverage": "5/30",
+      "status": "partial",
+      "browser_instructions": "",
+      "verify": "value present and belongs to this product",
+      "pitfalls": [],
+      "not_available_when": ""
+    },
+    "certificate": {
+      "routes": [
+        {
+          "type": "css",
+          "how": "a.btn with text UL Compliance (/uploads/products/ul-compliance/)",
+          "proof": "1/30",
+          "status": "partial"
+        }
+      ],
+      "coverage": "1/30",
+      "status": "partial",
+      "browser_instructions": "",
+      "verify": "value present and belongs to this product",
+      "pitfalls": [],
+      "not_available_when": "no UL Compliance File button; certification marks link to site pages /product-certifications/<mark> (not documents)"
+    },
+    "sds": {
+      "routes": [],
+      "coverage": "0/30",
+      "status": "not published",
+      "browser_instructions": "",
+      "verify": "value present and belongs to this product",
+      "pitfalls": [],
+      "not_available_when": "not on any of 30 sampled product pages (site publishes MSDS/catalog only on /product-resources)"
+    },
+    "catalog": {
+      "routes": [],
+      "coverage": "0/30",
+      "status": "not published",
+      "browser_instructions": "",
+      "verify": "value present and belongs to this product",
+      "pitfalls": [],
+      "not_available_when": "not on any of 30 sampled product pages (site publishes MSDS/catalog only on /product-resources)"
+    },
+    "lifecycle": {
+      "routes": [],
+      "coverage": "0/30",
+      "status": "not published",
+      "browser_instructions": "",
+      "verify": "value present and belongs to this product",
+      "pitfalls": [],
+      "not_available_when": "not on any of 30 sampled product pages (site publishes MSDS/catalog only on /product-resources)"
+    },
+    "children": {
+      "routes": [
+        {
+          "type": "css",
+          "how": "parts table (child_links)",
+          "proof": "3/30",
+          "status": "partial",
+          "examples": [
+            {
+              "page": "https://www.engproducts.com/products/prefabricated-whips/fixture-whips/fixture-whips-die-cast-screw-connectors/stranded-wire-1-2-die-cast-screw-fixture-whip",
+              "value": "2 parts"
+            },
+            {
+              "page": "https://www.engproducts.com/products/prefabricated-whips/fixture-whips/illumination-control-fixture-whip-120-volt/stranded-wire-screw-120v-ic-fixture-whip",
+              "value": "2 parts"
+            },
+            {
+              "page": "https://www.engproducts.com/products/prefabricated-whips/fixture-whips/fixture-whips-die-cast-screw-connectors/solid-wire-3-8-die-cast-screw-fixture-whip",
+              "value": "2 parts"
+            }
+          ]
+        }
+      ],
+      "coverage": "3/30",
+      "status": "partial",
+      "browser_instructions": "",
+      "verify": "every child code has its own row/page (family_explode)",
+      "pitfalls": [],
+      "not_available_when": ""
+    },
+    "etim": {
+      "routes": [],
+      "coverage": "0/30",
+      "status": "not published",
+      "browser_instructions": "",
+      "verify": "value present and belongs to this product",
+      "pitfalls": [],
+      "not_available_when": "not on any of 30 sampled product pages (site publishes MSDS/catalog only on /product-resources)"
+    },
+    "description": {
+      "routes": [
+        {
+          "type": "css",
+          "how": "main .field--name-body (Description tab)",
+          "proof": "30/30 (hand route)",
+          "status": "proven"
+        }
+      ],
+      "coverage": "30/30",
+      "status": "proven",
+      "verify": "product text, not the category teaser",
+      "pitfalls": [],
+      "not_available_when": "",
+      "browser_instructions": ""
+    }
+  },
+  "rules": [
+    "Never compose or guess a URL: every value comes from a listed route or the browser instructions.",
+    "A route below 90% of the sample is partial: try the next route, then the browser instructions, then record not_available_when."
+  ],
+  "sample_urls": [
+    "https://www.engproducts.com/products/prefabricated-whips/fixture-whips/fixture-whips-polycarbonate-snap-connectors/solid-wire-polycarbonate-snap-fixture-whips",
+    "https://www.engproducts.com/products/prefabricated-whips/fixture-whips/retrofit-fixture-whips-die-cast-screw-connectors/solid-wire-retrofit-fixture-whips",
+    "https://www.engproducts.com/products/ground-bonding/ground-bonding-pigtails/insulated-stranded-wire-pigtails/10-insulated-stranded-wire-pigtails",
+    "https://www.engproducts.com/products/lighting/temporary-lighting/economy-temporary-led-lighting/economy-cordlights",
+    "https://www.engproducts.com/products/lighting/utility-lighting/proseries-utility-luminaires/proseries-junior-led-utility-luminaires",
+    "https://www.engproducts.com/products/lighting/utility-lighting/accessories-15000-series-ceiling-mount-utility-luminaires/utility-luminaire-globes",
+    "https://www.engproducts.com/products/lighting/temporary-lighting/temporary-led-lighting/led-cordlights",
+    "https://www.engproducts.com/products/splice-kits-and-heat-shrink-tubing/heat-shrink-tubing/bulk-thick-wall-heat-shrink-tubing/250-mcm-500-mcm-bulk-thick-wall-heat-shrink-tubing",
+    "https://www.engproducts.com/products/splice-kits-and-heat-shrink-tubing/splice-kits/uf-cable-splice-kit/uf-cable-splice-kit-direct-burial",
+    "https://www.engproducts.com/products/lighting/temporary-lighting/multi-lamp-temporary-lighting/single-lamp-light-kit",
+    "https://www.engproducts.com/products/lighting/temporary-lighting/cordlights/deluxe-cordlights",
+    "https://www.engproducts.com/products/prefabricated-whips/fixture-whips/fixture-whips-die-cast-screw-connectors/stranded-wire-1-2-die-cast-screw-fixture-whip",
+    "https://www.engproducts.com/products/splice-kits-and-heat-shrink-tubing/heat-shrink-tubing/heat-shrink-torch/heat-shrink-torch",
+    "https://www.engproducts.com/products/ground-bonding/powertails-device-wiring-conductors/powertails-device-wiring-conductors/powertails-device-wiring-conductors",
+    "https://www.engproducts.com/products/splice-kits-and-heat-shrink-tubing/splice-kits/copper-butt-splice-kits/copper-butt-splice-kits",
+    "https://www.engproducts.com/products/ground-bonding/ground-bonding-pigtails/insulated-solid-wire-pigtails/65-insulated-solid-wire-pigtails",
+    "https://www.engproducts.com/products/prefabricated-whips/fixture-whips/illumination-control-fixture-whip-120-volt/stranded-wire-screw-120v-ic-fixture-whip",
+    "https://www.engproducts.com/products/prefabricated-whips/fixture-whips/fixture-whips-die-cast-snap-connectors/solid-wire-die-cast-snap-fixture-whips",
+    "https://www.engproducts.com/products/lighting/utility-lighting/proseries-utility-luminaires/proseries-medium-base-utility-luminaires",
+    "https://www.engproducts.com/products/lighting/utility-lighting/accessories-15000-series-ceiling-mount-utility-luminaires/replacement-lamp-socket",
+    "https://www.engproducts.com/products/lighting/temporary-lighting/temporary-led-lighting/tiger-xl-temporary-led-luminaire",
+    "https://www.engproducts.com/products/splice-kits-and-heat-shrink-tubing/heat-shrink-tubing/bulk-thick-wall-heat-shrink-tubing/6-awg-2-awg-bulk-thick-wall-heat-shrink-tubing",
+    "https://www.engproducts.com/products/lighting/temporary-lighting/multi-lamp-temporary-lighting/tigress-multi-lamp-temporary-light-fixture-pre-lamped",
+    "https://www.engproducts.com/products/prefabricated-whips/fixture-whips/fixture-whips-die-cast-screw-connectors/solid-wire-3-8-die-cast-screw-fixture-whip",
+    "https://www.engproducts.com/products/ground-bonding/ground-bonding-pigtails/insulated-solid-wire-pigtails/12-insulated-solid-wire-pigtails",
+    "https://www.engproducts.com/products/prefabricated-whips/fixture-whips/fixture-whips-die-cast-snap-connectors/stranded-wire-die-cast-snap-fixture-whips",
+    "https://www.engproducts.com/products/lighting/utility-lighting/proseries-utility-luminaires/proseries-led-utility-luminaires",
+    "https://www.engproducts.com/products/lighting/temporary-lighting/temporary-led-lighting/tigress-prefab-temporary-led-light-fixture-cords",
+    "https://www.engproducts.com/products/splice-kits-and-heat-shrink-tubing/heat-shrink-tubing/bulk-thick-wall-heat-shrink-tubing/1-awg-3-0-awg-bulk-thick-wall-heat-shrink-tubing",
+    "https://www.engproducts.com/products/ground-bonding/ground-bonding-pigtails/insulated-solid-wire-pigtails/10-insulated-solid-wire-pigtails"
+  ],
+  "notes": "2026-12-11 sample gap (fixed proxy): survey run on 30 browser-captured child product pages (--cache-only). REF URLs are taxonomy pages (path-taxonomy) that list child product nodes; routes here are for product nodes. sku/image/description/certificate routes hand-written and proven on the 30 cached pages."
+}

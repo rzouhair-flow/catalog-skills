@@ -1,0 +1,22 @@
+{
+ "recipe": "manufacturers/inter-lux.com/03_survey/output/www.inter-lux.com.json",
+ "sample": 30,
+ "page_type": "server_html",
+ "fields": {
+  "sku": "0/30 not_found_on_sample",
+  "name": "30/30 proven",
+  "category": "0/30 not_found_on_sample",
+  "image": "30/30 proven",
+  "specs": "2/30 partial",
+  "spec_sheet": "7/30 partial",
+  "installation": "14/30 partial",
+  "manual": "0/30 not_found_on_sample",
+  "drawing_cad": "14/30 partial",
+  "certificate": "0/30 not_found_on_sample",
+  "sds": "0/30 not_found_on_sample",
+  "catalog": "8/30 partial",
+  "lifecycle": "0/30 not_found_on_sample",
+  "children": "0/30 not_found_on_sample",
+  "etim": "0/30 not_found_on_sample"
+ }
+}

@@ -1,0 +1,355 @@
+{
+ "site": "https://www.magbit.com",
+ "surveyed": "2026-12-11",
+ "sample_size": 156,
+ "fetch_failures": {},
+ "product_url_marker": "",
+ "page_kinds": {
+  "other": 30
+ },
+ "not_product_pages": {
+  "https://www.magbit.com/product/drill-bits/auger-bits/1-3-8-x-8-nailbomber-auger-bit-357dlx-series/": "other",
+  "https://www.magbit.com/product/drill-bits/auger-bits/11-16-x-18-nailbomber-auger-bit-303dlx-series/": "other",
+  "https://www.magbit.com/product/drill-bits/auger-bits/1-1-8-x-18-nailbomber-auger-bit-303dlx-series/": "other",
+  "https://www.magbit.com/product/drill-bits/auger-bits/1-x-18-single-spur-auger-bit-710-series/": "other",
+  "https://www.magbit.com/product/drill-bits/auger-bits/1-x-13-single-spur-auger-bit-704-series/": "other",
+  "https://www.magbit.com/product/drill-bits/auger-bits/1-3-8-x-6-ship-auger-bit-715-series/": "other",
+  "https://www.magbit.com/product/drill-bits/auger-bits/1-1-8-x-8-nailbomber-auger-bit-357dlx-series/": "other",
+  "https://www.magbit.com/product/drill-bits/auger-bits/1-electrician-power-auger-bit-770-series/": "other",
+  "https://www.magbit.com/product/drill-bits/auger-bits/1-3-16-x-13-single-spur-auger-bit-704-series/": "other",
+  "https://www.magbit.com/product/drill-bits/auger-bits/1-1-4-x-6-ship-auger-bit-715-series/": "other",
+  "https://www.magbit.com/product/drill-bits/auger-bits/1-1-2-x-18-nailbomber-auger-bit-303dlx-series/": "other",
+  "https://www.magbit.com/product/drill-bits/auger-bits/1-1-2-x-18-single-spur-auger-bit-710-series/": "other",
+  "https://www.magbit.com/product/drill-bits/auger-bits/11-16-x-23-long-auger-bit-727-series/": "other",
+  "https://www.magbit.com/product/drill-bits/auger-bits/1-3-8-x-17-ship-auger-bit-735-series/": "other",
+  "https://www.magbit.com/product/drill-bits/auger-bits/1-1-16-x-18-single-spur-auger-bit-710-series/": "other",
+  "https://www.magbit.com/product/drill-bits/auger-bits/1-2-x-13-single-spur-auger-bit-704-series/": "other",
+  "https://www.magbit.com/product/drill-bits/auger-bits/1-x-40-long-timber-arborist-auger-bit-728-series/": "other",
+  "https://www.magbit.com/product/drill-bits/auger-bits/1-1-2-x-17-ship-auger-bit-735-series/": "other",
+  "https://www.magbit.com/product/drill-bits/auger-bits/1-1-8-x-18-single-spur-auger-bit-710-series/": "other",
+  "https://www.magbit.com/product/drill-bits/auger-bits/1-x-7-7-8-single-spur-auger-bit-701-series/": "other",
+  "https://www.magbit.com/product/drill-bits/auger-bits/1-5-16-x-18-single-spur-auger-bit-710-series/": "other",
+  "https://www.magbit.com/product/drill-bits/auger-bits/1-x-30-long-timber-arborist-auger-bit-730-series-copy/": "other",
+  "https://www.magbit.com/product/drill-bits/auger-bits/11-16-x-30-long-timber-arborist-auger-bit-730-series/": "other",
+  "https://www.magbit.com/product/drill-bits/auger-bits/1-1-2-x-6-ship-auger-bit-715-series/": "other",
+  "https://www.magbit.com/product/drill-bits/auger-bits/15-16-x-40-long-timber-arborist-auger-bit-728-series/": "other",
+  "https://www.magbit.com/product/drill-bits/auger-bits/13-16-x-13-single-spur-auger-bit-704-series/": "other",
+  "https://www.magbit.com/product/drill-bits/auger-bits/11-16-x-17-ship-auger-bit-735-series/": "other",
+  "https://www.magbit.com/product/drill-bits/auger-bits/1-2-x-7-7-8-single-spur-auger-bit-701-series/": "other",
+  "https://www.magbit.com/product/drill-bits/auger-bits/1-1-2-x-8-nailbomber-auger-bit-357dlx-series/": "other",
+  "https://www.magbit.com/product/drill-bits/auger-bits/1-1-8-electrician-power-auger-bit-770-series/": "other"
+ },
+ "family_pages": {
+  "count": 0,
+  "of": 0,
+  "examples": {}
+ },
+ "page_type": "server_html",
+ "document_sections_seen": [],
+ "site_furniture_documents": [],
+ "site_furniture_routes": [],
+ "fields": {
+  "sku": {
+   "routes": [
+    {
+     "type": "css",
+     "how": ".product_meta .sku",
+     "proof": "156/156 (site_survey check --cache-only, all REF pages, 2026-12-12)",
+     "status": "proven",
+     "examples": []
+    }
+   ],
+   "instructions": "Product meta 'SKU <code>' (e.g. 704.1716); one orderable part number per page. Series pages print a series stub ('861-', '624.', '909.Kit'); codes then in the Description-tab PART NUMBER column.",
+   "sku_kind": "product"
+  },
+  "name": {
+   "routes": [
+    {
+     "type": "css",
+     "how": "h1.product_title",
+     "proof": "156/156 (site_survey check --cache-only, all REF pages, 2026-12-12)",
+     "status": "proven",
+     "examples": []
+    }
+   ],
+   "instructions": "H1 product title."
+  },
+  "category": {
+   "routes": [
+    {
+     "type": "css",
+     "how": ".product_meta .posted_in a",
+     "proof": "156/156 (site_survey check --cache-only, all REF pages, 2026-12-12)",
+     "status": "proven",
+     "examples": []
+    }
+   ],
+   "instructions": "Product meta 'Categories' links (Auger Bits, Drill Bits)."
+  },
+  "image": {
+   "routes": [
+    {
+     "type": "css",
+     "how": ".woocommerce-product-gallery__image a@href",
+     "proof": "155/156 (site_survey check --cache-only, all REF pages, 2026-12-12)",
+     "status": "proven",
+     "examples": []
+    }
+   ],
+   "instructions": "First WooCommerce gallery image link (full-size /wp-content/uploads/...). Placeholder (woocommerce-placeholder.png, 'Awaiting product image') on some series pages = not published."
+  },
+  "specs": {
+   "routes": [
+    {
+     "type": "css",
+     "how": "table.shop_attributes tr",
+     "proof": "149/156 (site_survey check --cache-only, all REF pages, 2026-12-12)",
+     "status": "partial",
+     "examples": []
+    }
+   ],
+   "instructions": "'Additional information' attribute rows: auger pages only; series pages (step drills, kits, hole saws, blades) have no attributes tab."
+  },
+  "spec_sheet": {
+   "routes": [],
+   "status": "not published",
+   "reason": "not published: no PDF/document link inside the product block (div.product.type-product) on the 74 cached REF pages (census 2026-12-11); page has only Ask a Question / Request a Quote buttons and a Prop65 warning toggle",
+   "instructions": "not published: no PDF/document link inside the product block (div.product.type-product) on the 74 cached REF pages (census 2026-12-11); page has only Ask a Question / Request a Quote buttons and a Prop65 warning toggle"
+  },
+  "installation": {
+   "routes": [],
+   "status": "not published",
+   "reason": "not published: no PDF/document link inside the product block (div.product.type-product) on the 74 cached REF pages (census 2026-12-11); page has only Ask a Question / Request a Quote buttons and a Prop65 warning toggle",
+   "instructions": "not published: no PDF/document link inside the product block (div.product.type-product) on the 74 cached REF pages (census 2026-12-11); page has only Ask a Question / Request a Quote buttons and a Prop65 warning toggle"
+  },
+  "manual": {
+   "routes": [],
+   "status": "not published",
+   "reason": "not published: no PDF/document link inside the product block (div.product.type-product) on the 74 cached REF pages (census 2026-12-11); page has only Ask a Question / Request a Quote buttons and a Prop65 warning toggle",
+   "instructions": "not published: no PDF/document link inside the product block (div.product.type-product) on the 74 cached REF pages (census 2026-12-11); page has only Ask a Question / Request a Quote buttons and a Prop65 warning toggle"
+  },
+  "drawing_cad": {
+   "routes": [],
+   "status": "not published",
+   "reason": "not published: no PDF/document link inside the product block (div.product.type-product) on the 74 cached REF pages (census 2026-12-11); page has only Ask a Question / Request a Quote buttons and a Prop65 warning toggle",
+   "instructions": "not published: no PDF/document link inside the product block (div.product.type-product) on the 74 cached REF pages (census 2026-12-11); page has only Ask a Question / Request a Quote buttons and a Prop65 warning toggle"
+  },
+  "certificate": {
+   "routes": [],
+   "status": "not published",
+   "reason": "not published: no PDF/document link inside the product block (div.product.type-product) on the 74 cached REF pages (census 2026-12-11); page has only Ask a Question / Request a Quote buttons and a Prop65 warning toggle",
+   "instructions": "not published: no PDF/document link inside the product block (div.product.type-product) on the 74 cached REF pages (census 2026-12-11); page has only Ask a Question / Request a Quote buttons and a Prop65 warning toggle"
+  },
+  "sds": {
+   "routes": [],
+   "status": "not published",
+   "reason": "not published: no PDF/document link inside the product block (div.product.type-product) on the 74 cached REF pages (census 2026-12-11); page has only Ask a Question / Request a Quote buttons and a Prop65 warning toggle",
+   "instructions": "not published: no PDF/document link inside the product block (div.product.type-product) on the 74 cached REF pages (census 2026-12-11); page has only Ask a Question / Request a Quote buttons and a Prop65 warning toggle"
+  },
+  "catalog": {
+   "routes": [],
+   "status": "not published",
+   "reason": "not published: no PDF/document link inside the product block (div.product.type-product) on the 74 cached REF pages (census 2026-12-11); page has only Ask a Question / Request a Quote buttons and a Prop65 warning toggle",
+   "instructions": "not published: no PDF/document link inside the product block (div.product.type-product) on the 74 cached REF pages (census 2026-12-11); page has only Ask a Question / Request a Quote buttons and a Prop65 warning toggle"
+  },
+  "lifecycle": {
+   "routes": [],
+   "status": "not published",
+   "reason": "not published: no lifecycle/discontinued marker on product pages",
+   "instructions": "not published: no lifecycle/discontinued marker on product pages"
+  },
+  "children": {
+   "routes": [
+    {
+     "type": "css",
+     "how": "#tab-description table tr",
+     "proof": "156/156 (site_survey check --cache-only, all REF pages, 2026-12-12)",
+     "status": "partial",
+     "examples": []
+    }
+   ],
+   "instructions": "Description tab 'Product Variations' table (SIZE, SHANK SIZE, PART NUMBER, UPC): sibling sizes, each with its own page."
+  },
+  "etim": {
+   "routes": [],
+   "status": "not published",
+   "reason": "not published: no ETIM data on the site",
+   "instructions": "not published: no ETIM data on the site"
+  },
+  "description": {
+   "routes": [
+    {
+     "type": "css",
+     "how": ".woocommerce-product-details__short-description",
+     "proof": "156/156 (site_survey check --cache-only, all REF pages, 2026-12-12)",
+     "status": "proven",
+     "examples": []
+    }
+   ],
+   "instructions": "Short description paragraph under the H1; the Description tab holds only the variations table."
+  }
+ },
+ "rules": [
+  "Never compose or guess a URL: every value comes from a listed route or the browser instructions.",
+  "A route below 90% of the sample is partial: try the next route, then the browser instructions, then record not_available_when."
+ ],
+ "sample_urls": [
+  "https://www.magbit.com/product/drill-bits/auger-bits/1-1-16-x-13-single-spur-auger-bit-704-series/",
+  "https://www.magbit.com/product/drill-bits/auger-bits/1-1-16-x-17-ship-auger-bit-735-series/",
+  "https://www.magbit.com/product/drill-bits/auger-bits/1-1-16-x-18-single-spur-auger-bit-710-series/",
+  "https://www.magbit.com/product/drill-bits/auger-bits/1-1-16-x-40-long-timber-arborist-auger-bit-728-series/",
+  "https://www.magbit.com/product/drill-bits/auger-bits/1-1-16-x-7-7-8-single-spur-auger-bit-701-series/",
+  "https://www.magbit.com/product/drill-bits/auger-bits/1-1-2-x-13-single-spur-auger-bit-704-series/",
+  "https://www.magbit.com/product/drill-bits/auger-bits/1-1-2-x-17-ship-auger-bit-735-series/",
+  "https://www.magbit.com/product/drill-bits/auger-bits/1-1-2-x-18-nailbomber-auger-bit-303dlx-series/",
+  "https://www.magbit.com/product/drill-bits/auger-bits/1-1-2-x-18-single-spur-auger-bit-710-series/",
+  "https://www.magbit.com/product/drill-bits/auger-bits/1-1-2-x-6-ship-auger-bit-715-series/",
+  "https://www.magbit.com/product/drill-bits/auger-bits/1-1-2-x-7-7-8-single-spur-auger-bit-701-series/",
+  "https://www.magbit.com/product/drill-bits/auger-bits/1-1-2-x-8-nailbomber-auger-bit-357dlx-series/",
+  "https://www.magbit.com/product/drill-bits/auger-bits/1-1-4-electrician-power-auger-bit-770-series/",
+  "https://www.magbit.com/product/drill-bits/auger-bits/1-1-4-x-13-single-spur-auger-bit-704-series/",
+  "https://www.magbit.com/product/drill-bits/auger-bits/1-1-4-x-17-ship-auger-bit-735-series/",
+  "https://www.magbit.com/product/drill-bits/auger-bits/1-1-4-x-18-nailbomber-auger-bit-303dlx-series/",
+  "https://www.magbit.com/product/drill-bits/auger-bits/1-1-4-x-18-single-spur-auger-bit-710-series/",
+  "https://www.magbit.com/product/drill-bits/auger-bits/1-1-4-x-6-ship-auger-bit-715-series/",
+  "https://www.magbit.com/product/drill-bits/auger-bits/1-1-4-x-7-7-8-single-spur-auger-bit-701-series/",
+  "https://www.magbit.com/product/drill-bits/auger-bits/1-1-4-x-8-nailbomber-auger-bit-357dlx-series/",
+  "https://www.magbit.com/product/drill-bits/auger-bits/1-1-8-electrician-power-auger-bit-770-series/",
+  "https://www.magbit.com/product/drill-bits/auger-bits/1-1-8-x-13-single-spur-auger-bit-704-series/",
+  "https://www.magbit.com/product/drill-bits/auger-bits/1-1-8-x-17-ship-auger-bit-735-series/",
+  "https://www.magbit.com/product/drill-bits/auger-bits/1-1-8-x-18-nailbomber-auger-bit-303dlx-series/",
+  "https://www.magbit.com/product/drill-bits/auger-bits/1-1-8-x-18-single-spur-auger-bit-710-series/",
+  "https://www.magbit.com/product/drill-bits/auger-bits/1-1-8-x-40-long-timber-arborist-auger-bit-728-series/",
+  "https://www.magbit.com/product/drill-bits/auger-bits/1-1-8-x-6-ship-auger-bit-715-series/",
+  "https://www.magbit.com/product/drill-bits/auger-bits/1-1-8-x-7-7-8-single-spur-auger-bit-701-series/",
+  "https://www.magbit.com/product/drill-bits/auger-bits/1-1-8-x-8-nailbomber-auger-bit-357dlx-series/",
+  "https://www.magbit.com/product/drill-bits/auger-bits/1-2-x-13-single-spur-auger-bit-704-series/",
+  "https://www.magbit.com/product/drill-bits/auger-bits/1-2-x-17-ship-auger-bit-735-series/",
+  "https://www.magbit.com/product/drill-bits/auger-bits/1-2-x-18-nailbomber-auger-bit-303dlx-series/",
+  "https://www.magbit.com/product/drill-bits/auger-bits/1-2-x-18-single-spur-auger-bit-710-series/",
+  "https://www.magbit.com/product/drill-bits/auger-bits/1-2-x-7-7-8-single-spur-auger-bit-701-series/",
+  "https://www.magbit.com/product/drill-bits/auger-bits/1-3-16-x-13-single-spur-auger-bit-704-series/",
+  "https://www.magbit.com/product/drill-bits/auger-bits/1-3-16-x-18-single-spur-auger-bit-710-series/",
+  "https://www.magbit.com/product/drill-bits/auger-bits/1-3-8-x-17-ship-auger-bit-735-series/",
+  "https://www.magbit.com/product/drill-bits/auger-bits/1-3-8-x-18-nailbomber-auger-bit-303dlx-series/",
+  "https://www.magbit.com/product/drill-bits/auger-bits/1-3-8-x-18-single-spur-auger-bit-710-series/",
+  "https://www.magbit.com/product/drill-bits/auger-bits/1-3-8-x-6-ship-auger-bit-715-series/",
+  "https://www.magbit.com/product/drill-bits/auger-bits/1-3-8-x-7-7-8-single-spur-auger-bit-701-series/",
+  "https://www.magbit.com/product/drill-bits/auger-bits/1-3-8-x-8-nailbomber-auger-bit-357dlx-series/",
+  "https://www.magbit.com/product/drill-bits/auger-bits/1-4-x-12-ship-auger-bit-735-part-735/",
+  "https://www.magbit.com/product/drill-bits/auger-bits/1-4-x-5-single-spur-auger-bit-701-part-701/",
+  "https://www.magbit.com/product/drill-bits/auger-bits/1-5-16-x-13-single-spur-auger-bit-704-series/",
+  "https://www.magbit.com/product/drill-bits/auger-bits/1-5-16-x-18-single-spur-auger-bit-710-series/",
+  "https://www.magbit.com/product/drill-bits/auger-bits/1-electrician-power-auger-bit-770-series/",
+  "https://www.magbit.com/product/drill-bits/auger-bits/1-x-13-single-spur-auger-bit-704-series/",
+  "https://www.magbit.com/product/drill-bits/auger-bits/1-x-17-ship-auger-bit-735-series/",
+  "https://www.magbit.com/product/drill-bits/auger-bits/1-x-18-nailbomber-auger-bit-303dlx-series/",
+  "https://www.magbit.com/product/drill-bits/auger-bits/1-x-18-single-spur-auger-bit-710-series/",
+  "https://www.magbit.com/product/drill-bits/auger-bits/1-x-23-long-auger-bit-727-series/",
+  "https://www.magbit.com/product/drill-bits/auger-bits/1-x-30-long-timber-arborist-auger-bit-730-series-copy/",
+  "https://www.magbit.com/product/drill-bits/auger-bits/1-x-40-long-timber-arborist-auger-bit-728-series/",
+  "https://www.magbit.com/product/drill-bits/auger-bits/1-x-6-ship-auger-bit-715-series/",
+  "https://www.magbit.com/product/drill-bits/auger-bits/1-x-7-7-8-single-spur-auger-bit-701-series/",
+  "https://www.magbit.com/product/drill-bits/auger-bits/1-x-8-nailbomber-auger-bit-357dlx-series/",
+  "https://www.magbit.com/product/drill-bits/auger-bits/11-16-electrician-power-auger-bit-770-series/",
+  "https://www.magbit.com/product/drill-bits/auger-bits/11-16-x-13-single-spur-auger-bit-704-series/",
+  "https://www.magbit.com/product/drill-bits/auger-bits/11-16-x-17-ship-auger-bit-735-series/",
+  "https://www.magbit.com/product/drill-bits/auger-bits/11-16-x-18-nailbomber-auger-bit-303dlx-series/",
+  "https://www.magbit.com/product/drill-bits/auger-bits/11-16-x-18-single-spur-auger-bit-710-series/",
+  "https://www.magbit.com/product/drill-bits/auger-bits/11-16-x-23-long-auger-bit-727-series/",
+  "https://www.magbit.com/product/drill-bits/auger-bits/11-16-x-30-long-timber-arborist-auger-bit-730-series/",
+  "https://www.magbit.com/product/drill-bits/auger-bits/11-16-x-40-long-timber-arborist-auger-bit-728-series/",
+  "https://www.magbit.com/product/drill-bits/auger-bits/11-16-x-6-ship-auger-bit-715-series/",
+  "https://www.magbit.com/product/drill-bits/auger-bits/11-16-x-7-7-8-single-spur-auger-bit-701-series/",
+  "https://www.magbit.com/product/drill-bits/auger-bits/11-16-x-8-nailbomber-auger-bit-357dlx-series/",
+  "https://www.magbit.com/product/drill-bits/auger-bits/13-16-electrician-power-auger-bit-770-series/",
+  "https://www.magbit.com/product/drill-bits/auger-bits/13-16-x-13-single-spur-auger-bit-704-series/",
+  "https://www.magbit.com/product/drill-bits/auger-bits/13-16-x-17-ship-auger-bit-735-series/",
+  "https://www.magbit.com/product/drill-bits/auger-bits/13-16-x-18-nailbomber-auger-bit-303dlx-series/",
+  "https://www.magbit.com/product/drill-bits/auger-bits/13-16-x-18-single-spur-auger-bit-710-series/",
+  "https://www.magbit.com/product/drill-bits/auger-bits/13-16-x-23-long-auger-bit-727-series/",
+  "https://www.magbit.com/product/drill-bits/auger-bits/13-16-x-30-long-timber-arborist-auger-bit-730-series/",
+  "https://www.magbit.com/product/drill-bits/auger-bits/13-16-x-40-long-timber-arborist-auger-bit-728-series/",
+  "https://www.magbit.com/product/drill-bits/auger-bits/13-16-x-6-ship-auger-bit-715-series/",
+  "https://www.magbit.com/product/drill-bits/auger-bits/13-16-x-60-long-timber-arborist-auger-bit-760-series/",
+  "https://www.magbit.com/product/drill-bits/auger-bits/13-16-x-7-7-8-single-spur-auger-bit-701-series/",
+  "https://www.magbit.com/product/drill-bits/auger-bits/13-16-x-8-nailbomber-auger-bit-357dlx-series/",
+  "https://www.magbit.com/product/drill-bits/auger-bits/15-16-x-13-single-spur-auger-bit-704-series/",
+  "https://www.magbit.com/product/drill-bits/auger-bits/15-16-x-17-ship-auger-bit-735-series/",
+  "https://www.magbit.com/product/drill-bits/auger-bits/15-16-x-18-nailbomber-auger-bit-303dlx-series/",
+  "https://www.magbit.com/product/drill-bits/auger-bits/15-16-x-18-single-spur-auger-bit-710-series/",
+  "https://www.magbit.com/product/drill-bits/auger-bits/15-16-x-23-long-auger-bit-727-series/",
+  "https://www.magbit.com/product/drill-bits/auger-bits/15-16-x-30-long-timber-arborist-auger-bit-730-series/",
+  "https://www.magbit.com/product/drill-bits/auger-bits/15-16-x-40-long-timber-arborist-auger-bit-728-series/",
+  "https://www.magbit.com/product/drill-bits/auger-bits/15-16-x-6-ship-auger-bit-715-series/",
+  "https://www.magbit.com/product/drill-bits/auger-bits/15-16-x-7-7-8-single-spur-auger-bit-701-series/",
+  "https://www.magbit.com/product/drill-bits/auger-bits/15-16-x-8-nailbomber-auger-bit-357dlx-series/",
+  "https://www.magbit.com/product/drill-bits/auger-bits/3-4-electrician-power-auger-bit-770-series/",
+  "https://www.magbit.com/product/drill-bits/auger-bits/3-4-x-13-single-spur-auger-bit-704-series/",
+  "https://www.magbit.com/product/drill-bits/auger-bits/3-4-x-17-ship-auger-bit-735-series/",
+  "https://www.magbit.com/product/drill-bits/auger-bits/3-4-x-18-nailbomber-auger-bit-303dlx-series/",
+  "https://www.magbit.com/product/drill-bits/auger-bits/3-4-x-18-single-spur-auger-bit-710-series/",
+  "https://www.magbit.com/product/drill-bits/auger-bits/3-4-x-23-long-auger-bit-727-series/",
+  "https://www.magbit.com/product/drill-bits/auger-bits/3-4-x-30-long-timber-arborist-auger-bit-730-series/",
+  "https://www.magbit.com/product/drill-bits/auger-bits/3-4-x-40-long-timber-arborist-auger-bit-728-series/",
+  "https://www.magbit.com/product/drill-bits/auger-bits/3-4-x-7-7-8-single-spur-auger-bit-701-series/",
+  "https://www.magbit.com/product/drill-bits/auger-bits/3-4-x-8-nailbomber-auger-bit-357dlx-series/",
+  "https://www.magbit.com/product/drill-bits/auger-bits/3-8-x-13-single-spur-auger-bit-704-series/",
+  "https://www.magbit.com/product/drill-bits/auger-bits/3-8-x-17-ship-auger-bit-735-series/",
+  "https://www.magbit.com/product/drill-bits/auger-bits/3-8-x-7-7-8-single-spur-auger-bit-701-series/",
+  "https://www.magbit.com/product/drill-bits/auger-bits/5-16-x-17-ship-auger-bit-735-series/",
+  "https://www.magbit.com/product/drill-bits/auger-bits/5-16-x-7-7-8-single-spur-auger-bit-701-series/",
+  "https://www.magbit.com/product/drill-bits/auger-bits/5-8-x-13-single-spur-auger-bit-704-series/",
+  "https://www.magbit.com/product/drill-bits/auger-bits/5-8-x-17-ship-auger-bit-735-series/",
+  "https://www.magbit.com/product/drill-bits/auger-bits/5-8-x-18-nailbomber-auger-bit-303dlx-series/",
+  "https://www.magbit.com/product/drill-bits/auger-bits/5-8-x-18-single-spur-auger-bit-710-series/",
+  "https://www.magbit.com/product/drill-bits/auger-bits/5-8-x-23-long-auger-bit-727-series/",
+  "https://www.magbit.com/product/drill-bits/auger-bits/5-8-x-30-long-timber-arborist-auger-bit-730-series/",
+  "https://www.magbit.com/product/drill-bits/auger-bits/5-8-x-40-long-timber-arborist-auger-bit-728-series/",
+  "https://www.magbit.com/product/drill-bits/auger-bits/5-8-x-5-electrician-power-auger-bit-770-part-770/",
+  "https://www.magbit.com/product/drill-bits/auger-bits/5-8-x-6-ship-auger-bit-715-series/",
+  "https://www.magbit.com/product/drill-bits/auger-bits/5-8-x-7-7-8-single-spur-auger-bit-701-series/",
+  "https://www.magbit.com/product/drill-bits/auger-bits/5-8-x-8-nailbomber-auger-bit-357dlx-series/",
+  "https://www.magbit.com/product/drill-bits/auger-bits/7-16-x-13-single-spur-auger-bit-704-series/",
+  "https://www.magbit.com/product/drill-bits/auger-bits/7-16-x-17-ship-auger-bit-735-series/",
+  "https://www.magbit.com/product/drill-bits/auger-bits/7-16-x-18-nailbomber-auger-bit-303dlx-series/",
+  "https://www.magbit.com/product/drill-bits/auger-bits/7-16-x-18-single-spur-auger-bit-710-series/",
+  "https://www.magbit.com/product/drill-bits/auger-bits/7-16-x-7-7-8-single-spur-auger-bit-701-series/",
+  "https://www.magbit.com/product/drill-bits/auger-bits/7-8-electrician-power-auger-bit-770-series/",
+  "https://www.magbit.com/product/drill-bits/auger-bits/7-8-x-13-single-spur-auger-bit-704-series/",
+  "https://www.magbit.com/product/drill-bits/auger-bits/7-8-x-17-ship-auger-bit-735-series/",
+  "https://www.magbit.com/product/drill-bits/auger-bits/7-8-x-18-nailbomber-auger-bit-303dlx-series/",
+  "https://www.magbit.com/product/drill-bits/auger-bits/7-8-x-18-single-spur-auger-bit-710-series/",
+  "https://www.magbit.com/product/drill-bits/auger-bits/7-8-x-23-long-auger-bit-727-series/",
+  "https://www.magbit.com/product/drill-bits/auger-bits/7-8-x-30-long-timber-arborist-auger-bit-730-series/",
+  "https://www.magbit.com/product/drill-bits/auger-bits/7-8-x-40-long-timber-arborist-auger-bit-728-series/",
+  "https://www.magbit.com/product/drill-bits/auger-bits/7-8-x-6-ship-auger-bit-715-series/",
+  "https://www.magbit.com/product/drill-bits/auger-bits/7-8-x-7-7-8-single-spur-auger-bit-701-series/",
+  "https://www.magbit.com/product/drill-bits/auger-bits/7-8-x-8-nailbomber-auger-bit-357dlx-series/",
+  "https://www.magbit.com/product/drill-bits/auger-bits/9-16-x-13-single-spur-auger-bit-704-series/",
+  "https://www.magbit.com/product/drill-bits/auger-bits/9-16-x-17-ship-auger-bit-735-series/",
+  "https://www.magbit.com/product/drill-bits/auger-bits/9-16-x-18-long-auger-bit-727-part-727/",
+  "https://www.magbit.com/product/drill-bits/auger-bits/9-16-x-18-nailbomber-auger-bit-303dlx-series/",
+  "https://www.magbit.com/product/drill-bits/auger-bits/9-16-x-18-single-spur-auger-bit-710-series/",
+  "https://www.magbit.com/product/drill-bits/auger-bits/9-16-x-40-timber-arborist-bit-728-part-728/",
+  "https://www.magbit.com/product/drill-bits/auger-bits/9-16-x-6-ship-auger-bit-715-series/",
+  "https://www.magbit.com/product/drill-bits/auger-bits/9-16-x-7-7-8-single-spur-auger-bit-701-series/",
+  "https://www.magbit.com/product/drill-bits/auger-bits/9-16-x-8-nailbomber-ship-auger-bit-357dlx-series/",
+  "https://www.magbit.com/product/drill-bits/auger-bits/nailbomber-ship-auger-bit-303dlx-series/",
+  "https://www.magbit.com/product/drill-bits/auger-bits/nailbomber-ship-auger-bit-8-oal-357dlx-series/",
+  "https://www.magbit.com/product/drill-bits/auger-bits/regular-ship-auger-bit-715-series/",
+  "https://www.magbit.com/product/drill-bits/auger-bits/single-spur-auger-bit-704-series-13-oal/",
+  "https://www.magbit.com/product/drill-bits/auger-bits/single-spur-auger-bit-710-series-18-oal/",
+  "https://www.magbit.com/product/drill-bits/auger-bits/timber-arborist-long-auger-bit-730-series-30-oal/",
+  "https://www.magbit.com/product/drill-bits/auger-bits/timber-arborist-long-auger-bit-760-series-60-oal/",
+  "https://www.magbit.com/product/drill-bits/high-speed-steel-drill-bits/13-step-high-speed-steel-step-drill-bit-851-part-851/",
+  "https://www.magbit.com/product/drill-bits/high-speed-steel-drill-bits/13-step-sidewinder-step-drill-bit-861-part-861/",
+  "https://www.magbit.com/product/drill-bits/high-speed-steel-drill-bits/4pc-countershark-kit-part-909/",
+  "https://www.magbit.com/product/drill-bits/high-speed-steel-drill-bits/7-16-x-9-long-boy-drill-bit-911-part-911/",
+  "https://www.magbit.com/product/hand-tools/heavy-duty-hacksaw-with-blade-425-part-425/",
+  "https://www.magbit.com/product/hole-saws/3-4-thin-wall-hole-saw-629-part-629/",
+  "https://www.magbit.com/product/hole-saws/9-16-bi-metal-hole-saw-variable-pitched-624-part-624/",
+  "https://www.magbit.com/product/reciprocating-saw-blades/6-x-0-043-x-8-10tpi-heavy-duty-reciprocating-saw-blade-rapid-732/"
+ ],
+ "instructions": "WooCommerce + Elementor single product pages, one SKU per page; survey classed 0 pages as product (no JSON-LD Product, no og tags): hand CSS routes proven with site_survey check on cached pages. Plain HTTP 406 (Mod_Security): pages captured in the playwright_proxy browser."
+}

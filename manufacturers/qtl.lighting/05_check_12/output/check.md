@@ -1,0 +1,2 @@
+pass (17 probe/batch pages, 0 blocks, 17/17 200; 11 products, 2 categories, 1 root listing): name 11/11, description 11/11, image 11/11, specs 11/11, spec sheet 11/11, install 11/11 (EN; Spanish on most), ordering guide 11/11, IES on fixtures only (ALTA-FLAT), brochure 3/11, cert documents 0/11.
+not published as documents (rule 3.10): certificates (certifications are spec text). SKU = model name h1 (no part-number lists on pages; full part numbers are built from ordering guides).

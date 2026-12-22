@@ -1,0 +1,158 @@
+{
+  "site": "https://americanglowlighting.com",
+  "learned": "2026-12-11, americanglow ICM agent (sample gap-fill), rung 2 browser capture (engine client 403). BigCommerce Cornerstone theme. Walk-through of cached HTML: the-apollo, ventilator-aluminum, the-colonial, the-vesuvius-bowl-48, azuria-premium-fire-glass, the-adams.",
+  "navigation": {
+    "start": [
+      "https://americanglowlighting.com/xmlsitemap.php?type=products&page=1"
+    ],
+    "product_links": {
+      "do": "read",
+      "css": "loc",
+      "all": true
+    },
+    "instructions": "BigCommerce /xmlsitemap.php -> ?type=products&page=1 lists all 229 products (/product/<slug>[/], 2 at root). Category pages are listings. Engine HTTP gets 403: browser only.",
+    "not_products": [
+      "/cart.php",
+      "/compare",
+      "/accessories-parts/",
+      "/copper-lamps/",
+      "/fire-bowls-tables/"
+    ]
+  },
+  "variants": [
+    {
+      "name": "product",
+      "match": {
+        "css": ".productView"
+      },
+      "children_kind": "single",
+      "fields": {
+        "sku": {
+          "steps": [
+            {
+              "do": "read",
+              "css": "[data-product-sku]",
+              "optional": true
+            }
+          ],
+          "instructions": "SKU: row of the product info list (dd[data-product-sku], e.g. 4300 for The Apollo, VTA for Ventilator - Aluminum).",
+          "verify": "equals the SKU: row the page prints",
+          "pitfalls": [
+            "UPC: row is usually empty"
+          ],
+          "not_available_when": "~14% (32/229): option-driven products (fire glass, brackets, parts) print an empty SKU: row until an option is chosen (JS)"
+        },
+        "name": {
+          "steps": [
+            {
+              "do": "read",
+              "css": "h1.productView-title"
+            }
+          ],
+          "instructions": "H1 product title (e.g. 'The Apollo Industrial Outdoor Gas Lantern').",
+          "verify": "equals last breadcrumb",
+          "pitfalls": [
+            "Related Products card titles"
+          ],
+          "not_available_when": "never seen"
+        },
+        "description": {
+          "steps": [
+            {
+              "do": "read",
+              "css": ".productView-description #tab-description, .productView-description",
+              "optional": true
+            }
+          ],
+          "instructions": "Description tab text.",
+          "verify": "belongs to this product",
+          "pitfalls": [
+            "tab also holds document links"
+          ],
+          "not_available_when": "rare"
+        },
+        "category": {
+          "steps": [
+            {
+              "do": "read",
+              "css": "nav .breadcrumbs li:not(:first-child):not(:last-child) a, ul.breadcrumbs li:not(:first-child):not(:last-child) a",
+              "all": true
+            }
+          ],
+          "instructions": "Breadcrumb between Home and the product (e.g. Lamps > Signature Lamps > Midsize Lamps (27-35\" Tall)).",
+          "verify": "category path, not the product",
+          "pitfalls": [
+            "first item Home, last item the product"
+          ],
+          "not_available_when": "never seen"
+        },
+        "image": {
+          "steps": [
+            {
+              "do": "read",
+              "css": "meta[property='og:image']",
+              "attr": "content"
+            }
+          ],
+          "instructions": "og:image (cdn11.bigcommerce.com product image). Record URL only.",
+          "verify": "BigCommerce product image",
+          "pitfalls": [
+            "store logo"
+          ],
+          "not_available_when": "never seen"
+        },
+        "spec_sheet": {
+          "steps": [
+            {
+              "do": "read",
+              "css": ".productView-description a[href]",
+              "text": "^\\s*Spec Sheet",
+              "attr": "href",
+              "all": true
+            }
+          ],
+          "instructions": "Description tab anchor 'Spec Sheet' (../content/... PDF). Record URL only (relative ../content/... links resolve against the page).",
+          "verify": "file name carries this product",
+          "pitfalls": [
+            "Related Products tiles are other products"
+          ],
+          "not_available_when": "~half of products (accessories, fire glass, parts have none)"
+        },
+        "installation": {
+          "steps": [
+            {
+              "do": "read",
+              "css": ".productView-description a[href]",
+              "text": "Install|Instruction|Anchoring|Burial",
+              "attr": "href",
+              "all": true
+            }
+          ],
+          "instructions": "Description tab anchors '<Product> Installation Instructions (Item #...)' / Burial / Anchoring Instructions. Record URL only (relative ../content/... links resolve against the page).",
+          "verify": "file name carries this product",
+          "pitfalls": [
+            "Related Products tiles are other products"
+          ],
+          "not_available_when": "most products"
+        },
+        "catalog": {
+          "steps": [
+            {
+              "do": "read",
+              "css": ".productView-description a[href]",
+              "text": "Brochure",
+              "attr": "href",
+              "all": true
+            }
+          ],
+          "instructions": "Anchor 'Fire Bowls & Tables Brochure' (dropbox link). Record URL only (relative ../content/... links resolve against the page).",
+          "verify": "file name carries this product",
+          "pitfalls": [
+            "Related Products tiles are other products"
+          ],
+          "not_available_when": "non fire-bowl products"
+        }
+      }
+    }
+  ]
+}

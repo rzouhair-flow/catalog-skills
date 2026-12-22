@@ -1,0 +1,2 @@
+pass flagged: sku series (MODEL code) on multi-item pages, children = Item Numbers
+rung 1 (HTTP). 12/12 matched, 0 unmatched, missing_instructions []. model_with_items (8): sku/children/name/description/image/specs/spec_sheet 8/8, installation 6/8 (absent on page; recipe set partial, G3), drawing_cad 3/8, certificate 1/8. single_item (4): sku/name/description/image/specs/spec_sheet 4/4, installation 3/4, drawing_cad 3/4, certificate 1/4. category not published. values.md 14/14 ok.

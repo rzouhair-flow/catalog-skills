@@ -1,0 +1,330 @@
+[
+  {
+    "class_id": "EC003508",
+    "what_it_is": "Transmission and distribution utility pole",
+    "rationale": "The title identifies a pole for utility transmission and distribution.",
+    "pattern": "\\btransmission (?:and|&) distribution (?:tuff[ -])?poles?\\b",
+    "field": "name",
+    "confidence": 0.87,
+    "exclude": "\\b(?:accessor(?:y|ies)|adapt(?:er|or)|brackets?|cables?|caps?|clips?|collars?|connector|controller|covers?|drivers?|guards?|kits?|lens|lenses|module|mounting hardware|retrofit plate|sensor|shield|shrouds?|tenon|transformer)\\b"
+  },
+  {
+    "class_id": "EC003512",
+    "what_it_is": "Utility pole accessory",
+    "rationale": "The listing identifies an accessory for a utility distribution pole.",
+    "pattern": "^(?:utility pole accessories|composite pole top extenti?ons?)\\s*$",
+    "field": "name",
+    "confidence": 0.87
+  },
+  {
+    "class_id": "EC003515",
+    "what_it_is": "Utility pole crossarm",
+    "rationale": "The manufacturer places this product under its utility pole crossarm line.",
+    "pattern": "skp-cs\\.com/products/utility-crossarms(?:[/?#]|$)",
+    "field": "url",
+    "confidence": 0.87
+  },
+  {
+    "class_id": "EC002559",
+    "what_it_is": "Light pole accessory",
+    "rationale": "The title identifies a base, bracket, or adapter that mounts or supports a light pole.",
+    "pattern": "^(?:composite pole base solutions|arms and brackets for composite poles|pole accessories|hinged base plate pole adapter)\\s*$",
+    "field": "name",
+    "confidence": 0.87
+  },
+  {
+    "class_id": "EC000061",
+    "what_it_is": "Light pole",
+    "rationale": "The manufacturer identifies the product as a purpose-built structural light pole.",
+    "pattern": "skp-cs\\.com/products/lighting-products/(?:round-tapered-poles|square-poles|breakaway-safety-poles|sports-lighting-poles|hinged-poles)(?:[/?#]|$)|submittal\\.info/(?:roadwaylightingstandards|lightingstandards|aluminumpoles)\\.asp|kwindustries\\.com/products/area-lighting-series/rsp(?:[/?#]|$)",
+    "field": "url",
+    "confidence": 0.87,
+    "exclude": "\\b(?:accessor(?:y|ies)|adapt(?:er|or)|brackets?|cables?|caps?|clips?|collars?|connector|controller|covers?|drivers?|guards?|kits?|lens|lenses|module|mounting hardware|retrofit plate|sensor|shield|shrouds?|tenon|transformer)\\b"
+  },
+  {
+    "class_id": "EC000061",
+    "what_it_is": "Light pole",
+    "rationale": "The title identifies a structural light pole or lamp post.",
+    "pattern": "\\b(?:fiberglass light poles?|sports lighting poles?|square light poles?|round tapered steel pole(?:s|\\s+DS\\d+)?|round non[ -]tapered steel poles?|square (?:non[ -])?tapered steel(?: hinged)? poles?|(?:fluted aluminum|smooth (?:aluminum|steel)) posts?|the (?:adams|andrew|beatrice|belle vernon|chartiers|colonial|jefferson|middletown|monroe|oakmont) post)\\b",
+    "field": "name",
+    "confidence": 0.87,
+    "exclude": "\\b(?:accessor(?:y|ies)|adapt(?:er|or)|brackets?|cables?|caps?|clips?|collars?|connector|controller|covers?|drivers?|guards?|kits?|lens|lenses|module|mounting hardware|retrofit plate|sensor|shield|shrouds?|tenon|transformer)\\b|\\bpole[ -](?:mount|top)\\b"
+  },
+  {
+    "class_id": "EC000061",
+    "what_it_is": "Light pole",
+    "rationale": "The description identifies a structural pole shaft and its fabrication.",
+    "pattern": "^(?:pole shaft\\s*\\W*\\s*)?(?:the )?pole shaft is\\b|^round tapered aluminum pole \\d+[\\u2013-]\\d+ feet\\b",
+    "field": "description",
+    "confidence": 0.87,
+    "exclude": "\\b(?:accessor(?:y|ies)|adapt(?:er|or)|brackets?|cables?|caps?|clips?|collars?|connector|controller|covers?|drivers?|guards?|kits?|lens|lenses|module|mounting hardware|retrofit plate|sensor|shield|shrouds?|tenon|transformer)\\b|\\bpole[ -](?:mount|top)\\b"
+  },
+  {
+    "class_id": "EC000981",
+    "what_it_is": "Explosion-protected emergency luminaire",
+    "rationale": "The listing identifies emergency lighting explicitly rated or described for hazardous locations.",
+    "pattern": "\\b(?:explosion[ -]?proof (?:exit sign|emergency light)|class (?:i|1)\\s*,?\\s*division [12] emergency light|hazardous[ -]location emergency (?:light|luminaire))\\b",
+    "field": "description",
+    "confidence": 0.87,
+    "exclude": "\\b(?:accessor(?:y|ies)|adapt(?:er|or)|brackets?|cables?|caps?|clips?|collars?|connector|controller|covers?|drivers?|guards?|kits?|lens|lenses|module|mounting hardware|retrofit plate|sensor|shield|shrouds?|tenon|transformer)\\b"
+  },
+  {
+    "class_id": "EC001952",
+    "what_it_is": "Fixed hazardous-location luminaire",
+    "rationale": "The listing identifies a fixed industrial fixture for classified hazardous locations.",
+    "pattern": "\\b(?:hazardous[ -]location (?:lights?|luminaires?)|explosion[ -]?proof linear|high ambient explosion proof linear)\\b",
+    "field": "name",
+    "confidence": 0.87,
+    "exclude": "\\b(?:accessor(?:y|ies)|adapt(?:er|or)|brackets?|cables?|caps?|clips?|collars?|connector|controller|covers?|drivers?|guards?|kits?|lens|lenses|module|mounting hardware|retrofit plate|sensor|shield|shrouds?|tenon|transformer)\\b|\\b(?:exit|emergency|egress)\\b"
+  },
+  {
+    "class_id": "EC001952",
+    "what_it_is": "Fixed hazardous-location luminaire",
+    "rationale": "The product description identifies a fixed luminaire for hazardous locations.",
+    "pattern": "^(?:explosion[ -]?proof (?:flood\\b|[a-z] series\\b|(?:high |linear )?(?:round |medium )?(?:high )?wattage\\b)|high ambient explosion[ -]?proof \\d+w round\\b|hazardous location (?:high wattage (?:led )?flood\\b|(?:low|med(?:ium)?) wattage linear (?:led )?fixture\\b))",
+    "field": "description",
+    "confidence": 0.87,
+    "exclude": "\\b(?:accessor(?:y|ies)|adapt(?:er|or)|brackets?|cables?|caps?|clips?|collars?|connector|controller|covers?|drivers?|guards?|kits?|lens|lenses|module|mounting hardware|retrofit plate|sensor|shield|shrouds?|tenon|transformer)\\b|\\b(?:exit|emergency|egress)\\b"
+  },
+  {
+    "class_id": "EC001058",
+    "what_it_is": "Tunnel luminaire",
+    "rationale": "The listing identifies a luminaire designed to illuminate a tunnel or underpass.",
+    "pattern": "\\b(?:tunnel (?:lights?|lighting luminaires?|luminaires?)|underpass wall mount)\\b",
+    "field": "name",
+    "confidence": 0.87,
+    "exclude": "\\b(?:accessor(?:y|ies)|adapt(?:er|or)|brackets?|cables?|caps?|clips?|collars?|connector|controller|covers?|drivers?|guards?|kits?|lens|lenses|module|mounting hardware|retrofit plate|sensor|shield|shrouds?|tenon|transformer)\\b"
+  },
+  {
+    "class_id": "EC000301",
+    "what_it_is": "Bollard luminaire",
+    "rationale": "The title identifies a bollard-format lighting fixture.",
+    "pattern": "\\bbollards?\\b",
+    "field": "name",
+    "confidence": 0.87,
+    "exclude": "\\b(?:accessor(?:y|ies)|adapt(?:er|or)|brackets?|cables?|caps?|clips?|collars?|connector|controller|covers?|drivers?|guards?|kits?|lens|lenses|module|mounting hardware|retrofit plate|sensor|shield|shrouds?|tenon|transformer)\\b|\\b(?:barrier|bike rack|guardrail|security post|mooring|charging|concrete|electric vehicle|sleeve|pillar|replacement|non[ -]illuminated)\\b(?!.*\\bluminaire\\b)"
+  },
+  {
+    "class_id": "EC000301",
+    "what_it_is": "Bollard luminaire",
+    "rationale": "The manufacturer places this fixture in its outdoor bollard luminaire family.",
+    "pattern": "louispoulsen\\.com/[^?#]+/outdoor/bollard/(?:bysted|flindt-bollard)(?:[/?#]|$)|sistemalux\\.com/(?:step|stick|cool-square|look)-bollard(?:[/?#]|$)|solarpathusa\\.com/2spbl(?:6|11|13|18)(?:[/?#]|$)",
+    "field": "url",
+    "confidence": 0.87,
+    "exclude": "\\b(?:accessor(?:y|ies)|adapt(?:er|or)|brackets?|cables?|caps?|clips?|collars?|connector|controller|covers?|drivers?|guards?|kits?|lens|lenses|module|mounting hardware|retrofit plate|sensor|shield|shrouds?|tenon|transformer)\\b|\\b(?:driver|sensor|photocell|power supply|relay|controller|exit|emergency)\\b"
+  },
+  {
+    "class_id": "EC000301",
+    "what_it_is": "Bollard luminaire",
+    "rationale": "The description identifies this product as a bollard lamp for outdoor orientation.",
+    "pattern": "^(?:the b-91[89] from[^.]{1,120} is a bollard version|this indirect bollard from the borden lighting collection\\b|mobili[aà] is a led bollard\\b|cast aluminum bollard with several head assemblies\\b|3[″”\"] round bollard with flat top\\b)",
+    "field": "description",
+    "confidence": 0.87,
+    "exclude": "\\b(?:accessor(?:y|ies)|adapt(?:er|or)|brackets?|cables?|caps?|clips?|collars?|connector|controller|covers?|drivers?|guards?|kits?|lens|lenses|module|mounting hardware|retrofit plate|sensor|shield|shrouds?|tenon|transformer)\\b|\\b(?:driver|sensor|photocell|power supply|relay|controller|exit|emergency)\\b"
+  },
+  {
+    "class_id": "EC000758",
+    "what_it_is": "In-ground luminaire",
+    "rationale": "The title identifies a light fixture recessed in the ground or a well light.",
+    "pattern": "\\b(?:in[ -]?ground(?:\\s+(?:led|rgbw?)){0,2}\\s+(?:lights?|luminaires?|fixtures?|uplights?)|well lights?|solar ground lights?|solar pavers?)\\b",
+    "field": "name",
+    "confidence": 0.87,
+    "exclude": "\\b(?:accessor(?:y|ies)|adapt(?:er|or)|brackets?|cables?|caps?|clips?|collars?|connector|controller|covers?|drivers?|guards?|kits?|lens|lenses|module|mounting hardware|retrofit plate|sensor|shield|shrouds?|tenon|transformer)\\b|\\b(?:landscape spike|spike mount)\\b"
+  },
+  {
+    "class_id": "EC000758",
+    "what_it_is": "In-ground luminaire",
+    "rationale": "The manufacturer describes this fixed fixture as recessed into the ground.",
+    "pattern": "lumenpulse\\.com/products/\\d+/lumenfacade(?:-max)?-inground(?:-[a-z-]+)?(?:[/?#]|$)|ledlinearusa\\.com/products/oceanos-ip67(?:[/?#]|$)|gvalighting\\.com/products/str9-ig-mono(?:[/?#]|$)",
+    "field": "url",
+    "confidence": 0.87,
+    "exclude": "\\b(?:accessor(?:y|ies)|adapt(?:er|or)|brackets?|cables?|caps?|clips?|collars?|connector|controller|covers?|drivers?|guards?|kits?|lens|lenses|module|mounting hardware|retrofit plate|sensor|shield|shrouds?|tenon|transformer)\\b|\\b(?:driver|sensor|photocell|power supply|relay|controller|exit|emergency)\\b"
+  },
+  {
+    "class_id": "EC000481",
+    "what_it_is": "Step orientation luminaire",
+    "rationale": "The title identifies a low-level step light for orientation.",
+    "pattern": "\\b(?:led |recessed |outdoor )step lights?\\b|\\bstep lights?\\s*$",
+    "field": "name",
+    "confidence": 0.87,
+    "exclude": "\\b(?:accessor(?:y|ies)|adapt(?:er|or)|brackets?|cables?|caps?|clips?|collars?|connector|controller|covers?|drivers?|guards?|kits?|module|mounting hardware|retrofit plate|sensor|shield|shrouds?|tenon|transformer)\\b|\\bstep lights?\\s+(?:lens|lenses)\\b"
+  },
+  {
+    "class_id": "EC001716",
+    "what_it_is": "High bay luminaire",
+    "rationale": "The title identifies a complete high-bay or low-bay fixture.",
+    "pattern": "\\b(?:high|low)[ -]?bays?\\b",
+    "field": "name",
+    "confidence": 0.87,
+    "exclude": "\\b(?:accessor(?:y|ies)|adapt(?:er|or)|brackets?|cables?|caps?|clips?|collars?|connector|controller|covers?|drivers?|guards?|kits?|lens|lenses|module|mounting hardware|retrofit plate|sensor|shield|shrouds?|tenon|transformer)\\b|\\b(?:ballast|dimmer|fan|photocell|relay|fixture mount|conversion)\\b|\\b(?:explosion[ -]?proof|hazardous[ -]location|hazardous[ -]area|ATEX|Ex[ -]proof)\\b|\\b(?:exit|emergency|egress)\\b|\\b(?:EX39|E39|E26|E40|mogul|lamps?|bulbs?|HID replacement|mains only|corn cob)\\b"
+  },
+  {
+    "class_id": "EC001716",
+    "what_it_is": "High bay luminaire",
+    "rationale": "The description calls the product a high-bay or low-bay luminaire.",
+    "pattern": "^.{0,115}\\b(?:is an?|are|is (?:a|the) [^.]{1,65})\\s+(?:compact |linear |led )?(?:high|low)[ -]?bays?\\s+(?:fixtures?|luminaires?|lights?)\\b",
+    "field": "description",
+    "confidence": 0.87,
+    "exclude": "\\b(?:accessor(?:y|ies)|adapt(?:er|or)|brackets?|cables?|caps?|clips?|collars?|connector|controller|covers?|drivers?|guards?|kits?|lens|lenses|module|mounting hardware|retrofit plate|sensor|shield|shrouds?|tenon|transformer)\\b|\\b(?:ballast|dimmer|fan|photocell|relay|fixture mount|conversion)\\b|\\b(?:explosion[ -]?proof|hazardous[ -]location|hazardous[ -]area|ATEX|Ex[ -]proof)\\b|\\b(?:exit|emergency|egress)\\b|\\b(?:EX39|E39|E26|E40|mogul|lamps?|bulbs?|HID replacement|mains only|corn cob)\\b"
+  },
+  {
+    "class_id": "EC001716",
+    "what_it_is": "Industrial high bay luminaire",
+    "rationale": "The manufacturer identifies the product as an industrial high bay luminaire.",
+    "pattern": "mercltg\\.com/product/essentials/industrial-highbay-led/|delraylighting\\.com/product/industrial-il(?:73|77|78)\\d{2}-",
+    "field": "url",
+    "confidence": 0.87,
+    "exclude": "\\b(?:accessor(?:y|ies)|adapt(?:er|or)|brackets?|cables?|caps?|clips?|collars?|connector|controller|covers?|drivers?|guards?|kits?|lens|lenses|module|mounting hardware|retrofit plate|sensor|shield|shrouds?|tenon|transformer)\\b|\\b(?:driver|sensor|photocell|power supply|relay|controller|exit|emergency)\\b"
+  },
+  {
+    "class_id": "EC001716",
+    "what_it_is": "Industrial high bay luminaire",
+    "rationale": "The description identifies an industrial high bay fixture as the primary product.",
+    "pattern": "^(?:the \\S+ industrial led high bay is|light up your space with the \\S+ impact-resistant high bay\\b)",
+    "field": "description",
+    "confidence": 0.87,
+    "exclude": "\\b(?:accessor(?:y|ies)|adapt(?:er|or)|brackets?|cables?|caps?|clips?|collars?|connector|controller|covers?|drivers?|guards?|kits?|lens|lenses|module|mounting hardware|retrofit plate|sensor|shield|shrouds?|tenon|transformer)\\b|\\b(?:driver|sensor|photocell|power supply|relay|controller|exit|emergency)\\b|\\b(?:EX39|E39|E26|E40|mogul|lamps?|bulbs?|HID replacement|mains only|corn cob)\\b"
+  },
+  {
+    "class_id": "EC001744",
+    "what_it_is": "Fixed floodlight or sports floodlight",
+    "rationale": "The title identifies an optical floodlight for area, architectural, or sports illumination.",
+    "pattern": "\\b(?:sports (?:and flood )?lights?|flood[ -]?lights?|flood/(?:spot|spot light)|(?:asymmetric|series|led|selectable|utility|infrastructure|ambient \\d+c)\\s+flood|flood series)\\b",
+    "field": "name",
+    "confidence": 0.87,
+    "exclude": "\\b(?:accessor(?:y|ies)|adapt(?:er|or)|brackets?|cables?|caps?|clips?|collars?|connector|controller|covers?|drivers?|guards?|kits?|lens|lenses|module|mounting hardware|retrofit plate|sensor|shield|shrouds?|tenon|transformer)\\b|\\b(?:explosion[ -]?proof|hazardous[ -]location|hazardous[ -]area|ATEX|Ex[ -]proof)\\b|\\b(?:gas|propane|natural[ -]gas)\\s+(?:lamp|lantern|light)\\b|\\b(?:emergency|portable|handheld|worksite|construction site|building site|diving torch|flashlight|flood sensor)\\b"
+  },
+  {
+    "class_id": "EC001744",
+    "what_it_is": "Fixed floodlight",
+    "rationale": "The manufacturer describes this model as a fixed optical floodlight.",
+    "pattern": "cooperlighting\\.com/global/brands/lumark/\\d+/night-falcon-series(?:[/?#]|$)|meteor-lighting\\.com/product/bolt-nova(?:[/?#]|$)",
+    "field": "url",
+    "confidence": 0.87,
+    "exclude": "\\b(?:accessor(?:y|ies)|adapt(?:er|or)|brackets?|cables?|caps?|clips?|collars?|connector|controller|covers?|drivers?|guards?|kits?|lens|lenses|module|mounting hardware|retrofit plate|sensor|shield|shrouds?|tenon|transformer)\\b|\\b(?:driver|sensor|photocell|power supply|relay|controller|exit|emergency)\\b"
+  },
+  {
+    "class_id": "EC001744",
+    "what_it_is": "Adjustable architectural spotlight",
+    "rationale": "The description identifies an architectural spotlight with controlled beam placement.",
+    "pattern": "^agor[aà] embodies its dual function in its very name\\. an architectural spotlight\\b",
+    "field": "description",
+    "confidence": 0.87,
+    "exclude": "\\b(?:accessor(?:y|ies)|adapt(?:er|or)|brackets?|cables?|caps?|clips?|collars?|connector|controller|covers?|drivers?|guards?|kits?|lens|lenses|module|mounting hardware|retrofit plate|sensor|shield|shrouds?|tenon|transformer)\\b|\\b(?:driver|sensor|photocell|power supply|relay|controller|exit|emergency)\\b"
+  },
+  {
+    "class_id": "EC001744",
+    "what_it_is": "Sports floodlight",
+    "rationale": "The source title identifies a LumaSport sports luminaire with local or integral power.",
+    "pattern": "^lumasport \\d+(?: prism)?\\s*[-–]?\\s*(?:local|integral)\\s*$",
+    "field": "name",
+    "confidence": 0.87
+  },
+  {
+    "class_id": "EC001744",
+    "what_it_is": "Fixed floodlight",
+    "rationale": "The description identifies the listed fixture as a fixed floodlight.",
+    "pattern": "^.{0,125}\\b(?:is an?|brings high-output performance into a|next generation of)\\b[^.]{0,80}\\bflood[ -]?lights?\\b",
+    "field": "description",
+    "confidence": 0.87,
+    "exclude": "\\b(?:accessor(?:y|ies)|adapt(?:er|or)|brackets?|cables?|caps?|clips?|collars?|connector|controller|covers?|drivers?|guards?|kits?|lens|lenses|module|mounting hardware|retrofit plate|sensor|shield|shrouds?|tenon|transformer)\\b|\\b(?:explosion[ -]?proof|hazardous[ -]location|hazardous[ -]area|ATEX|Ex[ -]proof)\\b|\\b(?:gas|propane|natural[ -]gas)\\s+(?:lamp|lantern|light)\\b|\\b(?:bollard|emergency|portable|handheld|worksite|construction site|building site|flood sensor|roadway|area[ /-]site|street light)\\b"
+  },
+  {
+    "class_id": "EC002892",
+    "what_it_is": "Wall-mounted outdoor luminaire",
+    "rationale": "The title identifies a wall-pack or wall-cutoff luminaire.",
+    "pattern": "\\b(?:wall[ -]?packs?|wall cutoff|wall cylinder)\\b",
+    "field": "name",
+    "confidence": 0.87,
+    "exclude": "\\b(?:accessor(?:y|ies)|adapt(?:er|or)|brackets?|cables?|caps?|clips?|collars?|connector|controller|covers?|drivers?|guards?|kits?|lens|lenses|module|mounting hardware|retrofit plate|sensor|shield|shrouds?|tenon|transformer)\\b|\\b(?:explosion[ -]?proof|hazardous[ -]location|hazardous[ -]area|ATEX|Ex[ -]proof)\\b|\\b(?:gas|propane|natural[ -]gas)\\s+(?:lamp|lantern|light)\\b"
+  },
+  {
+    "class_id": "EC002892",
+    "what_it_is": "Parking garage or canopy luminaire",
+    "rationale": "The listing identifies a luminaire intended to mount at a garage ceiling or canopy.",
+    "pattern": "\\b(?:parking garage(?: and canopy)?(?: led| lights?| luminaires?)?|led canopy lights?)\\b",
+    "field": "name",
+    "confidence": 0.87,
+    "exclude": "\\b(?:accessor(?:y|ies)|adapt(?:er|or)|brackets?|cables?|caps?|clips?|collars?|connector|controller|covers?|drivers?|guards?|kits?|lens|lenses|module|mounting hardware|retrofit plate|sensor|shield|shrouds?|tenon|transformer)\\b|\\b(?:decorative pendant|pendant canopy|ceiling canopy|street|roadway|post[ -]top|flood)\\b"
+  },
+  {
+    "class_id": "EC002892",
+    "what_it_is": "Fixed wall or canopy luminaire",
+    "rationale": "The manufacturer identifies the product as the fixed wall or canopy model in its luminaire family.",
+    "pattern": "cooperlighting\\.com/global/brands/(?:streetworks|mcgraw-edison|lumark)/\\d+/(?:gaw-galleon-wall-led|gwc-galleon-wall-led|slim-galleon-ii-series-wall|impact-elite-wall-series|(?:ussl|prevail)-petite-(?:discrete-)?wall|axcent-wall-series|wpsq-wall-square|crosstour-series|clcs-canopy)(?:[/?#]|$)",
+    "field": "url",
+    "confidence": 0.87,
+    "exclude": "\\b(?:accessor(?:y|ies)|adapt(?:er|or)|brackets?|cables?|caps?|clips?|collars?|connector|controller|covers?|drivers?|guards?|kits?|lens|lenses|module|mounting hardware|retrofit plate|sensor|shield|shrouds?|tenon|transformer)\\b"
+  },
+  {
+    "class_id": "EC000062",
+    "what_it_is": "Street or area luminaire",
+    "rationale": "The title identifies a road, street, or outdoor area luminaire.",
+    "pattern": "\\b(?:solar street\\s*lights?|street\\s*lights?|street luminaires?|cobra[ -]?head|roadway (?:led )?(?:lights?|luminaires?)|post[ -]top|(?:led|outdoor|site|pole[ -]top)\\s+area lights?|area[ /&-]+site (?:series|luminaire)|^toptier series area site$|^xas all-selectable area site$)\\b",
+    "field": "name",
+    "confidence": 0.87,
+    "exclude": "\\b(?:accessor(?:y|ies)|adapt(?:er|or)|brackets?|cables?|caps?|clips?|collars?|connector|controller|covers?|drivers?|guards?|kits?|lens|lenses|module|mounting hardware|retrofit plate|sensor|shield|shrouds?|tenon|transformer)\\b|\\b(?:gas|propane|natural[ -]gas)\\s+(?:lamp|lantern|light)\\b|\\b(?:standard|flood|bollard|gasoline|charger|charging|photocell|controller|non[ -]illuminated)\\b"
+  },
+  {
+    "class_id": "EC000062",
+    "what_it_is": "Street or area luminaire",
+    "rationale": "The description states that the listed fixture illuminates roadways or outdoor areas.",
+    "pattern": "^.{0,120}\\b(?:led )?(?:roadway(?:\\s*(?:,|&|and|/)\\s*area)?|area\\s*(?:,?\\s*site(?:,?\\s*(?:and|&)\\s*roadway)?|(?:and|&|/)\\s*site))\\s+luminaires?\\b|^collection of pole[ -]top luminaires for urban lighting\\b",
+    "field": "description",
+    "confidence": 0.87,
+    "exclude": "\\b(?:accessor(?:y|ies)|adapt(?:er|or)|brackets?|cables?|caps?|clips?|collars?|connector|controller|covers?|drivers?|guards?|kits?|lens|lenses|module|mounting hardware|retrofit plate|sensor|shield|shrouds?|tenon|transformer)\\b|\\b(?:gas|propane|natural[ -]gas)\\s+(?:lamp|lantern|light)\\b|\\b(?:wall|flood|bollard|lens|downlight|standard|charger|charging|kit|photocell)\\b"
+  },
+  {
+    "class_id": "EC000062",
+    "what_it_is": "Street or area luminaire",
+    "rationale": "The manufacturer describes this fixture as a complete decorative outdoor street or area luminaire.",
+    "pattern": "cooperlighting\\.com/global/brands/streetworks/\\d+/(?:breckenridge|woodbridge|ula-utility-led-acorn|utld-traditionaire|arc-generation-series-avenue|lexington|sdl-springdale|new-haven|fairfax|avenaire|generation-series|cst-celesteon)(?:[/?#]|$)|sistemalux\\.com/(?:keen-pole|movit-pole|slot-pole)(?:[/?#]|$)",
+    "field": "url",
+    "confidence": 0.87,
+    "exclude": "\\b(?:accessor(?:y|ies)|adapt(?:er|or)|brackets?|cables?|caps?|clips?|collars?|connector|controller|covers?|drivers?|guards?|kits?|lens|lenses|module|mounting hardware|retrofit plate|sensor|shield|shrouds?|tenon|transformer)\\b|\\b(?:gas|propane|natural[ -]gas)\\s+(?:lamp|lantern|light)\\b"
+  },
+  {
+    "class_id": "EC000062",
+    "what_it_is": "Pole-mounted outdoor area luminaire",
+    "rationale": "The title identifies the Shift urban pole luminaire variant with installed lighting heads.",
+    "pattern": "^shift pole [1-3] heads?\\s*$",
+    "field": "name",
+    "confidence": 0.87
+  },
+  {
+    "class_id": "EC000062",
+    "what_it_is": "High-mast area luminaire",
+    "rationale": "The title identifies a luminaire for lighting large outdoor areas from a high mast.",
+    "pattern": "\\b(?:led )?high[ -]mast (?:lights?|luminaires?|fixtures?)\\b",
+    "field": "name",
+    "confidence": 0.87,
+    "exclude": "\\b(?:accessor(?:y|ies)|adapt(?:er|or)|brackets?|cables?|caps?|clips?|collars?|connector|controller|covers?|drivers?|guards?|kits?|lens|lenses|module|mounting hardware|retrofit plate|sensor|shield|shrouds?|tenon|transformer)\\b|\\b(?:driver|sensor|photocell|power supply|relay|controller|exit|emergency)\\b"
+  },
+  {
+    "class_id": "EC000062",
+    "what_it_is": "Street luminaire",
+    "rationale": "The manufacturer describes this fixed fixture as a street luminaire.",
+    "pattern": "louispoulsen\\.com/[^?#]+/outdoor/post/lp-xperi(?:[/?#]|$)",
+    "field": "url",
+    "confidence": 0.87,
+    "exclude": "\\b(?:accessor(?:y|ies)|adapt(?:er|or)|brackets?|cables?|caps?|clips?|collars?|connector|controller|covers?|drivers?|guards?|kits?|lens|lenses|module|mounting hardware|retrofit plate|sensor|shield|shrouds?|tenon|transformer)\\b|\\b(?:driver|sensor|photocell|power supply|relay|controller|exit|emergency)\\b"
+  },
+  {
+    "class_id": "EC000109",
+    "what_it_is": "Industrial batten luminaire",
+    "rationale": "The title identifies a complete industrial linear strip-light fixture.",
+    "pattern": "\\bindustrial (?:led )?strip lights?\\b",
+    "field": "name",
+    "confidence": 0.87,
+    "exclude": "\\b(?:accessor(?:y|ies)|adapt(?:er|or)|brackets?|cables?|caps?|clips?|collars?|connector|controller|covers?|drivers?|guards?|kits?|lens|lenses|module|mounting hardware|retrofit plate|sensor|shield|shrouds?|tenon|transformer)\\b|\\b(?:tape|flex|flexible|wet location rope|bare lamp)\\b"
+  },
+  {
+    "class_id": "EC002892",
+    "what_it_is": "Vapour-tight fixed luminaire",
+    "rationale": "The listing identifies a complete sealed vapour-tight luminaire.",
+    "pattern": "\\b(?:vapo[u]?r[ -]?tight (?:led )?(?:lights?|luminaires?)|vaportite[,]? high abuse)\\b",
+    "field": "name",
+    "confidence": 0.76,
+    "exclude": "\\b(?:accessor(?:y|ies)|adapt(?:er|or)|brackets?|cables?|caps?|clips?|collars?|connector|controller|covers?|drivers?|guards?|kits?|lens|lenses|module|mounting hardware|retrofit plate|sensor|shield|shrouds?|tenon|transformer)\\b|\\b(?:grow|bay|emergency|explosion|hazardous)\\b|\\b(?:horticultural|horticulture)\\b"
+  }
+]

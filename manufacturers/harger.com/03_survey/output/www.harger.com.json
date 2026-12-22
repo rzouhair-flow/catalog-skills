@@ -1,0 +1,261 @@
+{
+ "site": "https://www.harger.com",
+ "surveyed": "2026-12-11",
+ "sample_size": 20,
+ "fetch_failures": {},
+ "product_url_marker": "",
+ "page_kinds": {
+  "product": 20
+ },
+ "not_product_pages": {
+  "https://www.harger.com/product/pre-fabricated-ground-mesh-electrode": "other",
+  "https://www.harger.com/product/bent": "other",
+  "https://www.harger.com/product/ground-plates": "other",
+  "https://www.harger.com/product/stainless-steel-3": "other",
+  "https://www.harger.com/product/stainless-steel-11": "other",
+  "https://www.harger.com/product/power-web-connection-molds-w-type": "other",
+  "https://www.harger.com/product/halo-standoff-clamps": "other",
+  "https://www.harger.com/product/siren-stations": "other",
+  "https://www.harger.com/product/light-duty": "other",
+  "https://www.harger.com/product/fbs": "other",
+  "https://www.harger.com/product/tool-kits-and-hand-tools": "other",
+  "https://www.harger.com/product/cable-and-surface-preparation": "other",
+  "https://www.harger.com/product/grounding-foot-rail-top": "other",
+  "https://www.harger.com/product/brass-ball-studs": "other",
+  "https://www.harger.com/product/offset-terminal-lugs": "other",
+  "https://www.harger.com/product/bonding-strap-assembly": "other",
+  "https://www.harger.com/product/tin-plated-hole-pattern": "other",
+  "https://www.harger.com/product/tin-plated-m-hole-pattern-1": "other",
+  "https://www.harger.com/product/stainless-steel-5": "other",
+  "https://www.harger.com/product/grounding-foot-rail-edge": "other",
+  "https://www.harger.com/product/stainless-steel-9": "other",
+  "https://www.harger.com/product/rgbv-1": "other",
+  "https://www.harger.com/product/theft-deterrent-wire": "other",
+  "https://www.harger.com/product/cast-iron-weld-metal": "other",
+  "https://www.harger.com/product/rgbv-2": "other",
+  "https://www.harger.com/product/vu": "other",
+  "https://www.harger.com/product/conductor-perpendicular-rail": "other",
+  "https://www.harger.com/product/flint-ignitor": "other",
+  "https://www.harger.com/product/offset": "other",
+  "https://www.harger.com/product/bronze-0": "other"
+ },
+ "family_pages": {
+  "count": 0,
+  "of": 0,
+  "examples": {}
+ },
+ "page_type": "server_html",
+ "document_sections_seen": [],
+ "site_furniture_documents": [],
+ "site_furniture_routes": [],
+ "fields": {
+  "sku": {
+   "routes": [
+    {
+     "type": "css",
+     "how": "table.ProductVariations-Table tbody tr td:nth-of-type(2)",
+     "proof": "44/44 (site_survey check, all 44 REF pages, cache)",
+     "status": "proven",
+     "examples": []
+    }
+   ],
+   "instructions": "Family page: every 'Product No.' cell (2nd column; 1st column is the Add to Project List form) of the Product Variations table is one orderable code. The H1 is the family name, not a code.",
+   "sku_kind": "family",
+   "status": "proven"
+  },
+  "name": {
+   "routes": [
+    {
+     "type": "css",
+     "how": "h1.ProductFull-Title",
+     "proof": "44/44 (site_survey check, all 44 REF pages, cache)",
+     "status": "proven",
+     "examples": []
+    }
+   ],
+   "instructions": "Family title in h1.ProductFull-Title (e.g. 'Bent'); REF names add the code and category.",
+   "status": "proven"
+  },
+  "category": {
+   "routes": [
+    {
+     "type": "css",
+     "how": ".Breadcrumbs a.Breadcrumbs-Item",
+     "proof": "44/44 (site_survey check, all 44 REF pages, cache)",
+     "status": "proven",
+     "examples": []
+    }
+   ],
+   "instructions": "Breadcrumb links above the product (e.g. EXOTHERMIC WELDING > EXOTHERMIC ACCESSORIES > EXOTHERMIC LUGS).",
+   "status": "proven"
+  },
+  "image": {
+   "routes": [
+    {
+     "type": "css",
+     "how": ".ProductFull-Image img@src",
+     "proof": "44/44 (site_survey check, all 44 REF pages, cache)",
+     "status": "proven",
+     "examples": []
+    }
+   ],
+   "instructions": "Main photo in .ProductFull-Image (/sites/default/files/styles/mobile_friendly/public/product/...). Related Products teaser images are other products.",
+   "status": "proven"
+  },
+  "specs": {
+   "routes": [
+    {
+     "type": "css",
+     "how": "table.ProductVariations-Table tr",
+     "proof": "44/44 (site_survey check, all 44 REF pages, cache)",
+     "status": "proven",
+     "examples": []
+    },
+    {
+     "type": "css",
+     "how": "#technical-notes .field__item",
+     "proof": "44/44 (site_survey check, all 44 REF pages, cache)",
+     "status": "partial",
+     "examples": []
+    }
+   ],
+   "instructions": "Per-code attributes are the Product Variations columns (Lug Size, Conductor Size...); 'Technical Notes' section (some families) holds listing text such as 'cULus Listed 467'.",
+   "status": "proven"
+  },
+  "spec_sheet": {
+   "routes": [
+    {
+     "type": "css",
+     "how": "table.ProductVariations-Table a:has(img[alt=\"Technical Data Sheet\"])@href",
+     "proof": "14/44 (site_survey check, all 44 REF pages, cache)",
+     "status": "partial",
+     "examples": []
+    }
+   ],
+   "instructions": "Documents cell of each variation row: link whose icon alt/title is 'Technical Data Sheet' (/download-product-file/<code>.pdf). Per code: the sheet belongs to the row's Product No. Rows without that icon publish no sheet.",
+   "status": "partial"
+  },
+  "installation": {
+   "routes": [
+    {
+     "type": "css",
+     "how": "#installation-instructions a@href",
+     "proof": "2/44 (site_survey check, all 44 REF pages, cache)",
+     "status": "partial",
+     "examples": []
+    },
+    {
+     "type": "css",
+     "how": "#installation-instructions img@src",
+     "proof": "2/44 (site_survey check, all 44 REF pages, cache)",
+     "status": "partial",
+     "examples": []
+    }
+   ],
+   "instructions": "'Installation Instructions' section (id installation-instructions): a 'Download Installation Instructions' PDF link, or an instruction image embedded in the section. Most families have no such section.",
+   "status": "partial"
+  },
+  "manual": {
+   "routes": [],
+   "status": "not published",
+   "reason": "not published: no manual link or label on the 44 REF pages",
+   "instructions": "not published: no manual link or label on the 44 REF pages"
+  },
+  "drawing_cad": {
+   "routes": [
+    {
+     "type": "css",
+     "how": "table.ProductVariations-Table a:has(img[alt=\"Customer Drawing\"])@href",
+     "proof": "27/44 (site_survey check, all 44 REF pages, cache)",
+     "status": "partial",
+     "examples": []
+    }
+   ],
+   "instructions": "Documents cell: link with icon alt 'Customer Drawing' (dimension drawing PDF per code).",
+   "status": "partial"
+  },
+  "certificate": {
+   "routes": [],
+   "status": "not published",
+   "reason": "not published: no certificate/declaration/RoHS link on the 44 REF pages; listings appear only as text in Technical Notes (e.g. \"cULus Listed 467\")",
+   "instructions": "not published: no certificate/declaration/RoHS link on the 44 REF pages; listings appear only as text in Technical Notes (e.g. \"cULus Listed 467\")"
+  },
+  "sds": {
+   "routes": [],
+   "status": "not published",
+   "reason": "not published on product pages",
+   "instructions": "not published on product pages"
+  },
+  "catalog": {
+   "routes": [],
+   "status": "not published",
+   "reason": "not published on product pages",
+   "instructions": "not published on product pages"
+  },
+  "lifecycle": {
+   "routes": [],
+   "status": "not published",
+   "reason": "not published",
+   "instructions": "not published"
+  },
+  "children": {
+   "routes": [
+    {
+     "type": "css",
+     "how": "table.ProductVariations-Table tbody tr",
+     "proof": "44/44 (site_survey check, all 44 REF pages, cache)",
+     "status": "proven",
+     "examples": []
+    }
+   ],
+   "instructions": "Each Product Variations row = one child code with its own attributes and Documents cell.",
+   "status": "proven"
+  },
+  "etim": {
+   "routes": [],
+   "status": "not published",
+   "reason": "not published",
+   "instructions": "not published"
+  },
+  "description": {
+   "routes": [
+    {
+     "type": "css",
+     "how": ".ProductFull-Info .field--name-body",
+     "proof": "37/44 (site_survey check, all 44 REF pages, cache)",
+     "status": "partial",
+     "examples": []
+    }
+   ],
+   "instructions": "Short marketing text under the H1 (.ProductFull-Info .field--name-body). Some families print no body text: description not published there. The Related Products teasers carry other products' bodies: never read those.",
+   "status": "partial"
+  }
+ },
+ "rules": [
+  "Never compose or guess a URL: every value comes from a listed route or the browser instructions.",
+  "A route below 90% of the sample is partial: try the next route, then the browser instructions, then record not_available_when."
+ ],
+ "sample_urls": [
+  "https://www.harger.com/product/3rd-rail-lug",
+  "https://www.harger.com/product/bonding-strap-assembly",
+  "https://www.harger.com/product/brass-ball-studs",
+  "https://www.harger.com/product/bronze-0",
+  "https://www.harger.com/product/bronze-2",
+  "https://www.harger.com/product/cable-and-surface-preparation",
+  "https://www.harger.com/product/cast-iron-weld-metal",
+  "https://www.harger.com/product/copper",
+  "https://www.harger.com/product/flat-steel-cover",
+  "https://www.harger.com/product/flint-ignitor",
+  "https://www.harger.com/product/ground-plates",
+  "https://www.harger.com/product/grounding-foot-rail-edge",
+  "https://www.harger.com/product/grounding-foot-rail-top",
+  "https://www.harger.com/product/halo-standoff-clamps",
+  "https://www.harger.com/product/offset-terminal-lugs",
+  "https://www.harger.com/product/power-web-connection-molds-w-type",
+  "https://www.harger.com/product/siren-stations",
+  "https://www.harger.com/product/stainless-steel-3",
+  "https://www.harger.com/product/tin-plated-hole-pattern",
+  "https://www.harger.com/product/tool-kits-and-hand-tools"
+ ],
+ "note": "Hand-written routes (survey classed 0 product pages from the browser cache, gap G2); proven with site_survey check on all 44 REF pages."
+}

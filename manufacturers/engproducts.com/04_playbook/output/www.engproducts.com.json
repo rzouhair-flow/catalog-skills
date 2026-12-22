@@ -1,0 +1,53 @@
+{
+ "site": "https://www.engproducts.com",
+ "learned": "2026-12-11, sample gap lead agent (fixed proxy), Drupal server HTML captured in playwright_proxy. Walk-through: tiger-xl-temporary-led-luminaire, heat-shrink-torch, deluxe-cordlights, 1-awg-3-0-awg-bulk-thick-wall-heat-shrink-tubing, solid-wire-3-8-die-cast-screw-fixture-whip, uf-cable-splice-kit-direct-burial and the 30 REF category pages. Shape: product node (body.page-node-type-product) with tabs Description / Part Numbers / Product Spec / Dimensions / Warranty / FAQ; category page (body.path-taxonomy) lists child product nodes only.",
+ "variants": [
+  {
+   "name": "product",
+   "match": {"url": "/products/[^/]+/[^/]+/[^/]+/[^/?#]+/?$", "css": "body.page-node-type-product"},
+   "fields": {
+    "sku": {"steps": [{"do": "read", "css": ".field--name-field-part-numbers-cat-number .field__item", "attr": "text", "all": true}],
+     "instructions": "Part Numbers tab: read the Cat. Number of every part paragraph. The page is a family of 1-12 orderable parts; each code is a child SKU."},
+    "name": {"steps": [{"do": "read", "css": "h1", "attr": "text", "all": false}],
+     "instructions": "Read the product title heading beside the gallery (first h1)."},
+    "category": {"steps": [{"do": "read", "css": "ol.breadcrumb li.breadcrumb-item", "attr": "text", "all": true}],
+     "instructions": "Read the breadcrumb items; drop Home and All Products and the last item (the product)."},
+    "image": {"steps": [{"do": "read", "css": "main a.colorbox[href]", "attr": "href", "all": false}],
+     "instructions": "First gallery image above the title (larger style). Record the URL, never download."},
+    "description": {"steps": [{"do": "read", "css": "main .field--name-body", "attr": "text", "all": false}],
+     "instructions": "Description tab body text (intro, ATTRIBUTES, BENEFITS, FEATURES). Keep it as printed, one line."},
+    "specs": {"steps": [{"do": "read", "css": ".field--name-field-product-spec-desc tr", "attr": "text", "all": true}],
+     "instructions": "Product Spec tab table rows, when the tab holds a table; many pages print spec text only."},
+    "spec_sheet": {"steps": [{"do": "read", "css": "a.btn[href*=\"/uploads/docs/\"]", "text": "^\\s*Data Sheet", "attr": "href", "all": false}],
+     "instructions": "The grey Data Sheet button under the title (family data sheet PDF). Record the URL only."},
+    "installation": {"steps": [{"do": "read", "css": "a.btn[href*=\"/uploads/\"]", "text": "Installation Guide", "attr": "href", "all": true}],
+     "instructions": "The grey Installation Guides button under the title, when present (about 1 page in 8). Absent = not published for this product."},
+    "certificate": {"steps": [{"do": "read", "css": "a.btn[href*=\"/uploads/\"]", "text": "UL Compliance|Certificate|Declaration|Compliance", "attr": "href", "all": true}],
+     "instructions": "Compliance document buttons under the title (e.g. UL Compliance File PDF). Absent = no certificate document published."},
+    "certifications": {"steps": [{"do": "read", "css": "main a[href*=\"/product-certifications/\"]", "attr": "href", "all": true}],
+     "instructions": "Certification mark badges (cULus, ETL, RoHS, IP66...) link to site pages /product-certifications/<mark>; these are mark pages, not documents: record as marks, not as certificates."},
+    "drawing_cad": {"steps": [{"do": "read", "css": "a[href*=\"/uploads/ies/\"]", "attr": "href", "all": true}],
+     "instructions": "Per-part IES photometric files in the Part Numbers tab (lighting only). Links only."}
+   }
+  },
+  {
+   "name": "category",
+   "match": {"url": "/products/", "css": "body.path-taxonomy"},
+   "fields": {
+    "name": {"steps": [{"do": "read", "css": "h1", "attr": "text", "all": false}],
+     "instructions": "Category heading. Category pages publish no SKU, data sheet, install guide or certificate."},
+    "category": {"steps": [{"do": "read", "css": "ol.breadcrumb li.breadcrumb-item", "attr": "text", "all": true}],
+     "instructions": "Breadcrumb items without Home and All Products."},
+    "children": {"steps": [{"do": "read", "css": "main h2 a[href*=\"/products/\"]", "attr": "href", "all": true}],
+     "instructions": "Child product node links the category lists (title links). Empty = the category lists no products."},
+    "description": {"steps": [{"do": "read", "css": "main .taxonomy-term .field--name-description", "attr": "text", "all": false}],
+     "instructions": "Category intro text when the category prints one (none seen on the 30 REF pages); card teasers belong to the child products."}
+   }
+  }
+ ],
+ "navigation": {
+  "start": ["https://www.engproducts.com/sitemap.xml"],
+  "product_links": {"do": "read", "css": "loc", "all": true},
+  "instructions": "sitemap.xml lists category pages (/products/a/b/c) and product nodes (/products/a/b/c/d). Category pages link their product nodes."
+ }
+}

@@ -1,0 +1,1 @@
+fail: blocked 403 at rung 2 (D9: midbay + harmony-overbed-light, 2 URLs, 3 responses); 175/247 lines captured and replayed (166 URL keys after 9 redirect aliases), 72 lines not_found 'blocked: 403 2026-12-13, not retried'

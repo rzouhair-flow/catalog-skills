@@ -1,0 +1,111 @@
+{
+ "report": {
+  "site": "https://www.glpllc.co",
+  "pages": 1,
+  "unmatched_pages": [],
+  "variants": {
+   "squarespace product": {
+    "pages": 1,
+    "fields": {
+     "sku": "1/1",
+     "name": "1/1",
+     "image": "1/1",
+     "description": "1/1",
+     "spec_sheet": "0/1",
+     "install_guide": "0/1",
+     "certificates": "0/1",
+     "lifecycle": "1/1"
+    }
+   }
+  },
+  "failing": {
+   "squarespace product.spec_sheet": [
+    {
+     "page": "https://www.glpllc.co/products/p/2ba4-24-banner-arm",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    }
+   ],
+   "squarespace product.install_guide": [
+    {
+     "page": "https://www.glpllc.co/products/p/2ba4-24-banner-arm",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    }
+   ],
+   "squarespace product.certificates": [
+    {
+     "page": "https://www.glpllc.co/products/p/2ba4-24-banner-arm",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    }
+   ]
+  },
+  "missing_instructions": [],
+  "html_only": true,
+  "page_and_robots_requests": 0,
+  "stopped": "",
+  "unattempted": 0,
+  "families": {},
+  "parts_with_parent": 0,
+  "spec_sources": {
+   "none": 1
+  }
+ },
+ "results": [
+  {
+   "url": "https://www.glpllc.co/products/p/2ba4-24-banner-arm",
+   "variant": "squarespace product",
+   "children_kind": null,
+   "fields": {
+    "sku": [
+     "2BA4-24 Banner Arm"
+    ],
+    "name": [
+     "2BA4-24 Banner Arm"
+    ],
+    "image": [
+     "https://images.squarespace-cdn.com/content/v1/5b8fc8bf89c1725aefa956be/1573020577944-RTIWBS1ZT0O3Q00GLH5H/%28ACC%29_2BA4-24.png"
+    ],
+    "description": [
+     "Width:  29”"
+    ],
+    "spec_sheet": [],
+    "install_guide": [],
+    "certificates": [],
+    "lifecycle": [
+     "COMING SOON!"
+    ]
+   },
+   "trace": {
+    "sku": [
+     "read ok"
+    ],
+    "name": [
+     "read ok"
+    ],
+    "image": [
+     "read ok"
+    ],
+    "description": [
+     "read ok"
+    ],
+    "spec_sheet": [
+     "read FAIL no matching HTML value"
+    ],
+    "install_guide": [
+     "read FAIL no matching HTML value"
+    ],
+    "certificates": [
+     "read FAIL no matching HTML value"
+    ],
+    "lifecycle": [
+     "read ok"
+    ]
+   }
+  }
+ ]
+}

@@ -1,0 +1,2 @@
+pass (2026-12-20 sample-gaps: exit=0, 12/12 held-out pages matched single_part, 0 unmatched, 0 missing_instructions, 12/12 values.md ok; rung 1 plain HTTP page + ResourceHandler.ashx?dID=<document_id> merged into #doc-stage: sku 12/12, document_id 12/12, name 12/12, description 12/12, category 12/12, spec_sheet 12/12, image 9/12 (3 preview-unavailable placeholders), specs 7/12 (5 explicitly no additional specifications), etim 0/12; 0 blocks)
+not published: etim, sds

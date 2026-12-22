@@ -1,0 +1,1 @@
+pass (lighting lead p4 2026-12-13: 57/57 list lines fetched 200 in 3 batches (2 s gap, tabs 2-3-4), 0 blocks; 3 menu-only URLs redirect to listed pages -> 54 product pages (URL keys); lighting-results.csv 54 lines, found 54: description 54, image 54, spec 54, install 43, catalog 45, IES 28, cert 0 (not published); models.csv 95; dupcheck GATE PASS (0 repeated, 0 shared))

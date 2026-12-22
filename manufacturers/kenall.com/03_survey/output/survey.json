@@ -1,0 +1,22 @@
+{
+ "recipe": "manufacturers/kenall.com/03_survey/output/kenall.com.json",
+ "sample": 27,
+ "page_type": "server_html",
+ "fields": {
+  "sku": "27/27 proven",
+  "name": "27/27 proven",
+  "category": "0/27 not_found_on_sample",
+  "image": "0/27 not_found_on_sample",
+  "specs": "14/27 partial",
+  "spec_sheet": "27/27 proven",
+  "installation": "26/27 proven",
+  "manual": "0/27 not_found_on_sample",
+  "drawing_cad": "23/27 partial",
+  "certificate": "1/27 partial",
+  "sds": "0/27 not_found_on_sample",
+  "catalog": "4/27 partial",
+  "lifecycle": "0/27 not_found_on_sample",
+  "children": "0/27 not_found_on_sample",
+  "etim": "0/27 not_found_on_sample"
+ }
+}

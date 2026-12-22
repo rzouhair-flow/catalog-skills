@@ -1,0 +1,22 @@
+{
+ "recipe": "manufacturers/luxdynamics.com/03_survey/output/luxdynamics.com.json",
+ "sample": 2,
+ "page_type": "server_html",
+ "fields": {
+  "sku": "0/2 not_found_on_sample",
+  "name": "0/2 not_found_on_sample",
+  "category": "2/2 proven",
+  "image": "2/2 proven",
+  "specs": "1/2 partial",
+  "spec_sheet": "2/2 proven",
+  "installation": "2/2 proven",
+  "manual": "0/2 not_found_on_sample",
+  "drawing_cad": "2/2 proven",
+  "certificate": "0/2 not_found_on_sample",
+  "sds": "0/2 not_found_on_sample",
+  "catalog": "0/2 not_found_on_sample",
+  "lifecycle": "0/2 not_found_on_sample",
+  "children": "0/2 not_found_on_sample",
+  "etim": "0/2 not_found_on_sample"
+ }
+}

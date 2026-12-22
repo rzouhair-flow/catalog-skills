@@ -1,0 +1,644 @@
+{
+ "report": {
+  "site": "https://www.inter-lux.com",
+  "pages": 6,
+  "unmatched_pages": [],
+  "variants": {
+   "product": {
+    "pages": 6,
+    "fields": {
+     "name": "6/6",
+     "description": "5/6",
+     "category": "0/6",
+     "sku": "0/6",
+     "image": "6/6",
+     "specs": "3/6",
+     "spec_sheet": "6/6",
+     "photometry": "1/6",
+     "installation": "5/6",
+     "drawing_cad": "4/6",
+     "catalog": "2/6"
+    }
+   }
+  },
+  "failing": {
+   "product.category": [
+    {
+     "page": "https://www.inter-lux.com/products/20-linear-direct-indirect-suspended/",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    },
+    {
+     "page": "https://www.inter-lux.com/products/anello/",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    },
+    {
+     "page": "https://www.inter-lux.com/products/zta-70-bay/",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    }
+   ],
+   "product.sku": [
+    {
+     "page": "https://www.inter-lux.com/products/20-linear-direct-indirect-suspended/",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    },
+    {
+     "page": "https://www.inter-lux.com/products/anello/",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    },
+    {
+     "page": "https://www.inter-lux.com/products/zta-70-bay/",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    }
+   ],
+   "product.photometry": [
+    {
+     "page": "https://www.inter-lux.com/products/20-linear-direct-indirect-suspended/",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    },
+    {
+     "page": "https://www.inter-lux.com/products/anello/",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    },
+    {
+     "page": "https://www.inter-lux.com/products/ellipse/",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    }
+   ],
+   "product.specs": [
+    {
+     "page": "https://www.inter-lux.com/products/anello/",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    },
+    {
+     "page": "https://www.inter-lux.com/products/ellipse/",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    },
+    {
+     "page": "https://www.inter-lux.com/products/triedro-table-wall/",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    }
+   ],
+   "product.catalog": [
+    {
+     "page": "https://www.inter-lux.com/products/anello/",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    },
+    {
+     "page": "https://www.inter-lux.com/products/zta-70-bay/",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    },
+    {
+     "page": "https://www.inter-lux.com/products/ellipse/",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    }
+   ],
+   "product.drawing_cad": [
+    {
+     "page": "https://www.inter-lux.com/products/zta-70-bay/",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    },
+    {
+     "page": "https://www.inter-lux.com/products/triedro-table-wall/",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    }
+   ],
+   "product.installation": [
+    {
+     "page": "https://www.inter-lux.com/products/ellipse/",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    }
+   ],
+   "product.description": [
+    {
+     "page": "https://www.inter-lux.com/products/3-protools-plus-downlight-round/",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    }
+   ]
+  },
+  "missing_instructions": [],
+  "html_only": true,
+  "page_and_robots_requests": 0,
+  "stopped": "",
+  "unattempted": 0,
+  "families": {},
+  "parts_with_parent": 0,
+  "spec_sources": {
+   "linked_spec_sheet_unproven": 6
+  }
+ },
+ "results": [
+  {
+   "url": "https://www.inter-lux.com/products/20-linear-direct-indirect-suspended/",
+   "variant": "product",
+   "children_kind": null,
+   "fields": {
+    "name": [
+     "20 Linear Direct – Indirect Suspended"
+    ],
+    "description": [
+     "Miniature suspended Direct, Indirect or Direct / Indirect for general, accent and decorative lighting. Power suspensions with small ceiling canopies and continuous rows.",
+     "View 20 Linear Flipbook >"
+    ],
+    "category": [],
+    "sku": [],
+    "image": [
+     "https://www.inter-lux.com/wp-content/uploads/2025/10/20-Linear-Direct-Indirect-Suspended.jpg"
+    ],
+    "specs": [
+     "Suspended fixture with minimal housing for continuous mounting to any desired length (1/4″ increments).",
+     "Multiple lenses and louvers for general, accent, decorative and grazing application.",
+     "Extruded aluminum housing, easily installed. Field maintainable and upgradeable LED and driver without upsetting the ceiling.",
+     "Efficacy up to 80 (Direct) | 94 (Indirect) lumens per watt (delivered) @ 3000K, see photometry page for details.",
+     "90+ CRI, 3 Step MacAdam (Static White).",
+     "L70 (TM21 Projected 85ºC) Static White 60,000 hours, Warm Dim 36,000 hours.",
+     "ETL and ETL-C for dry and damp locations.",
+     "Lengths and angles factory-cut to exact field dimensions. Standard and custom corners.",
+     "Powdercoat painted.",
+     "Lighting Made in USA. Lighting Made in Maryland.",
+     "5-year warranty."
+    ],
+    "spec_sheet": [
+     "https://www.inter-lux.com/wp-content/uploads/2026/07/20-Linear-Direct-Indirect-Suspended-7-2026.pdf"
+    ],
+    "photometry": [],
+    "installation": [
+     "https://www.inter-lux.com/wp-content/uploads/2025/10/20LDI-Linear-Direct-Indirect-Suspended-10-2025.pdf",
+     "https://www.inter-lux.com/wp-content/uploads/2026/03/Inter-lux-Linear-LED-Specifications-3-2026.pdf"
+    ],
+    "drawing_cad": [
+     "https://www.inter-lux.com/wp-content/uploads/2017/09/WG-20LDI-IES.zip",
+     "https://www.inter-lux.com/wp-content/uploads/2017/09/WG-20LD-IES.zip",
+     "https://www.inter-lux.com/wp-content/uploads/2017/09/WG-20LI-IES.zip",
+     "https://www.inter-lux.com/wp-content/uploads/2017/09/WG-S20LDI-REVIT.zip"
+    ],
+    "catalog": [
+     "https://www.inter-lux.com/wp-content/uploads/2026/07/20-Linear-Direct-Indirect-Suspended-Catalog-7-2026.pdf"
+    ]
+   },
+   "trace": {
+    "name": [
+     "read ok"
+    ],
+    "description": [
+     "read ok"
+    ],
+    "category": [
+     "read FAIL no matching HTML value"
+    ],
+    "sku": [
+     "read FAIL no matching HTML value"
+    ],
+    "image": [
+     "read ok"
+    ],
+    "specs": [
+     "read ok"
+    ],
+    "spec_sheet": [
+     "read ok"
+    ],
+    "photometry": [
+     "read FAIL no matching HTML value"
+    ],
+    "installation": [
+     "read ok"
+    ],
+    "drawing_cad": [
+     "read ok"
+    ],
+    "catalog": [
+     "read ok"
+    ]
+   },
+   "spec_source": {
+    "source": "linked_spec_sheet_unproven",
+    "url": "https://www.inter-lux.com/wp-content/uploads/2026/07/20-Linear-Direct-Indirect-Suspended-7-2026.pdf"
+   }
+  },
+  {
+   "url": "https://www.inter-lux.com/products/anello/",
+   "variant": "product",
+   "children_kind": null,
+   "fields": {
+    "name": [
+     "Anello"
+    ],
+    "description": [
+     "Anello large format, LED ring luminaire with high lumen output. The pendant luminaire is available in six sizes with an outer ring diameter of 62.9 to 102.3″. In addition to direct light emission, an indirect light emission can also be optionally selected, for example with RGB color control.",
+     "Anello’s optional polished aluminum surface finish version is particularly popular and is preferably used in foyers but also in ballrooms or conference rooms.",
+     "Housing : Circular aluminum-profile with translucent foil. Direct light distribution. Additional indirect lighting possible for background lighting.",
+     "Size : Ø 62.9″ x H 2.4″ / 78.7″ x H 2.4″ / 102.3″ x H 2.4″",
+     "Direct LED : 24V / CRI > 90 / Mac Adam 3 / SELV / L80 B10 100,000 hours Standard: neutral white 4000 K Optional: warm white 3000 K, extra warm white 2700 K",
+     "Indirect LED : 24V / CRI > 90 / Mac Adam 3 / SELV / L80 B10 100,000 hours Optional: neutral white 4000 K, warm white 3000 K, extra warm white 2700 K, RGB color control",
+     "Dimmable : 0-10V, Lutron EcoSystem or DMX",
+     "Mounting : Pendant light, including 4 up to 8 point steel cable suspension (length 5000 mm/196.8″). Power supply cable in silver. Including external power supply unit for suspended ceiling."
+    ],
+    "category": [],
+    "sku": [],
+    "image": [
+     "https://www.inter-lux.com/wp-content/uploads/2014/10/Anello-1024x10241.jpg"
+    ],
+    "specs": [],
+    "spec_sheet": [
+     "https://www.inter-lux.com/wp-content/uploads/2014/10/Anello-11-2026.pdf"
+    ],
+    "photometry": [],
+    "installation": [
+     "https://www.inter-lux.com/wp-content/uploads/2014/10/Sattler_Anello_instructions.pdf"
+    ],
+    "drawing_cad": [
+     "https://www.inter-lux.com/wp-content/uploads/2014/10/anello-3D.zip",
+     "https://www.inter-lux.com/wp-content/uploads/2014/10/ANELLO-IES.zip"
+    ],
+    "catalog": []
+   },
+   "trace": {
+    "name": [
+     "read ok"
+    ],
+    "description": [
+     "read ok"
+    ],
+    "category": [
+     "read FAIL no matching HTML value"
+    ],
+    "sku": [
+     "read FAIL no matching HTML value"
+    ],
+    "image": [
+     "read ok"
+    ],
+    "specs": [
+     "read FAIL no matching HTML value"
+    ],
+    "spec_sheet": [
+     "read ok"
+    ],
+    "photometry": [
+     "read FAIL no matching HTML value"
+    ],
+    "installation": [
+     "read ok"
+    ],
+    "drawing_cad": [
+     "read ok"
+    ],
+    "catalog": [
+     "read FAIL no matching HTML value"
+    ]
+   },
+   "spec_source": {
+    "source": "linked_spec_sheet_unproven",
+    "url": "https://www.inter-lux.com/wp-content/uploads/2014/10/Anello-11-2026.pdf"
+   }
+  },
+  {
+   "url": "https://www.inter-lux.com/products/zta-70-bay/",
+   "variant": "product",
+   "children_kind": null,
+   "fields": {
+    "name": [
+     "ZTA.70 Bay"
+    ],
+    "description": [
+     "Designed for the circular economy. Suited to a multitude of applications from museum and gallery, retail, heritage, private residential and commercial."
+    ],
+    "category": [],
+    "sku": [],
+    "image": [
+     "https://www.inter-lux.com/wp-content/uploads/2022/10/ZTA-70-Bay.jpg",
+     "https://www.inter-lux.com/wp-content/uploads/2022/10/ZTA.70-Bay-Black-Powder.jpg",
+     "data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%200%200'%3E%3C/svg%3E",
+     "https://www.inter-lux.com/wp-content/uploads/2022/10/ZTA.70-Bay-RAL-9010-4K.jpg"
+    ],
+    "specs": [
+     "Surface mounted.",
+     "Precision machined from 70 – 90% recycled aluminum.",
+     "95+ CRI with multiple CCTs and optics available."
+    ],
+    "spec_sheet": [
+     "https://www.inter-lux.com/wp-content/uploads/2022/10/ZTA.70-Bay-Specpage-12-2026.pdf"
+    ],
+    "photometry": [
+     "https://www.inter-lux.com/wp-content/uploads/2022/10/ZTA.70-Bay-Photometry-12-2026.pdf"
+    ],
+    "installation": [
+     "https://www.inter-lux.com/wp-content/uploads/2022/10/ZTA.70-Bay-0.24-XOB.pdf",
+     "https://www.inter-lux.com/wp-content/uploads/2022/10/ZTA.70-Bay-0.35-XOB.pdf",
+     "https://www.inter-lux.com/wp-content/uploads/2022/10/ZTA.70-Bay-0.6-XOB.pdf"
+    ],
+    "drawing_cad": [],
+    "catalog": []
+   },
+   "trace": {
+    "name": [
+     "read ok"
+    ],
+    "description": [
+     "read ok"
+    ],
+    "category": [
+     "read FAIL no matching HTML value"
+    ],
+    "sku": [
+     "read FAIL no matching HTML value"
+    ],
+    "image": [
+     "read ok"
+    ],
+    "specs": [
+     "read ok"
+    ],
+    "spec_sheet": [
+     "read ok"
+    ],
+    "photometry": [
+     "read ok"
+    ],
+    "installation": [
+     "read ok"
+    ],
+    "drawing_cad": [
+     "read FAIL no matching HTML value"
+    ],
+    "catalog": [
+     "read FAIL no matching HTML value"
+    ]
+   },
+   "spec_source": {
+    "source": "linked_spec_sheet_unproven",
+    "url": "https://www.inter-lux.com/wp-content/uploads/2022/10/ZTA.70-Bay-Specpage-12-2026.pdf"
+   }
+  },
+  {
+   "url": "https://www.inter-lux.com/products/ellipse/",
+   "variant": "product",
+   "children_kind": null,
+   "fields": {
+    "name": [
+     "Ellipse"
+    ],
+    "description": [
+     "SATTLER’s big elliptical or oval shaped LED pendant luminaire is available in various high-quality surfaces. The design luminaire fits perfectly over meeting tables. It is also available as acoustic version.",
+     "Elliptical aluminum profile with integrated I opal diffuser",
+     "Size I (L x H x W) : 65.7 x 32.7 x 3.1″ 94.5 x 46.9 x 3.1″",
+     "LED : 24V / CRI > 90 / Mac Adam 3 / SELV / L80 B10 100,000 hours Standard: neutral white 4000 K Optional: natural-white 3500 K, warm white 3000 K, extra warm white 2700 K, tunable white (2700-6500 K), RGB",
+     "Dimming : 0-10V, Lutron EcoSystem or DMX",
+     "Mounting (Standard) : Pendant lamp, 4-point suspension with external power supply unit in suspended ceiling."
+    ],
+    "category": [],
+    "sku": [],
+    "image": [
+     "https://www.inter-lux.com/wp-content/uploads/2014/10/Ellipse.jpg"
+    ],
+    "specs": [],
+    "spec_sheet": [
+     "https://www.inter-lux.com/wp-content/uploads/2014/10/Ellipse-11-2026.pdf"
+    ],
+    "photometry": [],
+    "installation": [],
+    "drawing_cad": [
+     "https://www.inter-lux.com/wp-content/uploads/2014/10/Ellipse-3D.zip",
+     "https://www.inter-lux.com/wp-content/uploads/2014/10/Ellipse-Light-Acoustic-3D.zip",
+     "https://www.inter-lux.com/wp-content/uploads/2014/10/ELLIPSE-I-VERSION-IES.zip",
+     "https://www.inter-lux.com/wp-content/uploads/2014/10/ELLIPSE-L-VERSION-IES.zip",
+     "https://www.inter-lux.com/wp-content/uploads/2014/10/ELLIPSE-LIGHT-ACOUSTIC-IES.zip"
+    ],
+    "catalog": []
+   },
+   "trace": {
+    "name": [
+     "read ok"
+    ],
+    "description": [
+     "read ok"
+    ],
+    "category": [
+     "read FAIL no matching HTML value"
+    ],
+    "sku": [
+     "read FAIL no matching HTML value"
+    ],
+    "image": [
+     "read ok"
+    ],
+    "specs": [
+     "read FAIL no matching HTML value"
+    ],
+    "spec_sheet": [
+     "read ok"
+    ],
+    "photometry": [
+     "read FAIL no matching HTML value"
+    ],
+    "installation": [
+     "read FAIL no matching HTML value"
+    ],
+    "drawing_cad": [
+     "read ok"
+    ],
+    "catalog": [
+     "read FAIL no matching HTML value"
+    ]
+   },
+   "spec_source": {
+    "source": "linked_spec_sheet_unproven",
+    "url": "https://www.inter-lux.com/wp-content/uploads/2014/10/Ellipse-11-2026.pdf"
+   }
+  },
+  {
+   "url": "https://www.inter-lux.com/products/3-protools-plus-downlight-round/",
+   "variant": "product",
+   "children_kind": null,
+   "fields": {
+    "name": [
+     "3 In. ProTools+ Downlight Round Recessed"
+    ],
+    "description": [],
+    "category": [],
+    "sku": [],
+    "image": [
+     "https://www.inter-lux.com/wp-content/uploads/2026/10/322-ProTools-Downlight-Round-Recessed-Plaster-Trim.webp",
+     "https://www.inter-lux.com/wp-content/uploads/2026/10/322-ProTools-Downlight-Round-Recessed-Bezel-Trim.webp"
+    ],
+    "specs": [
+     "Part of a complete family of 3″ aperture high output downlights.",
+     "3″ round aperture recessed downlight.",
+     "Efficacy up to 144 lumens per watt (delivered) (Static White).",
+     "CREE 2-step MacAdam LEDs (Static White).\u000bBridgelux LEDs (Warm Dim and Tunable White).",
+     "CRI 92+ standard.",
+     "L70 (TM21 Projected 85ºC) Static White 60,000 hours. Warm Dim and Tunable White 50,000 hours.",
+     "ETL and ETL-C for dry and damp locations.",
+     "Luminaire installed and maintained from below the ceiling. Maximum ceiling thickness 1″.",
+     "Housings available (see housings page). Low and Mid Power are inherently protected for use in insulated ceilings without requiring a recessed housing.",
+     "5-year warranty."
+    ],
+    "spec_sheet": [
+     "https://www.inter-lux.com/wp-content/uploads/2026/10/3-In-ProTools-Plus-Downlight-Round-Recessed-Static-White.pdf"
+    ],
+    "photometry": [],
+    "installation": [
+     "https://www.inter-lux.com/wp-content/uploads/2026/10/ProTools-3-Round-Downlight-Plaster-10-2026.pdf",
+     "https://www.inter-lux.com/wp-content/uploads/2026/10/ProTools-3-Round-Downlight-Bezel-10-2026.pdf",
+     "https://www.inter-lux.com/wp-content/uploads/2026/09/3-ProTools-LP-NC-Pages.pdf"
+    ],
+    "drawing_cad": [
+     "https://www.inter-lux.com/wp-content/uploads/2026/10/WG-80RPTDL-IES.zip"
+    ],
+    "catalog": [
+     "https://www.inter-lux.com/wp-content/uploads/2026/10/3-In-ProTools-Plus-Downlight-Round-Recessed.pdf"
+    ]
+   },
+   "trace": {
+    "name": [
+     "read ok"
+    ],
+    "description": [
+     "read FAIL no matching HTML value"
+    ],
+    "category": [
+     "read FAIL no matching HTML value"
+    ],
+    "sku": [
+     "read FAIL no matching HTML value"
+    ],
+    "image": [
+     "read ok"
+    ],
+    "specs": [
+     "read ok"
+    ],
+    "spec_sheet": [
+     "read ok"
+    ],
+    "photometry": [
+     "read FAIL no matching HTML value"
+    ],
+    "installation": [
+     "read ok"
+    ],
+    "drawing_cad": [
+     "read ok"
+    ],
+    "catalog": [
+     "read ok"
+    ]
+   },
+   "spec_source": {
+    "source": "linked_spec_sheet_unproven",
+    "url": "https://www.inter-lux.com/wp-content/uploads/2026/10/3-In-ProTools-Plus-Downlight-Round-Recessed-Static-White.pdf"
+   }
+  },
+  {
+   "url": "https://www.inter-lux.com/products/triedro-table-wall/",
+   "variant": "product",
+   "children_kind": null,
+   "fields": {
+    "name": [
+     "Triedro Table / Wall"
+    ],
+    "description": [
+     "Decorative Table / Wall Light Designed by Joe Colombo 1970",
+     "The Triedro is reminiscent of lighting from a photo shoot. Thanks to the contoured and bent metal lampshade, comprised of three parts, the light from the silver-domed LED bulb reflects without glare. A vast flexibility of movement is guaranteed by the supporting double joint, which allows the light source to rotate, incline and slide along the steel stem secured to the solid, circular base.",
+     "Joe Colombo , a pseudonym of Cesare Colombo, is an extremely original Milanese sculptor, painter, architect, and designer. His style, defined as “futuristic”, determined by original figures inspired by the most disparate sources, dynamic furniture systems, and the use of flamboyant metals and colors, contributed to changing the day-to-day life, habits, and customs of Italians and people throughout the world.",
+     "To this day, almost fifty years after his death, his most iconic products never cease to amaze.",
+     "Twice winner of the Premio Compasso d’Oro (1967 – Spider lamp, 1970 – Candy air conditioner), of the Gold Medal at the Milan Triennale in 1964, and of First Prize at the SMAU in Milan in 1971."
+    ],
+    "category": [],
+    "sku": [],
+    "image": [
+     "https://www.inter-lux.com/wp-content/uploads/2023/09/Triedro-Wall-4.jpg",
+     "https://www.inter-lux.com/wp-content/uploads/2023/09/Triedro-Wall-white.jpg"
+    ],
+    "specs": [],
+    "spec_sheet": [
+     "https://www.inter-lux.com/wp-content/uploads/2023/09/Inter-lux-Triedro-Wall.pdf"
+    ],
+    "photometry": [],
+    "installation": [
+     "https://www.inter-lux.com/wp-content/uploads/2023/09/TRIEDRO-WALL.pdf",
+     "https://www.inter-lux.com/wp-content/uploads/2023/09/TRIEDRO-TABLE-CLAMP.pdf"
+    ],
+    "drawing_cad": [],
+    "catalog": []
+   },
+   "trace": {
+    "name": [
+     "read ok"
+    ],
+    "description": [
+     "read ok"
+    ],
+    "category": [
+     "read FAIL no matching HTML value"
+    ],
+    "sku": [
+     "read FAIL no matching HTML value"
+    ],
+    "image": [
+     "read ok"
+    ],
+    "specs": [
+     "read FAIL no matching HTML value"
+    ],
+    "spec_sheet": [
+     "read ok"
+    ],
+    "photometry": [
+     "read FAIL no matching HTML value"
+    ],
+    "installation": [
+     "read ok"
+    ],
+    "drawing_cad": [
+     "read FAIL no matching HTML value"
+    ],
+    "catalog": [
+     "read FAIL no matching HTML value"
+    ]
+   },
+   "spec_source": {
+    "source": "linked_spec_sheet_unproven",
+    "url": "https://www.inter-lux.com/wp-content/uploads/2023/09/Inter-lux-Triedro-Wall.pdf"
+   }
+  }
+ ]
+}

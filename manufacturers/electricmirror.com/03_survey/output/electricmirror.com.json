@@ -1,0 +1,230 @@
+{
+ "site": "https://electricmirror.com",
+ "surveyed": "2026-12-11",
+ "sample_size": 30,
+ "fetch_failures": {},
+ "product_url_marker": "h1 + .jet-breadcrumbs + SPECIFICATION SHEET link (flat /<slug>-<channel>/ WooCommerce pages; survey classified all 30 as \"other\", gap G2)",
+ "page_kinds": {
+  "product": 30
+ },
+ "family_pages": {
+  "count": 0,
+  "of": 0,
+  "examples": {}
+ },
+ "page_type": "server_html",
+ "document_sections_seen": [],
+ "site_furniture_documents": [],
+ "site_furniture_routes": [],
+ "fields": {
+  "sku": {
+   "routes": [
+    {
+     "type": "css",
+     "how": "h1",
+     "status": "proven"
+    }
+   ],
+   "coverage": "0/0",
+   "status": "not published",
+   "browser_instructions": "",
+   "verify": "equals the code printed on the page heading or spec table, not a page id",
+   "pitfalls": [],
+   "not_available_when": "No orderable code on any page: h1 is the series marketing name (Luna\u2122 Lighted Mirror); WooCommerce variation data has empty sku. Only bespoke frame-lit pages print a series code as h1 (BE2005).",
+   "sku_kind": "not published"
+  },
+  "name": {
+   "routes": [
+    {
+     "type": "css",
+     "how": "h1",
+     "status": "proven"
+    }
+   ],
+   "coverage": "0/0",
+   "status": "proven",
+   "browser_instructions": "",
+   "verify": "value present and belongs to this product",
+   "pitfalls": [],
+   "not_available_when": ""
+  },
+  "category": {
+   "routes": [
+    {
+     "type": "css",
+     "how": ".jet-breadcrumbs__item",
+     "status": "proven"
+    }
+   ],
+   "coverage": "0/0",
+   "status": "proven",
+   "browser_instructions": "Breadcrumb Home / <Channel> / [<Category>] / <name>: channel is Hospitality/Commercial/Residential; middle item category when present.",
+   "verify": "the page breadcrumb, without Home/Products",
+   "pitfalls": [],
+   "not_available_when": ""
+  },
+  "image": {
+   "routes": [
+    {
+     "type": "css",
+     "how": "meta[property=\"og:image\"]@content",
+     "status": "proven"
+    }
+   ],
+   "coverage": "0/0",
+   "status": "proven",
+   "browser_instructions": "",
+   "verify": "a product photo URL, not a logo or placeholder",
+   "pitfalls": [],
+   "not_available_when": ""
+  },
+  "specs": {
+   "routes": [
+    {
+     "type": "css",
+     "how": ".jet-toggle__content-inner li",
+     "status": "proven"
+    }
+   ],
+   "coverage": "0/0",
+   "status": "proven",
+   "browser_instructions": "Accordion sections LIGHTING/GENERAL FEATURES & BENEFITS (li), AVAILABLE OPTIONS and STANDARD SIZES (p lines) inside .jet-toggle__content-inner.",
+   "verify": "value present and belongs to this product",
+   "pitfalls": [],
+   "not_available_when": ""
+  },
+  "spec_sheet": {
+   "routes": [
+    {
+     "type": "css",
+     "how": "a[href*=\"spec-sheet\" i]@href",
+     "status": "proven"
+    }
+   ],
+   "coverage": "0/0",
+   "status": "proven",
+   "browser_instructions": "",
+   "verify": "the PDF prints this product's code on a row with ratings (spec_resolve matcher); a family sheet must list this code",
+   "pitfalls": [],
+   "not_available_when": ""
+  },
+  "installation": {
+   "routes": [],
+   "coverage": "0/0",
+   "status": "not published",
+   "browser_instructions": "",
+   "verify": "value present and belongs to this product",
+   "pitfalls": [],
+   "not_available_when": "not on product pages (installation instructions, IES and catalogs live on site-wide resource pages: /installation-instructions/, /photometrics-ies/)"
+  },
+  "manual": {
+   "routes": [],
+   "coverage": "0/0",
+   "status": "not published",
+   "browser_instructions": "",
+   "verify": "value present and belongs to this product",
+   "pitfalls": [],
+   "not_available_when": "not on product pages (installation instructions, IES and catalogs live on site-wide resource pages: /installation-instructions/, /photometrics-ies/)"
+  },
+  "drawing_cad": {
+   "routes": [],
+   "coverage": "0/0",
+   "status": "not published",
+   "browser_instructions": "",
+   "verify": "value present and belongs to this product",
+   "pitfalls": [],
+   "not_available_when": "not on product pages (installation instructions, IES and catalogs live on site-wide resource pages: /installation-instructions/, /photometrics-ies/)"
+  },
+  "certificate": {
+   "routes": [],
+   "coverage": "0/0",
+   "status": "not published",
+   "browser_instructions": "",
+   "verify": "value present and belongs to this product",
+   "pitfalls": [],
+   "not_available_when": "not on product pages (installation instructions, IES and catalogs live on site-wide resource pages: /installation-instructions/, /photometrics-ies/)"
+  },
+  "sds": {
+   "routes": [],
+   "coverage": "0/0",
+   "status": "not published",
+   "browser_instructions": "",
+   "verify": "value present and belongs to this product",
+   "pitfalls": [],
+   "not_available_when": "not on product pages (installation instructions, IES and catalogs live on site-wide resource pages: /installation-instructions/, /photometrics-ies/)"
+  },
+  "catalog": {
+   "routes": [],
+   "coverage": "0/0",
+   "status": "not published",
+   "browser_instructions": "",
+   "verify": "value present and belongs to this product",
+   "pitfalls": [],
+   "not_available_when": "not on product pages (installation instructions, IES and catalogs live on site-wide resource pages: /installation-instructions/, /photometrics-ies/)"
+  },
+  "lifecycle": {
+   "routes": [],
+   "coverage": "0/0",
+   "status": "not published",
+   "browser_instructions": "",
+   "verify": "value present and belongs to this product",
+   "pitfalls": [],
+   "not_available_when": "not on product pages (installation instructions, IES and catalogs live on site-wide resource pages: /installation-instructions/, /photometrics-ies/)"
+  },
+  "children": {
+   "routes": [],
+   "coverage": "0/0",
+   "status": "not published",
+   "browser_instructions": "",
+   "verify": "every child code has its own row/page (family_explode)",
+   "pitfalls": [],
+   "not_available_when": "finish variations only (WooCommerce attributes, empty sku); no part list"
+  },
+  "etim": {
+   "routes": [],
+   "coverage": "0/0",
+   "status": "not published",
+   "browser_instructions": "",
+   "verify": "value present and belongs to this product",
+   "pitfalls": [],
+   "not_available_when": "not on product pages (installation instructions, IES and catalogs live on site-wide resource pages: /installation-instructions/, /photometrics-ies/)"
+  }
+ },
+ "rules": [
+  "Never compose or guess a URL: every value comes from a listed route or the browser instructions.",
+  "A route below 90% of the sample is partial: try the next route, then the browser instructions, then record not_available_when."
+ ],
+ "sample_urls": [
+  "https://electricmirror.com/vanguard-lighted-mirror-commercial/",
+  "https://electricmirror.com/bela-lighted-mirror-hospitality/",
+  "https://electricmirror.com/silhouette-lighted-mirror-hospitality/",
+  "https://electricmirror.com/ambiance-led-mirrored-cabinet-residential/",
+  "https://electricmirror.com/fusion-tilt-wheelchair-accessible-lighted-vanity-mirror-commercial/",
+  "https://electricmirror.com/saratoga-lighted-wardrobe-mirror-commercial/",
+  "https://electricmirror.com/glorielle-lighted-mirror-commercial/",
+  "https://electricmirror.com/verity-lighted-vanity-mirror-commercial/",
+  "https://electricmirror.com/solis-lighted-mirror-commercial/",
+  "https://electricmirror.com/bela-lighted-mirror-residential/",
+  "https://electricmirror.com/vanguard-lighted-mirror-hospitality/",
+  "https://electricmirror.com/eyla-lighted-mirror-hospitality/",
+  "https://electricmirror.com/essence-lighted-public-space-mirror-hospitality/",
+  "https://electricmirror.com/triple-fusion-lighted-mirror-hospitality/",
+  "https://electricmirror.com/splendor-led-makeup-mirror-commercial/",
+  "https://electricmirror.com/fusion-lighted-wardrobe-mirror-residential/",
+  "https://electricmirror.com/integrity-lighted-mirror-residential/",
+  "https://electricmirror.com/blush-led-makeup-mirror-residential/",
+  "https://electricmirror.com/contour-led-makeup-mirror-residential/",
+  "https://electricmirror.com/essence-lighted-mirror-residential/",
+  "https://electricmirror.com/essence-lighted-wardrobe-mirror-hospitality/",
+  "https://electricmirror.com/isola-lighted-mirror-commercial/",
+  "https://electricmirror.com/novo-with-wall-glow-lighted-mirror-hospitality/",
+  "https://electricmirror.com/momentum-lighted-mirror-hospitality/",
+  "https://electricmirror.com/petra-lighted-mirror-commercial/",
+  "https://electricmirror.com/radiance-lighted-wardrobe-mirror-residential/",
+  "https://electricmirror.com/acclaim-led-fog-free-mirror-hospitality/",
+  "https://electricmirror.com/vela-lighted-mirror-residential/",
+  "https://electricmirror.com/silhouette-lighted-mirror-commercial/",
+  "https://electricmirror.com/fusion-lighted-mirror-commercial/"
+ ],
+ "ies_route": "a[href*=\"wp-content/uploads/\"] with text \"IES file\" (link only)"
+}

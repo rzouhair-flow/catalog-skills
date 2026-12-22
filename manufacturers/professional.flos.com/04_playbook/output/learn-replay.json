@@ -1,0 +1,2739 @@
+{
+ "report": {
+  "site": "https://professional.flos.com",
+  "pages": 8,
+  "unmatched_pages": [],
+  "variants": {
+   "model": {
+    "pages": 8,
+    "fields": {
+     "name": "8/8",
+     "category": "8/8",
+     "image": "8/8",
+     "spec_sheet": "8/8",
+     "children": "8/8",
+     "specs": "8/8"
+    }
+   }
+  },
+  "failing": {},
+  "missing_instructions": [],
+  "html_only": true,
+  "page_and_robots_requests": 0,
+  "stopped": "",
+  "unattempted": 0,
+  "families": {
+   "listed": 8
+  },
+  "parts_with_parent": 0,
+  "spec_sources": {
+   "linked_spec_sheet_unproven": 8
+  }
+ },
+ "results": [
+  {
+   "url": "https://professional.flos.com/en-US/us/model/johnny-80-semi-recessed-model817/",
+   "variant": "model",
+   "children_kind": "listed",
+   "fields": {
+    "name": [
+     "Johnny 80 Semi-Recessed"
+    ],
+    "category": [
+     "Downlights"
+    ],
+    "image": [
+     "https://flos-assets.imgix.net/P_Md_E-Johnny-80-Semi-Recessed-Flos-Architectural-still-life.jpg?fp-x=0.50&fp-y=0.50&w=2440&h=2440&fm=jpeg&fit=crop"
+    ],
+    "spec_sheet": [
+     "https://flospro.s3.eu-central-1.amazonaws.com/tech-spec-prod/tech-spec-johnny-80-semi-recessed-2l-square-1-10v-120v-03.0735.ceaul_us-en-US.pdf",
+     "https://flospro.s3.eu-central-1.amazonaws.com/tech-spec-prod/tech-spec-johnny-80-semi-recessed-2l-square-elv-120v-03.0735.ceagt_us-en-US.pdf",
+     "https://flospro.s3.eu-central-1.amazonaws.com/tech-spec-prod/tech-spec-johnny-80-semi-recessed-2l-square-1-10v-277v-03.0735.cea7u_us-en-US.pdf",
+     "https://flospro.s3.eu-central-1.amazonaws.com/tech-spec-prod/tech-spec-johnny-80-semi-recessed-2l-square-1-10v-120v-03.0735.40aul_us-en-US.pdf",
+     "https://flospro.s3.eu-central-1.amazonaws.com/tech-spec-prod/tech-spec-johnny-80-semi-recessed-2l-square-elv-120v-03.0735.40agt_us-en-US.pdf",
+     "https://flospro.s3.eu-central-1.amazonaws.com/tech-spec-prod/tech-spec-johnny-80-semi-recessed-2l-square-1-10v-277v-03.0735.40a7u_us-en-US.pdf",
+     "https://flospro.s3.eu-central-1.amazonaws.com/tech-spec-prod/tech-spec-johnny-80-semi-recessed-2l-square-1-10v-120v-03.0735.14aul_us-en-US.pdf",
+     "https://flospro.s3.eu-central-1.amazonaws.com/tech-spec-prod/tech-spec-johnny-80-semi-recessed-2l-square-elv-120v-03.0735.14agt_us-en-US.pdf",
+     "https://flospro.s3.eu-central-1.amazonaws.com/tech-spec-prod/tech-spec-johnny-80-semi-recessed-2l-square-1-10v-277v-03.0735.14a7u_us-en-US.pdf",
+     "https://flospro.s3.eu-central-1.amazonaws.com/tech-spec-prod/tech-spec-johnny-80-semi-recessed-2l-square-1-10v-120v-03.0734.ceaul_us-en-US.pdf",
+     "https://flospro.s3.eu-central-1.amazonaws.com/tech-spec-prod/tech-spec-johnny-80-semi-recessed-2l-square-elv-120v-03.0734.ceagt_us-en-US.pdf",
+     "https://flospro.s3.eu-central-1.amazonaws.com/tech-spec-prod/tech-spec-johnny-80-semi-recessed-2l-square-1-10v-277v-03.0734.cea7u_us-en-US.pdf",
+     "https://flospro.s3.eu-central-1.amazonaws.com/tech-spec-prod/tech-spec-johnny-80-semi-recessed-2l-square-1-10v-120v-03.0734.40aul_us-en-US.pdf",
+     "https://flospro.s3.eu-central-1.amazonaws.com/tech-spec-prod/tech-spec-johnny-80-semi-recessed-2l-square-elv-120v-03.0734.40agt_us-en-US.pdf",
+     "https://flospro.s3.eu-central-1.amazonaws.com/tech-spec-prod/tech-spec-johnny-80-semi-recessed-2l-square-1-10v-277v-03.0734.40a7u_us-en-US.pdf",
+     "https://flospro.s3.eu-central-1.amazonaws.com/tech-spec-prod/tech-spec-johnny-80-semi-recessed-2l-square-1-10v-120v-03.0734.14aul_us-en-US.pdf",
+     "https://flospro.s3.eu-central-1.amazonaws.com/tech-spec-prod/tech-spec-johnny-80-semi-recessed-2l-square-elv-120v-03.0734.14agt_us-en-US.pdf",
+     "https://flospro.s3.eu-central-1.amazonaws.com/tech-spec-prod/tech-spec-johnny-80-semi-recessed-2l-square-1-10v-277v-03.0734.14a7u_us-en-US.pdf",
+     "https://flospro.s3.eu-central-1.amazonaws.com/tech-spec-prod/tech-spec-johnny-80-semi-recessed-2l-square-1-10v-120v-03.0733.ceaul_us-en-US.pdf",
+     "https://flospro.s3.eu-central-1.amazonaws.com/tech-spec-prod/tech-spec-johnny-80-semi-recessed-2l-square-elv-120v-03.0733.ceagt_us-en-US.pdf",
+     "https://flospro.s3.eu-central-1.amazonaws.com/tech-spec-prod/tech-spec-johnny-80-semi-recessed-2l-square-1-10v-277v-03.0733.cea7u_us-en-US.pdf",
+     "https://flospro.s3.eu-central-1.amazonaws.com/tech-spec-prod/tech-spec-johnny-80-semi-recessed-2l-square-1-10v-120v-03.0733.40aul_us-en-US.pdf",
+     "https://flospro.s3.eu-central-1.amazonaws.com/tech-spec-prod/tech-spec-johnny-80-semi-recessed-2l-square-elv-120v-03.0733.40agt_us-en-US.pdf",
+     "https://flospro.s3.eu-central-1.amazonaws.com/tech-spec-prod/tech-spec-johnny-80-semi-recessed-2l-square-1-10v-277v-03.0733.40a7u_us-en-US.pdf",
+     "https://flospro.s3.eu-central-1.amazonaws.com/tech-spec-prod/tech-spec-johnny-80-semi-recessed-2l-square-1-10v-120v-03.0733.14aul_us-en-US.pdf",
+     "https://flospro.s3.eu-central-1.amazonaws.com/tech-spec-prod/tech-spec-johnny-80-semi-recessed-2l-square-elv-120v-03.0733.14agt_us-en-US.pdf",
+     "https://flospro.s3.eu-central-1.amazonaws.com/tech-spec-prod/tech-spec-johnny-80-semi-recessed-2l-square-1-10v-277v-03.0733.14a7u_us-en-US.pdf",
+     "https://flospro.s3.eu-central-1.amazonaws.com/tech-spec-prod/tech-spec-johnny-80-semi-recessed-2l-square-1-10v-120v-03.0732.ceaul_us-en-US.pdf",
+     "https://flospro.s3.eu-central-1.amazonaws.com/tech-spec-prod/tech-spec-johnny-80-semi-recessed-2l-square-elv-120v-03.0732.ceagt_us-en-US.pdf",
+     "https://flospro.s3.eu-central-1.amazonaws.com/tech-spec-prod/tech-spec-johnny-80-semi-recessed-2l-square-1-10v-277v-03.0732.cea7u_us-en-US.pdf",
+     "https://flospro.s3.eu-central-1.amazonaws.com/tech-spec-prod/tech-spec-johnny-80-semi-recessed-2l-square-1-10v-120v-03.0732.40aul_us-en-US.pdf",
+     "https://flospro.s3.eu-central-1.amazonaws.com/tech-spec-prod/tech-spec-johnny-80-semi-recessed-2l-square-elv-120v-03.0732.40agt_us-en-US.pdf",
+     "https://flospro.s3.eu-central-1.amazonaws.com/tech-spec-prod/tech-spec-johnny-80-semi-recessed-2l-square-1-10v-277v-03.0732.40a7u_us-en-US.pdf",
+     "https://flospro.s3.eu-central-1.amazonaws.com/tech-spec-prod/tech-spec-johnny-80-semi-recessed-2l-square-1-10v-120v-03.0732.14aul_us-en-US.pdf",
+     "https://flospro.s3.eu-central-1.amazonaws.com/tech-spec-prod/tech-spec-johnny-80-semi-recessed-2l-square-elv-120v-03.0732.14agt_us-en-US.pdf",
+     "https://flospro.s3.eu-central-1.amazonaws.com/tech-spec-prod/tech-spec-johnny-80-semi-recessed-2l-square-1-10v-277v-03.0732.14a7u_us-en-US.pdf",
+     "https://flospro.s3.eu-central-1.amazonaws.com/tech-spec-prod/tech-spec-johnny-80-semi-recessed-2l-square-1-10v-120v-03.0731.ceaul_us-en-US.pdf",
+     "https://flospro.s3.eu-central-1.amazonaws.com/tech-spec-prod/tech-spec-johnny-80-semi-recessed-2l-square-elv-120v-03.0731.ceagt_us-en-US.pdf",
+     "https://flospro.s3.eu-central-1.amazonaws.com/tech-spec-prod/tech-spec-johnny-80-semi-recessed-2l-square-1-10v-277v-03.0731.cea7u_us-en-US.pdf",
+     "https://flospro.s3.eu-central-1.amazonaws.com/tech-spec-prod/tech-spec-johnny-80-semi-recessed-2l-square-1-10v-120v-03.0731.40aul_us-en-US.pdf",
+     "https://flospro.s3.eu-central-1.amazonaws.com/tech-spec-prod/tech-spec-johnny-80-semi-recessed-2l-square-elv-120v-03.0731.40agt_us-en-US.pdf",
+     "https://flospro.s3.eu-central-1.amazonaws.com/tech-spec-prod/tech-spec-johnny-80-semi-recessed-2l-square-1-10v-277v-03.0731.40a7u_us-en-US.pdf",
+     "https://flospro.s3.eu-central-1.amazonaws.com/tech-spec-prod/tech-spec-johnny-80-semi-recessed-2l-square-1-10v-120v-03.0731.14aul_us-en-US.pdf",
+     "https://flospro.s3.eu-central-1.amazonaws.com/tech-spec-prod/tech-spec-johnny-80-semi-recessed-2l-square-elv-120v-03.0731.14agt_us-en-US.pdf",
+     "https://flospro.s3.eu-central-1.amazonaws.com/tech-spec-prod/tech-spec-johnny-80-semi-recessed-2l-square-1-10v-277v-03.0731.14a7u_us-en-US.pdf",
+     "https://flospro.s3.eu-central-1.amazonaws.com/tech-spec-prod/tech-spec-johnny-80-semi-recessed-2l-square-1-10v-120v-03.0730.ceaul_us-en-US.pdf",
+     "https://flospro.s3.eu-central-1.amazonaws.com/tech-spec-prod/tech-spec-johnny-80-semi-recessed-2l-square-elv-120v-03.0730.ceagt_us-en-US.pdf",
+     "https://flospro.s3.eu-central-1.amazonaws.com/tech-spec-prod/tech-spec-johnny-80-semi-recessed-2l-square-1-10v-277v-03.0730.cea7u_us-en-US.pdf",
+     "https://flospro.s3.eu-central-1.amazonaws.com/tech-spec-prod/tech-spec-johnny-80-semi-recessed-2l-square-1-10v-120v-03.0730.40aul_us-en-US.pdf",
+     "https://flospro.s3.eu-central-1.amazonaws.com/tech-spec-prod/tech-spec-johnny-80-semi-recessed-2l-square-elv-120v-03.0730.40agt_us-en-US.pdf",
+     "https://flospro.s3.eu-central-1.amazonaws.com/tech-spec-prod/tech-spec-johnny-80-semi-recessed-2l-square-1-10v-277v-03.0730.40a7u_us-en-US.pdf",
+     "https://flospro.s3.eu-central-1.amazonaws.com/tech-spec-prod/tech-spec-johnny-80-semi-recessed-2l-square-1-10v-120v-03.0730.14aul_us-en-US.pdf",
+     "https://flospro.s3.eu-central-1.amazonaws.com/tech-spec-prod/tech-spec-johnny-80-semi-recessed-2l-square-elv-120v-03.0730.14agt_us-en-US.pdf",
+     "https://flospro.s3.eu-central-1.amazonaws.com/tech-spec-prod/tech-spec-johnny-80-semi-recessed-2l-square-1-10v-277v-03.0730.14a7u_us-en-US.pdf",
+     "https://flospro.s3.eu-central-1.amazonaws.com/tech-spec-prod/tech-spec-johnny-80-semi-recessed-1l-square-1-10v-120v-03.0723.ceaul_us-en-US.pdf",
+     "https://flospro.s3.eu-central-1.amazonaws.com/tech-spec-prod/tech-spec-johnny-80-semi-recessed-1l-square-elv-120v-03.0723.ceagt_us-en-US.pdf",
+     "https://flospro.s3.eu-central-1.amazonaws.com/tech-spec-prod/tech-spec-johnny-80-semi-recessed-1l-square-1-10v-277v-03.0723.cea7u_us-en-US.pdf",
+     "https://flospro.s3.eu-central-1.amazonaws.com/tech-spec-prod/tech-spec-johnny-80-semi-recessed-1l-square-1-10v-120v-03.0723.40aul_us-en-US.pdf",
+     "https://flospro.s3.eu-central-1.amazonaws.com/tech-spec-prod/tech-spec-johnny-80-semi-recessed-1l-square-elv-120v-03.0723.40agt_us-en-US.pdf",
+     "https://flospro.s3.eu-central-1.amazonaws.com/tech-spec-prod/tech-spec-johnny-80-semi-recessed-1l-square-1-10v-277v-03.0723.40a7u_us-en-US.pdf",
+     "https://flospro.s3.eu-central-1.amazonaws.com/tech-spec-prod/tech-spec-johnny-80-semi-recessed-1l-square-1-10v-120v-03.0723.14aul_us-en-US.pdf",
+     "https://flospro.s3.eu-central-1.amazonaws.com/tech-spec-prod/tech-spec-johnny-80-semi-recessed-1l-square-elv-120v-03.0723.14agt_us-en-US.pdf",
+     "https://flospro.s3.eu-central-1.amazonaws.com/tech-spec-prod/tech-spec-johnny-80-semi-recessed-1l-square-1-10v-277v-03.0723.14a7u_us-en-US.pdf",
+     "https://flospro.s3.eu-central-1.amazonaws.com/tech-spec-prod/tech-spec-johnny-80-semi-recessed-1l-square-1-10v-120v-03.0722.ceaul_us-en-US.pdf",
+     "https://flospro.s3.eu-central-1.amazonaws.com/tech-spec-prod/tech-spec-johnny-80-semi-recessed-1l-square-elv-120v-03.0722.ceagt_us-en-US.pdf",
+     "https://flospro.s3.eu-central-1.amazonaws.com/tech-spec-prod/tech-spec-johnny-80-semi-recessed-1l-square-1-10v-277v-03.0722.cea7u_us-en-US.pdf",
+     "https://flospro.s3.eu-central-1.amazonaws.com/tech-spec-prod/tech-spec-johnny-80-semi-recessed-1l-square-1-10v-120v-03.0722.40aul_us-en-US.pdf",
+     "https://flospro.s3.eu-central-1.amazonaws.com/tech-spec-prod/tech-spec-johnny-80-semi-recessed-1l-square-elv-120v-03.0722.40agt_us-en-US.pdf",
+     "https://flospro.s3.eu-central-1.amazonaws.com/tech-spec-prod/tech-spec-johnny-80-semi-recessed-1l-square-1-10v-277v-03.0722.40a7u_us-en-US.pdf",
+     "https://flospro.s3.eu-central-1.amazonaws.com/tech-spec-prod/tech-spec-johnny-80-semi-recessed-1l-square-1-10v-120v-03.0722.14aul_us-en-US.pdf",
+     "https://flospro.s3.eu-central-1.amazonaws.com/tech-spec-prod/tech-spec-johnny-80-semi-recessed-1l-square-elv-120v-03.0722.14agt_us-en-US.pdf",
+     "https://flospro.s3.eu-central-1.amazonaws.com/tech-spec-prod/tech-spec-johnny-80-semi-recessed-1l-square-1-10v-277v-03.0722.14a7u_us-en-US.pdf",
+     "https://flospro.s3.eu-central-1.amazonaws.com/tech-spec-prod/tech-spec-johnny-80-semi-recessed-1l-square-1-10v-120v-03.0721.ceaul_us-en-US.pdf",
+     "https://flospro.s3.eu-central-1.amazonaws.com/tech-spec-prod/tech-spec-johnny-80-semi-recessed-1l-square-elv-120v-03.0721.ceagt_us-en-US.pdf",
+     "https://flospro.s3.eu-central-1.amazonaws.com/tech-spec-prod/tech-spec-johnny-80-semi-recessed-1l-square-1-10v-277v-03.0721.cea7u_us-en-US.pdf",
+     "https://flospro.s3.eu-central-1.amazonaws.com/tech-spec-prod/tech-spec-johnny-80-semi-recessed-1l-square-1-10v-120v-03.0721.40aul_us-en-US.pdf",
+     "https://flospro.s3.eu-central-1.amazonaws.com/tech-spec-prod/tech-spec-johnny-80-semi-recessed-1l-square-elv-120v-03.0721.40agt_us-en-US.pdf",
+     "https://flospro.s3.eu-central-1.amazonaws.com/tech-spec-prod/tech-spec-johnny-80-semi-recessed-1l-square-1-10v-277v-03.0721.40a7u_us-en-US.pdf",
+     "https://flospro.s3.eu-central-1.amazonaws.com/tech-spec-prod/tech-spec-johnny-80-semi-recessed-1l-square-1-10v-120v-03.0721.14aul_us-en-US.pdf",
+     "https://flospro.s3.eu-central-1.amazonaws.com/tech-spec-prod/tech-spec-johnny-80-semi-recessed-1l-square-elv-120v-03.0721.14agt_us-en-US.pdf",
+     "https://flospro.s3.eu-central-1.amazonaws.com/tech-spec-prod/tech-spec-johnny-80-semi-recessed-1l-square-1-10v-277v-03.0721.14a7u_us-en-US.pdf",
+     "https://flospro.s3.eu-central-1.amazonaws.com/tech-spec-prod/tech-spec-johnny-80-semi-recessed-1l-square-1-10v-120v-03.0720.ceaul_us-en-US.pdf",
+     "https://flospro.s3.eu-central-1.amazonaws.com/tech-spec-prod/tech-spec-johnny-80-semi-recessed-1l-square-elv-120v-03.0720.ceagt_us-en-US.pdf",
+     "https://flospro.s3.eu-central-1.amazonaws.com/tech-spec-prod/tech-spec-johnny-80-semi-recessed-1l-square-1-10v-277v-03.0720.cea7u_us-en-US.pdf",
+     "https://flospro.s3.eu-central-1.amazonaws.com/tech-spec-prod/tech-spec-johnny-80-semi-recessed-1l-square-1-10v-120v-03.0720.40aul_us-en-US.pdf",
+     "https://flospro.s3.eu-central-1.amazonaws.com/tech-spec-prod/tech-spec-johnny-80-semi-recessed-1l-square-elv-120v-03.0720.40agt_us-en-US.pdf",
+     "https://flospro.s3.eu-central-1.amazonaws.com/tech-spec-prod/tech-spec-johnny-80-semi-recessed-1l-square-1-10v-277v-03.0720.40a7u_us-en-US.pdf",
+     "https://flospro.s3.eu-central-1.amazonaws.com/tech-spec-prod/tech-spec-johnny-80-semi-recessed-1l-square-1-10v-120v-03.0720.14aul_us-en-US.pdf",
+     "https://flospro.s3.eu-central-1.amazonaws.com/tech-spec-prod/tech-spec-johnny-80-semi-recessed-1l-square-elv-120v-03.0720.14agt_us-en-US.pdf",
+     "https://flospro.s3.eu-central-1.amazonaws.com/tech-spec-prod/tech-spec-johnny-80-semi-recessed-1l-square-1-10v-277v-03.0720.14a7u_us-en-US.pdf",
+     "https://flospro.s3.eu-central-1.amazonaws.com/tech-spec-prod/tech-spec-johnny-80-semi-recessed-1l-square-1-10v-120v-03.0719.ceaul_us-en-US.pdf",
+     "https://flospro.s3.eu-central-1.amazonaws.com/tech-spec-prod/tech-spec-johnny-80-semi-recessed-1l-square-elv-120v-03.0719.ceagt_us-en-US.pdf",
+     "https://flospro.s3.eu-central-1.amazonaws.com/tech-spec-prod/tech-spec-johnny-80-semi-recessed-1l-square-1-10v-277v-03.0719.cea7u_us-en-US.pdf",
+     "https://flospro.s3.eu-central-1.amazonaws.com/tech-spec-prod/tech-spec-johnny-80-semi-recessed-1l-square-1-10v-120v-03.0719.40aul_us-en-US.pdf",
+     "https://flospro.s3.eu-central-1.amazonaws.com/tech-spec-prod/tech-spec-johnny-80-semi-recessed-1l-square-elv-120v-03.0719.40agt_us-en-US.pdf",
+     "https://flospro.s3.eu-central-1.amazonaws.com/tech-spec-prod/tech-spec-johnny-80-semi-recessed-1l-square-1-10v-277v-03.0719.40a7u_us-en-US.pdf",
+     "https://flospro.s3.eu-central-1.amazonaws.com/tech-spec-prod/tech-spec-johnny-80-semi-recessed-1l-square-1-10v-120v-03.0719.14aul_us-en-US.pdf",
+     "https://flospro.s3.eu-central-1.amazonaws.com/tech-spec-prod/tech-spec-johnny-80-semi-recessed-1l-square-elv-120v-03.0719.14agt_us-en-US.pdf",
+     "https://flospro.s3.eu-central-1.amazonaws.com/tech-spec-prod/tech-spec-johnny-80-semi-recessed-1l-square-1-10v-277v-03.0719.14a7u_us-en-US.pdf",
+     "https://flospro.s3.eu-central-1.amazonaws.com/tech-spec-prod/tech-spec-johnny-80-semi-recessed-1l-square-1-10v-120v-03.0718.ceaul_us-en-US.pdf",
+     "https://flospro.s3.eu-central-1.amazonaws.com/tech-spec-prod/tech-spec-johnny-80-semi-recessed-1l-square-elv-120v-03.0718.ceagt_us-en-US.pdf",
+     "https://flospro.s3.eu-central-1.amazonaws.com/tech-spec-prod/tech-spec-johnny-80-semi-recessed-1l-square-1-10v-277v-03.0718.cea7u_us-en-US.pdf",
+     "https://flospro.s3.eu-central-1.amazonaws.com/tech-spec-prod/tech-spec-johnny-80-semi-recessed-1l-square-1-10v-120v-03.0718.40aul_us-en-US.pdf",
+     "https://flospro.s3.eu-central-1.amazonaws.com/tech-spec-prod/tech-spec-johnny-80-semi-recessed-1l-square-elv-120v-03.0718.40agt_us-en-US.pdf",
+     "https://flospro.s3.eu-central-1.amazonaws.com/tech-spec-prod/tech-spec-johnny-80-semi-recessed-1l-square-1-10v-277v-03.0718.40a7u_us-en-US.pdf",
+     "https://flospro.s3.eu-central-1.amazonaws.com/tech-spec-prod/tech-spec-johnny-80-semi-recessed-1l-square-1-10v-120v-03.0718.14aul_us-en-US.pdf",
+     "https://flospro.s3.eu-central-1.amazonaws.com/tech-spec-prod/tech-spec-johnny-80-semi-recessed-1l-square-elv-120v-03.0718.14agt_us-en-US.pdf",
+     "https://flospro.s3.eu-central-1.amazonaws.com/tech-spec-prod/tech-spec-johnny-80-semi-recessed-1l-square-1-10v-277v-03.0718.14a7u_us-en-US.pdf"
+    ],
+    "children": [
+     "03.0735.CEAUL",
+     "03.0735.CEAGT",
+     "03.0735.CEA7U",
+     "03.0735.40AUL",
+     "03.0735.40AGT",
+     "03.0735.40A7U",
+     "03.0735.14AUL",
+     "03.0735.14AGT",
+     "03.0735.14A7U",
+     "03.0734.CEAUL",
+     "03.0734.CEAGT",
+     "03.0734.CEA7U",
+     "03.0734.40AUL",
+     "03.0734.40AGT",
+     "03.0734.40A7U",
+     "03.0734.14AUL",
+     "03.0734.14AGT",
+     "03.0734.14A7U",
+     "03.0733.CEAUL",
+     "03.0733.CEAGT",
+     "03.0733.CEA7U",
+     "03.0733.40AUL",
+     "03.0733.40AGT",
+     "03.0733.40A7U",
+     "03.0733.14AUL",
+     "03.0733.14AGT",
+     "03.0733.14A7U",
+     "03.0732.CEAUL",
+     "03.0732.CEAGT",
+     "03.0732.CEA7U",
+     "03.0732.40AUL",
+     "03.0732.40AGT",
+     "03.0732.40A7U",
+     "03.0732.14AUL",
+     "03.0732.14AGT",
+     "03.0732.14A7U",
+     "03.0731.CEAUL",
+     "03.0731.CEAGT",
+     "03.0731.CEA7U",
+     "03.0731.40AUL",
+     "03.0731.40AGT",
+     "03.0731.40A7U",
+     "03.0731.14AUL",
+     "03.0731.14AGT",
+     "03.0731.14A7U",
+     "03.0730.CEAUL",
+     "03.0730.CEAGT",
+     "03.0730.CEA7U",
+     "03.0730.40AUL",
+     "03.0730.40AGT",
+     "03.0730.40A7U",
+     "03.0730.14AUL",
+     "03.0730.14AGT",
+     "03.0730.14A7U",
+     "03.0723.CEAUL",
+     "03.0723.CEAGT",
+     "03.0723.CEA7U",
+     "03.0723.40AUL",
+     "03.0723.40AGT",
+     "03.0723.40A7U",
+     "03.0723.14AUL",
+     "03.0723.14AGT",
+     "03.0723.14A7U",
+     "03.0722.CEAUL",
+     "03.0722.CEAGT",
+     "03.0722.CEA7U",
+     "03.0722.40AUL",
+     "03.0722.40AGT",
+     "03.0722.40A7U",
+     "03.0722.14AUL",
+     "03.0722.14AGT",
+     "03.0722.14A7U",
+     "03.0721.CEAUL",
+     "03.0721.CEAGT",
+     "03.0721.CEA7U",
+     "03.0721.40AUL",
+     "03.0721.40AGT",
+     "03.0721.40A7U",
+     "03.0721.14AUL",
+     "03.0721.14AGT",
+     "03.0721.14A7U",
+     "03.0720.CEAUL",
+     "03.0720.CEAGT",
+     "03.0720.CEA7U",
+     "03.0720.40AUL",
+     "03.0720.40AGT",
+     "03.0720.40A7U",
+     "03.0720.14AUL",
+     "03.0720.14AGT",
+     "03.0720.14A7U",
+     "03.0719.CEAUL",
+     "03.0719.CEAGT",
+     "03.0719.CEA7U",
+     "03.0719.40AUL",
+     "03.0719.40AGT",
+     "03.0719.40A7U",
+     "03.0719.14AUL",
+     "03.0719.14AGT",
+     "03.0719.14A7U",
+     "03.0718.CEAUL",
+     "03.0718.CEAGT",
+     "03.0718.CEA7U",
+     "03.0718.40AUL",
+     "03.0718.40AGT",
+     "03.0718.40A7U",
+     "03.0718.14AUL",
+     "03.0718.14AGT",
+     "03.0718.14A7U"
+    ],
+    "specs": [
+     "03.0735.CEAUL Johnny 80 Semi-Recessed 2L Square 1-10V - 120V 6.2 300 2700 90 31 Dimmable 1-10V Ceiling recessed",
+     "03.0735.CEAGT Johnny 80 Semi-Recessed 2L Square ELV - 120V 6.2 300 2700 90 31 Mains Cut Dimming Ceiling recessed",
+     "03.0735.CEA7U Johnny 80 Semi-Recessed 2L Square 1-10V - 277V 6.2 300 2700 90 31 Dimmable 1-10V Ceiling recessed",
+     "03.0735.40AUL Johnny 80 Semi-Recessed 2L Square 1-10V - 120V 6.2 300 2700 90 31 Dimmable 1-10V Ceiling recessed",
+     "03.0735.40AGT Johnny 80 Semi-Recessed 2L Square ELV - 120V 6.2 300 2700 90 31 Mains Cut Dimming Ceiling recessed",
+     "03.0735.40A7U Johnny 80 Semi-Recessed 2L Square 1-10V - 277V 6.2 300 2700 90 31 Dimmable 1-10V Ceiling recessed",
+     "03.0735.14AUL Johnny 80 Semi-Recessed 2L Square 1-10V - 120V 6.2 300 2700 90 31 Dimmable 1-10V Ceiling recessed",
+     "03.0735.14AGT Johnny 80 Semi-Recessed 2L Square ELV - 120V 6.2 300 2700 90 31 Mains Cut Dimming Ceiling recessed",
+     "03.0735.14A7U Johnny 80 Semi-Recessed 2L Square 1-10V - 277V 6.2 300 2700 90 31 Dimmable 1-10V Ceiling recessed",
+     "03.0734.CEAUL Johnny 80 Semi-Recessed 2L Square 1-10V - 120V 6.2 311 3000 90 31 Dimmable 1-10V Ceiling recessed",
+     "03.0734.CEAGT Johnny 80 Semi-Recessed 2L Square ELV - 120V 6.2 311 3000 90 31 Mains Cut Dimming Ceiling recessed",
+     "03.0734.CEA7U Johnny 80 Semi-Recessed 2L Square 1-10V - 277V 6.2 311 3000 90 31 Dimmable 1-10V Ceiling recessed",
+     "03.0734.40AUL Johnny 80 Semi-Recessed 2L Square 1-10V - 120V 6.2 311 3000 90 31 Dimmable 1-10V Ceiling recessed",
+     "03.0734.40AGT Johnny 80 Semi-Recessed 2L Square ELV - 120V 6.2 311 3000 90 31 Mains Cut Dimming Ceiling recessed",
+     "03.0734.40A7U Johnny 80 Semi-Recessed 2L Square 1-10V - 277V 6.2 311 3000 90 31 Dimmable 1-10V Ceiling recessed",
+     "03.0734.14AUL Johnny 80 Semi-Recessed 2L Square 1-10V - 120V 6.2 311 3000 90 31 Dimmable 1-10V Ceiling recessed",
+     "03.0734.14AGT Johnny 80 Semi-Recessed 2L Square ELV - 120V 6.2 311 3000 90 31 Mains Cut Dimming Ceiling recessed",
+     "03.0734.14A7U Johnny 80 Semi-Recessed 2L Square 1-10V - 277V 6.2 311 3000 90 31 Dimmable 1-10V Ceiling recessed",
+     "03.0733.CEAUL Johnny 80 Semi-Recessed 2L Square 1-10V - 120V 6.2 359 2700 90 21 Dimmable 1-10V Ceiling recessed",
+     "03.0733.CEAGT Johnny 80 Semi-Recessed 2L Square ELV - 120V 6.2 359 2700 90 21 Mains Cut Dimming Ceiling recessed",
+     "03.0733.CEA7U Johnny 80 Semi-Recessed 2L Square 1-10V - 277V 6.2 359 2700 90 21 Dimmable 1-10V Ceiling recessed",
+     "03.0733.40AUL Johnny 80 Semi-Recessed 2L Square 1-10V - 120V 6.2 359 2700 90 21 Dimmable 1-10V Ceiling recessed",
+     "03.0733.40AGT Johnny 80 Semi-Recessed 2L Square ELV - 120V 6.2 359 2700 90 21 Mains Cut Dimming Ceiling recessed",
+     "03.0733.40A7U Johnny 80 Semi-Recessed 2L Square 1-10V - 277V 6.2 359 2700 90 21 Dimmable 1-10V Ceiling recessed",
+     "03.0733.14AUL Johnny 80 Semi-Recessed 2L Square 1-10V - 120V 6.2 359 2700 90 21 Dimmable 1-10V Ceiling recessed",
+     "03.0733.14AGT Johnny 80 Semi-Recessed 2L Square ELV - 120V 6.2 359 2700 90 21 Mains Cut Dimming Ceiling recessed",
+     "03.0733.14A7U Johnny 80 Semi-Recessed 2L Square 1-10V - 277V 6.2 359 2700 90 21 Dimmable 1-10V Ceiling recessed",
+     "03.0732.CEAUL Johnny 80 Semi-Recessed 2L Square 1-10V - 120V 6.2 373 3000 90 21 Dimmable 1-10V Ceiling recessed",
+     "03.0732.CEAGT Johnny 80 Semi-Recessed 2L Square ELV - 120V 6.2 373 3000 90 21 Mains Cut Dimming Ceiling recessed",
+     "03.0732.CEA7U Johnny 80 Semi-Recessed 2L Square 1-10V - 277V 6.2 373 3000 90 21 Dimmable 1-10V Ceiling recessed",
+     "03.0732.40AUL Johnny 80 Semi-Recessed 2L Square 1-10V - 120V 6.2 373 3000 90 21 Dimmable 1-10V Ceiling recessed",
+     "03.0732.40AGT Johnny 80 Semi-Recessed 2L Square ELV - 120V 6.2 373 3000 90 21 Mains Cut Dimming Ceiling recessed",
+     "03.0732.40A7U Johnny 80 Semi-Recessed 2L Square 1-10V - 277V 6.2 373 3000 90 21 Dimmable 1-10V Ceiling recessed",
+     "03.0732.14AUL Johnny 80 Semi-Recessed 2L Square 1-10V - 120V 6.2 373 3000 90 21 Dimmable 1-10V Ceiling recessed",
+     "03.0732.14AGT Johnny 80 Semi-Recessed 2L Square ELV - 120V 6.2 373 3000 90 21 Mains Cut Dimming Ceiling recessed",
+     "03.0732.14A7U Johnny 80 Semi-Recessed 2L Square 1-10V - 277V 6.2 373 3000 90 21 Dimmable 1-10V Ceiling recessed",
+     "03.0731.CEAUL Johnny 80 Semi-Recessed 2L Square 1-10V - 120V 6.2 385 2700 90 11 Dimmable 1-10V Ceiling recessed",
+     "03.0731.CEAGT Johnny 80 Semi-Recessed 2L Square ELV - 120V 6.2 385 2700 90 11 Mains Cut Dimming Ceiling recessed",
+     "03.0731.CEA7U Johnny 80 Semi-Recessed 2L Square 1-10V - 277V 6.2 385 2700 90 11 Dimmable 1-10V Ceiling recessed",
+     "03.0731.40AUL Johnny 80 Semi-Recessed 2L Square 1-10V - 120V 6.2 385 2700 90 11 Dimmable 1-10V Ceiling recessed",
+     "03.0731.40AGT Johnny 80 Semi-Recessed 2L Square ELV - 120V 6.2 385 2700 90 11 Mains Cut Dimming Ceiling recessed",
+     "03.0731.40A7U Johnny 80 Semi-Recessed 2L Square 1-10V - 277V 6.2 385 2700 90 11 Dimmable 1-10V Ceiling recessed",
+     "03.0731.14AUL Johnny 80 Semi-Recessed 2L Square 1-10V - 120V 6.2 385 2700 90 11 Dimmable 1-10V Ceiling recessed",
+     "03.0731.14AGT Johnny 80 Semi-Recessed 2L Square ELV - 120V 6.2 385 2700 90 11 Mains Cut Dimming Ceiling recessed",
+     "03.0731.14A7U Johnny 80 Semi-Recessed 2L Square 1-10V - 277V 6.2 385 2700 90 11 Dimmable 1-10V Ceiling recessed",
+     "03.0730.CEAUL Johnny 80 Semi-Recessed 2L Square 1-10V - 120V 6.2 399 3000 90 11 Dimmable 1-10V Ceiling recessed",
+     "03.0730.CEAGT Johnny 80 Semi-Recessed 2L Square ELV - 120V 6.2 399 3000 90 11 Mains Cut Dimming Ceiling recessed",
+     "03.0730.CEA7U Johnny 80 Semi-Recessed 2L Square 1-10V - 277V 6.2 399 3000 90 11 Dimmable 1-10V Ceiling recessed",
+     "03.0730.40AUL Johnny 80 Semi-Recessed 2L Square 1-10V - 120V 6.2 399 3000 90 11 Dimmable 1-10V Ceiling recessed",
+     "03.0730.40AGT Johnny 80 Semi-Recessed 2L Square ELV - 120V 6.2 399 3000 90 11 Mains Cut Dimming Ceiling recessed",
+     "03.0730.40A7U Johnny 80 Semi-Recessed 2L Square 1-10V - 277V 6.2 399 3000 90 11 Dimmable 1-10V Ceiling recessed",
+     "03.0730.14AUL Johnny 80 Semi-Recessed 2L Square 1-10V - 120V 6.2 399 3000 90 11 Dimmable 1-10V Ceiling recessed",
+     "03.0730.14AGT Johnny 80 Semi-Recessed 2L Square ELV - 120V 6.2 399 3000 90 11 Mains Cut Dimming Ceiling recessed",
+     "03.0730.14A7U Johnny 80 Semi-Recessed 2L Square 1-10V - 277V 6.2 399 3000 90 11 Dimmable 1-10V Ceiling recessed",
+     "03.0723.CEAUL Johnny 80 Semi-Recessed 1L Square 1-10V - 120V 6.2 300 2700 90 31 Dimmable 1-10V Ceiling recessed",
+     "03.0723.CEAGT Johnny 80 Semi-Recessed 1L Square ELV - 120V 6.2 300 2700 90 31 Mains Cut Dimming Ceiling recessed",
+     "03.0723.CEA7U Johnny 80 Semi-Recessed 1L Square 1-10V - 277V 6.2 300 2700 90 31 Dimmable 1-10V Ceiling recessed",
+     "03.0723.40AUL Johnny 80 Semi-Recessed 1L Square 1-10V - 120V 6.2 300 2700 90 31 Dimmable 1-10V Ceiling recessed",
+     "03.0723.40AGT Johnny 80 Semi-Recessed 1L Square ELV - 120V 6.2 300 2700 90 31 Mains Cut Dimming Ceiling recessed",
+     "03.0723.40A7U Johnny 80 Semi-Recessed 1L Square 1-10V - 277V 6.2 300 2700 90 31 Dimmable 1-10V Ceiling recessed",
+     "03.0723.14AUL Johnny 80 Semi-Recessed 1L Square 1-10V - 120V 6.2 300 2700 90 31 Dimmable 1-10V Ceiling recessed",
+     "03.0723.14AGT Johnny 80 Semi-Recessed 1L Square ELV - 120V 6.2 300 2700 90 31 Mains Cut Dimming Ceiling recessed",
+     "03.0723.14A7U Johnny 80 Semi-Recessed 1L Square 1-10V - 277V 6.2 300 2700 90 31 Dimmable 1-10V Ceiling recessed",
+     "03.0722.CEAUL Johnny 80 Semi-Recessed 1L Square 1-10V - 120V 6.2 311 3000 90 31 Dimmable 1-10V Ceiling recessed",
+     "03.0722.CEAGT Johnny 80 Semi-Recessed 1L Square ELV - 120V 6.2 311 3000 90 31 Mains Cut Dimming Ceiling recessed",
+     "03.0722.CEA7U Johnny 80 Semi-Recessed 1L Square 1-10V - 277V 6.2 311 3000 90 31 Dimmable 1-10V Ceiling recessed",
+     "03.0722.40AUL Johnny 80 Semi-Recessed 1L Square 1-10V - 120V 6.2 311 3000 90 31 Dimmable 1-10V Ceiling recessed",
+     "03.0722.40AGT Johnny 80 Semi-Recessed 1L Square ELV - 120V 6.2 311 3000 90 31 Mains Cut Dimming Ceiling recessed",
+     "03.0722.40A7U Johnny 80 Semi-Recessed 1L Square 1-10V - 277V 6.2 311 3000 90 31 Dimmable 1-10V Ceiling recessed",
+     "03.0722.14AUL Johnny 80 Semi-Recessed 1L Square 1-10V - 120V 6.2 311 3000 90 31 Dimmable 1-10V Ceiling recessed",
+     "03.0722.14AGT Johnny 80 Semi-Recessed 1L Square ELV - 120V 6.2 311 3000 90 31 Mains Cut Dimming Ceiling recessed",
+     "03.0722.14A7U Johnny 80 Semi-Recessed 1L Square 1-10V - 277V 6.2 311 3000 90 31 Dimmable 1-10V Ceiling recessed",
+     "03.0721.CEAUL Johnny 80 Semi-Recessed 1L Square 1-10V - 120V 6.2 359 2700 90 21 Dimmable 1-10V Ceiling recessed",
+     "03.0721.CEAGT Johnny 80 Semi-Recessed 1L Square ELV - 120V 6.2 359 2700 90 21 Mains Cut Dimming Ceiling recessed",
+     "03.0721.CEA7U Johnny 80 Semi-Recessed 1L Square 1-10V - 277V 6.2 359 2700 90 21 Dimmable 1-10V Ceiling recessed",
+     "03.0721.40AUL Johnny 80 Semi-Recessed 1L Square 1-10V - 120V 6.2 359 2700 90 21 Dimmable 1-10V Ceiling recessed",
+     "03.0721.40AGT Johnny 80 Semi-Recessed 1L Square ELV - 120V 6.2 359 2700 90 21 Mains Cut Dimming Ceiling recessed",
+     "03.0721.40A7U Johnny 80 Semi-Recessed 1L Square 1-10V - 277V 6.2 359 2700 90 21 Dimmable 1-10V Ceiling recessed",
+     "03.0721.14AUL Johnny 80 Semi-Recessed 1L Square 1-10V - 120V 6.2 359 2700 90 21 Dimmable 1-10V Ceiling recessed",
+     "03.0721.14AGT Johnny 80 Semi-Recessed 1L Square ELV - 120V 6.2 359 2700 90 21 Mains Cut Dimming Ceiling recessed",
+     "03.0721.14A7U Johnny 80 Semi-Recessed 1L Square 1-10V - 277V 6.2 359 2700 90 21 Dimmable 1-10V Ceiling recessed",
+     "03.0720.CEAUL Johnny 80 Semi-Recessed 1L Square 1-10V - 120V 6.2 373 3000 90 21 Dimmable 1-10V Ceiling recessed",
+     "03.0720.CEAGT Johnny 80 Semi-Recessed 1L Square ELV - 120V 6.2 373 3000 90 21 Mains Cut Dimming Ceiling recessed",
+     "03.0720.CEA7U Johnny 80 Semi-Recessed 1L Square 1-10V - 277V 6.2 373 3000 90 21 Dimmable 1-10V Ceiling recessed",
+     "03.0720.40AUL Johnny 80 Semi-Recessed 1L Square 1-10V - 120V 6.2 373 3000 90 21 Dimmable 1-10V Ceiling recessed",
+     "03.0720.40AGT Johnny 80 Semi-Recessed 1L Square ELV - 120V 6.2 373 3000 90 21 Mains Cut Dimming Ceiling recessed",
+     "03.0720.40A7U Johnny 80 Semi-Recessed 1L Square 1-10V - 277V 6.2 373 3000 90 21 Dimmable 1-10V Ceiling recessed",
+     "03.0720.14AUL Johnny 80 Semi-Recessed 1L Square 1-10V - 120V 6.2 373 3000 90 21 Dimmable 1-10V Ceiling recessed",
+     "03.0720.14AGT Johnny 80 Semi-Recessed 1L Square ELV - 120V 6.2 373 3000 90 21 Mains Cut Dimming Ceiling recessed",
+     "03.0720.14A7U Johnny 80 Semi-Recessed 1L Square 1-10V - 277V 6.2 373 3000 90 21 Dimmable 1-10V Ceiling recessed",
+     "03.0719.CEAUL Johnny 80 Semi-Recessed 1L Square 1-10V - 120V 6.2 385 2700 90 11 Dimmable 1-10V Ceiling recessed",
+     "03.0719.CEAGT Johnny 80 Semi-Recessed 1L Square ELV - 120V 6.2 385 2700 90 11 Mains Cut Dimming Ceiling recessed",
+     "03.0719.CEA7U Johnny 80 Semi-Recessed 1L Square 1-10V - 277V 6.2 385 2700 90 11 Dimmable 1-10V Ceiling recessed",
+     "03.0719.40AUL Johnny 80 Semi-Recessed 1L Square 1-10V - 120V 6.2 385 2700 90 11 Dimmable 1-10V Ceiling recessed",
+     "03.0719.40AGT Johnny 80 Semi-Recessed 1L Square ELV - 120V 6.2 385 2700 90 11 Mains Cut Dimming Ceiling recessed",
+     "03.0719.40A7U Johnny 80 Semi-Recessed 1L Square 1-10V - 277V 6.2 385 2700 90 11 Dimmable 1-10V Ceiling recessed",
+     "03.0719.14AUL Johnny 80 Semi-Recessed 1L Square 1-10V - 120V 6.2 385 2700 90 11 Dimmable 1-10V Ceiling recessed",
+     "03.0719.14AGT Johnny 80 Semi-Recessed 1L Square ELV - 120V 6.2 385 2700 90 11 Mains Cut Dimming Ceiling recessed",
+     "03.0719.14A7U Johnny 80 Semi-Recessed 1L Square 1-10V - 277V 6.2 385 2700 90 11 Dimmable 1-10V Ceiling recessed",
+     "03.0718.CEAUL Johnny 80 Semi-Recessed 1L Square 1-10V - 120V 6.2 399 3000 90 11 Dimmable 1-10V Ceiling recessed",
+     "03.0718.CEAGT Johnny 80 Semi-Recessed 1L Square ELV - 120V 6.2 399 3000 90 11 Mains Cut Dimming Ceiling recessed",
+     "03.0718.CEA7U Johnny 80 Semi-Recessed 1L Square 1-10V - 277V 6.2 399 3000 90 11 Dimmable 1-10V Ceiling recessed",
+     "03.0718.40AUL Johnny 80 Semi-Recessed 1L Square 1-10V - 120V 6.2 399 3000 90 11 Dimmable 1-10V Ceiling recessed",
+     "03.0718.40AGT Johnny 80 Semi-Recessed 1L Square ELV - 120V 6.2 399 3000 90 11 Mains Cut Dimming Ceiling recessed",
+     "03.0718.40A7U Johnny 80 Semi-Recessed 1L Square 1-10V - 277V 6.2 399 3000 90 11 Dimmable 1-10V Ceiling recessed",
+     "03.0718.14AUL Johnny 80 Semi-Recessed 1L Square 1-10V - 120V 6.2 399 3000 90 11 Dimmable 1-10V Ceiling recessed",
+     "03.0718.14AGT Johnny 80 Semi-Recessed 1L Square ELV - 120V 6.2 399 3000 90 11 Mains Cut Dimming Ceiling recessed",
+     "03.0718.14A7U Johnny 80 Semi-Recessed 1L Square 1-10V - 277V 6.2 399 3000 90 11 Dimmable 1-10V Ceiling recessed"
+    ]
+   },
+   "trace": {
+    "name": [
+     "read ok"
+    ],
+    "category": [
+     "read ok"
+    ],
+    "image": [
+     "read ok"
+    ],
+    "spec_sheet": [
+     "read ok"
+    ],
+    "children": [
+     "read ok"
+    ],
+    "specs": [
+     "read ok"
+    ]
+   },
+   "spec_source": {
+    "source": "linked_spec_sheet_unproven",
+    "url": "https://flospro.s3.eu-central-1.amazonaws.com/tech-spec-prod/tech-spec-johnny-80-semi-recessed-2l-square-1-10v-120v-03.0735.ceaul_us-en-US.pdf"
+   },
+   "family": {
+    "kind": "listed",
+    "children": [
+     {
+      "code": "",
+      "url": "03.0735.CEAUL"
+     },
+     {
+      "code": "",
+      "url": "03.0735.CEAGT"
+     },
+     {
+      "code": "",
+      "url": "03.0735.CEA7U"
+     },
+     {
+      "code": "",
+      "url": "03.0735.40AUL"
+     },
+     {
+      "code": "",
+      "url": "03.0735.40AGT"
+     },
+     {
+      "code": "",
+      "url": "03.0735.40A7U"
+     },
+     {
+      "code": "",
+      "url": "03.0735.14AUL"
+     },
+     {
+      "code": "",
+      "url": "03.0735.14AGT"
+     },
+     {
+      "code": "",
+      "url": "03.0735.14A7U"
+     },
+     {
+      "code": "",
+      "url": "03.0734.CEAUL"
+     },
+     {
+      "code": "",
+      "url": "03.0734.CEAGT"
+     },
+     {
+      "code": "",
+      "url": "03.0734.CEA7U"
+     },
+     {
+      "code": "",
+      "url": "03.0734.40AUL"
+     },
+     {
+      "code": "",
+      "url": "03.0734.40AGT"
+     },
+     {
+      "code": "",
+      "url": "03.0734.40A7U"
+     },
+     {
+      "code": "",
+      "url": "03.0734.14AUL"
+     },
+     {
+      "code": "",
+      "url": "03.0734.14AGT"
+     },
+     {
+      "code": "",
+      "url": "03.0734.14A7U"
+     },
+     {
+      "code": "",
+      "url": "03.0733.CEAUL"
+     },
+     {
+      "code": "",
+      "url": "03.0733.CEAGT"
+     },
+     {
+      "code": "",
+      "url": "03.0733.CEA7U"
+     },
+     {
+      "code": "",
+      "url": "03.0733.40AUL"
+     },
+     {
+      "code": "",
+      "url": "03.0733.40AGT"
+     },
+     {
+      "code": "",
+      "url": "03.0733.40A7U"
+     },
+     {
+      "code": "",
+      "url": "03.0733.14AUL"
+     },
+     {
+      "code": "",
+      "url": "03.0733.14AGT"
+     },
+     {
+      "code": "",
+      "url": "03.0733.14A7U"
+     },
+     {
+      "code": "",
+      "url": "03.0732.CEAUL"
+     },
+     {
+      "code": "",
+      "url": "03.0732.CEAGT"
+     },
+     {
+      "code": "",
+      "url": "03.0732.CEA7U"
+     },
+     {
+      "code": "",
+      "url": "03.0732.40AUL"
+     },
+     {
+      "code": "",
+      "url": "03.0732.40AGT"
+     },
+     {
+      "code": "",
+      "url": "03.0732.40A7U"
+     },
+     {
+      "code": "",
+      "url": "03.0732.14AUL"
+     },
+     {
+      "code": "",
+      "url": "03.0732.14AGT"
+     },
+     {
+      "code": "",
+      "url": "03.0732.14A7U"
+     },
+     {
+      "code": "",
+      "url": "03.0731.CEAUL"
+     },
+     {
+      "code": "",
+      "url": "03.0731.CEAGT"
+     },
+     {
+      "code": "",
+      "url": "03.0731.CEA7U"
+     },
+     {
+      "code": "",
+      "url": "03.0731.40AUL"
+     },
+     {
+      "code": "",
+      "url": "03.0731.40AGT"
+     },
+     {
+      "code": "",
+      "url": "03.0731.40A7U"
+     },
+     {
+      "code": "",
+      "url": "03.0731.14AUL"
+     },
+     {
+      "code": "",
+      "url": "03.0731.14AGT"
+     },
+     {
+      "code": "",
+      "url": "03.0731.14A7U"
+     },
+     {
+      "code": "",
+      "url": "03.0730.CEAUL"
+     },
+     {
+      "code": "",
+      "url": "03.0730.CEAGT"
+     },
+     {
+      "code": "",
+      "url": "03.0730.CEA7U"
+     },
+     {
+      "code": "",
+      "url": "03.0730.40AUL"
+     },
+     {
+      "code": "",
+      "url": "03.0730.40AGT"
+     },
+     {
+      "code": "",
+      "url": "03.0730.40A7U"
+     },
+     {
+      "code": "",
+      "url": "03.0730.14AUL"
+     },
+     {
+      "code": "",
+      "url": "03.0730.14AGT"
+     },
+     {
+      "code": "",
+      "url": "03.0730.14A7U"
+     },
+     {
+      "code": "",
+      "url": "03.0723.CEAUL"
+     },
+     {
+      "code": "",
+      "url": "03.0723.CEAGT"
+     },
+     {
+      "code": "",
+      "url": "03.0723.CEA7U"
+     },
+     {
+      "code": "",
+      "url": "03.0723.40AUL"
+     },
+     {
+      "code": "",
+      "url": "03.0723.40AGT"
+     },
+     {
+      "code": "",
+      "url": "03.0723.40A7U"
+     },
+     {
+      "code": "",
+      "url": "03.0723.14AUL"
+     },
+     {
+      "code": "",
+      "url": "03.0723.14AGT"
+     },
+     {
+      "code": "",
+      "url": "03.0723.14A7U"
+     },
+     {
+      "code": "",
+      "url": "03.0722.CEAUL"
+     },
+     {
+      "code": "",
+      "url": "03.0722.CEAGT"
+     },
+     {
+      "code": "",
+      "url": "03.0722.CEA7U"
+     },
+     {
+      "code": "",
+      "url": "03.0722.40AUL"
+     },
+     {
+      "code": "",
+      "url": "03.0722.40AGT"
+     },
+     {
+      "code": "",
+      "url": "03.0722.40A7U"
+     },
+     {
+      "code": "",
+      "url": "03.0722.14AUL"
+     },
+     {
+      "code": "",
+      "url": "03.0722.14AGT"
+     },
+     {
+      "code": "",
+      "url": "03.0722.14A7U"
+     },
+     {
+      "code": "",
+      "url": "03.0721.CEAUL"
+     },
+     {
+      "code": "",
+      "url": "03.0721.CEAGT"
+     },
+     {
+      "code": "",
+      "url": "03.0721.CEA7U"
+     },
+     {
+      "code": "",
+      "url": "03.0721.40AUL"
+     },
+     {
+      "code": "",
+      "url": "03.0721.40AGT"
+     },
+     {
+      "code": "",
+      "url": "03.0721.40A7U"
+     },
+     {
+      "code": "",
+      "url": "03.0721.14AUL"
+     },
+     {
+      "code": "",
+      "url": "03.0721.14AGT"
+     },
+     {
+      "code": "",
+      "url": "03.0721.14A7U"
+     },
+     {
+      "code": "",
+      "url": "03.0720.CEAUL"
+     },
+     {
+      "code": "",
+      "url": "03.0720.CEAGT"
+     },
+     {
+      "code": "",
+      "url": "03.0720.CEA7U"
+     },
+     {
+      "code": "",
+      "url": "03.0720.40AUL"
+     },
+     {
+      "code": "",
+      "url": "03.0720.40AGT"
+     },
+     {
+      "code": "",
+      "url": "03.0720.40A7U"
+     },
+     {
+      "code": "",
+      "url": "03.0720.14AUL"
+     },
+     {
+      "code": "",
+      "url": "03.0720.14AGT"
+     },
+     {
+      "code": "",
+      "url": "03.0720.14A7U"
+     },
+     {
+      "code": "",
+      "url": "03.0719.CEAUL"
+     },
+     {
+      "code": "",
+      "url": "03.0719.CEAGT"
+     },
+     {
+      "code": "",
+      "url": "03.0719.CEA7U"
+     },
+     {
+      "code": "",
+      "url": "03.0719.40AUL"
+     },
+     {
+      "code": "",
+      "url": "03.0719.40AGT"
+     },
+     {
+      "code": "",
+      "url": "03.0719.40A7U"
+     },
+     {
+      "code": "",
+      "url": "03.0719.14AUL"
+     },
+     {
+      "code": "",
+      "url": "03.0719.14AGT"
+     },
+     {
+      "code": "",
+      "url": "03.0719.14A7U"
+     },
+     {
+      "code": "",
+      "url": "03.0718.CEAUL"
+     },
+     {
+      "code": "",
+      "url": "03.0718.CEAGT"
+     },
+     {
+      "code": "",
+      "url": "03.0718.CEA7U"
+     },
+     {
+      "code": "",
+      "url": "03.0718.40AUL"
+     },
+     {
+      "code": "",
+      "url": "03.0718.40AGT"
+     },
+     {
+      "code": "",
+      "url": "03.0718.40A7U"
+     },
+     {
+      "code": "",
+      "url": "03.0718.14AUL"
+     },
+     {
+      "code": "",
+      "url": "03.0718.14AGT"
+     },
+     {
+      "code": "",
+      "url": "03.0718.14A7U"
+     }
+    ]
+   }
+  },
+  {
+   "url": "https://professional.flos.com/en-US/us/model/caule-bollard-model411/",
+   "variant": "model",
+   "children_kind": "listed",
+   "fields": {
+    "name": [
+     "Caule Bollard"
+    ],
+    "category": [
+     "Bollard"
+    ],
+    "image": [
+     "https://flos-assets.imgix.net/family-import/P_Md_E-Caule-Bollard-Flos-Outdoor-still-life.jpg?fp-x=0.50&fp-y=0.50&w=2440&h=1640&fm=jpeg&fit=crop"
+    ],
+    "spec_sheet": [
+     "https://flospro.s3.eu-central-1.amazonaws.com/tech-spec-prod/tech-spec-caule-bollard-3-dimmable-1-10v-f016a43bu33_us-en-US.pdf",
+     "https://flospro.s3.eu-central-1.amazonaws.com/tech-spec-prod/tech-spec-caule-bollard-3-dimmable-1-10v-f016a43bu30_us-en-US.pdf",
+     "https://flospro.s3.eu-central-1.amazonaws.com/tech-spec-prod/tech-spec-caule-bollard-3-dimmable-1-10v-f016a43bu18_us-en-US.pdf",
+     "https://flospro.s3.eu-central-1.amazonaws.com/tech-spec-prod/tech-spec-caule-bollard-3-dimmable-1-10v-f016a43bu12_us-en-US.pdf",
+     "https://flospro.s3.eu-central-1.amazonaws.com/tech-spec-prod/tech-spec-caule-bollard-3-dimmable-1-10v-f016a43bu06_us-en-US.pdf",
+     "https://flospro.s3.eu-central-1.amazonaws.com/tech-spec-prod/tech-spec-caule-bollard-3-dimmable-1-10v-f016a43bu01_us-en-US.pdf",
+     "https://flospro.s3.eu-central-1.amazonaws.com/tech-spec-prod/tech-spec-caule-bollard-2-dimmable-1-10v-f016a42bu33_us-en-US.pdf",
+     "https://flospro.s3.eu-central-1.amazonaws.com/tech-spec-prod/tech-spec-caule-bollard-2-dimmable-1-10v-f016a42bu30_us-en-US.pdf",
+     "https://flospro.s3.eu-central-1.amazonaws.com/tech-spec-prod/tech-spec-caule-bollard-2-dimmable-1-10v-f016a42bu18_us-en-US.pdf",
+     "https://flospro.s3.eu-central-1.amazonaws.com/tech-spec-prod/tech-spec-caule-bollard-2-dimmable-1-10v-f016a42bu12_us-en-US.pdf",
+     "https://flospro.s3.eu-central-1.amazonaws.com/tech-spec-prod/tech-spec-caule-bollard-2-dimmable-1-10v-f016a42bu06_us-en-US.pdf",
+     "https://flospro.s3.eu-central-1.amazonaws.com/tech-spec-prod/tech-spec-caule-bollard-2-dimmable-1-10v-f016a42bu01_us-en-US.pdf",
+     "https://flospro.s3.eu-central-1.amazonaws.com/tech-spec-prod/tech-spec-caule-bollard-1-dimmable-1-10v-f016a41bu33_us-en-US.pdf",
+     "https://flospro.s3.eu-central-1.amazonaws.com/tech-spec-prod/tech-spec-caule-bollard-1-dimmable-1-10v-f016a41bu30_us-en-US.pdf",
+     "https://flospro.s3.eu-central-1.amazonaws.com/tech-spec-prod/tech-spec-caule-bollard-1-dimmable-1-10v-f016a41bu18_us-en-US.pdf",
+     "https://flospro.s3.eu-central-1.amazonaws.com/tech-spec-prod/tech-spec-caule-bollard-1-dimmable-1-10v-f016a41bu12_us-en-US.pdf",
+     "https://flospro.s3.eu-central-1.amazonaws.com/tech-spec-prod/tech-spec-caule-bollard-1-dimmable-1-10v-f016a41bu06_us-en-US.pdf",
+     "https://flospro.s3.eu-central-1.amazonaws.com/tech-spec-prod/tech-spec-caule-bollard-1-dimmable-1-10v-f016a41bu01_us-en-US.pdf",
+     "https://flospro.s3.eu-central-1.amazonaws.com/tech-spec-prod/tech-spec-caule-bollard-3-dimmable-1-10v-f016a33bu33_us-en-US.pdf",
+     "https://flospro.s3.eu-central-1.amazonaws.com/tech-spec-prod/tech-spec-caule-bollard-3-dimmable-1-10v-f016a33bu30_us-en-US.pdf",
+     "https://flospro.s3.eu-central-1.amazonaws.com/tech-spec-prod/tech-spec-caule-bollard-3-dimmable-1-10v-f016a33bu18_us-en-US.pdf",
+     "https://flospro.s3.eu-central-1.amazonaws.com/tech-spec-prod/tech-spec-caule-bollard-3-dimmable-1-10v-f016a33bu12_us-en-US.pdf",
+     "https://flospro.s3.eu-central-1.amazonaws.com/tech-spec-prod/tech-spec-caule-bollard-3-dimmable-1-10v-f016a33bu06_us-en-US.pdf",
+     "https://flospro.s3.eu-central-1.amazonaws.com/tech-spec-prod/tech-spec-caule-bollard-3-dimmable-1-10v-f016a33bu01_us-en-US.pdf",
+     "https://flospro.s3.eu-central-1.amazonaws.com/tech-spec-prod/tech-spec-caule-bollard-2-dimmable-1-10v-f016a32bu33_us-en-US.pdf",
+     "https://flospro.s3.eu-central-1.amazonaws.com/tech-spec-prod/tech-spec-caule-bollard-2-dimmable-1-10v-f016a32bu30_us-en-US.pdf",
+     "https://flospro.s3.eu-central-1.amazonaws.com/tech-spec-prod/tech-spec-caule-bollard-2-dimmable-1-10v-f016a32bu18_us-en-US.pdf",
+     "https://flospro.s3.eu-central-1.amazonaws.com/tech-spec-prod/tech-spec-caule-bollard-2-dimmable-1-10v-f016a32bu12_us-en-US.pdf",
+     "https://flospro.s3.eu-central-1.amazonaws.com/tech-spec-prod/tech-spec-caule-bollard-2-dimmable-1-10v-f016a32bu06_us-en-US.pdf",
+     "https://flospro.s3.eu-central-1.amazonaws.com/tech-spec-prod/tech-spec-caule-bollard-2-dimmable-1-10v-f016a32bu01_us-en-US.pdf",
+     "https://flospro.s3.eu-central-1.amazonaws.com/tech-spec-prod/tech-spec-caule-bollard-1-dimmable-1-10v-f016a31bu33_us-en-US.pdf",
+     "https://flospro.s3.eu-central-1.amazonaws.com/tech-spec-prod/tech-spec-caule-bollard-1-dimmable-1-10v-f016a31bu30_us-en-US.pdf",
+     "https://flospro.s3.eu-central-1.amazonaws.com/tech-spec-prod/tech-spec-caule-bollard-1-dimmable-1-10v-f016a31bu18_us-en-US.pdf",
+     "https://flospro.s3.eu-central-1.amazonaws.com/tech-spec-prod/tech-spec-caule-bollard-1-dimmable-1-10v-f016a31bu12_us-en-US.pdf",
+     "https://flospro.s3.eu-central-1.amazonaws.com/tech-spec-prod/tech-spec-caule-bollard-1-dimmable-1-10v-f016a31bu06_us-en-US.pdf",
+     "https://flospro.s3.eu-central-1.amazonaws.com/tech-spec-prod/tech-spec-caule-bollard-1-dimmable-1-10v-f016a31bu01_us-en-US.pdf",
+     "https://flospro.s3.eu-central-1.amazonaws.com/tech-spec-prod/tech-spec-caule-bollard-3-dimmable-1-10v-f016a23bu33_us-en-US.pdf",
+     "https://flospro.s3.eu-central-1.amazonaws.com/tech-spec-prod/tech-spec-caule-bollard-3-dimmable-1-10v-f016a23bu30_us-en-US.pdf",
+     "https://flospro.s3.eu-central-1.amazonaws.com/tech-spec-prod/tech-spec-caule-bollard-3-dimmable-1-10v-f016a23bu18_us-en-US.pdf",
+     "https://flospro.s3.eu-central-1.amazonaws.com/tech-spec-prod/tech-spec-caule-bollard-3-dimmable-1-10v-f016a23bu12_us-en-US.pdf",
+     "https://flospro.s3.eu-central-1.amazonaws.com/tech-spec-prod/tech-spec-caule-bollard-3-dimmable-1-10v-f016a23bu06_us-en-US.pdf",
+     "https://flospro.s3.eu-central-1.amazonaws.com/tech-spec-prod/tech-spec-caule-bollard-3-dimmable-1-10v-f016a23bu01_us-en-US.pdf",
+     "https://flospro.s3.eu-central-1.amazonaws.com/tech-spec-prod/tech-spec-caule-bollard-2-dimmable-1-10v-f016a22bu33_us-en-US.pdf",
+     "https://flospro.s3.eu-central-1.amazonaws.com/tech-spec-prod/tech-spec-caule-bollard-2-dimmable-1-10v-f016a22bu30_us-en-US.pdf",
+     "https://flospro.s3.eu-central-1.amazonaws.com/tech-spec-prod/tech-spec-caule-bollard-2-dimmable-1-10v-f016a22bu18_us-en-US.pdf",
+     "https://flospro.s3.eu-central-1.amazonaws.com/tech-spec-prod/tech-spec-caule-bollard-2-dimmable-1-10v-f016a22bu12_us-en-US.pdf",
+     "https://flospro.s3.eu-central-1.amazonaws.com/tech-spec-prod/tech-spec-caule-bollard-2-dimmable-1-10v-f016a22bu06_us-en-US.pdf",
+     "https://flospro.s3.eu-central-1.amazonaws.com/tech-spec-prod/tech-spec-caule-bollard-2-dimmable-1-10v-f016a22bu01_us-en-US.pdf",
+     "https://flospro.s3.eu-central-1.amazonaws.com/tech-spec-prod/tech-spec-caule-bollard-1-dimmable-1-10v-f016a21bu33_us-en-US.pdf",
+     "https://flospro.s3.eu-central-1.amazonaws.com/tech-spec-prod/tech-spec-caule-bollard-1-dimmable-1-10v-f016a21bu30_us-en-US.pdf",
+     "https://flospro.s3.eu-central-1.amazonaws.com/tech-spec-prod/tech-spec-caule-bollard-1-dimmable-1-10v-f016a21bu18_us-en-US.pdf",
+     "https://flospro.s3.eu-central-1.amazonaws.com/tech-spec-prod/tech-spec-caule-bollard-1-dimmable-1-10v-f016a21bu12_us-en-US.pdf",
+     "https://flospro.s3.eu-central-1.amazonaws.com/tech-spec-prod/tech-spec-caule-bollard-1-dimmable-1-10v-f016a21bu06_us-en-US.pdf",
+     "https://flospro.s3.eu-central-1.amazonaws.com/tech-spec-prod/tech-spec-caule-bollard-1-dimmable-1-10v-f016a21bu01_us-en-US.pdf"
+    ],
+    "children": [
+     "F016A43BU33",
+     "F016A43BU30",
+     "F016A43BU18",
+     "F016A43BU12",
+     "F016A43BU06",
+     "F016A43BU01",
+     "F016A42BU33",
+     "F016A42BU30",
+     "F016A42BU18",
+     "F016A42BU12",
+     "F016A42BU06",
+     "F016A42BU01",
+     "F016A41BU33",
+     "F016A41BU30",
+     "F016A41BU18",
+     "F016A41BU12",
+     "F016A41BU06",
+     "F016A41BU01",
+     "F016A33BU33",
+     "F016A33BU30",
+     "F016A33BU18",
+     "F016A33BU12",
+     "F016A33BU06",
+     "F016A33BU01",
+     "F016A32BU33",
+     "F016A32BU30",
+     "F016A32BU18",
+     "F016A32BU12",
+     "F016A32BU06",
+     "F016A32BU01",
+     "F016A31BU33",
+     "F016A31BU30",
+     "F016A31BU18",
+     "F016A31BU12",
+     "F016A31BU06",
+     "F016A31BU01",
+     "F016A23BU33",
+     "F016A23BU30",
+     "F016A23BU18",
+     "F016A23BU12",
+     "F016A23BU06",
+     "F016A23BU01",
+     "F016A22BU33",
+     "F016A22BU30",
+     "F016A22BU18",
+     "F016A22BU12",
+     "F016A22BU06",
+     "F016A22BU01",
+     "F016A21BU33",
+     "F016A21BU30",
+     "F016A21BU18",
+     "F016A21BU12",
+     "F016A21BU06",
+     "F016A21BU01"
+    ],
+    "specs": [
+     "F016A43BU33 Caule Bollard 3 Dimmable 1-10V 5 324 4000 80 52 Dimmable 1-10V Ground",
+     "F016A43BU30 Caule Bollard 3 Dimmable 1-10V 5 324 4000 80 52 Dimmable 1-10V Ground",
+     "F016A43BU18 Caule Bollard 3 Dimmable 1-10V 5 324 4000 80 52 Dimmable 1-10V Ground",
+     "F016A43BU12 Caule Bollard 3 Dimmable 1-10V 5 324 4000 80 52 Dimmable 1-10V Ground",
+     "F016A43BU06 Caule Bollard 3 Dimmable 1-10V 5 324 4000 80 52 Dimmable 1-10V Ground",
+     "F016A43BU01 Caule Bollard 3 Dimmable 1-10V 5 324 4000 80 52 Dimmable 1-10V Ground",
+     "F016A42BU33 Caule Bollard 2 Dimmable 1-10V 5 324 4000 80 52 Dimmable 1-10V Ground",
+     "F016A42BU30 Caule Bollard 2 Dimmable 1-10V 5 324 4000 80 52 Dimmable 1-10V Ground",
+     "F016A42BU18 Caule Bollard 2 Dimmable 1-10V 5 324 4000 80 52 Dimmable 1-10V Ground",
+     "F016A42BU12 Caule Bollard 2 Dimmable 1-10V 5 324 4000 80 52 Dimmable 1-10V Ground",
+     "F016A42BU06 Caule Bollard 2 Dimmable 1-10V 5 324 4000 80 52 Dimmable 1-10V Ground",
+     "F016A42BU01 Caule Bollard 2 Dimmable 1-10V 5 324 4000 80 52 Dimmable 1-10V Ground",
+     "F016A41BU33 Caule Bollard 1 Dimmable 1-10V 5 324 4000 80 52 Dimmable 1-10V Ground",
+     "F016A41BU30 Caule Bollard 1 Dimmable 1-10V 5 324 4000 80 52 Dimmable 1-10V Ground",
+     "F016A41BU18 Caule Bollard 1 Dimmable 1-10V 5 324 4000 80 52 Dimmable 1-10V Ground",
+     "F016A41BU12 Caule Bollard 1 Dimmable 1-10V 5 324 4000 80 52 Dimmable 1-10V Ground",
+     "F016A41BU06 Caule Bollard 1 Dimmable 1-10V 5 324 4000 80 52 Dimmable 1-10V Ground",
+     "F016A41BU01 Caule Bollard 1 Dimmable 1-10V 5 324 4000 80 52 Dimmable 1-10V Ground",
+     "F016A33BU33 Caule Bollard 3 Dimmable 1-10V 5 303 3000 80 52 Dimmable 1-10V Ground",
+     "F016A33BU30 Caule Bollard 3 Dimmable 1-10V 5 303 3000 80 52 Dimmable 1-10V Ground",
+     "F016A33BU18 Caule Bollard 3 Dimmable 1-10V 5 303 3000 80 52 Dimmable 1-10V Ground",
+     "F016A33BU12 Caule Bollard 3 Dimmable 1-10V 5 303 3000 80 52 Dimmable 1-10V Ground",
+     "F016A33BU06 Caule Bollard 3 Dimmable 1-10V 5 303 3000 80 52 Dimmable 1-10V Ground",
+     "F016A33BU01 Caule Bollard 3 Dimmable 1-10V 5 303 3000 80 52 Dimmable 1-10V Ground",
+     "F016A32BU33 Caule Bollard 2 Dimmable 1-10V 5 303 3000 80 52 Dimmable 1-10V Ground",
+     "F016A32BU30 Caule Bollard 2 Dimmable 1-10V 5 303 3000 80 52 Dimmable 1-10V Ground",
+     "F016A32BU18 Caule Bollard 2 Dimmable 1-10V 5 303 3000 80 52 Dimmable 1-10V Ground",
+     "F016A32BU12 Caule Bollard 2 Dimmable 1-10V 5 303 3000 80 52 Dimmable 1-10V Ground",
+     "F016A32BU06 Caule Bollard 2 Dimmable 1-10V 5 303 3000 80 52 Dimmable 1-10V Ground",
+     "F016A32BU01 Caule Bollard 2 Dimmable 1-10V 5 303 3000 80 52 Dimmable 1-10V Ground",
+     "F016A31BU33 Caule Bollard 1 Dimmable 1-10V 5 303 3000 80 52 Dimmable 1-10V Ground",
+     "F016A31BU30 Caule Bollard 1 Dimmable 1-10V 5 303 3000 80 52 Dimmable 1-10V Ground",
+     "F016A31BU18 Caule Bollard 1 Dimmable 1-10V 5 303 3000 80 52 Dimmable 1-10V Ground",
+     "F016A31BU12 Caule Bollard 1 Dimmable 1-10V 5 303 3000 80 52 Dimmable 1-10V Ground",
+     "F016A31BU06 Caule Bollard 1 Dimmable 1-10V 5 303 3000 80 52 Dimmable 1-10V Ground",
+     "F016A31BU01 Caule Bollard 1 Dimmable 1-10V 5 303 3000 80 52 Dimmable 1-10V Ground",
+     "F016A23BU33 Caule Bollard 3 Dimmable 1-10V 5 282 2700 80 52 Dimmable 1-10V Ground",
+     "F016A23BU30 Caule Bollard 3 Dimmable 1-10V 5 282 2700 80 52 Dimmable 1-10V Ground",
+     "F016A23BU18 Caule Bollard 3 Dimmable 1-10V 5 282 2700 80 52 Dimmable 1-10V Ground",
+     "F016A23BU12 Caule Bollard 3 Dimmable 1-10V 5 282 2700 80 52 Dimmable 1-10V Ground",
+     "F016A23BU06 Caule Bollard 3 Dimmable 1-10V 5 282 2700 80 52 Dimmable 1-10V Ground",
+     "F016A23BU01 Caule Bollard 3 Dimmable 1-10V 5 282 2700 80 52 Dimmable 1-10V Ground",
+     "F016A22BU33 Caule Bollard 2 Dimmable 1-10V 5 282 2700 80 52 Dimmable 1-10V Ground",
+     "F016A22BU30 Caule Bollard 2 Dimmable 1-10V 5 282 2700 80 52 Dimmable 1-10V Ground",
+     "F016A22BU18 Caule Bollard 2 Dimmable 1-10V 5 282 2700 80 52 Dimmable 1-10V Ground",
+     "F016A22BU12 Caule Bollard 2 Dimmable 1-10V 5 282 2700 80 52 Dimmable 1-10V Ground",
+     "F016A22BU06 Caule Bollard 2 Dimmable 1-10V 5 282 2700 80 52 Dimmable 1-10V Ground",
+     "F016A22BU01 Caule Bollard 2 Dimmable 1-10V 5 282 2700 80 52 Dimmable 1-10V Ground",
+     "F016A21BU33 Caule Bollard 1 Dimmable 1-10V 5 282 2700 80 52 Dimmable 1-10V Ground",
+     "F016A21BU30 Caule Bollard 1 Dimmable 1-10V 5 282 2700 80 52 Dimmable 1-10V Ground",
+     "F016A21BU18 Caule Bollard 1 Dimmable 1-10V 5 282 2700 80 52 Dimmable 1-10V Ground",
+     "F016A21BU12 Caule Bollard 1 Dimmable 1-10V 5 282 2700 80 52 Dimmable 1-10V Ground",
+     "F016A21BU06 Caule Bollard 1 Dimmable 1-10V 5 282 2700 80 52 Dimmable 1-10V Ground",
+     "F016A21BU01 Caule Bollard 1 Dimmable 1-10V 5 282 2700 80 52 Dimmable 1-10V Ground"
+    ]
+   },
+   "trace": {
+    "name": [
+     "read ok"
+    ],
+    "category": [
+     "read ok"
+    ],
+    "image": [
+     "read ok"
+    ],
+    "spec_sheet": [
+     "read ok"
+    ],
+    "children": [
+     "read ok"
+    ],
+    "specs": [
+     "read ok"
+    ]
+   },
+   "spec_source": {
+    "source": "linked_spec_sheet_unproven",
+    "url": "https://flospro.s3.eu-central-1.amazonaws.com/tech-spec-prod/tech-spec-caule-bollard-3-dimmable-1-10v-f016a43bu33_us-en-US.pdf"
+   },
+   "family": {
+    "kind": "listed",
+    "children": [
+     {
+      "code": "",
+      "url": "F016A43BU33"
+     },
+     {
+      "code": "",
+      "url": "F016A43BU30"
+     },
+     {
+      "code": "",
+      "url": "F016A43BU18"
+     },
+     {
+      "code": "",
+      "url": "F016A43BU12"
+     },
+     {
+      "code": "",
+      "url": "F016A43BU06"
+     },
+     {
+      "code": "",
+      "url": "F016A43BU01"
+     },
+     {
+      "code": "",
+      "url": "F016A42BU33"
+     },
+     {
+      "code": "",
+      "url": "F016A42BU30"
+     },
+     {
+      "code": "",
+      "url": "F016A42BU18"
+     },
+     {
+      "code": "",
+      "url": "F016A42BU12"
+     },
+     {
+      "code": "",
+      "url": "F016A42BU06"
+     },
+     {
+      "code": "",
+      "url": "F016A42BU01"
+     },
+     {
+      "code": "",
+      "url": "F016A41BU33"
+     },
+     {
+      "code": "",
+      "url": "F016A41BU30"
+     },
+     {
+      "code": "",
+      "url": "F016A41BU18"
+     },
+     {
+      "code": "",
+      "url": "F016A41BU12"
+     },
+     {
+      "code": "",
+      "url": "F016A41BU06"
+     },
+     {
+      "code": "",
+      "url": "F016A41BU01"
+     },
+     {
+      "code": "",
+      "url": "F016A33BU33"
+     },
+     {
+      "code": "",
+      "url": "F016A33BU30"
+     },
+     {
+      "code": "",
+      "url": "F016A33BU18"
+     },
+     {
+      "code": "",
+      "url": "F016A33BU12"
+     },
+     {
+      "code": "",
+      "url": "F016A33BU06"
+     },
+     {
+      "code": "",
+      "url": "F016A33BU01"
+     },
+     {
+      "code": "",
+      "url": "F016A32BU33"
+     },
+     {
+      "code": "",
+      "url": "F016A32BU30"
+     },
+     {
+      "code": "",
+      "url": "F016A32BU18"
+     },
+     {
+      "code": "",
+      "url": "F016A32BU12"
+     },
+     {
+      "code": "",
+      "url": "F016A32BU06"
+     },
+     {
+      "code": "",
+      "url": "F016A32BU01"
+     },
+     {
+      "code": "",
+      "url": "F016A31BU33"
+     },
+     {
+      "code": "",
+      "url": "F016A31BU30"
+     },
+     {
+      "code": "",
+      "url": "F016A31BU18"
+     },
+     {
+      "code": "",
+      "url": "F016A31BU12"
+     },
+     {
+      "code": "",
+      "url": "F016A31BU06"
+     },
+     {
+      "code": "",
+      "url": "F016A31BU01"
+     },
+     {
+      "code": "",
+      "url": "F016A23BU33"
+     },
+     {
+      "code": "",
+      "url": "F016A23BU30"
+     },
+     {
+      "code": "",
+      "url": "F016A23BU18"
+     },
+     {
+      "code": "",
+      "url": "F016A23BU12"
+     },
+     {
+      "code": "",
+      "url": "F016A23BU06"
+     },
+     {
+      "code": "",
+      "url": "F016A23BU01"
+     },
+     {
+      "code": "",
+      "url": "F016A22BU33"
+     },
+     {
+      "code": "",
+      "url": "F016A22BU30"
+     },
+     {
+      "code": "",
+      "url": "F016A22BU18"
+     },
+     {
+      "code": "",
+      "url": "F016A22BU12"
+     },
+     {
+      "code": "",
+      "url": "F016A22BU06"
+     },
+     {
+      "code": "",
+      "url": "F016A22BU01"
+     },
+     {
+      "code": "",
+      "url": "F016A21BU33"
+     },
+     {
+      "code": "",
+      "url": "F016A21BU30"
+     },
+     {
+      "code": "",
+      "url": "F016A21BU18"
+     },
+     {
+      "code": "",
+      "url": "F016A21BU12"
+     },
+     {
+      "code": "",
+      "url": "F016A21BU06"
+     },
+     {
+      "code": "",
+      "url": "F016A21BU01"
+     }
+    ]
+   }
+  },
+  {
+   "url": "https://professional.flos.com/en-US/us/model/miss-k-model343/",
+   "variant": "model",
+   "children_kind": "listed",
+   "fields": {
+    "name": [
+     "Miss K"
+    ],
+    "category": [
+     "Table"
+    ],
+    "image": [
+     "https://flos-assets.imgix.net/family-import/P_Md_E-Miss-K-Flos-Decorative-still-life.jpg?fp-x=0.50&fp-y=0.50&w=2440&h=1640&fm=jpeg&fit=crop"
+    ],
+    "spec_sheet": [
+     "https://flospro.s3.eu-central-1.amazonaws.com/tech-spec-prod/tech-spec-miss-k-fu625578_us-en-US.pdf",
+     "https://flospro.s3.eu-central-1.amazonaws.com/tech-spec-prod/tech-spec-miss-k-fu625530_us-en-US.pdf",
+     "https://flospro.s3.eu-central-1.amazonaws.com/tech-spec-prod/tech-spec-miss-k-fu625507_us-en-US.pdf",
+     "https://flospro.s3.eu-central-1.amazonaws.com/tech-spec-prod/tech-spec-miss-k-fu625500_us-en-US.pdf"
+    ],
+    "children": [
+     "FU625578",
+     "FU625530",
+     "FU625507",
+     "FU625500"
+    ],
+    "specs": [
+     "FU625578 Miss K 100 - - - - - Table",
+     "FU625530 Miss K 100 - - - - - Table",
+     "FU625507 Miss K 100 - - - - - Table",
+     "FU625500 Miss K 100 - - - - - Table"
+    ]
+   },
+   "trace": {
+    "name": [
+     "read ok"
+    ],
+    "category": [
+     "read ok"
+    ],
+    "image": [
+     "read ok"
+    ],
+    "spec_sheet": [
+     "read ok"
+    ],
+    "children": [
+     "read ok"
+    ],
+    "specs": [
+     "read ok"
+    ]
+   },
+   "spec_source": {
+    "source": "linked_spec_sheet_unproven",
+    "url": "https://flospro.s3.eu-central-1.amazonaws.com/tech-spec-prod/tech-spec-miss-k-fu625578_us-en-US.pdf"
+   },
+   "family": {
+    "kind": "listed",
+    "children": [
+     {
+      "code": "",
+      "url": "FU625578"
+     },
+     {
+      "code": "",
+      "url": "FU625530"
+     },
+     {
+      "code": "",
+      "url": "FU625507"
+     },
+     {
+      "code": "",
+      "url": "FU625500"
+     }
+    ]
+   }
+  },
+  {
+   "url": "https://professional.flos.com/en-US/us/model/ut-downlight-86-model31/",
+   "variant": "model",
+   "children_kind": "listed",
+   "fields": {
+    "name": [
+     "UT Downlight Ø86"
+    ],
+    "category": [
+     "Downlights"
+    ],
+    "image": [
+     "https://flos-assets.imgix.net/P_Md_E-UT-Downlight-86-Flos-Architectural-still-life.jpg?fp-x=0.50&fp-y=0.50&w=2440&h=1640&fm=jpeg&fit=crop"
+    ],
+    "spec_sheet": [
+     "https://flospro.s3.eu-central-1.amazonaws.com/tech-spec-prod/tech-spec-ut-downlight-trim-86-09.4918.30a9s_us-en-US.pdf",
+     "https://flospro.s3.eu-central-1.amazonaws.com/tech-spec-prod/tech-spec-ut-downlight-trim-86-09.4918.14a9s_us-en-US.pdf",
+     "https://flospro.s3.eu-central-1.amazonaws.com/tech-spec-prod/tech-spec-ut-downlight-trim-86-09.4917.30a9s_us-en-US.pdf",
+     "https://flospro.s3.eu-central-1.amazonaws.com/tech-spec-prod/tech-spec-ut-downlight-trim-86-09.4917.14a9s_us-en-US.pdf",
+     "https://flospro.s3.eu-central-1.amazonaws.com/tech-spec-prod/tech-spec-ut-downlight-trim-86-09.4916.30a9s_us-en-US.pdf",
+     "https://flospro.s3.eu-central-1.amazonaws.com/tech-spec-prod/tech-spec-ut-downlight-trim-86-09.4916.14a9s_us-en-US.pdf",
+     "https://flospro.s3.eu-central-1.amazonaws.com/tech-spec-prod/tech-spec-ut-downlight-trim-86-09.4915.30a9s_us-en-US.pdf",
+     "https://flospro.s3.eu-central-1.amazonaws.com/tech-spec-prod/tech-spec-ut-downlight-trim-86-09.4915.14a9s_us-en-US.pdf",
+     "https://flospro.s3.eu-central-1.amazonaws.com/tech-spec-prod/tech-spec-ut-downlight-trim-86-09.4914.30a9s_us-en-US.pdf",
+     "https://flospro.s3.eu-central-1.amazonaws.com/tech-spec-prod/tech-spec-ut-downlight-trim-86-09.4914.14a9s_us-en-US.pdf",
+     "https://flospro.s3.eu-central-1.amazonaws.com/tech-spec-prod/tech-spec-ut-downlight-trim-86-09.4913.30a9s_us-en-US.pdf",
+     "https://flospro.s3.eu-central-1.amazonaws.com/tech-spec-prod/tech-spec-ut-downlight-trim-86-09.4913.14a9s_us-en-US.pdf",
+     "https://flospro.s3.eu-central-1.amazonaws.com/tech-spec-prod/tech-spec-ut-downlight-trim-86-09.4912.30a9s_us-en-US.pdf",
+     "https://flospro.s3.eu-central-1.amazonaws.com/tech-spec-prod/tech-spec-ut-downlight-trim-86-09.4912.14a9s_us-en-US.pdf",
+     "https://flospro.s3.eu-central-1.amazonaws.com/tech-spec-prod/tech-spec-ut-downlight-trim-86-09.4911.30a9s_us-en-US.pdf",
+     "https://flospro.s3.eu-central-1.amazonaws.com/tech-spec-prod/tech-spec-ut-downlight-trim-86-09.4911.14a9s_us-en-US.pdf",
+     "https://flospro.s3.eu-central-1.amazonaws.com/tech-spec-prod/tech-spec-ut-downlight-trim-86-09.4910.30a9s_us-en-US.pdf",
+     "https://flospro.s3.eu-central-1.amazonaws.com/tech-spec-prod/tech-spec-ut-downlight-trim-86-09.4910.14a9s_us-en-US.pdf",
+     "https://flospro.s3.eu-central-1.amazonaws.com/tech-spec-prod/tech-spec-ut-downlight-no-trim-86-09.4927.30ags_us-en-US.pdf",
+     "https://flospro.s3.eu-central-1.amazonaws.com/tech-spec-prod/tech-spec-ut-downlight-no-trim-86-09.4927.14ags_us-en-US.pdf",
+     "https://flospro.s3.eu-central-1.amazonaws.com/tech-spec-prod/tech-spec-ut-downlight-no-trim-86-09.4926.30ags_us-en-US.pdf",
+     "https://flospro.s3.eu-central-1.amazonaws.com/tech-spec-prod/tech-spec-ut-downlight-no-trim-86-09.4926.14ags_us-en-US.pdf",
+     "https://flospro.s3.eu-central-1.amazonaws.com/tech-spec-prod/tech-spec-ut-downlight-no-trim-86-09.4925.30ags_us-en-US.pdf",
+     "https://flospro.s3.eu-central-1.amazonaws.com/tech-spec-prod/tech-spec-ut-downlight-no-trim-86-09.4925.14ags_us-en-US.pdf",
+     "https://flospro.s3.eu-central-1.amazonaws.com/tech-spec-prod/tech-spec-ut-downlight-no-trim-86-09.4924.30ags_us-en-US.pdf",
+     "https://flospro.s3.eu-central-1.amazonaws.com/tech-spec-prod/tech-spec-ut-downlight-no-trim-86-09.4924.14ags_us-en-US.pdf",
+     "https://flospro.s3.eu-central-1.amazonaws.com/tech-spec-prod/tech-spec-ut-downlight-no-trim-86-09.4923.30ags_us-en-US.pdf",
+     "https://flospro.s3.eu-central-1.amazonaws.com/tech-spec-prod/tech-spec-ut-downlight-no-trim-86-09.4923.14ags_us-en-US.pdf",
+     "https://flospro.s3.eu-central-1.amazonaws.com/tech-spec-prod/tech-spec-ut-downlight-no-trim-86-09.4922.30ags_us-en-US.pdf",
+     "https://flospro.s3.eu-central-1.amazonaws.com/tech-spec-prod/tech-spec-ut-downlight-no-trim-86-09.4922.14ags_us-en-US.pdf",
+     "https://flospro.s3.eu-central-1.amazonaws.com/tech-spec-prod/tech-spec-ut-downlight-no-trim-86-09.4921.30ags_us-en-US.pdf",
+     "https://flospro.s3.eu-central-1.amazonaws.com/tech-spec-prod/tech-spec-ut-downlight-no-trim-86-09.4921.14ags_us-en-US.pdf",
+     "https://flospro.s3.eu-central-1.amazonaws.com/tech-spec-prod/tech-spec-ut-downlight-no-trim-86-09.4920.30ags_us-en-US.pdf",
+     "https://flospro.s3.eu-central-1.amazonaws.com/tech-spec-prod/tech-spec-ut-downlight-no-trim-86-09.4920.14ags_us-en-US.pdf",
+     "https://flospro.s3.eu-central-1.amazonaws.com/tech-spec-prod/tech-spec-ut-downlight-no-trim-86-09.4919.30ags_us-en-US.pdf",
+     "https://flospro.s3.eu-central-1.amazonaws.com/tech-spec-prod/tech-spec-ut-downlight-no-trim-86-09.4919.14ags_us-en-US.pdf"
+    ],
+    "children": [
+     "09.4918.30A9S",
+     "09.4918.14A9S",
+     "09.4917.30A9S",
+     "09.4917.14A9S",
+     "09.4916.30A9S",
+     "09.4916.14A9S",
+     "09.4915.30A9S",
+     "09.4915.14A9S",
+     "09.4914.30A9S",
+     "09.4914.14A9S",
+     "09.4913.30A9S",
+     "09.4913.14A9S",
+     "09.4912.30A9S",
+     "09.4912.14A9S",
+     "09.4911.30A9S",
+     "09.4911.14A9S",
+     "09.4910.30A9S",
+     "09.4910.14A9S",
+     "09.4927.30AGS",
+     "09.4927.14AGS",
+     "09.4926.30AGS",
+     "09.4926.14AGS",
+     "09.4925.30AGS",
+     "09.4925.14AGS",
+     "09.4924.30AGS",
+     "09.4924.14AGS",
+     "09.4923.30AGS",
+     "09.4923.14AGS",
+     "09.4922.30AGS",
+     "09.4922.14AGS",
+     "09.4921.30AGS",
+     "09.4921.14AGS",
+     "09.4920.30AGS",
+     "09.4920.14AGS",
+     "09.4919.30AGS",
+     "09.4919.14AGS"
+    ],
+    "specs": [
+     "09.4918.30A9S UT Downlight Trim Ø 86 27 1768 4000 90 37 - Ceiling recessed",
+     "09.4918.14A9S UT Downlight Trim Ø 86 27 1768 4000 90 37 - Ceiling recessed",
+     "09.4917.30A9S UT Downlight Trim Ø 86 27 1855 4000 90 24 - Ceiling recessed",
+     "09.4917.14A9S UT Downlight Trim Ø 86 27 1855 4000 90 24 - Ceiling recessed",
+     "09.4916.30A9S UT Downlight Trim Ø 86 27 1945 4000 90 12 - Ceiling recessed",
+     "09.4916.14A9S UT Downlight Trim Ø 86 27 1945 4000 90 12 - Ceiling recessed",
+     "09.4915.30A9S UT Downlight Trim Ø 86 27 1697 3000 90 37 - Ceiling recessed",
+     "09.4915.14A9S UT Downlight Trim Ø 86 27 1697 3000 90 37 - Ceiling recessed",
+     "09.4914.30A9S UT Downlight Trim Ø 86 27 1781 3000 90 24 - Ceiling recessed",
+     "09.4914.14A9S UT Downlight Trim Ø 86 27 1781 3000 90 24 - Ceiling recessed",
+     "09.4913.30A9S UT Downlight Trim Ø 86 27 1867 3000 90 12 - Ceiling recessed",
+     "09.4913.14A9S UT Downlight Trim Ø 86 27 1867 3000 90 12 - Ceiling recessed",
+     "09.4912.30A9S UT Downlight Trim Ø 86 27 2053 3000 80 37 - Ceiling recessed",
+     "09.4912.14A9S UT Downlight Trim Ø 86 27 2053 3000 80 37 - Ceiling recessed",
+     "09.4911.30A9S UT Downlight Trim Ø 86 27 2155 3000 80 24 - Ceiling recessed",
+     "09.4911.14A9S UT Downlight Trim Ø 86 27 2155 3000 80 24 - Ceiling recessed",
+     "09.4910.30A9S UT Downlight Trim Ø 86 27 2259 3000 80 12 - Ceiling recessed",
+     "09.4910.14A9S UT Downlight Trim Ø 86 27 2259 3000 80 12 - Ceiling recessed",
+     "09.4927.30AGS UT Downlight No Trim Ø 86 27 1768 4000 90 37 - Ceiling recessed",
+     "09.4927.14AGS UT Downlight No Trim Ø 86 27 1768 4000 90 37 - Ceiling recessed",
+     "09.4926.30AGS UT Downlight No Trim Ø 86 27 1855 4000 90 24 - Ceiling recessed",
+     "09.4926.14AGS UT Downlight No Trim Ø 86 27 1855 4000 90 24 - Ceiling recessed",
+     "09.4925.30AGS UT Downlight No Trim Ø 86 27 1945 4000 90 12 - Ceiling recessed",
+     "09.4925.14AGS UT Downlight No Trim Ø 86 27 1945 4000 90 12 - Ceiling recessed",
+     "09.4924.30AGS UT Downlight No Trim Ø 86 27 1697 3000 90 37 - Ceiling recessed",
+     "09.4924.14AGS UT Downlight No Trim Ø 86 27 1697 3000 90 37 - Ceiling recessed",
+     "09.4923.30AGS UT Downlight No Trim Ø 86 27 1781 3000 90 24 - Ceiling recessed",
+     "09.4923.14AGS UT Downlight No Trim Ø 86 27 1781 3000 90 24 - Ceiling recessed",
+     "09.4922.30AGS UT Downlight No Trim Ø 86 27 1867 3000 90 12 - Ceiling recessed",
+     "09.4922.14AGS UT Downlight No Trim Ø 86 27 1867 3000 90 12 - Ceiling recessed",
+     "09.4921.30AGS UT Downlight No Trim Ø 86 27 2053 3000 80 37 - Ceiling recessed",
+     "09.4921.14AGS UT Downlight No Trim Ø 86 27 2053 3000 80 37 - Ceiling recessed",
+     "09.4920.30AGS UT Downlight No Trim Ø 86 27 2155 3000 80 24 - Ceiling recessed",
+     "09.4920.14AGS UT Downlight No Trim Ø 86 27 2155 3000 80 24 - Ceiling recessed",
+     "09.4919.30AGS UT Downlight No Trim Ø 86 27 2259 3000 80 12 - Ceiling recessed",
+     "09.4919.14AGS UT Downlight No Trim Ø 86 27 2259 3000 80 12 - Ceiling recessed"
+    ]
+   },
+   "trace": {
+    "name": [
+     "read ok"
+    ],
+    "category": [
+     "read ok"
+    ],
+    "image": [
+     "read ok"
+    ],
+    "spec_sheet": [
+     "read ok"
+    ],
+    "children": [
+     "read ok"
+    ],
+    "specs": [
+     "read ok"
+    ]
+   },
+   "spec_source": {
+    "source": "linked_spec_sheet_unproven",
+    "url": "https://flospro.s3.eu-central-1.amazonaws.com/tech-spec-prod/tech-spec-ut-downlight-trim-86-09.4918.30a9s_us-en-US.pdf"
+   },
+   "family": {
+    "kind": "listed",
+    "children": [
+     {
+      "code": "",
+      "url": "09.4918.30A9S"
+     },
+     {
+      "code": "",
+      "url": "09.4918.14A9S"
+     },
+     {
+      "code": "",
+      "url": "09.4917.30A9S"
+     },
+     {
+      "code": "",
+      "url": "09.4917.14A9S"
+     },
+     {
+      "code": "",
+      "url": "09.4916.30A9S"
+     },
+     {
+      "code": "",
+      "url": "09.4916.14A9S"
+     },
+     {
+      "code": "",
+      "url": "09.4915.30A9S"
+     },
+     {
+      "code": "",
+      "url": "09.4915.14A9S"
+     },
+     {
+      "code": "",
+      "url": "09.4914.30A9S"
+     },
+     {
+      "code": "",
+      "url": "09.4914.14A9S"
+     },
+     {
+      "code": "",
+      "url": "09.4913.30A9S"
+     },
+     {
+      "code": "",
+      "url": "09.4913.14A9S"
+     },
+     {
+      "code": "",
+      "url": "09.4912.30A9S"
+     },
+     {
+      "code": "",
+      "url": "09.4912.14A9S"
+     },
+     {
+      "code": "",
+      "url": "09.4911.30A9S"
+     },
+     {
+      "code": "",
+      "url": "09.4911.14A9S"
+     },
+     {
+      "code": "",
+      "url": "09.4910.30A9S"
+     },
+     {
+      "code": "",
+      "url": "09.4910.14A9S"
+     },
+     {
+      "code": "",
+      "url": "09.4927.30AGS"
+     },
+     {
+      "code": "",
+      "url": "09.4927.14AGS"
+     },
+     {
+      "code": "",
+      "url": "09.4926.30AGS"
+     },
+     {
+      "code": "",
+      "url": "09.4926.14AGS"
+     },
+     {
+      "code": "",
+      "url": "09.4925.30AGS"
+     },
+     {
+      "code": "",
+      "url": "09.4925.14AGS"
+     },
+     {
+      "code": "",
+      "url": "09.4924.30AGS"
+     },
+     {
+      "code": "",
+      "url": "09.4924.14AGS"
+     },
+     {
+      "code": "",
+      "url": "09.4923.30AGS"
+     },
+     {
+      "code": "",
+      "url": "09.4923.14AGS"
+     },
+     {
+      "code": "",
+      "url": "09.4922.30AGS"
+     },
+     {
+      "code": "",
+      "url": "09.4922.14AGS"
+     },
+     {
+      "code": "",
+      "url": "09.4921.30AGS"
+     },
+     {
+      "code": "",
+      "url": "09.4921.14AGS"
+     },
+     {
+      "code": "",
+      "url": "09.4920.30AGS"
+     },
+     {
+      "code": "",
+      "url": "09.4920.14AGS"
+     },
+     {
+      "code": "",
+      "url": "09.4919.30AGS"
+     },
+     {
+      "code": "",
+      "url": "09.4919.14AGS"
+     }
+    ]
+   }
+  },
+  {
+   "url": "https://professional.flos.com/en-US/us/model/clessidra-model291/",
+   "variant": "model",
+   "children_kind": "listed",
+   "fields": {
+    "name": [
+     "Clessidra"
+    ],
+    "category": [
+     "Wall/Ceiling"
+    ],
+    "image": [
+     "https://flos-assets.imgix.net/family-import/P_Md_E-Clessidra-Flos-Decorative-still-life.jpg?fp-x=0.50&fp-y=0.50&w=2440&h=1640&fm=jpeg&fit=crop"
+    ],
+    "spec_sheet": [
+     "https://flospro.s3.eu-central-1.amazonaws.com/tech-spec-prod/tech-spec-clessidra-4040-fu158418_us-en-US.pdf",
+     "https://flospro.s3.eu-central-1.amazonaws.com/tech-spec-prod/tech-spec-clessidra-4040-fu158409_us-en-US.pdf",
+     "https://flospro.s3.eu-central-1.amazonaws.com/tech-spec-prod/tech-spec-clessidra-4040-fu158406_us-en-US.pdf",
+     "https://flospro.s3.eu-central-1.amazonaws.com/tech-spec-prod/tech-spec-clessidra-2020-fu158318_us-en-US.pdf",
+     "https://flospro.s3.eu-central-1.amazonaws.com/tech-spec-prod/tech-spec-clessidra-2020-fu158309_us-en-US.pdf",
+     "https://flospro.s3.eu-central-1.amazonaws.com/tech-spec-prod/tech-spec-clessidra-2020-fu158306_us-en-US.pdf"
+    ],
+    "children": [
+     "FU158418",
+     "FU158409",
+     "FU158406",
+     "FU158318",
+     "FU158309",
+     "FU158306"
+    ],
+    "specs": [
+     "FU158418 Clessidra 40°+40° 10 601 3000 - - Non Dimmable Wall",
+     "FU158409 Clessidra 40°+40° 10 601 3000 - - Non Dimmable Wall",
+     "FU158406 Clessidra 40°+40° 10 601 3000 - - Non Dimmable Wall",
+     "FU158318 Clessidra 20°+20° 10 637 3000 - - Non Dimmable Wall",
+     "FU158309 Clessidra 20°+20° 10 637 3000 - - Non Dimmable Wall",
+     "FU158306 Clessidra 20°+20° 10 637 3000 - - Non Dimmable Wall"
+    ]
+   },
+   "trace": {
+    "name": [
+     "read ok"
+    ],
+    "category": [
+     "read ok"
+    ],
+    "image": [
+     "read ok"
+    ],
+    "spec_sheet": [
+     "read ok"
+    ],
+    "children": [
+     "read ok"
+    ],
+    "specs": [
+     "read ok"
+    ]
+   },
+   "spec_source": {
+    "source": "linked_spec_sheet_unproven",
+    "url": "https://flospro.s3.eu-central-1.amazonaws.com/tech-spec-prod/tech-spec-clessidra-4040-fu158418_us-en-US.pdf"
+   },
+   "family": {
+    "kind": "listed",
+    "children": [
+     {
+      "code": "",
+      "url": "FU158418"
+     },
+     {
+      "code": "",
+      "url": "FU158409"
+     },
+     {
+      "code": "",
+      "url": "FU158406"
+     },
+     {
+      "code": "",
+      "url": "FU158318"
+     },
+     {
+      "code": "",
+      "url": "FU158309"
+     },
+     {
+      "code": "",
+      "url": "FU158306"
+     }
+    ]
+   }
+  },
+  {
+   "url": "https://professional.flos.com/en-US/us/model/spot-module-model141/",
+   "variant": "model",
+   "children_kind": "listed",
+   "fields": {
+    "name": [
+     "Spot Module"
+    ],
+    "category": [
+     "Systems"
+    ],
+    "image": [
+     "https://flos-assets.imgix.net/family-import/P_Md_E-The-Running-Magnet-Spot-Module-Flos-Architectural-still-life.jpg?fp-x=0.50&fp-y=0.50&w=2440&h=1640&fm=jpeg&fit=crop"
+    ],
+    "spec_sheet": [
+     "https://flospro.s3.eu-central-1.amazonaws.com/tech-spec-prod/tech-spec-spot-module-dali-version-03.6303.14cdd_us-en-US.pdf",
+     "https://flospro.s3.eu-central-1.amazonaws.com/tech-spec-prod/tech-spec-spot-module-0-10v-dimming-03.6303.14b9v_us-en-US.pdf",
+     "https://flospro.s3.eu-central-1.amazonaws.com/tech-spec-prod/tech-spec-spot-module-on-board-dimmer-03.6303.14b90_us-en-US.pdf",
+     "https://flospro.s3.eu-central-1.amazonaws.com/tech-spec-prod/tech-spec-spot-module-dali-version-03.6302.14cdd_us-en-US.pdf",
+     "https://flospro.s3.eu-central-1.amazonaws.com/tech-spec-prod/tech-spec-spot-module-0-10v-dimming-03.6302.14b9v_us-en-US.pdf",
+     "https://flospro.s3.eu-central-1.amazonaws.com/tech-spec-prod/tech-spec-spot-module-on-board-dimmer-03.6302.14b90_us-en-US.pdf"
+    ],
+    "children": [
+     "03.6303.14CDD",
+     "03.6303.14B9V",
+     "03.6303.14B90",
+     "03.6302.14CDD",
+     "03.6302.14B9V",
+     "03.6302.14B90"
+    ],
+    "specs": [
+     "03.6303.14CDD Spot Module Dali Version 8 403 2700 90 14 Dimmable DALI 2 Track",
+     "03.6303.14B9V Spot Module 0-10V Dimming 8 403 2700 90 14 Dimmable 0-10V Track",
+     "03.6303.14B90 Spot Module On Board Dimmer 8 403 2700 90 14 Dimmer on board Track",
+     "03.6302.14CDD Spot Module Dali Version 8 418 3000 90 14 Dimmable DALI 2 Track",
+     "03.6302.14B9V Spot Module 0-10V Dimming 8 418 3000 90 14 Dimmable 0-10V Track",
+     "03.6302.14B90 Spot Module On Board Dimmer 8 418 3000 90 14 Dimmer on board Track"
+    ]
+   },
+   "trace": {
+    "name": [
+     "read ok"
+    ],
+    "category": [
+     "read ok"
+    ],
+    "image": [
+     "read ok"
+    ],
+    "spec_sheet": [
+     "read ok"
+    ],
+    "children": [
+     "read ok"
+    ],
+    "specs": [
+     "read ok"
+    ]
+   },
+   "spec_source": {
+    "source": "linked_spec_sheet_unproven",
+    "url": "https://flospro.s3.eu-central-1.amazonaws.com/tech-spec-prod/tech-spec-spot-module-dali-version-03.6303.14cdd_us-en-US.pdf"
+   },
+   "family": {
+    "kind": "listed",
+    "children": [
+     {
+      "code": "",
+      "url": "03.6303.14CDD"
+     },
+     {
+      "code": "",
+      "url": "03.6303.14B9V"
+     },
+     {
+      "code": "",
+      "url": "03.6303.14B90"
+     },
+     {
+      "code": "",
+      "url": "03.6302.14CDD"
+     },
+     {
+      "code": "",
+      "url": "03.6302.14B9V"
+     },
+     {
+      "code": "",
+      "url": "03.6302.14B90"
+     }
+    ]
+   }
+  },
+  {
+   "url": "https://professional.flos.com/en-US/us/model/channel-70-140-model91/",
+   "variant": "model",
+   "children_kind": "listed",
+   "fields": {
+    "name": [
+     "Channel 70/140"
+    ],
+    "category": [
+     "Systems"
+    ],
+    "image": [
+     "https://flos-assets.imgix.net/P_Md_E-Light-Cut-Mini-Channel-70-140-Flos-Architectural-still-life_I.jpg?fp-x=0.50&fp-y=0.50&w=2440&h=2440&fm=jpeg&fit=crop"
+    ],
+    "spec_sheet": [
+     "https://flospro.s3.eu-central-1.amazonaws.com/tech-spec-prod/tech-spec-light-cut-mini-aluminium-profile-2-unit-kit-2000-mm.-channel-70-140-installation.-5-8-ceiling-08.8721.30.90_us-en-US.pdf",
+     "https://flospro.s3.eu-central-1.amazonaws.com/tech-spec-prod/tech-spec-light-cut-mini-aluminium-profile-2-unit-kit-2000-mm.-channel-70-140-installation.-5-8-ceiling-08.8721.14.90_us-en-US.pdf",
+     "https://flospro.s3.eu-central-1.amazonaws.com/tech-spec-prod/tech-spec-light-cut-mini-aluminium-profile-2-unit-kit-1000-mm.-channel-70-140-installation.-5-8-ceiling-08.8720.30.90_us-en-US.pdf",
+     "https://flospro.s3.eu-central-1.amazonaws.com/tech-spec-prod/tech-spec-light-cut-mini-aluminium-profile-2-unit-kit-1000-mm.-channel-70-140-installation.-5-8-ceiling-08.8720.14.90_us-en-US.pdf",
+     "https://flospro.s3.eu-central-1.amazonaws.com/tech-spec-prod/tech-spec-light-cut-mini-endcap.-channel-140-installation-08.8706.30.90_us-en-US.pdf",
+     "https://flospro.s3.eu-central-1.amazonaws.com/tech-spec-prod/tech-spec-light-cut-mini-endcap.-channel-140-installation-08.8706.14.90_us-en-US.pdf",
+     "https://flospro.s3.eu-central-1.amazonaws.com/tech-spec-prod/tech-spec-light-cut-mini-endcap.-channel-70-installation.-5-8-ceiling-08.8705.30.90_us-en-US.pdf",
+     "https://flospro.s3.eu-central-1.amazonaws.com/tech-spec-prod/tech-spec-light-cut-mini-endcap.-channel-70-installation.-5-8-ceiling-08.8705.14.90_us-en-US.pdf",
+     "https://flospro.s3.eu-central-1.amazonaws.com/tech-spec-prod/tech-spec-light-cut-mini-corner.-channel-140-installation-08.8708.30.90_us-en-US.pdf",
+     "https://flospro.s3.eu-central-1.amazonaws.com/tech-spec-prod/tech-spec-light-cut-mini-corner.-channel-140-installation-08.8708.14.90_us-en-US.pdf",
+     "https://flospro.s3.eu-central-1.amazonaws.com/tech-spec-prod/tech-spec-light-cut-mini-corner.-channel-70-installation.-5-8-ceiling-08.8707.30.90_us-en-US.pdf",
+     "https://flospro.s3.eu-central-1.amazonaws.com/tech-spec-prod/tech-spec-light-cut-mini-corner.-channel-70-installation.-5-8-ceiling-08.8707.14.90_us-en-US.pdf"
+    ],
+    "children": [
+     "08.8721.30.90",
+     "08.8721.14.90",
+     "08.8720.30.90",
+     "08.8720.14.90",
+     "08.8706.30.90",
+     "08.8706.14.90",
+     "08.8705.30.90",
+     "08.8705.14.90",
+     "08.8708.30.90",
+     "08.8708.14.90",
+     "08.8707.30.90",
+     "08.8707.14.90"
+    ],
+    "specs": [
+     "08.8721.30.90 Light Cut Mini Aluminium Profile 2 unit kit/2000 mm. Channel 70/140 Installation. 5/8\" Ceiling - - - - Ceiling recessed",
+     "08.8721.14.90 Light Cut Mini Aluminium Profile 2 unit kit/2000 mm. Channel 70/140 Installation. 5/8\" Ceiling - - - - Ceiling recessed",
+     "08.8720.30.90 Light Cut Mini Aluminium Profile 2 unit kit/1000 mm. Channel 70/140 Installation. 5/8\" Ceiling - - - - Ceiling recessed",
+     "08.8720.14.90 Light Cut Mini Aluminium Profile 2 unit kit/1000 mm. Channel 70/140 Installation. 5/8\" Ceiling - - - - Ceiling recessed",
+     "08.8706.30.90 Light Cut Mini Endcap. Channel 140 Installation - - - - Ceiling recessed",
+     "08.8706.14.90 Light Cut Mini Endcap. Channel 140 Installation - - - - Ceiling recessed",
+     "08.8705.30.90 Light Cut Mini Endcap. Channel 70 Installation. 5/8\" Ceiling - - - - Ceiling recessed",
+     "08.8705.14.90 Light Cut Mini Endcap. Channel 70 Installation. 5/8\" Ceiling - - - - Ceiling recessed",
+     "08.8708.30.90 Light Cut Mini Corner. Channel 140 Installation - - - - Ceiling recessed",
+     "08.8708.14.90 Light Cut Mini Corner. Channel 140 Installation - - - - Ceiling recessed",
+     "08.8707.30.90 Light Cut Mini Corner. Channel 70 Installation. 5/8\" Ceiling - - - - Ceiling recessed",
+     "08.8707.14.90 Light Cut Mini Corner. Channel 70 Installation. 5/8\" Ceiling - - - - Ceiling recessed"
+    ]
+   },
+   "trace": {
+    "name": [
+     "read ok"
+    ],
+    "category": [
+     "read ok"
+    ],
+    "image": [
+     "read ok"
+    ],
+    "spec_sheet": [
+     "read ok"
+    ],
+    "children": [
+     "read ok"
+    ],
+    "specs": [
+     "read ok"
+    ]
+   },
+   "spec_source": {
+    "source": "linked_spec_sheet_unproven",
+    "url": "https://flospro.s3.eu-central-1.amazonaws.com/tech-spec-prod/tech-spec-light-cut-mini-aluminium-profile-2-unit-kit-2000-mm.-channel-70-140-installation.-5-8-ceiling-08.8721.30.90_us-en-US.pdf"
+   },
+   "family": {
+    "kind": "listed",
+    "children": [
+     {
+      "code": "",
+      "url": "08.8721.30.90"
+     },
+     {
+      "code": "",
+      "url": "08.8721.14.90"
+     },
+     {
+      "code": "",
+      "url": "08.8720.30.90"
+     },
+     {
+      "code": "",
+      "url": "08.8720.14.90"
+     },
+     {
+      "code": "",
+      "url": "08.8706.30.90"
+     },
+     {
+      "code": "",
+      "url": "08.8706.14.90"
+     },
+     {
+      "code": "",
+      "url": "08.8705.30.90"
+     },
+     {
+      "code": "",
+      "url": "08.8705.14.90"
+     },
+     {
+      "code": "",
+      "url": "08.8708.30.90"
+     },
+     {
+      "code": "",
+      "url": "08.8708.14.90"
+     },
+     {
+      "code": "",
+      "url": "08.8707.30.90"
+     },
+     {
+      "code": "",
+      "url": "08.8707.14.90"
+     }
+    ]
+   }
+  },
+  {
+   "url": "https://professional.flos.com/en-US/us/model/easy-kap-80-non-ic-model788/",
+   "variant": "model",
+   "children_kind": "listed",
+   "fields": {
+    "name": [
+     "Easy Kap 80 Non IC"
+    ],
+    "category": [
+     "Downlights"
+    ],
+    "image": [
+     "https://flos-assets.imgix.net/P_Md_E-Easy-Kap-Downlight-80-Flos-Architectural-still-life.jpg?fp-x=0.50&fp-y=0.50&w=2440&h=1640&fm=jpeg&fit=crop"
+    ],
+    "spec_sheet": [
+     "https://flospro.s3.eu-central-1.amazonaws.com/tech-spec-prod/tech-spec-easy-kap-80-square-wall-washer-non-ic-03.4199.gl.uq_us-en-US.pdf",
+     "https://flospro.s3.eu-central-1.amazonaws.com/tech-spec-prod/tech-spec-easy-kap-80-square-wall-washer-non-ic-03.4199.b1.uq_us-en-US.pdf",
+     "https://flospro.s3.eu-central-1.amazonaws.com/tech-spec-prod/tech-spec-easy-kap-80-square-wall-washer-non-ic-03.4199.74.uq_us-en-US.pdf",
+     "https://flospro.s3.eu-central-1.amazonaws.com/tech-spec-prod/tech-spec-easy-kap-80-square-wall-washer-non-ic-03.4198.gl.uq_us-en-US.pdf",
+     "https://flospro.s3.eu-central-1.amazonaws.com/tech-spec-prod/tech-spec-easy-kap-80-square-wall-washer-non-ic-03.4198.b1.uq_us-en-US.pdf",
+     "https://flospro.s3.eu-central-1.amazonaws.com/tech-spec-prod/tech-spec-easy-kap-80-square-wall-washer-non-ic-03.4198.74.uq_us-en-US.pdf",
+     "https://flospro.s3.eu-central-1.amazonaws.com/tech-spec-prod/tech-spec-easy-kap-80-wall-washer-non-ic-03.4197.gl.uq_us-en-US.pdf",
+     "https://flospro.s3.eu-central-1.amazonaws.com/tech-spec-prod/tech-spec-easy-kap-80-wall-washer-non-ic-03.4197.b1.uq_us-en-US.pdf",
+     "https://flospro.s3.eu-central-1.amazonaws.com/tech-spec-prod/tech-spec-easy-kap-80-wall-washer-non-ic-03.4197.74.uq_us-en-US.pdf",
+     "https://flospro.s3.eu-central-1.amazonaws.com/tech-spec-prod/tech-spec-easy-kap-80-wall-washer-non-ic-03.4196.gl.uq_us-en-US.pdf",
+     "https://flospro.s3.eu-central-1.amazonaws.com/tech-spec-prod/tech-spec-easy-kap-80-wall-washer-non-ic-03.4196.b1.uq_us-en-US.pdf",
+     "https://flospro.s3.eu-central-1.amazonaws.com/tech-spec-prod/tech-spec-easy-kap-80-wall-washer-non-ic-03.4196.74.uq_us-en-US.pdf",
+     "https://flospro.s3.eu-central-1.amazonaws.com/tech-spec-prod/tech-spec-easy-kap-80-fixed-ip65-optic-flood-non-ic-05.7707.gl.uq_us-en-US.pdf",
+     "https://flospro.s3.eu-central-1.amazonaws.com/tech-spec-prod/tech-spec-easy-kap-80-fixed-ip65-optic-flood-non-ic-05.7707.b1.uq_us-en-US.pdf",
+     "https://flospro.s3.eu-central-1.amazonaws.com/tech-spec-prod/tech-spec-easy-kap-80-fixed-ip65-optic-flood-non-ic-05.7707.74.uq_us-en-US.pdf",
+     "https://flospro.s3.eu-central-1.amazonaws.com/tech-spec-prod/tech-spec-easy-kap-80-fixed-ip65-optic-medium-non-ic-05.7706.gl.uq_us-en-US.pdf",
+     "https://flospro.s3.eu-central-1.amazonaws.com/tech-spec-prod/tech-spec-easy-kap-80-fixed-ip65-optic-medium-non-ic-05.7706.b1.uq_us-en-US.pdf",
+     "https://flospro.s3.eu-central-1.amazonaws.com/tech-spec-prod/tech-spec-easy-kap-80-fixed-ip65-optic-medium-non-ic-05.7706.74.uq_us-en-US.pdf",
+     "https://flospro.s3.eu-central-1.amazonaws.com/tech-spec-prod/tech-spec-easy-kap-80-fixed-ip65-optic-spot-non-ic-05.7705.gl.uq_us-en-US.pdf",
+     "https://flospro.s3.eu-central-1.amazonaws.com/tech-spec-prod/tech-spec-easy-kap-80-fixed-ip65-optic-spot-non-ic-05.7705.b1.uq_us-en-US.pdf",
+     "https://flospro.s3.eu-central-1.amazonaws.com/tech-spec-prod/tech-spec-easy-kap-80-fixed-ip65-optic-spot-non-ic-05.7705.74.uq_us-en-US.pdf",
+     "https://flospro.s3.eu-central-1.amazonaws.com/tech-spec-prod/tech-spec-easy-kap-80-fixed-ip65-optic-flood-non-ic-05.7702.gl.uq_us-en-US.pdf",
+     "https://flospro.s3.eu-central-1.amazonaws.com/tech-spec-prod/tech-spec-easy-kap-80-fixed-ip65-optic-flood-non-ic-05.7702.b1.uq_us-en-US.pdf",
+     "https://flospro.s3.eu-central-1.amazonaws.com/tech-spec-prod/tech-spec-easy-kap-80-fixed-ip65-optic-flood-non-ic-05.7702.74.uq_us-en-US.pdf",
+     "https://flospro.s3.eu-central-1.amazonaws.com/tech-spec-prod/tech-spec-easy-kap-80-fixed-ip65-optic-medium-non-ic-05.7701.gl.uq_us-en-US.pdf",
+     "https://flospro.s3.eu-central-1.amazonaws.com/tech-spec-prod/tech-spec-easy-kap-80-fixed-ip65-optic-medium-non-ic-05.7701.b1.uq_us-en-US.pdf",
+     "https://flospro.s3.eu-central-1.amazonaws.com/tech-spec-prod/tech-spec-easy-kap-80-fixed-ip65-optic-medium-non-ic-05.7701.74.uq_us-en-US.pdf",
+     "https://flospro.s3.eu-central-1.amazonaws.com/tech-spec-prod/tech-spec-easy-kap-80-fixed-ip65-optic-spot-non-ic-05.7700.gl.uq_us-en-US.pdf",
+     "https://flospro.s3.eu-central-1.amazonaws.com/tech-spec-prod/tech-spec-easy-kap-80-fixed-ip65-optic-spot-non-ic-05.7700.b1.uq_us-en-US.pdf",
+     "https://flospro.s3.eu-central-1.amazonaws.com/tech-spec-prod/tech-spec-easy-kap-80-fixed-ip65-optic-spot-non-ic-05.7700.74.uq_us-en-US.pdf",
+     "https://flospro.s3.eu-central-1.amazonaws.com/tech-spec-prod/tech-spec-easy-kap-80-fixed-optic-flood-non-ic-03.4298.gl.uq_us-en-US.pdf",
+     "https://flospro.s3.eu-central-1.amazonaws.com/tech-spec-prod/tech-spec-easy-kap-80-fixed-optic-flood-non-ic-03.4298.b1.uq_us-en-US.pdf",
+     "https://flospro.s3.eu-central-1.amazonaws.com/tech-spec-prod/tech-spec-easy-kap-80-fixed-optic-flood-non-ic-03.4298.74.uq_us-en-US.pdf",
+     "https://flospro.s3.eu-central-1.amazonaws.com/tech-spec-prod/tech-spec-easy-kap-80-fixed-optic-flood-non-ic-03.4297.gl.uq_us-en-US.pdf",
+     "https://flospro.s3.eu-central-1.amazonaws.com/tech-spec-prod/tech-spec-easy-kap-80-fixed-optic-flood-non-ic-03.4297.b1.uq_us-en-US.pdf",
+     "https://flospro.s3.eu-central-1.amazonaws.com/tech-spec-prod/tech-spec-easy-kap-80-fixed-optic-flood-non-ic-03.4297.74.uq_us-en-US.pdf",
+     "https://flospro.s3.eu-central-1.amazonaws.com/tech-spec-prod/tech-spec-easy-kap-80-fixed-optic-spot-non-ic-03.4288.gl.uq_us-en-US.pdf",
+     "https://flospro.s3.eu-central-1.amazonaws.com/tech-spec-prod/tech-spec-easy-kap-80-fixed-optic-spot-non-ic-03.4288.b1.uq_us-en-US.pdf",
+     "https://flospro.s3.eu-central-1.amazonaws.com/tech-spec-prod/tech-spec-easy-kap-80-fixed-optic-spot-non-ic-03.4288.74.uq_us-en-US.pdf",
+     "https://flospro.s3.eu-central-1.amazonaws.com/tech-spec-prod/tech-spec-easy-kap-80-fixed-optic-spot-non-ic-03.4287.gl.uq_us-en-US.pdf",
+     "https://flospro.s3.eu-central-1.amazonaws.com/tech-spec-prod/tech-spec-easy-kap-80-fixed-optic-spot-non-ic-03.4287.b1.uq_us-en-US.pdf",
+     "https://flospro.s3.eu-central-1.amazonaws.com/tech-spec-prod/tech-spec-easy-kap-80-fixed-optic-spot-non-ic-03.4287.74.uq_us-en-US.pdf",
+     "https://flospro.s3.eu-central-1.amazonaws.com/tech-spec-prod/tech-spec-easy-kap-80-square-fixed-optic-medium-non-ic-03.4195.gl.uq_us-en-US.pdf",
+     "https://flospro.s3.eu-central-1.amazonaws.com/tech-spec-prod/tech-spec-easy-kap-80-square-fixed-optic-medium-non-ic-03.4195.b1.uq_us-en-US.pdf",
+     "https://flospro.s3.eu-central-1.amazonaws.com/tech-spec-prod/tech-spec-easy-kap-80-square-fixed-optic-medium-non-ic-03.4195.74.uq_us-en-US.pdf",
+     "https://flospro.s3.eu-central-1.amazonaws.com/tech-spec-prod/tech-spec-easy-kap-80-square-fixed-optic-medium-non-ic-03.4194.gl.uq_us-en-US.pdf",
+     "https://flospro.s3.eu-central-1.amazonaws.com/tech-spec-prod/tech-spec-easy-kap-80-square-fixed-optic-medium-non-ic-03.4194.b1.uq_us-en-US.pdf",
+     "https://flospro.s3.eu-central-1.amazonaws.com/tech-spec-prod/tech-spec-easy-kap-80-square-fixed-optic-medium-non-ic-03.4194.74.uq_us-en-US.pdf",
+     "https://flospro.s3.eu-central-1.amazonaws.com/tech-spec-prod/tech-spec-easy-kap-80-fixed-optic-medium-non-ic-03.4193.gl.uq_us-en-US.pdf",
+     "https://flospro.s3.eu-central-1.amazonaws.com/tech-spec-prod/tech-spec-easy-kap-80-fixed-optic-medium-non-ic-03.4193.b1.uq_us-en-US.pdf",
+     "https://flospro.s3.eu-central-1.amazonaws.com/tech-spec-prod/tech-spec-easy-kap-80-fixed-optic-medium-non-ic-03.4193.74.uq_us-en-US.pdf",
+     "https://flospro.s3.eu-central-1.amazonaws.com/tech-spec-prod/tech-spec-easy-kap-80-fixed-optic-medium-non-ic-03.4192.gl.uq_us-en-US.pdf",
+     "https://flospro.s3.eu-central-1.amazonaws.com/tech-spec-prod/tech-spec-easy-kap-80-fixed-optic-medium-non-ic-03.4192.b1.uq_us-en-US.pdf",
+     "https://flospro.s3.eu-central-1.amazonaws.com/tech-spec-prod/tech-spec-easy-kap-80-fixed-optic-medium-non-ic-03.4192.74.uq_us-en-US.pdf",
+     "https://flospro.s3.eu-central-1.amazonaws.com/tech-spec-prod/tech-spec-easy-kap-80-square-fixed-optic-flood-non-ic-03.4179.gl.uq_us-en-US.pdf",
+     "https://flospro.s3.eu-central-1.amazonaws.com/tech-spec-prod/tech-spec-easy-kap-80-square-fixed-optic-flood-non-ic-03.4179.b1.uq_us-en-US.pdf",
+     "https://flospro.s3.eu-central-1.amazonaws.com/tech-spec-prod/tech-spec-easy-kap-80-square-fixed-optic-flood-non-ic-03.4179.74.uq_us-en-US.pdf",
+     "https://flospro.s3.eu-central-1.amazonaws.com/tech-spec-prod/tech-spec-easy-kap-80-square-fixed-optic-flood-non-ic-03.4178.gl.uq_us-en-US.pdf",
+     "https://flospro.s3.eu-central-1.amazonaws.com/tech-spec-prod/tech-spec-easy-kap-80-square-fixed-optic-flood-non-ic-03.4178.b1.uq_us-en-US.pdf",
+     "https://flospro.s3.eu-central-1.amazonaws.com/tech-spec-prod/tech-spec-easy-kap-80-square-fixed-optic-flood-non-ic-03.4178.74.uq_us-en-US.pdf",
+     "https://flospro.s3.eu-central-1.amazonaws.com/tech-spec-prod/tech-spec-easy-kap-80-square-fixed-optic-spot-non-ic-03.4177.gl.uq_us-en-US.pdf",
+     "https://flospro.s3.eu-central-1.amazonaws.com/tech-spec-prod/tech-spec-easy-kap-80-square-fixed-optic-spot-non-ic-03.4177.b1.uq_us-en-US.pdf",
+     "https://flospro.s3.eu-central-1.amazonaws.com/tech-spec-prod/tech-spec-easy-kap-80-square-fixed-optic-spot-non-ic-03.4177.74.uq_us-en-US.pdf",
+     "https://flospro.s3.eu-central-1.amazonaws.com/tech-spec-prod/tech-spec-easy-kap-80-square-fixed-optic-spot-non-ic-03.4176.gl.uq_us-en-US.pdf",
+     "https://flospro.s3.eu-central-1.amazonaws.com/tech-spec-prod/tech-spec-easy-kap-80-square-fixed-optic-spot-non-ic-03.4176.b1.uq_us-en-US.pdf",
+     "https://flospro.s3.eu-central-1.amazonaws.com/tech-spec-prod/tech-spec-easy-kap-80-square-fixed-optic-spot-non-ic-03.4176.74.uq_us-en-US.pdf",
+     "https://flospro.s3.eu-central-1.amazonaws.com/tech-spec-prod/tech-spec-easy-kap-80-square-adjustable-optic-flood-non-ic-03.4296.gl.uq_us-en-US.pdf",
+     "https://flospro.s3.eu-central-1.amazonaws.com/tech-spec-prod/tech-spec-easy-kap-80-square-adjustable-optic-flood-non-ic-03.4296.b1.uq_us-en-US.pdf",
+     "https://flospro.s3.eu-central-1.amazonaws.com/tech-spec-prod/tech-spec-easy-kap-80-square-adjustable-optic-flood-non-ic-03.4296.74.uq_us-en-US.pdf",
+     "https://flospro.s3.eu-central-1.amazonaws.com/tech-spec-prod/tech-spec-easy-kap-80-square-adjustable-optic-flood-non-ic-03.4295.gl.uq_us-en-US.pdf",
+     "https://flospro.s3.eu-central-1.amazonaws.com/tech-spec-prod/tech-spec-easy-kap-80-square-adjustable-optic-flood-non-ic-03.4295.b1.uq_us-en-US.pdf",
+     "https://flospro.s3.eu-central-1.amazonaws.com/tech-spec-prod/tech-spec-easy-kap-80-square-adjustable-optic-flood-non-ic-03.4295.74.uq_us-en-US.pdf",
+     "https://flospro.s3.eu-central-1.amazonaws.com/tech-spec-prod/tech-spec-easy-kap-80-square-adjustable-optic-spot-non-ic-03.4294.gl.uq_us-en-US.pdf",
+     "https://flospro.s3.eu-central-1.amazonaws.com/tech-spec-prod/tech-spec-easy-kap-80-square-adjustable-optic-spot-non-ic-03.4294.b1.uq_us-en-US.pdf",
+     "https://flospro.s3.eu-central-1.amazonaws.com/tech-spec-prod/tech-spec-easy-kap-80-square-adjustable-optic-spot-non-ic-03.4294.74.uq_us-en-US.pdf",
+     "https://flospro.s3.eu-central-1.amazonaws.com/tech-spec-prod/tech-spec-easy-kap-80-square-adjustable-optic-spot-non-ic-03.4293.gl.uq_us-en-US.pdf",
+     "https://flospro.s3.eu-central-1.amazonaws.com/tech-spec-prod/tech-spec-easy-kap-80-square-adjustable-optic-spot-non-ic-03.4293.b1.uq_us-en-US.pdf",
+     "https://flospro.s3.eu-central-1.amazonaws.com/tech-spec-prod/tech-spec-easy-kap-80-square-adjustable-optic-spot-non-ic-03.4293.74.uq_us-en-US.pdf",
+     "https://flospro.s3.eu-central-1.amazonaws.com/tech-spec-prod/tech-spec-easy-kap-80-square-adjustable-optic-medium-non-ic-03.4201.gl.uq_us-en-US.pdf",
+     "https://flospro.s3.eu-central-1.amazonaws.com/tech-spec-prod/tech-spec-easy-kap-80-square-adjustable-optic-medium-non-ic-03.4201.b1.uq_us-en-US.pdf",
+     "https://flospro.s3.eu-central-1.amazonaws.com/tech-spec-prod/tech-spec-easy-kap-80-square-adjustable-optic-medium-non-ic-03.4201.74.uq_us-en-US.pdf",
+     "https://flospro.s3.eu-central-1.amazonaws.com/tech-spec-prod/tech-spec-easy-kap-80-square-adjustable-optic-medium-non-ic-03.4200.gl.uq_us-en-US.pdf",
+     "https://flospro.s3.eu-central-1.amazonaws.com/tech-spec-prod/tech-spec-easy-kap-80-square-adjustable-optic-medium-non-ic-03.4200.b1.uq_us-en-US.pdf",
+     "https://flospro.s3.eu-central-1.amazonaws.com/tech-spec-prod/tech-spec-easy-kap-80-square-adjustable-optic-medium-non-ic-03.4200.74.uq_us-en-US.pdf",
+     "https://flospro.s3.eu-central-1.amazonaws.com/tech-spec-prod/tech-spec-easy-kap-80-adjustable-optic-flood-non-ic-03.4172.gl.uq_us-en-US.pdf",
+     "https://flospro.s3.eu-central-1.amazonaws.com/tech-spec-prod/tech-spec-easy-kap-80-adjustable-optic-flood-non-ic-03.4172.b1.uq_us-en-US.pdf",
+     "https://flospro.s3.eu-central-1.amazonaws.com/tech-spec-prod/tech-spec-easy-kap-80-adjustable-optic-flood-non-ic-03.4172.74.uq_us-en-US.pdf",
+     "https://flospro.s3.eu-central-1.amazonaws.com/tech-spec-prod/tech-spec-easy-kap-80-adjustable-optic-medium-non-ic-03.4171.gl.uq_us-en-US.pdf",
+     "https://flospro.s3.eu-central-1.amazonaws.com/tech-spec-prod/tech-spec-easy-kap-80-adjustable-optic-medium-non-ic-03.4171.b1.uq_us-en-US.pdf",
+     "https://flospro.s3.eu-central-1.amazonaws.com/tech-spec-prod/tech-spec-easy-kap-80-adjustable-optic-medium-non-ic-03.4171.74.uq_us-en-US.pdf",
+     "https://flospro.s3.eu-central-1.amazonaws.com/tech-spec-prod/tech-spec-easy-kap-80-adjustable-optic-spot-non-ic-03.4170.gl.uq_us-en-US.pdf",
+     "https://flospro.s3.eu-central-1.amazonaws.com/tech-spec-prod/tech-spec-easy-kap-80-adjustable-optic-spot-non-ic-03.4170.b1.uq_us-en-US.pdf",
+     "https://flospro.s3.eu-central-1.amazonaws.com/tech-spec-prod/tech-spec-easy-kap-80-adjustable-optic-spot-non-ic-03.4170.74.uq_us-en-US.pdf",
+     "https://flospro.s3.eu-central-1.amazonaws.com/tech-spec-prod/tech-spec-easy-kap-80-adjustable-optic-flood-non-ic-03.4157.gl.uq_us-en-US.pdf",
+     "https://flospro.s3.eu-central-1.amazonaws.com/tech-spec-prod/tech-spec-easy-kap-80-adjustable-optic-flood-non-ic-03.4157.b1.uq_us-en-US.pdf",
+     "https://flospro.s3.eu-central-1.amazonaws.com/tech-spec-prod/tech-spec-easy-kap-80-adjustable-optic-flood-non-ic-03.4157.74.uq_us-en-US.pdf",
+     "https://flospro.s3.eu-central-1.amazonaws.com/tech-spec-prod/tech-spec-easy-kap-80-adjustable-optic-medium-non-ic-03.4155.gl.uq_us-en-US.pdf",
+     "https://flospro.s3.eu-central-1.amazonaws.com/tech-spec-prod/tech-spec-easy-kap-80-adjustable-optic-medium-non-ic-03.4155.b1.uq_us-en-US.pdf",
+     "https://flospro.s3.eu-central-1.amazonaws.com/tech-spec-prod/tech-spec-easy-kap-80-adjustable-optic-medium-non-ic-03.4155.74.uq_us-en-US.pdf",
+     "https://flospro.s3.eu-central-1.amazonaws.com/tech-spec-prod/tech-spec-easy-kap-80-adjustable-optic-spot-non-ic-03.4153.gl.uq_us-en-US.pdf",
+     "https://flospro.s3.eu-central-1.amazonaws.com/tech-spec-prod/tech-spec-easy-kap-80-adjustable-optic-spot-non-ic-03.4153.b1.uq_us-en-US.pdf",
+     "https://flospro.s3.eu-central-1.amazonaws.com/tech-spec-prod/tech-spec-easy-kap-80-adjustable-optic-spot-non-ic-03.4153.74.uq_us-en-US.pdf"
+    ],
+    "children": [
+     "03.4199.GL.UQ",
+     "03.4199.B1.UQ",
+     "03.4199.74.UQ",
+     "03.4198.GL.UQ",
+     "03.4198.B1.UQ",
+     "03.4198.74.UQ",
+     "03.4197.GL.UQ",
+     "03.4197.B1.UQ",
+     "03.4197.74.UQ",
+     "03.4196.GL.UQ",
+     "03.4196.B1.UQ",
+     "03.4196.74.UQ",
+     "05.7707.GL.UQ",
+     "05.7707.B1.UQ",
+     "05.7707.74.UQ",
+     "05.7706.GL.UQ",
+     "05.7706.B1.UQ",
+     "05.7706.74.UQ",
+     "05.7705.GL.UQ",
+     "05.7705.B1.UQ",
+     "05.7705.74.UQ",
+     "05.7702.GL.UQ",
+     "05.7702.B1.UQ",
+     "05.7702.74.UQ",
+     "05.7701.GL.UQ",
+     "05.7701.B1.UQ",
+     "05.7701.74.UQ",
+     "05.7700.GL.UQ",
+     "05.7700.B1.UQ",
+     "05.7700.74.UQ",
+     "03.4298.GL.UQ",
+     "03.4298.B1.UQ",
+     "03.4298.74.UQ",
+     "03.4297.GL.UQ",
+     "03.4297.B1.UQ",
+     "03.4297.74.UQ",
+     "03.4288.GL.UQ",
+     "03.4288.B1.UQ",
+     "03.4288.74.UQ",
+     "03.4287.GL.UQ",
+     "03.4287.B1.UQ",
+     "03.4287.74.UQ",
+     "03.4195.GL.UQ",
+     "03.4195.B1.UQ",
+     "03.4195.74.UQ",
+     "03.4194.GL.UQ",
+     "03.4194.B1.UQ",
+     "03.4194.74.UQ",
+     "03.4193.GL.UQ",
+     "03.4193.B1.UQ",
+     "03.4193.74.UQ",
+     "03.4192.GL.UQ",
+     "03.4192.B1.UQ",
+     "03.4192.74.UQ",
+     "03.4179.GL.UQ",
+     "03.4179.B1.UQ",
+     "03.4179.74.UQ",
+     "03.4178.GL.UQ",
+     "03.4178.B1.UQ",
+     "03.4178.74.UQ",
+     "03.4177.GL.UQ",
+     "03.4177.B1.UQ",
+     "03.4177.74.UQ",
+     "03.4176.GL.UQ",
+     "03.4176.B1.UQ",
+     "03.4176.74.UQ",
+     "03.4296.GL.UQ",
+     "03.4296.B1.UQ",
+     "03.4296.74.UQ",
+     "03.4295.GL.UQ",
+     "03.4295.B1.UQ",
+     "03.4295.74.UQ",
+     "03.4294.GL.UQ",
+     "03.4294.B1.UQ",
+     "03.4294.74.UQ",
+     "03.4293.GL.UQ",
+     "03.4293.B1.UQ",
+     "03.4293.74.UQ",
+     "03.4201.GL.UQ",
+     "03.4201.B1.UQ",
+     "03.4201.74.UQ",
+     "03.4200.GL.UQ",
+     "03.4200.B1.UQ",
+     "03.4200.74.UQ",
+     "03.4172.GL.UQ",
+     "03.4172.B1.UQ",
+     "03.4172.74.UQ",
+     "03.4171.GL.UQ",
+     "03.4171.B1.UQ",
+     "03.4171.74.UQ",
+     "03.4170.GL.UQ",
+     "03.4170.B1.UQ",
+     "03.4170.74.UQ",
+     "03.4157.GL.UQ",
+     "03.4157.B1.UQ",
+     "03.4157.74.UQ",
+     "03.4155.GL.UQ",
+     "03.4155.B1.UQ",
+     "03.4155.74.UQ",
+     "03.4153.GL.UQ",
+     "03.4153.B1.UQ",
+     "03.4153.74.UQ"
+    ],
+    "specs": [
+     "03.4199.GL.UQ Easy Kap 80 Square Wall-Washer - Non IC 9.2 711 2700 90 28 - Ceiling recessed",
+     "03.4199.B1.UQ Easy Kap 80 Square Wall-Washer - Non IC 9.2 625 2700 90 27 - Ceiling recessed",
+     "03.4199.74.UQ Easy Kap 80 Square Wall-Washer - Non IC 9.2 571 2700 90 26 - Ceiling recessed",
+     "03.4198.GL.UQ Easy Kap 80 Square Wall-Washer - Non IC 9.2 739 3000 90 28 - Ceiling recessed",
+     "03.4198.B1.UQ Easy Kap 80 Square Wall-Washer - Non IC 9.2 650 3000 90 27 - Ceiling recessed",
+     "03.4198.74.UQ Easy Kap 80 Square Wall-Washer - Non IC 9.2 594 3000 90 26 - Ceiling recessed",
+     "03.4197.GL.UQ Easy Kap Ø 80 Wall-Washer - Non IC 9.2 567 2700 90 30 - Ceiling recessed",
+     "03.4197.B1.UQ Easy Kap Ø 80 Wall-Washer - Non IC 9.2 598 2700 90 28 - Ceiling recessed",
+     "03.4197.74.UQ Easy Kap Ø 80 Wall-Washer - Non IC 9.2 545 2700 90 26 - Ceiling recessed",
+     "03.4196.GL.UQ Easy Kap Ø 80 Wall-Washer - Non IC 9.2 590 3000 90 30 - Ceiling recessed",
+     "03.4196.B1.UQ Easy Kap Ø 80 Wall-Washer - Non IC 9.2 622 3000 90 28 - Ceiling recessed",
+     "03.4196.74.UQ Easy Kap Ø 80 Wall-Washer - Non IC 9.2 567 3000 90 26 - Ceiling recessed",
+     "05.7707.GL.UQ Easy Kap Ø 80 Fixed IP65 Optic Flood- Non IC 9.2 687 3000 90 45 - Ceiling recessed",
+     "05.7707.B1.UQ Easy Kap Ø 80 Fixed IP65 Optic Flood- Non IC 9.2 715 3000 90 50 - Ceiling recessed",
+     "05.7707.74.UQ Easy Kap Ø 80 Fixed IP65 Optic Flood- Non IC 9.2 623 3000 90 50 - Ceiling recessed",
+     "05.7706.GL.UQ Easy Kap Ø 80 Fixed IP65 Optic Medium- Non IC 9.2 618 3000 90 26 - Ceiling recessed",
+     "05.7706.B1.UQ Easy Kap Ø 80 Fixed IP65 Optic Medium- Non IC 9.2 630 3000 90 26 - Ceiling recessed",
+     "05.7706.74.UQ Easy Kap Ø 80 Fixed IP65 Optic Medium- Non IC 9.2 563 3000 90 25 - Ceiling recessed",
+     "05.7705.GL.UQ Easy Kap Ø 80 Fixed IP65 Optic Spot- Non IC 9.2 712 3000 90 19 - Ceiling recessed",
+     "05.7705.B1.UQ Easy Kap Ø 80 Fixed IP65 Optic Spot- Non IC 9.2 739 3000 90 19 - Ceiling recessed",
+     "05.7705.74.UQ Easy Kap Ø 80 Fixed IP65 Optic Spot- Non IC 9.2 654 3000 90 19 - Ceiling recessed",
+     "05.7702.GL.UQ Easy Kap Ø 80 Fixed IP65 Optic Flood- Non IC 9.2 660 2700 90 45 - Ceiling recessed",
+     "05.7702.B1.UQ Easy Kap Ø 80 Fixed IP65 Optic Flood- Non IC 9.2 688 2700 90 50 - Ceiling recessed",
+     "05.7702.74.UQ Easy Kap Ø 80 Fixed IP65 Optic Flood- Non IC 9.2 599 2700 90 50 - Ceiling recessed",
+     "05.7701.GL.UQ Easy Kap Ø 80 Fixed IP65 Optic Medium- Non IC 9.2 594 2700 90 26 - Ceiling recessed",
+     "05.7701.B1.UQ Easy Kap Ø 80 Fixed IP65 Optic Medium- Non IC 9.2 606 2700 90 26 - Ceiling recessed",
+     "05.7701.74.UQ Easy Kap Ø 80 Fixed IP65 Optic Medium- Non IC 9.2 541 2700 90 25 - Ceiling recessed",
+     "05.7700.GL.UQ Easy Kap Ø 80 Fixed IP65 Optic Spot- Non IC 9.2 684 2700 90 19 - Ceiling recessed",
+     "05.7700.B1.UQ Easy Kap Ø 80 Fixed IP65 Optic Spot- Non IC 9.2 710 2700 90 19 - Ceiling recessed",
+     "05.7700.74.UQ Easy Kap Ø 80 Fixed IP65 Optic Spot- Non IC 9.2 628 2700 90 19 - Ceiling recessed",
+     "03.4298.GL.UQ Easy Kap Ø 80 Fixed Optic Flood - Non IC 9.2 660 2700 90 45 - Ceiling recessed",
+     "03.4298.B1.UQ Easy Kap Ø 80 Fixed Optic Flood - Non IC 9.2 688 2700 90 50 - Ceiling recessed",
+     "03.4298.74.UQ Easy Kap Ø 80 Fixed Optic Flood - Non IC 9.2 599 2700 90 50 - Ceiling recessed",
+     "03.4297.GL.UQ Easy Kap Ø 80 Fixed Optic Flood - Non IC 9.2 687 3000 90 45 - Ceiling recessed",
+     "03.4297.B1.UQ Easy Kap Ø 80 Fixed Optic Flood - Non IC 9.2 715 3000 90 50 - Ceiling recessed",
+     "03.4297.74.UQ Easy Kap Ø 80 Fixed Optic Flood - Non IC 9.2 623 3000 90 50 - Ceiling recessed",
+     "03.4288.GL.UQ Easy Kap Ø 80 Fixed Optic Spot - Non IC 9.2 684 2700 90 19 - Ceiling recessed",
+     "03.4288.B1.UQ Easy Kap Ø 80 Fixed Optic Spot - Non IC 9.2 710 2700 90 19 - Ceiling recessed",
+     "03.4288.74.UQ Easy Kap Ø 80 Fixed Optic Spot - Non IC 9.2 628 2700 90 19 - Ceiling recessed",
+     "03.4287.GL.UQ Easy Kap Ø 80 Fixed Optic Spot - Non IC 9.2 712 3000 90 19 - Ceiling recessed",
+     "03.4287.B1.UQ Easy Kap Ø 80 Fixed Optic Spot - Non IC 9.2 739 3000 90 19 - Ceiling recessed",
+     "03.4287.74.UQ Easy Kap Ø 80 Fixed Optic Spot - Non IC 9.2 654 3000 90 19 - Ceiling recessed",
+     "03.4195.GL.UQ Easy Kap 80 Square Fixed Optic Medium - Non IC 9.2 600 2700 90 25 - Ceiling recessed",
+     "03.4195.B1.UQ Easy Kap 80 Square Fixed Optic Medium - Non IC 9.2 615 2700 90 25 - Ceiling recessed",
+     "03.4195.74.UQ Easy Kap 80 Square Fixed Optic Medium - Non IC 9.2 559 2700 90 25 - Ceiling recessed",
+     "03.4194.GL.UQ Easy Kap 80 Square Fixed Optic Medium - Non IC 9.2 624 3000 90 25 - Ceiling recessed",
+     "03.4194.B1.UQ Easy Kap 80 Square Fixed Optic Medium - Non IC 9.2 640 3000 90 25 - Ceiling recessed",
+     "03.4194.74.UQ Easy Kap 80 Square Fixed Optic Medium - Non IC 9.2 582 3000 90 25 - Ceiling recessed",
+     "03.4193.GL.UQ Easy Kap Ø 80 Fixed Optic Medium - Non IC 9.2 594 2700 90 26 - Ceiling recessed",
+     "03.4193.B1.UQ Easy Kap Ø 80 Fixed Optic Medium - Non IC 9.2 606 2700 90 26 - Ceiling recessed",
+     "03.4193.74.UQ Easy Kap Ø 80 Fixed Optic Medium - Non IC 9.2 541 2700 90 25 - Ceiling recessed",
+     "03.4192.GL.UQ Easy Kap Ø 80 Fixed Optic Medium - Non IC 9.2 618 3000 90 26 - Ceiling recessed",
+     "03.4192.B1.UQ Easy Kap Ø 80 Fixed Optic Medium - Non IC 9.2 630 3000 90 26 - Ceiling recessed",
+     "03.4192.74.UQ Easy Kap Ø 80 Fixed Optic Medium - Non IC 9.2 563 3000 90 25 - Ceiling recessed",
+     "03.4179.GL.UQ Easy Kap 80 Square Fixed Optic Flood - Non IC 9.2 704 2700 90 53 - Ceiling recessed",
+     "03.4179.B1.UQ Easy Kap 80 Square Fixed Optic Flood - Non IC 9.2 723 2700 90 55 - Ceiling recessed",
+     "03.4179.74.UQ Easy Kap 80 Square Fixed Optic Flood - Non IC 9.2 640 2700 90 55 - Ceiling recessed",
+     "03.4178.GL.UQ Easy Kap 80 Square Fixed Optic Flood - Non IC 9.2 732 3000 90 53 - Ceiling recessed",
+     "03.4178.B1.UQ Easy Kap 80 Square Fixed Optic Flood - Non IC 9.2 752 3000 90 55 - Ceiling recessed",
+     "03.4178.74.UQ Easy Kap 80 Square Fixed Optic Flood - Non IC 9.2 666 3000 90 55 - Ceiling recessed",
+     "03.4177.GL.UQ Easy Kap 80 Square Fixed Optic Spot - Non IC 9.2 732 2700 90 18 - Ceiling recessed",
+     "03.4177.B1.UQ Easy Kap 80 Square Fixed Optic Spot - Non IC 9.2 741 2700 90 18 - Ceiling recessed",
+     "03.4177.74.UQ Easy Kap 80 Square Fixed Optic Spot - Non IC 9.2 669 2700 90 17 - Ceiling recessed",
+     "03.4176.GL.UQ Easy Kap 80 Square Fixed Optic Spot - Non IC 9.2 762 3000 90 18 - Ceiling recessed",
+     "03.4176.B1.UQ Easy Kap 80 Square Fixed Optic Spot - Non IC 9.2 771 3000 90 18 - Ceiling recessed",
+     "03.4176.74.UQ Easy Kap 80 Square Fixed Optic Spot - Non IC 9.2 696 3000 90 17 - Ceiling recessed",
+     "03.4296.GL.UQ Easy Kap 80 Square Adjustable Optic Flood - Non IC 9.2 698 2700 90 50 - Ceiling recessed",
+     "03.4296.B1.UQ Easy Kap 80 Square Adjustable Optic Flood - Non IC 9.2 722 2700 90 53 - Ceiling recessed",
+     "03.4296.74.UQ Easy Kap 80 Square Adjustable Optic Flood - Non IC 9.2 642 2700 90 55 - Ceiling recessed",
+     "03.4295.GL.UQ Easy Kap 80 Square Adjustable Optic Flood - Non IC 9.2 726 3000 90 50 - Ceiling recessed",
+     "03.4295.B1.UQ Easy Kap 80 Square Adjustable Optic Flood - Non IC 9.2 751 3000 90 53 - Ceiling recessed",
+     "03.4295.74.UQ Easy Kap 80 Square Adjustable Optic Flood - Non IC 9.2 668 3000 90 55 - Ceiling recessed",
+     "03.4294.GL.UQ Easy Kap 80 Square Adjustable Optic Spot - Non IC 9.2 722 2700 90 17 - Ceiling recessed",
+     "03.4294.B1.UQ Easy Kap 80 Square Adjustable Optic Spot - Non IC 9.2 738 2700 90 18 - Ceiling recessed",
+     "03.4294.74.UQ Easy Kap 80 Square Adjustable Optic Spot - Non IC 9.2 674 2700 90 18 - Ceiling recessed",
+     "03.4293.GL.UQ Easy Kap 80 Square Adjustable Optic Spot - Non IC 9.2 642 3000 90 17 - Ceiling recessed",
+     "03.4293.B1.UQ Easy Kap 80 Square Adjustable Optic Spot - Non IC 9.2 768 3000 90 18 - Ceiling recessed",
+     "03.4293.74.UQ Easy Kap 80 Square Adjustable Optic Spot - Non IC 9.2 702 3000 90 18 - Ceiling recessed",
+     "03.4201.GL.UQ Easy Kap 80 Square Adjustable Optic Medium - Non IC 9.2 609 2700 90 26 - Ceiling recessed",
+     "03.4201.B1.UQ Easy Kap 80 Square Adjustable Optic Medium - Non IC 9.2 630 2700 90 25 - Ceiling recessed",
+     "03.4201.74.UQ Easy Kap 80 Square Adjustable Optic Medium - Non IC 9.2 571 2700 90 27 - Ceiling recessed",
+     "03.4200.GL.UQ Easy Kap 80 Square Adjustable Optic Medium - Non IC 9.2 634 3000 90 26 - Ceiling recessed",
+     "03.4200.B1.UQ Easy Kap 80 Square Adjustable Optic Medium - Non IC 9.2 656 3000 90 25 - Ceiling recessed",
+     "03.4200.74.UQ Easy Kap 80 Square Adjustable Optic Medium - Non IC 9.2 594 3000 90 27 - Ceiling recessed",
+     "03.4172.GL.UQ Easy Kap Ø 80 Adjustable Optic Flood - Non IC 9.2 694 3000 90 45 - Ceiling recessed",
+     "03.4172.B1.UQ Easy Kap Ø 80 Adjustable Optic Flood - Non IC 9.2 716 3000 90 47 - Ceiling recessed",
+     "03.4172.74.UQ Easy Kap Ø 80 Adjustable Optic Flood - Non IC 9.2 622 3000 90 53 - Ceiling recessed",
+     "03.4171.GL.UQ Easy Kap Ø 80 Adjustable Optic Medium - Non IC 9.2 648 3000 90 26 - Ceiling recessed",
+     "03.4171.B1.UQ Easy Kap Ø 80 Adjustable Optic Medium - Non IC 9.2 691 3000 90 26 - Ceiling recessed",
+     "03.4171.74.UQ Easy Kap Ø 80 Adjustable Optic Medium - Non IC 9.2 585 3000 90 27 - Ceiling recessed",
+     "03.4170.GL.UQ Easy Kap Ø 80 Adjustable Optic Spot - Non IC 9.2 722 3000 90 18 - Ceiling recessed",
+     "03.4170.B1.UQ Easy Kap Ø 80 Adjustable Optic Spot - Non IC 9.2 732 3000 90 18 - Ceiling recessed",
+     "03.4170.74.UQ Easy Kap Ø 80 Adjustable Optic Spot - Non IC 9.2 656 3000 90 18 - Ceiling recessed",
+     "03.4157.GL.UQ Easy Kap Ø 80 Adjustable Optic Flood - Non IC 9.2 668 2700 90 45 - Ceiling recessed",
+     "03.4157.B1.UQ Easy Kap Ø 80 Adjustable Optic Flood - Non IC 9.2 688 2700 90 47 - Ceiling recessed",
+     "03.4157.74.UQ Easy Kap Ø 80 Adjustable Optic Flood - Non IC 9.2 598 2700 90 53 - Ceiling recessed",
+     "03.4155.GL.UQ Easy Kap Ø 80 Adjustable Optic Medium - Non IC 9.2 623 2700 90 26 - Ceiling recessed",
+     "03.4155.B1.UQ Easy Kap Ø 80 Adjustable Optic Medium - Non IC 9.2 664 2700 90 26 - Ceiling recessed",
+     "03.4155.74.UQ Easy Kap Ø 80 Adjustable Optic Medium - Non IC 9.2 562 2700 90 27 - Ceiling recessed",
+     "03.4153.GL.UQ Easy Kap Ø 80 Adjustable Optic Spot - Non IC 9.2 694 2700 90 18 - Ceiling recessed",
+     "03.4153.B1.UQ Easy Kap Ø 80 Adjustable Optic Spot - Non IC 9.2 704 2700 90 18 - Ceiling recessed",
+     "03.4153.74.UQ Easy Kap Ø 80 Adjustable Optic Spot - Non IC 9.2 630 2700 90 18 - Ceiling recessed"
+    ]
+   },
+   "trace": {
+    "name": [
+     "read ok"
+    ],
+    "category": [
+     "read ok"
+    ],
+    "image": [
+     "read ok"
+    ],
+    "spec_sheet": [
+     "read ok"
+    ],
+    "children": [
+     "read ok"
+    ],
+    "specs": [
+     "read ok"
+    ]
+   },
+   "spec_source": {
+    "source": "linked_spec_sheet_unproven",
+    "url": "https://flospro.s3.eu-central-1.amazonaws.com/tech-spec-prod/tech-spec-easy-kap-80-square-wall-washer-non-ic-03.4199.gl.uq_us-en-US.pdf"
+   },
+   "family": {
+    "kind": "listed",
+    "children": [
+     {
+      "code": "",
+      "url": "03.4199.GL.UQ"
+     },
+     {
+      "code": "",
+      "url": "03.4199.B1.UQ"
+     },
+     {
+      "code": "",
+      "url": "03.4199.74.UQ"
+     },
+     {
+      "code": "",
+      "url": "03.4198.GL.UQ"
+     },
+     {
+      "code": "",
+      "url": "03.4198.B1.UQ"
+     },
+     {
+      "code": "",
+      "url": "03.4198.74.UQ"
+     },
+     {
+      "code": "",
+      "url": "03.4197.GL.UQ"
+     },
+     {
+      "code": "",
+      "url": "03.4197.B1.UQ"
+     },
+     {
+      "code": "",
+      "url": "03.4197.74.UQ"
+     },
+     {
+      "code": "",
+      "url": "03.4196.GL.UQ"
+     },
+     {
+      "code": "",
+      "url": "03.4196.B1.UQ"
+     },
+     {
+      "code": "",
+      "url": "03.4196.74.UQ"
+     },
+     {
+      "code": "",
+      "url": "05.7707.GL.UQ"
+     },
+     {
+      "code": "",
+      "url": "05.7707.B1.UQ"
+     },
+     {
+      "code": "",
+      "url": "05.7707.74.UQ"
+     },
+     {
+      "code": "",
+      "url": "05.7706.GL.UQ"
+     },
+     {
+      "code": "",
+      "url": "05.7706.B1.UQ"
+     },
+     {
+      "code": "",
+      "url": "05.7706.74.UQ"
+     },
+     {
+      "code": "",
+      "url": "05.7705.GL.UQ"
+     },
+     {
+      "code": "",
+      "url": "05.7705.B1.UQ"
+     },
+     {
+      "code": "",
+      "url": "05.7705.74.UQ"
+     },
+     {
+      "code": "",
+      "url": "05.7702.GL.UQ"
+     },
+     {
+      "code": "",
+      "url": "05.7702.B1.UQ"
+     },
+     {
+      "code": "",
+      "url": "05.7702.74.UQ"
+     },
+     {
+      "code": "",
+      "url": "05.7701.GL.UQ"
+     },
+     {
+      "code": "",
+      "url": "05.7701.B1.UQ"
+     },
+     {
+      "code": "",
+      "url": "05.7701.74.UQ"
+     },
+     {
+      "code": "",
+      "url": "05.7700.GL.UQ"
+     },
+     {
+      "code": "",
+      "url": "05.7700.B1.UQ"
+     },
+     {
+      "code": "",
+      "url": "05.7700.74.UQ"
+     },
+     {
+      "code": "",
+      "url": "03.4298.GL.UQ"
+     },
+     {
+      "code": "",
+      "url": "03.4298.B1.UQ"
+     },
+     {
+      "code": "",
+      "url": "03.4298.74.UQ"
+     },
+     {
+      "code": "",
+      "url": "03.4297.GL.UQ"
+     },
+     {
+      "code": "",
+      "url": "03.4297.B1.UQ"
+     },
+     {
+      "code": "",
+      "url": "03.4297.74.UQ"
+     },
+     {
+      "code": "",
+      "url": "03.4288.GL.UQ"
+     },
+     {
+      "code": "",
+      "url": "03.4288.B1.UQ"
+     },
+     {
+      "code": "",
+      "url": "03.4288.74.UQ"
+     },
+     {
+      "code": "",
+      "url": "03.4287.GL.UQ"
+     },
+     {
+      "code": "",
+      "url": "03.4287.B1.UQ"
+     },
+     {
+      "code": "",
+      "url": "03.4287.74.UQ"
+     },
+     {
+      "code": "",
+      "url": "03.4195.GL.UQ"
+     },
+     {
+      "code": "",
+      "url": "03.4195.B1.UQ"
+     },
+     {
+      "code": "",
+      "url": "03.4195.74.UQ"
+     },
+     {
+      "code": "",
+      "url": "03.4194.GL.UQ"
+     },
+     {
+      "code": "",
+      "url": "03.4194.B1.UQ"
+     },
+     {
+      "code": "",
+      "url": "03.4194.74.UQ"
+     },
+     {
+      "code": "",
+      "url": "03.4193.GL.UQ"
+     },
+     {
+      "code": "",
+      "url": "03.4193.B1.UQ"
+     },
+     {
+      "code": "",
+      "url": "03.4193.74.UQ"
+     },
+     {
+      "code": "",
+      "url": "03.4192.GL.UQ"
+     },
+     {
+      "code": "",
+      "url": "03.4192.B1.UQ"
+     },
+     {
+      "code": "",
+      "url": "03.4192.74.UQ"
+     },
+     {
+      "code": "",
+      "url": "03.4179.GL.UQ"
+     },
+     {
+      "code": "",
+      "url": "03.4179.B1.UQ"
+     },
+     {
+      "code": "",
+      "url": "03.4179.74.UQ"
+     },
+     {
+      "code": "",
+      "url": "03.4178.GL.UQ"
+     },
+     {
+      "code": "",
+      "url": "03.4178.B1.UQ"
+     },
+     {
+      "code": "",
+      "url": "03.4178.74.UQ"
+     },
+     {
+      "code": "",
+      "url": "03.4177.GL.UQ"
+     },
+     {
+      "code": "",
+      "url": "03.4177.B1.UQ"
+     },
+     {
+      "code": "",
+      "url": "03.4177.74.UQ"
+     },
+     {
+      "code": "",
+      "url": "03.4176.GL.UQ"
+     },
+     {
+      "code": "",
+      "url": "03.4176.B1.UQ"
+     },
+     {
+      "code": "",
+      "url": "03.4176.74.UQ"
+     },
+     {
+      "code": "",
+      "url": "03.4296.GL.UQ"
+     },
+     {
+      "code": "",
+      "url": "03.4296.B1.UQ"
+     },
+     {
+      "code": "",
+      "url": "03.4296.74.UQ"
+     },
+     {
+      "code": "",
+      "url": "03.4295.GL.UQ"
+     },
+     {
+      "code": "",
+      "url": "03.4295.B1.UQ"
+     },
+     {
+      "code": "",
+      "url": "03.4295.74.UQ"
+     },
+     {
+      "code": "",
+      "url": "03.4294.GL.UQ"
+     },
+     {
+      "code": "",
+      "url": "03.4294.B1.UQ"
+     },
+     {
+      "code": "",
+      "url": "03.4294.74.UQ"
+     },
+     {
+      "code": "",
+      "url": "03.4293.GL.UQ"
+     },
+     {
+      "code": "",
+      "url": "03.4293.B1.UQ"
+     },
+     {
+      "code": "",
+      "url": "03.4293.74.UQ"
+     },
+     {
+      "code": "",
+      "url": "03.4201.GL.UQ"
+     },
+     {
+      "code": "",
+      "url": "03.4201.B1.UQ"
+     },
+     {
+      "code": "",
+      "url": "03.4201.74.UQ"
+     },
+     {
+      "code": "",
+      "url": "03.4200.GL.UQ"
+     },
+     {
+      "code": "",
+      "url": "03.4200.B1.UQ"
+     },
+     {
+      "code": "",
+      "url": "03.4200.74.UQ"
+     },
+     {
+      "code": "",
+      "url": "03.4172.GL.UQ"
+     },
+     {
+      "code": "",
+      "url": "03.4172.B1.UQ"
+     },
+     {
+      "code": "",
+      "url": "03.4172.74.UQ"
+     },
+     {
+      "code": "",
+      "url": "03.4171.GL.UQ"
+     },
+     {
+      "code": "",
+      "url": "03.4171.B1.UQ"
+     },
+     {
+      "code": "",
+      "url": "03.4171.74.UQ"
+     },
+     {
+      "code": "",
+      "url": "03.4170.GL.UQ"
+     },
+     {
+      "code": "",
+      "url": "03.4170.B1.UQ"
+     },
+     {
+      "code": "",
+      "url": "03.4170.74.UQ"
+     },
+     {
+      "code": "",
+      "url": "03.4157.GL.UQ"
+     },
+     {
+      "code": "",
+      "url": "03.4157.B1.UQ"
+     },
+     {
+      "code": "",
+      "url": "03.4157.74.UQ"
+     },
+     {
+      "code": "",
+      "url": "03.4155.GL.UQ"
+     },
+     {
+      "code": "",
+      "url": "03.4155.B1.UQ"
+     },
+     {
+      "code": "",
+      "url": "03.4155.74.UQ"
+     },
+     {
+      "code": "",
+      "url": "03.4153.GL.UQ"
+     },
+     {
+      "code": "",
+      "url": "03.4153.B1.UQ"
+     },
+     {
+      "code": "",
+      "url": "03.4153.74.UQ"
+     }
+    ]
+   }
+  }
+ ]
+}

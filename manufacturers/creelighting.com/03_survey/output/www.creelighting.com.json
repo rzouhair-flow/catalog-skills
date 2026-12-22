@@ -1,0 +1,480 @@
+{
+ "site": "https://www.creelighting.com",
+ "surveyed": "2026-12-11",
+ "sample_size": 30,
+ "fetch_failures": {},
+ "product_url_marker": "/products/",
+ "page_kinds": {
+  "product": 30,
+  "listing": 2
+ },
+ "not_product_pages": {
+  "https://www.creelighting.com/rod/": "listing",
+  "https://www.creelighting.com/gwy/": "listing"
+ },
+ "family_pages": {
+  "count": 21,
+  "of": 30,
+  "examples": {
+   "https://www.creelighting.com/products/outdoor/bollards-and-pathway/osq-series-3/": {
+    "why": "children listed on page",
+    "how": "parts table (html_table)"
+   },
+   "https://www.creelighting.com/products/indoor/retrofit-downlights/crt-series/": {
+    "why": "children listed on page",
+    "how": "parts table (html_table)"
+   },
+   "https://www.creelighting.com/products/indoor/troffers/c-lite-selectable-basket-troffer/": {
+    "why": "children listed on page",
+    "how": "parts table (html_table)"
+   },
+   "https://www.creelighting.com/products/indoor/surface-ambient/styllus-series/": {
+    "why": "children listed on page",
+    "how": "parts table (html_table)"
+   },
+   "https://www.creelighting.com/products/outdoor/flood/osq-series-utility/": {
+    "why": "children listed on page",
+    "how": "parts table (html_table)"
+   }
+  }
+ },
+ "page_type": "server_html (Gatsby SSR); Downloads tabs other than the selected first one are empty in server HTML and filled by JS on click",
+ "document_sections_seen": [
+  "Downloads"
+ ],
+ "site_furniture_documents": [],
+ "site_furniture_routes": [],
+ "fields": {
+  "sku": {
+   "routes": [
+    {
+     "type": "css",
+     "how": "h1",
+     "proof": "14/14 single-part pages",
+     "status": "proven",
+     "examples": [
+      {
+       "page": "https://www.creelighting.com/products/outdoor/accessories-outdoor/pt-2h-180/",
+       "value": "PT-2H(180)"
+      },
+      {
+       "page": "https://www.creelighting.com/products/indoor/accessories/wg-ap/",
+       "value": "WG-AP"
+      },
+      {
+       "page": "https://www.creelighting.com/products/indoor/accessories/smk-flx24/",
+       "value": "SMK-FLX24"
+      }
+     ]
+    },
+    {
+     "type": "css",
+     "how": "#product-details table tbody tr td:first-child",
+     "proof": "families with an Ordering Matrix",
+     "status": "series",
+     "examples": [
+      {
+       "page": "https://www.creelighting.com/products/indoor/high-bay-low-bay/kbl-series/",
+       "value": "KBL"
+      }
+     ]
+    }
+   ],
+   "coverage": "single-part pages: h1 = order code; families: series code (Ordering Matrix Family cell); unseen 20/20 non-empty",
+   "status": "partial",
+   "browser_instructions": "Accessory/part pages: the large heading (h1) IS the order code, e.g. 'PT-2H(180)', 'WSW-08-PS'; keep it exactly (the URL slug is not always the code). Luminaire family pages (h1 'KBL Series', 'OSQ® Area'): no orderable code is printed; the Ordering Matrix table's first column 'Family' gives the series code (KBL, OSQ...). Full codes are built from the matrix and must never be generated.",
+   "verify": "equals the code printed on the page heading or spec table, not a page id",
+   "pitfalls": [
+    "slug != code: s-ct-cnctr-tbar-adj-1c-w -> S-CT-CNCTR-TBAR-ADJ-1C-WH; pt-2h-180 -> PT-2H(180)",
+    "family h1 is a name, not a code"
+   ],
+   "not_available_when": "luminaire families (~50 of 473): series only (sku_kind series)",
+   "sku_kind": "code on single-part pages; series on families"
+  },
+  "name": {
+   "routes": [
+    {
+     "type": "css",
+     "how": "h1",
+     "proof": "30/30",
+     "status": "proven",
+     "examples": [
+      {
+       "page": "https://www.creelighting.com/products/outdoor/bollards-and-pathway/osq-series-3/",
+       "value": "OSQP TM  Pathway/Bollard"
+      },
+      {
+       "page": "https://www.creelighting.com/products/outdoor/canopy-and-soffit/cp5/",
+       "value": "CP5"
+      },
+      {
+       "page": "https://www.creelighting.com/products/indoor/accessories/wg-ap/",
+       "value": "WG-AP"
+      }
+     ]
+    }
+   ],
+   "coverage": "30/30",
+   "status": "proven",
+   "browser_instructions": "",
+   "verify": "value present and belongs to this product",
+   "pitfalls": [],
+   "not_available_when": ""
+  },
+  "category": {
+   "routes": [
+    {
+     "type": "css",
+     "how": "nav[aria-label='Breadcrumb'] li",
+     "proof": "30/30",
+     "status": "proven",
+     "examples": [
+      {
+       "page": "https://www.creelighting.com/products/indoor/high-bay-low-bay/kbl-series/",
+       "value": "Products > Indoor Lighting > High-Bay/Low-Bay > KBL Series"
+      },
+      {
+       "page": "https://www.creelighting.com/products/outdoor/accessories-outdoor/pt-2h-180/",
+       "value": "Products > Outdoor LED Lighting Fixtures > Accessories & Options > PT-2H(180)"
+      }
+     ]
+    }
+   ],
+   "coverage": "30/30",
+   "status": "proven",
+   "browser_instructions": "Breadcrumb under the header. Drop 'Products' and the last item (the product itself).",
+   "verify": "the page breadcrumb, without Home/Products",
+   "pitfalls": [
+    "the survey's nav[class*=breadcrumb] route read the emotion <style> text: replaced by the li route",
+    "root-only pages (/rul-2/) show only 'Products > <code>'"
+   ],
+   "not_available_when": ""
+  },
+  "image": {
+   "routes": [
+    {
+     "type": "css",
+     "how": "meta[property=\"og:image\"]@content",
+     "proof": "25/30",
+     "status": "partial",
+     "examples": [
+      {
+       "page": "https://www.creelighting.com/products/outdoor/bollards-and-pathway/osq-series-3/",
+       "value": "https://cms.creelighting.com/app/uploads/2024/02/LTG-OSQP-C_Bollard_Bronze_090523-006.png"
+      },
+      {
+       "page": "https://www.creelighting.com/products/indoor/accessories/wg-ap/",
+       "value": "https://cms.creelighting.com/app/uploads/2021/07/cree_accessories_cxb_wg-ap.jpg"
+      },
+      {
+       "page": "https://www.creelighting.com/products/indoor/retrofit-downlights/crt-series/",
+       "value": "https://cms.creelighting.com/app/uploads/2021/07/ltg-crt-on.jpg"
+      }
+     ]
+    },
+    {
+     "type": "css",
+     "how": ".slick-slide:not(.slick-cloned) .gatsby-image-wrapper noscript img@src",
+     "proof": "hand route, see check",
+     "status": "partial",
+     "examples": [
+      {
+       "page": "https://www.creelighting.com/products/indoor/accessories/kr6ts/",
+       "value": "/static/.../kr4-kr6-composite_off_2.jpg"
+      }
+     ]
+    }
+   ],
+   "coverage": "sample 27/32, unseen 18/20",
+   "status": "partial",
+   "browser_instructions": "Photo carousel beside the heading: og:image meta when present, else each non-cloned slide's image (gatsby /static/<hash>/<size>/<file>). Ignore badge icons (DLC, DarkSky, synapse.svg).",
+   "verify": "a product photo URL, not a logo or placeholder",
+   "pitfalls": [
+    "replacement-kit pages often reuse the parent family's photo (kbl-c-ebkit-1 shows KBL-C)",
+    "placeholder svg data: URLs in the non-noscript img"
+   ],
+   "not_available_when": "pages with neither og:image nor a carousel (zr-rk-2, sl-c): absent, not a miss"
+  },
+  "specs": {
+   "routes": [
+    {
+     "type": "css",
+     "how": "#product-details h2 ~ div",
+     "proof": "31/32 sample, 20/20 unseen",
+     "status": "proven",
+     "examples": [
+      {
+       "page": "https://www.creelighting.com/products/indoor/high-bay-low-bay/kbl-series/",
+       "value": "Light Output: 8,550 – 44,500 Lumens Wattage: 55 – 255 Watts ..."
+      },
+      {
+       "page": "https://www.creelighting.com/products/outdoor/accessories-outdoor/pt-2h-180/",
+       "value": "180-degree Twin – Round External Mount Horizontal Tenons ..."
+      }
+     ]
+    }
+   ],
+   "coverage": "sample 31/32, unseen 20/20",
+   "status": "proven",
+   "browser_instructions": "Section 'Product Details' (anchor #product-details): the block right after the heading. Families: 'Label: value' lines (Light Output, Wattage, CRI/CCT Options...); parts: one descriptive paragraph.",
+   "verify": "value present and belongs to this product",
+   "pitfalls": [
+    "Ordering Matrix tables (div.css-1txw5hr cells) are not specs: the survey's 13/30 route read those"
+   ],
+   "not_available_when": ""
+  },
+  "spec_sheet": {
+   "routes": [
+    {
+     "type": "css",
+     "how": "#downloads .react-tabs__tab-panel--selected a[href*='cms.creelighting.com/download/']",
+     "proof": "23/23 pages with the tab",
+     "status": "proven",
+     "examples": [
+      {
+       "page": "https://www.creelighting.com/products/indoor/high-bay-low-bay/kbl-series/",
+       "value": "https://cms.creelighting.com/download/68111"
+      },
+      {
+       "page": "https://www.creelighting.com/products/outdoor/accessories-outdoor/pt-2h-180/",
+       "value": "https://cms.creelighting.com/download/29841"
+      }
+     ]
+    }
+   ],
+   "coverage": "sample 26/32, unseen 17/20 (rest: no Spec Sheets tab)",
+   "status": "proven",
+   "browser_instructions": "Section 'Downloads', tab 'Spec Sheets' (selected by default when present): rows 'Title | Download File'; take each 'Download File' link. Rows titled '(Canada)' are the Canadian sheet.",
+   "verify": "the PDF prints this product's code on a row with ratings (spec_resolve matcher); a family sheet must list this code",
+   "pitfalls": [
+    "the 'Accessories & Options' table below also has 'Download File' links (other parts' sheets): never read outside #downloads",
+    "the panel table is printed twice (desktop/mobile)"
+   ],
+   "not_available_when": "7/30: no Spec Sheets tab (e.g. cp4-jbox-q9, flx-pfd-4: Installation Guides only) or no Downloads section"
+  },
+  "installation": {
+   "routes": [
+    {
+     "type": "browser_css",
+     "how": "click [role=tab] 'Installation Guides', then the selected panel's a[href*='cms.creelighting.com/download/']",
+     "proof": "kbl-series in visible browser 2026-12-11",
+     "status": "browser",
+     "examples": [
+      {
+       "page": "https://www.creelighting.com/products/indoor/high-bay-low-bay/kbl-series/",
+       "value": "8 links"
+      }
+     ]
+    }
+   ],
+   "coverage": "browser only (JS tab)",
+   "status": "partial",
+   "browser_instructions": "Tab 'Installation Guides' (Downloads section): only the selected tab is in server HTML; click the tab, then take every row's 'Download File' link (install guides). Capture step stores each opened panel as div[data-cree-tab='Installation Guides'] in the cached page.",
+   "verify": "value present and belongs to this product",
+   "pitfalls": [
+    "server HTML holds an empty panel for this tab: a rung-1 read finds nothing (absent != missing)"
+   ],
+   "not_available_when": "pages without this tab"
+  },
+  "manual": {
+   "routes": [
+    {
+     "type": "browser_css",
+     "how": "click [role=tab] 'Technical Documents', then the selected panel's a[href*='cms.creelighting.com/download/']",
+     "proof": "kbl-series in visible browser 2026-12-11",
+     "status": "browser",
+     "examples": [
+      {
+       "page": "https://www.creelighting.com/products/indoor/high-bay-low-bay/kbl-series/",
+       "value": "40 links"
+      }
+     ]
+    }
+   ],
+   "coverage": "browser only (JS tab)",
+   "status": "partial",
+   "browser_instructions": "Tab 'Technical Documents' (Downloads section): only the selected tab is in server HTML; click the tab, then take every row's 'Download File' link (technical documents). Capture step stores each opened panel as div[data-cree-tab='Technical Documents'] in the cached page.",
+   "verify": "value present and belongs to this product",
+   "pitfalls": [
+    "server HTML holds an empty panel for this tab: a rung-1 read finds nothing (absent != missing)"
+   ],
+   "not_available_when": "pages without this tab"
+  },
+  "drawing_cad": {
+   "routes": [
+    {
+     "type": "browser_css",
+     "how": "click [role=tab] 'IES & Design Files', then the selected panel's a[href*='cms.creelighting.com/download/']",
+     "proof": "kbl-series in visible browser 2026-12-11",
+     "status": "browser",
+     "examples": [
+      {
+       "page": "https://www.creelighting.com/products/indoor/high-bay-low-bay/kbl-series/",
+       "value": "38 links"
+      }
+     ]
+    }
+   ],
+   "coverage": "browser only (JS tab)",
+   "status": "partial",
+   "browser_instructions": "Tab 'IES & Design Files' (Downloads section): only the selected tab is in server HTML; click the tab, then take every row's 'Download File' link (IES photometry, BIM/Revit, CAD). Capture step stores each opened panel as div[data-cree-tab='IES & Design Files'] in the cached page.",
+   "verify": "value present and belongs to this product",
+   "pitfalls": [
+    "server HTML holds an empty panel for this tab: a rung-1 read finds nothing (absent != missing)"
+   ],
+   "not_available_when": "pages without this tab"
+  },
+  "certificate": {
+   "routes": [
+    {
+     "type": "browser_css",
+     "how": "click [role=tab] 'Certifications', then the selected panel's a[href*='cms.creelighting.com/download/'] / img@alt",
+     "proof": "kbl-series in visible browser 2026-12-11",
+     "status": "browser",
+     "examples": [
+      {
+       "page": "https://www.creelighting.com/products/indoor/high-bay-low-bay/kbl-series/",
+       "value": "logos"
+      }
+     ]
+    }
+   ],
+   "coverage": "browser only (JS tab)",
+   "status": "partial",
+   "browser_instructions": "Tab 'Certifications' (next to Ordering Matrix): only the selected tab is in server HTML; click the tab, then take every row's 'Download File' link (certification logos (img alt)). Capture step stores each opened panel as div[data-cree-tab='Certifications'] in the cached page.",
+   "verify": "value present and belongs to this product",
+   "pitfalls": [
+    "server HTML holds an empty panel for this tab: a rung-1 read finds nothing (absent != missing)"
+   ],
+   "not_available_when": "pages without this tab"
+  },
+  "sds": {
+   "routes": [],
+   "coverage": "0/30",
+   "status": "not published",
+   "browser_instructions": "No SDS on product pages.",
+   "verify": "value present and belongs to this product",
+   "pitfalls": [],
+   "not_available_when": "never published"
+  },
+  "catalog": {
+   "routes": [
+    {
+     "type": "browser_css",
+     "how": "click [role=tab] 'Literature', then the selected panel's a[href*='cms.creelighting.com/download/']",
+     "proof": "kbl-series in visible browser 2026-12-11",
+     "status": "browser",
+     "examples": [
+      {
+       "page": "https://www.creelighting.com/products/indoor/high-bay-low-bay/kbl-series/",
+       "value": "22 links"
+      }
+     ]
+    }
+   ],
+   "coverage": "browser only (JS tab)",
+   "status": "partial",
+   "browser_instructions": "Tab 'Literature' (Downloads section): only the selected tab is in server HTML; click the tab, then take every row's 'Download File' link (brochures/literature). Capture step stores each opened panel as div[data-cree-tab='Literature'] in the cached page.",
+   "verify": "value present and belongs to this product",
+   "pitfalls": [
+    "server HTML holds an empty panel for this tab: a rung-1 read finds nothing (absent != missing)"
+   ],
+   "not_available_when": "pages without this tab"
+  },
+  "lifecycle": {
+   "routes": [],
+   "coverage": "0/30",
+   "status": "not published",
+   "browser_instructions": "No lifecycle/discontinued marker on product pages.",
+   "verify": "value present and belongs to this product",
+   "pitfalls": [],
+   "not_available_when": "never published"
+  },
+  "children": {
+   "routes": [
+    {
+     "type": "css",
+     "how": "parts table (html_table)",
+     "proof": "19/30",
+     "status": "partial",
+     "examples": [
+      {
+       "page": "https://www.creelighting.com/products/outdoor/bollards-and-pathway/osq-series-3/",
+       "value": "12 parts"
+      },
+      {
+       "page": "https://www.creelighting.com/products/indoor/retrofit-downlights/crt-series/",
+       "value": "11 parts"
+      },
+      {
+       "page": "https://www.creelighting.com/products/indoor/troffers/c-lite-selectable-basket-troffer/",
+       "value": "6 parts"
+      }
+     ]
+    }
+   ],
+   "coverage": "19/30",
+   "status": "partial",
+   "browser_instructions": "Families: Ordering Matrix (tab, selected) = part-code grammar 'Family | Series | Lumen Package | CRI/CCT | Optic | Voltage | Mounting | Controls | Options'; children are real codes that fit it, never generated. The 'Accessories & Options' table lists related parts (accessories), not children.",
+   "verify": "every child code has its own row/page (family_explode)",
+   "pitfalls": [
+    "survey's 'parts table' 19/30 counted Ordering Matrix rows and the accessories table as parts"
+   ],
+   "not_available_when": "",
+   "kind": "configurable"
+  },
+  "etim": {
+   "routes": [],
+   "coverage": "0/30",
+   "status": "not published",
+   "browser_instructions": "No ETIM code on pages.",
+   "verify": "value present and belongs to this product",
+   "pitfalls": [],
+   "not_available_when": "never published"
+  }
+ },
+ "rules": [
+  "Never compose or guess a URL: every value comes from a listed route or the browser instructions.",
+  "A route below 90% of the sample is partial: try the next route, then the browser instructions, then record not_available_when."
+ ],
+ "sample_urls": [
+  "https://www.creelighting.com/products/outdoor/bollards-and-pathway/osq-series-3/",
+  "https://www.creelighting.com/products/outdoor/canopy-and-soffit/cp5/",
+  "https://www.creelighting.com/products/indoor/accessories/wg-ap/",
+  "https://www.creelighting.com/products/indoor/retrofit-downlights/crt-series/",
+  "https://www.creelighting.com/products/indoor/troffers/c-lite-selectable-basket-troffer/",
+  "https://www.creelighting.com/products/indoor/track/s-ct-lmt-feed-end-2c-wh/",
+  "https://www.creelighting.com/products/indoor/surface-ambient/styllus-series/",
+  "https://www.creelighting.com/products/outdoor/flood/osq-series-utility/",
+  "https://www.creelighting.com/products/outdoor/wall-mount/the-edge-series-5/",
+  "https://www.creelighting.com/products/indoor/specification-linear/styllus-series/",
+  "https://www.creelighting.com/products/indoor/new-construction-downlights/essentia-series-downlights/",
+  "https://www.creelighting.com/products/outdoor/accessories-outdoor/osq-m-c-brdspk/",
+  "https://www.creelighting.com/products/outdoor/parking-structure/ig-series/",
+  "https://www.creelighting.com/products/indoor/high-bay-low-bay/vuepoint-series/",
+  "https://www.creelighting.com/products/outdoor/street-and-roadway/osq-10/",
+  "https://www.creelighting.com/rod/",
+  "https://www.creelighting.com/products/indoor/upgrade-solutions/ur-series/",
+  "https://www.creelighting.com/products/outdoor/area/the-edge-series-1/",
+  "https://www.creelighting.com/products/outdoor/canopy-and-soffit/cpy500-series/",
+  "https://www.creelighting.com/products/indoor/accessories/smk-flx24/",
+  "https://www.creelighting.com/products/indoor/retrofit-downlights/sd-series/",
+  "https://www.creelighting.com/products/indoor/troffers/cr-series/",
+  "https://www.creelighting.com/products/indoor/track/essentia-series-track/",
+  "https://www.creelighting.com/products/outdoor/flood/the-edge-series-4/",
+  "https://www.creelighting.com/products/outdoor/wall-mount/noctura-wall/",
+  "https://www.creelighting.com/products/indoor/new-construction-downlights/kr-series/",
+  "https://www.creelighting.com/products/outdoor/accessories-outdoor/pt-2h-180/",
+  "https://www.creelighting.com/products/indoor/high-bay-low-bay/kbl-series/",
+  "https://www.creelighting.com/products/outdoor/street-and-roadway/osq-9/",
+  "https://www.creelighting.com/gwy/",
+  "https://www.creelighting.com/products/outdoor/accessories-outdoor/osqw-c-ebkit/",
+  "https://www.creelighting.com/products/indoor/accessories/flx-smpl-4/"
+ ],
+ "notes": "2026-12-11 cree run: fresh survey (rung 1, 30 pages, delay 2). The older recipe (2026-12-10, sample_size 0, every page 'other') is kept as old-recipe.json.bak and was not reused; its playbook (04) was used as a seed. Hand edits below re-proved on the sample (curl + bs4 read of osq-series-3, kbl-series, pt-2h-180, crt-series) and in the visible browser (kbl-series: all 8 tabs opened, 2026-12-11).",
+ "recheck": {
+  "date": "2026-12-11",
+  "unseen_20": "see survey-check.json",
+  "sample_cache": "sku 31/32 name 31/32 category 32/32 image 27/32 specs 31/32 spec_sheet 26/32 (32 = 30 + 2 stubs gwy/rod later dropped)"
+ }
+}

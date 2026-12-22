@@ -1,0 +1,22 @@
+{
+ "recipe": "manufacturers/currentlighting.com/03_survey/output/www.currentlighting.com.json",
+ "sample": 27,
+ "page_type": "server_html",
+ "fields": {
+  "sku": "0/27 not_found_on_sample",
+  "name": "27/27 proven",
+  "category": "27/27 proven",
+  "image": "23/27 partial",
+  "specs": "27/27 proven",
+  "spec_sheet": "27/27 proven",
+  "installation": "26/27 proven",
+  "manual": "0/27 not_found_on_sample",
+  "drawing_cad": "25/27 proven",
+  "certificate": "5/27 partial",
+  "sds": "1/27 partial",
+  "catalog": "21/27 partial",
+  "lifecycle": "0/27 not_found_on_sample",
+  "children": "0/27 not_found_on_sample",
+  "etim": "0/27 not_found_on_sample"
+ }
+}

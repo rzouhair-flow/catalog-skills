@@ -1,0 +1,485 @@
+{
+ "report": {
+  "site": "https://www.evenlite.com",
+  "pages": 4,
+  "unmatched_pages": [],
+  "variants": {
+   "product": {
+    "pages": 4,
+    "fields": {
+     "name": "4/4",
+     "description": "4/4",
+     "category": "3/4",
+     "image": "4/4",
+     "specs": "3/4",
+     "spec_sheet": "4/4",
+     "installation": "3/4",
+     "drawing_cad": "1/4",
+     "photometry": "0/4",
+     "lifecycle": "2/4",
+     "sku": "0/4"
+    }
+   }
+  },
+  "failing": {
+   "product.photometry": [
+    {
+     "page": "https://www.evenlite.com/lex-cms/product/42442-razor-mk3",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    },
+    {
+     "page": "https://www.evenlite.com/lex-cms/product/319659-telesis-texz",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    },
+    {
+     "page": "https://www.evenlite.com/lex-cms/product/336650-ev650c-2",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    }
+   ],
+   "product.lifecycle": [
+    {
+     "page": "https://www.evenlite.com/lex-cms/product/42442-razor-mk3",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    },
+    {
+     "page": "https://www.evenlite.com/lex-cms/product/319659-telesis-texz",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    }
+   ],
+   "product.sku": [
+    {
+     "page": "https://www.evenlite.com/lex-cms/product/42442-razor-mk3",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    },
+    {
+     "page": "https://www.evenlite.com/lex-cms/product/319659-telesis-texz",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    },
+    {
+     "page": "https://www.evenlite.com/lex-cms/product/336650-ev650c-2",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    }
+   ],
+   "product.drawing_cad": [
+    {
+     "page": "https://www.evenlite.com/lex-cms/product/319659-telesis-texz",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    },
+    {
+     "page": "https://www.evenlite.com/lex-cms/product/336650-ev650c-2",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    },
+    {
+     "page": "https://www.evenlite.com/lex-cms/product/319653-sentry-cdw",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    }
+   ],
+   "product.category": [
+    {
+     "page": "https://www.evenlite.com/lex-cms/product/336650-ev650c-2",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    }
+   ],
+   "product.specs": [
+    {
+     "page": "https://www.evenlite.com/lex-cms/product/336650-ev650c-2",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    }
+   ],
+   "product.installation": [
+    {
+     "page": "https://www.evenlite.com/lex-cms/product/336650-ev650c-2",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    }
+   ]
+  },
+  "missing_instructions": [],
+  "html_only": true,
+  "page_and_robots_requests": 0,
+  "stopped": "",
+  "unattempted": 0,
+  "families": {},
+  "parts_with_parent": 0,
+  "spec_sources": {
+   "linked_spec_sheet_unproven": 4
+  }
+ },
+ "results": [
+  {
+   "url": "https://www.evenlite.com/lex-cms/product/42442-razor-mk3",
+   "variant": "product",
+   "children_kind": null,
+   "fields": {
+    "name": [
+     "Razor MK3"
+    ],
+    "description": [
+     "The Razor MK3 Classic’s 5/8” profile provides a modern, inconspicuous LED exit sign with wall, canopy, pendant, or recessed wall-mounting options. Sophisticated electronics deliver impressive energy efficiency, consuming just 2 watts. Illumination of 18 fL—seven times the minimum code requirement—is achieved through a unique refractive-pattern light guide that evenly distributes the LED for flawless legend uniformity. Field-selectable top or end canopy mounting, snap-lock assembly, and an optional square pendant rod with matching slim-profile adapters and canopy simplify installation and enhance versatility across a wide range of architectural applications, including recessed wall mounting for a clean, integrated finish. The Razor MK3 delivers efficient performance in a slim, architecturally adaptable profile."
+    ],
+    "category": [
+     "BAA/TAA Compliant Collection"
+    ],
+    "image": [
+     "https://s3.amazonaws.com/lex-images/products/images/000/042/442/medium/RAZOR-MK3-EVENLITE-image1.png-c0694ebu.png?1765470279",
+     "https://s3.us-east-1.amazonaws.com/lex-files-public/sefw40lwnk1mkeo3z3zph20pkrt2",
+     "https://s3.us-east-1.amazonaws.com/lex-files-public/jvpqd3qk4mworba2rjhbk58mjkv2",
+     "https://s3.us-east-1.amazonaws.com/lex-files-public/avee5m6pxwpdo2dahbb05onfcfwu",
+     "https://s3.us-east-1.amazonaws.com/lex-files-public/2vs51x385j5j0cm5bataea05rodp"
+    ],
+    "specs": [
+     "BAA/TAA Compliant Products BAA Exit Signs & Combos",
+     "Color / Finish Black Brushed Aluminum Custom White",
+     "Exit Signs & Combo Options BAA Compliant Die Cast Master Capable Exit Signs Specification Grade",
+     "Inverter Options BAA Compliant",
+     "Lamp Source LED",
+     "Listings CSA UL",
+     "Materials Aluminum Die-Cast Aluminum Polycarbonate",
+     "Mounting Ceiling Pendant Recessed Surface Wall",
+     "Ratings & Compliance Buy American Act (BAA) Damp NFPA 101 NFPA 70 Title 20",
+     "Static LED Color Green Red",
+     "Voltage 120 V 277 V",
+     "Warranty 5 yr",
+     "Watts 2 2.4",
+     "Housing Color Black Brushed Aluminum Custom White",
+     "Letter Color Green Red",
+     "Mounting Type Pendant Recessed Wall Surface Universal Mounting Canopy",
+     "Number of Faces Double Single Universal",
+     "Operation AC Supply Emergency Battery Backup"
+    ],
+    "spec_sheet": [
+     "https://www.evenlite.com/lex-cms/download_referral/m-129/73d4fe3b803e412db949aaa399bb3c14/rzr3-evenlite-specification.pdf"
+    ],
+    "installation": [
+     "https://www.evenlite.com/lex-cms/download_referral/m-129/c249b443cd054c1f82ab03d94de115a2/rzmk3-standard-evenlite-installation.pdf",
+     "https://www.evenlite.com/lex-cms/download_referral/m-129/13f3a642a3c148d2aa734579c7d64c54/rzr3-pendant-evenlite-installation.pdf",
+     "https://www.evenlite.com/lex-cms/download_referral/m-129/5af4a39fdb854f77ba7c9c23b58fc749/rzr-evenlite-self-test.pdf",
+     "https://www.evenlite.com/lex-cms/download_referral/m-129/94cf0a5633ca4fa68498ecc56a5900ee/evenlite_conductor-size-for-remote-loads.pdf"
+    ],
+    "drawing_cad": [
+     "https://www.evenlite.com/lex-cms/download_referral/m-129/0aa09389ca5f430eb32633b4cad06c21/revit_lighting_emergency-security_evenlite_razor-mk3-rfa"
+    ],
+    "photometry": [],
+    "lifecycle": [],
+    "sku": []
+   },
+   "trace": {
+    "name": [
+     "read ok"
+    ],
+    "description": [
+     "read ok"
+    ],
+    "category": [
+     "read ok"
+    ],
+    "image": [
+     "read ok"
+    ],
+    "specs": [
+     "read ok"
+    ],
+    "spec_sheet": [
+     "read ok"
+    ],
+    "installation": [
+     "read ok"
+    ],
+    "drawing_cad": [
+     "read ok"
+    ],
+    "photometry": [
+     "read FAIL no matching HTML value"
+    ],
+    "lifecycle": [
+     "read FAIL no matching HTML value"
+    ],
+    "sku": [
+     "read FAIL no matching HTML value"
+    ]
+   },
+   "spec_source": {
+    "source": "linked_spec_sheet_unproven",
+    "url": "https://www.evenlite.com/lex-cms/download_referral/m-129/73d4fe3b803e412db949aaa399bb3c14/rzr3-evenlite-specification.pdf"
+   }
+  },
+  {
+   "url": "https://www.evenlite.com/lex-cms/product/319659-telesis-texz",
+   "variant": "product",
+   "children_kind": null,
+   "fields": {
+    "name": [
+     "Telesis TEXZ"
+    ],
+    "description": [
+     "To Be Discontinued — Suggested Replacement: TEXCS The Telesis TEXZ offers an economical exit sign with innovative design, contemporary style, and easy installation, making it the ideal choice for general interior applications. Its slim profile enhances its aesthetic appeal, while its competitive price point and simple installation meet the needs of both distributors and contractors. It's thoughtfully designed with soft curves and low profile to create a distinctive “floating” edgelit look. TEXZ is quality constructed with satin aluminum extruded housing and with a high-grade clear acrylic for the modern look and feel."
+    ],
+    "category": [
+     "Exit Signs & Combos Collection"
+    ],
+    "image": [
+     "https://s3.amazonaws.com/lex-images/products/images/000/319/659/medium/TEXZ-EVENLITE-image1.png-ebwcpgwe.png?1739291266",
+     "https://s3.us-east-1.amazonaws.com/lex-files-public/9hh42be31ckqg8uz1mktp0ecj2ud",
+     "https://s3.us-east-1.amazonaws.com/lex-files-public/xtkaq3stfj7kmquuoc3omhegjcbq",
+     "https://s3.us-east-1.amazonaws.com/lex-files-public/f21tu164652sin8y4j40bsz7myor",
+     "https://s3.us-east-1.amazonaws.com/lex-files-public/6qs20zxz7vynx8ku5efvog0xkyi9"
+    ],
+    "specs": [
+     "Color / Finish Aluminum",
+     "Exit Signs & Combo Options Commercial Grade Edge-Lit Quick Ship",
+     "Lamp Source LED",
+     "Listings UL",
+     "Materials Acrylic Aluminum",
+     "Mounting Ceiling Surface Wall",
+     "Ratings & Compliance Damp Interior NFPA 101 NFPA 70 Title 20",
+     "Special Programs Quick Ship",
+     "Static LED Color Green Red",
+     "Voltage 120 V 277 V",
+     "Warranty 3 yr",
+     "Watts 2 2.5 3",
+     "Background Color Clear Mirror",
+     "Legend Size 6",
+     "Letter Color Green Red",
+     "Number of Faces Double Single",
+     "Operation AC Supply Emergency Battery Backup"
+    ],
+    "spec_sheet": [
+     "https://www.evenlite.com/lex-cms/download_referral/m-129/bfc03607fcc44c3b946f97c2e719a497/telesis-texz-evenlite-specification.pdf"
+    ],
+    "installation": [
+     "https://www.evenlite.com/lex-cms/download_referral/m-129/8833c75a1c57464ea3a5fd81b89ae007/telesis-texzem-evenlite-installation.pdf",
+     "https://www.evenlite.com/lex-cms/download_referral/m-129/4f0b5c9a22d54984823bcccde5885463/telesis-texzac-evenlite-installation.pdf"
+    ],
+    "drawing_cad": [],
+    "photometry": [],
+    "lifecycle": [],
+    "sku": []
+   },
+   "trace": {
+    "name": [
+     "read ok"
+    ],
+    "description": [
+     "read ok"
+    ],
+    "category": [
+     "read ok"
+    ],
+    "image": [
+     "read ok"
+    ],
+    "specs": [
+     "read ok"
+    ],
+    "spec_sheet": [
+     "read ok"
+    ],
+    "installation": [
+     "read ok"
+    ],
+    "drawing_cad": [
+     "read FAIL no matching HTML value"
+    ],
+    "photometry": [
+     "read FAIL no matching HTML value"
+    ],
+    "lifecycle": [
+     "read FAIL no matching HTML value"
+    ],
+    "sku": [
+     "read FAIL no matching HTML value"
+    ]
+   },
+   "spec_source": {
+    "source": "linked_spec_sheet_unproven",
+    "url": "https://www.evenlite.com/lex-cms/download_referral/m-129/bfc03607fcc44c3b946f97c2e719a497/telesis-texz-evenlite-specification.pdf"
+   }
+  },
+  {
+   "url": "https://www.evenlite.com/lex-cms/product/336650-ev650c-2",
+   "variant": "product",
+   "children_kind": null,
+   "fields": {
+    "name": [
+     "EV650C-2"
+    ],
+    "description": [
+     "Works with or without an AC ballast to convert new or exist­ing fluorescent fixtures in to unobtrusive emergency lighting. Operates one or two lamps in the emergency mode for a minimum of 90-minutes. Provides a maximum initial lumen output of 750 lumens. Durable painted steel construction in white finish Provided with 2’ flex conduits on both ends. Compact design fits most fluorescent fixtures."
+    ],
+    "category": [],
+    "image": [
+     "https://s3.amazonaws.com/lex-images/products/images/000/336/650/medium/EV650C-2.png-kbc1genz.png?1739545952"
+    ],
+    "specs": [],
+    "spec_sheet": [
+     "https://www.evenlite.com/lex-cms/download_referral/m-129/77054fc8747a404a90a4cec874b6f6c5/ev650c-2-evenlite-specification.pdf"
+    ],
+    "installation": [],
+    "drawing_cad": [],
+    "photometry": [],
+    "lifecycle": [
+     "Discontinued Product"
+    ],
+    "sku": []
+   },
+   "trace": {
+    "name": [
+     "read ok"
+    ],
+    "description": [
+     "read ok"
+    ],
+    "category": [
+     "read FAIL no matching HTML value"
+    ],
+    "image": [
+     "read ok"
+    ],
+    "specs": [
+     "read FAIL no matching HTML value"
+    ],
+    "spec_sheet": [
+     "read ok"
+    ],
+    "installation": [
+     "read FAIL no matching HTML value"
+    ],
+    "drawing_cad": [
+     "read FAIL no matching HTML value"
+    ],
+    "photometry": [
+     "read FAIL no matching HTML value"
+    ],
+    "lifecycle": [
+     "read ok"
+    ],
+    "sku": [
+     "read FAIL no matching HTML value"
+    ]
+   },
+   "spec_source": {
+    "source": "linked_spec_sheet_unproven",
+    "url": "https://www.evenlite.com/lex-cms/download_referral/m-129/77054fc8747a404a90a4cec874b6f6c5/ev650c-2-evenlite-specification.pdf"
+   }
+  },
+  {
+   "url": "https://www.evenlite.com/lex-cms/product/319653-sentry-cdw",
+   "variant": "product",
+   "children_kind": null,
+   "fields": {
+    "name": [
+     "Sentry CDW"
+    ],
+    "description": [
+     "The Sentry Wet Location offers the durability of the standard Sentry series with a robust 3/8” die-cast aluminum housing and a 1/8” impact-resistant polycarbonate shield. Designed for wet locations and high-abuse, vandal-resistant applications, Sentry CDW is sanitation approved by ETL for use in splash zones equivalent to NSF2."
+    ],
+    "category": [
+     "Exit Signs & Combos Collection"
+    ],
+    "image": [
+     "https://s3.amazonaws.com/lex-images/products/images/000/319/653/medium/CDW-EVENLITE-1.png-o7qwmoy7.png?1741079441",
+     "https://s3.us-east-1.amazonaws.com/lex-files-public/bpn9tf66hv33ivjig4mzr04061ll",
+     "https://s3.us-east-1.amazonaws.com/lex-files-public/c6uxk025kvz0274ovkuan2wjtw4f"
+    ],
+    "specs": [
+     "Accessories BAA Compliant",
+     "BAA/TAA Compliant Products BAA Exit Signs & Combos",
+     "Color / Finish Black White",
+     "Emergency Lighting Options BAA Compliant Die Cast Steel Wet Location",
+     "Exit Signs & Combo Options BAA Compliant Die Cast Industrial Grade Wet Location",
+     "Inverter Options BAA Compliant",
+     "Lamp Source LED",
+     "Listings ETL UL",
+     "Materials Aluminum Brass Die-Cast Aluminum Polycarbonate Steel",
+     "Mounting Pendant Stanchion Swivel Wall",
+     "Ratings & Compliance Buy American Act (BAA) Damp Exterior IP66 Interior NEMA 4X NFPA 101 NFPA 70 Title 20 Wet",
+     "Voltage 120 V 277 V",
+     "Warranty 3 yr",
+     "Housing Color All Black Housing All White Housing",
+     "Letter Color Green Red",
+     "Number of Faces Double Single Universal",
+     "Operation AC Supply Emergency Battery Backup"
+    ],
+    "spec_sheet": [
+     "https://www.evenlite.com/lex-cms/download_referral/m-129/6fc8a187927c4f598a8915f9a60752b0/sentry-cdw-evenlite-specification.pdf"
+    ],
+    "installation": [
+     "https://www.evenlite.com/lex-cms/download_referral/m-129/bbb66503502d4c41903bcd29d73058fe/sentry-cdw-pendant-evenlite-installation.pdf",
+     "https://www.evenlite.com/lex-cms/download_referral/m-129/60ad25cdbd4c44ea8a8ad66f13b41876/sentry-cdw-sd-evenlite-installation.pdf"
+    ],
+    "drawing_cad": [],
+    "photometry": [],
+    "lifecycle": [
+     "Discontinued Product"
+    ],
+    "sku": []
+   },
+   "trace": {
+    "name": [
+     "read ok"
+    ],
+    "description": [
+     "read ok"
+    ],
+    "category": [
+     "read ok"
+    ],
+    "image": [
+     "read ok"
+    ],
+    "specs": [
+     "read ok"
+    ],
+    "spec_sheet": [
+     "read ok"
+    ],
+    "installation": [
+     "read ok"
+    ],
+    "drawing_cad": [
+     "read FAIL no matching HTML value"
+    ],
+    "photometry": [
+     "read FAIL no matching HTML value"
+    ],
+    "lifecycle": [
+     "read ok"
+    ],
+    "sku": [
+     "read FAIL no matching HTML value"
+    ]
+   },
+   "spec_source": {
+    "source": "linked_spec_sheet_unproven",
+    "url": "https://www.evenlite.com/lex-cms/download_referral/m-129/6fc8a187927c4f598a8915f9a60752b0/sentry-cdw-evenlite-specification.pdf"
+   }
+  }
+ ]
+}

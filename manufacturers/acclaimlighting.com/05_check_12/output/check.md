@@ -1,0 +1,2 @@
+pass (12 pages batch 000, 0 blocks, 12/12 200): name 12/12, description 12/12, image 12/12, specs 10/12 (m300l24dc, pharos-expert-repeat: no Tech Data block), spec sheet 12/12, install (User/Installation Guide) 11/12 (aqua-linear none), IES/photometric 6/12 (drivers/controls none, expected), cert zip 1/12 (adapt-cove; others state certifications in Tech Data text), sku 11/12 (adapt-cove no sku in JSON-LD).
+not published: per-SKU pages (variants are configuration patterns), product finder, catalog/brochure on product pages.

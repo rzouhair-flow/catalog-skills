@@ -1,0 +1,543 @@
+{
+  "site": "https://www.currentlighting.com",
+  "surveyed": "2026-12-10",
+  "sample_size": 27,
+  "fetch_failures": {},
+  "product_url_marker": "",
+  "page_kinds": {
+    "product": 27,
+    "other": 11
+  },
+  "not_product_pages": {
+    "https://www.currentlighting.com/led40w/1943847": "other",
+    "https://www.currentlighting.com/indoor-lighting/replacement-battery-nickel-metal-hydride-ni-mh-93043817/1999790": "other",
+    "https://www.currentlighting.com/outdoor-lighting/rsa-k/6104514": "other",
+    "https://www.currentlighting.com/indoor-outdoor-lighting/pgr/249832": "other",
+    "https://www.currentlighting.com/outdoor-lighting/rss/6104213": "other",
+    "https://www.currentlighting.com/led17w/1943821": "other",
+    "https://www.currentlighting.com/cx-single-panel-phone-startup/4034691": "other",
+    "https://www.currentlighting.com/indoor-lighting/nx-media-converter-new/678777": "other",
+    "https://www.currentlighting.com/outdoor-lighting/rsa-b-dbe/2055129": "other",
+    "https://www.currentlighting.com/indoor-outdoor-lighting/pgn/222319": "other",
+    "https://www.currentlighting.com/outdoor-lighting/centennial-ak/249053": "other"
+  },
+  "family_pages": {
+    "count": 0,
+    "of": 27,
+    "examples": {}
+  },
+  "page_type": "server_html",
+  "document_sections_seen": [
+    "Specifications",
+    "Spec Sheets",
+    "Technical Documents",
+    "Product Documents",
+    "Design / BIM Files / 3D Models"
+  ],
+  "site_furniture_documents": [],
+  "fields": {
+    "sku": {
+      "routes": [
+        {
+          "type": "css",
+          "how": "h1 span.field--name-field-main-title",
+          "proof": "38/38 present; a code on ~20/38",
+          "status": "partial",
+          "examples": [
+            {
+              "page": "https://www.currentlighting.com/indoor-lighting/d2led/212870",
+              "value": "D2LED"
+            },
+            {
+              "page": "https://www.currentlighting.com/indoor-lighting/lfcr-6rd-n/662377",
+              "value": "LFCR-6RD-N"
+            },
+            {
+              "page": "https://www.currentlighting.com/outdoor-lighting/rsa-k/6104514",
+              "value": "RSA-K"
+            }
+          ],
+          "extract": "(?-i:(?:^(?=[A-Z0-9][A-Z0-9./-]{2,}(?:\\s|$))|.*\\s(?=[A-Z0-9][A-Z0-9./-]{2,}$))([A-Z0-9][A-Z0-9./-]{2,}))"
+        }
+      ],
+      "coverage": "series code printed in heading on most pages; not published when the heading is a name",
+      "status": "partial",
+      "browser_instructions": "Every product URL (/<slug>/<numeric id>) is a SERIES page; the site has no SKU-level pages. The series designation is the h1 second line (span.field--name-field-main-title), e.g. \"D2LED\", \"LFCR-6RD-N\", \"RSA-K\", \"LED40W\". When that line is a marketing name (\"Gem® Performance Bollards\", \"Slide - Post Top\"), the series code appears in the spec sheet file name and its ordering grid (needs_file); do not take it from the file name as proof.",
+      "verify": "equals the code printed on the page heading or spec table, not a page id",
+      "pitfalls": [
+        "h1 text also holds the brand (div.field--name-field-brand, e.g. PRESCOLITE): read only the main-title span",
+        "The trailing number in the URL (212870) is a Drupal node id, never a SKU",
+        "Photometry Product Name values are IES test-file names (LTR-3RA-H-06L2230TD9MD-DMTW_..._30K_Tilted_30_Deg, compass_led, pgrseries), not orderable SKUs"
+      ],
+      "not_available_when": "Orderable catalog numbers are not printed on HTML pages; they are built from the spec sheet ordering grid (configurable family)",
+      "sku_kind": "series"
+    },
+    "name": {
+      "routes": [
+        {
+          "type": "css",
+          "how": "h1",
+          "proof": "27/27",
+          "status": "proven",
+          "examples": [
+            {
+              "page": "https://www.currentlighting.com/indoor-lighting/liteistry-ltr-3ra/3775841",
+              "value": "PRESCOLITE \n        LITEISTRY™ LTR-3RA"
+            },
+            {
+              "page": "https://www.currentlighting.com/indoor-lighting/noni-recessed-35-square-nor-35-s/10216702",
+              "value": "PRESCOLITE \n        Noni™ Recessed 3.5\" Square NOR-3.5-S"
+            },
+            {
+              "page": "https://www.currentlighting.com/nx-lighting-control-panel-relays/8109994",
+              "value": "NX LIGHTING CONTROLS \n        NX Lighting Control Panel Relays"
+            }
+          ]
+        },
+        {
+          "type": "json_ld",
+          "how": "Product.name",
+          "proof": "23/27",
+          "status": "partial",
+          "examples": [
+            {
+              "page": "https://www.currentlighting.com/indoor-lighting/liteistry-ltr-3ra/3775841",
+              "value": "PRESCOLITE LITEISTRY™ LTR-3RA"
+            },
+            {
+              "page": "https://www.currentlighting.com/indoor-lighting/noni-recessed-35-square-nor-35-s/10216702",
+              "value": "PRESCOLITE Noni™ Recessed 3.5\" Square NOR-3.5-S"
+            },
+            {
+              "page": "https://www.currentlighting.com/indoor-lighting/noni-cylinder-15-square-noc-15-s/10216717",
+              "value": "PRESCOLITE Noni™ Cylinder 1.5\" Square NOC-1.5-S"
+            }
+          ]
+        }
+      ],
+      "coverage": "27/27",
+      "status": "proven",
+      "browser_instructions": "Name = h1 span.field--name-field-main-title (or JSON-LD Product.name minus the leading brand). Brand = h1 div.field--name-field-brand (38/38; values seen: PRESCOLITE, KIM LIGHTING, BEACON, ARCHITECTURAL AREA LIGHTING, EXO, LITECONTROL, LIFESHIELD, DUAL-LITE, COMPASS, NX LIGHTING CONTROLS, THOMAS RESEARCH PRODUCTS).",
+      "verify": "value present and belongs to this product",
+      "pitfalls": [
+        "css h1 returns brand + newline + name: split, keep the main-title span"
+      ],
+      "not_available_when": ""
+    },
+    "category": {
+      "routes": [
+        {
+          "type": "json_ld",
+          "how": "BreadcrumbList",
+          "proof": "27/27",
+          "status": "proven",
+          "examples": [
+            {
+              "page": "https://www.currentlighting.com/indoor-lighting/liteistry-ltr-3ra/3775841",
+              "value": "indoor-lighting > liteistry-ltr-3ra > 3775841"
+            },
+            {
+              "page": "https://www.currentlighting.com/indoor-lighting/noni-recessed-35-square-nor-35-s/10216702",
+              "value": "indoor-lighting > noni-recessed-35-square-nor-35-s > 10216702"
+            },
+            {
+              "page": "https://www.currentlighting.com/nx-lighting-control-panel-relays/8109994",
+              "value": "nx-lighting-control-panel-relays > 8109994"
+            }
+          ]
+        }
+      ],
+      "coverage": "32/38 (all 38 captured pages; survey scored 27/27 on its 27 classed pages, G4)",
+      "status": "partial",
+      "browser_instructions": "No visible breadcrumb; JSON-LD BreadcrumbList position 2 = indoor-lighting / outdoor-lighting / indoor-outdoor-lighting only.",
+      "verify": "the page breadcrumb, without Home/Products",
+      "pitfalls": [],
+      "not_available_when": "root-level /<slug>/<id> pages (controls, drivers, surge): BreadcrumbList position 2 is the slug, no category published"
+    },
+    "image": {
+      "routes": [
+        {
+          "type": "json_ld",
+          "how": "Product.image",
+          "proof": "23/27",
+          "status": "partial",
+          "examples": [
+            {
+              "page": "https://www.currentlighting.com/indoor-lighting/liteistry-ltr-3ra/3775841",
+              "value": "…"
+            },
+            {
+              "page": "https://www.currentlighting.com/indoor-lighting/noni-recessed-35-square-nor-35-s/10216702",
+              "value": "…"
+            },
+            {
+              "page": "https://www.currentlighting.com/indoor-lighting/noni-cylinder-15-square-noc-15-s/10216717",
+              "value": "…"
+            }
+          ]
+        },
+        {
+          "type": "css",
+          "how": "a[href*=\"/site/prodimage1200/\"] (first = main image)",
+          "proof": "38/38",
+          "status": "proven",
+          "examples": [
+            {
+              "page": "https://www.currentlighting.com/indoor-lighting/d2led/212870",
+              "value": "https://cdn.currentlighting.com/site/prodimage1200/PRE_d2led_PRODIMAGE_1200.jpg"
+            }
+          ]
+        }
+      ],
+      "coverage": "38/38",
+      "status": "proven",
+      "browser_instructions": "",
+      "verify": "a product photo URL, not a logo or placeholder",
+      "pitfalls": [
+        "JSON-LD Product block missing on 9/38 pages (controls, drivers): use the prodimage1200 link route"
+      ],
+      "not_available_when": ""
+    },
+    "specs": {
+      "routes": [
+        {
+          "type": "css",
+          "how": "<table> th/td pairs",
+          "proof": "27/27",
+          "status": "proven",
+          "examples": [
+            {
+              "page": "https://www.currentlighting.com/indoor-lighting/liteistry-ltr-3ra/3775841",
+              "value": "≥5 spec values"
+            },
+            {
+              "page": "https://www.currentlighting.com/indoor-lighting/noni-recessed-35-square-nor-35-s/10216702",
+              "value": "≥5 spec values"
+            },
+            {
+              "page": "https://www.currentlighting.com/nx-lighting-control-panel-relays/8109994",
+              "value": "≥5 spec values"
+            }
+          ]
+        },
+        {
+          "type": "css",
+          "how": "div.product-grid (label, value)",
+          "proof": "21/27",
+          "status": "partial",
+          "examples": [
+            {
+              "page": "https://www.currentlighting.com/nx-lighting-control-panel-relays/8109994",
+              "value": "5 rows"
+            },
+            {
+              "page": "https://www.currentlighting.com/indoor-outdoor-lighting/csweu2led/2171385",
+              "value": "5 rows"
+            },
+            {
+              "page": "https://www.currentlighting.com/indoor-lighting/noni-cylinder-15-square-noc-15-s/10216717",
+              "value": "10 rows"
+            }
+          ]
+        },
+        {
+          "type": "css",
+          "how": "div.w-50 (label, value)",
+          "proof": "4/27",
+          "status": "partial",
+          "examples": [
+            {
+              "page": "https://www.currentlighting.com/indoor-lighting/liteistry-ltr-3ra/3775841",
+              "value": "14 rows"
+            },
+            {
+              "page": "https://www.currentlighting.com/indoor-lighting/noni-recessed-35-square-nor-35-s/10216702",
+              "value": "13 rows"
+            },
+            {
+              "page": "https://www.currentlighting.com/outdoor-lighting/vsh-vanish/8743873",
+              "value": "13 rows"
+            }
+          ]
+        }
+      ],
+      "coverage": "27/27",
+      "status": "proven",
+      "browser_instructions": "",
+      "verify": "value present and belongs to this product",
+      "pitfalls": [],
+      "not_available_when": ""
+    },
+    "spec_sheet": {
+      "routes": [
+        {
+          "type": "css",
+          "how": "a[href*=\"/specsheet/\"]",
+          "proof": "27/27",
+          "status": "proven",
+          "examples": [
+            {
+              "page": "https://www.currentlighting.com/indoor-lighting/liteistry-ltr-3ra/3775841",
+              "value": "https://cdn.currentlighting.com/site/specsheet/LTR-3RA.pdf"
+            },
+            {
+              "page": "https://www.currentlighting.com/indoor-lighting/noni-recessed-35-square-nor-35-s/10216702",
+              "value": "https://cdn.currentlighting.com/site/specsheet/KV_NOR-3.5S_submittal.pdf"
+            },
+            {
+              "page": "https://www.currentlighting.com/nx-lighting-control-panel-relays/8109994",
+              "value": "https://cdn.currentlighting.com/site/specsheet/3483A_NXP2-RL_SPEC.pdf"
+            }
+          ],
+          "label_variants": [
+            "Prescolite SpectraSync Technical Data Sheet",
+            "SPB",
+            "LTR-3RA Specification Sheet",
+            "Noni Recessed 3.5\" Square Submittal Sheet",
+            "Noni Recessed 3.5\" Square Specification Sheet"
+          ]
+        }
+      ],
+      "coverage": "27/27",
+      "status": "proven",
+      "browser_instructions": "",
+      "verify": "the PDF prints this product's code on a row with ratings (spec_resolve matcher); a family sheet must list this code",
+      "pitfalls": [],
+      "not_available_when": ""
+    },
+    "installation": {
+      "routes": [
+        {
+          "type": "css",
+          "how": "a[href*=\"/installationmanuals/\"]",
+          "proof": "26/27",
+          "status": "proven",
+          "examples": [
+            {
+              "page": "https://www.currentlighting.com/indoor-lighting/liteistry-ltr-3ra/3775841",
+              "value": "https://cdn.currentlighting.com/site/installationmanuals/93115597.pdf"
+            },
+            {
+              "page": "https://www.currentlighting.com/indoor-lighting/noni-recessed-35-square-nor-35-s/10216702",
+              "value": "https://cdn.currentlighting.com/site/installationmanuals/93147479.pdf"
+            },
+            {
+              "page": "https://www.currentlighting.com/nx-lighting-control-panel-relays/8109994",
+              "value": "https://cdn.currentlighting.com/site/installationmanuals/3483B_NXP2-RL_Install.pdf"
+            }
+          ],
+          "label_variants": [
+            "LITEISTRY DMX Installation Manual",
+            "NONI TRIM Installation Instructions",
+            "Compass Mounting Height and Max Spacing Guide",
+            "INST-MICRO_STRIKE_OPTICAL_ASSEMBLY_ROTATION",
+            "LTR-3/4/6 Round Downlight/WW Installation Manual"
+          ]
+        }
+      ],
+      "coverage": "33/38 (all 38 captured pages)",
+      "status": "partial",
+      "browser_instructions": "Product Documents > Technical Documents: links on /site/installationmanuals/.",
+      "verify": "value present and belongs to this product",
+      "pitfalls": [],
+      "not_available_when": "drivers, poles, some controls publish no installation manual"
+    },
+    "manual": {
+      "routes": [],
+      "coverage": "0/27",
+      "status": "not published",
+      "browser_instructions": "No separate user manual type; \"Technical Documents\" holds installation manuals (/site/installationmanuals/) = field installation.",
+      "verify": "value present and belongs to this product",
+      "pitfalls": [],
+      "not_available_when": "all pages"
+    },
+    "drawing_cad": {
+      "routes": [
+        {
+          "type": "css",
+          "how": "a[href*=\"/site/bim/\"] (Revit .rfa, section \"Design / BIM Files / 3D Models\")",
+          "proof": "26/38",
+          "status": "partial",
+          "examples": [
+            {
+              "page": "https://www.currentlighting.com/indoor-lighting/liteistry-ltr-3ra/3775841",
+              "value": "https://cdn.currentlighting.com/raw/upload/site/bim/LTR-3RA.rfa"
+            }
+          ]
+        }
+      ],
+      "coverage": "26/38",
+      "status": "partial",
+      "browser_instructions": "",
+      "verify": "value present and belongs to this product",
+      "pitfalls": [
+        "The survey route a[href*=\"/ies/\"] mixed IES photometry with BIM: IES files are photometry (children rows), not drawings"
+      ],
+      "not_available_when": "controls, drivers and accessories have no BIM file"
+    },
+    "certificate": {
+      "routes": [],
+      "coverage": "0/38 (11/38 warranty links)",
+      "status": "not published",
+      "browser_instructions": "No certificate documents. Certifications are a spec row (\"Certifications\": cCSAus, BAA, TAA). /site/warranty/ PDFs (11/38) are brand warranties (section \"Warranties\"), not certificates.",
+      "verify": "value present and belongs to this product",
+      "pitfalls": [],
+      "not_available_when": "all pages"
+    },
+    "sds": {
+      "routes": [
+        {
+          "type": "css",
+          "how": "a[href*=\"/msds/\"]",
+          "proof": "1/27",
+          "status": "partial",
+          "examples": [
+            {
+              "page": "https://www.currentlighting.com/indoor-outdoor-lighting/csweu2led/2171385",
+              "value": "https://cdn.currentlighting.com/site/msds/nickel_cadmium_battery_msds_compass1.pdf"
+            }
+          ],
+          "label_variants": [
+            "SDS Ni-Cd for CEL, CSR, CU2W, CSWEU2LED, CCE,CU2, CUW, CE, C"
+          ]
+        }
+      ],
+      "coverage": "1/27",
+      "status": "partial",
+      "browser_instructions": "Only battery/emergency products link an MSDS (/site/msds/); others have none.",
+      "verify": "value present and belongs to this product",
+      "pitfalls": [],
+      "not_available_when": ""
+    },
+    "catalog": {
+      "routes": [
+        {
+          "type": "css",
+          "how": "a[href*=\"/brochure/\"]",
+          "proof": "21/27",
+          "status": "partial",
+          "examples": [
+            {
+              "page": "https://www.currentlighting.com/indoor-lighting/liteistry-ltr-3ra/3775841",
+              "value": "https://cdn.currentlighting.com/site/brochure/LITEISTRY_Brochure.pdf"
+            },
+            {
+              "page": "https://www.currentlighting.com/indoor-lighting/noni-recessed-35-square-nor-35-s/10216702",
+              "value": "https://cdn.currentlighting.com/site/brochure/Noni_Finishes_Flyer.pdf"
+            },
+            {
+              "page": "https://www.currentlighting.com/nx-lighting-control-panel-relays/8109994",
+              "value": "https://cdn.currentlighting.com/site/brochure/NX_LightingControls_Brochure.pdf"
+            }
+          ],
+          "label_variants": [
+            "Color Chart Brochure",
+            "EXO Product Portfolio Guide",
+            "LITEISTRY Brochure",
+            "Product Finishes Brochure",
+            "NX Brochure"
+          ]
+        }
+      ],
+      "coverage": "21/27",
+      "status": "partial",
+      "browser_instructions": "Section \"Brochures / Catalogs\" (/site/brochure/); controls pages also \"Sell Sheets\" (/site/sellsheet/).",
+      "verify": "value present and belongs to this product",
+      "pitfalls": [],
+      "not_available_when": ""
+    },
+    "lifecycle": {
+      "routes": [],
+      "coverage": "0/27",
+      "status": "not published",
+      "browser_instructions": "",
+      "verify": "value present and belongs to this product",
+      "pitfalls": [],
+      "not_available_when": "no discontinued/lifecycle marker on 0/38 pages"
+    },
+    "children": {
+      "routes": [
+        {
+          "type": "css",
+          "how": "tbody#photometry-body td[data-table-header=\"Product Name\"] (rows hidden by display:none are in the DOM; IES link in the Resources cell)",
+          "proof": "26/38",
+          "status": "partial",
+          "examples": [
+            {
+              "page": "https://www.currentlighting.com/indoor-lighting/d2led/212870",
+              "value": "210 rows, e.g. D2LED-2D9LED12L27K9CL"
+            },
+            {
+              "page": "https://www.currentlighting.com/outdoor-lighting/viper-area-size-4/9606406",
+              "value": "1149 rows, e.g. VP-4-720L-435-3K7-2"
+            }
+          ]
+        }
+      ],
+      "coverage": "26/38 (photometric configurations)",
+      "status": "partial",
+      "browser_instructions": "Section \"Photometry(N)\" below \"Product Documents\": a table with columns Product Name, Color Temp, CRI, Lumens, LM/W, Watts, Dist. Type, Resources. N is the row count; all rows are in the HTML even before SHOW ALL. Each Product Name is a measured photometric configuration with an IES File link. Kind: configurable (ordering grid in the spec sheet, pdf). Controls, drivers, poles and accessories pages have no Photometry section.",
+      "verify": "every child code has its own row/page (family_explode)",
+      "pitfalls": [
+        "Photometry names are IES file names, sometimes compound (LFCR-6RD-H_LFCR-6D-MN-05L35K9-MD-DM1_LFCR-6RD-T-WD-S) or generic (compass_led, pgrseries): never count them as verified SKUs (rule 1.3)",
+        "\"Related Products\" cards are accessories/siblings, not children"
+      ],
+      "not_available_when": "12/38 pages (controls, drivers, batteries, poles) have no photometry; orderable codes only in the spec sheet ordering grid (needs_file)"
+    },
+    "etim": {
+      "routes": [],
+      "coverage": "0/27",
+      "status": "not published",
+      "browser_instructions": "",
+      "verify": "value present and belongs to this product",
+      "pitfalls": [],
+      "not_available_when": "no ETIM class or feature code on 0/38 pages"
+    }
+  },
+  "rules": [
+    "Never compose or guess a URL: every value comes from a listed route or the browser instructions.",
+    "A route below 90% of the sample is partial: try the next route, then the browser instructions, then record not_available_when."
+  ],
+  "sample_urls": [
+    "https://www.currentlighting.com/indoor-lighting/liteistry-ltr-3ra/3775841",
+    "https://www.currentlighting.com/indoor-lighting/noni-recessed-35-square-nor-35-s/10216702",
+    "https://www.currentlighting.com/nx-lighting-control-panel-relays/8109994",
+    "https://www.currentlighting.com/indoor-outdoor-lighting/csweu2led/2171385",
+    "https://www.currentlighting.com/indoor-lighting/noni-cylinder-15-square-noc-15-s/10216717",
+    "https://www.currentlighting.com/led40w/1943847",
+    "https://www.currentlighting.com/indoor-lighting/cc/208907",
+    "https://www.currentlighting.com/outdoor-lighting/vsh-vanish/8743873",
+    "https://www.currentlighting.com/outdoor-lighting/gem-performance-bollards/248480",
+    "https://www.currentlighting.com/outdoor-lighting/pierwalk-catenary/609714",
+    "https://www.currentlighting.com/outdoor-lighting/compact-bollards/248477",
+    "https://www.currentlighting.com/indoor-lighting/replacement-battery-nickel-metal-hydride-ni-mh-93043817/1999790",
+    "https://www.currentlighting.com/outdoor-lighting/entablature/248471",
+    "https://www.currentlighting.com/outdoor-lighting/rsa-k/6104514",
+    "https://www.currentlighting.com/indoor-outdoor-lighting/pgr/249832",
+    "https://www.currentlighting.com/outdoor-lighting/rss/6104213",
+    "https://www.currentlighting.com/led17w/1943821",
+    "https://www.currentlighting.com/outdoor-lighting/slide-post-top/419897",
+    "https://www.currentlighting.com/cx-single-panel-phone-startup/4034691",
+    "https://www.currentlighting.com/indoor-lighting/aira-wall/536595",
+    "https://www.currentlighting.com/indoor-lighting/mod-3l-led-pendant-direct-3l-p-d/277656",
+    "https://www.currentlighting.com/outdoor-lighting/viper-area-size-4/9606406",
+    "https://www.currentlighting.com/outdoor-lighting/spectra-bollard/220615",
+    "https://www.currentlighting.com/indoor-lighting/nx-media-converter-new/678777",
+    "https://www.currentlighting.com/indoor-lighting/lfcr-6rd-n/662377",
+    "https://www.currentlighting.com/lighting-controls-preset-slide-dimmer/299330",
+    "https://www.currentlighting.com/outdoor-lighting/lbul-colt-switchable-bullet/530463",
+    "https://www.currentlighting.com/outdoor-lighting/airo-area/6608883",
+    "https://www.currentlighting.com/indoor-lighting/surgical-suite-downlights/290427",
+    "https://www.currentlighting.com/lightowl-passive-infrared-wall-mount-sensor/220903",
+    "https://www.currentlighting.com/outdoor-lighting/rsa-b-dbe/2055129",
+    "https://www.currentlighting.com/outdoor-lighting/prelude-wallpacks/8211685",
+    "https://www.currentlighting.com/outdoor-lighting/pgl8/3921794",
+    "https://www.currentlighting.com/indoor-lighting/liteistry-ltr-6rd-rfh/7829485",
+    "https://www.currentlighting.com/indoor-outdoor-lighting/pgn/222319",
+    "https://www.currentlighting.com/outdoor-lighting/centennial-ak/249053",
+    "https://www.currentlighting.com/indoor-lighting/d2led/212870",
+    "https://www.currentlighting.com/outdoor-lighting/flex/220804"
+  ],
+  "families_note": "25 *-family landing pages (sitemap, e.g. /indoor-lighting/commercial-led-downlighting-fixtures/prescolite-litebox-family) are hubs linking series pages (/<slug>/<id>); excluded from product-urls. Series pages are configurable families: orderable codes from the spec sheet ordering grid, photometry rows = measured configurations.",
+  "sample_note": "Survey fed 38 browser-captured pages (rung 2, imported to cache); survey classed 11 real series pages as other (no machine id, gap G4); fields scored on 27."
+}

@@ -1,0 +1,22 @@
+{
+ "recipe": "manufacturers/harger.com/03_survey/output/www.harger.com.json",
+ "sample": 0,
+ "page_type": "server_html",
+ "fields": {
+  "sku": "0/0 no_product_pages_in_sample",
+  "name": "0/0 no_product_pages_in_sample",
+  "category": "0/0 no_product_pages_in_sample",
+  "image": "0/0 no_product_pages_in_sample",
+  "specs": "0/0 no_product_pages_in_sample",
+  "spec_sheet": "0/0 no_product_pages_in_sample",
+  "installation": "0/0 no_product_pages_in_sample",
+  "manual": "0/0 no_product_pages_in_sample",
+  "drawing_cad": "0/0 no_product_pages_in_sample",
+  "certificate": "0/0 no_product_pages_in_sample",
+  "sds": "0/0 no_product_pages_in_sample",
+  "catalog": "0/0 no_product_pages_in_sample",
+  "lifecycle": "0/0 no_product_pages_in_sample",
+  "children": "0/0 no_product_pages_in_sample",
+  "etim": "0/0 no_product_pages_in_sample"
+ }
+}

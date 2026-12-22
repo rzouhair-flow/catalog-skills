@@ -1,0 +1,400 @@
+{
+  "site": "https://gvalighting.com",
+  "surveyed": "2026-12-11",
+  "sample_size": 30,
+  "fetch_failures": {},
+  "product_url_marker": "/products/",
+  "page_kinds": {
+    "product": 30
+  },
+  "not_product_pages": {},
+  "family_pages": {
+    "count": 0,
+    "of": 30,
+    "examples": {}
+  },
+  "page_type": "server_html",
+  "document_sections_seen": [],
+  "site_furniture_documents": [],
+  "site_furniture_routes": [],
+  "fields": {
+    "sku": {
+      "routes": [],
+      "coverage": "0/30",
+      "status": "not published",
+      "browser_instructions": "No orderable or series code printed: h1 = product name (e.g. FL100-GEN2 COLOR CHANGING OUTER MIXING, PDC-AC), no ordering table; codes appear only inside photometry file names (not proof, rule 1.3) and spec sheets. Never compose.",
+      "verify": "equals the code printed on the page heading or spec table, not a page id",
+      "pitfalls": [],
+      "not_available_when": "all products (30/30 sampled)",
+      "sku_kind": "not published"
+    },
+    "name": {
+      "routes": [
+        {
+          "type": "css",
+          "how": "h1",
+          "proof": "30/30",
+          "status": "proven",
+          "examples": [
+            {
+              "page": "https://gvalighting.com/products/str9-ig-dwt/",
+              "value": "STR9® INGROUND DYNAMIC WHITE"
+            },
+            {
+              "page": "https://gvalighting.com/products/pdc-ac/",
+              "value": "PDC-AC"
+            },
+            {
+              "page": "https://gvalighting.com/products/fl-bio-200/",
+              "value": "FL-BIO-200®"
+            }
+          ]
+        }
+      ],
+      "coverage": "30/30",
+      "status": "proven",
+      "browser_instructions": "",
+      "verify": "value present and belongs to this product",
+      "pitfalls": [],
+      "not_available_when": ""
+    },
+    "category": {
+      "routes": [
+        {
+          "type": "json_ld",
+          "how": "BreadcrumbList",
+          "proof": "30/30",
+          "status": "proven",
+          "examples": [
+            {
+              "page": "https://gvalighting.com/products/str9-ig-dwt/",
+              "value": "STR9® INGROUND DWT"
+            },
+            {
+              "page": "https://gvalighting.com/products/pdc-ac/",
+              "value": "PDC AC"
+            },
+            {
+              "page": "https://gvalighting.com/products/fl-bio-200/",
+              "value": "FL-BIO-200®"
+            }
+          ]
+        }
+      ],
+      "coverage": "30/30",
+      "status": "not published",
+      "browser_instructions": "BreadcrumbList is Home > <product>; series only via series landing pages (/fl-series/ ...), not on the product page.",
+      "verify": "the page breadcrumb, without Home/Products",
+      "pitfalls": [],
+      "not_available_when": "all products (30/30 sampled)"
+    },
+    "image": {
+      "routes": [
+        {
+          "type": "css",
+          "how": "meta[property=\"og:image\"]@content",
+          "proof": "30/30",
+          "status": "proven",
+          "examples": [
+            {
+              "page": "https://gvalighting.com/products/str9-ig-dwt/",
+              "value": "https://gvalighting.com/media/products/str9-ig-dwt/STR9-INGROUND-DWT-Thumbnail-1080X10800.jpg"
+            },
+            {
+              "page": "https://gvalighting.com/products/pdc-ac/",
+              "value": "https://gvalighting.com/media/2020/04/PR-PDC-AC-THUMBNAIL-1080X1080.png"
+            },
+            {
+              "page": "https://gvalighting.com/products/fl-bio-200/",
+              "value": "https://gvalighting.com/media/products/fl-bio-25/FL-BIO-200.jpg"
+            }
+          ]
+        }
+      ],
+      "coverage": "30/30",
+      "status": "proven",
+      "browser_instructions": "",
+      "verify": "a product photo URL, not a logo or placeholder",
+      "pitfalls": [],
+      "not_available_when": ""
+    },
+    "specs": {
+      "routes": [],
+      "coverage": "0/30",
+      "status": "partial",
+      "browser_instructions": "Elementor text-editor widget with LABEL: value lines (DELIVERED LUMENS, LIGHT SOURCE, CRI, POWER, INPUT VOLTAGE; power/data units: Input:, Output:). Third-party control pages (Pharos, Nicolaudie) have none.",
+      "verify": "value present and belongs to this product",
+      "pitfalls": [],
+      "not_available_when": "third-party control pages"
+    },
+    "spec_sheet": {
+      "routes": [
+        {
+          "type": "css",
+          "how": "a[href] document link",
+          "proof": "28/30",
+          "status": "proven",
+          "examples": [
+            {
+              "page": "https://gvalighting.com/products/str9-ig-dwt/",
+              "value": "https://gvalighting.com/media/products/str9-ig-dwt/SP-STR9-IG-DWT.pdf"
+            },
+            {
+              "page": "https://gvalighting.com/products/pdc-ac/",
+              "value": "https://gvalighting.com/media/products/pdc-ac/SP-PDC-AC-2021-09-15.pdf"
+            },
+            {
+              "page": "https://gvalighting.com/products/fl-bio-200/",
+              "value": "https://gvalighting.com/media/products/fl-bio-200/SP-FL-BIO-200-NEW.pdf"
+            }
+          ],
+          "label_variants": [
+            "Specification Sheet"
+          ]
+        }
+      ],
+      "coverage": "28/30",
+      "status": "proven",
+      "browser_instructions": "",
+      "verify": "the PDF prints this product's code on a row with ratings (spec_resolve matcher); a family sheet must list this code",
+      "pitfalls": [],
+      "not_available_when": ""
+    },
+    "installation": {
+      "routes": [
+        {
+          "type": "css",
+          "how": "a[href] document link",
+          "proof": "21/30",
+          "status": "partial",
+          "examples": [
+            {
+              "page": "https://gvalighting.com/products/str9-ig-dwt/",
+              "value": "https://gvalighting.com/media/INSTALLATION-GUIDE-STR9-IG.pdf"
+            },
+            {
+              "page": "https://gvalighting.com/products/fl50-gen2-mono/",
+              "value": "https://gvalighting.com/media/IG-FL-SERIES.pdf"
+            },
+            {
+              "page": "https://gvalighting.com/products/pixel/",
+              "value": "https://gvalighting.com/media/IG-PixelDOME-17.06.16.pdf"
+            }
+          ],
+          "label_variants": [
+            "Installation Guide",
+            "Installation Guide HL-DL",
+            "Installation Guide HL-DL-NICHE & COVE-OD",
+            "Installation Guide HL-COVE-INDOOR",
+            "Installation Guide - INF"
+          ]
+        }
+      ],
+      "coverage": "21/30",
+      "status": "partial",
+      "browser_instructions": "",
+      "verify": "value present and belongs to this product",
+      "pitfalls": [],
+      "not_available_when": ""
+    },
+    "manual": {
+      "routes": [],
+      "coverage": "0/30",
+      "status": "not published",
+      "browser_instructions": "Installation Guide only.",
+      "verify": "value present and belongs to this product",
+      "pitfalls": [],
+      "not_available_when": "all products (30/30 sampled)"
+    },
+    "drawing_cad": {
+      "routes": [
+        {
+          "type": "css",
+          "how": "a[href*=\"/products/\"]",
+          "proof": "18/30",
+          "status": "partial",
+          "examples": [
+            {
+              "page": "https://gvalighting.com/products/str9-ig-dwt/",
+              "value": "https://gvalighting.com/media/PH-STR9-GEN3-DWT.zip"
+            },
+            {
+              "page": "https://gvalighting.com/products/fl50-gen2-mono/",
+              "value": "https://gvalighting.com/media/products/fl50-gen2-mono/PH-FL50-GEN2-MONO.zip?1793128785"
+            },
+            {
+              "page": "https://gvalighting.com/products/pdb-gen2/",
+              "value": "https://gvalighting.com/media/products/pdb-gen2/PDB-G2-ALL-VIEWS.dwg"
+            }
+          ],
+          "label_variants": [
+            ".IES",
+            "Photometry Report (All)",
+            "FL200-G2 2D CAD Library",
+            "FL50-G2 2D CAD Library",
+            "PDB-G2 2D CAD Library"
+          ]
+        },
+        {
+          "type": "page_state",
+          "how": "PDF in embedded JSON",
+          "proof": "2/30",
+          "status": "partial",
+          "examples": [
+            {
+              "page": "https://gvalighting.com/products/fl100-gen2-color-changing-om/",
+              "value": "https://gvalighting.com/media/products/fl100-gen2-color-changing-om/FL100-G2-XXX-RGBW3083-OM-4-INF-XXXXX-X-ALL-ON.pdf"
+            },
+            {
+              "page": "https://gvalighting.com/products/fl50-gen2-color-changing-outer-mixing/",
+              "value": "https://gvalighting.com/media/products/fl50-gen2-color-changing-outer-mixing/FL50-G2-XXX-RGBW3083-OM-4-INF-XXXXX-X-ALL-ON.pdf"
+            }
+          ],
+          "label_variants": [
+            "3083-OM-20L-INF-XXXXX-X-ALL-ON.ies >.IES</a>| .LDT| <a href=",
+            "-RGBW3083-OM-20L-INF-XXXXX-X-W.ies >.IES</a>| .LDT| <a href=",
+            "3083-OM-30L-INF-XXXXX-X-ALL-ON.ies >.IES</a>| .LDT| <a href=",
+            "-RGBW3083-OM-30L-INF-XXXXX-X-W.ies >.IES</a>| .LDT| <a href=",
+            "-RGBW3083-OM-11L-INF-XXXXX-X-G.ies >.IES</a>| .LDT| <a href="
+          ]
+        }
+      ],
+      "coverage": "18/30",
+      "status": "partial",
+      "browser_instructions": "Anchor with text \"... CAD ...\" (e.g. FL100-G2 2D CAD Library .dwg). Survey route picked PH-*.zip photometry: wrong, fixed in playbook.",
+      "verify": "value present and belongs to this product",
+      "pitfalls": [],
+      "not_available_when": ""
+    },
+    "certificate": {
+      "routes": [
+        {
+          "type": "css",
+          "how": "a[href*=\"/pdc-gen5/\"]",
+          "proof": "2/30",
+          "status": "partial",
+          "examples": [
+            {
+              "page": "https://gvalighting.com/products/pdb-gen2/",
+              "value": "https://gvalighting.com/media/products/pdc-gen5/E528074-Vol1-Sec2-20250211-PDB-G2.pdf"
+            },
+            {
+              "page": "https://gvalighting.com/products/pdc-gen5/",
+              "value": "https://gvalighting.com/media/products/pdc-gen5/E528074-20241030-CertificateofCompliance-PDC-G5.pdf"
+            }
+          ],
+          "label_variants": [
+            "Certificate of Compliance"
+          ]
+        }
+      ],
+      "coverage": "2/30",
+      "status": "partial",
+      "browser_instructions": "",
+      "verify": "value present and belongs to this product",
+      "pitfalls": [],
+      "not_available_when": ""
+    },
+    "sds": {
+      "routes": [],
+      "coverage": "0/30",
+      "status": "not published",
+      "browser_instructions": "none",
+      "verify": "value present and belongs to this product",
+      "pitfalls": [],
+      "not_available_when": "all products (30/30 sampled)"
+    },
+    "catalog": {
+      "routes": [
+        {
+          "type": "css",
+          "how": "a[href] document link",
+          "proof": "2/30",
+          "status": "partial",
+          "examples": [
+            {
+              "page": "https://gvalighting.com/products/str9-lite-color-changing/",
+              "value": "https://gvalighting.com/media/GVA-Brochure-STR9-Series-Overview.pdf"
+            },
+            {
+              "page": "https://gvalighting.com/products/str9-gen3-cc/",
+              "value": "https://gvalighting.com/media/GVA-Brochure-STR9-Series-Overview.pdf"
+            }
+          ],
+          "label_variants": [
+            "Brochure"
+          ]
+        }
+      ],
+      "coverage": "2/30",
+      "status": "partial",
+      "browser_instructions": "",
+      "verify": "value present and belongs to this product",
+      "pitfalls": [],
+      "not_available_when": ""
+    },
+    "lifecycle": {
+      "routes": [],
+      "coverage": "0/30",
+      "status": "not published",
+      "browser_instructions": "No discontinued marker.",
+      "verify": "value present and belongs to this product",
+      "pitfalls": [],
+      "not_available_when": "all products (30/30 sampled)"
+    },
+    "children": {
+      "routes": [],
+      "coverage": "0/30",
+      "status": "not published",
+      "browser_instructions": "no part rows",
+      "verify": "every child code has its own row/page (family_explode)",
+      "pitfalls": [],
+      "not_available_when": "all products (30/30 sampled)"
+    },
+    "etim": {
+      "routes": [],
+      "coverage": "0/30",
+      "status": "not published",
+      "browser_instructions": "none",
+      "verify": "value present and belongs to this product",
+      "pitfalls": [],
+      "not_available_when": "all products (30/30 sampled)"
+    }
+  },
+  "rules": [
+    "Never compose or guess a URL: every value comes from a listed route or the browser instructions.",
+    "A route below 90% of the sample is partial: try the next route, then the browser instructions, then record not_available_when."
+  ],
+  "sample_urls": [
+    "https://gvalighting.com/products/str9-ig-dwt/",
+    "https://gvalighting.com/products/pdc-ac/",
+    "https://gvalighting.com/products/fl-bio-200/",
+    "https://gvalighting.com/products/fl50-gen2-mono/",
+    "https://gvalighting.com/products/pixel/",
+    "https://gvalighting.com/products/pixel-gen3-color-changing/",
+    "https://gvalighting.com/products/pdb-gen2/",
+    "https://gvalighting.com/products/hl-gen4-mono/",
+    "https://gvalighting.com/products/pharos/",
+    "https://gvalighting.com/products/lira-mono/",
+    "https://gvalighting.com/products/pst-inf/",
+    "https://gvalighting.com/products/fl25-gen2-mono/",
+    "https://gvalighting.com/products/str9-ig-mono/",
+    "https://gvalighting.com/products/fl200-gen2-color-changing-im/",
+    "https://gvalighting.com/products/hl-gen4-dynamic-white/",
+    "https://gvalighting.com/products/str10-gen2-dynamic-white/",
+    "https://gvalighting.com/products/fl100-gen2-color-changing-om/",
+    "https://gvalighting.com/products/str9-lite-color-changing/",
+    "https://gvalighting.com/products/ps-elv-pdb-elv-outdoor/",
+    "https://gvalighting.com/products/fl200-gen2-color-changing-om/",
+    "https://gvalighting.com/products/str9-gen4-color-changing/",
+    "https://gvalighting.com/products/str9-gen3-cc/",
+    "https://gvalighting.com/products/fl-bio-50/",
+    "https://gvalighting.com/products/pdc-gen5/",
+    "https://gvalighting.com/products/pdc-elv/",
+    "https://gvalighting.com/products/lira-dwt/",
+    "https://gvalighting.com/products/fl200-gen2-mono/",
+    "https://gvalighting.com/products/fl50-gen2-color-changing-outer-mixing/",
+    "https://gvalighting.com/products/hl-gen4-color-changing/",
+    "https://gvalighting.com/products/fl-bio-25/"
+  ]
+}

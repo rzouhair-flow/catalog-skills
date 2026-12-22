@@ -1,0 +1,526 @@
+{
+  "site": "https://www.meteor-lighting.com",
+  "surveyed": "2026-12-11",
+  "sample_size": 25,
+  "fetch_failures": {},
+  "product_url_marker": "/product/",
+  "page_kinds": {
+    "product": 30
+  },
+  "not_product_pages": {},
+  "family_pages": {
+    "count": 8,
+    "of": 30,
+    "examples": {
+      "https://www.meteor-lighting.com/product/rev-flex-4": {
+        "why": "children listed on page",
+        "how": "parts table (child_links)"
+      },
+      "https://www.meteor-lighting.com/product/atria-ii-8": {
+        "why": "children listed on page",
+        "how": "parts table (child_links)"
+      },
+      "https://www.meteor-lighting.com/product/rev-flex-2": {
+        "why": "children listed on page",
+        "how": "parts table (child_links)"
+      },
+      "https://www.meteor-lighting.com/product/dext-3": {
+        "why": "children listed on page",
+        "how": "parts table (child_links)"
+      },
+      "https://www.meteor-lighting.com/product/atria-ii-10": {
+        "why": "children listed on page",
+        "how": "parts table (child_links)"
+      }
+    }
+  },
+  "page_type": "js_app_shell",
+  "document_sections_seen": [
+    "Specifications",
+    "Downloads",
+    "Arlen Specter US Squash Center"
+  ],
+  "site_furniture_documents": [],
+  "site_furniture_routes": [
+    {
+      "field": "specs",
+      "how": "page text",
+      "value": "da39a3ee5e6b"
+    }
+  ],
+  "fields": {
+    "sku": {
+      "routes": [],
+      "coverage": "0/30",
+      "status": "not published",
+      "browser_instructions": "No orderable code printed: pages are configurable families (\"Configurator\" button). Grammar lives in __NUXT_DATA__ ProductVersion.catalogueGroups (\"@key: model ... [RF4R] Rev Flex 4 Retrofit\", wattage [15]/[20]/[40], CCT [308] ...). Model segment = series code; full codes only from the configurator or spec-sheet ordering table. Proof pages: rev-6, rev-flex-4, novalink. Never compose.",
+      "verify": "equals the code printed on the page heading or spec table, not a page id",
+      "pitfalls": [],
+      "not_available_when": "all products (30/30 sampled)",
+      "sku_kind": "not published"
+    },
+    "name": {
+      "routes": [
+        {
+          "type": "json_ld",
+          "how": "Product.name",
+          "proof": "30/30",
+          "status": "proven",
+          "examples": [
+            {
+              "page": "https://www.meteor-lighting.com/product/rev-flex-4",
+              "value": "REV Flex 4"
+            },
+            {
+              "page": "https://www.meteor-lighting.com/product/atria-ii-8",
+              "value": "Atria II 8"
+            },
+            {
+              "page": "https://www.meteor-lighting.com/product/edge-4",
+              "value": "Edge 4"
+            }
+          ]
+        },
+        {
+          "type": "css",
+          "how": "h1",
+          "proof": "30/30",
+          "status": "proven",
+          "examples": [
+            {
+              "page": "https://www.meteor-lighting.com/product/rev-flex-4",
+              "value": "REV Flex 4"
+            },
+            {
+              "page": "https://www.meteor-lighting.com/product/atria-ii-8",
+              "value": "Atria II 8"
+            },
+            {
+              "page": "https://www.meteor-lighting.com/product/edge-4",
+              "value": "Edge 4"
+            }
+          ]
+        }
+      ],
+      "coverage": "30/30",
+      "status": "proven",
+      "browser_instructions": "",
+      "verify": "value present and belongs to this product",
+      "pitfalls": [],
+      "not_available_when": ""
+    },
+    "category": {
+      "routes": [],
+      "coverage": "0/30",
+      "status": "not published",
+      "browser_instructions": "Product page has no category. Subtitle p.text-fluid-h3 under H1 is a tagline (e.g. \"REVolutionary Downlights\", \"Adjustable and Versatile Recessed Downlight\"), not a category.",
+      "verify": "the page breadcrumb, without Home/Products",
+      "pitfalls": [],
+      "not_available_when": "all products: breadcrumb is only Products / <name>; categories only as /product listing filters"
+    },
+    "image": {
+      "routes": [
+        {
+          "type": "json_ld",
+          "how": "Product.image",
+          "proof": "30/30",
+          "status": "proven",
+          "examples": [
+            {
+              "page": "https://www.meteor-lighting.com/product/rev-flex-4",
+              "value": "https://static.asterbytes.com/cdn/U9Sny1eKiPbm4L5FoQSRjg/Mpuse8uJR-6fqEueT2wKTKsHjlJrFkApm-kCEaof5ettYXhfYnl0ZXM6MjA5NzE1Mi9mb3JtYXQ6d2VicC9xdWFsaXR5Ojk1/rev-fl"
+            },
+            {
+              "page": "https://www.meteor-lighting.com/product/atria-ii-8",
+              "value": "https://static.asterbytes.com/cdn/br2S2k2r8kZofD0tT_AmCA/Mpuse8uJR-6fqEueT2wKTEOEaZRYo0jsq_vLxC5SsYdtYXhfYnl0ZXM6MjA5NzE1Mi9mb3JtYXQ6d2VicC9xdWFsaXR5Ojk1/atria-"
+            },
+            {
+              "page": "https://www.meteor-lighting.com/product/edge-4",
+              "value": "https://static.asterbytes.com/cdn/WamzSlP2Ymao457e-fCBbA/Mpuse8uJR-6fqEueT2wKTFW4bVvXJUcghleR7P-fGBFtYXhfYnl0ZXM6MjA5NzE1Mi9mb3JtYXQ6d2VicC9xdWFsaXR5Ojk1/edge-4"
+            }
+          ]
+        },
+        {
+          "type": "css",
+          "how": "meta[property=\"og:image\"]@content",
+          "proof": "30/30",
+          "status": "proven",
+          "examples": [
+            {
+              "page": "https://www.meteor-lighting.com/product/rev-flex-4",
+              "value": "https://static.asterbytes.com/cdn/U9Sny1eKiPbm4L5FoQSRjg/Mpuse8uJR-6fqEueT2wKTKsHjlJrFkApm-kCEaof5ettYXhfYnl0ZXM6MjA5NzE1Mi9mb3JtYXQ6d2VicC9xdWFsaXR5Ojk1/rev-fl"
+            },
+            {
+              "page": "https://www.meteor-lighting.com/product/atria-ii-8",
+              "value": "https://static.asterbytes.com/cdn/br2S2k2r8kZofD0tT_AmCA/Mpuse8uJR-6fqEueT2wKTEOEaZRYo0jsq_vLxC5SsYdtYXhfYnl0ZXM6MjA5NzE1Mi9mb3JtYXQ6d2VicC9xdWFsaXR5Ojk1/atria-"
+            },
+            {
+              "page": "https://www.meteor-lighting.com/product/edge-4",
+              "value": "https://static.asterbytes.com/cdn/WamzSlP2Ymao457e-fCBbA/Mpuse8uJR-6fqEueT2wKTFW4bVvXJUcghleR7P-fGBFtYXhfYnl0ZXM6MjA5NzE1Mi9mb3JtYXQ6d2VicC9xdWFsaXR5Ojk1/edge-4"
+            }
+          ]
+        }
+      ],
+      "coverage": "30/30",
+      "status": "proven",
+      "browser_instructions": "",
+      "verify": "a product photo URL, not a logo or placeholder",
+      "pitfalls": [],
+      "not_available_when": ""
+    },
+    "specs": {
+      "routes": [
+        {
+          "type": "page_state",
+          "how": "embedded JSON {\"name\",\"value\"} list",
+          "proof": "30/30",
+          "status": "proven",
+          "examples": [
+            {
+              "page": "https://www.meteor-lighting.com/product/rev-flex-4",
+              "value": "150 pairs"
+            },
+            {
+              "page": "https://www.meteor-lighting.com/product/atria-ii-8",
+              "value": "295 pairs"
+            },
+            {
+              "page": "https://www.meteor-lighting.com/product/edge-4",
+              "value": "75 pairs"
+            }
+          ]
+        },
+        {
+          "type": "css",
+          "how": "div.text-fluid-xs.absolute (label, value)",
+          "proof": "3/30",
+          "status": "partial",
+          "examples": [
+            {
+              "page": "https://www.meteor-lighting.com/product/atria-ii-8",
+              "value": "6 rows"
+            },
+            {
+              "page": "https://www.meteor-lighting.com/product/atria-ii-10",
+              "value": "5 rows"
+            },
+            {
+              "page": "https://www.meteor-lighting.com/product/atria-ii-6",
+              "value": "6 rows"
+            }
+          ]
+        },
+        {
+          "type": "css",
+          "how": "page text",
+          "proof": "30/30",
+          "status": "site_furniture",
+          "examples": [
+            {
+              "page": "https://www.meteor-lighting.com/product/rev-flex-4",
+              "value": "≥5 spec values"
+            },
+            {
+              "page": "https://www.meteor-lighting.com/product/atria-ii-8",
+              "value": "≥5 spec values"
+            },
+            {
+              "page": "https://www.meteor-lighting.com/product/edge-4",
+              "value": "≥5 spec values"
+            }
+          ],
+          "why": "same value on 30/30 products: da39a3ee5e6b"
+        }
+      ],
+      "coverage": "30/30",
+      "status": "proven",
+      "browser_instructions": "",
+      "verify": "value present and belongs to this product",
+      "pitfalls": [],
+      "not_available_when": ""
+    },
+    "spec_sheet": {
+      "routes": [
+        {
+          "type": "css",
+          "how": "#downloads-section a[href*=\"/files/\"]@href",
+          "proof": "hand route, proven by site_survey check",
+          "status": "proven",
+          "examples": [],
+          "label_variants": [
+            "Product Specification"
+          ]
+        },
+        {
+          "type": "css",
+          "how": "a[href] document link",
+          "proof": "30/30",
+          "status": "proven",
+          "examples": [
+            {
+              "page": "https://www.meteor-lighting.com/product/rev-flex-4",
+              "value": "https://www.meteor-lighting.com/files/c7ea90e3abca447fb81dc1663bc00d97/Meteor Lighting-Rev Flex 4-Static White-Specification Sheet.pdf"
+            },
+            {
+              "page": "https://www.meteor-lighting.com/product/atria-ii-8",
+              "value": "https://www.meteor-lighting.com/files/2d6120ca98784fb2b0ea473f167e5c4d/Meteor Lighting-Atria II 8-Static White-Specification Sheet.pdf"
+            },
+            {
+              "page": "https://www.meteor-lighting.com/product/edge-4",
+              "value": "https://www.meteor-lighting.com/files/b04c7a208fae429187e82944c443e118/Meteor Lighting-Edge 4-Static White-Specification Sheet.pdf"
+            }
+          ],
+          "label_variants": [
+            "REV Flex 4 - Static White",
+            "REV Flex 4 - Tunable White",
+            "REV Flex 4 - Archi-Color® W+RGB",
+            "Atria II 8 - Static White",
+            "Atria II 8 - Static White Outdoor"
+          ]
+        }
+      ],
+      "coverage": "30/30",
+      "status": "proven",
+      "browser_instructions": "Downloads section, first tab \"Product Specification\" (open by default, server-rendered): one link per colour option (Static White, Tunable White, Warm Dim, Archi-Color W+RGB / Pro). href /files/<32-hex id>/Meteor Lighting-<Product>-<option>-Specification Sheet.pdf. Record, never download.",
+      "verify": "the PDF prints this product's code on a row with ratings (spec_resolve matcher); a family sheet must list this code",
+      "pitfalls": [
+        "one sheet per colour technology: first = Static White, keep all",
+        "rung-1 HTML shows only this tab; other tabs are JS"
+      ],
+      "not_available_when": ""
+    },
+    "installation": {
+      "routes": [
+        {
+          "type": "css",
+          "how": "#captured-installation-guide a@href",
+          "proof": "hand route, proven by site_survey check",
+          "status": "proven",
+          "examples": [],
+          "label_variants": [
+            "Installation Guide"
+          ]
+        },
+        {
+          "type": "css",
+          "how": "a[href] document link",
+          "proof": "28/30",
+          "status": "proven",
+          "examples": [
+            {
+              "page": "https://www.meteor-lighting.com/product/atria-ii-8",
+              "value": "https://www.meteor-lighting.com/files/0a5a07653f194f1f8e2cd19fd491c36a/Meteor Lighting-Atria II 8-Adjustable Cable-Installation Guide.pdf"
+            },
+            {
+              "page": "https://www.meteor-lighting.com/product/edge-4",
+              "value": "https://www.meteor-lighting.com/files/137b61ba952f4b1290d24b82580a6da6/Meteor Lighting-Edge 4-Power Line Mount-Installation Guide.pdf"
+            },
+            {
+              "page": "https://www.meteor-lighting.com/product/rio-6",
+              "value": "https://www.meteor-lighting.com/files/5dbf45f21e7744818586cef2c9a279f2/Meteor Lighting-Rio 6-Thin Cord Mount-Installation Guide.pdf"
+            }
+          ],
+          "label_variants": [
+            "REV Hydro 4&6 - Retrofit",
+            "REV Hydro 4&6 - Adjustable Cable",
+            "REV Hydro 4&6 - Stem Mount",
+            "REV Hydro 4&6 - Surface Mount",
+            "REV Hydro 4&6 - Airtight"
+          ]
+        }
+      ],
+      "coverage": "28/30",
+      "status": "proven",
+      "browser_instructions": "Downloads > click tab \"Installation Guide\": links /files/<id>/...-Installation Guide.pdf. Built by JS (file id + name in __NUXT_DATA__; never compose): browser capture clicks each tab and copies its links into #captured-downloads > #captured-installation-guide.",
+      "verify": "value present and belongs to this product",
+      "pitfalls": [
+        "shared guides (e.g. Wireless Module, Remote Emergency Pack) appear on several products"
+      ],
+      "not_available_when": "rare (2/30 on survey sample had none classified)"
+    },
+    "manual": {
+      "routes": [],
+      "coverage": "0/30",
+      "status": "not_found_on_sample",
+      "browser_instructions": "",
+      "verify": "value present and belongs to this product",
+      "pitfalls": [],
+      "not_available_when": ""
+    },
+    "drawing_cad": {
+      "routes": [
+        {
+          "type": "css",
+          "how": "#captured-revit-files a@href",
+          "proof": "hand route, proven by site_survey check",
+          "status": "proven",
+          "examples": [],
+          "label_variants": [
+            "REVIT Files"
+          ]
+        },
+        {
+          "type": "css",
+          "how": "a[href] document link",
+          "proof": "30/30",
+          "status": "proven",
+          "examples": [
+            {
+              "page": "https://www.meteor-lighting.com/product/rev-flex-4",
+              "value": "https://www.meteor-lighting.com/files/156c10debada4288b72eb1e90e77c505/Meteor Lighting-Rev Flex 4-New Construction-Revit Data.zip"
+            },
+            {
+              "page": "https://www.meteor-lighting.com/product/atria-ii-8",
+              "value": "https://www.meteor-lighting.com/files/d717676d0c694bd28e262408ddc64197/Meteor Lighting-Atria II 8-Revit Data.rfa"
+            },
+            {
+              "page": "https://www.meteor-lighting.com/product/edge-4",
+              "value": "https://www.meteor-lighting.com/files/830129b7a9aa4c7e95bf74839fcf052e/Meteor Lighting-Edge 4-Revit Data.zip"
+            }
+          ],
+          "label_variants": [
+            "REV Flex 4 - New Construction - Revit File",
+            "REV Flex 4 - Retrofit - Revit File",
+            "Atria II 8 - Revit File",
+            "Edge 4 - Revit File",
+            "Rio 6-Revit File"
+          ]
+        }
+      ],
+      "coverage": "30/30",
+      "status": "proven",
+      "browser_instructions": "Downloads > click tab \"REVIT Files\": /files/<id>/...-Revit Data.zip. JS tab: captured into #captured-revit-files.",
+      "verify": "value present and belongs to this product",
+      "pitfalls": [],
+      "not_available_when": ""
+    },
+    "certificate": {
+      "routes": [],
+      "coverage": "0/30",
+      "status": "not_found_on_sample",
+      "browser_instructions": "",
+      "verify": "value present and belongs to this product",
+      "pitfalls": [],
+      "not_available_when": ""
+    },
+    "sds": {
+      "routes": [],
+      "coverage": "0/30",
+      "status": "not_found_on_sample",
+      "browser_instructions": "",
+      "verify": "value present and belongs to this product",
+      "pitfalls": [],
+      "not_available_when": ""
+    },
+    "catalog": {
+      "routes": [],
+      "coverage": "0/30",
+      "status": "not_found_on_sample",
+      "browser_instructions": "",
+      "verify": "value present and belongs to this product",
+      "pitfalls": [],
+      "not_available_when": ""
+    },
+    "lifecycle": {
+      "routes": [],
+      "coverage": "0/30",
+      "status": "not_found_on_sample",
+      "browser_instructions": "",
+      "verify": "value present and belongs to this product",
+      "pitfalls": [],
+      "not_available_when": ""
+    },
+    "children": {
+      "routes": [
+        {
+          "type": "css",
+          "how": "parts table (child_links)",
+          "proof": "13/30",
+          "status": "partial",
+          "examples": [
+            {
+              "page": "https://www.meteor-lighting.com/product/rev-flex-4",
+              "value": "2 parts"
+            },
+            {
+              "page": "https://www.meteor-lighting.com/product/atria-ii-8",
+              "value": "3 parts"
+            },
+            {
+              "page": "https://www.meteor-lighting.com/product/rev-flex-2",
+              "value": "2 parts"
+            }
+          ]
+        }
+      ],
+      "coverage": "13/30",
+      "status": "not published",
+      "browser_instructions": "",
+      "verify": "every child code has its own row/page (family_explode)",
+      "pitfalls": [
+        "Related Products tiles = other product pages"
+      ],
+      "not_available_when": "all: the 13/30 parts-table hits are the \"Related Products\" strip (other products), not children; children are configurable (sku note)"
+    },
+    "etim": {
+      "routes": [],
+      "coverage": "0/30",
+      "status": "not_found_on_sample",
+      "browser_instructions": "",
+      "verify": "value present and belongs to this product",
+      "pitfalls": [],
+      "not_available_when": ""
+    },
+    "photometry": {
+      "routes": [
+        {
+          "type": "css",
+          "how": "#captured-photometric-files a@href",
+          "proof": "hand route, proven by site_survey check",
+          "status": "proven",
+          "examples": [],
+          "label_variants": [
+            "Photometric Files"
+          ]
+        }
+      ],
+      "coverage": "43/43 captured pages have >=1",
+      "status": "proven",
+      "browser_instructions": "Downloads > click tab \"Photometric Files\": /files/<id>/...-IES Data.zip (one zip per colour option). JS tab: captured into #captured-photometric-files.",
+      "verify": "file name carries this product name",
+      "pitfalls": [],
+      "not_available_when": ""
+    }
+  },
+  "rules": [
+    "Never compose or guess a URL: every value comes from a listed route or the browser instructions.",
+    "A route below 90% of the sample is partial: try the next route, then the browser instructions, then record not_available_when."
+  ],
+  "sample_urls": [
+    "https://www.meteor-lighting.com/product/rev-flex-4",
+    "https://www.meteor-lighting.com/product/atria-ii-8",
+    "https://www.meteor-lighting.com/product/edge-4",
+    "https://www.meteor-lighting.com/product/rio-6",
+    "https://www.meteor-lighting.com/product/rio-4",
+    "https://www.meteor-lighting.com/product/rev-flex-2",
+    "https://www.meteor-lighting.com/product/novalink",
+    "https://www.meteor-lighting.com/product/rev-hydro-6",
+    "https://www.meteor-lighting.com/product/rev-4",
+    "https://www.meteor-lighting.com/product/dot-3",
+    "https://www.meteor-lighting.com/product/vela-6",
+    "https://www.meteor-lighting.com/product/dext-3",
+    "https://www.meteor-lighting.com/product/dext-mini-10",
+    "https://www.meteor-lighting.com/product/bolt",
+    "https://www.meteor-lighting.com/product/rev-8-prime",
+    "https://www.meteor-lighting.com/product/atria-ii-10",
+    "https://www.meteor-lighting.com/product/tetriss-2",
+    "https://www.meteor-lighting.com/product/vela-4",
+    "https://www.meteor-lighting.com/product/vela-5",
+    "https://www.meteor-lighting.com/product/lance-4",
+    "https://www.meteor-lighting.com/product/signum-10",
+    "https://www.meteor-lighting.com/product/zeta-10",
+    "https://www.meteor-lighting.com/product/rev-hydro-4",
+    "https://www.meteor-lighting.com/product/signum-16",
+    "https://www.meteor-lighting.com/product/rev-flex-6"
+  ]
+}

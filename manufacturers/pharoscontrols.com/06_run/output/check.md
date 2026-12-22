@@ -1,0 +1,1 @@
+pass 30 rows (29 product pages + express/products), 37 pages captured (8 listing/doc pages), 0 blocks, 1 browser p4 x 2-3 tabs, 2 s; fields: name 30, desc 30, image 30, spec 25 (5 software pages: none published), install 21 (10 product-specific, 11 generic/legacy range guide), catalog 20, cert 0, IES n/a; 37 models; dupcheck GATE PASS

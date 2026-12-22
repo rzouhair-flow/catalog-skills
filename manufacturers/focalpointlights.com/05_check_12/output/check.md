@@ -1,0 +1,1 @@
+pass (exit=0; 12 pages, 0 unmatched, 0 missing_instructions; sku/name/family/category/image/spec_sheet/installation/brochure 12/12, ies 10/12, bim 11/12 = sections absent on those pages; values.md 12/12 ok; replay offline from 42 browser-captured pages, page_and_robots_requests 0; round 2 only added acoustic_data 3/12)

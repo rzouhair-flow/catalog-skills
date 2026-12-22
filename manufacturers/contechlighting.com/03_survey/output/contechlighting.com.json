@@ -1,0 +1,477 @@
+{
+ "site": "https://contechlighting.com",
+ "surveyed": "2026-12-13",
+ "sample_size": 30,
+ "fetch_failures": {},
+ "product_url_marker": "/products/",
+ "page_kinds": {
+  "product": 30
+ },
+ "not_product_pages": {},
+ "family_pages": {
+  "count": 3,
+  "of": 30,
+  "examples": {
+   "https://contechlighting.com/products/r2ancwd": {
+    "why": "no single product id; heading names a range",
+    "heading": "2-In. Warm Dimming LED Adjustable New Construction Insulated Ceiling (IC)/StopAi"
+   },
+   "https://contechlighting.com/products/nctl84x": {
+    "why": "no single product id; heading names a range",
+    "heading": "Gallery Series Xicato LED Cylinder Track Luminaire for Nordic Track Systems"
+   },
+   "https://contechlighting.com/products/r4ssqic": {
+    "why": "no single product id; heading names a range",
+    "heading": "Square Insulated Ceiling (IC)/StopAire™ Shallow Downlight"
+   }
+  }
+ },
+ "page_type": "server_html",
+ "document_sections_seen": [],
+ "site_furniture_documents": [],
+ "site_furniture_routes": [],
+ "fields": {
+  "sku": {
+   "routes": [
+    {
+     "type": "css",
+     "how": ".leviton-pd-skuid .cmp-title__text",
+     "proof": "30/30 (hand walk-through of the cached sample, 2026-12-13)",
+     "status": "proven",
+     "examples": [
+      {
+       "page": "https://contechlighting.com/products/afex-1508s",
+       "value": "AFEX1508S"
+      },
+      {
+       "page": "https://contechlighting.com/products/ctl94_c_x",
+       "value": "CTL94*C X"
+      },
+      {
+       "page": "https://contechlighting.com/products/afcw-2-3-y-s",
+       "value": "AFCW(2/3)Y-S"
+      },
+      {
+       "page": "https://contechlighting.com/products/la-8",
+       "value": "LA-8, LA-8A"
+      }
+     ]
+    }
+   ],
+   "coverage": "30/30",
+   "status": "proven",
+   "browser_instructions": "",
+   "verify": "equals the code printed on the page heading or spec table, not a page id",
+   "pitfalls": [
+    "<title> and og:title hold the name on some pages (Accessory Holders, Power Cable Splitters, \"Products\" on afex-1508s): never read sku from them",
+    "2/30 print a name, not a code, under the sku slot (accessory-holders, front-lens-mounting-clips): keep the printed text, flag series",
+    "several codes joined by \", \" on one page (LA-8, LA-8A): one product, models split in models.csv"
+   ],
+   "not_available_when": "",
+   "sku_kind": "series"
+  },
+  "name": {
+   "routes": [
+    {
+     "type": "css",
+     "how": "h1",
+     "proof": "30/30",
+     "status": "proven",
+     "examples": [
+      {
+       "page": "https://contechlighting.com/products/ctl94_c_x",
+       "value": "Gallery XL Mono-Point Luminaire with Xicato 95CRI Static White LED"
+      },
+      {
+       "page": "https://contechlighting.com/products/nhtek11cb",
+       "value": "277V Live End Feed/Current Limiting Device"
+      },
+      {
+       "page": "https://contechlighting.com/products/tlacacmc",
+       "value": "PVC Mounting Clip Set for 120V Flex LED Strip Light"
+      }
+     ]
+    }
+   ],
+   "coverage": "30/30",
+   "status": "proven",
+   "browser_instructions": "",
+   "verify": "value present and belongs to this product",
+   "pitfalls": [],
+   "not_available_when": ""
+  },
+  "category": {
+   "routes": [
+    {
+     "type": "css",
+     "how": "nav[class*=breadcrumb]",
+     "proof": "19/30",
+     "status": "partial",
+     "examples": [
+      {
+       "page": "https://contechlighting.com/products/ctl94_c_x",
+       "value": "Category > Track Lighting > LED Track Luminaires"
+      },
+      {
+       "page": "https://contechlighting.com/products/tlacacmc",
+       "value": "Category > Strip Lighting > 120V Flex Strip Light"
+      },
+      {
+       "page": "https://contechlighting.com/products/ctl8138",
+       "value": "Category > Track Lighting > Line Voltage Incandescent Luminaires"
+      }
+     ]
+    }
+   ],
+   "coverage": "19/30",
+   "status": "partial",
+   "browser_instructions": "",
+   "verify": "the page breadcrumb, without Home/Products",
+   "pitfalls": [],
+   "not_available_when": ""
+  },
+  "image": {
+   "routes": [
+    {
+     "type": "css",
+     "how": "meta[property=\"og:image\"]@content",
+     "proof": "30/30",
+     "status": "proven",
+     "examples": [
+      {
+       "page": "https://contechlighting.com/products/ctl94_c_x",
+       "value": "https://contechlighting.com/content/dam/contech/product_documents/gallery-series/ctl94c-x.jpg"
+      },
+      {
+       "page": "https://contechlighting.com/products/nhtek11cb",
+       "value": "https://contechlighting.com/content/dam/contech/product_images/nhtek11cb/ntek11cb_1.jpg"
+      },
+      {
+       "page": "https://contechlighting.com/products/tlacacmc",
+       "value": "https://contechlighting.com/content/dam/contech/product_images/tlacacmc/TLACAMC.jpg"
+      }
+     ]
+    }
+   ],
+   "coverage": "30/30",
+   "status": "proven",
+   "browser_instructions": "",
+   "verify": "a product photo URL, not a logo or placeholder",
+   "pitfalls": [],
+   "not_available_when": ""
+  },
+  "specs": {
+   "routes": [
+    {
+     "type": "css",
+     "how": ".leviton-product-tech-specs-item p (lines \"Label : Value\"; first p is the group title)",
+     "proof": "29/30",
+     "status": "proven",
+     "examples": [
+      {
+       "page": "https://contechlighting.com/products/ctl6138",
+       "value": "Lamp Type : PAR38"
+      }
+     ]
+    }
+   ],
+   "coverage": "29/30",
+   "status": "proven",
+   "browser_instructions": "",
+   "verify": "value present and belongs to this product",
+   "pitfalls": [],
+   "not_available_when": "la-8 has an empty Technical Information list"
+  },
+  "spec_sheet": {
+   "routes": [
+    {
+     "type": "css",
+     "how": "a[href] under heading \"specification\"",
+     "proof": "29/30",
+     "status": "proven",
+     "examples": [
+      {
+       "page": "https://contechlighting.com/products/ctl94_c_x",
+       "value": "https://contechlighting.com/content/dam/contech/product_documents/gallery-series/ctl94-docs/ctl94c-x.pdf"
+      },
+      {
+       "page": "https://contechlighting.com/products/nhtek11cb",
+       "value": "https://contechlighting.com/content/dam/contech/product_documents/product_specification/NTEK11CB_12CB%202023.pdf"
+      },
+      {
+       "page": "https://contechlighting.com/products/tlacacmc",
+       "value": "https://contechlighting.com/content/dam/contech/product_documents/product_specification/TLTAC%201222.pdf"
+      }
+     ],
+     "label_variants": [
+      "View Click here to download NTEK/NHTEK 11CB_12CB Specificati",
+      "View Click here to download O2CD 0-10V Dimming Track System ",
+      "View Click here to download Single Circuit Line Voltage Trac",
+      "View Click here to download NTEK NHTEK Accessories Specifica",
+      "View Click here to download Track Fixture Accessories Specif"
+     ]
+    },
+    {
+     "type": "css",
+     "how": "a[href] document link",
+     "proof": "5/30",
+     "status": "partial",
+     "examples": [
+      {
+       "page": "https://contechlighting.com/products/la-7",
+       "value": "https://contechlighting.com/content/dam/contech/product_documents/product_specification/LT%201C%20Track%200923.pdf"
+      },
+      {
+       "page": "https://contechlighting.com/products/la-8",
+       "value": "https://contechlighting.com/content/dam/contech/product_documents/product_specification/LT%201C%20Track%200923.pdf"
+      },
+      {
+       "page": "https://contechlighting.com/products/r4ssqic",
+       "value": "https://contechlighting.com/content/dam/contech/product_documents/r4ssq/r4ssq-dimming.pdf"
+      }
+     ],
+     "label_variants": [
+      "View Click here to download LT Single Circuit Track Specific",
+      "View Click here to download Single and Two-Circuit Line Volt",
+      "View Click here to download R4SSQ Series Dimming Specificati",
+      "View Click here to download Specflex Connectors",
+      "View Click here to download Specflex Drivers"
+     ]
+    }
+   ],
+   "coverage": "29/30",
+   "status": "proven",
+   "browser_instructions": "",
+   "verify": "the PDF prints this product's code on a row with ratings (spec_resolve matcher); a family sheet must list this code",
+   "pitfalls": [],
+   "not_available_when": ""
+  },
+  "installation": {
+   "routes": [
+    {
+     "type": "css",
+     "how": "a[href] under heading \"instruction sheet\"",
+     "proof": "9/30",
+     "status": "partial",
+     "examples": [
+      {
+       "page": "https://contechlighting.com/products/ctl94_c_x",
+       "value": "https://contechlighting.com/content/dam/contech/product_documents/gallery-series/ctl94-docs/ctl94c-inst.pdf"
+      },
+      {
+       "page": "https://contechlighting.com/products/r2ancwd",
+       "value": "https://contechlighting.com/content/dam/contech/product_documents/product_specification/r2/R2A%20INST.pdf"
+      },
+      {
+       "page": "https://contechlighting.com/products/ntek12",
+       "value": "https://contechlighting.com/content/dam/contech/product_documents/instruction_sheet/2C2N_INSTRUC.pdf"
+      }
+     ],
+     "label_variants": [
+      "View Click here to download 2-Circuit/2-Neutral Track System",
+      "View Click here to download CTL94 Gallery XL Canopy Mount In",
+      "View Click here to download CTL94 Gallery XL Series Dual Opt",
+      "View Click here to download R2A Series Instruction Sheet",
+      "View Click here to download 2C/2N Fixture Instruction Sheet"
+     ]
+    },
+    {
+     "type": "css",
+     "how": "a[href*=\"/content/dam/\"] in the Resources section whose label or file name matches inst/installation",
+     "proof": "3/30 extra beyond the Instruction Sheet section",
+     "status": "partial",
+     "examples": [
+      {
+       "page": "https://contechlighting.com/products/cy3_aw",
+       "value": "https://contechlighting.com/content/dam/contech/product_documents/product_specification/cy3/instructions/3in-adacyl-inst.pdf"
+      }
+     ]
+    },
+    {
+     "type": "css",
+     "how": "a[href] document link",
+     "proof": "6/30",
+     "status": "partial",
+     "examples": [
+      {
+       "page": "https://contechlighting.com/products/la-7",
+       "value": "https://contechlighting.com/content/dam/contech/product_documents/product_specification/LT%201C%202C%20SUSP%20SPDSHP.pdf"
+      },
+      {
+       "page": "https://contechlighting.com/products/tlacs6",
+       "value": "https://contechlighting.com/content/dam/contech/product_documents/product_specification/TLT%20MNTACC%202021.pdf"
+      },
+      {
+       "page": "https://contechlighting.com/products/lbc22-rc_lbc22-sc",
+       "value": "https://contechlighting.com/content/dam/contech/product_documents/instruction_sheet/TLT%20LUX%20BEAM%20INST.pdf"
+      }
+     ],
+     "label_variants": [
+      "View Click here to download Single and 2-Circuit Line Voltag",
+      "View Click here to download Tapelight Mounting Accessories S",
+      "View Click here to download Lux Beam Indirect Uplighting/Tap",
+      "View Click here to download Specflex Dry Location Instructio",
+      "View Click here to download Specflex Mounting Channels"
+     ]
+    }
+   ],
+   "coverage": "9/30",
+   "status": "partial",
+   "browser_instructions": "",
+   "verify": "value present and belongs to this product",
+   "pitfalls": [],
+   "not_available_when": "accessory/cable/shade pages without an Instruction Sheet section (18/30 of the sample): not published"
+  },
+  "manual": {
+   "routes": [],
+   "coverage": "0/30",
+   "status": "not published",
+   "browser_instructions": "",
+   "verify": "value present and belongs to this product",
+   "pitfalls": [],
+   "not_available_when": "",
+   "reason": "the Instruction Sheet section is the installation field"
+  },
+  "drawing_cad": {
+   "routes": [
+    {
+     "type": "css",
+     "how": "a[href*=\"/product_documents/\"]",
+     "proof": "6/30",
+     "status": "partial",
+     "examples": [
+      {
+       "page": "https://contechlighting.com/products/ctl94_c_x",
+       "value": "https://contechlighting.com/content/dam/contech/product_documents/gallery-series/ctl94-docs/ctl94-xicato-metrics.pdf"
+      },
+      {
+       "page": "https://contechlighting.com/products/r2ancwd",
+       "value": "https://contechlighting.com/content/dam/contech/product_documents/product_specification/r2/r2anc.zip"
+      },
+      {
+       "page": "https://contechlighting.com/products/nctl84x",
+       "value": "https://contechlighting.com/content/dam/contech/product_documents/bim_file/CTL84C%20BIM.zip"
+      }
+     ],
+     "label_variants": [
+      "View Click here to download CTL94 Gallery XL Xicato® LED Pho",
+      "View Click here to download R2ANC BIM/Revit Files",
+      "View Click here to download CTL84 Series BIM Files",
+      "View Click here to download R4SSQ Series Photometric Data",
+      "View Click here to download AFSS48-7H Wet Location Series Ph"
+     ]
+    }
+   ],
+   "coverage": "6/30",
+   "status": "partial",
+   "browser_instructions": "",
+   "verify": "value present and belongs to this product",
+   "pitfalls": [],
+   "not_available_when": "Resources section (photometrics, BIM/Revit zip, trims, dimming) only on luminaire families"
+  },
+  "certificate": {
+   "routes": [],
+   "coverage": "0/30",
+   "status": "not published",
+   "browser_instructions": "",
+   "verify": "value present and belongs to this product",
+   "pitfalls": [],
+   "not_available_when": "",
+   "reason": "no certificate/UL/DLC document on 30/30; listings appear only as \"Listings : cULus\" text in specs on some pages"
+  },
+  "sds": {
+   "routes": [],
+   "coverage": "0/30",
+   "status": "not published",
+   "browser_instructions": "",
+   "verify": "value present and belongs to this product",
+   "pitfalls": [],
+   "not_available_when": "",
+   "reason": "not a chemical product"
+  },
+  "catalog": {
+   "routes": [],
+   "coverage": "0/30",
+   "status": "not published",
+   "browser_instructions": "",
+   "verify": "value present and belongs to this product",
+   "pitfalls": [],
+   "not_available_when": "",
+   "reason": "no brochure/catalog link on product pages (30/30); catalogs live on /support/literature"
+  },
+  "lifecycle": {
+   "routes": [],
+   "coverage": "0/30",
+   "status": "not published",
+   "browser_instructions": "",
+   "verify": "value present and belongs to this product",
+   "pitfalls": [],
+   "not_available_when": "",
+   "reason": "no discontinued flag printed on 30/30"
+  },
+  "children": {
+   "routes": [],
+   "coverage": "0/30",
+   "status": "not published",
+   "browser_instructions": "",
+   "verify": "every child code has its own row/page (family_explode)",
+   "pitfalls": [],
+   "not_available_when": "",
+   "reason": "codes on the page are series codes; no ordering table in server HTML"
+  },
+  "etim": {
+   "routes": [],
+   "coverage": "0/30",
+   "status": "not published",
+   "browser_instructions": "",
+   "verify": "value present and belongs to this product",
+   "pitfalls": [],
+   "not_available_when": "",
+   "reason": "not published"
+  }
+ },
+ "rules": [
+  "Never compose or guess a URL: every value comes from a listed route or the browser instructions.",
+  "A route below 90% of the sample is partial: try the next route, then the browser instructions, then record not_available_when."
+ ],
+ "sample_urls": [
+  "https://contechlighting.com/products/ctl94_c_x",
+  "https://contechlighting.com/products/nhtek11cb",
+  "https://contechlighting.com/products/tlacacmc",
+  "https://contechlighting.com/products/ctl8138",
+  "https://contechlighting.com/products/o2cd-9000-k2-5",
+  "https://contechlighting.com/products/mla142",
+  "https://contechlighting.com/products/r2ancwd",
+  "https://contechlighting.com/products/la-7",
+  "https://contechlighting.com/products/ctl838-2",
+  "https://contechlighting.com/products/o2cd-9018",
+  "https://contechlighting.com/products/ctl8038",
+  "https://contechlighting.com/products/tlacs6",
+  "https://contechlighting.com/products/lbc22-rc_lbc22-sc",
+  "https://contechlighting.com/products/afex-1508s",
+  "https://contechlighting.com/products/la-8",
+  "https://contechlighting.com/products/ntek12",
+  "https://contechlighting.com/products/tlcxrgbw",
+  "https://contechlighting.com/products/nctl84x",
+  "https://contechlighting.com/products/tlt24v1rgbw",
+  "https://contechlighting.com/products/r4ssqic",
+  "https://contechlighting.com/products/mla110",
+  "https://contechlighting.com/products/front-lens-mounting-clips",
+  "https://contechlighting.com/products/rah-11",
+  "https://contechlighting.com/products/tlcs3",
+  "https://contechlighting.com/products/nhtek12cb",
+  "https://contechlighting.com/products/ntek38",
+  "https://contechlighting.com/products/afcw-2-3-y-s",
+  "https://contechlighting.com/products/afss48-7h-7-wet-location",
+  "https://contechlighting.com/products/accessory-holders",
+  "https://contechlighting.com/products/ctl806_c"
+ ],
+ "ies": {
+  "route": "a[href] in section#ies-button (IES zip/.IES)",
+  "proof": "6/30 (luminaires only)"
+ },
+ "description": {
+  "route": ".leviton-product-description (bullets/paragraphs)",
+  "proof": "30/30"
+ }
+}

@@ -1,0 +1,2 @@
+pass flagged: sku not published (h1 is series marketing name, variation sku empty: luna-lighted-mirror-hospitality, ambiance-led-mirrored-cabinet-residential, element-lighted-mirror-hospitality; only BE20xx frame-lit pages print a series code)
+survey classified 30/30 as other (gap G2): hand CSS routes, site_survey check --cache-only 30/30 sample + 20/20 unseen on name/category/image/specs/spec_sheet; rung 3 host, pages from browser cache

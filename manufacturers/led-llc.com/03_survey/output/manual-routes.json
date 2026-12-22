@@ -1,0 +1,300 @@
+{
+  "site": "https://www.led-llc.com",
+  "surveyed": "2026-12-11",
+  "sample_size": 2,
+  "fetch_failures": {},
+  "product_url_marker": "",
+  "page_kinds": {
+    "product": 2
+  },
+  "not_product_pages": {},
+  "family_pages": {
+    "count": 0,
+    "of": 2,
+    "examples": {}
+  },
+  "page_type": "server_html",
+  "document_sections_seen": [
+    "Technical Documents",
+    "Installation Photos"
+  ],
+  "site_furniture_documents": [],
+  "site_furniture_routes": [],
+  "fields": {
+    "sku": {
+      "routes": [
+        {
+          "type": "css",
+          "how": "#product-table tbody .products-td, #product-items [itemprop=sku]",
+          "status": "proven",
+          "proof": "2/2"
+        }
+      ],
+      "coverage": "2/2",
+      "status": "proven",
+      "browser_instructions": "Use the product ordering table on the portable tower page and the stock item number table on the T5/T8 page.",
+      "verify": "equals the code printed on the page heading or spec table, not a page id",
+      "pitfalls": [],
+      "not_available_when": ""
+    },
+    "name": {
+      "routes": [
+        {
+          "type": "css",
+          "how": "h1",
+          "proof": "2/2",
+          "status": "proven",
+          "examples": [
+            {
+              "page": "https://www.led-llc.com/t5-t8-glass",
+              "value": "Light Efficient Design"
+            },
+            {
+              "page": "https://www.led-llc.com/lumicleanse-sample",
+              "value": "Light Efficient Design"
+            }
+          ]
+        }
+      ],
+      "coverage": "2/2",
+      "status": "proven",
+      "browser_instructions": "",
+      "verify": "value present and belongs to this product",
+      "pitfalls": [],
+      "not_available_when": ""
+    },
+    "category": {
+      "routes": [
+        {
+          "type": "json_ld",
+          "how": "BreadcrumbList",
+          "proof": "2/2",
+          "status": "proven",
+          "examples": [
+            {
+              "page": "https://www.led-llc.com/t5-t8-glass",
+              "value": "Pin-Based Retrofits > T5/T8 Glass"
+            },
+            {
+              "page": "https://www.led-llc.com/lumicleanse-sample",
+              "value": "LumiCleanse > LumiCleanse Sample"
+            }
+          ]
+        }
+      ],
+      "coverage": "2/2",
+      "status": "proven",
+      "browser_instructions": "",
+      "verify": "the page breadcrumb, without Home/Products",
+      "pitfalls": [],
+      "not_available_when": ""
+    },
+    "image": {
+      "routes": [
+        {
+          "type": "css",
+          "how": "meta[property=\"og:image\"]@content",
+          "proof": "1/2",
+          "status": "partial",
+          "examples": [
+            {
+              "page": "https://www.led-llc.com/t5-t8-glass",
+              "value": "https://d163axztg8am2h.cloudfront.net/static/img/4d/7c/0660f310d6e6ee6814f173793d71.webp"
+            }
+          ]
+        }
+      ],
+      "coverage": "1/2",
+      "status": "partial",
+      "browser_instructions": "",
+      "verify": "a product photo URL, not a logo or placeholder",
+      "pitfalls": [],
+      "not_available_when": ""
+    },
+    "specs": {
+      "routes": [
+        {
+          "type": "css",
+          "how": "<table> th/td pairs",
+          "proof": "2/2",
+          "status": "proven",
+          "examples": [
+            {
+              "page": "https://www.led-llc.com/t5-t8-glass",
+              "value": "≥5 spec values"
+            },
+            {
+              "page": "https://www.led-llc.com/lumicleanse-sample",
+              "value": "≥5 spec values"
+            }
+          ]
+        }
+      ],
+      "coverage": "2/2",
+      "status": "proven",
+      "browser_instructions": "",
+      "verify": "value present and belongs to this product",
+      "pitfalls": [],
+      "not_available_when": ""
+    },
+    "spec_sheet": {
+      "routes": [
+        {
+          "type": "css",
+          "how": "#product-table .spec-sheets-td a[href*=\".pdf\"], #technical-documents a.technical-document[href*=\"_Spec_Sheet.pdf\"]",
+          "status": "partial",
+          "proof": "2/2"
+        }
+      ],
+      "coverage": "2/2",
+      "status": "partial",
+      "browser_instructions": "Read the row Spec Sheets cell. The UV-C technical section repeats one link for LED-9210. The other UV-C rows have empty targets. T5/T8 orderable stock numbers are published separately from the family sheet links.",
+      "verify": "the PDF prints this product's code on a row with ratings (spec_resolve matcher); a family sheet must list this code",
+      "pitfalls": [],
+      "not_available_when": ""
+    },
+    "installation": {
+      "routes": [
+        {
+          "type": "css",
+          "how": "a[href*=\"/New Install Sheets/\"]",
+          "proof": "1/2",
+          "status": "partial",
+          "examples": [
+            {
+              "page": "https://www.led-llc.com/t5-t8-glass",
+              "value": "https://www.led-llc.com/assets/site/docs/technical-documents/New Install Sheets/led-12t8-8xxde36-g3_installation_instructions.pdf"
+            }
+          ],
+          "label_variants": [
+            "file"
+          ]
+        },
+        {
+          "type": "css",
+          "how": "a[href] under heading \"installation photo\"",
+          "proof": "1/2",
+          "status": "partial",
+          "examples": [
+            {
+              "page": "https://www.led-llc.com/lumicleanse-sample",
+              "value": "https://www.led-llc.com/assets/site/img/application/8087-train station quebec.jpg"
+            }
+          ],
+          "label_variants": [
+            "LED-8087, Train Station , Montreal"
+          ]
+        }
+      ],
+      "coverage": "1/2",
+      "status": "partial",
+      "browser_instructions": "",
+      "verify": "value present and belongs to this product",
+      "pitfalls": [],
+      "not_available_when": ""
+    },
+    "manual": {
+      "routes": [],
+      "coverage": "0/2",
+      "status": "not_found_on_sample",
+      "browser_instructions": "",
+      "verify": "value present and belongs to this product",
+      "pitfalls": [],
+      "not_available_when": ""
+    },
+    "drawing_cad": {
+      "routes": [
+        {
+          "type": "css",
+          "how": "a[href*=\"/IES/\"]",
+          "proof": "1/2",
+          "status": "partial",
+          "examples": [
+            {
+              "page": "https://www.led-llc.com/t5-t8-glass",
+              "value": "https://www.led-llc.com/assets/site/docs/technical-documents/IES/led-8.5t8-840ds48-g4_iesna95.ies.zip"
+            }
+          ],
+          "label_variants": [
+            "file"
+          ]
+        }
+      ],
+      "coverage": "1/2",
+      "status": "partial",
+      "browser_instructions": "",
+      "verify": "value present and belongs to this product",
+      "pitfalls": [],
+      "not_available_when": ""
+    },
+    "certificate": {
+      "routes": [],
+      "coverage": "0/2",
+      "status": "not_found_on_sample",
+      "browser_instructions": "",
+      "verify": "value present and belongs to this product",
+      "pitfalls": [],
+      "not_available_when": ""
+    },
+    "sds": {
+      "routes": [],
+      "coverage": "0/2",
+      "status": "not_found_on_sample",
+      "browser_instructions": "",
+      "verify": "value present and belongs to this product",
+      "pitfalls": [],
+      "not_available_when": ""
+    },
+    "catalog": {
+      "routes": [],
+      "coverage": "0/2",
+      "status": "not_found_on_sample",
+      "browser_instructions": "",
+      "verify": "value present and belongs to this product",
+      "pitfalls": [],
+      "not_available_when": ""
+    },
+    "lifecycle": {
+      "routes": [],
+      "coverage": "0/2",
+      "status": "not_found_on_sample",
+      "browser_instructions": "",
+      "verify": "value present and belongs to this product",
+      "pitfalls": [],
+      "not_available_when": ""
+    },
+    "children": {
+      "routes": [
+        {
+          "type": "css",
+          "how": "#product-table tbody .products-td, #product-items [itemprop=sku]",
+          "status": "proven",
+          "proof": "2/2"
+        }
+      ],
+      "coverage": "2/2",
+      "status": "proven",
+      "browser_instructions": "Use the product ordering table on the portable tower page and the stock item number table on the T5/T8 page.",
+      "verify": "equals the code printed on the page heading or spec table, not a page id",
+      "pitfalls": [],
+      "not_available_when": ""
+    },
+    "etim": {
+      "routes": [],
+      "coverage": "0/2",
+      "status": "not_found_on_sample",
+      "browser_instructions": "",
+      "verify": "value present and belongs to this product",
+      "pitfalls": [],
+      "not_available_when": ""
+    }
+  },
+  "rules": [
+    "Never compose or guess a URL: every value comes from a listed route or the browser instructions.",
+    "A route below 90% of the sample is partial: try the next route, then the browser instructions, then record not_available_when."
+  ],
+  "sample_urls": [
+    "https://www.led-llc.com/t5-t8-glass",
+    "https://www.led-llc.com/lumicleanse-sample"
+  ]
+}

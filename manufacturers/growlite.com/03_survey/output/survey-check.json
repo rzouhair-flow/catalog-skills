@@ -1,0 +1,15 @@
+{
+ "checked": 12,
+ "fetch_failures": {},
+ "fields": {
+  "sku": "10/12",
+  "name": "12/12",
+  "category": "12/12",
+  "image": "12/12",
+  "specs": "12/12",
+  "spec_sheet": "12/12",
+  "installation": "6/12",
+  "catalog": "3/12",
+  "children": "10/12"
+ }
+}

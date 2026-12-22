@@ -1,0 +1,307 @@
+{
+ "site": "https://www.phd-mfg.com",
+ "surveyed": "2026-12-11",
+ "sample_size": 8,
+ "fetch_failures": {},
+ "product_url_marker": "/products/",
+ "page_kinds": {
+  "product": 8
+ },
+ "not_product_pages": {},
+ "family_pages": {
+  "count": 0,
+  "of": 8,
+  "examples": {}
+ },
+ "page_type": "server_html",
+ "document_sections_seen": [],
+ "site_furniture_documents": [],
+ "site_furniture_routes": [
+  {
+   "field": "specs",
+   "how": "embedded JSON {\"name\",\"value\"} list",
+   "value": "21 pairs"
+  }
+ ],
+ "fields": {
+  "sku": {
+   "routes": [
+    {
+     "type": "css",
+     "how": ".product_meta .sku",
+     "proof": "8/8",
+     "status": "proven",
+     "examples": [
+      {
+       "page": "https://www.phd-mfg.com/products/pipe-hangers-devices/structural-attachments/welding-lugs/",
+       "value": "935"
+      },
+      {
+       "page": "https://www.phd-mfg.com/products/strut-products-accessories/continuous-concrete-insert/1-5-8-x-1-x-12-gauge-continuous-concrete-insert/",
+       "value": "4201"
+      },
+      {
+       "page": "https://www.phd-mfg.com/products/pipe-hangers-devices/band-hangers/copper-tubing-swivel-ring-hangers/",
+       "value": "152"
+      }
+     ]
+    }
+   ],
+   "coverage": "8/8",
+   "status": "proven",
+   "browser_instructions": "",
+   "verify": "equals the code printed on the page heading or spec table, not a page id",
+   "pitfalls": [],
+   "not_available_when": ""
+  },
+  "name": {
+   "routes": [
+    {
+     "type": "css",
+     "how": "h1",
+     "proof": "8/8",
+     "status": "proven",
+     "examples": [
+      {
+       "page": "https://www.phd-mfg.com/products/pipe-hangers-devices/structural-attachments/welding-lugs/",
+       "value": "Welding Lugs"
+      },
+      {
+       "page": "https://www.phd-mfg.com/products/strut-products-accessories/continuous-concrete-insert/1-5-8-x-1-x-12-gauge-continuous-concrete-insert/",
+       "value": "1-5/8″ X 1″ X 12 Gauge Continuous Concrete Insert"
+      },
+      {
+       "page": "https://www.phd-mfg.com/products/pipe-hangers-devices/band-hangers/copper-tubing-swivel-ring-hangers/",
+       "value": "Copper Tubing Swivel Ring Hangers"
+      }
+     ]
+    }
+   ],
+   "coverage": "8/8",
+   "status": "proven",
+   "browser_instructions": "",
+   "verify": "value present and belongs to this product",
+   "pitfalls": [],
+   "not_available_when": ""
+  },
+  "category": {
+   "routes": [
+    {
+     "type": "json_ld",
+     "how": "BreadcrumbList",
+     "proof": "8/8",
+     "status": "proven",
+     "examples": [
+      {
+       "page": "https://www.phd-mfg.com/products/pipe-hangers-devices/structural-attachments/welding-lugs/",
+       "value": "Pipe Hangers & Devices > Structural Attachments > Welding Lugs"
+      },
+      {
+       "page": "https://www.phd-mfg.com/products/strut-products-accessories/continuous-concrete-insert/1-5-8-x-1-x-12-gauge-continuous-concrete-insert/",
+       "value": "Strut Products & Accessories > Continuous Concrete Insert > 1-5/8″ X 1″ X 12 Gauge Continuous Concrete Insert"
+      },
+      {
+       "page": "https://www.phd-mfg.com/products/pipe-hangers-devices/band-hangers/copper-tubing-swivel-ring-hangers/",
+       "value": "Fire Protection / Seismic > Pipe Hangers & Supports > Copper Tubing Swivel Ring Hangers"
+      }
+     ]
+    }
+   ],
+   "coverage": "8/8",
+   "status": "proven",
+   "browser_instructions": "",
+   "verify": "the page breadcrumb, without Home/Products",
+   "pitfalls": [],
+   "not_available_when": ""
+  },
+  "image": {
+   "routes": [
+    {
+     "type": "css",
+     "how": "meta[property=\"og:image\"]@content",
+     "proof": "7/8",
+     "status": "partial",
+     "examples": [
+      {
+       "page": "https://www.phd-mfg.com/products/strut-products-accessories/continuous-concrete-insert/1-5-8-x-1-x-12-gauge-continuous-concrete-insert/",
+       "value": "https://www.phd-mfg.com/wp-content/uploads/2021/01/4200-PI.jpg"
+      },
+      {
+       "page": "https://www.phd-mfg.com/products/pipe-hangers-devices/band-hangers/copper-tubing-swivel-ring-hangers/",
+       "value": "https://www.phd-mfg.com/wp-content/uploads/2018/05/152-154-PI.jpg"
+      },
+      {
+       "page": "https://www.phd-mfg.com/products/pipe-hangers-devices/clevis-hangers/standard-clevis-hangers/",
+       "value": "https://www.phd-mfg.com/wp-content/uploads/2016/10/450-454-PI.jpg"
+      }
+     ]
+    }
+   ],
+   "coverage": "7/8",
+   "status": "partial",
+   "browser_instructions": "",
+   "verify": "a product photo URL, not a logo or placeholder",
+   "pitfalls": [],
+   "not_available_when": ""
+  },
+  "specs": {
+   "routes": [
+    {
+     "type": "page_state",
+     "how": "embedded JSON {\"name\",\"value\"} list",
+     "proof": "8/8",
+     "status": "site_furniture",
+     "examples": [
+      {
+       "page": "https://www.phd-mfg.com/products/pipe-hangers-devices/structural-attachments/welding-lugs/",
+       "value": "21 pairs"
+      },
+      {
+       "page": "https://www.phd-mfg.com/products/strut-products-accessories/continuous-concrete-insert/1-5-8-x-1-x-12-gauge-continuous-concrete-insert/",
+       "value": "21 pairs"
+      },
+      {
+       "page": "https://www.phd-mfg.com/products/pipe-hangers-devices/band-hangers/copper-tubing-swivel-ring-hangers/",
+       "value": "21 pairs"
+      }
+     ],
+     "why": "same value on 8/8 products: 21 pairs"
+    }
+   ],
+   "coverage": "0/8",
+   "status": "not_found_on_sample",
+   "browser_instructions": "",
+   "verify": "value present and belongs to this product",
+   "pitfalls": [],
+   "not_available_when": ""
+  },
+  "spec_sheet": {
+   "routes": [
+    {
+     "type": "css",
+     "how": "a[href*=\"/uploads/\"]",
+     "proof": "8/8",
+     "status": "proven",
+     "examples": [
+      {
+       "page": "https://www.phd-mfg.com/products/pipe-hangers-devices/structural-attachments/welding-lugs/",
+       "value": "https://www.phd-mfg.com/wp-content/uploads/2022/07/935936_7-7-22.pdf"
+      },
+      {
+       "page": "https://www.phd-mfg.com/products/strut-products-accessories/continuous-concrete-insert/1-5-8-x-1-x-12-gauge-continuous-concrete-insert/",
+       "value": "https://www.phd-mfg.com/wp-content/uploads/2025/04/4200-SERIES_11-12-24.pdf"
+      },
+      {
+       "page": "https://www.phd-mfg.com/products/pipe-hangers-devices/band-hangers/copper-tubing-swivel-ring-hangers/",
+       "value": "https://www.phd-mfg.com/wp-content/uploads/2018/05/152154_6-14-21.pdf"
+      }
+     ],
+     "label_variants": [
+      "VIEW DATA SHEET"
+     ]
+    }
+   ],
+   "coverage": "8/8",
+   "status": "proven",
+   "browser_instructions": "",
+   "verify": "the PDF prints this product's code on a row with ratings (spec_resolve matcher); a family sheet must list this code",
+   "pitfalls": [],
+   "not_available_when": ""
+  },
+  "installation": {
+   "routes": [],
+   "coverage": "0/8",
+   "status": "not_found_on_sample",
+   "browser_instructions": "",
+   "verify": "value present and belongs to this product",
+   "pitfalls": [],
+   "not_available_when": ""
+  },
+  "manual": {
+   "routes": [],
+   "coverage": "0/8",
+   "status": "not_found_on_sample",
+   "browser_instructions": "",
+   "verify": "value present and belongs to this product",
+   "pitfalls": [],
+   "not_available_when": ""
+  },
+  "drawing_cad": {
+   "routes": [],
+   "coverage": "0/8",
+   "status": "not_found_on_sample",
+   "browser_instructions": "",
+   "verify": "value present and belongs to this product",
+   "pitfalls": [],
+   "not_available_when": ""
+  },
+  "certificate": {
+   "routes": [],
+   "coverage": "0/8",
+   "status": "not_found_on_sample",
+   "browser_instructions": "",
+   "verify": "value present and belongs to this product",
+   "pitfalls": [],
+   "not_available_when": ""
+  },
+  "sds": {
+   "routes": [],
+   "coverage": "0/8",
+   "status": "not_found_on_sample",
+   "browser_instructions": "",
+   "verify": "value present and belongs to this product",
+   "pitfalls": [],
+   "not_available_when": ""
+  },
+  "catalog": {
+   "routes": [],
+   "coverage": "0/8",
+   "status": "not_found_on_sample",
+   "browser_instructions": "",
+   "verify": "value present and belongs to this product",
+   "pitfalls": [],
+   "not_available_when": ""
+  },
+  "lifecycle": {
+   "routes": [],
+   "coverage": "0/8",
+   "status": "not_found_on_sample",
+   "browser_instructions": "",
+   "verify": "value present and belongs to this product",
+   "pitfalls": [],
+   "not_available_when": ""
+  },
+  "children": {
+   "routes": [],
+   "coverage": "0/8",
+   "status": "not_found_on_sample",
+   "browser_instructions": "",
+   "verify": "every child code has its own row/page (family_explode)",
+   "pitfalls": [],
+   "not_available_when": ""
+  },
+  "etim": {
+   "routes": [],
+   "coverage": "0/8",
+   "status": "not_found_on_sample",
+   "browser_instructions": "",
+   "verify": "value present and belongs to this product",
+   "pitfalls": [],
+   "not_available_when": ""
+  }
+ },
+ "rules": [
+  "Never compose or guess a URL: every value comes from a listed route or the browser instructions.",
+  "A route below 90% of the sample is partial: try the next route, then the browser instructions, then record not_available_when."
+ ],
+ "sample_urls": [
+  "https://www.phd-mfg.com/products/pipe-hangers-devices/structural-attachments/welding-lugs/",
+  "https://www.phd-mfg.com/products/strut-products-accessories/continuous-concrete-insert/1-5-8-x-1-x-12-gauge-continuous-concrete-insert/",
+  "https://www.phd-mfg.com/products/pipe-hangers-devices/band-hangers/copper-tubing-swivel-ring-hangers/",
+  "https://www.phd-mfg.com/products/pipe-hangers-devices/clevis-hangers/standard-clevis-hangers/",
+  "https://www.phd-mfg.com/products/pipe-hangers-devices/pipe-clamps/riser-clamps/",
+  "https://www.phd-mfg.com/products/pipe-hangers-devices/structural-attachments/concrete-inserts-nuts/",
+  "https://www.phd-mfg.com/products/strut-products-accessories/continuous-concrete-insert/1-5-8-x-1-5-8-x-12-gauge-continuous-concrete-insert/",
+  "https://www.phd-mfg.com/products/pipe-hangers-devices/band-hangers/swivel-ring-hangers/"
+ ]
+}

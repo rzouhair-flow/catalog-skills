@@ -1,0 +1,435 @@
+{
+ "site": "https://www.estiluz.com",
+ "surveyed": "2026-12-11",
+ "sample_size": 30,
+ "fetch_failures": {},
+ "product_url_marker": "/en_US/",
+ "page_kinds": {
+  "product": 30
+ },
+ "not_product_pages": {},
+ "family_pages": {
+  "count": 15,
+  "of": 30,
+  "examples": {
+   "https://www.estiluz.com/en_US/suspension-lights/cupolina-3934": {
+    "why": "no single product id; heading names a range",
+    "heading": "Cupolina  - Suspension lamps | Pendants"
+   },
+   "https://www.estiluz.com/en_US/ceiling-lights/maine-3410": {
+    "why": "no single product id; heading names a range",
+    "heading": "Maine  - Flushmounts | Ceiling lights"
+   },
+   "https://www.estiluz.com/en_US/suspension-lights/maine-3415": {
+    "why": "no single product id; heading names a range",
+    "heading": "Maine  - Suspension lamps | Pendants"
+   },
+   "https://www.estiluz.com/en_US/ceiling-lights/balloon-3052": {
+    "why": "no single product id; heading names a range",
+    "heading": "Balloon  - Flushmounts | Ceiling lights"
+   },
+   "https://www.estiluz.com/en_US/table-lamps/cyls-3906P": {
+    "why": "children listed on page",
+    "how": "parts table (child_links)"
+   }
+  }
+ },
+ "page_type": "server_html",
+ "document_sections_seen": [],
+ "site_furniture_documents": [],
+ "site_furniture_routes": [],
+ "fields": {
+  "sku": {
+   "routes": [
+    {
+     "type": "css",
+     "how": ".tech_div p.product-section-title",
+     "proof": "30/30",
+     "status": "proven",
+     "examples": [
+      {
+       "page": "https://www.estiluz.com/en_US/wall-lights/frame-4050-4053",
+       "value": "Frame Wall Lights 4050 | 4053X | 4051X -> 4050, 4053X, 4051X"
+      },
+      {
+       "page": "https://www.estiluz.com/en_US/suspension-lights/cupolina-3934",
+       "value": "Cupolina Suspension lights 3934S -> 3934S"
+      },
+      {
+       "page": "https://www.estiluz.com/en_US/ceiling-lights/maine-3410",
+       "value": "Maine Ceiling Lights 3410L -> 3410L"
+      }
+     ],
+     "hand_added": "2026-12-11 estiluz agent"
+    }
+   ],
+   "coverage": "0/30",
+   "status": "proven",
+   "browser_instructions": "",
+   "verify": "equals the code printed on the page heading or spec table, not a page id",
+   "pitfalls": [
+    "breadcrumb last item drops suffix letters (3410 vs 3410L)",
+    "scheme image alt is missing on ~40% of blocks"
+   ],
+   "not_available_when": "",
+   "sku_kind": "model",
+   "instructions": "Each 'tech_div' spec block (one per model on the page) has a centered title '<Collection> <Category> <CODE>'; the model code is the last token (4050, 4053X, 3934S, 3410L). Breadcrumb last item lists the page's codes ('4050 / 4051X / 4053X') but can lag (maine-3410 shows 3410 vs 3410L). Finish code (e.g. '96 ANTHRACITE') is a separate option, not part of the printed model code."
+  },
+  "name": {
+   "routes": [
+    {
+     "type": "css",
+     "how": "h1 span.text-uppercase",
+     "proof": "30/30",
+     "status": "proven",
+     "examples": [
+      {
+       "page": "https://www.estiluz.com/en_US/wall-lights/tik-4090",
+       "value": "Tik"
+      }
+     ],
+     "hand_added": "2026-12-11 estiluz agent"
+    },
+    {
+     "type": "css",
+     "how": "h1",
+     "proof": "30/30",
+     "status": "proven",
+     "examples": [
+      {
+       "page": "https://www.estiluz.com/en_US/suspension-lights/cupolina-3934",
+       "value": "Cupolina  - Suspension lamps | Pendants"
+      },
+      {
+       "page": "https://www.estiluz.com/en_US/wall-lights/frame-4050-4053",
+       "value": "Frame  - Wall lamps"
+      },
+      {
+       "page": "https://www.estiluz.com/en_US/ceiling-lights/maine-3410",
+       "value": "Maine  - Flushmounts | Ceiling lights"
+      }
+     ]
+    }
+   ],
+   "coverage": "30/30",
+   "status": "proven",
+   "browser_instructions": "",
+   "verify": "value present and belongs to this product",
+   "pitfalls": [],
+   "not_available_when": "",
+   "instructions": "H1 '<Collection> - <category>'; the collection name is the uppercase span (Tik, Frame). Product name = collection + model code from the tech_div title."
+  },
+  "category": {
+   "routes": [
+    {
+     "type": "css",
+     "how": "nav[class*=breadcrumb]",
+     "proof": "30/30",
+     "status": "proven",
+     "examples": [
+      {
+       "page": "https://www.estiluz.com/en_US/suspension-lights/cupolina-3934",
+       "value": "Suspension lights > 3934"
+      },
+      {
+       "page": "https://www.estiluz.com/en_US/wall-lights/frame-4050-4053",
+       "value": "Wall Lights > 4050 / 4051X / 4053X"
+      },
+      {
+       "page": "https://www.estiluz.com/en_US/ceiling-lights/maine-3410",
+       "value": "Ceiling Lights > 3410"
+      }
+     ]
+    }
+   ],
+   "coverage": "30/30",
+   "status": "proven",
+   "browser_instructions": "",
+   "verify": "the page breadcrumb, without Home/Products",
+   "pitfalls": [],
+   "not_available_when": ""
+  },
+  "image": {
+   "routes": [
+    {
+     "type": "css",
+     "how": ".slide_prod_sm img@src",
+     "proof": "30/30",
+     "status": "proven",
+     "examples": [
+      {
+       "page": "https://www.estiluz.com/en_US/wall-lights/tik-4090",
+       "value": "https://www.estiluz.com/assets/img/cms/01_tik_4090_wall-light_usa_estiluz.webp"
+      }
+     ],
+     "hand_added": "2026-12-11 estiluz agent"
+    }
+   ],
+   "coverage": "0/30",
+   "status": "proven",
+   "browser_instructions": "",
+   "verify": "a product photo URL, not a logo or placeholder",
+   "pitfalls": [],
+   "not_available_when": "",
+   "instructions": "Product gallery carousel under the H1 ('slide_prod_sm'); /assets/img/cms/*_usa_estiluz.webp. Record URLs only."
+  },
+  "specs": {
+   "routes": [
+    {
+     "type": "css",
+     "how": ".tech_div .product-spec-information",
+     "proof": "30/30",
+     "status": "proven",
+     "examples": [
+      {
+       "page": "https://www.estiluz.com/en_US/wall-lights/tik-4090",
+       "value": "LED 6,2W (2700K / Ang. 30º / >90CRI / 300mA) 120V / Typ 652 lumens Non Dimmable"
+      }
+     ],
+     "hand_added": "2026-12-11 estiluz agent"
+    },
+    {
+     "type": "css",
+     "how": "div.item (label, value)",
+     "proof": "15/30",
+     "status": "partial",
+     "examples": [
+      {
+       "page": "https://www.estiluz.com/en_US/suspension-lights/cupolina-3934",
+       "value": "20 rows"
+      },
+      {
+       "page": "https://www.estiluz.com/en_US/wall-lights/frame-4050-4053",
+       "value": "23 rows"
+      },
+      {
+       "page": "https://www.estiluz.com/en_US/suspension-lights/maine-3415",
+       "value": "21 rows"
+      }
+     ]
+    },
+    {
+     "type": "css",
+     "how": "div.caption (label, value)",
+     "proof": "13/30",
+     "status": "partial",
+     "examples": [
+      {
+       "page": "https://www.estiluz.com/en_US/ceiling-lights/maine-3410",
+       "value": "6 rows"
+      },
+      {
+       "page": "https://www.estiluz.com/en_US/floor-lamps/bols-4027x",
+       "value": "12 rows"
+      },
+      {
+       "page": "https://www.estiluz.com/en_US/table-lamps/compass-4077",
+       "value": "7 rows"
+      }
+     ]
+    }
+   ],
+   "coverage": "15/30",
+   "status": "proven",
+   "browser_instructions": "",
+   "verify": "value present and belongs to this product",
+   "pitfalls": [],
+   "not_available_when": "",
+   "instructions": "Per tech_div block: 'Technical' paragraph (wattage, CCT, CRI, voltage, lumens, dimming) and 'Finish Body' list (.product-spec-finish)."
+  },
+  "spec_sheet": {
+   "routes": [
+    {
+     "type": "css",
+     "how": "a[download-type=\"spec_sheet\"]@href",
+     "proof": "28/30",
+     "status": "partial",
+     "examples": [
+      {
+       "page": "https://www.estiluz.com/en_US/wall-lights/tik-4090",
+       "value": "https://www.estiluz.com/assets/img/cms/estiluz_tik-tik_4090_wall-light_spec-sheet_usa.pdf"
+      }
+     ],
+     "hand_added": "2026-12-11 estiluz agent"
+    },
+    {
+     "type": "css",
+     "how": "a[href*=\"/cms/\"]",
+     "proof": "28/30",
+     "status": "proven",
+     "examples": [
+      {
+       "page": "https://www.estiluz.com/en_US/suspension-lights/cupolina-3934",
+       "value": "https://www.estiluz.com/assets/img/cms/estiluz_cupolina_3934_suspension-lamp_spec-sheet_usa-1.pdf"
+      },
+      {
+       "page": "https://www.estiluz.com/en_US/wall-lights/frame-4050-4053",
+       "value": "https://www.estiluz.com/assets/img/cms/estiluz_frame_4050_4051x_4053x_wall-light_spec-sheet_usa-2.pdf"
+      },
+      {
+       "page": "https://www.estiluz.com/en_US/ceiling-lights/maine-3410",
+       "value": "https://www.estiluz.com/assets/img/cms/estiluz_maine_3410_wall-light_spec-sheet_usa-1.pdf"
+      }
+     ],
+     "label_variants": [
+      "Spec Sheet"
+     ]
+    }
+   ],
+   "coverage": "28/30",
+   "status": "partial",
+   "browser_instructions": "",
+   "verify": "the PDF prints this product's code on a row with ratings (spec_resolve matcher); a family sheet must list this code",
+   "pitfalls": [],
+   "not_available_when": "~10-15% of pages (cyls-3906P, circ-3722, circ-3728, circ-3729) show no Spec Sheet button and no PDF; 'More documents' / 'BIM' go to the email-gated /en_US/downloads form (not used)",
+   "instructions": "'Downloads' column of each tech_div: button 'Spec Sheet' (download-type=spec_sheet), /assets/img/cms/estiluz_<collection>_<codes>_<type>_spec-sheet_usa*.pdf. Links only (robots Disallow /*.pdf$: never fetched). Some blocks share one sheet."
+  },
+  "installation": {
+   "routes": [],
+   "coverage": "0/30",
+   "status": "not published",
+   "browser_instructions": "",
+   "verify": "value present and belongs to this product",
+   "pitfalls": [],
+   "not_available_when": "",
+   "reason": "product page Downloads offers only Spec Sheet; BIM/3D and 'More documents' link to the email-gated /en_US/downloads form"
+  },
+  "manual": {
+   "routes": [],
+   "coverage": "0/30",
+   "status": "not published",
+   "browser_instructions": "",
+   "verify": "value present and belongs to this product",
+   "pitfalls": [],
+   "not_available_when": "",
+   "reason": "product page Downloads offers only Spec Sheet; BIM/3D and 'More documents' link to the email-gated /en_US/downloads form"
+  },
+  "drawing_cad": {
+   "routes": [],
+   "coverage": "0/30",
+   "status": "not published",
+   "browser_instructions": "",
+   "verify": "value present and belongs to this product",
+   "pitfalls": [],
+   "not_available_when": "",
+   "reason": "product page Downloads offers only Spec Sheet; BIM/3D and 'More documents' link to the email-gated /en_US/downloads form"
+  },
+  "certificate": {
+   "routes": [],
+   "coverage": "0/30",
+   "status": "not published",
+   "browser_instructions": "",
+   "verify": "value present and belongs to this product",
+   "pitfalls": [],
+   "not_available_when": "",
+   "reason": "product page Downloads offers only Spec Sheet; BIM/3D and 'More documents' link to the email-gated /en_US/downloads form"
+  },
+  "sds": {
+   "routes": [],
+   "coverage": "0/30",
+   "status": "not published",
+   "browser_instructions": "",
+   "verify": "value present and belongs to this product",
+   "pitfalls": [],
+   "not_available_when": "",
+   "reason": "product page Downloads offers only Spec Sheet; BIM/3D and 'More documents' link to the email-gated /en_US/downloads form"
+  },
+  "catalog": {
+   "routes": [],
+   "coverage": "0/30",
+   "status": "not published",
+   "browser_instructions": "",
+   "verify": "value present and belongs to this product",
+   "pitfalls": [],
+   "not_available_when": "",
+   "reason": "product page Downloads offers only Spec Sheet; BIM/3D and 'More documents' link to the email-gated /en_US/downloads form"
+  },
+  "lifecycle": {
+   "routes": [],
+   "coverage": "0/30",
+   "status": "not published",
+   "browser_instructions": "",
+   "verify": "value present and belongs to this product",
+   "pitfalls": [],
+   "not_available_when": "",
+   "reason": "no availability/discontinued marker; retired models 404 or redirect to category"
+  },
+  "children": {
+   "routes": [
+    {
+     "type": "css",
+     "how": "parts table (child_links)",
+     "proof": "15/30",
+     "status": "partial",
+     "examples": [
+      {
+       "page": "https://www.estiluz.com/en_US/suspension-lights/cupolina-3934",
+       "value": "1 parts"
+      },
+      {
+       "page": "https://www.estiluz.com/en_US/floor-lamps/bols-4027x",
+       "value": "1 parts"
+      },
+      {
+       "page": "https://www.estiluz.com/en_US/outdoor/tik-4098X-4099X",
+       "value": "1 parts"
+      }
+     ]
+    }
+   ],
+   "coverage": "15/30",
+   "status": "partial",
+   "browser_instructions": "",
+   "verify": "every child code has its own row/page (family_explode)",
+   "pitfalls": [],
+   "not_available_when": "",
+   "instructions": "A page can carry several models (one tech_div each, e.g. frame-4050-4053 = 4050/4053X/4051X): children_kind listed, one child per tech_div title code."
+  },
+  "etim": {
+   "routes": [],
+   "coverage": "0/30",
+   "status": "not published",
+   "browser_instructions": "",
+   "verify": "value present and belongs to this product",
+   "pitfalls": [],
+   "not_available_when": "",
+   "reason": "no ETIM code on page"
+  }
+ },
+ "rules": [
+  "Never compose or guess a URL: every value comes from a listed route or the browser instructions.",
+  "A route below 90% of the sample is partial: try the next route, then the browser instructions, then record not_available_when."
+ ],
+ "sample_urls": [
+  "https://www.estiluz.com/en_US/suspension-lights/cupolina-3934",
+  "https://www.estiluz.com/en_US/wall-lights/frame-4050-4053",
+  "https://www.estiluz.com/en_US/ceiling-lights/maine-3410",
+  "https://www.estiluz.com/en_US/floor-lamps/bols-4027x",
+  "https://www.estiluz.com/en_US/outdoor/tik-4098X-4099X",
+  "https://www.estiluz.com/en_US/table-lamps/compass-4077",
+  "https://www.estiluz.com/en_US/suspension-lights/maine-3415",
+  "https://www.estiluz.com/en_US/wall-lights/cupolina-3930",
+  "https://www.estiluz.com/en_US/ceiling-lights/balloon-3052",
+  "https://www.estiluz.com/en_US/floor-lamps/volta-3538",
+  "https://www.estiluz.com/en_US/outdoor/tik-4096X-4097X",
+  "https://www.estiluz.com/en_US/table-lamps/cyls-3906P",
+  "https://www.estiluz.com/en_US/suspension-lights/flow-3734-3735-3736",
+  "https://www.estiluz.com/en_US/wall-lights/circ-3722",
+  "https://www.estiluz.com/en_US/ceiling-lights/bols-4022x",
+  "https://www.estiluz.com/en_US/floor-lamps/compass-4079",
+  "https://www.estiluz.com/en_US/table-lamps/cyls-3906",
+  "https://www.estiluz.com/en_US/suspension-lights/circ-3714-3715-3716",
+  "https://www.estiluz.com/en_US/wall-lights/thales-4080",
+  "https://www.estiluz.com/en_US/ceiling-lights/circ-3825",
+  "https://www.estiluz.com/en_US/floor-lamps/cyls-3908P",
+  "https://www.estiluz.com/en_US/table-lamps/cupolina-3937",
+  "https://www.estiluz.com/en_US/suspension-lights/morse-3915",
+  "https://www.estiluz.com/en_US/wall-lights/revolta-3630",
+  "https://www.estiluz.com/en_US/ceiling-lights/volta-3533",
+  "https://www.estiluz.com/en_US/floor-lamps/cyls-3908",
+  "https://www.estiluz.com/en_US/table-lamps/volta-3537",
+  "https://www.estiluz.com/en_US/suspension-lights/bols-4024x",
+  "https://www.estiluz.com/en_US/wall-lights/loop-4120",
+  "https://www.estiluz.com/en_US/ceiling-lights/bols-4023x"
+ ]
+}

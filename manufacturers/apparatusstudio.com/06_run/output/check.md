@@ -1,0 +1,1 @@
+pass (lighting 2026-12-13 lead p1 alone (coordinator): 175/175 pages 200 in res-000..008, 0 blocks; lighting-results.csv 175 url keys, dupcheck GATE PASS; spec 172, desc/image/name 175, sku 32 (in-stock), install/IES/catalog/cert 0 = not published)

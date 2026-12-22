@@ -1,0 +1,19 @@
+{
+ "host": "ligman.com",
+ "gap_urls": 4914,
+ "loaded": 4898,
+ "filled_urls": {
+  "image": 0,
+  "spec": 0,
+  "desc": 4898,
+  "cls": 0,
+  "feat": 4303
+ },
+ "filled_products": {
+  "image": 0,
+  "spec": 0,
+  "desc": 4898,
+  "cls": 0,
+  "feat": 4303
+ }
+}

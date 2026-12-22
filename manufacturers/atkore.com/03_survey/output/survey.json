@@ -1,0 +1,22 @@
+{
+ "recipe": "manufacturers/atkore.com/03_survey/output/www.atkore.com.json",
+ "sample": 2,
+ "page_type": "js_app_shell",
+ "fields": {
+  "sku": "0/2 not_found_on_sample",
+  "name": "2/2 proven",
+  "category": "2/2 proven",
+  "image": "2/2 proven",
+  "specs": "2/2 proven",
+  "spec_sheet": "0/2 not_found_on_sample",
+  "installation": "0/2 not_found_on_sample",
+  "manual": "0/2 not_found_on_sample",
+  "drawing_cad": "0/2 not_found_on_sample",
+  "certificate": "0/2 not_found_on_sample",
+  "sds": "0/2 not_found_on_sample",
+  "catalog": "2/2 proven",
+  "lifecycle": "0/2 not_found_on_sample",
+  "children": "0/2 not_found_on_sample",
+  "etim": "0/2 not_found_on_sample"
+ }
+}

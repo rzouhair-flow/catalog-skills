@@ -1,0 +1,651 @@
+{
+ "report": {
+  "site": "https://www.brkelectronics.com",
+  "pages": 6,
+  "unmatched_pages": [],
+  "variants": {
+   "product": {
+    "pages": 6,
+    "fields": {
+     "sku": "6/6",
+     "name": "6/6",
+     "image": "6/6",
+     "specs": "6/6",
+     "spec_sheet": "5/6",
+     "installation": "0/6",
+     "manual": "4/6",
+     "sds": "0/6",
+     "certificate": "0/6",
+     "category": "0/6",
+     "description": "6/6"
+    }
+   }
+  },
+  "failing": {
+   "product.installation": [
+    {
+     "page": "https://www.brkelectronics.com/en-ca/products/3120ba-brk-hardwired-photo-ion-with-aa-battery-backup",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    },
+    {
+     "page": "https://www.brkelectronics.com/en-ca/products/7010ba-brk-hardwired-photoelectric-smoke-alarm-with-battery-backup",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    },
+    {
+     "page": "https://www.brkelectronics.com/en-ca/products/7010bsla-brk-hardwired-photo-smoke-strobe",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    }
+   ],
+   "product.manual": [
+    {
+     "page": "https://www.brkelectronics.com/en-ca/products/3120ba-brk-hardwired-photo-ion-with-aa-battery-backup",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    },
+    {
+     "page": "https://www.brkelectronics.com/en-ca/products/7016btca-brk-hardwired-photo-with-9v-battery-backup-zero-waste",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    }
+   ],
+   "product.sds": [
+    {
+     "page": "https://www.brkelectronics.com/en-ca/products/3120ba-brk-hardwired-photo-ion-with-aa-battery-backup",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    },
+    {
+     "page": "https://www.brkelectronics.com/en-ca/products/7010ba-brk-hardwired-photoelectric-smoke-alarm-with-battery-backup",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    },
+    {
+     "page": "https://www.brkelectronics.com/en-ca/products/7010bsla-brk-hardwired-photo-smoke-strobe",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    }
+   ],
+   "product.certificate": [
+    {
+     "page": "https://www.brkelectronics.com/en-ca/products/3120ba-brk-hardwired-photo-ion-with-aa-battery-backup",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    },
+    {
+     "page": "https://www.brkelectronics.com/en-ca/products/7010ba-brk-hardwired-photoelectric-smoke-alarm-with-battery-backup",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    },
+    {
+     "page": "https://www.brkelectronics.com/en-ca/products/7010bsla-brk-hardwired-photo-smoke-strobe",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    }
+   ],
+   "product.category": [
+    {
+     "page": "https://www.brkelectronics.com/en-ca/products/3120ba-brk-hardwired-photo-ion-with-aa-battery-backup",
+     "trace": []
+    },
+    {
+     "page": "https://www.brkelectronics.com/en-ca/products/7010ba-brk-hardwired-photoelectric-smoke-alarm-with-battery-backup",
+     "trace": []
+    },
+    {
+     "page": "https://www.brkelectronics.com/en-ca/products/7010bsla-brk-hardwired-photo-smoke-strobe",
+     "trace": []
+    }
+   ],
+   "product.spec_sheet": [
+    {
+     "page": "https://www.brkelectronics.com/en-ca/products/7010bsla-brk-hardwired-photo-smoke-strobe",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    }
+   ]
+  },
+  "missing_instructions": [],
+  "html_only": true,
+  "page_and_robots_requests": 0,
+  "stopped": "",
+  "unattempted": 0,
+  "families": {},
+  "parts_with_parent": 0,
+  "spec_sources": {
+   "linked_spec_sheet_unproven": 5,
+   "none": 1
+  }
+ },
+ "results": [
+  {
+   "url": "https://www.brkelectronics.com/en-ca/products/3120ba-brk-hardwired-photo-ion-with-aa-battery-backup",
+   "variant": "product",
+   "children_kind": null,
+   "fields": {
+    "sku": [
+     "1044566"
+    ],
+    "name": [
+     "3120BA BRK Hardwired Photo/Ion with AA Battery Backup"
+    ],
+    "image": [
+     "https://www.brkelectronics.com/cdn/shop/files/3120BA_front-c1-6_ed355086-59ac-46bb-aa0a-3b8387677649.jpg?crop=center&height=1200&v=1779507332&width=1200"
+    ],
+    "specs": [
+     "BRK Model 3120BA",
+     "Type Smoke Alarm",
+     "Sensor Type Dual Sensor (Photoelectric and Ionization)",
+     "Sensor Information Smoke particles of varying number and size are produced in all fires. For maximum protection, use both ionization and photoelectric sensing technologies. Ionization alarms are generally more sensitive to fast flaming fires and photoelectric alarms are generally more sensitive to smoldering fires.",
+     "Sound Level 85dB at 10 feet",
+     "Product Height 5.1 in",
+     "Product Length 2.4 in",
+     "Product Width 5.1 in",
+     "Power Source Hardwired",
+     "Backup Battery Size AA",
+     "Number of Batteries 2",
+     "Color White",
+     "UPC Case 10029054008432",
+     "UPC Number 029054008435",
+     "Warranty 10 Years Limited",
+     "Features Battery Backup",
+     "Approvals and Standards ETL Intertek"
+    ],
+    "spec_sheet": [
+     "https://digitalassets.resideo.com/damroot/Original\\1\\3120BA_SpecSheet_EN.pdf"
+    ],
+    "installation": [],
+    "manual": [],
+    "sds": [],
+    "certificate": [],
+    "category": [],
+    "description": [
+     "Hardwired Photoelectric & Ionization Smoke Alarm with Battery Backup. Available in Canada Only. Dual Photoelectric & Ionization sensing technologies for optimal sensing of smoke particles produced in both flaming and smoldering fires. Alarm Latch: Remembers which unit initiated an alarm. Low Battery Latch: Visually Identifies which unit is in low battery condition Two AA batteries provide power for the smoke alarm during power outages. END OF LIFE SIGNAL Provides audible notice when alarm needs to be replaced after 10 years. OPTIPATH 360 TECHNOLOGY™ Provides 360 degrees of direct access to the smoke sensing chambers. 10-Year Limited Warranty"
+    ]
+   },
+   "trace": {
+    "sku": [
+     "read ok"
+    ],
+    "name": [
+     "read ok"
+    ],
+    "image": [
+     "read ok"
+    ],
+    "specs": [
+     "read ok"
+    ],
+    "spec_sheet": [
+     "read ok"
+    ],
+    "installation": [
+     "read FAIL no matching HTML value"
+    ],
+    "manual": [
+     "read FAIL no matching HTML value"
+    ],
+    "sds": [
+     "read FAIL no matching HTML value"
+    ],
+    "certificate": [
+     "read FAIL no matching HTML value"
+    ],
+    "category": [],
+    "description": [
+     "read ok"
+    ]
+   },
+   "spec_source": {
+    "source": "linked_spec_sheet_unproven",
+    "url": "https://digitalassets.resideo.com/damroot/Original\\1\\3120BA_SpecSheet_EN.pdf"
+   }
+  },
+  {
+   "url": "https://www.brkelectronics.com/en-ca/products/7010ba-brk-hardwired-photoelectric-smoke-alarm-with-battery-backup",
+   "variant": "product",
+   "children_kind": null,
+   "fields": {
+    "sku": [
+     "7010BA"
+    ],
+    "name": [
+     "7010BA BRK Hardwired Photoelectric Smoke Alarm with Battery Backup"
+    ],
+    "image": [
+     "https://www.brkelectronics.com/cdn/shop/files/7010BA_front-c4-6_212133d9-2ed6-468b-be87-bdc783b29e13.jpg?crop=center&height=1200&v=1775478521&width=1200"
+    ],
+    "specs": [
+     "BRK Model 7010BA",
+     "Type Smoke Alarm",
+     "Sensor Type Photoelectric",
+     "Sensor Information Smoke particles of varying number and size are produced in all fires. For maximum protection, use both ionization and photoelectric sensing technologies. Ionization alarms are generally more sensitive to fast flaming fires and photoelectric alarms are generally more sensitive to smoldering fires.",
+     "Sound Level 85dB at 10 feet",
+     "Product Height 5.1 in",
+     "Product Length 5.1 in",
+     "Product Width 2.4 in",
+     "Power Source Hardwired",
+     "Backup Battery Size 9V",
+     "Number of Batteries 1",
+     "Color White",
+     "UPC Case 10029054112207",
+     "UPC Number 029054112200",
+     "Warranty 10 Years Limited",
+     "Approvals and Standards ETL Intertek"
+    ],
+    "spec_sheet": [
+     "https://digitalassets.resideo.com/damroot/Original\\1\\7010BA_SpecSheet_EN.pdf"
+    ],
+    "installation": [],
+    "manual": [
+     "https://digitalassets.resideo.com/damroot/Original\\10007\\M08-179485.pdf"
+    ],
+    "sds": [],
+    "certificate": [],
+    "category": [],
+    "description": [
+     "120 V Hardwired Photoelectric Smoke Alarm with Battery Backup. Available in Canada Only Photoelectric technology is generally more sensitive at detecting large particles, which tend to be produced in greater amounts by smoldering fires. Latching alarm indicator remembers which unit initiated the alarm Optipath 360 Technology. Provides 360 degrees of direct access to the smoke sensing chamber. Silence feature. Silences nuisance alarms. Two locking features. Pins are provided to lock battery drawer and/or alarm to base. Perfect for apartment, dormitory or hotel applications. 10-Year Limited Warranty"
+    ]
+   },
+   "trace": {
+    "sku": [
+     "read ok"
+    ],
+    "name": [
+     "read ok"
+    ],
+    "image": [
+     "read ok"
+    ],
+    "specs": [
+     "read ok"
+    ],
+    "spec_sheet": [
+     "read ok"
+    ],
+    "installation": [
+     "read FAIL no matching HTML value"
+    ],
+    "manual": [
+     "read ok"
+    ],
+    "sds": [
+     "read FAIL no matching HTML value"
+    ],
+    "certificate": [
+     "read FAIL no matching HTML value"
+    ],
+    "category": [],
+    "description": [
+     "read ok"
+    ]
+   },
+   "spec_source": {
+    "source": "linked_spec_sheet_unproven",
+    "url": "https://digitalassets.resideo.com/damroot/Original\\1\\7010BA_SpecSheet_EN.pdf"
+   }
+  },
+  {
+   "url": "https://www.brkelectronics.com/en-ca/products/7010bsla-brk-hardwired-photo-smoke-strobe",
+   "variant": "product",
+   "children_kind": null,
+   "fields": {
+    "sku": [
+     "7010BSLA"
+    ],
+    "name": [
+     "7010BSLA BRK Hardwired Photo Smoke/Strobe"
+    ],
+    "image": [
+     "https://www.brkelectronics.com/cdn/shop/files/7010BSLA-PKG-c1-6_42bf46b9-fc92-4713-8919-ccdc8889a348.jpg?crop=center&height=1200&v=1775478541&width=1200"
+    ],
+    "specs": [
+     "BRK Model 7010BSLA",
+     "Type Smoke Alarm; Strobe",
+     "Sensor Type Photoelectric",
+     "Sensor Information Smoke particles of varying number and size are produced in all fires. For maximum protection, use both ionization and photoelectric sensing technologies. Ionization alarms are generally more sensitive to fast flaming fires and photoelectric alarms are generally more sensitive to smoldering fires.",
+     "Sound Level 85dB at 10 feet",
+     "Product Height 4 in",
+     "Product Length 5.1 in",
+     "Product Weight 10.9 oz",
+     "Product Width 5.1 in",
+     "Power Source Hardwired",
+     "Battery Replaceable Yes",
+     "Backup Battery Size AAA",
+     "Includes 177 Candela Xenon Light",
+     "Ambient Operating Temperature (Min) 40 °F; 4 °C",
+     "Ambient Operating Temperature (Max) 100 °F; 38 °C",
+     "Operating Relative Humidity (Min) 10%",
+     "Operating Relative Humidity (Max) 90%",
+     "UPC Case 30029054008429",
+     "UPC Number 029054008428",
+     "Warranty 10 Years Limited",
+     "Features Battery Backup",
+     "Approvals and Standards ETL Intertek"
+    ],
+    "spec_sheet": [],
+    "installation": [],
+    "manual": [
+     "https://digitalassets.resideo.com/damroot/Original\\10003\\M08-179486_EF.pdf"
+    ],
+    "sds": [],
+    "certificate": [],
+    "category": [],
+    "description": [
+     "Hardwired Photo Smoke/Strobe with AAA Battery Backup. Available in Canada Only Photoelectric Smoke Sensing Technology Smart Strobe- Separate flash patterns to distinguish between smoke and carbon monoxide 10-Year Limited Warranty"
+    ]
+   },
+   "trace": {
+    "sku": [
+     "read ok"
+    ],
+    "name": [
+     "read ok"
+    ],
+    "image": [
+     "read ok"
+    ],
+    "specs": [
+     "read ok"
+    ],
+    "spec_sheet": [
+     "read FAIL no matching HTML value"
+    ],
+    "installation": [
+     "read FAIL no matching HTML value"
+    ],
+    "manual": [
+     "read ok"
+    ],
+    "sds": [
+     "read FAIL no matching HTML value"
+    ],
+    "certificate": [
+     "read FAIL no matching HTML value"
+    ],
+    "category": [],
+    "description": [
+     "read ok"
+    ]
+   }
+  },
+  {
+   "url": "https://www.brkelectronics.com/en-ca/products/7016btca-brk-hardwired-photo-with-9v-battery-backup-zero-waste",
+   "variant": "product",
+   "children_kind": null,
+   "fields": {
+    "sku": [
+     "7016BTCA"
+    ],
+    "name": [
+     "7016BTCA BRK Hardwired Photo with 9V Battery Backup - Zero Waste"
+    ],
+    "image": [
+     "https://www.brkelectronics.com/cdn/shop/files/7010BA_angle-c1-6_b3e28237-b89e-4110-ac85-babbbe379f29.jpg?crop=center&height=1200&v=1775478547&width=1200"
+    ],
+    "specs": [
+     "BRK Model 7010BA",
+     "Type Smoke Alarm",
+     "Sensor Type Photoelectric",
+     "Sensor Information Smoke particles of varying number and size are produced in all fires. For maximum protection, use both ionization and photoelectric sensing technologies. Ionization alarms are generally more sensitive to fast flaming fires and photoelectric alarms are generally more sensitive to smoldering fires.",
+     "Sound Level 85dB at 10 feet",
+     "Product Height 5.1 in",
+     "Product Length 5.1 in",
+     "Product Width 2.4 in",
+     "Power Source Hardwired",
+     "Backup Battery Size 9V",
+     "Color White",
+     "UPC Case 20029054010432",
+     "UPC Number 029054010438",
+     "Approvals and Standards ETL Intertek"
+    ],
+    "spec_sheet": [
+     "https://digitalassets.resideo.com/damroot/Original\\10000\\7016BTCA_SpecSheet_EN.pdf"
+    ],
+    "installation": [],
+    "manual": [],
+    "sds": [],
+    "certificate": [],
+    "category": [],
+    "description": [
+     "Hardwired Photo with 9V Battery Backup - Zero Waste. Available in Canada Only. Photoelectric technology is generally more sensitive at detecting large particles, which tend to be produced in greater amounts by smoldering fires. Latching alarm indicator remembers which unit initiated the alarm Optipath 360 Technology. Provides 360 degrees of direct access to the smoke sensing chamber. Silence feature. Silences nuisance alarms. End of life signal. Provides audible notice when alarm needs to be replaced after 10 years. Zero Waste"
+    ]
+   },
+   "trace": {
+    "sku": [
+     "read ok"
+    ],
+    "name": [
+     "read ok"
+    ],
+    "image": [
+     "read ok"
+    ],
+    "specs": [
+     "read ok"
+    ],
+    "spec_sheet": [
+     "read ok"
+    ],
+    "installation": [
+     "read FAIL no matching HTML value"
+    ],
+    "manual": [
+     "read FAIL no matching HTML value"
+    ],
+    "sds": [
+     "read FAIL no matching HTML value"
+    ],
+    "certificate": [
+     "read FAIL no matching HTML value"
+    ],
+    "category": [],
+    "description": [
+     "read ok"
+    ]
+   },
+   "spec_source": {
+    "source": "linked_spec_sheet_unproven",
+    "url": "https://digitalassets.resideo.com/damroot/Original\\10000\\7016BTCA_SpecSheet_EN.pdf"
+   }
+  },
+  {
+   "url": "https://www.brkelectronics.com/en-ca/products/7020bsla-brk-smoke-alarm-led-strobe",
+   "variant": "product",
+   "children_kind": null,
+   "fields": {
+    "sku": [
+     "1036168"
+    ],
+    "name": [
+     "7020BSLA BRK Smoke Alarm & LED Strobe"
+    ],
+    "image": [
+     "https://www.brkelectronics.com/cdn/shop/files/7020BSLA_front-c1-6_2c4e30f9-ebea-4eaf-abed-cab3ce826caf.jpg?crop=center&height=1200&v=1789011413&width=1200"
+    ],
+    "specs": [
+     "BRK Model 7020BSLA",
+     "Type Smoke Alarm; Strobe",
+     "Sensor Type Photoelectric",
+     "Sensor Information Smoke particles of varying number and size are produced in all fires. For maximum protection, use both ionization and photoelectric sensing technologies. Ionization alarms are generally more sensitive to fast flaming fires and photoelectric alarms are generally more sensitive to smoldering fires.",
+     "Sound Level 85dB at 10 feet",
+     "Product Height 2.3 in",
+     "Product Length 5.2 in",
+     "Product Weight 10.6 oz",
+     "Product Width 5.2 in",
+     "Power Source Hardwired",
+     "Operating Voltage 120V AC 60Hz with 3V Sealed Lithium Battery Backup",
+     "Hardwired Interconnectivity Yes",
+     "Alert Type Strobe",
+     "Battery Backup Yes",
+     "Backup Battery Type Lithium",
+     "Backup Battery Life 10 Years",
+     "Color White",
+     "Includes Hardwire Quick Connect Plug",
+     "Ambient Operating Temperature (Min) 40 °F; 4 °C",
+     "Ambient Operating Temperature (Max) 100 °F; 38 °C",
+     "Operating Relative Humidity (Min) 10% (RH)",
+     "Operating Relative Humidity (Max) 95% (RH)",
+     "UPC Number 029054014788",
+     "Warranty 10 Years Limited",
+     "Features Battery Backup; End-of-Life Warning; Hardwire Quick Connect Plug Included",
+     "Approvals and Standards Listed to ULCS531 Standard"
+    ],
+    "spec_sheet": [
+     "https://digitalassets.resideo.com/damroot/Original\\10000\\7020BSLA_SpecSheet_CA_EN.pdf"
+    ],
+    "installation": [],
+    "manual": [
+     "https://digitalassets.resideo.com/damroot/Original\\10003\\M08-0218-159148_EF.pdf"
+    ],
+    "sds": [],
+    "certificate": [],
+    "category": [],
+    "description": [
+     "Hardwired smoke alarm with 10-Year sealed lithium battery backup. Includes 177 candela LED Strobe light. AC 120V Interconnectable with Silence and Latching features. Incluldes Photoelectric smoke sensing technology. Available in Canada Only. AC Powered with 10-Year Sealed Battery Backup Integrated Smoke Alarm & Strobe Light - saves time & money! Requires only one junction box Smart Strobe -Separate flash patterns to distinguish between smoke and carbon monoxide 177 Candela Synchronized LED - Powerful LED strobe light provides effective visual warning intended to waken hearing impaired residents. When multiple units installed, strobes flash in unison Slim design"
+    ]
+   },
+   "trace": {
+    "sku": [
+     "read ok"
+    ],
+    "name": [
+     "read ok"
+    ],
+    "image": [
+     "read ok"
+    ],
+    "specs": [
+     "read ok"
+    ],
+    "spec_sheet": [
+     "read ok"
+    ],
+    "installation": [
+     "read FAIL no matching HTML value"
+    ],
+    "manual": [
+     "read ok"
+    ],
+    "sds": [
+     "read FAIL no matching HTML value"
+    ],
+    "certificate": [
+     "read FAIL no matching HTML value"
+    ],
+    "category": [],
+    "description": [
+     "read ok"
+    ]
+   },
+   "spec_source": {
+    "source": "linked_spec_sheet_unproven",
+    "url": "https://digitalassets.resideo.com/damroot/Original\\10000\\7020BSLA_SpecSheet_CA_EN.pdf"
+   }
+  },
+  {
+   "url": "https://www.brkelectronics.com/en-ca/products/7030bsla-brk-hardwired-combo-smoke-co-alarm-led-strobe-alarm",
+   "variant": "product",
+   "children_kind": null,
+   "fields": {
+    "sku": [
+     "1038871"
+    ],
+    "name": [
+     "7030BSLA BRK Hardwired Combo smoke & CO Alarm & LED Strobe Alarm"
+    ],
+    "image": [
+     "https://www.brkelectronics.com/cdn/shop/files/7030BSLA_20Front_20-_20Combo_20Smoke_20and_20CO_20Alarm.jpg?crop=center&height=1200&v=1775478335&width=1200"
+    ],
+    "specs": [
+     "BRK Model 7030BSLA",
+     "Type Combination Smoke & Carbon Monoxide Alarm",
+     "Sensor Type Photoelectric",
+     "Sensor Information Smoke particles of varying number and size are produced in all fires. For maximum protection, use both ionization and photoelectric sensing technologies. Ionization alarms are generally more sensitive to fast flaming fires and photoelectric alarms are generally more sensitive to smoldering fires.",
+     "Power Source Hardwired",
+     "Current Type AC; DC",
+     "Includes Includes 177 candela LED Strobe light",
+     "Battery Type Lithium",
+     "Battery Backup Yes",
+     "Backup Battery Type Sealed Lithium",
+     "Hardwired Interconnectivity Yes",
+     "Alert Type Strobe",
+     "Sound Level 85dB at 10 feet",
+     "Product Height 5.5 in",
+     "Product Length 3 in",
+     "Product Width 5.31 in",
+     "Product Weight 0.6 lb",
+     "Warranty 10 Years Limited",
+     "Features Battery Backup",
+     "Approvals and Standards Listed to ETL Intertek Standard",
+     "UPC Case 60029054018146",
+     "UPC Number 029054018144"
+    ],
+    "spec_sheet": [
+     "https://digitalassets.resideo.com/damroot/Original\\10000\\7030BSLA_Spec Sheet_CA_EN.pdf"
+    ],
+    "installation": [],
+    "manual": [
+     "https://digitalassets.resideo.com/damroot/Original\\10001\\M08-158720-160230.pdf"
+    ],
+    "sds": [],
+    "certificate": [],
+    "category": [],
+    "description": [
+     "Hardwired combo smoke and CO alarm with 10-year sealed lithium battery backup. Includes 177 candela LED strobe light. AC 120V interconnectable with silence and latching features. Includes photoelectric smoke-sensing technology and electrochemical carbon monoxide sensor. Available in Canada Only. AC Powered with 10-Year Battery Backup Integrated Combination Smoke & Carbon Monoxide Alarm & Strobe Light-saves installation times and costs! Smart Strobe- Separate flash patterns to distinguish between smoke and carbon monoxide 177 Candela Synchronized LED-Powerful LED strobe light provides effective visual warning intended to waken hearing impaired residents. When multiple units installed, strobes flash in unison 1 HZ Flash Rate Optipath 360 Technology â„¢- Provides 360 degrees of direct access to the smoke sensing chamber"
+    ]
+   },
+   "trace": {
+    "sku": [
+     "read ok"
+    ],
+    "name": [
+     "read ok"
+    ],
+    "image": [
+     "read ok"
+    ],
+    "specs": [
+     "read ok"
+    ],
+    "spec_sheet": [
+     "read ok"
+    ],
+    "installation": [
+     "read FAIL no matching HTML value"
+    ],
+    "manual": [
+     "read ok"
+    ],
+    "sds": [
+     "read FAIL no matching HTML value"
+    ],
+    "certificate": [
+     "read FAIL no matching HTML value"
+    ],
+    "category": [],
+    "description": [
+     "read ok"
+    ]
+   },
+   "spec_source": {
+    "source": "linked_spec_sheet_unproven",
+    "url": "https://digitalassets.resideo.com/damroot/Original\\10000\\7030BSLA_Spec Sheet_CA_EN.pdf"
+   }
+  }
+ ]
+}

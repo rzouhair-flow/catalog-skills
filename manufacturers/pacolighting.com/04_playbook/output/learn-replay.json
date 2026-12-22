@@ -1,0 +1,556 @@
+{
+ "report": {
+  "site": "https://www.pacolighting.com",
+  "pages": 5,
+  "unmatched_pages": [],
+  "variants": {
+   "product": {
+    "pages": 5,
+    "fields": {
+     "sku": "5/5",
+     "name": "5/5",
+     "description": "5/5",
+     "image": "5/5",
+     "category": "4/5",
+     "specs": "5/5",
+     "spec_sheet": "5/5",
+     "installation": "4/5",
+     "photometry": "4/5",
+     "drawing_cad": "1/5",
+     "catalog": "2/5",
+     "lifecycle": "2/5"
+    }
+   }
+  },
+  "failing": {
+   "product.drawing_cad": [
+    {
+     "page": "https://www.pacolighting.com/products/325/mdi4",
+     "trace": [
+      "read FAIL no matching JSON value"
+     ]
+    },
+    {
+     "page": "https://www.pacolighting.com/products/143/wsp",
+     "trace": [
+      "read FAIL no matching JSON value"
+     ]
+    },
+    {
+     "page": "https://www.pacolighting.com/products/186/csla",
+     "trace": [
+      "read FAIL no matching JSON value"
+     ]
+    }
+   ],
+   "product.category": [
+    {
+     "page": "https://www.pacolighting.com/products/143/wsp",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    }
+   ],
+   "product.installation": [
+    {
+     "page": "https://www.pacolighting.com/products/143/wsp",
+     "trace": [
+      "read FAIL no matching JSON value"
+     ]
+    }
+   ],
+   "product.photometry": [
+    {
+     "page": "https://www.pacolighting.com/products/143/wsp",
+     "trace": [
+      "read FAIL no matching JSON value"
+     ]
+    }
+   ],
+   "product.catalog": [
+    {
+     "page": "https://www.pacolighting.com/products/143/wsp",
+     "trace": [
+      "read FAIL no matching JSON value"
+     ]
+    },
+    {
+     "page": "https://www.pacolighting.com/products/186/csla",
+     "trace": [
+      "read FAIL no matching JSON value"
+     ]
+    },
+    {
+     "page": "https://www.pacolighting.com/products/369/vt4a",
+     "trace": [
+      "read FAIL no matching JSON value"
+     ]
+    }
+   ],
+   "product.lifecycle": [
+    {
+     "page": "https://www.pacolighting.com/products/143/wsp",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    },
+    {
+     "page": "https://www.pacolighting.com/products/186/csla",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    },
+    {
+     "page": "https://www.pacolighting.com/products/369/vt4a",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    }
+   ]
+  },
+  "missing_instructions": [],
+  "html_only": true,
+  "page_and_robots_requests": 0,
+  "stopped": "",
+  "unattempted": 0,
+  "families": {},
+  "parts_with_parent": 0,
+  "spec_sources": {
+   "linked_spec_sheet_unproven": 5
+  }
+ },
+ "results": [
+  {
+   "url": "https://www.pacolighting.com/products/325/mdi4",
+   "variant": "product",
+   "children_kind": null,
+   "fields": {
+    "sku": [
+     "MDI4"
+    ],
+    "name": [
+     "MDI4"
+    ],
+    "description": [
+     "Optimise MRI room lighting with the MDI4 Recessed 4\" LED Downlight — engineered as a complete system, ensuring compatibility, safety, and efficiency at every level. Designed from the ground up for seamless integration, our fixtures simplify installation while delivering reliable performance in demanding MRI environments. Available in multiple color temperatures, this MRI-compatible LED downlight provides consistent, glare-free illumination that meets the rigorous visual and safety standards of medical imaging environments."
+    ],
+    "image": [
+     "https://www.pacolighting.com/files/formats/large/42/6/62113_mdi4-listing-1500x940-3.jpg"
+    ],
+    "category": [
+     "D ownlight",
+     "Recessed"
+    ],
+    "specs": [
+     "Series Sante\n                                                                                                                Series",
+     "Trim Finishes A ntimicrobial Matte\n                                                                                                                White Matte\n                                                                                                                Black Matte\n                                                                                                                Light\n                                                                                                                Grey Matte\n                                                                                                                Beige\n                                                                                                                Grey Matte\n                                                                                                                Burnt\n                                                                                                                Orange Matte\n                                                                                                                Ocean\n                                                                                                                Blue Brushed Custom\n                                                                                                                Finish",
+     "Reflector Options Matte\n                                                                                                                White S emi-Specular Clear\n                                                                                                                Specular",
+     "Types D ownlight Recessed",
+     "Certifications cULus Listed IP65 Wet Location NSF-2 Chicago Plenum Compliant MR Safe"
+    ],
+    "spec_sheet": [
+     "https://storage.googleapis.com/paco-medias/prod/document/products-325-specsheet-fullspecsheet-na-en-imperial.pdf?t=1795725542",
+     "https://www.pacolighting.com/files/view-file/supportfiles/e8f7f49bf6336f7005ef02a96b960039/629/locale_file/spec-sheet-mri-filter-3-channels-251003",
+     "https://www.pacolighting.com/files/view-file/supportfiles/d8e873d2e68683ce107f0628a408e086/630/locale_file/spec-sheet-mri-driver-cabinet-251219"
+    ],
+    "installation": [
+     "https://www.pacolighting.com/files/view-file/supportfiles/a3812d0bc2e4d8b6d9d1b3f775de1883/610/locale_file/inst-mdix-en-12-19-2025"
+    ],
+    "photometry": [
+     "https://www.pacolighting.com/files/download-file/supportfiles/dafdcb523c96dee7b26dbbd67ad75f75/620/locale_file/mda4-w5-ies",
+     "https://www.pacolighting.com/files/download-file/supportfiles/082330db39490648f7f9de177f2d7fdd/621/locale_file/mda4-w10-ies",
+     "https://www.pacolighting.com/files/download-file/supportfiles/24cb0a5175d3ee4d3f451f071d5bc939/622/locale_file/mda4-w20-ies",
+     "https://www.pacolighting.com/files/download-file/supportfiles/5c563ddc12d49b9c83bd2fc48e7d20a5/623/locale_file/mda4-w30-ies",
+     "https://www.pacolighting.com/files/download-file/supportfiles/ae91fb9c4b171ff601bb9c52e0e9e0bd/624/locale_file/mda4-w40-ies",
+     "https://www.pacolighting.com/files/download-file/supportfiles/64afdfc45de2cb81a9fc6d0cb280aeb4/625/locale_file/mda4-w50-ies",
+     "https://www.pacolighting.com/files/download-file/supportfiles/3fab9c0b9974096ab00d8a54ebb81071/626/locale_file/mda4-wht-ww-ies",
+     "https://www.pacolighting.com/files/download-file/supportfiles/c3475d75c6a9855e237d39f996359ed6/634/locale_file/mda4-a3-ww-ies",
+     "https://www.pacolighting.com/files/download-file/supportfiles/3bcfbba11a85989032965e1c3757f2ab/635/locale_file/mda4-r2-ies",
+     "https://www.pacolighting.com/files/download-file/supportfiles/2e060cb1f3ff8929ec4a7c23047fe1c9/636/locale_file/mda4-r2-ww-ies"
+    ],
+    "drawing_cad": [],
+    "catalog": [
+     "https://www.pacolighting.com/files/view-file/supportfiles/38e80a95d21057c3d7291d34e71052d8/609/locale_file/mri-medolia-series-b-5"
+    ],
+    "lifecycle": [
+     "NEW"
+    ]
+   },
+   "trace": {
+    "sku": [
+     "read ok"
+    ],
+    "name": [
+     "read ok"
+    ],
+    "description": [
+     "read ok"
+    ],
+    "image": [
+     "read ok"
+    ],
+    "category": [
+     "read ok"
+    ],
+    "specs": [
+     "read ok"
+    ],
+    "spec_sheet": [
+     "read ok"
+    ],
+    "installation": [
+     "read ok"
+    ],
+    "photometry": [
+     "read ok"
+    ],
+    "drawing_cad": [
+     "read FAIL no matching JSON value"
+    ],
+    "catalog": [
+     "read ok"
+    ],
+    "lifecycle": [
+     "read ok"
+    ]
+   },
+   "spec_source": {
+    "source": "linked_spec_sheet_unproven",
+    "url": "https://storage.googleapis.com/paco-medias/prod/document/products-325-specsheet-fullspecsheet-na-en-imperial.pdf?t=1795725542"
+   }
+  },
+  {
+   "url": "https://www.pacolighting.com/products/143/wsp",
+   "variant": "product",
+   "children_kind": null,
+   "fields": {
+    "sku": [
+     "WSP"
+    ],
+    "name": [
+     "WSP"
+    ],
+    "description": [
+     "Our Healthcare Wall Switch Plate is purpose-built to meet the unique demands of clinical settings. Designed for intuitive operation, it enables healthcare professionals to easily control patient room lighting from strategically placed locations—whether at the room's entrance, beside the patient's bed, or at any other point that enhances workflow efficiency. Multiple control configurations can be seamlessly integrated to provide customised lighting access, ensuring both staff convenience and patient comfort—without adding unnecessary complexity to installation or maintenance."
+    ],
+    "image": [
+     "https://www.pacolighting.com/files/formats/large/67/8/87078_wsp-listing-1500x940.jpg"
+    ],
+    "category": [],
+    "specs": [
+     "Series Sante\n                                                                                                                Series"
+    ],
+    "spec_sheet": [
+     "https://www.pacolighting.com/files/view-file/supportfiles/94a08a8afe86c56dfc5dc8fd2e9b3614/606/locale_file/spec-sheet-wsp-250826-1"
+    ],
+    "installation": [],
+    "photometry": [],
+    "drawing_cad": [],
+    "catalog": [],
+    "lifecycle": []
+   },
+   "trace": {
+    "sku": [
+     "read ok"
+    ],
+    "name": [
+     "read ok"
+    ],
+    "description": [
+     "read ok"
+    ],
+    "image": [
+     "read ok"
+    ],
+    "category": [
+     "read FAIL no matching HTML value"
+    ],
+    "specs": [
+     "read ok"
+    ],
+    "spec_sheet": [
+     "read ok"
+    ],
+    "installation": [
+     "read FAIL no matching JSON value"
+    ],
+    "photometry": [
+     "read FAIL no matching JSON value"
+    ],
+    "drawing_cad": [
+     "read FAIL no matching JSON value"
+    ],
+    "catalog": [
+     "read FAIL no matching JSON value"
+    ],
+    "lifecycle": [
+     "read FAIL no matching HTML value"
+    ]
+   },
+   "spec_source": {
+    "source": "linked_spec_sheet_unproven",
+    "url": "https://www.pacolighting.com/files/view-file/supportfiles/94a08a8afe86c56dfc5dc8fd2e9b3614/606/locale_file/spec-sheet-wsp-250826-1"
+   }
+  },
+  {
+   "url": "https://www.pacolighting.com/products/174/mtla",
+   "variant": "product",
+   "children_kind": null,
+   "fields": {
+    "sku": [
+     "MTLA"
+    ],
+    "name": [
+     "MTLA"
+    ],
+    "description": [
+     "The MTLA Task Light combines a robust cast aluminum construction with a resilient powder-coated finish. Its thoughtfully sloped design minimizes ligature risks, while security fasteners provide added tamper resistance. The MTLA reduces maintenance demands. Users can easily adjust brightness levels with a tactile, touch-sensitive dimming feature, offering a customizable lighting experience."
+    ],
+    "image": [
+     "https://www.pacolighting.com/files/formats/large/94/d/41f64_mtlas-listing3-2880x1799.jpg"
+    ],
+    "category": [
+     "W allmount"
+    ],
+    "specs": [
+     "Series Sante\n                                                                                                                Series Armor\n                                                                                                                Series",
+     "Types W allmount",
+     "Finishes A ntimicrobial Matte\n                                                                                                                White Matte\n                                                                                                                Black Matte\n                                                                                                                Light\n                                                                                                                Grey Matte\n                                                                                                                Beige\n                                                                                                                Grey Matte\n                                                                                                                Burnt\n                                                                                                                Orange Matte\n                                                                                                                Ocean\n                                                                                                                Blue Custom\n                                                                                                                Finish",
+     "Certifications cULus Listed IP65 IK10 Ligature Resistant ADA Compliant"
+    ],
+    "spec_sheet": [
+     "https://storage.googleapis.com/paco-medias/prod/document/products-174-specsheet-fullspecsheet-na-en-imperial.pdf?t=1786104173"
+    ],
+    "installation": [
+     "https://www.pacolighting.com/files/view-file/supportfiles/374f030ade4fb2e130cb7ff85bb28529/507/locale_file/mtla-installation-instruction-250620"
+    ],
+    "photometry": [
+     "https://www.pacolighting.com/files/download-file/supportfiles/3321427bf0768a9748640bde0af2be1a/508/locale_file/mtla-ies-2"
+    ],
+    "drawing_cad": [
+     "https://www.pacolighting.com/files/download-file/supportfiles/2a91ee954a8808ff4f2fe23bb1d681e1/479/locale_file/lighting-behavioral-pa-co-lighting-wall-mount-mtla"
+    ],
+    "catalog": [
+     "https://www.pacolighting.com/files/view-file/supportfiles/0a8789379a2d57ed045886bbae4f2b98/509/locale_file/paco-mtla-task-light-brochure-b-1"
+    ],
+    "lifecycle": [
+     "NEW"
+    ]
+   },
+   "trace": {
+    "sku": [
+     "read ok"
+    ],
+    "name": [
+     "read ok"
+    ],
+    "description": [
+     "read ok"
+    ],
+    "image": [
+     "read ok"
+    ],
+    "category": [
+     "read ok"
+    ],
+    "specs": [
+     "read ok"
+    ],
+    "spec_sheet": [
+     "read ok"
+    ],
+    "installation": [
+     "read ok"
+    ],
+    "photometry": [
+     "read ok"
+    ],
+    "drawing_cad": [
+     "read ok"
+    ],
+    "catalog": [
+     "read ok"
+    ],
+    "lifecycle": [
+     "read ok"
+    ]
+   },
+   "spec_source": {
+    "source": "linked_spec_sheet_unproven",
+    "url": "https://storage.googleapis.com/paco-medias/prod/document/products-174-specsheet-fullspecsheet-na-en-imperial.pdf?t=1786104173"
+   }
+  },
+  {
+   "url": "https://www.pacolighting.com/products/186/csla",
+   "variant": "product",
+   "children_kind": null,
+   "fields": {
+    "sku": [
+     "CSLA"
+    ],
+    "name": [
+     "CSLA"
+    ],
+    "description": [
+     "Designed with safety in mind, these night light fixtures feature detention-grade housings and tamper-resistant fasteners to prevent contraband storage. Perfect for ensuring safety and durability in challenging environments."
+    ],
+    "image": [
+     "https://www.pacolighting.com/files/formats/large/b7/e/27c31_csla-listing-2880x1799.jpg"
+    ],
+    "category": [
+     "W allmount"
+    ],
+    "specs": [
+     "Series Armor\n                                                                                                                Series",
+     "Types W allmount",
+     "Finishes A ntimicrobial Matte\n                                                                                                                White",
+     "Certifications cULus Listed IK10 Buy American Act Compliant"
+    ],
+    "spec_sheet": [
+     "https://storage.googleapis.com/paco-medias/prod/document/products-186-specsheet-fullspecsheet-na-en-imperial.pdf?t=1782863727"
+    ],
+    "installation": [
+     "https://www.pacolighting.com/files/view-file/supportfiles/b01258b47b8b528dcebd82e95bcd1a01/397/locale_file/csla-instruction-sheet-eng"
+    ],
+    "photometry": [
+     "https://www.pacolighting.com/files/download-file/supportfiles/33cc7350cf0716b49fc7f0a3938f4f22/396/locale_file/ies-files-csla-white",
+     "https://www.pacolighting.com/files/download-file/supportfiles/6e8a48ce03267f905b90f54fc6b079bd/395/locale_file/ies-files-csla-amber"
+    ],
+    "drawing_cad": [],
+    "catalog": [],
+    "lifecycle": []
+   },
+   "trace": {
+    "sku": [
+     "read ok"
+    ],
+    "name": [
+     "read ok"
+    ],
+    "description": [
+     "read ok"
+    ],
+    "image": [
+     "read ok"
+    ],
+    "category": [
+     "read ok"
+    ],
+    "specs": [
+     "read ok"
+    ],
+    "spec_sheet": [
+     "read ok"
+    ],
+    "installation": [
+     "read ok"
+    ],
+    "photometry": [
+     "read ok"
+    ],
+    "drawing_cad": [
+     "read FAIL no matching JSON value"
+    ],
+    "catalog": [
+     "read FAIL no matching JSON value"
+    ],
+    "lifecycle": [
+     "read FAIL no matching HTML value"
+    ]
+   },
+   "spec_source": {
+    "source": "linked_spec_sheet_unproven",
+    "url": "https://storage.googleapis.com/paco-medias/prod/document/products-186-specsheet-fullspecsheet-na-en-imperial.pdf?t=1782863727"
+   }
+  },
+  {
+   "url": "https://www.pacolighting.com/products/369/vt4a",
+   "variant": "product",
+   "children_kind": null,
+   "fields": {
+    "sku": [
+     "VT4A"
+    ],
+    "name": [
+     "VT4A"
+    ],
+    "description": [
+     "The VT4A Recessed T-Bar is a high-performance, 4-inch-wide linear luminaire engineered to address the unique lighting requirements of behavioral health and institutional facilities. Purpose-built for durability, safety, and efficiency, it is ideally suited for patient rooms, seclusion areas, corridors, and common spaces. Available in standard lengths of 2', 3', 4', 5', 6', 7', and 8', the VT4A delivers consistent, glare-controlled general illumination, enhancing visual comfort while supporting therapeutic and operational objectives. Its recessed T-bar design integrates seamlessly into grid ceilings, ensuring a clean, tamper-resistant installation suitable for demanding environments."
+    ],
+    "image": [
+     "https://www.pacolighting.com/files/formats/large/9d/4/1e6fc_vt4a-listing-2880x1799.jpg"
+    ],
+    "category": [
+     "Linear",
+     "T-Bar\n                                                                                                                /\n                                                                                                                Grid"
+    ],
+    "specs": [
+     "Series Sante\n                                                                                                                Series Armor\n                                                                                                                Series",
+     "Types Linear T-Bar\n                                                                                                                /\n                                                                                                                Grid",
+     "Finishes A ntimicrobial Matte\n                                                                                                                White Matte\n                                                                                                                Black Matte\n                                                                                                                Light\n                                                                                                                Grey Matte\n                                                                                                                Beige\n                                                                                                                Grey Matte\n                                                                                                                Burnt\n                                                                                                                Orange Matte\n                                                                                                                Ocean\n                                                                                                                Blue Custom\n                                                                                                                Finish",
+     "Certifications cULus Listed IP65 Wet Location NSF-2 IK10 Ligature Resistant IC Rated Chicago Plenum Compliant Buy American Act Compliant"
+    ],
+    "spec_sheet": [
+     "https://storage.googleapis.com/paco-medias/prod/document/products-369-specsheet-fullspecsheet-na-en-imperial.pdf?t=1795703950"
+    ],
+    "installation": [
+     "https://www.pacolighting.com/files/view-file/supportfiles/75dd59d9667bed5bf4d2bc2889a3160c/561/locale_file/installation-instruction-vr4a-vt4a"
+    ],
+    "photometry": [
+     "https://www.pacolighting.com/files/download-file/supportfiles/48f1da430964e9e756ec0f66ba43ede8/562/locale_file/ies-files-vt4a-2f",
+     "https://www.pacolighting.com/files/download-file/supportfiles/1130b297b642d7e255e5f8659804683d/563/locale_file/ies-files-vt4a-3f",
+     "https://www.pacolighting.com/files/download-file/supportfiles/dd35dbc55660539e8a2463134d7cef2f/564/locale_file/ies-files-vt4a-4f",
+     "https://www.pacolighting.com/files/download-file/supportfiles/1fff86b88a74840ba3cf93d38b3b7688/565/locale_file/ies-files-vt4a-5f",
+     "https://www.pacolighting.com/files/download-file/supportfiles/f7a98a242921c5c24d46374d7e5849c8/566/locale_file/ies-files-vt4a-6f",
+     "https://www.pacolighting.com/files/download-file/supportfiles/b45c05fd22446730326705c7777f8bdf/567/locale_file/ies-files-vt4a-7f",
+     "https://www.pacolighting.com/files/download-file/supportfiles/9abdbc6538c408c93cc65d8c4a148498/568/locale_file/ies-files-vt4a-8f"
+    ],
+    "drawing_cad": [],
+    "catalog": [],
+    "lifecycle": []
+   },
+   "trace": {
+    "sku": [
+     "read ok"
+    ],
+    "name": [
+     "read ok"
+    ],
+    "description": [
+     "read ok"
+    ],
+    "image": [
+     "read ok"
+    ],
+    "category": [
+     "read ok"
+    ],
+    "specs": [
+     "read ok"
+    ],
+    "spec_sheet": [
+     "read ok"
+    ],
+    "installation": [
+     "read ok"
+    ],
+    "photometry": [
+     "read ok"
+    ],
+    "drawing_cad": [
+     "read FAIL no matching JSON value"
+    ],
+    "catalog": [
+     "read FAIL no matching JSON value"
+    ],
+    "lifecycle": [
+     "read FAIL no matching HTML value"
+    ]
+   },
+   "spec_source": {
+    "source": "linked_spec_sheet_unproven",
+    "url": "https://storage.googleapis.com/paco-medias/prod/document/products-369-specsheet-fullspecsheet-na-en-imperial.pdf?t=1795703950"
+   }
+  }
+ ]
+}

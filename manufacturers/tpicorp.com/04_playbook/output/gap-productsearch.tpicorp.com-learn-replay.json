@@ -1,0 +1,6014 @@
+{
+ "report": {
+  "site": "https://productsearch.tpicorp.com",
+  "pages": 14,
+  "unmatched_pages": [],
+  "variants": {
+   "TPI catalog detail": {
+    "pages": 14,
+    "fields": {
+     "name": "14/14",
+     "sku": "14/14",
+     "technical_sku": "13/14",
+     "replacement_sku": "8/14",
+     "category": "0/14",
+     "image": "14/14",
+     "specs": "13/14",
+     "spec_sheet": "0/14",
+     "submittal_tool": "5/14",
+     "installation": "3/14",
+     "manual": "5/14",
+     "drawing_cad": "8/14",
+     "certificate": "0/14",
+     "sds": "0/14",
+     "catalog": "0/14",
+     "lifecycle": "0/14",
+     "children": "13/14",
+     "etim": "0/14",
+     "description": "14/14",
+     "part_descriptions": "14/14",
+     "install_guide": "5/14",
+     "certificates": "0/14",
+     "component_skus": "14/14",
+     "part_images": "9/14"
+    }
+   }
+  },
+  "failing": {
+   "TPI catalog detail.replacement_sku": [
+    {
+     "page": "https://productsearch.tpicorp.com/Ventilation/Attic-Fans/Roof-Domes-Gable-Fans-Attic-Fans/Belt-Drive-Wholehouse-Fans",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    },
+    {
+     "page": "https://productsearch.tpicorp.com/Ventilation/Ceiling-Fans/industrial-ceiling-fans/industrial-ceiling-fans",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    },
+    {
+     "page": "https://productsearch.tpicorp.com/heating/unit-heaters/2600/2600-series-downflow-unit-heater",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    }
+   ],
+   "TPI catalog detail.category": [
+    {
+     "page": "https://productsearch.tpicorp.com/Ventilation/Attic-Fans/Roof-Domes-Gable-Fans-Attic-Fans/Belt-Drive-Wholehouse-Fans",
+     "trace": []
+    },
+    {
+     "page": "https://productsearch.tpicorp.com/Ventilation/Ceiling-Fans/industrial-ceiling-fans/industrial-ceiling-fans",
+     "trace": []
+    },
+    {
+     "page": "https://productsearch.tpicorp.com/Ventilation/circulators/24-inches-and-30-inches-assembled-heads-and-mounts/industrial-assembled-circulator-heads",
+     "trace": []
+    }
+   ],
+   "TPI catalog detail.spec_sheet": [
+    {
+     "page": "https://productsearch.tpicorp.com/Ventilation/Attic-Fans/Roof-Domes-Gable-Fans-Attic-Fans/Belt-Drive-Wholehouse-Fans",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    },
+    {
+     "page": "https://productsearch.tpicorp.com/Ventilation/Ceiling-Fans/industrial-ceiling-fans/industrial-ceiling-fans",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    },
+    {
+     "page": "https://productsearch.tpicorp.com/Ventilation/circulators/24-inches-and-30-inches-assembled-heads-and-mounts/industrial-assembled-circulator-heads",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    }
+   ],
+   "TPI catalog detail.submittal_tool": [
+    {
+     "page": "https://productsearch.tpicorp.com/Ventilation/Attic-Fans/Roof-Domes-Gable-Fans-Attic-Fans/Belt-Drive-Wholehouse-Fans",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    },
+    {
+     "page": "https://productsearch.tpicorp.com/Ventilation/Ceiling-Fans/industrial-ceiling-fans/industrial-ceiling-fans",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    },
+    {
+     "page": "https://productsearch.tpicorp.com/Ventilation/circulators/24-inches-and-30-inches-assembled-heads-and-mounts/industrial-assembled-circulator-heads",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    }
+   ],
+   "TPI catalog detail.installation": [
+    {
+     "page": "https://productsearch.tpicorp.com/Ventilation/Attic-Fans/Roof-Domes-Gable-Fans-Attic-Fans/Belt-Drive-Wholehouse-Fans",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    },
+    {
+     "page": "https://productsearch.tpicorp.com/Ventilation/Ceiling-Fans/industrial-ceiling-fans/industrial-ceiling-fans",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    },
+    {
+     "page": "https://productsearch.tpicorp.com/Ventilation/circulators/24-inches-and-30-inches-assembled-heads-and-mounts/industrial-assembled-circulator-heads",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    }
+   ],
+   "TPI catalog detail.manual": [
+    {
+     "page": "https://productsearch.tpicorp.com/Ventilation/Attic-Fans/Roof-Domes-Gable-Fans-Attic-Fans/Belt-Drive-Wholehouse-Fans",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    },
+    {
+     "page": "https://productsearch.tpicorp.com/Ventilation/Ceiling-Fans/industrial-ceiling-fans/industrial-ceiling-fans",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    },
+    {
+     "page": "https://productsearch.tpicorp.com/Ventilation/circulators/24-inches-and-30-inches-assembled-heads-and-mounts/industrial-assembled-circulator-heads",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    }
+   ],
+   "TPI catalog detail.drawing_cad": [
+    {
+     "page": "https://productsearch.tpicorp.com/Ventilation/Attic-Fans/Roof-Domes-Gable-Fans-Attic-Fans/Belt-Drive-Wholehouse-Fans",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    },
+    {
+     "page": "https://productsearch.tpicorp.com/Ventilation/Ceiling-Fans/industrial-ceiling-fans/industrial-ceiling-fans",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    },
+    {
+     "page": "https://productsearch.tpicorp.com/Ventilation/circulators/24-inches-and-30-inches-assembled-heads-and-mounts/industrial-assembled-circulator-heads",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    }
+   ],
+   "TPI catalog detail.certificate": [
+    {
+     "page": "https://productsearch.tpicorp.com/Ventilation/Attic-Fans/Roof-Domes-Gable-Fans-Attic-Fans/Belt-Drive-Wholehouse-Fans",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    },
+    {
+     "page": "https://productsearch.tpicorp.com/Ventilation/Ceiling-Fans/industrial-ceiling-fans/industrial-ceiling-fans",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    },
+    {
+     "page": "https://productsearch.tpicorp.com/Ventilation/circulators/24-inches-and-30-inches-assembled-heads-and-mounts/industrial-assembled-circulator-heads",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    }
+   ],
+   "TPI catalog detail.sds": [
+    {
+     "page": "https://productsearch.tpicorp.com/Ventilation/Attic-Fans/Roof-Domes-Gable-Fans-Attic-Fans/Belt-Drive-Wholehouse-Fans",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    },
+    {
+     "page": "https://productsearch.tpicorp.com/Ventilation/Ceiling-Fans/industrial-ceiling-fans/industrial-ceiling-fans",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    },
+    {
+     "page": "https://productsearch.tpicorp.com/Ventilation/circulators/24-inches-and-30-inches-assembled-heads-and-mounts/industrial-assembled-circulator-heads",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    }
+   ],
+   "TPI catalog detail.catalog": [
+    {
+     "page": "https://productsearch.tpicorp.com/Ventilation/Attic-Fans/Roof-Domes-Gable-Fans-Attic-Fans/Belt-Drive-Wholehouse-Fans",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    },
+    {
+     "page": "https://productsearch.tpicorp.com/Ventilation/Ceiling-Fans/industrial-ceiling-fans/industrial-ceiling-fans",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    },
+    {
+     "page": "https://productsearch.tpicorp.com/Ventilation/circulators/24-inches-and-30-inches-assembled-heads-and-mounts/industrial-assembled-circulator-heads",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    }
+   ],
+   "TPI catalog detail.lifecycle": [
+    {
+     "page": "https://productsearch.tpicorp.com/Ventilation/Attic-Fans/Roof-Domes-Gable-Fans-Attic-Fans/Belt-Drive-Wholehouse-Fans",
+     "trace": []
+    },
+    {
+     "page": "https://productsearch.tpicorp.com/Ventilation/Ceiling-Fans/industrial-ceiling-fans/industrial-ceiling-fans",
+     "trace": []
+    },
+    {
+     "page": "https://productsearch.tpicorp.com/Ventilation/circulators/24-inches-and-30-inches-assembled-heads-and-mounts/industrial-assembled-circulator-heads",
+     "trace": []
+    }
+   ],
+   "TPI catalog detail.etim": [
+    {
+     "page": "https://productsearch.tpicorp.com/Ventilation/Attic-Fans/Roof-Domes-Gable-Fans-Attic-Fans/Belt-Drive-Wholehouse-Fans",
+     "trace": []
+    },
+    {
+     "page": "https://productsearch.tpicorp.com/Ventilation/Ceiling-Fans/industrial-ceiling-fans/industrial-ceiling-fans",
+     "trace": []
+    },
+    {
+     "page": "https://productsearch.tpicorp.com/Ventilation/circulators/24-inches-and-30-inches-assembled-heads-and-mounts/industrial-assembled-circulator-heads",
+     "trace": []
+    }
+   ],
+   "TPI catalog detail.install_guide": [
+    {
+     "page": "https://productsearch.tpicorp.com/Ventilation/Attic-Fans/Roof-Domes-Gable-Fans-Attic-Fans/Belt-Drive-Wholehouse-Fans",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    },
+    {
+     "page": "https://productsearch.tpicorp.com/Ventilation/Ceiling-Fans/industrial-ceiling-fans/industrial-ceiling-fans",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    },
+    {
+     "page": "https://productsearch.tpicorp.com/Ventilation/circulators/24-inches-and-30-inches-assembled-heads-and-mounts/industrial-assembled-circulator-heads",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    }
+   ],
+   "TPI catalog detail.certificates": [
+    {
+     "page": "https://productsearch.tpicorp.com/Ventilation/Attic-Fans/Roof-Domes-Gable-Fans-Attic-Fans/Belt-Drive-Wholehouse-Fans",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    },
+    {
+     "page": "https://productsearch.tpicorp.com/Ventilation/Ceiling-Fans/industrial-ceiling-fans/industrial-ceiling-fans",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    },
+    {
+     "page": "https://productsearch.tpicorp.com/Ventilation/circulators/24-inches-and-30-inches-assembled-heads-and-mounts/industrial-assembled-circulator-heads",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    }
+   ],
+   "TPI catalog detail.part_images": [
+    {
+     "page": "https://productsearch.tpicorp.com/Ventilation/Attic-Fans/Roof-Domes-Gable-Fans-Attic-Fans/Belt-Drive-Wholehouse-Fans",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    },
+    {
+     "page": "https://productsearch.tpicorp.com/heating/unit-heaters/2600/2600-series-downflow-unit-heater",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    },
+    {
+     "page": "https://productsearch.tpicorp.com/heating/unit-heaters/5100/5100-series-3-kw-50-kw-suspended-fan-forced-unit-heater",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    }
+   ],
+   "TPI catalog detail.technical_sku": [
+    {
+     "page": "https://productsearch.tpicorp.com/heating/unit-heaters/5100/5100-series-60-kw-100-kw-suspended-fan-forced-unit-heater",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    }
+   ],
+   "TPI catalog detail.specs": [
+    {
+     "page": "https://productsearch.tpicorp.com/heating/unit-heaters/5100/5100-series-60-kw-100-kw-suspended-fan-forced-unit-heater",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    }
+   ],
+   "TPI catalog detail.children": [
+    {
+     "page": "https://productsearch.tpicorp.com/heating/unit-heaters/5100/5100-series-60-kw-100-kw-suspended-fan-forced-unit-heater",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    }
+   ]
+  },
+  "missing_instructions": [],
+  "html_only": true,
+  "page_and_robots_requests": 0,
+  "stopped": "",
+  "unattempted": 0,
+  "families": {
+   "listed": 13
+  },
+  "parts_with_parent": 0,
+  "spec_sources": {
+   "none": 14
+  }
+ },
+ "results": [
+  {
+   "url": "https://productsearch.tpicorp.com/Ventilation/Attic-Fans/Roof-Domes-Gable-Fans-Attic-Fans/Belt-Drive-Wholehouse-Fans",
+   "variant": "TPI catalog detail",
+   "children_kind": "listed",
+   "fields": {
+    "name": [
+     "BD Series Belt Drive Whole House Fans"
+    ],
+    "sku": [
+     "07927002",
+     "2-SW",
+     "07944602",
+     "CS-13-W",
+     "07944702",
+     "CS-18-W",
+     "07944802",
+     "CS-10-W",
+     "07945202",
+     "CS-19-W",
+     "07945302",
+     "CS-14-W",
+     "07936202",
+     "BD24-2-WHS",
+     "07936302",
+     "BD30-2-WHS",
+     "07936402",
+     "BD36-2-WHS"
+    ],
+    "technical_sku": [
+     "07936202",
+     "BD24-2-WHS",
+     "07936302",
+     "BD30-2-WHS",
+     "07936402",
+     "BD36-2-WHS"
+    ],
+    "replacement_sku": [],
+    "category": [],
+    "image": [
+     "https://productsearch.tpicorp.com/i/Fans/GeneralUse/Attic/BD-WHS-Series.jpg?width=300&height=300"
+    ],
+    "specs": [
+     "07936202 BD24-2-WHS ETL-US Belt Drive 24\" 2 120 1/3 2700 4500 612 410 5.7 4.8 28 29.5 14.5 40",
+     "07936302 BD30-2-WHS ETL-US Belt Drive 30\" 2 120 1/3 5800 7600 520 350 6.9 5.5 34 35.5 14.5 50",
+     "07936402 BD36-2-WHS ETL-US Belt Drive 36\" 2 120 1/3 6400 9675 395 265 6.3 3.1 40 41.5 14.5 64"
+    ],
+    "spec_sheet": [],
+    "submittal_tool": [],
+    "installation": [],
+    "manual": [],
+    "drawing_cad": [],
+    "certificate": [],
+    "sds": [],
+    "catalog": [],
+    "lifecycle": [],
+    "children": [
+     "07936202",
+     "07936302",
+     "07936402"
+    ],
+    "etim": [],
+    "description": [
+     "120V, 1-Phase, 2-Speed motors",
+     "Shutters automatically open when fan is turned on and close tightly when fan is turned off",
+     "Belt Drive Fan with “No Joist Cut” Shutter",
+     "Made in U.S.A."
+    ],
+    "part_descriptions": [
+     "07927002 2-SW 2 Speed wall switch & plate",
+     "07944602 CS-13-W Optional Shutter",
+     "07944702 CS-18-W Optional Shutter",
+     "07944802 CS-10-W Optional Shutter",
+     "07945202 CS-19-W Optional Shutter",
+     "07945302 CS-14-W Optional Shutter"
+    ],
+    "install_guide": [],
+    "certificates": [],
+    "component_skus": [
+     "07927002",
+     "2-SW",
+     "07944602",
+     "CS-13-W",
+     "07944702",
+     "CS-18-W",
+     "07944802",
+     "CS-10-W",
+     "07945202",
+     "CS-19-W",
+     "07945302",
+     "CS-14-W"
+    ],
+    "part_images": []
+   },
+   "trace": {
+    "name": [
+     "read ok"
+    ],
+    "sku": [
+     "read ok"
+    ],
+    "technical_sku": [
+     "read ok"
+    ],
+    "replacement_sku": [
+     "read FAIL no matching HTML value"
+    ],
+    "category": [],
+    "image": [
+     "read ok"
+    ],
+    "specs": [
+     "read ok"
+    ],
+    "spec_sheet": [
+     "read FAIL no matching HTML value"
+    ],
+    "submittal_tool": [
+     "read FAIL no matching HTML value"
+    ],
+    "installation": [
+     "read FAIL no matching HTML value"
+    ],
+    "manual": [
+     "read FAIL no matching HTML value"
+    ],
+    "drawing_cad": [
+     "read FAIL no matching HTML value"
+    ],
+    "certificate": [
+     "read FAIL no matching HTML value"
+    ],
+    "sds": [
+     "read FAIL no matching HTML value"
+    ],
+    "catalog": [
+     "read FAIL no matching HTML value"
+    ],
+    "lifecycle": [],
+    "children": [
+     "read ok"
+    ],
+    "etim": [],
+    "description": [
+     "read ok"
+    ],
+    "part_descriptions": [
+     "read ok"
+    ],
+    "install_guide": [
+     "read FAIL no matching HTML value"
+    ],
+    "certificates": [
+     "read FAIL no matching HTML value"
+    ],
+    "component_skus": [
+     "read ok"
+    ],
+    "part_images": [
+     "read FAIL no matching HTML value"
+    ]
+   },
+   "family": {
+    "kind": "listed",
+    "children": [
+     {
+      "code": "",
+      "url": "07936202"
+     },
+     {
+      "code": "",
+      "url": "07936302"
+     },
+     {
+      "code": "",
+      "url": "07936402"
+     }
+    ]
+   }
+  },
+  {
+   "url": "https://productsearch.tpicorp.com/Ventilation/Ceiling-Fans/industrial-ceiling-fans/industrial-ceiling-fans",
+   "variant": "TPI catalog detail",
+   "children_kind": "listed",
+   "fields": {
+    "name": [
+     "E-CF-D Series Industrial & Commercial Ceiling Fans"
+    ],
+    "sku": [
+     "08220302",
+     "E-C-CF-D",
+     "08220202",
+     "E-60-CFC-D",
+     "08220002",
+     "E-56-CF-D",
+     "08220102",
+     "E-60-CF-D"
+    ],
+    "technical_sku": [
+     "08220202",
+     "E-60-CFC-D",
+     "08220002",
+     "E-56-CF-D",
+     "08220102",
+     "E-60-CF-D"
+    ],
+    "replacement_sku": [],
+    "category": [],
+    "image": [
+     "https://productsearch.tpicorp.com/i/Fans/Industrial/IND_CeilingFan/Screen_Shot_2020-11-30_at_1.47.01_PM.png?width=300&height=300"
+    ],
+    "specs": [
+     "08220202 E-60-CFC-D 60\" Forward/Reverse 120 .46 30 7234 240 Wet Rated Cord 5 Speeds 17.2",
+     "08220002 E-56-CF-D Forward/Reverse Direct Drive* 56\" 5 Speeds* 6858 255 120 .46 Lead Wire White 15.7",
+     "08220102 E-60-CF-D Forward/Reverse Direct Drive* 60\" 5 Speeds* 7234 240 120 .46 Lead Wire White 15.9"
+    ],
+    "spec_sheet": [],
+    "submittal_tool": [],
+    "installation": [],
+    "manual": [],
+    "drawing_cad": [],
+    "certificate": [],
+    "sds": [],
+    "catalog": [],
+    "lifecycle": [],
+    "children": [
+     "08220202",
+     "08220002",
+     "08220102"
+    ],
+    "etim": [],
+    "description": [
+     "120-Volt / single phase, 60HZ electrical service",
+     "Permanently sealed ball bearing brushless DC motor provides maintenance free and quiet operation",
+     "Low energy consumption – high efficiency performance",
+     "White power coated finish on steel motor housing & downrod",
+     "White polymer 3-paddle blade system designed for quiet operation",
+     "Includes 24” stainless steel safety cable kit",
+     "Easy to mount to the supplied steel J-Hook connection",
+     "Satisfies the U.S. Department of Energy’s “Energy Guide” requirements",
+     "ETL Listed for USA & Canada",
+     "5-year limited warranty",
+     "Imported to TPI specifications"
+    ],
+    "part_descriptions": [
+     "08220302 E-C-CF-D DC Speed Controller (Max Fans Controlled: 4)"
+    ],
+    "install_guide": [],
+    "certificates": [],
+    "component_skus": [
+     "08220302",
+     "E-C-CF-D"
+    ],
+    "part_images": [
+     "https://productsearch.tpicorp.com/i/Parts/Controllers/08220302_20240920115459.png?width=100&height=100"
+    ]
+   },
+   "trace": {
+    "name": [
+     "read ok"
+    ],
+    "sku": [
+     "read ok"
+    ],
+    "technical_sku": [
+     "read ok"
+    ],
+    "replacement_sku": [
+     "read FAIL no matching HTML value"
+    ],
+    "category": [],
+    "image": [
+     "read ok"
+    ],
+    "specs": [
+     "read ok"
+    ],
+    "spec_sheet": [
+     "read FAIL no matching HTML value"
+    ],
+    "submittal_tool": [
+     "read FAIL no matching HTML value"
+    ],
+    "installation": [
+     "read FAIL no matching HTML value"
+    ],
+    "manual": [
+     "read FAIL no matching HTML value"
+    ],
+    "drawing_cad": [
+     "read FAIL no matching HTML value"
+    ],
+    "certificate": [
+     "read FAIL no matching HTML value"
+    ],
+    "sds": [
+     "read FAIL no matching HTML value"
+    ],
+    "catalog": [
+     "read FAIL no matching HTML value"
+    ],
+    "lifecycle": [],
+    "children": [
+     "read ok"
+    ],
+    "etim": [],
+    "description": [
+     "read ok"
+    ],
+    "part_descriptions": [
+     "read ok"
+    ],
+    "install_guide": [
+     "read FAIL no matching HTML value"
+    ],
+    "certificates": [
+     "read FAIL no matching HTML value"
+    ],
+    "component_skus": [
+     "read ok"
+    ],
+    "part_images": [
+     "read ok"
+    ]
+   },
+   "family": {
+    "kind": "listed",
+    "children": [
+     {
+      "code": "",
+      "url": "08220202"
+     },
+     {
+      "code": "",
+      "url": "08220002"
+     },
+     {
+      "code": "",
+      "url": "08220102"
+     }
+    ]
+   }
+  },
+  {
+   "url": "https://productsearch.tpicorp.com/Ventilation/circulators/24-inches-and-30-inches-assembled-heads-and-mounts/industrial-assembled-circulator-heads",
+   "variant": "TPI catalog detail",
+   "children_kind": "listed",
+   "fields": {
+    "name": [
+     "ACH, IHP, HDH, HDH-G & HDH-GJR Series Industrial Assembled Circulator Heads - 1, 3, & 5 Year Warrant"
+    ],
+    "sku": [
+     "08684702",
+     "ACH 20",
+     "07961602",
+     "ACH 24",
+     "07961702",
+     "ACH 30",
+     "07989802",
+     "IHP 24-H",
+     "07989902",
+     "IHP 30-H",
+     "08197802",
+     "HDH 36",
+     "08539202",
+     "HDH 24-G",
+     "08528602",
+     "HDH 30-G",
+     "08745002",
+     "HDH 24-GJR",
+     "08745102",
+     "HDH 30-GJR",
+     "08684802",
+     "ACH 20-O",
+     "07963602",
+     "ACH 24-O",
+     "07963702",
+     "ACH 30-O",
+     "07961802",
+     "ACM-P",
+     "07961902",
+     "ACM-W",
+     "07962002",
+     "ACM-I",
+     "07962102",
+     "ACM-C",
+     "07962202",
+     "ACM-S",
+     "08681302",
+     "ACM-WK",
+     "08681802",
+     "ACM-PM",
+     "58047001",
+     "58514003",
+     "59095024",
+     "59004001",
+     "63972003",
+     "63994005",
+     "58299003",
+     "64068003",
+     "64069003",
+     "58299004",
+     "64068004",
+     "64069004",
+     "59081001",
+     "59078001",
+     "59086002",
+     "59078004",
+     "59285001",
+     "59285002",
+     "59285003",
+     "59285004",
+     "59078002",
+     "59069001",
+     "59069002",
+     "58541002",
+     "44743001",
+     "59080001"
+    ],
+    "technical_sku": [
+     "08684702",
+     "ACH 20",
+     "07961602",
+     "ACH 24",
+     "07961702",
+     "ACH 30",
+     "07989802",
+     "IHP 24-H",
+     "07989902",
+     "IHP 30-H",
+     "08197802",
+     "HDH 36",
+     "08539202",
+     "HDH 24-G",
+     "08528602",
+     "HDH 30-G",
+     "08745002",
+     "HDH 24-GJR",
+     "08745102",
+     "HDH 30-GJR",
+     "08684802",
+     "ACH 20-O",
+     "07963602",
+     "ACH 24-O",
+     "07963702",
+     "ACH 30-O"
+    ],
+    "replacement_sku": [
+     "58047001",
+     "58514003",
+     "59095024",
+     "59004001",
+     "63972003",
+     "63994005",
+     "58299003",
+     "64068003",
+     "64069003",
+     "58299004",
+     "64068004",
+     "64069004",
+     "59081001",
+     "59078001",
+     "59086002",
+     "59078004",
+     "59285001",
+     "59285002",
+     "59285003",
+     "59285004",
+     "59078002",
+     "59069001",
+     "59069002",
+     "58541002",
+     "44743001",
+     "59080001"
+    ],
+    "category": [],
+    "image": [
+     "https://productsearch.tpicorp.com/i/Fans/Industrial/IND_AssembledCirculatorHeadMount/ACH.jpg?width=300&height=300"
+    ],
+    "specs": [
+     "08684702 ACH 20 ETL-CUS Industrial 1/4 HP Assembled Circulator 22.0\" Diameter 20 1 Year Limited Warranty 5000 / 200 3000 2600 14.5 1/4 120 2.4 1 1100 900 2 120 39 Gray",
+     "07961602 ACH 24 ETL-CUS Industrial 1/4 HP Assembled Circulator 27.0\" Diameter 24 1 Year Warranty 6000 / 240 3800 3400 14.5 1/4 120 2.5 1 1100 800 2 120 40 Gray",
+     "07961702 ACH 30 ETL-CUS Industrial 1/4 HP Assembled Circulator 33.5\" Diameter 30 1 Year Warranty 7200 / 250 4300 3800 14.5 1/4 120 2.7 1 1100 800 2 120 44 Gray",
+     "07989802 IHP 24-H ETL-CUS High Performance 1/3 HP Assembled Circulator 27.0\" Diameter 24 3 Year Warranty 6000 / 240 4300 3900 14.5 1/3 120 2.8 1 1100 800 2 120 40 Gray",
+     "07989902 IHP 30-H ETL-CUS High Performance 1/3 HP Assembled Circulator 33.5\" Diameter 30 3 Year Warranty 7200 / 250 5400 4700 14.5 1/3 120 3 1 1100 800 2 120 44 Gray",
+     "08197802 HDH 36 ETL-CUS Assembled Circulator 23.0\" Diameter 36 3 Year Warranty 12000/325 7400 6300 14.5 1/2 120 5.2 1 1100 800 2 120 90 Gray",
+     "08539202 HDH 24-G ETL-CUS Heavy Duty 1/2 HP Assembled Circulator 27.0\" Diameter 24 5 Year Warranty 7500 / 260 5600 4900 14.5 1/2 120 3.5 1 1100 800 2 120 44 Gray",
+     "08528602 HDH 30-G ETL-CUS Heavy Duty 1/2 HP Assembled Circulator 33.5\" Diameter 30 5 Year Warranty 8000 / 270 6800 6000 14.5 1/2 120 4.0 1 1100 800 2 120 48 Gray",
+     "08745002 HDH 24-GJR ETL-CUS Heavy Duty 1/2 HP Assembled Circulator 27.0\" Diameter 24 5 Year Limited Warranty 7500 / 260 5600 4900 14.5 1/2 120 3.5 1 1100 800 2 120 44 Gray",
+     "08745102 HDH 30-GJR ETL-CUS Heavy Duty 1/2 HP Assembled Circulator 33.5\" Diameter 30 5 Year Limited Warranty 8000 / 270 6800 6000 14.5 1/2 120 4 1 1100 800 2 120 48 Gray",
+     "08684802 ACH 20-O ETL-CUS Assembled Circulator 23.0\" Diameter 20 1 Year Warranty 5000 / 200 3000 2600 2100 14.5 1/4 120 2.4 1 1100 900 750 3 120 43 Gray",
+     "07963602 ACH 24-O ETL-CUS Assembled Circulator 27.0\" Diameter 24 1 Year Warranty 6000 / 240 3800 3400 2700 14.5 1/4 120 2.5 1 1100 900 750 3 120 44 Gray",
+     "07963702 ACH 30-O ETL-CUS Assembled Circulator 33.5\" Diameter 30 1 Year Warranty 7200 / 250 4300 3800 3000 14.5 1/4 120 2.7 1 1100 900 750 3 120 48 Gray"
+    ],
+    "spec_sheet": [],
+    "submittal_tool": [],
+    "installation": [],
+    "manual": [],
+    "drawing_cad": [],
+    "certificate": [],
+    "sds": [],
+    "catalog": [],
+    "lifecycle": [],
+    "children": [
+     "08684702",
+     "07961602",
+     "07961702",
+     "07989802",
+     "07989902",
+     "08197802",
+     "08539202",
+     "08528602",
+     "08745002",
+     "08745102",
+     "08684802",
+     "07963602",
+     "07963702"
+    ],
+    "etim": [],
+    "description": [
+     "Steel construction with silver/gray powder coated; steel motor housing painted black",
+     "Direct drive, Totally Enclosed Air-Over (TEAO) motor generating up to 12,000-CFM’s",
+     "Aluminum 3-paddle blade system with steel hub and cast aluminum spider connections",
+     "All models contain a pull-chain switch and 12’ long SJT-Type cord with grounded plug",
+     "All models, except HDH-36, contain self-locking retaining clips to secure front/rear grills and meet OSHA safety requirements",
+     "HDH-36 model operates at 2 speeds, contains interlocking front/rear grills and includes a heavy-duty wall mounting bracket inside the carton",
+     "HDH-GJR Series contains a 12' long SJT-Type cord with grounded plug and 18” long drop down cord assembled with an electrical (off, on low/high) switch enclosure",
+     "Fully-Assembled ready for plug-&-play operation offered in Non-Oscillating (Stationary) and Oscillating fan heads in 20\", 24\" or 30” diameter sizes; mounts sold separately",
+     "Oscillating models rotates in a 90° arc or can be locked in a fixed position",
+     "Metal gears in the oscillating model allow the fan to operate at a maximum 30° downward tilt",
+     "Motor warranty ranges from 1, 3 and 5-years",
+     "Made in the U.S.A. with domestic and foreign components"
+    ],
+    "part_descriptions": [
+     "07961802 ACM-P Pedestal Mount Gray",
+     "07961902 ACM-W Wall Mount Gray",
+     "07962002 ACM-I I-Beam Mount Gray",
+     "07962102 ACM-C Ceiling Mount Gray",
+     "07962202 ACM-S Suspension Mount Gray",
+     "08681302 ACM-WK Optional Wheel Kit Standard Black",
+     "08681802 ACM-PM Pole Mount Standard Black",
+     "58047001 CORD",
+     "58514003 BLADE",
+     "59095024 SWITCH",
+     "59004001 MOTOR",
+     "63972003 REAR GRILLE",
+     "63994005 FRONT GRILLE",
+     "58299003 BLADE",
+     "64068003 FRONT GRILLE",
+     "64069003 REAR GRILLE",
+     "58299004 BLADE",
+     "64068004 FRONT GRILLE",
+     "64069004 REAR GRILLE",
+     "59081001",
+     "59078001 MOTOR",
+     "59086002 BLADE",
+     "59078004 MOTOR",
+     "59285001 FRONT GRILL",
+     "59285002 BACK GRILL",
+     "59285003 BLADE",
+     "59285004 ACCESSORY KIT",
+     "59078002 MOTOR",
+     "59069001 BLADE",
+     "59069002 BLADE",
+     "58541002 MOTOR",
+     "44743001 PENDANT SWITCH",
+     "59080001 MOTOR"
+    ],
+    "install_guide": [],
+    "certificates": [],
+    "component_skus": [
+     "07961802",
+     "ACM-P",
+     "07961902",
+     "ACM-W",
+     "07962002",
+     "ACM-I",
+     "07962102",
+     "ACM-C",
+     "07962202",
+     "ACM-S",
+     "08681302",
+     "ACM-WK",
+     "08681802",
+     "ACM-PM",
+     "58047001",
+     "58514003",
+     "59095024",
+     "59004001",
+     "63972003",
+     "63994005",
+     "58299003",
+     "64068003",
+     "64069003",
+     "58299004",
+     "64068004",
+     "64069004",
+     "59081001",
+     "59078001",
+     "59086002",
+     "59078004",
+     "59285001",
+     "59285002",
+     "59285003",
+     "59285004",
+     "59078002",
+     "59069001",
+     "59069002",
+     "58541002",
+     "44743001",
+     "59080001"
+    ],
+    "part_images": [
+     "https://productsearch.tpicorp.com/i/Parts/Cords/58047001_20230808141808.png?width=100&height=100",
+     "https://productsearch.tpicorp.com/i/Parts/Blades/58514003_20250320170017.png?width=100&height=100",
+     "https://productsearch.tpicorp.com/i/Parts/Switches/59095024_20250403163121.png?width=100&height=100",
+     "https://productsearch.tpicorp.com/i/Parts/Motors/59004001_20230808170331.png?width=100&height=100",
+     "https://productsearch.tpicorp.com/i/Parts/Grilles Guards/63972003_20230730172812.png?width=100&height=100",
+     "https://productsearch.tpicorp.com/i/Parts/Grilles Guards/63994005_20230729145517.png?width=100&height=100",
+     "https://productsearch.tpicorp.com/i/Parts/Blades/58299003_20230908163226.png?width=100&height=100",
+     "https://productsearch.tpicorp.com/i/Parts/Grilles Guards/640680-03.png?width=100&height=100",
+     "https://productsearch.tpicorp.com/i/Parts/Grilles Guards/64069003_20240223165250.png?width=100&height=100",
+     "https://productsearch.tpicorp.com/i/Parts/Blades/58299-004_20230501135848.jpg?width=100&height=100",
+     "https://productsearch.tpicorp.com/i/Parts/Grilles Guards/64068004_20230810171126.png?width=100&height=100",
+     "https://productsearch.tpicorp.com/i/Parts/Grilles Guards/64068004.png?width=100&height=100",
+     "https://productsearch.tpicorp.com/i/Parts/Motors/59081001_20230808114857.png?width=100&height=100",
+     "https://productsearch.tpicorp.com/i/Parts/Motors/59078001_20230817132342.png?width=100&height=100",
+     "https://productsearch.tpicorp.com/i/Parts/Blades/59086002_20250407154240.png?width=100&height=100",
+     "https://productsearch.tpicorp.com/i/Parts/image-coming-soon.jpg?width=100&height=100",
+     "https://productsearch.tpicorp.com/i/Parts/Grilles Guards/59285001_20230808153527.png?width=100&height=100",
+     "https://productsearch.tpicorp.com/i/Parts/Grilles Guards/59285002_20230808153527.png?width=100&height=100",
+     "https://productsearch.tpicorp.com/i/Parts/Blades/59285003_20250407161052.png?width=100&height=100",
+     "https://productsearch.tpicorp.com/i/Parts/Handles Stands/59285004_20230817134719.png?width=100&height=100",
+     "https://productsearch.tpicorp.com/i/Parts/Motors/59078002_20230808165440.png?width=100&height=100",
+     "https://productsearch.tpicorp.com/i/Parts/Blades/59069001_20250403162533.png?width=100&height=100",
+     "https://productsearch.tpicorp.com/i/Parts/Blades/59069002_20250403162635.png?width=100&height=100",
+     "https://productsearch.tpicorp.com/i/Parts/Motors/58541002_20230808115451.png?width=100&height=100",
+     "https://productsearch.tpicorp.com/i/Parts/Switches/44743001_20250326164132.png?width=100&height=100",
+     "https://productsearch.tpicorp.com/i/Parts/Motors/59080001_20230807200153.png?width=100&height=100"
+    ]
+   },
+   "trace": {
+    "name": [
+     "read ok"
+    ],
+    "sku": [
+     "read ok"
+    ],
+    "technical_sku": [
+     "read ok"
+    ],
+    "replacement_sku": [
+     "read ok"
+    ],
+    "category": [],
+    "image": [
+     "read ok"
+    ],
+    "specs": [
+     "read ok"
+    ],
+    "spec_sheet": [
+     "read FAIL no matching HTML value"
+    ],
+    "submittal_tool": [
+     "read FAIL no matching HTML value"
+    ],
+    "installation": [
+     "read FAIL no matching HTML value"
+    ],
+    "manual": [
+     "read FAIL no matching HTML value"
+    ],
+    "drawing_cad": [
+     "read FAIL no matching HTML value"
+    ],
+    "certificate": [
+     "read FAIL no matching HTML value"
+    ],
+    "sds": [
+     "read FAIL no matching HTML value"
+    ],
+    "catalog": [
+     "read FAIL no matching HTML value"
+    ],
+    "lifecycle": [],
+    "children": [
+     "read ok"
+    ],
+    "etim": [],
+    "description": [
+     "read ok"
+    ],
+    "part_descriptions": [
+     "read ok"
+    ],
+    "install_guide": [
+     "read FAIL no matching HTML value"
+    ],
+    "certificates": [
+     "read FAIL no matching HTML value"
+    ],
+    "component_skus": [
+     "read ok"
+    ],
+    "part_images": [
+     "read ok"
+    ]
+   },
+   "family": {
+    "kind": "listed",
+    "children": [
+     {
+      "code": "",
+      "url": "08684702"
+     },
+     {
+      "code": "",
+      "url": "07961602"
+     },
+     {
+      "code": "",
+      "url": "07961702"
+     },
+     {
+      "code": "",
+      "url": "07989802"
+     },
+     {
+      "code": "",
+      "url": "07989902"
+     },
+     {
+      "code": "",
+      "url": "08197802"
+     },
+     {
+      "code": "",
+      "url": "08539202"
+     },
+     {
+      "code": "",
+      "url": "08528602"
+     },
+     {
+      "code": "",
+      "url": "08745002"
+     },
+     {
+      "code": "",
+      "url": "08745102"
+     },
+     {
+      "code": "",
+      "url": "08684802"
+     },
+     {
+      "code": "",
+      "url": "07963602"
+     },
+     {
+      "code": "",
+      "url": "07963702"
+     }
+    ]
+   }
+  },
+  {
+   "url": "https://productsearch.tpicorp.com/Ventilation/exhaust-fans-and-guards/Cabinet-Exhaust-Fans-With-Shutters/cabinet-exhaust-fans-with-shutters-1phase",
+   "variant": "TPI catalog detail",
+   "children_kind": "listed",
+   "fields": {
+    "name": [
+     "CBT Series Cabinet Exhaust Fans With Shutters - Single & Three Phase"
+    ],
+    "sku": [
+     "40361008",
+     "50198002",
+     "50200001",
+     "50201002",
+     "50202001",
+     "54962001",
+     "40361017",
+     "58204004",
+     "50201005",
+     "40361001",
+     "50201003",
+     "50270001",
+     "58666001",
+     "59002001",
+     "63949003",
+     "40361015",
+     "58204005",
+     "58666002",
+     "59002002",
+     "63949004",
+     "40361016",
+     "50101003",
+     "58204001",
+     "59002003",
+     "59085001",
+     "63949005",
+     "08683902",
+     "CBT-24B",
+     "08684002",
+     "CBT-30B",
+     "08684102",
+     "CBT-36B",
+     "08684202",
+     "CBT-42B",
+     "08685102",
+     "CBT-48B",
+     "08685202",
+     "CBT-24B-3",
+     "08685302",
+     "CBT-30B-3",
+     "08685402",
+     "CBT-36B-3",
+     "08685502",
+     "CBT-42B-3",
+     "08685002",
+     "CBT-48B-3"
+    ],
+    "technical_sku": [
+     "08683902",
+     "CBT-24B",
+     "08684002",
+     "CBT-30B",
+     "08684102",
+     "CBT-36B",
+     "08684202",
+     "CBT-42B",
+     "08685102",
+     "CBT-48B",
+     "08685202",
+     "CBT-24B-3",
+     "08685302",
+     "CBT-30B-3",
+     "08685402",
+     "CBT-36B-3",
+     "08685502",
+     "CBT-42B-3",
+     "08685002",
+     "CBT-48B-3"
+    ],
+    "replacement_sku": [
+     "40361008",
+     "50198002",
+     "50200001",
+     "50201002",
+     "50202001",
+     "54962001",
+     "40361017",
+     "58204004",
+     "50201005",
+     "40361001",
+     "50201003",
+     "50270001",
+     "58666001",
+     "59002001",
+     "63949003",
+     "40361015",
+     "58204005",
+     "58666002",
+     "59002002",
+     "63949004",
+     "40361016",
+     "50101003",
+     "58204001",
+     "59002003",
+     "59085001",
+     "63949005"
+    ],
+    "category": [],
+    "image": [
+     "https://productsearch.tpicorp.com/i/Fans/GeneralUse/Exhaust/CabinetExhaustWithShutters/cbt-b.jpg?width=300&height=300"
+    ],
+    "specs": [
+     "08683902 CBT-24B 1/3 5 120 1 3000 Aluminum 24 Belt Drive 625 120 28.25 28.25 22.5 100",
+     "08684002 CBT-30B 1/3 6 120 1 4500 Aluminum 30 Belt Drive 547 120 34.25 34.25 22.5 120",
+     "08684102 CBT-36B 1/2 8.0 120 1 6900 Aluminum 36 Belt Drive 486 120 40.25 40.25 18.5 135",
+     "08684202 CBT-42B 3/4 11 120 1 10600 Aluminum 42 Belt Drive 486 120 48.5 48.5 18.5 155",
+     "08685102 CBT-48B 1 15 120 1 14400 Aluminum 48 Belt Drive 486 120 54.5 54.5 21.5 200",
+     "08685202 CBT-24B-3 1/3 1.9/.9 230/460 3 3000 Aluminum 24 Belt Drive 625 230/460 28.25 28.25 22.5 100",
+     "08685302 CBT-30B-3 1/3 1.9/.9 230/460 3 4500 Aluminum 30 Belt Drive 547 230/460 34.25 34.25 22.5 120",
+     "08685402 CBT-36B-3 1/2 2.3/1.1 230/460 3 6900 Aluminum 36 Belt Drive 486 230/460 40.25 40.25 18.5 135",
+     "08685502 CBT-42B-3 3/4 3.3/1.5 230/460 3 10600 Aluminum 42 Belt Drive 486 230/460 48.5 48.5 18.5 155",
+     "08685002 CBT-48B-3 1 3.8/1.9 230/460 3 14400 Aluminum 48 Belt Drive 486 230/460 54.5 54.5 21.5 200"
+    ],
+    "spec_sheet": [],
+    "submittal_tool": [],
+    "installation": [],
+    "manual": [],
+    "drawing_cad": [],
+    "certificate": [],
+    "sds": [],
+    "catalog": [],
+    "lifecycle": [],
+    "children": [
+     "08683902",
+     "08684002",
+     "08684102",
+     "08684202",
+     "08685102",
+     "08685202",
+     "08685302",
+     "08685402",
+     "08685502",
+     "08685002"
+    ],
+    "etim": [],
+    "description": [
+     "120V, 1-Phase or 230 / 460V, 3-Phase, ball bearing, permanently lubricated, drip proof motor - UL listed",
+     "Permanently lubricated bearings on blade drive shaft",
+     "Aluminum blade",
+     "Aluminum shutter",
+     "20 gauge powder coated venturi",
+     "18 gauge galvanized steel housing",
+     "1725 RPM motor",
+     "Motor frame size 56 / Shaft: 5/8”",
+     "Ships fully assembled",
+     "Meets OSHA Standards",
+     "1 year warranty",
+     "Made in U.S.A."
+    ],
+    "part_descriptions": [
+     "40361008 FAN BELT 4L400",
+     "50198002 SHAFT 3/4 X 14\"",
+     "50200001 BEARINGS",
+     "50201002 BLADE PULLEY 7 X 3/4",
+     "50202001 MOTOR PULLEY 2.50 X 1/2",
+     "54962001 MOTOR 1/3 HP 1 SPEED 1 PH",
+     "40361017",
+     "58204004 MOTOR 1/2 HP 3PH",
+     "50201005 BLADE PULLEY 8 X 3/4",
+     "40361001 BELT",
+     "50201003 BLADE PULLEY 9 X 3/4",
+     "50270001 MOTOR PULLEY 2.5 X 5/8",
+     "58666001 BLADE",
+     "59002001 MOTOR 1/2 HP",
+     "63949003 GRILLE",
+     "40361015 BELT",
+     "58204005 MOTOR 3/4 HP 3PH",
+     "58666002 BLADE",
+     "59002002 MOTOR 3/4 HP",
+     "63949004 GRILLE",
+     "40361016 FAN BELT 4L750",
+     "50101003 BLADE PULLEY 9 X 3/4",
+     "58204001 MOTOR 1 HP 3PH",
+     "59002003 MOTOR 1 HP",
+     "59085001 BLADE",
+     "63949005 GRILLE"
+    ],
+    "install_guide": [],
+    "certificates": [],
+    "component_skus": [
+     "40361008",
+     "50198002",
+     "50200001",
+     "50201002",
+     "50202001",
+     "54962001",
+     "40361017",
+     "58204004",
+     "50201005",
+     "40361001",
+     "50201003",
+     "50270001",
+     "58666001",
+     "59002001",
+     "63949003",
+     "40361015",
+     "58204005",
+     "58666002",
+     "59002002",
+     "63949004",
+     "40361016",
+     "50101003",
+     "58204001",
+     "59002003",
+     "59085001",
+     "63949005"
+    ],
+    "part_images": [
+     "https://productsearch.tpicorp.com/i/Parts/Belts/40361008_20230809084316.png?width=100&height=100",
+     "https://productsearch.tpicorp.com/i/Parts/MISC Parts/50198002.png?width=100&height=100",
+     "https://productsearch.tpicorp.com/i/Parts/MISC Parts/50200001_20250324111144.png?width=100&height=100",
+     "https://productsearch.tpicorp.com/i/Parts/Blades/50201-002_20230424160506.jpg?width=100&height=100",
+     "https://productsearch.tpicorp.com/i/Parts/Bearings/50202001_20230802165448.png?width=100&height=100",
+     "https://productsearch.tpicorp.com/i/Parts/Motors/54962001_20230808140845.png?width=100&height=100",
+     "https://productsearch.tpicorp.com/i/Parts/Belts/40361017_20230809084717.png?width=100&height=100",
+     "https://productsearch.tpicorp.com/i/Parts/Motors/58204004_20230807200352.png?width=100&height=100",
+     "https://productsearch.tpicorp.com/i/Parts/Blades/50201-005_20230424160054.jpg?width=100&height=100",
+     "https://productsearch.tpicorp.com/i/Parts/Belts/40361001_20230809084841.png?width=100&height=100",
+     "https://productsearch.tpicorp.com/i/Parts/Blades/50201-003_20230501135757.jpg?width=100&height=100",
+     "https://productsearch.tpicorp.com/i/Parts/MISC Parts/50270001_20250324104828.png?width=100&height=100",
+     "https://productsearch.tpicorp.com/i/Parts/Blades/58666001_20230804140221.png?width=100&height=100",
+     "https://productsearch.tpicorp.com/i/Parts/Motors/59002001_20230802170717.png?width=100&height=100",
+     "https://productsearch.tpicorp.com/i/Parts/Grilles Guards/63949003_20230526150719.png?width=100&height=100",
+     "https://productsearch.tpicorp.com/i/Parts/Belts/40361015_20230809084057.png?width=100&height=100",
+     "https://productsearch.tpicorp.com/i/Parts/Motors/58204005_20250324133039.png?width=100&height=100",
+     "https://productsearch.tpicorp.com/i/Parts/Blades/58657002.png?width=100&height=100",
+     "https://productsearch.tpicorp.com/i/Parts/Motors/59002002_20230803082931.png?width=100&height=100",
+     "https://productsearch.tpicorp.com/i/Parts/Grilles Guards/63949-004_20230526150719.png?width=100&height=100",
+     "https://productsearch.tpicorp.com/i/Parts/Belts/40361016_20230809085006.png?width=100&height=100",
+     "https://productsearch.tpicorp.com/i/Parts/image-coming-soon.jpg?width=100&height=100",
+     "https://productsearch.tpicorp.com/i/Parts/Motors/58204001_20230807200513.png?width=100&height=100",
+     "https://productsearch.tpicorp.com/i/Parts/Motors/59002003_20230808163518.png?width=100&height=100",
+     "https://productsearch.tpicorp.com/i/Parts/Blades/59085-001_20230501140511.jpg?width=100&height=100",
+     "https://productsearch.tpicorp.com/i/Parts/Grilles Guards/63949005_20230526150719.png?width=100&height=100"
+    ]
+   },
+   "trace": {
+    "name": [
+     "read ok"
+    ],
+    "sku": [
+     "read ok"
+    ],
+    "technical_sku": [
+     "read ok"
+    ],
+    "replacement_sku": [
+     "read ok"
+    ],
+    "category": [],
+    "image": [
+     "read ok"
+    ],
+    "specs": [
+     "read ok"
+    ],
+    "spec_sheet": [
+     "read FAIL no matching HTML value"
+    ],
+    "submittal_tool": [
+     "read FAIL no matching HTML value"
+    ],
+    "installation": [
+     "read FAIL no matching HTML value"
+    ],
+    "manual": [
+     "read FAIL no matching HTML value"
+    ],
+    "drawing_cad": [
+     "read FAIL no matching HTML value"
+    ],
+    "certificate": [
+     "read FAIL no matching HTML value"
+    ],
+    "sds": [
+     "read FAIL no matching HTML value"
+    ],
+    "catalog": [
+     "read FAIL no matching HTML value"
+    ],
+    "lifecycle": [],
+    "children": [
+     "read ok"
+    ],
+    "etim": [],
+    "description": [
+     "read ok"
+    ],
+    "part_descriptions": [
+     "read ok"
+    ],
+    "install_guide": [
+     "read FAIL no matching HTML value"
+    ],
+    "certificates": [
+     "read FAIL no matching HTML value"
+    ],
+    "component_skus": [
+     "read ok"
+    ],
+    "part_images": [
+     "read ok"
+    ]
+   },
+   "family": {
+    "kind": "listed",
+    "children": [
+     {
+      "code": "",
+      "url": "08683902"
+     },
+     {
+      "code": "",
+      "url": "08684002"
+     },
+     {
+      "code": "",
+      "url": "08684102"
+     },
+     {
+      "code": "",
+      "url": "08684202"
+     },
+     {
+      "code": "",
+      "url": "08685102"
+     },
+     {
+      "code": "",
+      "url": "08685202"
+     },
+     {
+      "code": "",
+      "url": "08685302"
+     },
+     {
+      "code": "",
+      "url": "08685402"
+     },
+     {
+      "code": "",
+      "url": "08685502"
+     },
+     {
+      "code": "",
+      "url": "08685002"
+     }
+    ]
+   }
+  },
+  {
+   "url": "https://productsearch.tpicorp.com/Ventilation/industrial-blowers/36-inches-42-inches-and-48-inches-belt-drive-portable/36-inches-and-42-inches-and-48-inches-tpi-commercial-belt-drive-portable-blowers",
+   "variant": "TPI catalog detail",
+   "children_kind": "listed",
+   "fields": {
+    "name": [
+     "PB, PBX, PBXS & PBS Series 36”, 42”, & 48” Industrial Belt Drive Portable Blowers"
+    ],
+    "sku": [
+     "08211402",
+     "PBX-36-B",
+     "08211502",
+     "PBX-42-B",
+     "08211602",
+     "PBX-48-B",
+     "08508602",
+     "PB 36-B-3",
+     "08508702",
+     "PB 42-B-3",
+     "08508802",
+     "PB 48-B-3",
+     "08508902",
+     "PB 36-B-HL",
+     "08509002",
+     "PB 42-B-HL",
+     "08509102",
+     "PB 48-B-HL",
+     "08213302",
+     "PBXS 36-B",
+     "08213402",
+     "PBXS 42-B",
+     "08213502",
+     "PBXS 48-B",
+     "08509202",
+     "PBS 36-B-3",
+     "08509302",
+     "PBS 42-B-3",
+     "08509402",
+     "PBS 48-B-3",
+     "08509502",
+     "PBS 36-B-HL",
+     "08509602",
+     "PBS 42-B-HL",
+     "08509702",
+     "PBS 48-B-HL",
+     "44262002",
+     "58093002",
+     "40361010",
+     "44733001",
+     "50198002",
+     "50201003",
+     "50270003",
+     "58666001",
+     "59002001",
+     "64411001",
+     "58125001",
+     "58204004",
+     "50198004",
+     "59002002",
+     "64411002",
+     "59085002",
+     "50270001",
+     "58204005",
+     "58093004",
+     "50200001",
+     "59002003",
+     "59085001",
+     "64411003",
+     "58204001"
+    ],
+    "technical_sku": [
+     "08211402",
+     "PBX-36-B",
+     "08211502",
+     "PBX-42-B",
+     "08211602",
+     "PBX-48-B",
+     "08508602",
+     "PB 36-B-3",
+     "08508702",
+     "PB 42-B-3",
+     "08508802",
+     "PB 48-B-3",
+     "08508902",
+     "PB 36-B-HL",
+     "08509002",
+     "PB 42-B-HL",
+     "08509102",
+     "PB 48-B-HL",
+     "08213302",
+     "PBXS 36-B",
+     "08213402",
+     "PBXS 42-B",
+     "08213502",
+     "PBXS 48-B",
+     "08509202",
+     "PBS 36-B-3",
+     "08509302",
+     "PBS 42-B-3",
+     "08509402",
+     "PBS 48-B-3",
+     "08509502",
+     "PBS 36-B-HL",
+     "08509602",
+     "PBS 42-B-HL",
+     "08509702",
+     "PBS 48-B-HL"
+    ],
+    "replacement_sku": [
+     "44262002",
+     "58093002",
+     "40361010",
+     "44733001",
+     "50198002",
+     "50201003",
+     "50270003",
+     "58666001",
+     "59002001",
+     "64411001",
+     "58125001",
+     "58204004",
+     "50198004",
+     "59002002",
+     "64411002",
+     "59085002",
+     "50270001",
+     "58204005",
+     "58093004",
+     "50200001",
+     "59002003",
+     "59085001",
+     "64411003",
+     "58204001"
+    ],
+    "category": [],
+    "image": [
+     "https://productsearch.tpicorp.com/i/Fans/Industrial/IND_36-42-48_BD_PortableBlower/PB-B.jpg?width=300&height=300"
+    ],
+    "specs": [
+     "08211402 PBX-36-B ETL-CUS Belt Drive 36 Aluminum Rocker 1 6900 14000 / 360 1/2 120 500 120 8.0 1 SJT 12' 3 Conductor Black Housing 120",
+     "08211502 PBX-42-B ETL-CUS Belt Drive 42 Steel Rocker 1 10600 17500 / 420 3/4 120 430 120 11.0 1 SJT 12' 3 Conductor Black Housing 135",
+     "08211602 PBX-48-B ETL-CUS Belt Drive 48 Steel Rocker 1 14400 23500 / 550 1 120 390 120 15.0 1 SJT 12' 3 Conductor Black Housing 155",
+     "08508602 PB 36-B-3 ETL-CUS Belt Drive 36 Aluminum 1 6900 14000 / 360 1/2 240/480 500 240/480 2.3/1.1 3 Black Housing 127",
+     "08508702 PB 42-B-3 ETL-CUS Belt Drive 42 Steel 1 10600 17500 / 420 3/4 240/480 430 240/480 3.3/1.5 3 Black Housing 143",
+     "08508802 PB 48-B-3 ETL-CUS Belt Drive 48 Steel 1 14400 23500 / 550 1 240/480 390 240/480 3.8/1.9 3 Black Housing 164",
+     "08508902 PB 36-B-HL Belt Drive 36 Aluminum 1 6900 14000 / 360 1/2 120/240 500 120/240 7.8/3.9 1 Black Housing 135",
+     "08509002 PB 42-B-HL Belt Drive 42 Aluminum 1 10600 17500 / 420 3/4 120/240 430 120/240 10.8/5.4 1 Black Housing 150",
+     "08509102 PB 48-B-HL Belt Drive 48 Aluminum 1 14400 23500 / 550 1 120/240 390 120/240 13.2/6.6 1 Black Housing 173",
+     "08213302 PBXS 36-B ETL-CUS Belt Drive Swivel 36 Aluminum Rocker 1 6900 14000 / 360 1/2 120 500 120 8.0 1 SJT 12' 3 Conductor Black Housing 145",
+     "08213402 PBXS 42-B ETL-CUS Belt Drive Swivel 42 Steel Rocker 1 10600 17500 / 420 3/4 120 430 120 11.0 1 SJT 12' 3 Conductor Black Housing 160",
+     "08213502 PBXS 48-B ETL-CUS Belt Drive Swivel 48 Steel Rocker 1 14400 23500 / 550 1 120 390 120 15.0 1 SJT 12' 3 Conductor Black Housing 180",
+     "08509202 PBS 36-B-3 ETL-CUS Belt Drive Swivel 36 Aluminum 1 6900 14000 / 360 1/2 240/480 500 240/480 2.3/1.1 3 Black Housing 152",
+     "08509302 PBS 42-B-3 ETL-CUS Belt Drive Swivel 42 Steel 1 10600 17500 / 420 3/4 240/480 430 240/480 3.3/1.5 3 Black Housing 168",
+     "08509402 PBS 48-B-3 ETL-CUS Belt Drive Swivel 48 Steel 1 14400 23500 / 550 1 230/460 390 230/460 3.8/1.9 3 Black Housing 189",
+     "08509502 PBS 36-B-HL Belt Drive Swivel 36 Aluminum 1 6900 14000 / 360 1/2 120/240 500 120/240 7.8/3.9 1 Black Housing 160",
+     "08509602 PBS 42-B-HL Belt Drive Swivel 42 Aluminum 1 10600 17500 / 420 3/4 120/240 430 120/240 10.8/5.4 1 Black Housing 175",
+     "08509702 PBS 48-B-HL Belt Drive Swivel 48 Aluminum 1 14400 23500 / 550 1 120/240 390 120/240 13.2/6.6 1 Black Housing 198"
+    ],
+    "spec_sheet": [],
+    "submittal_tool": [],
+    "installation": [],
+    "manual": [],
+    "drawing_cad": [],
+    "certificate": [],
+    "sds": [],
+    "catalog": [],
+    "lifecycle": [],
+    "children": [
+     "08211402",
+     "08211502",
+     "08211602",
+     "08508602",
+     "08508702",
+     "08508802",
+     "08508902",
+     "08509002",
+     "08509102",
+     "08213302",
+     "08213402",
+     "08213502",
+     "08509202",
+     "08509302",
+     "08509402",
+     "08509502",
+     "08509602",
+     "08509702"
+    ],
+    "etim": [],
+    "description": [
+     "Comes in sizes 36”, 42”, and 48”",
+     "Rocker switch on 120V, Single Phase models",
+     "SJT type 3 conductor, 12’ long cord on 120V, Single Phase models / no cord on dual voltage models",
+     "4 paddle blade: 36\" PBX / PBS & HL have aluminum blade; 42\" & 48” PBX / PBS have steel blade",
+     "Spiral, wire front and rear guards",
+     "Corrosion and dent proof high density polyethylene housing",
+     "8” wheels (36” model), 10” wheels (42” & 48” models)",
+     "Swivel model rotates 125.5° in 22.5° increments and locks in place with a steel locking pin",
+     "External junction boxes on dual voltage models allow units to be wired for either voltage without removing guards",
+     "Hazardous location models have explosion proof motors, metal housings, and external junction boxes rated for Class I, Group D and Class II, Groups E, F, & G",
+     "Meets OSHA standards",
+     "1 year limited warranty",
+     "Made in U.S.A.",
+     "CFM measured 2 feet from face of fan",
+     "Products listed in this section are custom built and subject to 100% cancellation/restocking charges."
+    ],
+    "part_descriptions": [
+     "44262002 SWITCH",
+     "58093002 CORDSET",
+     "40361010 FAN BELT 4L460",
+     "44733001 BEARINGS (SET OF 2)",
+     "50198002 SHAFT 3/4 X 14\"",
+     "50201003 BLADE PULLEY 9 X 3/4",
+     "50270003 MOTOR PULLEY 2.75 X 5/8",
+     "58666001 BLADE",
+     "59002001 MOTOR 1/2 HP",
+     "64411001 FRONT/REAR GRILLE",
+     "58125001 WHEEL",
+     "58204004 MOTOR 1/2 HP 3PH",
+     "50198004 SHAFT 3/4 X 15\"",
+     "59002002 MOTOR 3/4 HP",
+     "64411002 FRON/REAR GRILLE",
+     "59085002 BLADE",
+     "50270001 MOTOR PULLEY 2.5 X 5/8",
+     "58204005 MOTOR 3/4 HP 3PH",
+     "58093004 CORDSET",
+     "50200001 BEARINGS",
+     "59002003 MOTOR 1 HP",
+     "59085001 BLADE",
+     "64411003 FRONT/REAR GUARD",
+     "58204001 MOTOR 1 HP 3PH"
+    ],
+    "install_guide": [],
+    "certificates": [],
+    "component_skus": [
+     "44262002",
+     "58093002",
+     "40361010",
+     "44733001",
+     "50198002",
+     "50201003",
+     "50270003",
+     "58666001",
+     "59002001",
+     "64411001",
+     "58125001",
+     "58204004",
+     "50198004",
+     "59002002",
+     "64411002",
+     "59085002",
+     "50270001",
+     "58204005",
+     "58093004",
+     "50200001",
+     "59002003",
+     "59085001",
+     "64411003",
+     "58204001"
+    ],
+    "part_images": [
+     "https://productsearch.tpicorp.com/i/Parts/Switches/44262002_20250403163338.png?width=100&height=100",
+     "https://productsearch.tpicorp.com/i/Parts/Cords/58093002_20230808141626.png?width=100&height=100",
+     "https://productsearch.tpicorp.com/i/Parts/Belts/40361010_20230809092756.png?width=100&height=100",
+     "https://productsearch.tpicorp.com/i/Parts/Bearings/44733001_20230808142431.png?width=100&height=100",
+     "https://productsearch.tpicorp.com/i/Parts/MISC Parts/50198002.png?width=100&height=100",
+     "https://productsearch.tpicorp.com/i/Parts/Blades/50201-003_20230501135757.jpg?width=100&height=100",
+     "https://productsearch.tpicorp.com/i/Parts/MISC Parts/50270003_20250403164455.png?width=100&height=100",
+     "https://productsearch.tpicorp.com/i/Parts/Blades/58666001_20230804140221.png?width=100&height=100",
+     "https://productsearch.tpicorp.com/i/Parts/Motors/59002001_20230802170717.png?width=100&height=100",
+     "https://productsearch.tpicorp.com/i/Parts/Grilles Guards/64411001_20230727142202.png?width=100&height=100",
+     "https://productsearch.tpicorp.com/i/Parts/Wheels/58125001_20240715163745.png?width=100&height=100",
+     "https://productsearch.tpicorp.com/i/Parts/Motors/58204004_20230807200352.png?width=100&height=100",
+     "https://productsearch.tpicorp.com/i/Parts/MISC Parts/50198004_20250403165706.png?width=100&height=100",
+     "https://productsearch.tpicorp.com/i/Parts/Motors/59002002_20230803082931.png?width=100&height=100",
+     "https://productsearch.tpicorp.com/i/Parts/Grilles Guards/64411002_20230727142202.png?width=100&height=100",
+     "https://productsearch.tpicorp.com/i/Parts/Blades/59085002_20230804140923.png?width=100&height=100",
+     "https://productsearch.tpicorp.com/i/Parts/MISC Parts/50270001_20250324104828.png?width=100&height=100",
+     "https://productsearch.tpicorp.com/i/Parts/Motors/58204005_20250324133039.png?width=100&height=100",
+     "https://productsearch.tpicorp.com/i/Parts/Cords/58093004_20230808142239.png?width=100&height=100",
+     "https://productsearch.tpicorp.com/i/Parts/MISC Parts/50200001_20250324111144.png?width=100&height=100",
+     "https://productsearch.tpicorp.com/i/Parts/Motors/59002003_20230808163518.png?width=100&height=100",
+     "https://productsearch.tpicorp.com/i/Parts/Blades/59085-001_20230501140511.jpg?width=100&height=100",
+     "https://productsearch.tpicorp.com/i/Parts/Grilles Guards/64411003_20230801090436.PNG?width=100&height=100",
+     "https://productsearch.tpicorp.com/i/Parts/Motors/58204001_20230807200513.png?width=100&height=100"
+    ]
+   },
+   "trace": {
+    "name": [
+     "read ok"
+    ],
+    "sku": [
+     "read ok"
+    ],
+    "technical_sku": [
+     "read ok"
+    ],
+    "replacement_sku": [
+     "read ok"
+    ],
+    "category": [],
+    "image": [
+     "read ok"
+    ],
+    "specs": [
+     "read ok"
+    ],
+    "spec_sheet": [
+     "read FAIL no matching HTML value"
+    ],
+    "submittal_tool": [
+     "read FAIL no matching HTML value"
+    ],
+    "installation": [
+     "read FAIL no matching HTML value"
+    ],
+    "manual": [
+     "read FAIL no matching HTML value"
+    ],
+    "drawing_cad": [
+     "read FAIL no matching HTML value"
+    ],
+    "certificate": [
+     "read FAIL no matching HTML value"
+    ],
+    "sds": [
+     "read FAIL no matching HTML value"
+    ],
+    "catalog": [
+     "read FAIL no matching HTML value"
+    ],
+    "lifecycle": [],
+    "children": [
+     "read ok"
+    ],
+    "etim": [],
+    "description": [
+     "read ok"
+    ],
+    "part_descriptions": [
+     "read ok"
+    ],
+    "install_guide": [
+     "read FAIL no matching HTML value"
+    ],
+    "certificates": [
+     "read FAIL no matching HTML value"
+    ],
+    "component_skus": [
+     "read ok"
+    ],
+    "part_images": [
+     "read ok"
+    ]
+   },
+   "family": {
+    "kind": "listed",
+    "children": [
+     {
+      "code": "",
+      "url": "08211402"
+     },
+     {
+      "code": "",
+      "url": "08211502"
+     },
+     {
+      "code": "",
+      "url": "08211602"
+     },
+     {
+      "code": "",
+      "url": "08508602"
+     },
+     {
+      "code": "",
+      "url": "08508702"
+     },
+     {
+      "code": "",
+      "url": "08508802"
+     },
+     {
+      "code": "",
+      "url": "08508902"
+     },
+     {
+      "code": "",
+      "url": "08509002"
+     },
+     {
+      "code": "",
+      "url": "08509102"
+     },
+     {
+      "code": "",
+      "url": "08213302"
+     },
+     {
+      "code": "",
+      "url": "08213402"
+     },
+     {
+      "code": "",
+      "url": "08213502"
+     },
+     {
+      "code": "",
+      "url": "08509202"
+     },
+     {
+      "code": "",
+      "url": "08509302"
+     },
+     {
+      "code": "",
+      "url": "08509402"
+     },
+     {
+      "code": "",
+      "url": "08509502"
+     },
+     {
+      "code": "",
+      "url": "08509602"
+     },
+     {
+      "code": "",
+      "url": "08509702"
+     }
+    ]
+   }
+  },
+  {
+   "url": "https://productsearch.tpicorp.com/Ventilation/workstation-fans/Industrial-Mounted/industrial-mounted-workstation-fans",
+   "variant": "TPI catalog detail",
+   "children_kind": "listed",
+   "fields": {
+    "name": [
+     "U-TE Series Industrial Mounted Workstation Fans"
+    ],
+    "sku": [
+     "59101001",
+     "BLADE",
+     "59101009",
+     "SWITCH",
+     "59101015",
+     "MOTOR",
+     "59101022",
+     "GRILL/GUARD",
+     "59101029",
+     "CORD",
+     "59101003",
+     "59101017",
+     "59101024",
+     "59101006",
+     "59101020",
+     "59101027",
+     "07986002",
+     "U-12-TE",
+     "07972802",
+     "U-18-TE",
+     "08540702",
+     "U-24-TE",
+     "08775502",
+     "U-24-TE-HV",
+     "08216102",
+     "U-12-TE-W",
+     "08216202",
+     "U-18-TE-W",
+     "08512402",
+     "PM-1",
+     "08512502",
+     "PM-1.5",
+     "08512602",
+     "PM-2",
+     "08512702",
+     "PM-2.5",
+     "08512802",
+     "PM-3",
+     "08215902",
+     "WCM-W-10",
+     "08216002",
+     "WCM-W-14"
+    ],
+    "technical_sku": [
+     "07986002",
+     "U-12-TE",
+     "07972802",
+     "U-18-TE",
+     "08540702",
+     "U-24-TE",
+     "08775502",
+     "U-24-TE-HV",
+     "08216102",
+     "U-12-TE-W",
+     "08216202",
+     "U-18-TE-W"
+    ],
+    "replacement_sku": [
+     "59101001",
+     "BLADE",
+     "59101009",
+     "SWITCH",
+     "59101015",
+     "MOTOR",
+     "59101022",
+     "GRILL/GUARD",
+     "59101029",
+     "CORD",
+     "59101003",
+     "59101017",
+     "59101024",
+     "59101006",
+     "59101020",
+     "59101027"
+    ],
+    "category": [],
+    "image": [
+     "https://productsearch.tpicorp.com/i/Fans/Industrial/IND_MountedWorkstation/U-TE-Series.jpg?width=300&height=300"
+    ],
+    "specs": [
+     "07986002 U-12-TE ETL-CUS Direct Drive 12 Aluminum Pull Chain 3 900 800 700 1400 / 50 1/12 120 1590 1380 1080 120 1.1 1 SJT 10' 3 Conductor Silver 15-1/4\" 14-1/2\" 9-1/2\" 13",
+     "07972802 U-18-TE ETL-CUS Direct Drive 18 Aluminum Pull Chain 3 1800 1500 1300 2900 / 125 1/8 120 1660 1550 1370 120 2.2 1 SJT 10' 3 Conductor Silver 21-1/2\" 20-1/2\" 10-1/2\" 20",
+     "08540702 U-24-TE ETL-CUS Direct Drive 24 Aluminum Pull Chain 3 2100 1900 1600 3500 / 150 1/8 120 1634 1484 1200 120 2.4 1 SJT 10' 3 Conductor Silver 27\" 26\" 10-1/2\" 23",
+     "08775502 U-24-TE-HV ETL-CUS Direct Drive 24 Aluminum Pull Chain 3 3800 3600 3400 6000 / 240 1/4 120 1100 950 800 120 2.7 1 SJT 10' 3 Conductor Silver 27\" 26\" 10-1/2\" 25",
+     "08216102 U-12-TE-W ETL-CUS Direct Drive 12 Aluminum Pull Chain 3 900 800 700 1400 / 50 1/12 120 1590 1380 1080 120 1.1 1 SJT 10' 3 Conductor Silver ---- ---- ---- 20",
+     "08216202 U-18-TE-W ETL-CUS Direct Drive 18 Aluminum Pull Chain 3 1800 1500 1300 2900 / 125 1/8 120 1660 1550 1370 120 2.2 1 SJT 10' 3 Conductor Silver ---- ---- ---- 20"
+    ],
+    "spec_sheet": [],
+    "submittal_tool": [],
+    "installation": [],
+    "manual": [],
+    "drawing_cad": [],
+    "certificate": [],
+    "sds": [],
+    "catalog": [],
+    "lifecycle": [],
+    "children": [
+     "07986002",
+     "07972802",
+     "08540702",
+     "08775502",
+     "08216102",
+     "08216202"
+    ],
+    "etim": [],
+    "description": [
+     "Pull chain switch",
+     "Head rotates 360° vertically and horizontally",
+     "Coated steel guards",
+     "SJT type 3 conductor, 10’ long cord",
+     "Steel hub/spider aluminum paddle blades",
+     "Mount with one bolt or lag screw to walls, ceilings, work benches, machines or any surface.",
+     "Meets OSHA standards / 1 Year limited warranty",
+     "CFM measured 2 feet from face of fan",
+     "Imported to TPI specifications",
+     "Can be used in outdoor semi-protected applications."
+    ],
+    "part_descriptions": [
+     "08512402 PM-1 Pipe Mounting Adaptor",
+     "08512502 PM-1.5 Pipe Mounting Adaptor",
+     "08512602 PM-2 Pipe Mounting Adaptor",
+     "08512702 PM-2.5 Pipe Mounting Adaptor",
+     "08512802 PM-3 Pipe Mounting Adaptor",
+     "08215902 WCM-W-10 WORKSTATION MOUNTING ARM, 6\" - 10\"",
+     "08216002 WCM-W-14 WORKSTATION MOUNTING ARM, 10\" - 14\""
+    ],
+    "install_guide": [],
+    "certificates": [],
+    "component_skus": [
+     "59101001",
+     "BLADE",
+     "59101009",
+     "SWITCH",
+     "59101015",
+     "MOTOR",
+     "59101022",
+     "GRILL/GUARD",
+     "59101029",
+     "CORD",
+     "59101003",
+     "59101017",
+     "59101024",
+     "59101006",
+     "59101020",
+     "59101027",
+     "08512402",
+     "PM-1",
+     "08512502",
+     "PM-1.5",
+     "08512602",
+     "PM-2",
+     "08512702",
+     "PM-2.5",
+     "08512802",
+     "PM-3",
+     "08215902",
+     "WCM-W-10",
+     "08216002",
+     "WCM-W-14"
+    ],
+    "part_images": [
+     "https://productsearch.tpicorp.com/i/Parts/Blades/59101001_20230808144920.png?width=100&height=100",
+     "https://productsearch.tpicorp.com/i/Parts/Switches/59101009_20230809101232.png?width=100&height=100",
+     "https://productsearch.tpicorp.com/i/Parts/Motors/59101015_20230817132102.png?width=100&height=100",
+     "https://productsearch.tpicorp.com/i/Parts/Grilles Guards/59101022_20230807204629.png?width=100&height=100",
+     "https://productsearch.tpicorp.com/i/Parts/Cords/59101029_20230816113547.png?width=100&height=100",
+     "https://productsearch.tpicorp.com/i/Parts/Blades/59101003_20230808145328.png?width=100&height=100",
+     "https://productsearch.tpicorp.com/i/Parts/Motors/59101017_20230817132102.png?width=100&height=100",
+     "https://productsearch.tpicorp.com/i/Parts/Grilles Guards/59101024_20230807204629.png?width=100&height=100",
+     "https://productsearch.tpicorp.com/i/Parts/Blades/59101006_20230808144432.png?width=100&height=100",
+     "https://productsearch.tpicorp.com/i/Parts/Motors/59101020_20230817132550.png?width=100&height=100",
+     "https://productsearch.tpicorp.com/i/Parts/Grilles Guards/59101027_20230807204629.png?width=100&height=100"
+    ]
+   },
+   "trace": {
+    "name": [
+     "read ok"
+    ],
+    "sku": [
+     "read ok"
+    ],
+    "technical_sku": [
+     "read ok"
+    ],
+    "replacement_sku": [
+     "read ok"
+    ],
+    "category": [],
+    "image": [
+     "read ok"
+    ],
+    "specs": [
+     "read ok"
+    ],
+    "spec_sheet": [
+     "read FAIL no matching HTML value"
+    ],
+    "submittal_tool": [
+     "read FAIL no matching HTML value"
+    ],
+    "installation": [
+     "read FAIL no matching HTML value"
+    ],
+    "manual": [
+     "read FAIL no matching HTML value"
+    ],
+    "drawing_cad": [
+     "read FAIL no matching HTML value"
+    ],
+    "certificate": [
+     "read FAIL no matching HTML value"
+    ],
+    "sds": [
+     "read FAIL no matching HTML value"
+    ],
+    "catalog": [
+     "read FAIL no matching HTML value"
+    ],
+    "lifecycle": [],
+    "children": [
+     "read ok"
+    ],
+    "etim": [],
+    "description": [
+     "read ok"
+    ],
+    "part_descriptions": [
+     "read ok"
+    ],
+    "install_guide": [
+     "read FAIL no matching HTML value"
+    ],
+    "certificates": [
+     "read FAIL no matching HTML value"
+    ],
+    "component_skus": [
+     "read ok"
+    ],
+    "part_images": [
+     "read ok"
+    ]
+   },
+   "family": {
+    "kind": "listed",
+    "children": [
+     {
+      "code": "",
+      "url": "07986002"
+     },
+     {
+      "code": "",
+      "url": "07972802"
+     },
+     {
+      "code": "",
+      "url": "08540702"
+     },
+     {
+      "code": "",
+      "url": "08775502"
+     },
+     {
+      "code": "",
+      "url": "08216102"
+     },
+     {
+      "code": "",
+      "url": "08216202"
+     }
+    ]
+   }
+  },
+  {
+   "url": "https://productsearch.tpicorp.com/heating/hazardous-location-and-washdown/5500/product-specifications-and-standard-washdown-models",
+   "variant": "TPI catalog detail",
+   "children_kind": "listed",
+   "fields": {
+    "name": [
+     "5500/WD Series Washdown Fan Forced Unit Heater"
+    ],
+    "sku": [
+     "07131302",
+     "H1H5505T",
+     "07130402",
+     "F1F5503T",
+     "07130502",
+     "F3F5503T",
+     "07130602",
+     "H1H5503T",
+     "07130702",
+     "H3H5503T",
+     "07130802",
+     "G1G5503T",
+     "07130902",
+     "P3P5503T",
+     "07131102",
+     "F1F5505T",
+     "07131202",
+     "F3F5505T",
+     "07131402",
+     "H3H5505T",
+     "07131502",
+     "G1G5505T",
+     "07131602",
+     "P3P5505T",
+     "07131802",
+     "F1F5507T",
+     "07131902",
+     "F3F5507T",
+     "07132002",
+     "H1H5507T",
+     "07132102",
+     "H3H5507T",
+     "07132202",
+     "G1G5507T",
+     "07132302",
+     "P3P5507T",
+     "07132502",
+     "F1F5510T",
+     "07132602",
+     "F3F5510T",
+     "07132702",
+     "H1H5510T",
+     "07132802",
+     "H3H5510T",
+     "07132902",
+     "G1G5510T",
+     "07133002",
+     "P3P5510T",
+     "07133902",
+     "F1F5515T",
+     "07134002",
+     "F3F5515T",
+     "07134102",
+     "H1H5515T",
+     "07134202",
+     "H3H5515T",
+     "07134402",
+     "P3P5515T",
+     "07134602",
+     "F3F5520T",
+     "07134702",
+     "H3H5520T",
+     "07134802",
+     "P3P5520T",
+     "07135002",
+     "F3F5525T",
+     "07135102",
+     "H3H5525T",
+     "07135202",
+     "P3P5525T",
+     "07135402",
+     "F3F5530T",
+     "07135502",
+     "H3H5530T",
+     "07135602",
+     "P3P5530T",
+     "07136002",
+     "P3P5540T",
+     "07136402",
+     "P3P5548T",
+     "07136702",
+     "A5520",
+     "07136802",
+     "P5520/PMK",
+     "07136902",
+     "P5550/PMK",
+     "07137002",
+     "H5520/HMK",
+     "07137102",
+     "H5550/HMK",
+     "07137202",
+     "W5520/WMK",
+     "07137302",
+     "W5550/WMK",
+     "05349702",
+     "TP518",
+     "05349802",
+     "TP520",
+     "43507001",
+     "64044001",
+     "64045001",
+     "64046001",
+     "64047001",
+     "63693004",
+     "63693001",
+     "63693002",
+     "63693003",
+     "63693005",
+     "63693006",
+     "63693007",
+     "63693008"
+    ],
+    "technical_sku": [
+     "07131302",
+     "H1H5505T",
+     "07130402",
+     "F1F5503T",
+     "07130502",
+     "F3F5503T",
+     "07130602",
+     "H1H5503T",
+     "07130702",
+     "H3H5503T",
+     "07130802",
+     "G1G5503T",
+     "07130902",
+     "P3P5503T",
+     "07131102",
+     "F1F5505T",
+     "07131202",
+     "F3F5505T",
+     "07131402",
+     "H3H5505T",
+     "07131502",
+     "G1G5505T",
+     "07131602",
+     "P3P5505T",
+     "07131802",
+     "F1F5507T",
+     "07131902",
+     "F3F5507T",
+     "07132002",
+     "H1H5507T",
+     "07132102",
+     "H3H5507T",
+     "07132202",
+     "G1G5507T",
+     "07132302",
+     "P3P5507T",
+     "07132502",
+     "F1F5510T",
+     "07132602",
+     "F3F5510T",
+     "07132702",
+     "H1H5510T",
+     "07132802",
+     "H3H5510T",
+     "07132902",
+     "G1G5510T",
+     "07133002",
+     "P3P5510T",
+     "07133902",
+     "F1F5515T",
+     "07134002",
+     "F3F5515T",
+     "07134102",
+     "H1H5515T",
+     "07134202",
+     "H3H5515T",
+     "07134402",
+     "P3P5515T",
+     "07134602",
+     "F3F5520T",
+     "07134702",
+     "H3H5520T",
+     "07134802",
+     "P3P5520T",
+     "07135002",
+     "F3F5525T",
+     "07135102",
+     "H3H5525T",
+     "07135202",
+     "P3P5525T",
+     "07135402",
+     "F3F5530T",
+     "07135502",
+     "H3H5530T",
+     "07135602",
+     "P3P5530T",
+     "07136002",
+     "P3P5540T",
+     "07136402",
+     "P3P5548T"
+    ],
+    "replacement_sku": [
+     "43507001",
+     "64044001",
+     "64045001",
+     "64046001",
+     "64047001",
+     "63693004",
+     "63693001",
+     "63693002",
+     "63693003",
+     "63693005",
+     "63693006",
+     "63693007",
+     "63693008"
+    ],
+    "category": [],
+    "image": [
+     "https://productsearch.tpicorp.com/i/Heat/Heater_Unit/WD5500/Screen_Shot_2020-12-09_at_11.35.26_AM.png?width=300&height=300"
+    ],
+    "specs": [
+     "07131302 H1H5505T ETL-CUS 5 240 20.8 1 17100 40 400 20 24 6 58",
+     "07130402 F1F5503T ETL-CUS 3.3 208 15.9 1 11200 26 400 20 24 6 58",
+     "07130502 F3F5503T ETL-CUS 3.3 208 9.160 3 11200 26 400 20 24 6 58",
+     "07130602 H1H5503T ETL-CUS 3.3 240 13.7 1 11200 26 400 20 24 6 58",
+     "07130702 H3H5503T ETL-CUS 3.3 240 7.93 3 11200 26 400 20 24 6 58",
+     "07130802 G1G5503T ETL-CUS 3.3 277 11.9 1 11200 26 400 20 24 6 58",
+     "07130902 P3P5503T ETL-CUS 3.3 480 4 3 11200 26 400 20 24 6 58",
+     "07131102 F1F5505T ETL-CUS 5 208 24.1 1 17100 40 400 20 24 6 58",
+     "07131202 F3F5505T ETL-CUS 5 208 13.87 3 17100 40 400 20 24 6 58",
+     "07131402 H3H5505T ETL-CUS 5 240 12.1 3 17100 40 400 20 24 6 58",
+     "07131502 G1G5505T ETL-CUS 5 277 18.1 1 17100 40 400 20 24 6 58",
+     "07131602 P3P5505T ETL-CUS 5 480 6.1 3 17100 40 400 20 24 6 58",
+     "07131802 F1F5507T ETL-CUS 7.5 208 36.1 1 25600 60 400 20 24 6 58",
+     "07131902 F3F5507T ETL-CUS 7.5 208 20.8 3 25600 60 400 20 24 6 58",
+     "07132002 H1H5507T ETL-CUS 7.5 240 31.3 1 25600 60 400 20 24 6 58",
+     "07132102 H3H5507T ETL-CUS 7.5 240 13.1 3 25600 60 400 20 24 6 58",
+     "07132202 G1G5507T ETL-CUS 7.5 277 27.1 1 25600 60 400 20 24 6 58",
+     "07132302 P3P5507T ETL-CUS 7.5 480 9.1 3 25600 60 400 20 24 6 58",
+     "07132502 F1F5510T ETL-CUS 10 208 47.8 1 34130 45 700 28 24 6 64",
+     "07132602 F3F5510T ETL-CUS 10 208 27.7 3 34130 45 700 28 24 6 64",
+     "07132702 H1H5510T ETL-CUS 10 240 41.2 1 34130 45 700 28 24 6 64",
+     "07132802 H3H5510T ETL-CUS 10 240 24.1 3 34130 45 700 28 24 6 64",
+     "07132902 G1G5510T ETL-CUS 10 277 36.1 1 34130 45 700 28 24 6 64",
+     "07133002 P3P5510T ETL-CUS 10 480 12.1 3 34130 45 700 28 24 6 64",
+     "07133902 F1F5515T ETL-CUS 15 208 72.1 1 51200 68 700 28 24 6 64",
+     "07134002 F3F5515T ETL-CUS 15 208 41.7 3 51200 68 700 28 24 6 64",
+     "07134102 H1H5515T ETL-CUS 15 240 62.5 1 51200 68 700 28 24 6 64",
+     "07134202 H3H5515T ETL-CUS 15 240 36.1 3 51200 68 700 28 24 6 64",
+     "07134402 P3P5515T ETL-CUS 15 480 18.1 3 51200 68 700 28 24 6 64",
+     "07134602 F3F5520T ETL-CUS 20 208 55.6 3 68260 45 1400 35 24 6 92",
+     "07134702 H3H5520T ETL-CUS 20 240 48.2 3 68260 45 1400 35 24 6 92",
+     "07134802 P3P5520T ETL-CUS 20 480 24.1 3 68260 45 1400 35 24 6 92",
+     "07135002 F3F5525T ETL-CUS 25 208 69.5 3 85323 56 1400 35 24 6 92",
+     "07135102 H3H5525T ETL-CUS 25 240 60.2 3 85323 56 1400 35 24 6 92",
+     "07135202 P3P5525T ETL-CUS 25 480 30.1 3 85323 56 1400 35 24 6 92",
+     "07135402 F3F5530T ETL-CUS 30 208 83.4 3 102390 68 1400 35 24 6 92",
+     "07135502 H3H5530T ETL-CUS 30 240 72.3 3 102390 68 1400 35 24 6 92",
+     "07135602 P3P5530T ETL-CUS 30 480 36.1 3 102390 68 1400 35 24 6 92",
+     "07136002 P3P5540T ETL-CUS 40 480 48.2 3 136520 70 1800 42 24 6 126",
+     "07136402 P3P5548T ETL-CUS 48 480 57.8 3 163824 84 1800 42 24 6 126"
+    ],
+    "spec_sheet": [],
+    "submittal_tool": [
+     "https://productsearch.tpicorp.com/heating/hazardous-location-and-washdown/5500/product-specifications-and-standard-washdown-models?submittal=true"
+    ],
+    "installation": [],
+    "manual": [
+     "https://www.tpicorp.com/uploads/2/2/3/3/22337256/5500_wd_series_-_9843.pdf"
+    ],
+    "drawing_cad": [
+     "https://productsearch.tpicorp.com/d/Heat/Hazardous_LocationWashdown/5500 Series.pdf"
+    ],
+    "certificate": [],
+    "sds": [],
+    "catalog": [],
+    "lifecycle": [],
+    "children": [
+     "07131302",
+     "07130402",
+     "07130502",
+     "07130602",
+     "07130702",
+     "07130802",
+     "07130902",
+     "07131102",
+     "07131202",
+     "07131402",
+     "07131502",
+     "07131602",
+     "07131802",
+     "07131902",
+     "07132002",
+     "07132102",
+     "07132202",
+     "07132302",
+     "07132502",
+     "07132602",
+     "07132702",
+     "07132802",
+     "07132902",
+     "07133002",
+     "07133902",
+     "07134002",
+     "07134102",
+     "07134202",
+     "07134402",
+     "07134602",
+     "07134702",
+     "07134802",
+     "07135002",
+     "07135102",
+     "07135202",
+     "07135402",
+     "07135502",
+     "07135602",
+     "07136002",
+     "07136402"
+    ],
+    "etim": [],
+    "description": [
+     "Heavy-duty 304 16 gauge stainless steel shroud",
+     "316 stainless construction available",
+     "Nema 4x non-metallic control panel",
+     "24-Volt control",
+     "3-position switch (off-heat-fan)",
+     "Capillary thermostat with stainless steel sensor",
+     "Automatic reset thermal cutout",
+     "Totally enclosed U.L. listed motor",
+     "Pilot light (power on indicator)",
+     "Stainless steel finned tubular element. Constructed of 304 or 316 stainless rod and fins",
+     "Control panel on bottom of unit for ease of installation and service",
+     "Disconnect switch with enclosure door interlock",
+     "Front grill rotates to direct airflow",
+     "Single-point power connection",
+     "Aluminum Fan Blade",
+     "Epoxy painted cold roll steel model available, consult factory",
+     "Meets all U.L., NEC, and OSHA requirements (when installed as directed)",
+     "Corrosion-resistant in high humidity and watersaturated areas (for areas where corrosion resistance is needed in non-explosive areas, contact factory for heater applications and optional materials)",
+     "Thermostat temp range: 40°-110°F",
+     "Made in U.S.A."
+    ],
+    "part_descriptions": [
+     "07136702 A5520 Mounting Bracket Kit Stainless Steel",
+     "07136802 P5520/PMK Pipe Mount Bracket Gray",
+     "07136902 P5550/PMK Pipe Mount Bracket Gray",
+     "07137002 H5520/HMK Hanging Bracket Gray",
+     "07137102 H5550/HMK Hanging Bracket Gray",
+     "07137202 W5520/WMK Wall Mounting Bracket Kit Gray",
+     "07137302 W5550/WMK Wall Mounting Bracket Kit Gray",
+     "05349702 TP518 C-UL-US 22/25 30°F -110°F 1 Stage SPDT Heat or Cool Gray Housing",
+     "05349802 TP520 C-UL-US 22/25 30°F - 110°F 2 Stage SPDT/SPDT Heat or Cool Gray Housing",
+     "43507001 KNOB FOR THERMOSTAT",
+     "64044001 INLET GUARD 3KW - 7.5KW",
+     "64045001 INLET GUARD 10KW - 15KW",
+     "64046001 INLET GUARD 20KW - 30KW",
+     "64047001 INLET GUARD 20KW - 30KW",
+     "63693004 OUTLET GRILL 18 INCH 40KW - 48KW",
+     "63693001 OUTLET GRILL 12 INCH 3KW - 7.5KW",
+     "63693002 OUTLET GRILL 14 INCH 10KW - 15KW",
+     "63693003 OUTLET GRILL 16 INCH 20KW - 30KW",
+     "63693005 OUTLET GRILL 12 INCH 3KW - 7.5KW",
+     "63693006 OUTLET GRILL 14 INCH 10KW - 15KW",
+     "63693007 OUTLET GRILL 16 INCH 20KW - 30KW",
+     "63693008 OUTLET GRILL 18 INCH 40KW - 48KW"
+    ],
+    "install_guide": [
+     "https://www.tpicorp.com/uploads/2/2/3/3/22337256/5500_wd_series_-_9843.pdf"
+    ],
+    "certificates": [],
+    "component_skus": [
+     "07136702",
+     "A5520",
+     "07136802",
+     "P5520/PMK",
+     "07136902",
+     "P5550/PMK",
+     "07137002",
+     "H5520/HMK",
+     "07137102",
+     "H5550/HMK",
+     "07137202",
+     "W5520/WMK",
+     "07137302",
+     "W5550/WMK",
+     "05349702",
+     "TP518",
+     "05349802",
+     "TP520",
+     "43507001",
+     "64044001",
+     "64045001",
+     "64046001",
+     "64047001",
+     "63693004",
+     "63693001",
+     "63693002",
+     "63693003",
+     "63693005",
+     "63693006",
+     "63693007",
+     "63693008"
+    ],
+    "part_images": [
+     "https://productsearch.tpicorp.com/i/Thermostat/TP/TP-Series-Database.jpg?width=100&height=100",
+     "https://productsearch.tpicorp.com/i/Parts/image-coming-soon.jpg?width=100&height=100",
+     "https://productsearch.tpicorp.com/i/Parts/Grilles Guards/64044001_20240313170002.png?width=100&height=100",
+     "https://productsearch.tpicorp.com/i/Parts/Grilles Guards/64045001_20240313165915.png?width=100&height=100",
+     "https://productsearch.tpicorp.com/i/Parts/Grilles Guards/64046001_20240312130153.png?width=100&height=100",
+     "https://productsearch.tpicorp.com/i/Parts/Grilles Guards/64047001_20240312130120.png?width=100&height=100",
+     "https://productsearch.tpicorp.com/i/Parts/Grilles Guards/63693004_20231013165326.png?width=100&height=100",
+     "https://productsearch.tpicorp.com/i/Parts/Grilles Guards/63693001_20231013165118.png?width=100&height=100",
+     "https://productsearch.tpicorp.com/i/Parts/Grilles Guards/63693003_20231013165249.png?width=100&height=100",
+     "https://productsearch.tpicorp.com/i/Parts/Grilles Guards/63693005_20231013165202.png?width=100&height=100",
+     "https://productsearch.tpicorp.com/i/Parts/Grilles Guards/63693008_20231013165349.png?width=100&height=100"
+    ]
+   },
+   "trace": {
+    "name": [
+     "read ok"
+    ],
+    "sku": [
+     "read ok"
+    ],
+    "technical_sku": [
+     "read ok"
+    ],
+    "replacement_sku": [
+     "read ok"
+    ],
+    "category": [],
+    "image": [
+     "read ok"
+    ],
+    "specs": [
+     "read ok"
+    ],
+    "spec_sheet": [
+     "read FAIL no matching HTML value"
+    ],
+    "submittal_tool": [
+     "read ok"
+    ],
+    "installation": [
+     "read FAIL no matching HTML value"
+    ],
+    "manual": [
+     "read ok"
+    ],
+    "drawing_cad": [
+     "read ok"
+    ],
+    "certificate": [
+     "read FAIL no matching HTML value"
+    ],
+    "sds": [
+     "read FAIL no matching HTML value"
+    ],
+    "catalog": [
+     "read FAIL no matching HTML value"
+    ],
+    "lifecycle": [],
+    "children": [
+     "read ok"
+    ],
+    "etim": [],
+    "description": [
+     "read ok"
+    ],
+    "part_descriptions": [
+     "read ok"
+    ],
+    "install_guide": [
+     "read ok"
+    ],
+    "certificates": [
+     "read FAIL no matching HTML value"
+    ],
+    "component_skus": [
+     "read ok"
+    ],
+    "part_images": [
+     "read ok"
+    ]
+   },
+   "family": {
+    "kind": "listed",
+    "children": [
+     {
+      "code": "",
+      "url": "07131302"
+     },
+     {
+      "code": "",
+      "url": "07130402"
+     },
+     {
+      "code": "",
+      "url": "07130502"
+     },
+     {
+      "code": "",
+      "url": "07130602"
+     },
+     {
+      "code": "",
+      "url": "07130702"
+     },
+     {
+      "code": "",
+      "url": "07130802"
+     },
+     {
+      "code": "",
+      "url": "07130902"
+     },
+     {
+      "code": "",
+      "url": "07131102"
+     },
+     {
+      "code": "",
+      "url": "07131202"
+     },
+     {
+      "code": "",
+      "url": "07131402"
+     },
+     {
+      "code": "",
+      "url": "07131502"
+     },
+     {
+      "code": "",
+      "url": "07131602"
+     },
+     {
+      "code": "",
+      "url": "07131802"
+     },
+     {
+      "code": "",
+      "url": "07131902"
+     },
+     {
+      "code": "",
+      "url": "07132002"
+     },
+     {
+      "code": "",
+      "url": "07132102"
+     },
+     {
+      "code": "",
+      "url": "07132202"
+     },
+     {
+      "code": "",
+      "url": "07132302"
+     },
+     {
+      "code": "",
+      "url": "07132502"
+     },
+     {
+      "code": "",
+      "url": "07132602"
+     },
+     {
+      "code": "",
+      "url": "07132702"
+     },
+     {
+      "code": "",
+      "url": "07132802"
+     },
+     {
+      "code": "",
+      "url": "07132902"
+     },
+     {
+      "code": "",
+      "url": "07133002"
+     },
+     {
+      "code": "",
+      "url": "07133902"
+     },
+     {
+      "code": "",
+      "url": "07134002"
+     },
+     {
+      "code": "",
+      "url": "07134102"
+     },
+     {
+      "code": "",
+      "url": "07134202"
+     },
+     {
+      "code": "",
+      "url": "07134402"
+     },
+     {
+      "code": "",
+      "url": "07134602"
+     },
+     {
+      "code": "",
+      "url": "07134702"
+     },
+     {
+      "code": "",
+      "url": "07134802"
+     },
+     {
+      "code": "",
+      "url": "07135002"
+     },
+     {
+      "code": "",
+      "url": "07135102"
+     },
+     {
+      "code": "",
+      "url": "07135202"
+     },
+     {
+      "code": "",
+      "url": "07135402"
+     },
+     {
+      "code": "",
+      "url": "07135502"
+     },
+     {
+      "code": "",
+      "url": "07135602"
+     },
+     {
+      "code": "",
+      "url": "07136002"
+     },
+     {
+      "code": "",
+      "url": "07136402"
+     }
+    ]
+   }
+  },
+  {
+   "url": "https://productsearch.tpicorp.com/heating/unit-heaters/2600/2600-series-downflow-unit-heater",
+   "variant": "TPI catalog detail",
+   "children_kind": "listed",
+   "fields": {
+    "name": [
+     "2600 Series Downflow Style Unit Heater"
+    ],
+    "sku": [
+     "07157502",
+     "F1F2605CA1",
+     "07157802",
+     "F3F2605CA1",
+     "07157602",
+     "H1H2605CA1",
+     "07157902",
+     "H3H2605CA1",
+     "07157702",
+     "G1G2605CA1",
+     "07158002",
+     "P3P2605CA1",
+     "07158202",
+     "F1F2607CA1",
+     "07158502",
+     "F3F2607CA1",
+     "07158302",
+     "H1H2607CA1",
+     "07158602",
+     "H3H2607CA1",
+     "07158402",
+     "G1G2607CA1",
+     "07158702",
+     "P3P2607CA1",
+     "07158902",
+     "F1F2610CA1",
+     "07159202",
+     "F3F2610CA1",
+     "07159002",
+     "H1H2610CA1",
+     "07159302",
+     "H3H2610CA1",
+     "07159102",
+     "G1G2610CA1",
+     "07159402",
+     "P3P2610CA1",
+     "07159602",
+     "F3F2615CA1",
+     "07159702",
+     "H3H2615CA1",
+     "07159802",
+     "P3P2615CA1",
+     "07160002",
+     "H3H2620CA1",
+     "07160102",
+     "P3P2620CA1",
+     "07175102",
+     "F3F2625CA1",
+     "07175202",
+     "H3H2625CA1",
+     "07175302",
+     "P3P2625CA1",
+     "07175502",
+     "F3F2630CA1",
+     "07175602",
+     "H3H2630CA1",
+     "07175702",
+     "P3P2630CA1",
+     "07175902",
+     "F3F2640CA1",
+     "07176002",
+     "H3H2640CA1",
+     "07176102",
+     "P3P2640CA1",
+     "07176302",
+     "F3F2650CA1",
+     "07176402",
+     "H3H2650CA1",
+     "07176502",
+     "P3P2650CA1",
+     "05239802",
+     "L00E-01",
+     "06926302",
+     "FSW5112",
+     "07177502",
+     "A1600",
+     "07177602",
+     "A1601",
+     "07177902",
+     "D1602",
+     "07178002",
+     "D1612",
+     "07178102",
+     "D1600",
+     "07178202",
+     "D1610",
+     "07178302",
+     "D1603",
+     "07178402",
+     "D1613"
+    ],
+    "technical_sku": [
+     "07157502",
+     "F1F2605CA1",
+     "07157802",
+     "F3F2605CA1",
+     "07157602",
+     "H1H2605CA1",
+     "07157902",
+     "H3H2605CA1",
+     "07157702",
+     "G1G2605CA1",
+     "07158002",
+     "P3P2605CA1",
+     "07158202",
+     "F1F2607CA1",
+     "07158502",
+     "F3F2607CA1",
+     "07158302",
+     "H1H2607CA1",
+     "07158602",
+     "H3H2607CA1",
+     "07158402",
+     "G1G2607CA1",
+     "07158702",
+     "P3P2607CA1",
+     "07158902",
+     "F1F2610CA1",
+     "07159202",
+     "F3F2610CA1",
+     "07159002",
+     "H1H2610CA1",
+     "07159302",
+     "H3H2610CA1",
+     "07159102",
+     "G1G2610CA1",
+     "07159402",
+     "P3P2610CA1",
+     "07159602",
+     "F3F2615CA1",
+     "07159702",
+     "H3H2615CA1",
+     "07159802",
+     "P3P2615CA1",
+     "07160002",
+     "H3H2620CA1",
+     "07160102",
+     "P3P2620CA1",
+     "07175102",
+     "F3F2625CA1",
+     "07175202",
+     "H3H2625CA1",
+     "07175302",
+     "P3P2625CA1",
+     "07175502",
+     "F3F2630CA1",
+     "07175602",
+     "H3H2630CA1",
+     "07175702",
+     "P3P2630CA1",
+     "07175902",
+     "F3F2640CA1",
+     "07176002",
+     "H3H2640CA1",
+     "07176102",
+     "P3P2640CA1",
+     "07176302",
+     "F3F2650CA1",
+     "07176402",
+     "H3H2650CA1",
+     "07176502",
+     "P3P2650CA1"
+    ],
+    "replacement_sku": [],
+    "category": [],
+    "image": [
+     "https://productsearch.tpicorp.com/i/Heat/Heater_Unit/2600/2600.jpg?width=300&height=300"
+    ],
+    "specs": [
+     "07157502 F1F2605CA1 ETL-CUS 5 208 24.03 1 24 17065 490 34 10 6 Grey 75",
+     "07157802 F3F2605CA1 ETL-CUS 5 208 13.89 3 24 17065 490 34 10 6 Grey 75",
+     "07157602 H1H2605CA1 ETL-CUS 5 240 20.83 1 24 17065 490 34 10 6 Grey 75",
+     "07157902 H3H2605CA1 ETL-CUS 5 240 12.04 3 24 17065 490 34 10 6 Grey 75",
+     "07157702 G1G2605CA1 ETL-CUS 5 277 18.05 1 24 17065 490 34 10 6 Grey 75",
+     "07158002 P3P2605CA1 ETL-CUS 5 480 6.02 3 24 17065 490 34 10 6 Grey 75",
+     "07158202 F1F2607CA1 ETL-CUS 7.5 208 36.05 1 24 25598 560 45 10 6 Grey 75",
+     "07158502 F3F2607CA1 ETL-CUS 7.5 208 21.4 3 120 25598 560 45 10 6 Grey 75",
+     "07158302 H1H2607CA1 ETL-CUS 7.5 240 31.25 1 24 25598 560 45 10 6 Grey 75",
+     "07158602 H3H2607CA1 ETL-CUS 7.5 240 18.06 3 24 25598 560 45 10 6 Grey 75",
+     "07158402 G1G2607CA1 ETL-CUS 7.5 277 27.07 1 24 25598 560 45 10 6 Grey 75",
+     "07158702 P3P2607CA1 ETL-CUS 7.5 480 9.03 3 24 25598 560 45 10 6 Grey 75",
+     "07158902 F1F2610CA1 ETL-CUS 10 208 48.07 1 24 34130 1200 26 22 6 Grey 75",
+     "07159202 F3F2610CA1 ETL-CUS 10 208 28.1 3 24 34130 1200 26 22 6 Grey 75",
+     "07159002 H1H2610CA1 ETL-CUS 10 240 42.2 1 24 34130 1200 26 22 6 Grey 75",
+     "07159302 H3H2610CA1 ETL-CUS 10 240 24.08 3 24 34130 1200 26 22 6 Grey 75",
+     "07159102 G1G2610CA1 ETL-CUS 10 277 36.1 1 24 34130 1200 26 22 6 Grey 75",
+     "07159402 P3P2610CA1 ETL-CUS 10 480 12.04 3 24 34130 1200 26 22 6 Grey 75",
+     "07159602 F3F2615CA1 ETL-CUS 15 208 41.68 3 24 51195 1200 39 20 6 Grey 75",
+     "07159702 H3H2615CA1 ETL-CUS 15 240 36.12 3 24 51195 1200 39 20 6 Grey 75",
+     "07159802 P3P2615CA1 ETL-CUS 15 480 18.06 3 24 51195 1200 39 20 6 Grey 75",
+     "07160002 H3H2620CA1 ETL-CUS 19.4 240 48.16 3 24 68260 1200 52 18 6 Grey 75",
+     "07160102 P3P2620CA1 ETL-CUS 20 480 24.08 3 24 68260 1200 52 18 6 Grey 75",
+     "07175102 F3F2625CA1 ETL-CUS 25 208 69.48 3 24 85325 3300 24 32 6 Grey 175",
+     "07175202 H3H2625CA1 ETL-CUS 25 240 60.21 3 24 85325 3300 24 32 6 Grey 175",
+     "07175302 P3P2625CA1 ETL-CUS 25 480 30.1 3 24 85325 3300 24 32 6 Grey 175",
+     "07175502 F3F2630CA1 ETL-CUS 30 208 83.37 3 24 102390 3300 29 30 6 Grey 175",
+     "07175602 H3H2630CA1 ETL-CUS 30 240 72.25 3 24 102390 3300 29 30 6 Grey 175",
+     "07175702 P3P2630CA1 ETL-CUS 30 480 36.12 3 24 102390 3300 29 30 6 Grey 175",
+     "07175902 F3F2640CA1 ETL-CUS 40 208 111.17 3 24 136520 3300 38 26 6 Grey 175",
+     "07176002 H3H2640CA1 ETL-CUS 40 240 96.33 3 24 136520 3300 38 26 6 Grey 175",
+     "07176102 P3P2640CA1 ETL-CUS 40 480 48.16 3 120 136520 3300 38 26 6 Grey 175",
+     "07176302 F3F2650CA1 ETL-CUS 50 208 138.96 3 24 170650 3300 48 24 6 Grey 175",
+     "07176402 H3H2650CA1 ETL-CUS 50 240 120.42 3 24 170650 3300 48 24 6 Grey 175",
+     "07176502 P3P2650CA1 ETL-CUS 50 480 60.21 3 24 170650 3300 48 24 6 Grey 175"
+    ],
+    "spec_sheet": [],
+    "submittal_tool": [
+     "https://productsearch.tpicorp.com/heating/unit-heaters/2600/2600-series-downflow-unit-heater?submittal=true"
+    ],
+    "installation": [],
+    "manual": [
+     "https://www.tpicorp.com/uploads/2/2/3/3/22337256/8932_oipm_030519.pdf"
+    ],
+    "drawing_cad": [
+     "https://productsearch.tpicorp.com/d/Heat/Unit_Heaters/2600 Series.pdf"
+    ],
+    "certificate": [],
+    "sds": [],
+    "catalog": [],
+    "lifecycle": [],
+    "children": [
+     "07157502",
+     "07157802",
+     "07157602",
+     "07157902",
+     "07157702",
+     "07158002",
+     "07158202",
+     "07158502",
+     "07158302",
+     "07158602",
+     "07158402",
+     "07158702",
+     "07158902",
+     "07159202",
+     "07159002",
+     "07159302",
+     "07159102",
+     "07159402",
+     "07159602",
+     "07159702",
+     "07159802",
+     "07160002",
+     "07160102",
+     "07175102",
+     "07175202",
+     "07175302",
+     "07175502",
+     "07175602",
+     "07175702",
+     "07175902",
+     "07176002",
+     "07176102",
+     "07176302",
+     "07176402",
+     "07176502"
+    ],
+    "etim": [],
+    "description": [
+     "16 gauge steel cabinet with epoxy powder coated finish and control compartment with a hinged and   latched access door.",
+     "OSHA guards standard with all models.",
+     "Made in U.S.A.",
+     "Corrosion resistant element with steel sheath and steel spiral fins.",
+     "All units come equipped with manual reset limit controls to de-energize the heater should an over-temperature situation occur.",
+     "Totally enclosed, 1 speed, 1 phase permanently lubricated, thermally protected motors with unit bearings on 3KW - 20KW models. Totally enclosed, 2 speed, 1 phase permanently lubricated, thermally protected motors with sleeve bearings on 24KW - 50KW models.",
+     "Axial flow fan blade - 1570 RPM max.",
+     "All models equipped with fan purge which allows fan to operate after elements are de-energized to purge residual heat.",
+     "208V, 240V, 277V and 480V units have In-Built 24 Volt transformer for low voltage remote thermostat application.",
+     "600V units have In-Built 240V control on 5-20 KW models, 25-50 KW models have 24V control.",
+     "25 KW - 50 KW models may operate as 2 stage heaters if 2 stage remote thermostat is used.",
+     "All models equipped with In-Built disconnect except F3F2640, F3F2630CA1, F3F2650, H3H2650, and H3H2640CA1.",
+     "Unit can be mounted using optional mounting bracket or field constructed angle iron bracket.",
+     "Not recommended for mounting with threaded rod or chain."
+    ],
+    "part_descriptions": [
+     "05239802 L00E-01 Ceiling Mount Stratification Thermostat - SPDT; 24V, 120-277V; 1/4 HP @ 125 VAC, 1/2 HP @ 240 VAC; 22 Amp Resistive; 50-60 HZ, Pilot Duty 24V 50VA; 70-140°F",
+     "06926302 FSW5112 Summer Fan Switch - SPST; LOW VOLT; (W/RELAY)",
+     "07177502 A1600 Ceiling Mount Bracket 5-20 KW Models",
+     "07177602 A1601 Ceiling Mount Bracket 25-50 KW Models",
+     "07177902 D1602 Linear Louvered Diffuser 5-20 KW Models",
+     "07178002 D1612 Linear Louvered Diffuser 25-50 KW Models",
+     "07178102 D1600 Radial Louvered Cone Diffuser 5-20 KW Models",
+     "07178202 D1610 Radial Louvered Cone Diffuser 25-50 KW Models",
+     "07178302 D1603 Anemostat Diffuser 5-20 KW Models",
+     "07178402 D1613 Anemostat Diffuser 25-50 KW Models"
+    ],
+    "install_guide": [
+     "https://www.tpicorp.com/uploads/2/2/3/3/22337256/8932_oipm_030519.pdf"
+    ],
+    "certificates": [],
+    "component_skus": [
+     "05239802",
+     "L00E-01",
+     "06926302",
+     "FSW5112",
+     "07177502",
+     "A1600",
+     "07177602",
+     "A1601",
+     "07177902",
+     "D1602",
+     "07178002",
+     "D1612",
+     "07178102",
+     "D1600",
+     "07178202",
+     "D1610",
+     "07178302",
+     "D1603",
+     "07178402",
+     "D1613"
+    ],
+    "part_images": []
+   },
+   "trace": {
+    "name": [
+     "read ok"
+    ],
+    "sku": [
+     "read ok"
+    ],
+    "technical_sku": [
+     "read ok"
+    ],
+    "replacement_sku": [
+     "read FAIL no matching HTML value"
+    ],
+    "category": [],
+    "image": [
+     "read ok"
+    ],
+    "specs": [
+     "read ok"
+    ],
+    "spec_sheet": [
+     "read FAIL no matching HTML value"
+    ],
+    "submittal_tool": [
+     "read ok"
+    ],
+    "installation": [
+     "read FAIL no matching HTML value"
+    ],
+    "manual": [
+     "read ok"
+    ],
+    "drawing_cad": [
+     "read ok"
+    ],
+    "certificate": [
+     "read FAIL no matching HTML value"
+    ],
+    "sds": [
+     "read FAIL no matching HTML value"
+    ],
+    "catalog": [
+     "read FAIL no matching HTML value"
+    ],
+    "lifecycle": [],
+    "children": [
+     "read ok"
+    ],
+    "etim": [],
+    "description": [
+     "read ok"
+    ],
+    "part_descriptions": [
+     "read ok"
+    ],
+    "install_guide": [
+     "read ok"
+    ],
+    "certificates": [
+     "read FAIL no matching HTML value"
+    ],
+    "component_skus": [
+     "read ok"
+    ],
+    "part_images": [
+     "read FAIL no matching HTML value"
+    ]
+   },
+   "family": {
+    "kind": "listed",
+    "children": [
+     {
+      "code": "",
+      "url": "07157502"
+     },
+     {
+      "code": "",
+      "url": "07157802"
+     },
+     {
+      "code": "",
+      "url": "07157602"
+     },
+     {
+      "code": "",
+      "url": "07157902"
+     },
+     {
+      "code": "",
+      "url": "07157702"
+     },
+     {
+      "code": "",
+      "url": "07158002"
+     },
+     {
+      "code": "",
+      "url": "07158202"
+     },
+     {
+      "code": "",
+      "url": "07158502"
+     },
+     {
+      "code": "",
+      "url": "07158302"
+     },
+     {
+      "code": "",
+      "url": "07158602"
+     },
+     {
+      "code": "",
+      "url": "07158402"
+     },
+     {
+      "code": "",
+      "url": "07158702"
+     },
+     {
+      "code": "",
+      "url": "07158902"
+     },
+     {
+      "code": "",
+      "url": "07159202"
+     },
+     {
+      "code": "",
+      "url": "07159002"
+     },
+     {
+      "code": "",
+      "url": "07159302"
+     },
+     {
+      "code": "",
+      "url": "07159102"
+     },
+     {
+      "code": "",
+      "url": "07159402"
+     },
+     {
+      "code": "",
+      "url": "07159602"
+     },
+     {
+      "code": "",
+      "url": "07159702"
+     },
+     {
+      "code": "",
+      "url": "07159802"
+     },
+     {
+      "code": "",
+      "url": "07160002"
+     },
+     {
+      "code": "",
+      "url": "07160102"
+     },
+     {
+      "code": "",
+      "url": "07175102"
+     },
+     {
+      "code": "",
+      "url": "07175202"
+     },
+     {
+      "code": "",
+      "url": "07175302"
+     },
+     {
+      "code": "",
+      "url": "07175502"
+     },
+     {
+      "code": "",
+      "url": "07175602"
+     },
+     {
+      "code": "",
+      "url": "07175702"
+     },
+     {
+      "code": "",
+      "url": "07175902"
+     },
+     {
+      "code": "",
+      "url": "07176002"
+     },
+     {
+      "code": "",
+      "url": "07176102"
+     },
+     {
+      "code": "",
+      "url": "07176302"
+     },
+     {
+      "code": "",
+      "url": "07176402"
+     },
+     {
+      "code": "",
+      "url": "07176502"
+     }
+    ]
+   }
+  },
+  {
+   "url": "https://productsearch.tpicorp.com/heating/unit-heaters/5100/5100-series-3-kw-50-kw-suspended-fan-forced-unit-heater",
+   "variant": "TPI catalog detail",
+   "children_kind": "listed",
+   "fields": {
+    "name": [
+     "5100 Series 3 KW - 50 KW Suspended Fan Forced Unit Heater"
+    ],
+    "sku": [
+     "06450802",
+     "F1F5103N",
+     "06456802",
+     "F2F5103N",
+     "06457202",
+     "G1G5103N",
+     "06451002",
+     "HF1B5103N",
+     "06457002",
+     "HF2B5103N",
+     "06451202",
+     "P3P5103CA1N",
+     "06455402",
+     "F1F5105N",
+     "06451402",
+     "F2F5105N",
+     "06458402",
+     "G1G5105N",
+     "06451602",
+     "HF2B5105N",
+     "06455602",
+     "HF1B5105N",
+     "06451802",
+     "P3P5105CA1N",
+     "06452002",
+     "F2F5107CA1L",
+     "06452402",
+     "P3P5107CA1N",
+     "06459202",
+     "G1G5107CA1L",
+     "06452202",
+     "HF2B5107CA1L",
+     "06452602",
+     "F2F5110CA1L",
+     "06456402",
+     "G1G5110CA1L",
+     "06452802",
+     "HF2B5110CA1L",
+     "06453002",
+     "P3P5110CA1N",
+     "06453202",
+     "F3F5115CA1L",
+     "06453402",
+     "HF3B5115CA1L",
+     "06453602",
+     "P3P5115CA1N",
+     "06453802",
+     "HF3B5120CA1L",
+     "06454002",
+     "P3P5120CA1N",
+     "06458802",
+     "F3F5125CA1L",
+     "06459402",
+     "HF3B5125CA1L",
+     "06459802",
+     "P3P5125CA1N",
+     "06454402",
+     "HF3B5130CA1L",
+     "06454202",
+     "F3F5130CA1L",
+     "06454602",
+     "P3P5130CA1N",
+     "06440402",
+     "F3F5140CA1L",
+     "06440602",
+     "HF3B5140CA1L",
+     "06440802",
+     "P3P5140CA1N",
+     "06454802",
+     "F3F5150CA1L",
+     "06455202",
+     "P3P5150CA1N",
+     "06455002",
+     "HF3B5150CA1L",
+     "07153002",
+     "Q3H5103CA1",
+     "07249202",
+     "R3H5103CA1",
+     "07249302",
+     "Q3H5105CA1",
+     "04249402",
+     "R3H5105CA1",
+     "07171302",
+     "Q3H5107CA1",
+     "07249502",
+     "R3H5107CA1",
+     "06865702",
+     "Q3H5110CA1",
+     "07249602",
+     "R3H5110CA1",
+     "07171502",
+     "DCS202 / 5100",
+     "07171602",
+     "DCS403 / 5100",
+     "07171702",
+     "DCS603 / 5100",
+     "07171802",
+     "DCS1003 /5100",
+     "06927702",
+     "T5100",
+     "06927802",
+     "T5102",
+     "05029102",
+     "S2025H10AA",
+     "05238902",
+     "ET9STS",
+     "06910902",
+     "TW1512",
+     "06927902",
+     "T5122",
+     "05260102",
+     "RK120EAA",
+     "06928002",
+     "TC5102",
+     "06928102",
+     "TC5103",
+     "05239802",
+     "L00E-01",
+     "06928202",
+     "FS5101",
+     "06928302",
+     "FS5102",
+     "06926202",
+     "FSW5111",
+     "06926302",
+     "FSW5112",
+     "06926402",
+     "TFS5101",
+     "06926502",
+     "TFS5102",
+     "06886202",
+     "B5105",
+     "06886302",
+     "B5150",
+     "06926902",
+     "A5105",
+     "06927002",
+     "A5120",
+     "06927102",
+     "A5150",
+     "06928402",
+     "V5105",
+     "06928502",
+     "V5120",
+     "06928602",
+     "V5150",
+     "06812202",
+     "DS5150",
+     "06928702",
+     "DS5105",
+     "06928802",
+     "DS5120",
+     "07065402",
+     "OFG5101",
+     "07065502",
+     "OFG5102",
+     "07065602",
+     "OFG5103",
+     "06926802",
+     "AD5120",
+     "06811802",
+     "AD5150",
+     "07220702",
+     "06926602",
+     "RD5120",
+     "06926702",
+     "RD5150",
+     "07220802",
+     "RD5175"
+    ],
+    "technical_sku": [
+     "06450802",
+     "F1F5103N",
+     "06456802",
+     "F2F5103N",
+     "06457202",
+     "G1G5103N",
+     "06451002",
+     "HF1B5103N",
+     "06457002",
+     "HF2B5103N",
+     "06451202",
+     "P3P5103CA1N",
+     "06455402",
+     "F1F5105N",
+     "06451402",
+     "F2F5105N",
+     "06458402",
+     "G1G5105N",
+     "06451602",
+     "HF2B5105N",
+     "06455602",
+     "HF1B5105N",
+     "06451802",
+     "P3P5105CA1N",
+     "06452002",
+     "F2F5107CA1L",
+     "06452402",
+     "P3P5107CA1N",
+     "06459202",
+     "G1G5107CA1L",
+     "06452202",
+     "HF2B5107CA1L",
+     "06452602",
+     "F2F5110CA1L",
+     "06456402",
+     "G1G5110CA1L",
+     "06452802",
+     "HF2B5110CA1L",
+     "06453002",
+     "P3P5110CA1N",
+     "06453202",
+     "F3F5115CA1L",
+     "06453402",
+     "HF3B5115CA1L",
+     "06453602",
+     "P3P5115CA1N",
+     "06453802",
+     "HF3B5120CA1L",
+     "06454002",
+     "P3P5120CA1N",
+     "06458802",
+     "F3F5125CA1L",
+     "06459402",
+     "HF3B5125CA1L",
+     "06459802",
+     "P3P5125CA1N",
+     "06454402",
+     "HF3B5130CA1L",
+     "06454202",
+     "F3F5130CA1L",
+     "06454602",
+     "P3P5130CA1N",
+     "06440402",
+     "F3F5140CA1L",
+     "06440602",
+     "HF3B5140CA1L",
+     "06440802",
+     "P3P5140CA1N",
+     "06454802",
+     "F3F5150CA1L",
+     "06455202",
+     "P3P5150CA1N",
+     "06455002",
+     "HF3B5150CA1L",
+     "07153002",
+     "Q3H5103CA1",
+     "07249202",
+     "R3H5103CA1",
+     "07249302",
+     "Q3H5105CA1",
+     "04249402",
+     "R3H5105CA1",
+     "07171302",
+     "Q3H5107CA1",
+     "07249502",
+     "R3H5107CA1",
+     "06865702",
+     "Q3H5110CA1",
+     "07249602",
+     "R3H5110CA1"
+    ],
+    "replacement_sku": [],
+    "category": [],
+    "image": [
+     "https://productsearch.tpicorp.com/i/Heat/Heater_Unit/5100/5100_3-50/Screen_Shot_2020-12-09_at_11.58.04_AM.png?width=300&height=300"
+    ],
+    "specs": [
+     "06450802 F1F5103N C-UL-US 3.3 11200 208 1 16.0 208 26 12 400 9 9 25",
+     "06456802 F2F5103N C-UL-US 3.3 11200 208 1/3 16.0/9.2 208 26 12 400 9 9 25",
+     "06457202 G1G5103N C-UL-US 3.3 11200 277 1 12.0 277 26 12 400 9 9 25",
+     "06451002 HF1B5103N C-UL-US 3.3/2.5 11200/8500 240/208 1 13.9/12.0 240/208 26 12 400 9 9 25",
+     "06457002 HF2B5103N C-UL-US 3.3/2.48 11200/8500 240/208 1/3 13.9/12.0 or 8.0/6.9 240/208 26 12 400 9 9 25",
+     "06451202 P3P5103CA1N C-UL-US 3.3 11200 480 3 4 24 26 12 400 9 9 25",
+     "06455402 F1F5105N C-UL-US 5.0 17100 208 1 24.4 208 40 12 400 9 9 25",
+     "06451402 F2F5105N C-UL-US 5.0 17100 208 1/3 24.4/14.2 208 40 12 400 9 9 25",
+     "06458402 G1G5105N C-UL-US 5.0 17100 277 1 18.4 277 40 12 400 9 9 27",
+     "06451602 HF2B5105N C-UL-US 5.0/3.7 17100/12800 240/208 1/3 21.2/12.3 or 18.3/10.7 240/208 40 12 400 9 9 27",
+     "06455602 HF1B5105N C-UL-US 5.0/3.7 17100/12800 240/208 1 21.2/18.3 240/208 40 12 400 9 9 25",
+     "06451802 P3P5105CA1N C-UL-US 5.0 17100 480 3 6.18 24 40 12 400 9 9 27",
+     "06452002 F2F5107CA1L C-UL-US 7.5 25600 208 1/3 36.7/21.4 24 34 22 700 10 12 54",
+     "06452402 P3P5107CA1N C-UL-US 7.5 25600 480 3 9.3 24 34 22 700 10 12 54",
+     "06459202 G1G5107CA1L C-UL-US 7.5 25600 277 1 27.5 24 34 22 700 10 12 54",
+     "06452202 HF2B5107CA1L C-UL-US 7.5/5.6 25600/19200 240/208 1/3 31.8/27.6 or 18.6/16.2 24 34 22 700 10 12 54",
+     "06452602 F2F5110CA1L C-UL-US 9.9 33800 208 1/3 48/28.1 24 45 22 700 10 14 55",
+     "06456402 G1G5110CA1L C-UL-US 10.0 34100 277 1 36.6 24 45 22 700 10 14 55",
+     "06452802 HF2B5110CA1L C-UL-US 10.0/7.5 34100/25600 240/208 1/3 42.2/24.6 or 36.7/21.4 24 45 22 700 10 14 55",
+     "06453002 P3P5110CA1N C-UL-US 10.0 34100 480 3 12.3 24 45 22 700 10 14 55",
+     "06453202 F3F5115CA1L C-UL-US 15.0 51200 208 3 42.9 24 43 32 1100 11 20 64",
+     "06453402 HF3B5115CA1L C-UL-US 15.0/11.2 51200/38400 240/208 3 37.2/32.3 24 43 32 1100 11 20 64",
+     "06453602 P3P5115CA1N C-UL-US 15.0 51200 480 3 18.6 24 43 32 1100 11 20 64",
+     "06453802 HF3B5120CA1L C-UL-US 19.7/14.8 67200/50500 240/208 3 48/41.7 24 57 32 1100 12 18 65",
+     "06454002 P3P5120CA1N C-UL-US 20.0 68300 480 3 24.7 24 57 32 1100 12 18 65",
+     "06458802 F3F5125CA1L C-UL-US 25.0 85300 208 3 70.0 24 40/44 45 2000/1800 12 22 120",
+     "06459402 HF3B5125CA1L C-UL-US 25.0/18.7 85300/64000 240/208 3 60.6/52.5 24 40/44 45 2000/1800 12 22 120",
+     "06459802 P3P5125CA1N C-UL-US 25.0 85300 480 3 30.4 24 40/44 45 2000/1800 12 22 120",
+     "06454402 HF3B5130CA1L C-UL-US 30.0/22.5 102400/76800 240/208 3 72.7/63 24 47/53 40 2000/1800 12 20 120",
+     "06454202 F3F5130CA1L C-UL-US 30.0 102400 208 3 83.9 24 47/53 40 2000/1800 12 20 120",
+     "06454602 P3P5130CA1N C-UL-US 30.0 102400 480 3 36.4 24 47/53 40 2000/1800 12 20 120",
+     "06440402 F3F5140CA1L C-UL-US 40.0 135500 208 3 111 24 40/45 55 3100/2800 15 24 120",
+     "06440602 HF3B5140CA1L C-UL-US 40.0/30.0 136500/102400 240/208 3 96.2/83.3 24 40/45 55 3100/2800 15 24 120",
+     "06440802 P3P5140CA1N C-UL-US 39.0 133100 480 3 46.9 24 40/45 55 3100/2800 15 24 120",
+     "06454802 F3F5150CA1L C-UL-US 49.6 169300 208 3 138.2 24 51/56 50 3100/2800 15 22 120",
+     "06455202 P3P5150CA1N C-UL-US 50.0 170600 480 3 60.1 24 51/56 50 3100/2800 15 22 120",
+     "06455002 HF3B5150CA1L C-UL-US 50.0/37.5 170600/128000 240/208 3 120.3/104.1 24 51/56 50 3100/2800 15 22 120",
+     "07153002 Q3H5103CA1 ETL-CUS 3.3 380 3 11263 .4 24 240 .4 9 9 26 400 12",
+     "07249202 R3H5103CA1 ETL-CUS 3.3 415 3 11263 5 .4 24 240 .29 9 9 26 400 12",
+     "07249302 Q3H5105CA1 ETL-CUS 5 380 3 17065 .40 24 220 .29 9 9 40 400 12",
+     "04249402 R3H5105CA1 ETL-CUS 5 415 3 17065 24 9 9 40 400 12",
+     "07171302 Q3H5107CA1 ETL-CUS 7.5 380 3 25600 0.4 0.4 24 220 0.4 10 12 34 700 22",
+     "07249502 R3H5107CA1 ETL-CUS 7.5 415 3 25600 24 10 12 34 700 22",
+     "06865702 Q3H5110CA1 ETL-CUS 10 380 3 34130 24 10 14 45 700 22",
+     "07249602 R3H5110CA1 ETL-CUS 10 415 3 34130 15 .4 24 240 .55 10 14 45 700 22"
+    ],
+    "spec_sheet": [],
+    "submittal_tool": [],
+    "installation": [],
+    "manual": [],
+    "drawing_cad": [
+     "https://productsearch.tpicorp.com/d/Heat/Unit_Heaters/5100 Series Combined.pdf"
+    ],
+    "certificate": [],
+    "sds": [],
+    "catalog": [],
+    "lifecycle": [],
+    "children": [
+     "06450802",
+     "06456802",
+     "06457202",
+     "06451002",
+     "06457002",
+     "06451202",
+     "06455402",
+     "06451402",
+     "06458402",
+     "06451602",
+     "06455602",
+     "06451802",
+     "06452002",
+     "06452402",
+     "06459202",
+     "06452202",
+     "06452602",
+     "06456402",
+     "06452802",
+     "06453002",
+     "06453202",
+     "06453402",
+     "06453602",
+     "06453802",
+     "06454002",
+     "06458802",
+     "06459402",
+     "06459802",
+     "06454402",
+     "06454202",
+     "06454602",
+     "06440402",
+     "06440602",
+     "06440802",
+     "06454802",
+     "06455202",
+     "06455002",
+     "07153002",
+     "07249202",
+     "07249302",
+     "04249402",
+     "07171302",
+     "07249502",
+     "06865702",
+     "07249602"
+    ],
+    "etim": [],
+    "description": [
+     "Made in U.S.A.",
+     "CONSTRUCTION: Heavy 18 gauge welded steel cabinet with powder coated beige and brown two tone finish and control compartment housing a master terminal board with a hinged and latched access door, simplifying wiring, installation & maintenance.",
+     "HEATING ELEMENT: Copper clad steel sheath element with continuously brazed steel fins formed to allow side draw through air flow.",
+     "OVERHEAT PROTECTION: All units come equipped with automatic reset type limit controls to de-energize the heater should an over-temperature situation occur.",
+     "FAN and MOTOR: Totally enclosed, 1-speed, 1-phase, permanently lubricated, thermally protected motors with unit bearings on 3 KW - 20 KW models. Totally enclosed, 2-speed, 1-phase, permanently lubricated, thermally protected motors with sleeve bearings on 25 KW - 50 KW models. All motors mounted with rubber insulators to minimize vibration & noise. Fan over-ride purges unit of residual heat at shutdown.",
+     "LOUVER ASSEMBLY: Louvers are individually adjustable for directional control of air flow up to 15° from straight horizontal. Optional diffusers available for down flow (vertical discharge) applications.",
+     "TEMPERATURE CONTROLS: Optional low voltage and line voltage thermostats available with an adjustable temperature range of 40°F to 110°F. Units with model numbers ending in CA1 are factory wired for low voltage controls. 25 KW through 50 KW units are designed for two stage heating operation.",
+     "INSTALLATION: Unit Heaters can be mounted for horizontal or vertical discharge. Applications up to 6000 Ft."
+    ],
+    "part_descriptions": [
+     "07171502 DCS202 / 5100 20 AMP; 0-16 Amps",
+     "07171602 DCS403 / 5100 40 AMP; 16.1-32 Amps",
+     "07171702 DCS603 / 5100 60 AMP; 32.1-48 Amps",
+     "07171802 DCS1003 /5100 100 AMP; 48.1-80 Amps",
+     "06927702 T5100 SPST; LOW VOLT/PILOT DUTY; 125VA; 25 AMP; 24-277V; (40-110 degrees F) (3.3-20 KW Models)",
+     "06927802 T5102 DPST; LINE DUTY; 25 AMP; 120-277V (60-120 degrees F)",
+     "05029102 S2025H10AA SP, 25 AMP. 125/250 VAC. 22 AMP. 277 VAC.",
+     "05238902 ET9STS SP, 22 AMP, 120-277V, 50-90 degrees F",
+     "06910902 TW1512 DPST; 25 AMP; 120-277V; 50-90°F",
+     "06927702 T5100 Line Voltage Thermostat / Low Voltage Thermostat (All CA1 Models) (45 - 90 degrees F)",
+     "06927902 T5122 Low Voltage Thermostat (All CA1 Models) (45 - 90 degrees F)",
+     "05260102 RK120EAA Heat Only",
+     "06928002 TC5102 SPST; LOW VOLT/PILOT DUTY (W/RELAY) ; 70-130°",
+     "06928102 TC5103 SPST; LINE DUTY; AMP 120-240V; 70-130°",
+     "05239802 L00E-01 Ceiling Mount Stratification Thermostat - SPDT; 24V, 120-277V; 1/4 HP @ 125 VAC, 1/2 HP @ 240 VAC; 22 Amp Resistive; 50-60 HZ, Pilot Duty 24V 50VA; 70-140°F",
+     "06928202 FS5101 SPST; LINE VOLT ;120-277V",
+     "06928302 FS5102 SPST; LINE VOLT ; 480-600V",
+     "06926202 FSW5111 SPST; LINE VOLT; 120-277V",
+     "06926302 FSW5112 Summer Fan Switch - SPST; LOW VOLT; (W/RELAY)",
+     "06926402 TFS5101 Low Voltage & Summer Fan Switch (w/relay) (CA1 Models)",
+     "06926502 TFS5102 Low Voltage & Summer Fan Switch (w/relay) (CA1 Models)"
+    ],
+    "install_guide": [],
+    "certificates": [],
+    "component_skus": [
+     "07171502",
+     "DCS202 / 5100",
+     "07171602",
+     "DCS403 / 5100",
+     "07171702",
+     "DCS603 / 5100",
+     "07171802",
+     "DCS1003 /5100",
+     "06927702",
+     "T5100",
+     "06927802",
+     "T5102",
+     "05029102",
+     "S2025H10AA",
+     "05238902",
+     "ET9STS",
+     "06910902",
+     "TW1512",
+     "06927902",
+     "T5122",
+     "05260102",
+     "RK120EAA",
+     "06928002",
+     "TC5102",
+     "06928102",
+     "TC5103",
+     "05239802",
+     "L00E-01",
+     "06928202",
+     "FS5101",
+     "06928302",
+     "FS5102",
+     "06926202",
+     "FSW5111",
+     "06926302",
+     "FSW5112",
+     "06926402",
+     "TFS5101",
+     "06926502",
+     "TFS5102",
+     "06886202",
+     "B5105",
+     "06886302",
+     "B5150",
+     "06926902",
+     "A5105",
+     "06927002",
+     "A5120",
+     "06927102",
+     "A5150",
+     "06928402",
+     "V5105",
+     "06928502",
+     "V5120",
+     "06928602",
+     "V5150",
+     "06812202",
+     "DS5150",
+     "06928702",
+     "DS5105",
+     "06928802",
+     "DS5120",
+     "07065402",
+     "OFG5101",
+     "07065502",
+     "OFG5102",
+     "07065602",
+     "OFG5103",
+     "06926802",
+     "AD5120",
+     "06811802",
+     "AD5150",
+     "07220702",
+     "06926602",
+     "RD5120",
+     "06926702",
+     "RD5150",
+     "07220802",
+     "RD5175"
+    ],
+    "part_images": []
+   },
+   "trace": {
+    "name": [
+     "read ok"
+    ],
+    "sku": [
+     "read ok"
+    ],
+    "technical_sku": [
+     "read ok"
+    ],
+    "replacement_sku": [
+     "read FAIL no matching HTML value"
+    ],
+    "category": [],
+    "image": [
+     "read ok"
+    ],
+    "specs": [
+     "read ok"
+    ],
+    "spec_sheet": [
+     "read FAIL no matching HTML value"
+    ],
+    "submittal_tool": [
+     "read FAIL no matching HTML value"
+    ],
+    "installation": [
+     "read FAIL no matching HTML value"
+    ],
+    "manual": [
+     "read FAIL no matching HTML value"
+    ],
+    "drawing_cad": [
+     "read ok"
+    ],
+    "certificate": [
+     "read FAIL no matching HTML value"
+    ],
+    "sds": [
+     "read FAIL no matching HTML value"
+    ],
+    "catalog": [
+     "read FAIL no matching HTML value"
+    ],
+    "lifecycle": [],
+    "children": [
+     "read ok"
+    ],
+    "etim": [],
+    "description": [
+     "read ok"
+    ],
+    "part_descriptions": [
+     "read ok"
+    ],
+    "install_guide": [
+     "read FAIL no matching HTML value"
+    ],
+    "certificates": [
+     "read FAIL no matching HTML value"
+    ],
+    "component_skus": [
+     "read ok"
+    ],
+    "part_images": [
+     "read FAIL no matching HTML value"
+    ]
+   },
+   "family": {
+    "kind": "listed",
+    "children": [
+     {
+      "code": "",
+      "url": "06450802"
+     },
+     {
+      "code": "",
+      "url": "06456802"
+     },
+     {
+      "code": "",
+      "url": "06457202"
+     },
+     {
+      "code": "",
+      "url": "06451002"
+     },
+     {
+      "code": "",
+      "url": "06457002"
+     },
+     {
+      "code": "",
+      "url": "06451202"
+     },
+     {
+      "code": "",
+      "url": "06455402"
+     },
+     {
+      "code": "",
+      "url": "06451402"
+     },
+     {
+      "code": "",
+      "url": "06458402"
+     },
+     {
+      "code": "",
+      "url": "06451602"
+     },
+     {
+      "code": "",
+      "url": "06455602"
+     },
+     {
+      "code": "",
+      "url": "06451802"
+     },
+     {
+      "code": "",
+      "url": "06452002"
+     },
+     {
+      "code": "",
+      "url": "06452402"
+     },
+     {
+      "code": "",
+      "url": "06459202"
+     },
+     {
+      "code": "",
+      "url": "06452202"
+     },
+     {
+      "code": "",
+      "url": "06452602"
+     },
+     {
+      "code": "",
+      "url": "06456402"
+     },
+     {
+      "code": "",
+      "url": "06452802"
+     },
+     {
+      "code": "",
+      "url": "06453002"
+     },
+     {
+      "code": "",
+      "url": "06453202"
+     },
+     {
+      "code": "",
+      "url": "06453402"
+     },
+     {
+      "code": "",
+      "url": "06453602"
+     },
+     {
+      "code": "",
+      "url": "06453802"
+     },
+     {
+      "code": "",
+      "url": "06454002"
+     },
+     {
+      "code": "",
+      "url": "06458802"
+     },
+     {
+      "code": "",
+      "url": "06459402"
+     },
+     {
+      "code": "",
+      "url": "06459802"
+     },
+     {
+      "code": "",
+      "url": "06454402"
+     },
+     {
+      "code": "",
+      "url": "06454202"
+     },
+     {
+      "code": "",
+      "url": "06454602"
+     },
+     {
+      "code": "",
+      "url": "06440402"
+     },
+     {
+      "code": "",
+      "url": "06440602"
+     },
+     {
+      "code": "",
+      "url": "06440802"
+     },
+     {
+      "code": "",
+      "url": "06454802"
+     },
+     {
+      "code": "",
+      "url": "06455202"
+     },
+     {
+      "code": "",
+      "url": "06455002"
+     },
+     {
+      "code": "",
+      "url": "07153002"
+     },
+     {
+      "code": "",
+      "url": "07249202"
+     },
+     {
+      "code": "",
+      "url": "07249302"
+     },
+     {
+      "code": "",
+      "url": "04249402"
+     },
+     {
+      "code": "",
+      "url": "07171302"
+     },
+     {
+      "code": "",
+      "url": "07249502"
+     },
+     {
+      "code": "",
+      "url": "06865702"
+     },
+     {
+      "code": "",
+      "url": "07249602"
+     }
+    ]
+   }
+  },
+  {
+   "url": "https://productsearch.tpicorp.com/heating/unit-heaters/5100/5100-series-60-kw-100-kw-suspended-fan-forced-unit-heater",
+   "variant": "TPI catalog detail",
+   "children_kind": "listed",
+   "fields": {
+    "name": [
+     "5100 Series 60 KW - 100 KW Suspended Fan Forced Unit Heater"
+    ],
+    "sku": [
+     "07220002",
+     "A5175",
+     "07220102",
+     "A51100",
+     "07220202",
+     "V51100",
+     "07220302",
+     "B5175",
+     "07220402",
+     "B51100",
+     "07220502",
+     "DS5175",
+     "07220602",
+     "DS51100",
+     "07220902",
+     "OFG 5175",
+     "07221002",
+     "OFG 51100",
+     "05232302",
+     "SC5100",
+     "44046001",
+     "VT7225",
+     "06926302",
+     "FSW5112",
+     "FS5101",
+     "FS5102",
+     "06926402",
+     "TFS5101",
+     "06928002",
+     "TC5102",
+     "00003984",
+     "58586101",
+     "58587101",
+     "64003004",
+     "73071101",
+     "73072101",
+     "58586102",
+     "58587102",
+     "64004004",
+     "73069101",
+     "73070101"
+    ],
+    "technical_sku": [],
+    "replacement_sku": [
+     "00003984",
+     "58586101",
+     "58587101",
+     "64003004",
+     "73071101",
+     "73072101",
+     "58586102",
+     "58587102",
+     "64004004",
+     "73069101",
+     "73070101"
+    ],
+    "category": [],
+    "image": [
+     "https://productsearch.tpicorp.com/i/Heat/Heater_Unit/5100/5100_6-100/5100-60-100KW.jpg?width=300&height=300"
+    ],
+    "specs": [],
+    "spec_sheet": [],
+    "submittal_tool": [
+     "https://productsearch.tpicorp.com/heating/unit-heaters/5100/5100-series-60-kw-100-kw-suspended-fan-forced-unit-heater?submittal=true"
+    ],
+    "installation": [
+     "https://www.tpicorp.com/uploads/2/2/3/3/22337256/8986__installation_instructions_55_thru_100_kw_rev_0314.pdf",
+     "https://www.tpicorp.com/uploads/2/2/3/3/22337256/8987_sc5100_installation_instructions.pdf"
+    ],
+    "manual": [
+     "https://www.tpicorp.com/uploads/2/2/3/3/22337256/8986__installation_instructions_55_thru_100_kw_rev_0314.pdf",
+     "https://www.tpicorp.com/uploads/2/2/3/3/22337256/8987_sc5100_installation_instructions.pdf"
+    ],
+    "drawing_cad": [
+     "https://productsearch.tpicorp.com/d/Heat/Unit_Heaters/5100 Series Combined.pdf"
+    ],
+    "certificate": [],
+    "sds": [],
+    "catalog": [],
+    "lifecycle": [],
+    "children": [],
+    "etim": [],
+    "description": [
+     "CONSTRUCTION:Heavy gauge steel cabinet with powder coated finish and control compartment housing a master terminal board. The control compartment allows for access through a hinged and latched door, simplifying wiring, installation, and maintenance. Made in U.S.A",
+     "HEATING ELEMENT:The heating element is a copper clad steel sheath element with continuously brazed steel fins formed to allow side draw through air flow.",
+     "OVERHEAT PROTECTION:All units come equipped with manual reset type limit controls to de-energize the heater should an over-temperature situation occur.",
+     "FAN & MOTOR:Single speed, single phase permanently lubricated, thermally protected motors with ball bearings. The fan override purges the unit of residual heat at shutdown.",
+     "FIELD INSTALLED OPTIONS:Summer fan switch to operate the fan only, and a heat stratification thermostat for high bay areas.",
+     "HEATER STAGING:60 KW and 70 KW are three stage; 80 KW, 90 KW, & 100 KW are four stage.",
+     "SC5100 FACTORY INSTALLED ELECTRONIC STEP CONTROLLER:The optional factory installed step controller is a first on last off sequencer that will cycle the unit heater stages through an optional wall thermostat. Additionally, the step controller can be controlled by any building management system with 4 to 20 MA or 0 - 10 VDC field supplied control signal.",
+     "KW 60-70: Height 35.5\" | Width 30.5\" | Depth 14.5\" | Weight 141 lbs.",
+     "KW 80-100: Height 39.5\" | Width 37.625\" | Depth 18.5\" | Weight 202 lbs."
+    ],
+    "part_descriptions": [
+     "07220002 A5175 Wall/Ceiling Bracket Brown",
+     "07220102 A51100 Wall/Ceiling Bracket Brown",
+     "07220202 V51100 Vertical Bracket Brown",
+     "07220302 B5175 Heater Bracket Brown",
+     "07220402 B51100 Heater Bracket Brown",
+     "07220502 DS5175 Dust Shield Brown",
+     "07220602 DS51100 Dust Shield Brown",
+     "07220902 OFG 5175 Fan Guard Chrome",
+     "07221002 OFG 51100 Fan Guard Chrome",
+     "05232302 SC5100 Step Controller",
+     "44046001 VT7225 Remote Thermostat (0-10VDC)",
+     "06926302 FSW5112 Summer Fan Switch - SPST; LOW VOLT; (W/RELAY)",
+     "FS5101 Built-In Summer Fan Switch",
+     "FS5102 Built-In Summer Fan Switch",
+     "06926402 TFS5101 SPST; LOW VOLT; 50-90°",
+     "06928002 TC5102 SPST; LOW VOLT/PILOT DUTY (W/RELAY) ; 70-130°",
+     "00003984 SCREW",
+     "58586101 TOP PANEL",
+     "58587101 BOTTOM PANEL",
+     "64003004 LOUVER/FRAME ASSEMBLY",
+     "73071101 REAR ENCLOSURE",
+     "73072101 FRONT ENCLOSURE",
+     "58586102 TOP PANEL",
+     "58587102 BOTTOM PANEL",
+     "64004004 LOUVER/FRAME ASSEMBLY",
+     "73069101 REAR ENCLOSURE",
+     "73070101 FRONT ENCLOSURE"
+    ],
+    "install_guide": [
+     "https://www.tpicorp.com/uploads/2/2/3/3/22337256/8986__installation_instructions_55_thru_100_kw_rev_0314.pdf",
+     "https://www.tpicorp.com/uploads/2/2/3/3/22337256/8987_sc5100_installation_instructions.pdf"
+    ],
+    "certificates": [],
+    "component_skus": [
+     "07220002",
+     "A5175",
+     "07220102",
+     "A51100",
+     "07220202",
+     "V51100",
+     "07220302",
+     "B5175",
+     "07220402",
+     "B51100",
+     "07220502",
+     "DS5175",
+     "07220602",
+     "DS51100",
+     "07220902",
+     "OFG 5175",
+     "07221002",
+     "OFG 51100",
+     "05232302",
+     "SC5100",
+     "44046001",
+     "VT7225",
+     "06926302",
+     "FSW5112",
+     "FS5101",
+     "FS5102",
+     "06926402",
+     "TFS5101",
+     "06928002",
+     "TC5102",
+     "00003984",
+     "58586101",
+     "58587101",
+     "64003004",
+     "73071101",
+     "73072101",
+     "58586102",
+     "58587102",
+     "64004004",
+     "73069101",
+     "73070101"
+    ],
+    "part_images": [
+     "https://productsearch.tpicorp.com/i/Parts/MISC Parts/00003984_20240610165058.png?width=100&height=100",
+     "https://productsearch.tpicorp.com/i/Parts/Louvers & Frames/58586101_20240610134310.png?width=100&height=100",
+     "https://productsearch.tpicorp.com/i/Parts/Louvers & Frames/58587101_20240610134623.png?width=100&height=100",
+     "https://productsearch.tpicorp.com/i/Parts/image-coming-soon.jpg?width=100&height=100",
+     "https://productsearch.tpicorp.com/i/Parts/Louvers & Frames/73071101_20240624144505.png?width=100&height=100",
+     "https://productsearch.tpicorp.com/i/Parts/Louvers & Frames/73072101_20240624150551.png?width=100&height=100",
+     "https://productsearch.tpicorp.com/i/Parts/Elements/58586102_20240621115729.png?width=100&height=100",
+     "https://productsearch.tpicorp.com/i/Parts/Louvers & Frames/58587102_20240610134642.png?width=100&height=100",
+     "https://productsearch.tpicorp.com/i/Parts/Louvers & Frames/73069101_20240624144505.png?width=100&height=100",
+     "https://productsearch.tpicorp.com/i/Parts/Louvers & Frames/73070101_20240624150527.png?width=100&height=100"
+    ]
+   },
+   "trace": {
+    "name": [
+     "read ok"
+    ],
+    "sku": [
+     "read ok"
+    ],
+    "technical_sku": [
+     "read FAIL no matching HTML value"
+    ],
+    "replacement_sku": [
+     "read ok"
+    ],
+    "category": [],
+    "image": [
+     "read ok"
+    ],
+    "specs": [
+     "read FAIL no matching HTML value"
+    ],
+    "spec_sheet": [
+     "read FAIL no matching HTML value"
+    ],
+    "submittal_tool": [
+     "read ok"
+    ],
+    "installation": [
+     "read ok"
+    ],
+    "manual": [
+     "read ok"
+    ],
+    "drawing_cad": [
+     "read ok"
+    ],
+    "certificate": [
+     "read FAIL no matching HTML value"
+    ],
+    "sds": [
+     "read FAIL no matching HTML value"
+    ],
+    "catalog": [
+     "read FAIL no matching HTML value"
+    ],
+    "lifecycle": [],
+    "children": [
+     "read FAIL no matching HTML value"
+    ],
+    "etim": [],
+    "description": [
+     "read ok"
+    ],
+    "part_descriptions": [
+     "read ok"
+    ],
+    "install_guide": [
+     "read ok"
+    ],
+    "certificates": [
+     "read FAIL no matching HTML value"
+    ],
+    "component_skus": [
+     "read ok"
+    ],
+    "part_images": [
+     "read ok"
+    ]
+   }
+  },
+  {
+   "url": "https://productsearch.tpicorp.com/heating/unit-heaters/5700/5700-series-confined-space-plenum-rated-heater",
+   "variant": "TPI catalog detail",
+   "children_kind": "listed",
+   "fields": {
+    "name": [
+     "5700 Series Confined Space Plenum Rated Heater"
+    ],
+    "sku": [
+     "07262402",
+     "HF5705T",
+     "07262502",
+     "H3H5705T",
+     "07262602",
+     "P3P5705T",
+     "07073602",
+     "DCS-MT303"
+    ],
+    "technical_sku": [
+     "07262402",
+     "HF5705T",
+     "07262502",
+     "H3H5705T",
+     "07262602",
+     "P3P5705T"
+    ],
+    "replacement_sku": [],
+    "category": [],
+    "image": [
+     "https://productsearch.tpicorp.com/i/Heat/Heater_Unit/5700/5700_New.jpg?width=300&height=300"
+    ],
+    "specs": [
+     "07262402 HF5705T ETL-CUS 3750/ 3123/ 2500/ 1874 5000/ 4165/ 3332/ 2500 208/240 18@3750W/ 15@3123W/ 12@2500W/ 9@1874W 21@5000W/ 17@4165W/ 14@3332W/ 10@8533W 1 12798@3750W/ 10659@3123W/ 8553@2500W/ 6396@1874 17065@5000W/ 14215@4165W/ 11365@3332W/ 8533@2500W 240V/57F@5000W 240V/48F@4165W 240V/38F@3332W 240V/29F@2500W 208V/43F@3750W 208V/36F@3123W 208V/29F@2500W 208V/21F@1874W 40-120 F 275 16 Brown/Beige 32",
+     "07262502 H3H5705T ETL-CUS 3750 5000 208/240 10.4@3750W 12@5000W 3 12799@3750W 17065@5000W 208V/43F@3750W 240V/57F@5000W 40-110 F 375/275 16 Beige/Brown 32",
+     "07262602 P3P5705T ETL-CUS 5000 480 6@5000W 3 17065@5000W 57F@5000W 480V 40-110 F 275 16 Beige/Brown 32"
+    ],
+    "spec_sheet": [],
+    "submittal_tool": [
+     "https://productsearch.tpicorp.com/heating/unit-heaters/5700/5700-series-confined-space-plenum-rated-heater?submittal=true"
+    ],
+    "installation": [
+     "https://www.tpicorp.com/uploads/2/2/3/3/22337256/8396_5700_installation_sheet_current.pdf"
+    ],
+    "manual": [
+     "https://www.tpicorp.com/uploads/2/2/3/3/22337256/8396_5700_installation_sheet_current.pdf"
+    ],
+    "drawing_cad": [
+     "https://productsearch.tpicorp.com/d/Heat/Unit_Heaters/5700 Series.pdf"
+    ],
+    "certificate": [],
+    "sds": [],
+    "catalog": [],
+    "lifecycle": [],
+    "children": [
+     "07262402",
+     "07262502",
+     "07262602"
+    ],
+    "etim": [],
+    "description": [
+     "Easily fits between joists for typical installation.",
+     "Zero clearance for wall and ceiling mounting as well as floor mounting with appropriate inlet and outlet clearances.",
+     "Bracket standard or can be mounted by 3/8” threaded rod (field supplied)",
+     "Automatic reset thermal limit for safety",
+     "1 Phase model wattage field changeable from 1874 to 5000 Watts.",
+     "24V control circuit on three phase models with hydraulic thermostat",
+     "Made in U.S.A"
+    ],
+    "part_descriptions": [
+     "07073602 DCS-MT303 Optional Field Installed Disconnect Switch, 30 Amp @ 600Volts"
+    ],
+    "install_guide": [
+     "https://www.tpicorp.com/uploads/2/2/3/3/22337256/8396_5700_installation_sheet_current.pdf"
+    ],
+    "certificates": [],
+    "component_skus": [
+     "07073602",
+     "DCS-MT303"
+    ],
+    "part_images": []
+   },
+   "trace": {
+    "name": [
+     "read ok"
+    ],
+    "sku": [
+     "read ok"
+    ],
+    "technical_sku": [
+     "read ok"
+    ],
+    "replacement_sku": [
+     "read FAIL no matching HTML value"
+    ],
+    "category": [],
+    "image": [
+     "read ok"
+    ],
+    "specs": [
+     "read ok"
+    ],
+    "spec_sheet": [
+     "read FAIL no matching HTML value"
+    ],
+    "submittal_tool": [
+     "read ok"
+    ],
+    "installation": [
+     "read ok"
+    ],
+    "manual": [
+     "read ok"
+    ],
+    "drawing_cad": [
+     "read ok"
+    ],
+    "certificate": [
+     "read FAIL no matching HTML value"
+    ],
+    "sds": [
+     "read FAIL no matching HTML value"
+    ],
+    "catalog": [
+     "read FAIL no matching HTML value"
+    ],
+    "lifecycle": [],
+    "children": [
+     "read ok"
+    ],
+    "etim": [],
+    "description": [
+     "read ok"
+    ],
+    "part_descriptions": [
+     "read ok"
+    ],
+    "install_guide": [
+     "read ok"
+    ],
+    "certificates": [
+     "read FAIL no matching HTML value"
+    ],
+    "component_skus": [
+     "read ok"
+    ],
+    "part_images": [
+     "read FAIL no matching HTML value"
+    ]
+   },
+   "family": {
+    "kind": "listed",
+    "children": [
+     {
+      "code": "",
+      "url": "07262402"
+     },
+     {
+      "code": "",
+      "url": "07262502"
+     },
+     {
+      "code": "",
+      "url": "07262602"
+     }
+    ]
+   }
+  },
+  {
+   "url": "https://productsearch.tpicorp.com/heating/unit-heaters/uh/uh-series-horizontal-fan-forced-unit-heater",
+   "variant": "TPI catalog detail",
+   "children_kind": "listed",
+   "fields": {
+    "name": [
+     "UH Series Horizontal Mounted Fan Forced Unit Heater"
+    ],
+    "sku": [
+     "06446002",
+     "F1FUH03003",
+     "07114902",
+     "F3FUH03C03",
+     "06446602",
+     "H1HUH03003",
+     "07114802",
+     "H3HUH03C03",
+     "06447202",
+     "G1GUH03003",
+     "07114002",
+     "P3PUH03CA1",
+     "06449302",
+     "F2FUH05C03",
+     "06446102",
+     "F1FUH05003",
+     "06446702",
+     "H1HUH05003",
+     "06449402",
+     "H2HUH05C03",
+     "06447302",
+     "G1GUH05003",
+     "06448802",
+     "P3PUH05CA1",
+     "07180502",
+     "F1FUH07CA1",
+     "06447902",
+     "F3FUH07C03",
+     "07173702",
+     "H1HUH07CA1",
+     "06449502",
+     "H2HUH07C03",
+     "07151802",
+     "G1GUH07CA1",
+     "06448902",
+     "P3PUH07CA1",
+     "06449702",
+     "HF2BUH10C03",
+     "07170902",
+     "F1FUH10CA1",
+     "06449602",
+     "F2FUH10C03",
+     "06808402",
+     "H1HUH10CA1",
+     "06448602",
+     "H3HUH12C03",
+     "07173802",
+     "G1GUH10CA1",
+     "07114202",
+     "P3PUH10CA1",
+     "06446402",
+     "F1FUH12C03",
+     "06448102",
+     "F3FUH12C03",
+     "06447002",
+     "H1HUH12C03",
+     "07114302",
+     "P3PUH12CA1",
+     "06446502",
+     "F1FUH15C03",
+     "06448202",
+     "F3FUH15C03",
+     "06447102",
+     "H1HUH15C03",
+     "06448702",
+     "H3HUH15C03",
+     "07114402",
+     "P3PUH15CA1",
+     "06883002",
+     "F1FUH20CA1*",
+     "06883102",
+     "F3FUH20CA1*",
+     "06884202",
+     "H1HUH20CA1*",
+     "06884302",
+     "H3HUH20CA1",
+     "06883202",
+     "P3PUH20CA1",
+     "06884402",
+     "F1FUH25CA1",
+     "06884502",
+     "F3FUH25CA1",
+     "06883302",
+     "H1HUH25CA1",
+     "06883402",
+     "H3HUH25CA1",
+     "06884602",
+     "P3PUH25CA1",
+     "06883602",
+     "F3FUH30CA1*",
+     "06884702",
+     "H1HUH30CA1",
+     "06884802",
+     "H3HUH30CA1",
+     "06883702",
+     "P3PUH30CA1*",
+     "06884002",
+     "P3PUH40CA1",
+     "06887802",
+     "P3PUH48CA1",
+     "06462302",
+     "DCS303",
+     "06462402",
+     "DCS403",
+     "06462502",
+     "DCS803",
+     "06462602",
+     "DCS1003",
+     "06879902",
+     "TUH1",
+     "06991002",
+     "UHB1-2",
+     "06991102",
+     "UHB-3",
+     "06991202",
+     "UHB-4"
+    ],
+    "technical_sku": [
+     "06446002",
+     "F1FUH03003",
+     "07114902",
+     "F3FUH03C03",
+     "06446602",
+     "H1HUH03003",
+     "07114802",
+     "H3HUH03C03",
+     "06447202",
+     "G1GUH03003",
+     "07114002",
+     "P3PUH03CA1",
+     "06449302",
+     "F2FUH05C03",
+     "06446102",
+     "F1FUH05003",
+     "06446702",
+     "H1HUH05003",
+     "06449402",
+     "H2HUH05C03",
+     "06447302",
+     "G1GUH05003",
+     "06448802",
+     "P3PUH05CA1",
+     "07180502",
+     "F1FUH07CA1",
+     "06447902",
+     "F3FUH07C03",
+     "07173702",
+     "H1HUH07CA1",
+     "06449502",
+     "H2HUH07C03",
+     "07151802",
+     "G1GUH07CA1",
+     "06448902",
+     "P3PUH07CA1",
+     "06449702",
+     "HF2BUH10C03",
+     "07170902",
+     "F1FUH10CA1",
+     "06449602",
+     "F2FUH10C03",
+     "06808402",
+     "H1HUH10CA1",
+     "06448602",
+     "H3HUH12C03",
+     "07173802",
+     "G1GUH10CA1",
+     "07114202",
+     "P3PUH10CA1",
+     "06446402",
+     "F1FUH12C03",
+     "06448102",
+     "F3FUH12C03",
+     "06447002",
+     "H1HUH12C03",
+     "07114302",
+     "P3PUH12CA1",
+     "06446502",
+     "F1FUH15C03",
+     "06448202",
+     "F3FUH15C03",
+     "06447102",
+     "H1HUH15C03",
+     "06448702",
+     "H3HUH15C03",
+     "07114402",
+     "P3PUH15CA1",
+     "06883002",
+     "F1FUH20CA1*",
+     "06883102",
+     "F3FUH20CA1*",
+     "06884202",
+     "H1HUH20CA1*",
+     "06884302",
+     "H3HUH20CA1",
+     "06883202",
+     "P3PUH20CA1",
+     "06884402",
+     "F1FUH25CA1",
+     "06884502",
+     "F3FUH25CA1",
+     "06883302",
+     "H1HUH25CA1",
+     "06883402",
+     "H3HUH25CA1",
+     "06884602",
+     "P3PUH25CA1",
+     "06883602",
+     "F3FUH30CA1*",
+     "06884702",
+     "H1HUH30CA1",
+     "06884802",
+     "H3HUH30CA1",
+     "06883702",
+     "P3PUH30CA1*",
+     "06884002",
+     "P3PUH40CA1",
+     "06887802",
+     "P3PUH48CA1"
+    ],
+    "replacement_sku": [],
+    "category": [],
+    "image": [
+     "https://productsearch.tpicorp.com/i/Heat/Heater_Unit/UH/Screen_Shot_2020-12-09_at_11.51.48_AM.png?width=300&height=300"
+    ],
+    "specs": [
+     "06446002 F1FUH03003 UL-US 3.3 208 15.9 1 208 11200 400 26 9 26 Beige 36",
+     "07114902 F3FUH03C03 UL-US 3.3 208 9.2 3 208 11200 400 26 9 26 Beige 36",
+     "06446602 H1HUH03003 UL-US 3.3 240 13.8 1 240 11200 400 26 9 26 Beige 36",
+     "07114802 H3HUH03C03 UL-US 3.3 240 7.9 3 240 11200 400 26 9 26 Beige 36",
+     "06447202 G1GUH03003 UL-US 3.3 277 11.9 1 277 11200 400 26 9 26 Beige 36",
+     "07114002 P3PUH03CA1 UL-US 3.3 480 4 3 24 11200 400 26 9 26 Beige 36",
+     "06449302 F2FUH05C03 UL-US 5 208 24.1/14.0 1 or 3 208 17100 400 26 9 40 Beige 44",
+     "06446102 F1FUH05003 UL-US 5 208 24.1 1 208 17100 400 26 9 40 Beige 36",
+     "06446702 H1HUH05003 UL-US 5 240 20.8 1 240 17100 400 26 9 40 Beige 36",
+     "06449402 H2HUH05C03 UL-US 5 240 20.8/12.1 1 or 3 240 17100 400 26 9 40 Beige 44",
+     "06447302 G1GUH05003 UL-US 5 277 18.1 1 277 17100 400 26 9 40 Beige 36",
+     "06448802 P3PUH05CA1 UL-US 5 480 6.1 3 24 17100 400 26 9 40 Beige 44",
+     "07180502 F1FUH07CA1 UL-US 7.5 208 36.7 1 24 25600 575 36 9 42 Beige 40",
+     "06447902 F3FUH07C03 UL-US 7.5 208 20.8 3 208 25600 575 36 9 42 Beige 44",
+     "07173702 H1HUH07CA1 UL-US 7.5 240 31.3 1 24 25600 575 36 9 42 Beige 41",
+     "06449502 H2HUH07C03 UL-US 7.5 240 31.3/18.1 1 or 3 240 25600 575 36 9 42 Beige 44",
+     "07151802 G1GUH07CA1 UL-US 7.5 277 27.1 1 24 25600 575 36 9 42 Beige 41",
+     "06448902 P3PUH07CA1 UL-US 7.5 480 9.1 3 24 25600 575 36 9 42 Beige 44",
+     "06449702 HF2BUH10C03 UL-US 10/7.5 240/208 41.7/24.1 or 36.1/20.8 1 or 3 240/208 34100/25600 575 36 9 55/42 Beige 45",
+     "07170902 F1FUH10CA1 UL-US 10 208 48.1 1 24 34100 575 36 9 55 Beige 42",
+     "06449602 F2FUH10C03 UL-US 10 208 48.1/27.8 1 or 3 208 34100 575 36 9 55 Beige 42",
+     "06808402 H1HUH10CA1 UL-US 10 240 41.7 1 24 34100 575 36 9 55 Beige 42",
+     "06448602 H3HUH12C03 UL-US 12.5 240 30.1 3 240 42600 800 45 10 49 Beige 45",
+     "07173802 G1GUH10CA1 UL-US 10 277 36.1 1 24 34100 575 36 9 55 Beige 42",
+     "07114202 P3PUH10CA1 UL-US 10 480 12.1 3 24 34100 575 36 9 55 Beige 51",
+     "06446402 F1FUH12C03 UL-US 12.5 208 60.1 1 208 42600 800 45 10 49 Beige 45",
+     "06448102 F3FUH12C03 UL-US 12.5 208 34.7 3 208 42600 800 45 10 49 Beige 45",
+     "06447002 H1HUH12C03 UL-US 12.5 240 52.1 1 240 42600 800 45 10 49 Beige 45",
+     "07114302 P3PUH12CA1 UL-US 12.5 480 15.1 3 24 42600 800 45 10 49 Beige 45",
+     "06446502 F1FUH15C03 UL-US 15 208 72.1 1 208 51200 800 45 10 59 Beige 54",
+     "06448202 F3FUH15C03 UL-US 15 208 41.7 3 208 51200 800 45 10 59 Beige 54",
+     "06447102 H1HUH15C03 UL-US 15 240 62.5 1 240 51200 800 45 10 59 Beige 54",
+     "06448702 H3HUH15C03 UL-US 15 240 36.1 3 240 51200 800 45 10 59 Beige 54",
+     "07114402 P3PUH15CA1 UL-US 15 480 18.1 3 24 51200 800 45 10 59 Beige 54",
+     "06883002 F1FUH20CA1* UL-US 20 208 96.2 1 24 68300 1350 56 13 47 Beige 55",
+     "06883102 F3FUH20CA1* UL-US 20 208 55.6 3 24 68300 1350 56 13 47 Beige 55",
+     "06884202 H1HUH20CA1* UL-US 20 240 83.3 1 24 68300 1350 56 13 47 Beige 55",
+     "06884302 H3HUH20CA1 UL-US 20 240 48.2 3 24 68300 1350 56 13 47 Beige 55",
+     "06883202 P3PUH20CA1 UL-US 20 480 24.1 3 24 68300 1350 56 13 47 Beige 55",
+     "06884402 F1FUH25CA1 UL-US 25 208 120.2 1 24 85300 1350 56 13 58 Beige 55",
+     "06884502 F3FUH25CA1 UL-US 25 208 69.5 3 24 85300 1350 56 13 58 Beige 55",
+     "06883302 H1HUH25CA1 UL-US 25 240 104.2 1 240 85300 1350 56 13 58 Beige 55",
+     "06883402 H3HUH25CA1 UL-US 25 240 60.2 3 24 85300 1350 56 13 58 Beige 55",
+     "06884602 P3PUH25CA1 UL-US 25 480 30.1 3 24 85300 1350 56 13 58 Beige 55",
+     "06883602 F3FUH30CA1* UL-US 30 208 83.4 3 24 102390 1350 56 13 70 Beige 60",
+     "06884702 H1HUH30CA1 UL-US 30 240 125 1 24 102390 1350 56 13 70 Beige 60",
+     "06884802 H3HUH30CA1 UL-US 30 240 72.3 3 24 102390 1350 56 13 70 Beige 60",
+     "06883702 P3PUH30CA1* UL-US 30 480 36.1 3 24 102390 1350 56 13 70 Beige 60",
+     "06884002 P3PUH40CA1 UL-US 40 480 48.2 3 24 136500 2275 56 16 55 Beige 75",
+     "06887802 P3PUH48CA1 UL-US 48 480 57.8 3 24 163800 2275 56 16 67 Beige 78"
+    ],
+    "spec_sheet": [],
+    "submittal_tool": [],
+    "installation": [],
+    "manual": [],
+    "drawing_cad": [
+     "https://productsearch.tpicorp.com/d/Heat/Unit_Heaters/UH Series.pdf"
+    ],
+    "certificate": [],
+    "sds": [],
+    "catalog": [],
+    "lifecycle": [],
+    "children": [
+     "06446002",
+     "07114902",
+     "06446602",
+     "07114802",
+     "06447202",
+     "07114002",
+     "06449302",
+     "06446102",
+     "06446702",
+     "06449402",
+     "06447302",
+     "06448802",
+     "07180502",
+     "06447902",
+     "07173702",
+     "06449502",
+     "07151802",
+     "06448902",
+     "06449702",
+     "07170902",
+     "06449602",
+     "06808402",
+     "06448602",
+     "07173802",
+     "07114202",
+     "06446402",
+     "06448102",
+     "06447002",
+     "07114302",
+     "06446502",
+     "06448202",
+     "06447102",
+     "06448702",
+     "07114402",
+     "06883002",
+     "06883102",
+     "06884202",
+     "06884302",
+     "06883202",
+     "06884402",
+     "06884502",
+     "06883302",
+     "06883402",
+     "06884602",
+     "06883602",
+     "06884702",
+     "06884802",
+     "06883702",
+     "06884002",
+     "06887802"
+    ],
+    "etim": [],
+    "description": [
+     "Optional factory installed 24 Volt transformer on 3 KW to 15KW units to convert from line voltage to low voltage remote thermostat operation.",
+     "Optional factory installed summer fan switch to operate the fan only.",
+     "Optional factory installed fan delay switch to purge all residual heat from the unit after the heating element has cycled off.",
+     "Optional factory installed disconnect switch.",
+     "Optional powder coated epoxy finish for corrosive atmospheres.",
+     "Made in U.S.A."
+    ],
+    "part_descriptions": [
+     "06462302 DCS303 30 Amp Disconnect Kit",
+     "06462402 DCS403 40 Amp Disconnect Kit",
+     "06462502 DCS803 80 Amp Disconnect Kit",
+     "06462602 DCS1003 100 Amp Disconnect Kit",
+     "06879902 TUH1 25 Amp SPST Thermostat Kit (40°F - 110OF)",
+     "06991002 UHB1-2 wall / ceiling bracket 3.3 KW - 15 KW units",
+     "06991102 UHB-3 wall / ceiling bracket 20 KW - 30 KW units",
+     "06991202 UHB-4 wall / ceiling bracket 35 KW - 48 KW units",
+     "F Heat purge fan delay switch on 480v units CA1 low voltage transformer and contactor included",
+     "S Summer Fan Switch",
+     "E Epoxy Coating",
+     "T SPST Thermostat (40°F - 110°F)",
+     "CA1 24v Transformer (3.3 KW - 15 KW units) & Contactor",
+     "CA2 120v Transformer (3.3 KW - 15 KW units) & Contactor",
+     "CA1F Heat purge fan delay switch includes 24v transformer and contactor on 208-240-277 volt units",
+     "CA2F Heat purge fan delay switch includes 120v transformer and contactor on 208--240-277 volt units",
+     "D Disconnect Switch - 30 Amps; 0-24 Amps",
+     "D Disconnect Switch - 40 Amps; 24.1-32 Amps",
+     "D Disconnect Switch - 80 Amps; 32.1-64 Amps",
+     "D Disconnect Switch - 100 Amps; 64.1-80 Amps"
+    ],
+    "install_guide": [],
+    "certificates": [],
+    "component_skus": [
+     "06462302",
+     "DCS303",
+     "06462402",
+     "DCS403",
+     "06462502",
+     "DCS803",
+     "06462602",
+     "DCS1003",
+     "06879902",
+     "TUH1",
+     "06991002",
+     "UHB1-2",
+     "06991102",
+     "UHB-3",
+     "06991202",
+     "UHB-4"
+    ],
+    "part_images": []
+   },
+   "trace": {
+    "name": [
+     "read ok"
+    ],
+    "sku": [
+     "read ok"
+    ],
+    "technical_sku": [
+     "read ok"
+    ],
+    "replacement_sku": [
+     "read FAIL no matching HTML value"
+    ],
+    "category": [],
+    "image": [
+     "read ok"
+    ],
+    "specs": [
+     "read ok"
+    ],
+    "spec_sheet": [
+     "read FAIL no matching HTML value"
+    ],
+    "submittal_tool": [
+     "read FAIL no matching HTML value"
+    ],
+    "installation": [
+     "read FAIL no matching HTML value"
+    ],
+    "manual": [
+     "read FAIL no matching HTML value"
+    ],
+    "drawing_cad": [
+     "read ok"
+    ],
+    "certificate": [
+     "read FAIL no matching HTML value"
+    ],
+    "sds": [
+     "read FAIL no matching HTML value"
+    ],
+    "catalog": [
+     "read FAIL no matching HTML value"
+    ],
+    "lifecycle": [],
+    "children": [
+     "read ok"
+    ],
+    "etim": [],
+    "description": [
+     "read ok"
+    ],
+    "part_descriptions": [
+     "read ok"
+    ],
+    "install_guide": [
+     "read FAIL no matching HTML value"
+    ],
+    "certificates": [
+     "read FAIL no matching HTML value"
+    ],
+    "component_skus": [
+     "read ok"
+    ],
+    "part_images": [
+     "read FAIL no matching HTML value"
+    ]
+   },
+   "family": {
+    "kind": "listed",
+    "children": [
+     {
+      "code": "",
+      "url": "06446002"
+     },
+     {
+      "code": "",
+      "url": "07114902"
+     },
+     {
+      "code": "",
+      "url": "06446602"
+     },
+     {
+      "code": "",
+      "url": "07114802"
+     },
+     {
+      "code": "",
+      "url": "06447202"
+     },
+     {
+      "code": "",
+      "url": "07114002"
+     },
+     {
+      "code": "",
+      "url": "06449302"
+     },
+     {
+      "code": "",
+      "url": "06446102"
+     },
+     {
+      "code": "",
+      "url": "06446702"
+     },
+     {
+      "code": "",
+      "url": "06449402"
+     },
+     {
+      "code": "",
+      "url": "06447302"
+     },
+     {
+      "code": "",
+      "url": "06448802"
+     },
+     {
+      "code": "",
+      "url": "07180502"
+     },
+     {
+      "code": "",
+      "url": "06447902"
+     },
+     {
+      "code": "",
+      "url": "07173702"
+     },
+     {
+      "code": "",
+      "url": "06449502"
+     },
+     {
+      "code": "",
+      "url": "07151802"
+     },
+     {
+      "code": "",
+      "url": "06448902"
+     },
+     {
+      "code": "",
+      "url": "06449702"
+     },
+     {
+      "code": "",
+      "url": "07170902"
+     },
+     {
+      "code": "",
+      "url": "06449602"
+     },
+     {
+      "code": "",
+      "url": "06808402"
+     },
+     {
+      "code": "",
+      "url": "06448602"
+     },
+     {
+      "code": "",
+      "url": "07173802"
+     },
+     {
+      "code": "",
+      "url": "07114202"
+     },
+     {
+      "code": "",
+      "url": "06446402"
+     },
+     {
+      "code": "",
+      "url": "06448102"
+     },
+     {
+      "code": "",
+      "url": "06447002"
+     },
+     {
+      "code": "",
+      "url": "07114302"
+     },
+     {
+      "code": "",
+      "url": "06446502"
+     },
+     {
+      "code": "",
+      "url": "06448202"
+     },
+     {
+      "code": "",
+      "url": "06447102"
+     },
+     {
+      "code": "",
+      "url": "06448702"
+     },
+     {
+      "code": "",
+      "url": "07114402"
+     },
+     {
+      "code": "",
+      "url": "06883002"
+     },
+     {
+      "code": "",
+      "url": "06883102"
+     },
+     {
+      "code": "",
+      "url": "06884202"
+     },
+     {
+      "code": "",
+      "url": "06884302"
+     },
+     {
+      "code": "",
+      "url": "06883202"
+     },
+     {
+      "code": "",
+      "url": "06884402"
+     },
+     {
+      "code": "",
+      "url": "06884502"
+     },
+     {
+      "code": "",
+      "url": "06883302"
+     },
+     {
+      "code": "",
+      "url": "06883402"
+     },
+     {
+      "code": "",
+      "url": "06884602"
+     },
+     {
+      "code": "",
+      "url": "06883602"
+     },
+     {
+      "code": "",
+      "url": "06884702"
+     },
+     {
+      "code": "",
+      "url": "06884802"
+     },
+     {
+      "code": "",
+      "url": "06883702"
+     },
+     {
+      "code": "",
+      "url": "06884002"
+     },
+     {
+      "code": "",
+      "url": "06887802"
+     }
+    ]
+   }
+  },
+  {
+   "url": "https://productsearch.tpicorp.com/heating/wall-heaters/305/305-series-midsized-commercial-fan-forced-wall-heater-multiple-wattage",
+   "variant": "TPI catalog detail",
+   "children_kind": "listed",
+   "fields": {
+    "name": [
+     "305 Series Midsized Commercial Fan Forced Wall Heater - Multiple Wattage"
+    ],
+    "sku": [
+     "09962102",
+     "E3055T2DWB",
+     "09962202",
+     "E3058T2DWB",
+     "09962502",
+     "F3052T2DWB",
+     "09456902",
+     "F30522T2DWB",
+     "09962802",
+     "H3052T2DWB",
+     "09457202",
+     "H30522T2DWB",
+     "09963102",
+     "G3052T2DWB",
+     "09969202",
+     "305EX32",
+     "09969302",
+     "305EX16",
+     "09969402",
+     "305EX8 BROWN",
+     "58271001",
+     "58271002",
+     "58271003",
+     "58271004",
+     "58280001",
+     "58280002",
+     "58280004",
+     "58280005",
+     "58300001",
+     "58300002",
+     "58280003",
+     "44016002",
+     "28163005",
+     "44017003",
+     "44022001K",
+     "63843001",
+     "73037003",
+     "41800003",
+     "44593002",
+     "58272001",
+     "44024003K"
+    ],
+    "technical_sku": [
+     "09962102",
+     "E3055T2DWB",
+     "09962202",
+     "E3058T2DWB",
+     "09962502",
+     "F3052T2DWB",
+     "09456902",
+     "F30522T2DWB",
+     "09962802",
+     "H3052T2DWB",
+     "09457202",
+     "H30522T2DWB",
+     "09963102",
+     "G3052T2DWB"
+    ],
+    "replacement_sku": [
+     "58271001",
+     "58271002",
+     "58271003",
+     "58271004",
+     "58280001",
+     "58280002",
+     "58280004",
+     "58280005",
+     "58300001",
+     "58300002",
+     "58280003",
+     "44016002",
+     "28163005",
+     "44017003",
+     "44022001K",
+     "63843001",
+     "73037003",
+     "41800003",
+     "44593002",
+     "58272001",
+     "44024003K"
+    ],
+    "category": [],
+    "image": [
+     "https://productsearch.tpicorp.com/i/Heat/Heater_Wall/3000Commercial/305-Series.jpg?width=300&height=300"
+    ],
+    "specs": [
+     "09962102 E3055T2DWB ETL-CUS Aluminum Trim/Bankers Bronze 750/1500 120 12.5 1 100 5120 6",
+     "09962202 E3058T2DWB ETL-CUS Aluminum Trim/Bankers Bronze 900/1800 120 15.0 1 100 6143 6",
+     "09962502 F3052T2DWB ETL-CUS Aluminum Trim/Bankers Bronze 1000/2000 208 9.6 1 100 6826 6",
+     "09456902 F30522T2DWB ETL-CUS Aluminum Trim/Bankers Bronze 500/750/1000/1250/1500/1750/2250 208 10.8 1 100 7680 6",
+     "09962802 H3052T2DWB ETL-CUS Aluminum Trim/Bankers Bronze 2000/1500 240/208 8.3 1 100 6826 6",
+     "09457202 H30522T2DWB ETL-CUS Aluminum Trim/Bankers Bronze 500/750/1000/1250/1500/1750/2250 240 9.4 1 100 7680 6",
+     "09963102 G3052T2DWB ETL-CUS Aluminum Trim/Bankers Bronze 2000 277 7.2 1 100 6826 6"
+    ],
+    "spec_sheet": [],
+    "submittal_tool": [],
+    "installation": [],
+    "manual": [],
+    "drawing_cad": [
+     "https://productsearch.tpicorp.com/d/Heat/Wall_Heaters/305 Series.pdf"
+    ],
+    "certificate": [],
+    "sds": [],
+    "catalog": [],
+    "lifecycle": [],
+    "children": [
+     "09962102",
+     "09962202",
+     "09962502",
+     "09456902",
+     "09962802",
+     "09457202",
+     "09963102"
+    ],
+    "etim": [],
+    "description": [
+     "Wattage selectable at time of installation - models shipped wired to highest wattage",
+     "Models shipped wired to highest wattage.",
+     "Approved for horizontal mounting - right or left discharge.",
+     "Fan purge circuit.",
+     "Disconnect switch.",
+     "Drywall depth embossments on  back can.",
+     "18 gauge powder coated steel & extruded Aluminum front.",
+     "Manual reset thermal limit.",
+     "Steel block fin element.",
+     "Propeller style fan blade: 1060 RPM motor;  100 CFM.",
+     "Weight 6 lbs.",
+     "Rough in dimensions: 9 1/4” Wide x 12 1/8” High x 3 5/8” Deep.",
+     "Grill dimensions: 10” Wide x 13 1/8” High.",
+     "Approved for wall or ceiling installation.",
+     "Models available with single pole thermostats.",
+     "Thermostat knob included with unit",
+     "Made in U.S.A."
+    ],
+    "part_descriptions": [
+     "09969202 305EX32 4\" SURFACE MOUNT FRAME BROWN",
+     "09969302 305EX16 2\" EXTENDER BROWN",
+     "09969402 305EX8 BROWN 1\" EXTENDER BROWN",
+     "58271001 MOTOR MOTOR 120V",
+     "58271002 MOTOR MOTOR 208V",
+     "58271003 MOTOR MOTOR 240V",
+     "58271004 MOTOR MOTOR 277V",
+     "58280001 ELEMENT ELEMENT 120V/1500W",
+     "58280002 ELEMENT ELEMENT 120V/1800W",
+     "58280004 ELEMENT ELEMENT 240V/2000W",
+     "58280005 ELEMENT ELEMENT 277V/2000W",
+     "58300001 ELEMENT ELEMENT 208V/2250W",
+     "58300002 ELEMENT ELEMENT 240V/2250W",
+     "58280003 ELEMENT ELEMENT 208V/2000W",
+     "44016002 MANUAL LIMIT MANUAL RESET LIMIT 36TX16",
+     "28163005 TIME DELAY TIME DELAY RELAY",
+     "44017003 FAN DELAY FAN DELAY 36TX22",
+     "44022001K DISCONNECT SWITCH DISCONNECT SWITCH ASSEMBLY",
+     "63843001 FAN BLADE",
+     "73037003 GRILLE BROWN GRILLE - 305 BROWN W/ EXT FRAME",
+     "41800003 KNOB THERMOSTAT KNOB (305 SERIES ONLY, 3900/3700 SERIES T1 MODELS)",
+     "44593002 THERMOSTAT DOUBLE POLE THERMOSTAT",
+     "58272001 BRACKET MANUAL RESET BRACKET",
+     "44024003K PARTS PACKAGE PARTS PACKAGE - BUSHING, GRILLE SCREWS, KNOB, PLUG BUTTON, INSTRUCTION SHEET"
+    ],
+    "install_guide": [],
+    "certificates": [],
+    "component_skus": [
+     "09969202",
+     "305EX32",
+     "09969302",
+     "305EX16",
+     "09969402",
+     "305EX8 BROWN",
+     "58271001",
+     "58271002",
+     "58271003",
+     "58271004",
+     "58280001",
+     "58280002",
+     "58280004",
+     "58280005",
+     "58300001",
+     "58300002",
+     "58280003",
+     "44016002",
+     "28163005",
+     "44017003",
+     "44022001K",
+     "63843001",
+     "73037003",
+     "41800003",
+     "44593002",
+     "58272001",
+     "44024003K"
+    ],
+    "part_images": [
+     "https://productsearch.tpicorp.com/i/Parts/Motors/58271001_20240529161848.png?width=100&height=100",
+     "https://productsearch.tpicorp.com/i/Parts/Motors/58271002_20240529163722.png?width=100&height=100",
+     "https://productsearch.tpicorp.com/i/Parts/Motors/58271003_20240529160910.png?width=100&height=100",
+     "https://productsearch.tpicorp.com/i/Parts/Motors/58271004_20240529163921.png?width=100&height=100",
+     "https://productsearch.tpicorp.com/i/Parts/image-coming-soon.jpg?width=100&height=100",
+     "https://productsearch.tpicorp.com/i/Parts/Limit Switches/3183900.png?width=100&height=100",
+     "https://productsearch.tpicorp.com/i/Parts/MISC Parts/28163005_20240605112531.png?width=100&height=100",
+     "https://productsearch.tpicorp.com/i/Parts/MISC Parts/44017003_20250324105709.png?width=100&height=100",
+     "https://productsearch.tpicorp.com/i/Parts/Switches/44022001K_20240531160218.png?width=100&height=100",
+     "https://productsearch.tpicorp.com/i/Parts/Blades/63843001_20250326151533.png?width=100&height=100",
+     "https://productsearch.tpicorp.com/i/Parts/Grilles Guards/73037003_20250318145740.png?width=100&height=100",
+     "https://productsearch.tpicorp.com/i/Parts/Knobs/41800003_20230907094844.png?width=100&height=100",
+     "https://productsearch.tpicorp.com/i/Parts/Switches/44593002_20240722164630.png?width=100&height=100",
+     "https://productsearch.tpicorp.com/i/Parts/Hardware/58272001_20250320103141.png?width=100&height=100",
+     "https://productsearch.tpicorp.com/i/Parts/Hardware/44024003K_20240301145445.png?width=100&height=100"
+    ]
+   },
+   "trace": {
+    "name": [
+     "read ok"
+    ],
+    "sku": [
+     "read ok"
+    ],
+    "technical_sku": [
+     "read ok"
+    ],
+    "replacement_sku": [
+     "read ok"
+    ],
+    "category": [],
+    "image": [
+     "read ok"
+    ],
+    "specs": [
+     "read ok"
+    ],
+    "spec_sheet": [
+     "read FAIL no matching HTML value"
+    ],
+    "submittal_tool": [
+     "read FAIL no matching HTML value"
+    ],
+    "installation": [
+     "read FAIL no matching HTML value"
+    ],
+    "manual": [
+     "read FAIL no matching HTML value"
+    ],
+    "drawing_cad": [
+     "read ok"
+    ],
+    "certificate": [
+     "read FAIL no matching HTML value"
+    ],
+    "sds": [
+     "read FAIL no matching HTML value"
+    ],
+    "catalog": [
+     "read FAIL no matching HTML value"
+    ],
+    "lifecycle": [],
+    "children": [
+     "read ok"
+    ],
+    "etim": [],
+    "description": [
+     "read ok"
+    ],
+    "part_descriptions": [
+     "read ok"
+    ],
+    "install_guide": [
+     "read FAIL no matching HTML value"
+    ],
+    "certificates": [
+     "read FAIL no matching HTML value"
+    ],
+    "component_skus": [
+     "read ok"
+    ],
+    "part_images": [
+     "read ok"
+    ]
+   },
+   "family": {
+    "kind": "listed",
+    "children": [
+     {
+      "code": "",
+      "url": "09962102"
+     },
+     {
+      "code": "",
+      "url": "09962202"
+     },
+     {
+      "code": "",
+      "url": "09962502"
+     },
+     {
+      "code": "",
+      "url": "09456902"
+     },
+     {
+      "code": "",
+      "url": "09962802"
+     },
+     {
+      "code": "",
+      "url": "09457202"
+     },
+     {
+      "code": "",
+      "url": "09963102"
+     }
+    ]
+   }
+  },
+  {
+   "url": "https://productsearch.tpicorp.com/heating/wall-heaters/3310/3310-series-fan-forced-wall-heater-without-summer-fan-switch-double-pole-thermostat",
+   "variant": "TPI catalog detail",
+   "children_kind": "listed",
+   "fields": {
+    "name": [
+     "3310 Series Fan Forced Wall Heater"
+    ],
+    "sku": [
+     "03964802",
+     "M3315T2SRPWi",
+     "03964902",
+     "M3316T2SRPWi",
+     "03996302",
+     "J3315TD-RPW",
+     "03996402",
+     "J3316TD-RPW",
+     "03996502",
+     "J3317TD-RPW",
+     "03996602",
+     "K3315TD-RPW",
+     "03996702",
+     "K3316TD-RPW",
+     "03996802",
+     "K3317TD-RPW",
+     "03996902",
+     "P3315T-RPW",
+     "03997002",
+     "P3316T-RPW",
+     "03997102",
+     "P3317T-RPW",
+     "03778502",
+     "BOX3310",
+     "03299602",
+     "3310EX33 - WHITE",
+     "03299502",
+     "3310EX33R - IVORY",
+     "25469009",
+     "26158004",
+     "26158005",
+     "26158006",
+     "25471000",
+     "25987001",
+     "27648001",
+     "27648002",
+     "60048013",
+     "60048010C",
+     "60064003",
+     "60064005",
+     "60064008",
+     "63818001",
+     "63818002",
+     "40834002",
+     "40834003",
+     "40834006",
+     "40679001",
+     "25465002",
+     "25465003",
+     "25465004",
+     "25465006",
+     "25465007",
+     "25465008",
+     "25465009",
+     "25465010",
+     "25465011",
+     "25465012",
+     "25465013",
+     "25465032",
+     "25465033",
+     "25465034",
+     "63956501K",
+     "63956502K",
+     "63956503K",
+     "63956504K",
+     "63956505K",
+     "63956506K",
+     "63956507K",
+     "63956508K"
+    ],
+    "technical_sku": [
+     "03964802",
+     "M3315T2SRPWi",
+     "03964902",
+     "M3316T2SRPWi",
+     "03996302",
+     "J3315TD-RPW",
+     "03996402",
+     "J3316TD-RPW",
+     "03996502",
+     "J3317TD-RPW",
+     "03996602",
+     "K3315TD-RPW",
+     "03996702",
+     "K3316TD-RPW",
+     "03996802",
+     "K3317TD-RPW",
+     "03996902",
+     "P3315T-RPW",
+     "03997002",
+     "P3316T-RPW",
+     "03997102",
+     "P3317T-RPW"
+    ],
+    "replacement_sku": [
+     "25469009",
+     "26158004",
+     "26158005",
+     "26158006",
+     "25471000",
+     "25987001",
+     "27648001",
+     "27648002",
+     "60048013",
+     "60048010C",
+     "60064003",
+     "60064005",
+     "60064008",
+     "63818001",
+     "63818002",
+     "40834002",
+     "40834003",
+     "40834006",
+     "40679001",
+     "25465002",
+     "25465003",
+     "25465004",
+     "25465006",
+     "25465007",
+     "25465008",
+     "25465009",
+     "25465010",
+     "25465011",
+     "25465012",
+     "25465013",
+     "25465032",
+     "25465033",
+     "25465034",
+     "63956501K",
+     "63956502K",
+     "63956503K",
+     "63956504K",
+     "63956505K",
+     "63956506K",
+     "63956507K",
+     "63956508K",
+     "03778502",
+     "03299502"
+    ],
+    "category": [],
+    "image": [
+     "https://productsearch.tpicorp.com/i/Heat/Heater_Wall/3310/3310-SERIES-Switch-Ivory.jpg?width=300&height=300"
+    ],
+    "specs": [
+     "03964802 M3315T2SRPWi ETL-CUS White 220 3360/1680 15.27/7.64 1 175 11468/5734 22",
+     "03964902 M3316T2SRPWi ETL-CUS White 220 4032/2016 18.33/9.16 1 175 13761/6881 22",
+     "03996302 J3315TD-RPW C-ETL-US White 208 3000 8.33 3 175 10239 30",
+     "03996402 J3316TD-RPW C-ETL-US White 208 4000 11.11 3 175 13649 30",
+     "03996502 J3317TD-RPW C-ETL-US White 208 4800 13.33 3 175 16378 30",
+     "03996602 K3315TD-RPW C-ETL-US White 240 3000 7.2 3 175 10239 30",
+     "03996702 K3316TD-RPW C-ETL-US White 240 4000 9.64 3 175 13649 30",
+     "03996802 K3317TD-RPW C-ETL-US White 240 4800 11.57 3 175 16378 30",
+     "03996902 P3315T-RPW C-ETL-US White 480 3000 3.6 3 175 10239 30",
+     "03997002 P3316T-RPW C-ETL-US White 480 4000 4.8 3 175 13649 30",
+     "03997102 P3317T-RPW C-ETL-US White 480 4800 5.8 3 175 16378 30"
+    ],
+    "spec_sheet": [],
+    "submittal_tool": [
+     "https://productsearch.tpicorp.com/heating/wall-heaters/3310/3310-series-fan-forced-wall-heater-without-summer-fan-switch-double-pole-thermostat?submittal=true"
+    ],
+    "installation": [
+     "https://www.tpicorp.com/uploads/2/2/3/3/22337256/9821_installation_instruction_fpq_331_series_heater.pdf"
+    ],
+    "manual": [
+     "https://www.tpicorp.com/uploads/2/2/3/3/22337256/9821_installation_instruction_fpq_331_series_heater.pdf"
+    ],
+    "drawing_cad": [
+     "https://productsearch.tpicorp.com/d/Heat/Wall_Heaters/3310, 3320 Series.pdf"
+    ],
+    "certificate": [],
+    "sds": [],
+    "catalog": [],
+    "lifecycle": [],
+    "children": [
+     "03964802",
+     "03964902",
+     "03996302",
+     "03996402",
+     "03996502",
+     "03996602",
+     "03996702",
+     "03996802",
+     "03996902",
+     "03997002",
+     "03997102"
+    ],
+    "etim": [],
+    "description": [
+     "Powder coated 18 gauge steel front",
+     "Automatic reset thermal limit",
+     "Steel block fin element",
+     "Weight 22 lbs.",
+     "Vane axial fan blade: 600 RPM / 175 CFM",
+     "Grill dimensions: 16 3/16” Wide x 21” High",
+     "Rough in dimensions: 14 1/8” Wide x 19 ½” High x 4” Deep",
+     "Units with dual wattage, factory wired to highest wattage",
+     "Wattage selectable at time of installation on some models",
+     "Tamper proof plug button included with unit",
+     "Made in USA"
+    ],
+    "part_descriptions": [
+     "03778502 BOX3310 Additional Back Can",
+     "03299602 3310EX33 - WHITE Surface Mounting Frame - White",
+     "03299502 3310EX33R - IVORY Surface Mounting Frame",
+     "D Disconnect Switch",
+     "25469009 MOTOR MOTOR 120V",
+     "26158004 MOTOR MOTOR 208V - 4800W",
+     "26158005 MOTOR MOTOR 208/240V",
+     "26158006 MOTOR MOTOR 277V",
+     "25471000 FAN BLADE",
+     "25987001 FAN SWITCH FAN TOGGLE SWITCH 120V/208V/240V",
+     "27648001 AUTO LIMIT AUTO LIMIT (402-1941)",
+     "27648002 AUTO LIMIT AUTO LIMIT - 3310/3320/3380/FPQ/AFA 4800W ONLY",
+     "60048013 THERMOSTAT THERMOSTAT - SINGLE POLE 25A - 4800W UNITS",
+     "60048010C THERMOSTAT THERMOSTAT - SINGLE POLE 22A",
+     "60064003 THERMOSTAT THERMOSTAT - DOUBLE POLE 120/277V",
+     "60064005 THERMOSTAT THERMOSTAT - DOUBLE POLE 208/240V",
+     "60064008 THERMOSTAT THERMOSTAT - 3310/FPQ DISCONNECT MODELS",
+     "63818001 KNOB WHITE KNOB",
+     "63818002 KNOB IVORY KNOB",
+     "40834002 PILOT LIGHT PILOT LIGHT 120V",
+     "40834003 PILOT LIGHT PILOT LIGHT 250V",
+     "40834006 PILOT LIGHT PILOT LIGHT 277V",
+     "40679001 CLEAR LENS CLEAR WINDOW LENS/PLUG FOR PILOT LIGHT",
+     "25465002 ELEMENT ELEMENT 240/208V-2000/1500W",
+     "25465003 ELEMENT ELEMENT 240/277V-1500/2000W",
+     "25465004 ELEMENT ELEMENT 277V/1500W",
+     "25465006 ELEMENT ELEMENT 208V/2000W",
+     "25465007 ELEMENT ELEMENT  120/208V-2401000/3000/4000W",
+     "25465008 ELEMENT ELEMENT  120/240-277V-700/3000/4000W",
+     "25465009 ELEMENT ELEMENT 277V/3000W",
+     "25465010 ELEMENT ELEMENT 208V/4000W",
+     "25465011 ELEMENT ELEMENT 208V/4800W",
+     "25465012 ELEMENT ELEMENT 240V/4800W",
+     "25465013 ELEMENT ELEMENT 277V/4800W",
+     "25465032 ELEMENT ELEMENT 120V/1500W",
+     "25465033 ELEMENT ELEMENT 208/240V-1125-3000W",
+     "25465034 ELEMENT ELEMENT 208/240V-1500-4000W",
+     "63956501K GRILLE IVORY GRILLE - IVORY (SINGLE POLE T-STAT &  FAN SWITCH)",
+     "63956502K GRILLE IVORY GRILLE - IVORY  (SINGLE POLE T-STAT)",
+     "63956503K GRILLE IVORY GRILLE - IVORY (DOUBLE POLE T-STAT & FAN SWITCH)",
+     "63956504K GRILLE IVORY GRILLE - IVORY  (DOUBLE POLE T-STAT)",
+     "63956505K GRILLE WHITE GRILLE - WHITE (SINGLE POLE T-STAT & FAN SWITCH)",
+     "63956506K GRILLE WHITE GRILLE - WHITE  (SINGLE POLE T-STAT)",
+     "63956507K GRILLE WHITE GRILLE - WHITE (DOUBLE POLE T-STAT & FAN SWITCH)",
+     "63956508K GRILLE WHITE GRILLE - WHITE  (DOUBLE POLE T-STAT)",
+     "03778502 BOX3310",
+     "03299502 3310EX33R"
+    ],
+    "install_guide": [
+     "https://www.tpicorp.com/uploads/2/2/3/3/22337256/9821_installation_instruction_fpq_331_series_heater.pdf"
+    ],
+    "certificates": [],
+    "component_skus": [
+     "03778502",
+     "BOX3310",
+     "03299602",
+     "3310EX33 - WHITE",
+     "03299502",
+     "3310EX33R - IVORY",
+     "25469009",
+     "26158004",
+     "26158005",
+     "26158006",
+     "25471000",
+     "25987001",
+     "27648001",
+     "27648002",
+     "60048013",
+     "60048010C",
+     "60064003",
+     "60064005",
+     "60064008",
+     "63818001",
+     "63818002",
+     "40834002",
+     "40834003",
+     "40834006",
+     "40679001",
+     "25465002",
+     "25465003",
+     "25465004",
+     "25465006",
+     "25465007",
+     "25465008",
+     "25465009",
+     "25465010",
+     "25465011",
+     "25465012",
+     "25465013",
+     "25465032",
+     "25465033",
+     "25465034",
+     "63956501K",
+     "63956502K",
+     "63956503K",
+     "63956504K",
+     "63956505K",
+     "63956506K",
+     "63956507K",
+     "63956508K"
+    ],
+    "part_images": [
+     "https://productsearch.tpicorp.com/i/Parts/Motors/25469009_20240531091259.png?width=100&height=100",
+     "https://productsearch.tpicorp.com/i/Parts/Motors/26158004_20240530170104.png?width=100&height=100",
+     "https://productsearch.tpicorp.com/i/Parts/Motors/26158005_20240531104038.png?width=100&height=100",
+     "https://productsearch.tpicorp.com/i/Parts/Motors/26158006_20240531091503.png?width=100&height=100",
+     "https://productsearch.tpicorp.com/i/Parts/Blades/25471000_20240315163632.png?width=100&height=100",
+     "https://productsearch.tpicorp.com/i/Parts/image-coming-soon.jpg?width=100&height=100",
+     "https://productsearch.tpicorp.com/i/Parts/MISC Parts/27648002_20250324105851.png?width=100&height=100",
+     "https://productsearch.tpicorp.com/i/Parts/Thermostats/60048013_20240606102525.png?width=100&height=100",
+     "https://productsearch.tpicorp.com/i/Parts/Switches/60048010C_20240531160652.png?width=100&height=100",
+     "https://productsearch.tpicorp.com/i/Parts/Thermostats/60064003_20240603162147.png?width=100&height=100",
+     "https://productsearch.tpicorp.com/i/Parts/Thermostats/60064005_20240603161956.png?width=100&height=100",
+     "https://productsearch.tpicorp.com/i/Parts/Thermostats/60064008_20240603155352.png?width=100&height=100",
+     "https://productsearch.tpicorp.com/i/Parts/Knobs/63818001_20230823141331.png?width=100&height=100",
+     "https://productsearch.tpicorp.com/i/Parts/Knobs/63818002_20230823141119.png?width=100&height=100",
+     "https://productsearch.tpicorp.com/i/Parts/MISC Parts/40834002_20240718112121.png?width=100&height=100",
+     "https://productsearch.tpicorp.com/i/Parts/Misc/40834001.png?width=100&height=100",
+     "https://productsearch.tpicorp.com/i/Parts/Housing/03778502_20250305141620.png?width=100&height=100"
+    ]
+   },
+   "trace": {
+    "name": [
+     "read ok"
+    ],
+    "sku": [
+     "read ok"
+    ],
+    "technical_sku": [
+     "read ok"
+    ],
+    "replacement_sku": [
+     "read ok"
+    ],
+    "category": [],
+    "image": [
+     "read ok"
+    ],
+    "specs": [
+     "read ok"
+    ],
+    "spec_sheet": [
+     "read FAIL no matching HTML value"
+    ],
+    "submittal_tool": [
+     "read ok"
+    ],
+    "installation": [
+     "read ok"
+    ],
+    "manual": [
+     "read ok"
+    ],
+    "drawing_cad": [
+     "read ok"
+    ],
+    "certificate": [
+     "read FAIL no matching HTML value"
+    ],
+    "sds": [
+     "read FAIL no matching HTML value"
+    ],
+    "catalog": [
+     "read FAIL no matching HTML value"
+    ],
+    "lifecycle": [],
+    "children": [
+     "read ok"
+    ],
+    "etim": [],
+    "description": [
+     "read ok"
+    ],
+    "part_descriptions": [
+     "read ok"
+    ],
+    "install_guide": [
+     "read ok"
+    ],
+    "certificates": [
+     "read FAIL no matching HTML value"
+    ],
+    "component_skus": [
+     "read ok"
+    ],
+    "part_images": [
+     "read ok"
+    ]
+   },
+   "family": {
+    "kind": "listed",
+    "children": [
+     {
+      "code": "",
+      "url": "03964802"
+     },
+     {
+      "code": "",
+      "url": "03964902"
+     },
+     {
+      "code": "",
+      "url": "03996302"
+     },
+     {
+      "code": "",
+      "url": "03996402"
+     },
+     {
+      "code": "",
+      "url": "03996502"
+     },
+     {
+      "code": "",
+      "url": "03996602"
+     },
+     {
+      "code": "",
+      "url": "03996702"
+     },
+     {
+      "code": "",
+      "url": "03996802"
+     },
+     {
+      "code": "",
+      "url": "03996902"
+     },
+     {
+      "code": "",
+      "url": "03997002"
+     },
+     {
+      "code": "",
+      "url": "03997102"
+     }
+    ]
+   }
+  }
+ ]
+}

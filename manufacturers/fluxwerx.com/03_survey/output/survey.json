@@ -1,0 +1,22 @@
+{
+ "recipe": "/tmp/fxs25/www.fluxwerx.com.json",
+ "sample": 25,
+ "page_type": "js_app_shell",
+ "fields": {
+  "sku": "0/25 not_found_on_sample",
+  "name": "25/25 proven",
+  "category": "0/25 not_found_on_sample",
+  "image": "25/25 proven",
+  "specs": "25/25 proven",
+  "spec_sheet": "25/25 proven",
+  "installation": "25/25 proven",
+  "manual": "0/25 not_found_on_sample",
+  "drawing_cad": "0/25 not_found_on_sample",
+  "certificate": "5/25 partial",
+  "sds": "0/25 not_found_on_sample",
+  "catalog": "13/25 partial",
+  "lifecycle": "0/25 not_found_on_sample",
+  "children": "0/25 not_found_on_sample",
+  "etim": "0/25 not_found_on_sample"
+ }
+}

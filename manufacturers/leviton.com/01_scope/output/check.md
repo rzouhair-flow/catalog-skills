@@ -1,0 +1,1 @@
+pass (origin https://leviton.com; brand Leviton -> leviton.com/products/<sku>, proof /products/2753 re-opened 200 over plain HTTP; bot tier guarded; feed line written; fixed proxy browser cannot reach the Leviton edge: ERR_TIMED_OUT x7)

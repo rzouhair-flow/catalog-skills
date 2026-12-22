@@ -1,0 +1,22 @@
+{
+ "recipe": "manufacturers/signify.com/03_survey/output/www.signify.com.json",
+ "sample": 30,
+ "page_type": "js_app_shell",
+ "fields": {
+  "sku": "30/30 proven",
+  "name": "30/30 proven",
+  "category": "30/30 proven",
+  "image": "30/30 proven",
+  "specs": "30/30 proven",
+  "spec_sheet": "25/30 partial",
+  "installation": "3/30 partial",
+  "manual": "0/30 not_found_on_sample",
+  "drawing_cad": "19/30 partial",
+  "certificate": "7/30 partial",
+  "sds": "0/30 not_found_on_sample",
+  "catalog": "2/30 partial",
+  "lifecycle": "0/30 not_found_on_sample",
+  "children": "0/30 not_found_on_sample",
+  "etim": "0/30 not_found_on_sample"
+ }
+}

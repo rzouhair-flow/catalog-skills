@@ -1,0 +1,292 @@
+{
+  "site": "https://productsearch.tpicorp.com",
+  "learned": "2026-12-11 sample gap run, fixed proxy. The learned REF URLs are in gap-learned.txt. Capture the model, accessory, replacement part and documentation tabs before the links-only replay.",
+  "navigation": {
+    "start": [
+      "https://productsearch.tpicorp.com/Ventilation/Ceiling-Fans",
+      "https://productsearch.tpicorp.com/Ventilation/Roof-Ventilators",
+      "https://productsearch.tpicorp.com/Ventilation/Tubeaxial-Duct-Fan",
+      "https://productsearch.tpicorp.com/Ventilation/circulators",
+      "https://productsearch.tpicorp.com/Ventilation/exhaust-fans-and-guards",
+      "https://productsearch.tpicorp.com/Ventilation/industrial-blowers",
+      "https://productsearch.tpicorp.com/Ventilation/workstation-fans",
+      "https://productsearch.tpicorp.com/heating/In-Floor-Heat",
+      "https://productsearch.tpicorp.com/heating/air-curtain",
+      "https://productsearch.tpicorp.com/heating/architectural-sill-line",
+      "https://productsearch.tpicorp.com/heating/baseboard-heaters",
+      "https://productsearch.tpicorp.com/heating/ceiling-and-cove",
+      "https://productsearch.tpicorp.com/heating/duct-heaters",
+      "https://productsearch.tpicorp.com/heating/electric-infrared-heaters",
+      "https://productsearch.tpicorp.com/heating/hazardous-location-and-washdown",
+      "https://productsearch.tpicorp.com/heating/portable-heaters",
+      "https://productsearch.tpicorp.com/heating/specialty-heaters",
+      "https://productsearch.tpicorp.com/heating/thermal-area-treatment",
+      "https://productsearch.tpicorp.com/heating/unit-heaters",
+      "https://productsearch.tpicorp.com/heating/wall-convectors",
+      "https://productsearch.tpicorp.com/heating/wall-heaters",
+      "https://productsearch.tpicorp.com/lighting/Lights-Products",
+      "https://productsearch.tpicorp.com/lighting/Loading-Dock-Lights",
+      "https://productsearch.tpicorp.com/thermostats/Controls",
+      "https://productsearch.tpicorp.com/thermostats/GuardsAccessories",
+      "https://productsearch.tpicorp.com/thermostats/line-voltage-thermostats"
+    ],
+    "instructions": "Use the four catalog menus, then the REF-category listings. Follow each published series detail link. Keep one browser tab and leave at least five seconds between page loads."
+  },
+  "variants": [
+    {
+      "name": "TPI catalog detail",
+      "match": {
+        "css": "title",
+        "text": " - TPI Product Search$"
+      },
+      "children_kind": "listed",
+      "fields": {
+        "name": {
+          "instructions": "Read the product title above the hero image. The HTML title adds the TPI Product Search suffix.",
+          "steps": [
+            {
+              "do": "read",
+              "css": "title",
+              "attr": "text",
+              "all": false,
+              "extract": "^(.*?)\\s+-\\s+TPI Product Search$"
+            }
+          ]
+        },
+        "sku": {
+          "instructions": "Open the Standard Models tab and any separate model groups, Accessories and Replacement Parts. Read exact strings from Catalog Number, Model Number or Part Number cells. Keep the printed leading zeroes.",
+          "steps": [
+            {
+              "do": "read",
+              "css": "[role=\"tabpanel\"] table:has(th:nth-child(1):-soup-contains(\"Catalog Number\",\"Catalog No\",\"Catalog #\",\"Model Number\",\"Model No\",\"Model #\",\"Part Number\",\"Part No\",\"Part #\")) tbody tr td:nth-child(1), [role=\"tabpanel\"] table:has(th:nth-child(2):-soup-contains(\"Catalog Number\",\"Catalog No\",\"Catalog #\",\"Model Number\",\"Model No\",\"Model #\",\"Part Number\",\"Part No\",\"Part #\")) tbody tr td:nth-child(2), [role=\"tabpanel\"] table:has(th:nth-child(3):-soup-contains(\"Catalog Number\",\"Catalog No\",\"Catalog #\",\"Model Number\",\"Model No\",\"Model #\",\"Part Number\",\"Part No\",\"Part #\")) tbody tr td:nth-child(3), [role=\"tabpanel\"] table:has(th:nth-child(4):-soup-contains(\"Catalog Number\",\"Catalog No\",\"Catalog #\",\"Model Number\",\"Model No\",\"Model #\",\"Part Number\",\"Part No\",\"Part #\")) tbody tr td:nth-child(4), [role=\"tabpanel\"] table:has(th:nth-child(5):-soup-contains(\"Catalog Number\",\"Catalog No\",\"Catalog #\",\"Model Number\",\"Model No\",\"Model #\",\"Part Number\",\"Part No\",\"Part #\")) tbody tr td:nth-child(5)",
+              "attr": "text",
+              "all": true
+            }
+          ]
+        },
+        "technical_sku": {
+          "instructions": "Read codes from model tables with electrical, airflow or dimensional ratings. Use the exact code in that rated row.",
+          "steps": [
+            {
+              "do": "read",
+              "css": "[role=\"tabpanel\"]:not([id*=\"replacement\" i]):not([id*=\"accessor\" i]) table:has(th:nth-child(1):-soup-contains(\"Catalog Number\",\"Catalog No\",\"Catalog #\",\"Model Number\",\"Model No\",\"Model #\",\"Part Number\",\"Part No\",\"Part #\")):has(th:-soup-contains(\"Voltage\",\"Watt\",\"Amp\",\"BTU\",\"CFM\",\"Motor HP\",\"KW\",\"kW\",\"Airflow\",\"Length\",\"Weight\",\"Pressure\",\"Size\",\"Phase\")) tbody tr td:nth-child(1), [role=\"tabpanel\"]:not([id*=\"replacement\" i]):not([id*=\"accessor\" i]) table:has(th:nth-child(2):-soup-contains(\"Catalog Number\",\"Catalog No\",\"Catalog #\",\"Model Number\",\"Model No\",\"Model #\",\"Part Number\",\"Part No\",\"Part #\")):has(th:-soup-contains(\"Voltage\",\"Watt\",\"Amp\",\"BTU\",\"CFM\",\"Motor HP\",\"KW\",\"kW\",\"Airflow\",\"Length\",\"Weight\",\"Pressure\",\"Size\",\"Phase\")) tbody tr td:nth-child(2), [role=\"tabpanel\"]:not([id*=\"replacement\" i]):not([id*=\"accessor\" i]) table:has(th:nth-child(3):-soup-contains(\"Catalog Number\",\"Catalog No\",\"Catalog #\",\"Model Number\",\"Model No\",\"Model #\",\"Part Number\",\"Part No\",\"Part #\")):has(th:-soup-contains(\"Voltage\",\"Watt\",\"Amp\",\"BTU\",\"CFM\",\"Motor HP\",\"KW\",\"kW\",\"Airflow\",\"Length\",\"Weight\",\"Pressure\",\"Size\",\"Phase\")) tbody tr td:nth-child(3), [role=\"tabpanel\"]:not([id*=\"replacement\" i]):not([id*=\"accessor\" i]) table:has(th:nth-child(4):-soup-contains(\"Catalog Number\",\"Catalog No\",\"Catalog #\",\"Model Number\",\"Model No\",\"Model #\",\"Part Number\",\"Part No\",\"Part #\")):has(th:-soup-contains(\"Voltage\",\"Watt\",\"Amp\",\"BTU\",\"CFM\",\"Motor HP\",\"KW\",\"kW\",\"Airflow\",\"Length\",\"Weight\",\"Pressure\",\"Size\",\"Phase\")) tbody tr td:nth-child(4), [role=\"tabpanel\"]:not([id*=\"replacement\" i]):not([id*=\"accessor\" i]) table:has(th:nth-child(5):-soup-contains(\"Catalog Number\",\"Catalog No\",\"Catalog #\",\"Model Number\",\"Model No\",\"Model #\",\"Part Number\",\"Part No\",\"Part #\")):has(th:-soup-contains(\"Voltage\",\"Watt\",\"Amp\",\"BTU\",\"CFM\",\"Motor HP\",\"KW\",\"kW\",\"Airflow\",\"Length\",\"Weight\",\"Pressure\",\"Size\",\"Phase\")) tbody tr td:nth-child(5)",
+              "attr": "text",
+              "all": true
+            }
+          ]
+        },
+        "replacement_sku": {
+          "instructions": "Open Replacement Parts. Read individual catalog numbers. Check the Description and Use With columns separately.",
+          "steps": [
+            {
+              "do": "read",
+              "css": "[role=\"tabpanel\"][id*=\"replacement\" i] table:has(th:nth-child(1):-soup-contains(\"Catalog Number\",\"Catalog No\",\"Catalog #\",\"Model Number\",\"Model No\",\"Model #\",\"Part Number\",\"Part No\",\"Part #\")) tbody tr td:nth-child(1), [role=\"tabpanel\"][id*=\"replacement\" i] table:has(th:nth-child(2):-soup-contains(\"Catalog Number\",\"Catalog No\",\"Catalog #\",\"Model Number\",\"Model No\",\"Model #\",\"Part Number\",\"Part No\",\"Part #\")) tbody tr td:nth-child(2), [role=\"tabpanel\"][id*=\"replacement\" i] table:has(th:nth-child(3):-soup-contains(\"Catalog Number\",\"Catalog No\",\"Catalog #\",\"Model Number\",\"Model No\",\"Model #\",\"Part Number\",\"Part No\",\"Part #\")) tbody tr td:nth-child(3), [role=\"tabpanel\"][id*=\"replacement\" i] table:has(th:nth-child(4):-soup-contains(\"Catalog Number\",\"Catalog No\",\"Catalog #\",\"Model Number\",\"Model No\",\"Model #\",\"Part Number\",\"Part No\",\"Part #\")) tbody tr td:nth-child(4), [role=\"tabpanel\"][id*=\"replacement\" i] table:has(th:nth-child(5):-soup-contains(\"Catalog Number\",\"Catalog No\",\"Catalog #\",\"Model Number\",\"Model No\",\"Model #\",\"Part Number\",\"Part No\",\"Part #\")) tbody tr td:nth-child(5)",
+              "attr": "text",
+              "all": true
+            }
+          ]
+        },
+        "category": {
+          "instructions": "Use the manufacturer category listing that links the current product. The detailed category names are in the browser listing evidence.",
+          "steps": []
+        },
+        "image": {
+          "instructions": "Record the hero image source URL at 300 px. The header logo and thumbnail gallery are excluded.",
+          "steps": [
+            {
+              "do": "read",
+              "css": "img[src*=\"width=300\" i]:not([src*=\"/logos/\" i])",
+              "attr": "src",
+              "all": false
+            }
+          ]
+        },
+        "specs": {
+          "instructions": "Open the model or specification tabs and read the technical table rows next to their printed model numbers.",
+          "steps": [
+            {
+              "do": "read",
+              "css": "[role=\"tabpanel\"]:not([id*=\"replacement\" i]):not([id*=\"accessor\" i]) table:has(th:-soup-contains(\"Voltage\",\"Watt\",\"Amp\",\"BTU\",\"CFM\",\"Motor HP\",\"KW\",\"kW\",\"Airflow\",\"Length\",\"Weight\",\"Pressure\",\"Size\",\"Phase\")) tbody tr",
+              "attr": "text",
+              "all": true
+            }
+          ]
+        },
+        "spec_sheet": {
+          "instructions": "Read direct product-specific specification, data sheet or submittal links. Skip generic form links, drawings and instruction PDFs.",
+          "steps": [
+            {
+              "do": "read",
+              "css": "[role=tabpanel] a[href*=\".pdf\" i][href*=\"submittal\" i], [role=tabpanel] a[href*=\".pdf\" i][href*=\"specification\" i], [role=tabpanel] a[href*=\".pdf\" i][href*=\"spec-sheet\" i], [role=tabpanel] a[href*=\".pdf\" i]:-soup-contains(\"Spec Sheet\",\"Specification Sheet\",\"Data Sheet\",\"Submittal\")",
+              "attr": "href",
+              "all": true
+            }
+          ]
+        },
+        "submittal_tool": {
+          "instructions": "Open Documentation and record the Specification & Submittal link. It opens an empty form with a Generate PDF action.",
+          "steps": [
+            {
+              "do": "read",
+              "css": "[role=\"tabpanel\"] a[href*=\"submittal=true\" i]",
+              "attr": "href",
+              "all": true
+            }
+          ]
+        },
+        "installation": {
+          "instructions": "Open Documentation and record explicit installation document links and instructions.",
+          "steps": [
+            {
+              "do": "read",
+              "css": "[role=\"tabpanel\"] a[href*=\".pdf\" i][href*=\"install\" i], [role=\"tabpanel\"] a[href*=\".pdf\" i][href*=\"instruction\" i], [role=\"tabpanel\"] a[href*=\".pdf\" i]:-soup-contains(\"Installation\",\"Instructions\")",
+              "attr": "href",
+              "all": true
+            }
+          ]
+        },
+        "manual": {
+          "instructions": "Open Documentation and record PDFs explicitly labeled as manuals.",
+          "steps": [
+            {
+              "do": "read",
+              "css": "[role=\"tabpanel\"] a[href*=\".pdf\" i][href*=\"manual\" i], [role=\"tabpanel\"] a[href*=\".pdf\" i]:-soup-contains(\"Manual\",\"manual\"), [role=\"tabpanel\"] a[href*=\".pdf\" i]:-soup-contains(\"Operation & Maintenance\")",
+              "attr": "href",
+              "all": true
+            }
+          ]
+        },
+        "drawing_cad": {
+          "instructions": "Record document links explicitly labeled for CAD, diagrams, dimensions or drawings. Leave 3D viewers unopened.",
+          "steps": [
+            {
+              "do": "read",
+              "css": "[role=\"tabpanel\"] a[href*=\".pdf\" i][href*=\"draw\" i], [role=\"tabpanel\"] a[href*=\".pdf\" i][href*=\"dimensional\" i], [role=\"tabpanel\"] a[href*=\".pdf\" i]:-soup-contains(\"Dimensional Drawing\",\"Wiring Diagram\",\"Drawing\"), section:has(div:-soup-contains(\"Exploded View Drawing\")) a[href*=\".pdf\" i]",
+              "attr": "href",
+              "all": true
+            }
+          ]
+        },
+        "certificate": {
+          "instructions": "Record certificates if Documentation labels a file as certification or compliance evidence.",
+          "steps": [
+            {
+              "do": "read",
+              "css": "[role=\"tabpanel\"] a[href*=\".pdf\" i][href*=\"certificate\" i], [role=\"tabpanel\"] a[href*=\".pdf\" i]:-soup-contains(\"Certificate\",\"Certification\")",
+              "attr": "href",
+              "all": true
+            }
+          ]
+        },
+        "sds": {
+          "instructions": "Record a PDF only when Documentation labels it SDS or Safety Data Sheet.",
+          "steps": [
+            {
+              "do": "read",
+              "css": "[role=\"tabpanel\"] a[href*=\".pdf\" i][href*=\"sds\" i], [role=\"tabpanel\"] a[href*=\".pdf\" i]:-soup-contains(\"Safety Data Sheet\")",
+              "attr": "href",
+              "all": true
+            }
+          ]
+        },
+        "catalog": {
+          "instructions": "Record catalog PDFs explicitly linked in Documentation.",
+          "steps": [
+            {
+              "do": "read",
+              "css": "[role=\"tabpanel\"] a[href*=\".pdf\" i][href*=\"catalog\" i], [role=\"tabpanel\"] a[href*=\".pdf\" i]:-soup-contains(\"Catalog\")",
+              "attr": "href",
+              "all": true
+            }
+          ]
+        },
+        "lifecycle": {
+          "instructions": "Use a publication or availability status only if TPI labels it on the product detail.",
+          "steps": []
+        },
+        "children": {
+          "instructions": "Read the published Catalog Number column in the model tables as the orderable child identifier. Separate Model Number aliases and replacement-part codes stay in their own evidence fields.",
+          "steps": [
+            {
+              "do": "read",
+              "css": "[role=\"tabpanel\"]:not([id*=\"replacement\" i]):not([id*=\"accessor\" i]) table:has(th:nth-child(1):-soup-contains(\"Catalog Number\",\"Catalog No\",\"Catalog #\")) tbody tr td:nth-child(1), [role=\"tabpanel\"]:not([id*=\"replacement\" i]):not([id*=\"accessor\" i]) table:has(th:nth-child(2):-soup-contains(\"Catalog Number\",\"Catalog No\",\"Catalog #\")) tbody tr td:nth-child(2), [role=\"tabpanel\"]:not([id*=\"replacement\" i]):not([id*=\"accessor\" i]) table:has(th:nth-child(3):-soup-contains(\"Catalog Number\",\"Catalog No\",\"Catalog #\")) tbody tr td:nth-child(3), [role=\"tabpanel\"]:not([id*=\"replacement\" i]):not([id*=\"accessor\" i]) table:has(th:nth-child(4):-soup-contains(\"Catalog Number\",\"Catalog No\",\"Catalog #\")) tbody tr td:nth-child(4), [role=\"tabpanel\"]:not([id*=\"replacement\" i]):not([id*=\"accessor\" i]) table:has(th:nth-child(5):-soup-contains(\"Catalog Number\",\"Catalog No\",\"Catalog #\")) tbody tr td:nth-child(5)",
+              "attr": "text",
+              "all": true
+            }
+          ]
+        },
+        "etim": {
+          "instructions": "Record only ETIM class codes explicitly stated by TPI.",
+          "steps": []
+        },
+        "description": {
+          "instructions": "Read the product-specific feature list above the model tabs. Omit the generic California warning link.",
+          "steps": [
+            {
+              "do": "read",
+              "css": "section > ul.mx-2 > li.my-1:not(:has(a[href*=\"prop65\" i]))",
+              "attr": "text",
+              "all": true,
+              "text": "^(?!.*(?:California residents|Prop 65))"
+            }
+          ]
+        },
+        "part_descriptions": {
+          "instructions": "Match the exact catalog or model code to the printed part row with a Description or Replacement Part column.",
+          "steps": [
+            {
+              "do": "read",
+              "css": "[role=tabpanel] table:has(th:-soup-contains(\"Description\",\"Replacement Part\")) tbody tr",
+              "attr": "text",
+              "all": true
+            }
+          ]
+        },
+        "install_guide": {
+          "instructions": "Read installation and operation and maintenance PDF links from the product documentation. Keep model or wattage qualifiers.",
+          "steps": [
+            {
+              "do": "read",
+              "css": "[role=tabpanel] a[href*=\".pdf\" i][href*=\"install\" i], [role=tabpanel] a[href*=\".pdf\" i][href*=\"instruction\" i], [role=tabpanel] a[href*=\".pdf\" i]:-soup-contains(\"Installation\",\"Instructions\",\"Operation & Maintenance\",\"Installation Guide\")",
+              "attr": "href",
+              "all": true
+            }
+          ]
+        },
+        "certificates": {
+          "instructions": "Read directly linked product certificates, declarations and compliance documents. Agency ratings and generic warnings do not supply a document link.",
+          "steps": [
+            {
+              "do": "read",
+              "css": "[role=tabpanel] a[href*=\".pdf\" i][href*=\"certificate\" i], [role=tabpanel] a[href*=\".pdf\" i]:-soup-contains(\"Certificate\",\"Certification\",\"Declaration of Conformity\",\"Compliance Certificate\",\"RoHS\",\"UL Listing\",\"CSA Listing\")",
+              "attr": "href",
+              "all": true
+            }
+          ]
+        },
+        "component_skus": {
+          "instructions": "Read orderable codes in accessory, replacement, parts and fan guard panels so the family hero and product description are not attributed to the part.",
+          "steps": [
+            {
+              "do": "read",
+              "css": "[role=tabpanel]:is([id*=\"accessor\" i],[id*=\"replacement\" i],[id*=\"parts\" i],[id*=\"guard\" i]) table:has(th:nth-child(1):-soup-contains(\"Catalog Number\",\"Catalog No\",\"Catalog #\",\"Model Number\",\"Model No\",\"Model #\",\"Part Number\",\"Part No\",\"Part #\")) tbody tr td:nth-child(1), [role=tabpanel]:is([id*=\"accessor\" i],[id*=\"replacement\" i],[id*=\"parts\" i],[id*=\"guard\" i]) table:has(th:nth-child(2):-soup-contains(\"Catalog Number\",\"Catalog No\",\"Catalog #\",\"Model Number\",\"Model No\",\"Model #\",\"Part Number\",\"Part No\",\"Part #\")) tbody tr td:nth-child(2), [role=tabpanel]:is([id*=\"accessor\" i],[id*=\"replacement\" i],[id*=\"parts\" i],[id*=\"guard\" i]) table:has(th:nth-child(3):-soup-contains(\"Catalog Number\",\"Catalog No\",\"Catalog #\",\"Model Number\",\"Model No\",\"Model #\",\"Part Number\",\"Part No\",\"Part #\")) tbody tr td:nth-child(3), [role=tabpanel]:is([id*=\"accessor\" i],[id*=\"replacement\" i],[id*=\"parts\" i],[id*=\"guard\" i]) table:has(th:nth-child(4):-soup-contains(\"Catalog Number\",\"Catalog No\",\"Catalog #\",\"Model Number\",\"Model No\",\"Model #\",\"Part Number\",\"Part No\",\"Part #\")) tbody tr td:nth-child(4), [role=tabpanel]:is([id*=\"accessor\" i],[id*=\"replacement\" i],[id*=\"parts\" i],[id*=\"guard\" i]) table:has(th:nth-child(5):-soup-contains(\"Catalog Number\",\"Catalog No\",\"Catalog #\",\"Model Number\",\"Model No\",\"Model #\",\"Part Number\",\"Part No\",\"Part #\")) tbody tr td:nth-child(5)",
+              "attr": "text",
+              "all": true
+            }
+          ]
+        },
+        "part_images": {
+          "instructions": "Read the images in published model tables. Use a part image only when the published image filename matches its part code.",
+          "steps": [
+            {
+              "do": "read",
+              "css": "[role=tabpanel] table img[src]:not([src*=\"logo\" i]):not([src*=\"placeholder\" i])",
+              "attr": "src",
+              "all": true
+            }
+          ]
+        }
+      }
+    }
+  ]
+}

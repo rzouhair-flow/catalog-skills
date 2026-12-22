@@ -1,0 +1,2 @@
+pass 425/425 (9/9 chunks, 0 stopped; rung 1 plain HTTP --html-only, DELAY=2 (robots: no Crawl-delay); 0 blocks; 06:41-06:54)
+unmatched.tsv: 0 lines. sku 423/425: 2 pages (929002784513, 929002784613) print "Order code:" blank (Configure), 12NC only. 259 order codes = 12NC as printed on page ("Order code: 929...", sampled 5). Ballast seed: 0 product pages, 152 listed part numbers -> listed-part-numbers.csv

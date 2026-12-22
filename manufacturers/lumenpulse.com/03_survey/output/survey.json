@@ -1,0 +1,22 @@
+{
+ "recipe": "manufacturers/lumenpulse.com/03_survey/output/www.lumenpulse.com.json",
+ "sample": 30,
+ "page_type": "js_app_shell",
+ "fields": {
+  "sku": "22/30 partial",
+  "name": "30/30 proven",
+  "category": "0/30 not_found_on_sample",
+  "image": "30/30 proven",
+  "specs": "25/30 partial",
+  "spec_sheet": "30/30 proven",
+  "installation": "27/30 proven",
+  "manual": "2/30 partial",
+  "drawing_cad": "12/30 partial",
+  "certificate": "17/30 partial",
+  "sds": "0/30 not_found_on_sample",
+  "catalog": "10/30 partial",
+  "lifecycle": "0/30 not_found_on_sample",
+  "children": "0/30 not_found_on_sample",
+  "etim": "0/30 not_found_on_sample"
+ }
+}

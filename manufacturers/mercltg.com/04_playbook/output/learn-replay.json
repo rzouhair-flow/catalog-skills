@@ -1,0 +1,658 @@
+{
+ "report": {
+  "site": "https://mercltg.com",
+  "pages": 7,
+  "unmatched_pages": [],
+  "variants": {
+   "product": {
+    "pages": 6,
+    "fields": {
+     "sku": "6/6",
+     "name": "6/6",
+     "category": "6/6",
+     "image": "6/6",
+     "spec_sheet": "6/6",
+     "installation": "3/6",
+     "photometrics": "5/6",
+     "drawing_cad": "2/6",
+     "catalog": "0/6"
+    }
+   },
+   "collection": {
+    "pages": 1,
+    "fields": {
+     "sku": "1/1",
+     "name": "1/1",
+     "image": "1/1",
+     "spec_sheet": "1/1",
+     "installation": "0/1",
+     "photometrics": "1/1",
+     "drawing_cad": "0/1",
+     "catalog": "0/1"
+    }
+   }
+  },
+  "failing": {
+   "product.installation": [
+    {
+     "page": "https://mercltg.com/product/essentials/surface-module-led/lm15/",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    },
+    {
+     "page": "https://mercltg.com/product/essentials/wet-location-outdoor-led/l701-gl/",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    },
+    {
+     "page": "https://mercltg.com/product/mercury-recessed-led/lr4/",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    }
+   ],
+   "product.photometrics": [
+    {
+     "page": "https://mercltg.com/product/essentials/surface-module-led/lm15/",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    }
+   ],
+   "product.drawing_cad": [
+    {
+     "page": "https://mercltg.com/product/essentials/surface-module-led/lm15/",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    },
+    {
+     "page": "https://mercltg.com/product/architectural/contour/contour-mls/",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    },
+    {
+     "page": "https://mercltg.com/product/essentials/wet-location-outdoor-led/l701-gl/",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    }
+   ],
+   "product.catalog": [
+    {
+     "page": "https://mercltg.com/product/essentials/surface-module-led/lm15/",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    },
+    {
+     "page": "https://mercltg.com/product/architectural/contour/contour-mls/",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    },
+    {
+     "page": "https://mercltg.com/product/architectural/wall-wash/mlw2-recessed/",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    }
+   ],
+   "collection.installation": [
+    {
+     "page": "https://mercltg.com/product/featured-product/galaxy-collection/",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    }
+   ],
+   "collection.drawing_cad": [
+    {
+     "page": "https://mercltg.com/product/featured-product/galaxy-collection/",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    }
+   ],
+   "collection.catalog": [
+    {
+     "page": "https://mercltg.com/product/featured-product/galaxy-collection/",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    }
+   ]
+  },
+  "missing_instructions": [],
+  "html_only": true,
+  "page_and_robots_requests": 0,
+  "stopped": "",
+  "unattempted": 0,
+  "families": {},
+  "parts_with_parent": 0,
+  "spec_sources": {
+   "linked_spec_sheet_unproven": 7
+  }
+ },
+ "results": [
+  {
+   "url": "https://mercltg.com/product/essentials/surface-module-led/lm15/",
+   "variant": "product",
+   "children_kind": null,
+   "fields": {
+    "sku": [
+     "LM15"
+    ],
+    "name": [
+     "LM15 Series"
+    ],
+    "category": [
+     "Essentials",
+     "Surface Module LED"
+    ],
+    "image": [
+     "https://mercltg.com/wp-content/uploads/2018/03/LM15-2x2_thumb.png"
+    ],
+    "spec_sheet": [
+     "https://mercltg.com?wpdmdl=22636&ind=22651",
+     "https://mercltg.com?wpdmdl=22636&ind=22652",
+     "https://mercltg.com?wpdmdl=22636&ind=22650"
+    ],
+    "installation": [],
+    "photometrics": [],
+    "drawing_cad": [],
+    "catalog": []
+   },
+   "trace": {
+    "sku": [
+     "read ok"
+    ],
+    "name": [
+     "read ok"
+    ],
+    "category": [
+     "read ok"
+    ],
+    "image": [
+     "read ok"
+    ],
+    "spec_sheet": [
+     "read ok"
+    ],
+    "installation": [
+     "read FAIL no matching HTML value"
+    ],
+    "photometrics": [
+     "read FAIL no matching HTML value"
+    ],
+    "drawing_cad": [
+     "read FAIL no matching HTML value"
+    ],
+    "catalog": [
+     "read FAIL no matching HTML value"
+    ]
+   },
+   "spec_source": {
+    "source": "linked_spec_sheet_unproven",
+    "url": "https://mercltg.com?wpdmdl=22636&ind=22651"
+   }
+  },
+  {
+   "url": "https://mercltg.com/product/architectural/contour/contour-mls/",
+   "variant": "product",
+   "children_kind": null,
+   "fields": {
+    "sku": [
+     "CONTOUR-MLS"
+    ],
+    "name": [
+     "CONTOUR-MLS 2” / 3”Up to 750 lm"
+    ],
+    "category": [
+     "Architectural",
+     "Architectural Contour"
+    ],
+    "image": [
+     "https://mercltg.com/wp-content/uploads/2025/03/CONTOUR-MLS.webp"
+    ],
+    "spec_sheet": [
+     "https://mercltg.com/docs/architectural/contour/contour-mls/specs/CONTOUR-MLS_SUSPENDED-AND-SURFACE-MOUNT_02-25-26.pdf",
+     "https://mercltg.com/docs/architectural/contour/contour-mls/specs/CONTOUR-MLS_RECESSED-MOUNT_02-25-26.pdf"
+    ],
+    "installation": [
+     "https://mercltg.com/docs/architectural/contour/contour-mls/installation-guides/MLS2-CTR_MLS3-CTR_DM-SUSPENDED-SURFACE-DIRECT-PENDANT.pdf",
+     "https://mercltg.com/docs/architectural/contour/contour-mls/installation-guides/MLS2-CTR_MLS3-CTR_DI-SUSPENDED-DIRECT-INDIRECT-PENDANT-INSTALL-INSTRUCTION.pdf",
+     "https://mercltg.com/docs/architectural/contour/contour-mls/installation-guides/MLS2-CTR_MLS3-CTR_DM1-SURFACE-GEN-3-INSTALL-INSTRUCTION.pdf",
+     "https://mercltg.com/docs/architectural/contour/contour-mls/installation-guides/MLS2-CTR_MLS3-CTR_N1-N5_RECESSED-DRYWALL-TRIMLESS-SHEETROCK.pdf"
+    ],
+    "photometrics": [
+     "https://mercltg.com/docs/architectural/contour/contour-mls/photometrics/MLS2-CTR-DM-48-470-35K-ASO-1-U_LLIA002622-002-R01.pdf",
+     "https://mercltg.com/docs/architectural/contour/contour-mls/ies/MLS2-CTR-DM-48-470-35K-ASO-1-U_LLIA002622-002-R01.ies",
+     "https://mercltg.com/docs/architectural/contour/contour-mls/ies/MLS2-CTR-DM-48-500-35K-ASO-1-U_LLIA002672-001.ies",
+     "https://mercltg.com/docs/architectural/contour/contour-mls/ies/MLS3-CTR-DM-48-500-35K-ASO-1-U_LLIA002704-005.ies",
+     "https://mercltg.com/docs/architectural/contour/contour-mls/photometrics/MLS3-CTR-DM-48-575-35K-ASO-1-U_LLIA002704-001-R02.pdf",
+     "https://mercltg.com/docs/architectural/contour/contour-mls/ies/MLS3-CTR-DM-48-575-35K-ASO-1-U_LLIA002704-001-R02.ies"
+    ],
+    "drawing_cad": [],
+    "catalog": []
+   },
+   "trace": {
+    "sku": [
+     "read ok"
+    ],
+    "name": [
+     "read ok"
+    ],
+    "category": [
+     "read ok"
+    ],
+    "image": [
+     "read ok"
+    ],
+    "spec_sheet": [
+     "read ok"
+    ],
+    "installation": [
+     "read ok"
+    ],
+    "photometrics": [
+     "read ok"
+    ],
+    "drawing_cad": [
+     "read FAIL no matching HTML value"
+    ],
+    "catalog": [
+     "read FAIL no matching HTML value"
+    ]
+   },
+   "spec_source": {
+    "source": "linked_spec_sheet_unproven",
+    "url": "https://mercltg.com/docs/architectural/contour/contour-mls/specs/CONTOUR-MLS_SUSPENDED-AND-SURFACE-MOUNT_02-25-26.pdf"
+   }
+  },
+  {
+   "url": "https://mercltg.com/product/architectural/wall-wash/mlw2-recessed/",
+   "variant": "product",
+   "children_kind": null,
+   "fields": {
+    "sku": [
+     "MLW2 RECESSED"
+    ],
+    "name": [
+     "MLW2 RECESSED Direct Recessed 3” – Up to 500 lm"
+    ],
+    "category": [
+     "Architectural",
+     "Architectural Wall Wash"
+    ],
+    "image": [
+     "https://mercltg.com/wp-content/uploads/2025/12/MLW2-F_PRODUCT_2500X2500.webp"
+    ],
+    "spec_sheet": [
+     "https://mercltg.com/docs/architectural/wall-wash/mlw2/specs/MLW2_RECESSED_SPEC_SHEET_11_04_26.pdf"
+    ],
+    "installation": [
+     "https://mercltg.com/docs/architectural/wall-wash/mlw2/installation-guides/MLW2_RECESSED_INSTALLATION_GUIDE.pdf"
+    ],
+    "photometrics": [
+     "https://mercltg.com/docs/architectural/wall-wash/13237814-13237814.01D-MLW2-F-2-740-400LMFT-930K-A201-U.pdf",
+     "https://mercltg.com/docs/architectural/wall-wash/13237814-13237814.01D-MLW2-F-2-740-400LMFT-930K-A201-U.ies",
+     "https://mercltg.com/docs/architectural/wall-wash/13237814-13237814.01D-MLW2-G-2-740-400LMFT-930K-A201-U.pdf",
+     "https://mercltg.com/docs/architectural/wall-wash/13237814-13237814.01D-MLW2-G-2-740-400LMFT-930K-A201-U.ies",
+     "https://mercltg.com/docs/architectural/wall-wash/13247869-13247869.02C-MLW2-F-2-740-400LMFT-930K-AT-1.5-FEET.pdf",
+     "https://mercltg.com/docs/architectural/wall-wash/13247869-13247869.02C-MLW2-G-2-740-400LMFT-930K-AT-1.5-FEET.pdf",
+     "https://mercltg.com/docs/architectural/wall-wash/13247869-13247869.04C-MLW2-F-2-740-400LMFT-930K-AT-2.0-FEET.pdf",
+     "https://mercltg.com/docs/architectural/wall-wash/13247869-13247869.04C-MLW2-G-2-740-400LMFT-930K-AT-2.0-FEET.pdf"
+    ],
+    "drawing_cad": [
+     "https://mercltg.com/docs/architectural/wall-wash/REVIT-MLW2-F.zip"
+    ],
+    "catalog": []
+   },
+   "trace": {
+    "sku": [
+     "read ok"
+    ],
+    "name": [
+     "read ok"
+    ],
+    "category": [
+     "read ok"
+    ],
+    "image": [
+     "read ok"
+    ],
+    "spec_sheet": [
+     "read ok"
+    ],
+    "installation": [
+     "read ok"
+    ],
+    "photometrics": [
+     "read ok"
+    ],
+    "drawing_cad": [
+     "read ok"
+    ],
+    "catalog": [
+     "read FAIL no matching HTML value"
+    ]
+   },
+   "spec_source": {
+    "source": "linked_spec_sheet_unproven",
+    "url": "https://mercltg.com/docs/architectural/wall-wash/mlw2/specs/MLW2_RECESSED_SPEC_SHEET_11_04_26.pdf"
+   }
+  },
+  {
+   "url": "https://mercltg.com/product/architectural/linear/mls2-suspended-surface/",
+   "variant": "product",
+   "children_kind": null,
+   "fields": {
+    "sku": [
+     "MLS2 SUSPENDED/SURFACE"
+    ],
+    "name": [
+     "MLS2 SUSPENDED/SURFACE Direct / Indirect / Direct-Indirect Suspended / Surface / Wall mount 2” – Up to 1200 lm"
+    ],
+    "category": [
+     "Architectural",
+     "Architectural Linear"
+    ],
+    "image": [
+     "https://mercltg.com/wp-content/uploads/2025/12/MLS2-DI_B_PRODUCT_2500X2500.webp"
+    ],
+    "spec_sheet": [
+     "https://mercltg.com/docs/architectural/linear/mls2/specs/MLS2_SUSPENDED_SURFACE_SPEC_SHEET_06_18_26.pdf"
+    ],
+    "installation": [
+     "https://mercltg.com/docs/architectural/linear/MLS2-DI_SUSPENDED-DIRECT-INDIRECT-PENDANT.pdf",
+     "https://mercltg.com/docs/architectural/linear/MLS2-I_SUSPENDED-INDIRECT.pdf",
+     "https://mercltg.com/docs/architectural/linear/MLS2-M_SUSPENDED-DIRECT-PENDANT.pdf",
+     "https://mercltg.com/docs/architectural/linear/MLS2-M1-SURFACE-GEN-3-INSTALL-INSTRUCTION.pdf",
+     "https://mercltg.com/docs/architectural/linear/MLS2-WMD-WALL-MOUNT-GEN-3-INSTALLATION-INSTRUCTION.pdf"
+    ],
+    "photometrics": [
+     "https://mercltg.com/docs/architectural/linear/12805361.01B-MLS2G3-DI-4-1460-365-LMFT-1700-425-LMFT-35K-HTABW-1-U.pdf",
+     "https://mercltg.com/docs/architectural/linear/12805361.01B-MLS2G3-DI-4-1460-365-LMFT-1700-425-LMFT-35K-HTABW-1-U.ies",
+     "https://mercltg.com/docs/architectural/linear/12805361.02A-MLS2G3-DI-4-1600-400-LMFT-2500-625-LMFT-35K-HTABW-1-U.ies",
+     "https://mercltg.com/docs/architectural/linear/12805361.03A-MLS2G3-DI-4-1600-400-LMFT-3300-825-LMFT-35K-HTABW-1-U.ies",
+     "https://mercltg.com/docs/architectural/linear/12805361.04A-MLS2G3-DI-4-1600-400-LMFT-3800-950-LMFT-35K-HTABW-1-U.ies",
+     "https://mercltg.com/docs/architectural/linear/12805361.05B-MLS2G3-DI-4-2000-500-LMFT-1600-400-LMFT-35K-HTABW-1-U.ies",
+     "https://mercltg.com/docs/architectural/linear/12805361.06B-MLS2G3-DI-4-2000-500-LMFT-2500-625-LMFT-35K-HTABW-1-U.ies",
+     "https://mercltg.com/docs/architectural/linear/12805361.07A-MLS2G3-DI-4-2000-500-LMFT-3300-825-LMFT-35K-HTABW-1-U.ies",
+     "https://mercltg.com/docs/architectural/linear/12805361.08A-MLS2G3-DI-4-2000-500-LMFT-3800-950-LMFT-35K-HTABW-1-U.ies",
+     "https://mercltg.com/docs/architectural/linear/12805361.09B-MLS2G3-DI-4-2500-625-LMFT-1600-400-LMFT-35K-HTABW-1-U.ies",
+     "https://mercltg.com/docs/architectural/linear/12805361.10B-MLS2G3-DI-4-2500-625-LMFT-2500-625-LMFT-35K-HTABW-1-U.ies",
+     "https://mercltg.com/docs/architectural/linear/12805361.11A-MLS2G3-DI-4-2500-625-LMFT-3300-825-LMFT-35K-HTABW-1-U.ies",
+     "https://mercltg.com/docs/architectural/linear/12805361.12A-MLS2G3-DI-4-2500-625-LMFT-3800-950-LMFT-35K-HTABW-1-U.ies",
+     "https://mercltg.com/docs/architectural/linear/12805361.13B-MLS2G3-DI-4-3300-825-LMFT-1600-400-LMFT-35K-HTABW-1-U.ies",
+     "https://mercltg.com/docs/architectural/linear/12805361.14B-MLS2G3-DI-4-3300-825-LMFT-2500-625-LMFT-35K-HTABW-1-U.ies",
+     "https://mercltg.com/docs/architectural/linear/12805361.15B-MLS2G3-DI-4-3300-825-LMFT-3300-825-LMFT-35K-HTABW-1-U.ies",
+     "https://mercltg.com/docs/architectural/linear/12805361.16B-MLS2G3-DI-4-3300-825-LMFT-3800-950-LMFT-35K-HTABW-1-U.ies",
+     "https://mercltg.com/docs/architectural/linear/12805361.17B-MLS2G3-DI-4-3800-950-LMFT-1600-400-LMFT-35K-HTABW-1-U.ies",
+     "https://mercltg.com/docs/architectural/linear/12805361.18B-MLS2G3-DI-4-3800-950-LMFT-2500-625-LMFT-35K-HTABW-1-U.ies",
+     "https://mercltg.com/docs/architectural/linear/12805361.19B-MLS2G3-DI-4-3800-950-LMFT-3300-825-LMFT-35K-HTABW-1-U.ies",
+     "https://mercltg.com/docs/architectural/linear/12805361.20B-MLS2G3-DI-4-3800-950-LMFT-3800-950-LMFT-35K-HTABW-1-U.ies",
+     "https://mercltg.com/docs/architectural/linear/12805361.41B-MLS2G3-DI-4-1600-400-LMFT-1600-400-LMFT-35K-HTABW-1-U.ies",
+     "https://mercltg.com/docs/architectural/linear/11654729.05-MLS2-M-48-825-35K-HTA-1-U.pdf",
+     "https://mercltg.com/docs/architectural/linear/mer11654729.05-MLS2-M-48-825-35K-HTA-1-U.ies",
+     "https://mercltg.com/docs/architectural/linear/11654729.06-MLS2-M-48-625-35K-HTA-1-U.pdf",
+     "https://mercltg.com/docs/architectural/linear/mer11654729.06-MLS2-M-48-625-35K-HTA-1-U.ies",
+     "https://mercltg.com/docs/architectural/linear/12422266.03-MLS2-I-48-3700-925-LMFT-35K-BW-A401-U.pdf",
+     "https://mercltg.com/docs/architectural/linear/MER12422266.03-MLS2-I-48-3700-925-LMFT-35K-BW-A401-U.ies",
+     "https://mercltg.com/docs/architectural/linear/MLS2-DI-48-500-845-35K-ASO-BW-1-2C-U-LLIA001503-010.pdf",
+     "https://mercltg.com/docs/architectural/linear/MLS2-DI-48-500-845-35K-ASO-BW-1-2C-U-LLIA001503-010.ies"
+    ],
+    "drawing_cad": [
+     "https://mercltg.com/docs/architectural/linear/MLS2-I.rfa",
+     "https://mercltg.com/docs/architectural/linear/REVIT-MLS2-DI.zip",
+     "https://mercltg.com/docs/architectural/linear/REVIT-MLS2-M.zip",
+     "https://mercltg.com/docs/architectural/linear/REVIT-MLS2-M1.zip",
+     "https://mercltg.com/docs/architectural/linear/REVIT-MLS2-WMD.zip",
+     "https://mercltg.com/docs/architectural/linear/REVIT-MLS2-WMI.zip"
+    ],
+    "catalog": []
+   },
+   "trace": {
+    "sku": [
+     "read ok"
+    ],
+    "name": [
+     "read ok"
+    ],
+    "category": [
+     "read ok"
+    ],
+    "image": [
+     "read ok"
+    ],
+    "spec_sheet": [
+     "read ok"
+    ],
+    "installation": [
+     "read ok"
+    ],
+    "photometrics": [
+     "read ok"
+    ],
+    "drawing_cad": [
+     "read ok"
+    ],
+    "catalog": [
+     "read FAIL no matching HTML value"
+    ]
+   },
+   "spec_source": {
+    "source": "linked_spec_sheet_unproven",
+    "url": "https://mercltg.com/docs/architectural/linear/mls2/specs/MLS2_SUSPENDED_SURFACE_SPEC_SHEET_06_18_26.pdf"
+   }
+  },
+  {
+   "url": "https://mercltg.com/product/featured-product/galaxy-collection/",
+   "variant": "collection",
+   "children_kind": null,
+   "fields": {
+    "sku": [
+     "GALAXY"
+    ],
+    "name": [
+     "Galaxy Collection"
+    ],
+    "image": [
+     "https://mercltg.com/wp-content/uploads/2023/01/MLT294-Galaxy-thumb-01.jpg"
+    ],
+    "spec_sheet": [
+     "https://mercltg.com/docs/architectural/rings/mars/specs/MARS_SPEC_SHEET_04_08_2026.pdf",
+     "https://mercltg.com/docs/architectural/rings/orion/specs/ORION_SPEC_SHEET_04_08_2026.pdf",
+     "https://mercltg.com/docs/architectural/rings/saturn/specs/SATURN_SPEC_SHEET_04_08_2026.pdf",
+     "https://mercltg.com/docs/architectural/rings/saturn-di/specs/SATURN-DIRECT_INDIRECT_SPEC_SHEET_04_08_2026.pdf"
+    ],
+    "installation": [],
+    "photometrics": [
+     "https://mercltg.com/docs/GM-40W.pdf",
+     "https://mercltg.com/docs/GM-40W.ies",
+     "https://mercltg.com/docs/GO-36W.pdf",
+     "https://mercltg.com/docs/GO-36W.ies",
+     "https://mercltg.com/docs/GSD-40W.pdf",
+     "https://mercltg.com/docs/GSD-40W.ies",
+     "https://mercltg.com/docs/GSD-50W.pdf",
+     "https://mercltg.com/docs/GSD-50W.ies",
+     "https://mercltg.com/docs/GSD-80W.pdf",
+     "https://mercltg.com/docs/GSD-80W.ies",
+     "https://mercltg.com/docs/GSDI-80W.pdf",
+     "https://mercltg.com/docs/GSDI-80W.ies"
+    ],
+    "drawing_cad": [],
+    "catalog": []
+   },
+   "trace": {
+    "sku": [
+     "read ok"
+    ],
+    "name": [
+     "read ok"
+    ],
+    "image": [
+     "read ok"
+    ],
+    "spec_sheet": [
+     "read ok"
+    ],
+    "installation": [
+     "read FAIL no matching HTML value"
+    ],
+    "photometrics": [
+     "read ok"
+    ],
+    "drawing_cad": [
+     "read FAIL no matching HTML value"
+    ],
+    "catalog": [
+     "read FAIL no matching HTML value"
+    ]
+   },
+   "spec_source": {
+    "source": "linked_spec_sheet_unproven",
+    "url": "https://mercltg.com/docs/architectural/rings/mars/specs/MARS_SPEC_SHEET_04_08_2026.pdf"
+   }
+  },
+  {
+   "url": "https://mercltg.com/product/essentials/wet-location-outdoor-led/l701-gl/",
+   "variant": "product",
+   "children_kind": null,
+   "fields": {
+    "sku": [
+     "L701-GL"
+    ],
+    "name": [
+     "L701-GL Series"
+    ],
+    "category": [
+     "Essentials",
+     "Wet Location/Outdoor LED"
+    ],
+    "image": [
+     "https://mercltg.com/wp-content/uploads/2018/02/L701-GL_thumb.png"
+    ],
+    "spec_sheet": [
+     "https://mercltg.com?wpdmdl=22692&ind=19980"
+    ],
+    "installation": [],
+    "photometrics": [
+     "https://mercltg.com/docs/11800009.03 L701-GL-4-8000-40K-PIM-U80TW-UNI.pdf",
+     "https://mercltg.com/docs/mer11800009.03-L701-GL-4-8000-40K-PIM-U80TW-UN.ies"
+    ],
+    "drawing_cad": [],
+    "catalog": []
+   },
+   "trace": {
+    "sku": [
+     "read ok"
+    ],
+    "name": [
+     "read ok"
+    ],
+    "category": [
+     "read ok"
+    ],
+    "image": [
+     "read ok"
+    ],
+    "spec_sheet": [
+     "read ok"
+    ],
+    "installation": [
+     "read FAIL no matching HTML value"
+    ],
+    "photometrics": [
+     "read ok"
+    ],
+    "drawing_cad": [
+     "read FAIL no matching HTML value"
+    ],
+    "catalog": [
+     "read FAIL no matching HTML value"
+    ]
+   },
+   "spec_source": {
+    "source": "linked_spec_sheet_unproven",
+    "url": "https://mercltg.com?wpdmdl=22692&ind=19980"
+   }
+  },
+  {
+   "url": "https://mercltg.com/product/mercury-recessed-led/lr4/",
+   "variant": "product",
+   "children_kind": null,
+   "fields": {
+    "sku": [
+     "LR4"
+    ],
+    "name": [
+     "LR4 Series"
+    ],
+    "category": [
+     "Mercury Recessed LED"
+    ],
+    "image": [
+     "https://mercltg.com/wp-content/uploads/2018/01/LR4-2x2_thumb.png"
+    ],
+    "spec_sheet": [
+     "https://mercltg.com?wpdmdl=22561&ind=22566",
+     "https://mercltg.com?wpdmdl=22561&ind=22567",
+     "https://mercltg.com?wpdmdl=22561&ind=22565"
+    ],
+    "installation": [],
+    "photometrics": [
+     "https://mercltg.com/docs/1020025 LR4-14G-5000-35K-U55-UNI-XXXX.pdf",
+     "https://mercltg.com/docs/mer1020025-LR4-14G-5000-35K-U55-UNI-XXXX.ies",
+     "https://mercltg.com/docs/1020026 LR4-14G-6200-35K-U55-UNI-XXXX.pdf",
+     "https://mercltg.com/docs/mer1020026-LR4-14G-6200-35K-U55-UNI-XXXX.ies",
+     "https://mercltg.com/docs/1020065 LR4-22G-3100-35K-U55-UNI-XXXX.pdf",
+     "https://mercltg.com/docs/mer1020065-LR4-22G-3100-35K-U55-UNI-XXXX.ies",
+     "https://mercltg.com/docs/1105062 LR4-24G-6200-35K-U55-UNI-XXXX.pdf",
+     "https://mercltg.com/docs/mer1105062-LR4-24G-6200-35K-U55-UNI-XXXX.ies",
+     "https://mercltg.com/docs/1105064 LR4-24G-5000-35K-U55-UNI-XXXX.pdf",
+     "https://mercltg.com/docs/mer1105064-LR4-24G-5000-35K-U55-UNI-XXXX.ies"
+    ],
+    "drawing_cad": [],
+    "catalog": []
+   },
+   "trace": {
+    "sku": [
+     "read ok"
+    ],
+    "name": [
+     "read ok"
+    ],
+    "category": [
+     "read ok"
+    ],
+    "image": [
+     "read ok"
+    ],
+    "spec_sheet": [
+     "read ok"
+    ],
+    "installation": [
+     "read FAIL no matching HTML value"
+    ],
+    "photometrics": [
+     "read ok"
+    ],
+    "drawing_cad": [
+     "read FAIL no matching HTML value"
+    ],
+    "catalog": [
+     "read FAIL no matching HTML value"
+    ]
+   },
+   "spec_source": {
+    "source": "linked_spec_sheet_unproven",
+    "url": "https://mercltg.com?wpdmdl=22561&ind=22566"
+   }
+  }
+ ]
+}

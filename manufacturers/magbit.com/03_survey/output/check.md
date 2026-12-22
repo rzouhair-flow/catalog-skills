@@ -1,0 +1,3 @@
+pass flagged: sku series (series pages print a stub, e.g. 861-, 909.Kit; codes in the Description table)
+rung 3 browser cache; survey classed 0 pages as product (no JSON-LD Product, no og) -> hand CSS routes; site_survey check on all 156 REF pages: sku/name/category/children/description 156/156, image 155/156 (1 placeholder), specs 149/156 partial (auger pages only); spec_sheet/installation/certificate/manual/sds/catalog/drawing not published (0 document links in the product block on 156 pages)
+3 pages opened: 704.1716, 715.2416, 710.1716 = per-page SKU printed in product meta; description/image/category are product data, not furniture

@@ -1,0 +1,220 @@
+{
+ "report": {
+  "site": "https://www.spproducts.com",
+  "pages": 5,
+  "unmatched_pages": [],
+  "variants": {
+   "graphic_detail": {
+    "pages": 3,
+    "fields": {
+     "name": "3/3",
+     "image": "3/3",
+     "spec_sheet": "3/3"
+    }
+   },
+   "click_handler_pdf": {
+    "pages": 1,
+    "fields": {
+     "name": "1/1",
+     "image": "1/1",
+     "spec_sheet": "0/1",
+     "document_control": "1/1",
+     "sds": "1/1"
+    }
+   },
+   "conflicting_pdf": {
+    "pages": 1,
+    "fields": {
+     "name": "1/1",
+     "image": "1/1",
+     "spec_sheet": "0/1",
+     "document_control": "1/1"
+    }
+   }
+  },
+  "failing": {
+   "click_handler_pdf.spec_sheet": [
+    {
+     "page": "https://www.spproducts.com/IP7.html",
+     "trace": []
+    }
+   ],
+   "conflicting_pdf.spec_sheet": [
+    {
+     "page": "https://www.spproducts.com/IP11d.html",
+     "trace": []
+    }
+   ]
+  },
+  "missing_instructions": [],
+  "html_only": true,
+  "page_and_robots_requests": 2,
+  "stopped": "",
+  "unattempted": 0,
+  "families": {},
+  "parts_with_parent": 0,
+  "spec_sources": {
+   "linked_spec_sheet_unproven": 3,
+   "none": 2
+  }
+ },
+ "results": [
+  {
+   "url": "https://www.spproducts.com/EZ3.html",
+   "variant": "graphic_detail",
+   "children_kind": null,
+   "fields": {
+    "name": [
+     "SP Products EZ1-1a"
+    ],
+    "image": [
+     "https://www.spproducts.com/pages/EZ3.jpeg"
+    ],
+    "spec_sheet": [
+     "https://www.spproducts.com/pdfs/EZ3.pdf"
+    ]
+   },
+   "trace": {
+    "name": [
+     "read ok"
+    ],
+    "image": [
+     "read ok"
+    ],
+    "spec_sheet": [
+     "read ok"
+    ]
+   },
+   "spec_source": {
+    "source": "linked_spec_sheet_unproven",
+    "url": "https://www.spproducts.com/pdfs/EZ3.pdf"
+   }
+  },
+  {
+   "url": "https://www.spproducts.com/EZ3a.html",
+   "variant": "graphic_detail",
+   "children_kind": null,
+   "fields": {
+    "name": [
+     "SP Products EZ3-3a"
+    ],
+    "image": [
+     "https://www.spproducts.com/pages/EZ3a.jpeg"
+    ],
+    "spec_sheet": [
+     "https://www.spproducts.com/pdfs/EZ3a.pdf"
+    ]
+   },
+   "trace": {
+    "name": [
+     "read ok"
+    ],
+    "image": [
+     "read ok"
+    ],
+    "spec_sheet": [
+     "read ok"
+    ]
+   },
+   "spec_source": {
+    "source": "linked_spec_sheet_unproven",
+    "url": "https://www.spproducts.com/pdfs/EZ3a.pdf"
+   }
+  },
+  {
+   "url": "https://www.spproducts.com/IP7.html",
+   "variant": "click_handler_pdf",
+   "children_kind": null,
+   "fields": {
+    "name": [
+     "SP Products IP7"
+    ],
+    "image": [
+     "https://www.spproducts.com/pages/IP7.jpeg"
+    ],
+    "spec_sheet": [],
+    "document_control": [
+     "pdfs/IP7.pdf"
+    ],
+    "sds": [
+     "https://www.spproducts.com/msds/4-WAY-Fingers-MSDS(rev-2026).pdf"
+    ]
+   },
+   "trace": {
+    "name": [
+     "read ok"
+    ],
+    "image": [
+     "read ok"
+    ],
+    "spec_sheet": [],
+    "document_control": [
+     "read ok"
+    ],
+    "sds": [
+     "read ok"
+    ]
+   }
+  },
+  {
+   "url": "https://www.spproducts.com/IP11d.html",
+   "variant": "conflicting_pdf",
+   "children_kind": null,
+   "fields": {
+    "name": [
+     "SP Products IP11c"
+    ],
+    "image": [
+     "https://www.spproducts.com/pages/IP11d.jpg"
+    ],
+    "spec_sheet": [],
+    "document_control": [
+     "https://www.spproducts.com/pdfs/IP11c.pdf"
+    ]
+   },
+   "trace": {
+    "name": [
+     "read ok"
+    ],
+    "image": [
+     "read ok"
+    ],
+    "spec_sheet": [],
+    "document_control": [
+     "read ok"
+    ]
+   }
+  },
+  {
+   "url": "https://www.spproducts.com/IP14b.html",
+   "variant": "graphic_detail",
+   "children_kind": null,
+   "fields": {
+    "name": [
+     "SP Products IP14b"
+    ],
+    "image": [
+     "https://www.spproducts.com/pages/IP14b.jpg"
+    ],
+    "spec_sheet": [
+     "https://www.spproducts.com/pdfs/IP14b.pdf"
+    ]
+   },
+   "trace": {
+    "name": [
+     "read ok"
+    ],
+    "image": [
+     "read ok"
+    ],
+    "spec_sheet": [
+     "read ok"
+    ]
+   },
+   "spec_source": {
+    "source": "linked_spec_sheet_unproven",
+    "url": "https://www.spproducts.com/pdfs/IP14b.pdf"
+   }
+  }
+ ]
+}

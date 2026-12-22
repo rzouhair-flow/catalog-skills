@@ -1,0 +1,1 @@
+pass (check-12 res-000.json: 12/12 200 (7 product-type, 1 product, 4 accessory), sku/name/desc/image 12/12, spec sheet 8/8 product pages, install 7/8, IES 3/8, catalog 7/8, cert 0/12 = not published, accessories 0 docs; 0 blocks)

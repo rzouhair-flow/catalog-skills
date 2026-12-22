@@ -1,0 +1,1 @@
+pass: hand survey (browser goto 3 + fetch 16 pages): server HTML = loaded page for fields; h1 name, meta description, og:image, BreadcrumbList JSON-LD category, Product JSON-LD sku, RSC media objects (specPdf, ies, staticPdfs, rfa), configurator part codes. Install guides only on /install-instructions hub.

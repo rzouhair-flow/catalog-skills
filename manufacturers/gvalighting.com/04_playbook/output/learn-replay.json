@@ -1,0 +1,515 @@
+{
+ "report": {
+  "site": "https://gvalighting.com",
+  "pages": 5,
+  "unmatched_pages": [],
+  "variants": {
+   "product": {
+    "pages": 5,
+    "fields": {
+     "sku": "0/5",
+     "name": "5/5",
+     "description": "5/5",
+     "category": "0/5",
+     "image": "5/5",
+     "specs": "4/5",
+     "spec_sheet": "4/5",
+     "installation": "2/5",
+     "photometry": "2/5",
+     "drawing_cad": "1/5",
+     "catalog": "1/5"
+    }
+   }
+  },
+  "failing": {
+   "product.sku": [
+    {
+     "page": "https://gvalighting.com/products/fl100-gen2-color-changing-om/",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    },
+    {
+     "page": "https://gvalighting.com/products/str7/",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    },
+    {
+     "page": "https://gvalighting.com/products/pdc-ac/",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    }
+   ],
+   "product.category": [
+    {
+     "page": "https://gvalighting.com/products/fl100-gen2-color-changing-om/",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    },
+    {
+     "page": "https://gvalighting.com/products/str7/",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    },
+    {
+     "page": "https://gvalighting.com/products/pdc-ac/",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    }
+   ],
+   "product.catalog": [
+    {
+     "page": "https://gvalighting.com/products/fl100-gen2-color-changing-om/",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    },
+    {
+     "page": "https://gvalighting.com/products/str7/",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    },
+    {
+     "page": "https://gvalighting.com/products/pdc-ac/",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    }
+   ],
+   "product.installation": [
+    {
+     "page": "https://gvalighting.com/products/str7/",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    },
+    {
+     "page": "https://gvalighting.com/products/pdc-ac/",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    },
+    {
+     "page": "https://gvalighting.com/products/pharos/",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    }
+   ],
+   "product.photometry": [
+    {
+     "page": "https://gvalighting.com/products/str7/",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    },
+    {
+     "page": "https://gvalighting.com/products/pdc-ac/",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    },
+    {
+     "page": "https://gvalighting.com/products/pharos/",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    }
+   ],
+   "product.drawing_cad": [
+    {
+     "page": "https://gvalighting.com/products/str7/",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    },
+    {
+     "page": "https://gvalighting.com/products/pdc-ac/",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    },
+    {
+     "page": "https://gvalighting.com/products/pharos/",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    }
+   ],
+   "product.specs": [
+    {
+     "page": "https://gvalighting.com/products/pharos/",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    }
+   ],
+   "product.spec_sheet": [
+    {
+     "page": "https://gvalighting.com/products/pharos/",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    }
+   ]
+  },
+  "missing_instructions": [],
+  "html_only": true,
+  "page_and_robots_requests": 0,
+  "stopped": "",
+  "unattempted": 0,
+  "families": {},
+  "parts_with_parent": 0,
+  "spec_sources": {
+   "linked_spec_sheet_unproven": 4,
+   "none": 1
+  }
+ },
+ "results": [
+  {
+   "url": "https://gvalighting.com/products/fl100-gen2-color-changing-om/",
+   "variant": "product",
+   "children_kind": null,
+   "fields": {
+    "sku": [],
+    "name": [
+     "FL100-GEN2 COLOR CHANGING OUTER MIXING"
+    ],
+    "description": [
+     "50W outer-mixing color changing architectural spot and flood LED light with an ultra-narrow beam angle option and enabled by INFINITY®, COLOR-AMP® and COLOR-STREAM® Technology."
+    ],
+    "category": [],
+    "image": [
+     "https://gvalighting.com/media/products/fl100-gen2-dynamic-white-inner-mixing/PR-FL100-G2-RGBW-OM-THUMBNAIL-1080x10800-1-e1707747466740.jpg"
+    ],
+    "specs": [
+     "DELIVERED LUMENS: 9,537 lm LIGHT SOURCE: 60 discreet high power LEDs CRI: 80 or 90 POWER: 100~120 W INPUT VOLTAGE: INF (380 V DC) or AC (277 V AC, 240 V AC, 230 V AC, 208 V AC, 120 V AC, and 100 V AC) input SIZE: 277 mm x 305 mm x 94 mm (10.9 in x 11.9 in x 3.7 in) WEIGHT: 7 kg (15.4 lbs) CONTROL: Art-Net 4, sACN, DMX-512A control via GVA Power-Data Equipment (PDC-GEN5) PROJECTED LIFETIME: L70 B50: 115,000hrs @ Ta 25°C / 77°F OPERATING TEMPERATURE: -40°C to +50°C (-40°F to +122°F) ENVIRONMENT: Dry, Damp or Wet Locations, 0-100% humidity IEC CLASS: AC/INF – Class I"
+    ],
+    "spec_sheet": [
+     "https://gvalighting.com/media/products/fl100-gen2-color-changing-om/SP-FL100-GEN2-COLOR-CHANGING-OM.pdf"
+    ],
+    "installation": [
+     "https://gvalighting.com/media/IG-FL-SERIES.pdf"
+    ],
+    "photometry": [
+     "https://gvalighting.com/media/products/fl100-gen2-color-changing-om/PH-FL100-GEN2-COLOR-CHANGING-OM.zip?1793129569"
+    ],
+    "drawing_cad": [
+     "https://gvalighting.com/media/products/fl25-gen2-mono/FL-G2-2D-CAD-Library.dwg"
+    ],
+    "catalog": []
+   },
+   "trace": {
+    "sku": [
+     "read FAIL no matching HTML value"
+    ],
+    "name": [
+     "read ok"
+    ],
+    "description": [
+     "read ok"
+    ],
+    "category": [
+     "read FAIL no matching HTML value"
+    ],
+    "image": [
+     "read ok"
+    ],
+    "specs": [
+     "read ok"
+    ],
+    "spec_sheet": [
+     "read ok"
+    ],
+    "installation": [
+     "read ok"
+    ],
+    "photometry": [
+     "read ok"
+    ],
+    "drawing_cad": [
+     "read ok"
+    ],
+    "catalog": [
+     "read FAIL no matching HTML value"
+    ]
+   },
+   "spec_source": {
+    "source": "linked_spec_sheet_unproven",
+    "url": "https://gvalighting.com/media/products/fl100-gen2-color-changing-om/SP-FL100-GEN2-COLOR-CHANGING-OM.pdf"
+   }
+  },
+  {
+   "url": "https://gvalighting.com/products/str7/",
+   "variant": "product",
+   "children_kind": null,
+   "fields": {
+    "sku": [],
+    "name": [
+     "STR7™"
+    ],
+    "description": [
+     "STR7™ - GVA Lighting"
+    ],
+    "category": [],
+    "image": [
+     "https://gvalighting.com/media/2020/04/PR-STR7-THUMBNAIL-1080X1080.png"
+    ],
+    "specs": [
+     "DELIVERED LUMENS: 400 lm /300 mm (1 ft) LIGHT SOURCE: 3 -1 W or 6 -1 W Nichia 219 series or CREE MX series LEDs /300 mm (1 ft) CRI: Standard CRI (H3) POWER: 3-1 W or 6-1 W /300 mm (1 ft) INPUT VOLTAGE: ELV (24VDC) SIZE: 47 x 17 mm LENGTH: 300, 600, 900, 1200, 1800 (1, 2, 3, 4, 6  ft) WEIGHT: 0.15 kg (0.33 lbs) /300 mm (1 ft) CONTROL: On/Off PROJECTED LIFETIME: L70 > 50,000hrs @ Ta = 30°C (86°F) OPERATING TEMPERATURE: -10°C to +30°C (14°F to 86°F ) ENVIRONMENT: Dry Locations, 0-80% humidity, non-condensing IEC CLASSIFICATION: Class 2 LED Luminaire"
+    ],
+    "spec_sheet": [
+     "https://gvalighting.com/media/SP-STR7.pdf"
+    ],
+    "installation": [],
+    "photometry": [],
+    "drawing_cad": [],
+    "catalog": []
+   },
+   "trace": {
+    "sku": [
+     "read FAIL no matching HTML value"
+    ],
+    "name": [
+     "read ok"
+    ],
+    "description": [
+     "read ok"
+    ],
+    "category": [
+     "read FAIL no matching HTML value"
+    ],
+    "image": [
+     "read ok"
+    ],
+    "specs": [
+     "read ok"
+    ],
+    "spec_sheet": [
+     "read ok"
+    ],
+    "installation": [
+     "read FAIL no matching HTML value"
+    ],
+    "photometry": [
+     "read FAIL no matching HTML value"
+    ],
+    "drawing_cad": [
+     "read FAIL no matching HTML value"
+    ],
+    "catalog": [
+     "read FAIL no matching HTML value"
+    ]
+   },
+   "spec_source": {
+    "source": "linked_spec_sheet_unproven",
+    "url": "https://gvalighting.com/media/SP-STR7.pdf"
+   }
+  },
+  {
+   "url": "https://gvalighting.com/products/pdc-ac/",
+   "variant": "product",
+   "children_kind": null,
+   "fields": {
+    "sku": [],
+    "name": [
+     "PDC-AC"
+    ],
+    "description": [
+     "PDC AC - GVA Lighting"
+    ],
+    "category": [],
+    "image": [
+     "https://gvalighting.com/media/2020/04/PR-PDC-AC-THUMBNAIL-1080X1080.png"
+    ],
+    "specs": [
+     "Input: 120~277 VAC Output: 120~277 VAC + ZH Data Control Input: 1DMX, DALI/0~10V* Protection on input by fuses and In-rush Current Limiter** Cast aluminum enclosure, Grey powder coated finish (IP66 version) Galvanized steel enclosure (IP30 version) Projected lifetime: >50,000hrs @ 30°C Terminal blocks included for easy connections Cable glands or conduit knockouts provided"
+    ],
+    "spec_sheet": [
+     "https://gvalighting.com/media/products/pdc-ac/SP-PDC-AC-2021-09-15.pdf"
+    ],
+    "installation": [],
+    "photometry": [],
+    "drawing_cad": [],
+    "catalog": []
+   },
+   "trace": {
+    "sku": [
+     "read FAIL no matching HTML value"
+    ],
+    "name": [
+     "read ok"
+    ],
+    "description": [
+     "read ok"
+    ],
+    "category": [
+     "read FAIL no matching HTML value"
+    ],
+    "image": [
+     "read ok"
+    ],
+    "specs": [
+     "read ok"
+    ],
+    "spec_sheet": [
+     "read ok"
+    ],
+    "installation": [
+     "read FAIL no matching HTML value"
+    ],
+    "photometry": [
+     "read FAIL no matching HTML value"
+    ],
+    "drawing_cad": [
+     "read FAIL no matching HTML value"
+    ],
+    "catalog": [
+     "read FAIL no matching HTML value"
+    ]
+   },
+   "spec_source": {
+    "source": "linked_spec_sheet_unproven",
+    "url": "https://gvalighting.com/media/products/pdc-ac/SP-PDC-AC-2021-09-15.pdf"
+   }
+  },
+  {
+   "url": "https://gvalighting.com/products/pharos/",
+   "variant": "product",
+   "children_kind": null,
+   "fields": {
+    "sku": [],
+    "name": [
+     "Pharos"
+    ],
+    "description": [
+     "Pharos - GVA Lighting"
+    ],
+    "category": [],
+    "image": [
+     "https://gvalighting.com/media/2020/04/PR-PHAROS-THUMBNAIL-1080X1080.png"
+    ],
+    "specs": [],
+    "spec_sheet": [],
+    "installation": [],
+    "photometry": [],
+    "drawing_cad": [],
+    "catalog": []
+   },
+   "trace": {
+    "sku": [
+     "read FAIL no matching HTML value"
+    ],
+    "name": [
+     "read ok"
+    ],
+    "description": [
+     "read ok"
+    ],
+    "category": [
+     "read FAIL no matching HTML value"
+    ],
+    "image": [
+     "read ok"
+    ],
+    "specs": [
+     "read FAIL no matching HTML value"
+    ],
+    "spec_sheet": [
+     "read FAIL no matching HTML value"
+    ],
+    "installation": [
+     "read FAIL no matching HTML value"
+    ],
+    "photometry": [
+     "read FAIL no matching HTML value"
+    ],
+    "drawing_cad": [
+     "read FAIL no matching HTML value"
+    ],
+    "catalog": [
+     "read FAIL no matching HTML value"
+    ]
+   }
+  },
+  {
+   "url": "https://gvalighting.com/products/str9-slim/",
+   "variant": "product",
+   "children_kind": null,
+   "fields": {
+    "sku": [],
+    "name": [
+     "STR9® SLIM MONO"
+    ],
+    "description": [
+     "Extremely Compact Monochromatic Linear Wall Washing and Grazing LED Lighting. Providing over 3,755 Delivered Lumens /Meter."
+    ],
+    "category": [],
+    "image": [
+     "https://gvalighting.com/media/2020/04/PR-STR9-SLIM-MONO-Thumbnail-1080X1080.png"
+    ],
+    "specs": [
+     "DELIVERED LUMENS: 2,996 lm/m (913 lm/ft) LIGHT SOURCE: 6 x High Power LEDs /300 mm (1 ft) CRI: >80 POWER: 3W, 5W, 7.5W, or 10W /300 mm (1 ft) INPUT VOLTAGE: ELV (48VDC) SIZE: 39 x 52 mm (1.5 x 2.0 in) LENGTH: 300, 600, 900, 1200, or 1500 mm (1, 2, 3, 4, or 5 ft) WEIGHT: 0.7 kg/ 300 mm (1.5 lbs/ 1 ft) ADDRESSABILITY: 300 mm (1 ft) CONTROL: DMX, DALI or 0~10V PROJECTED LIFETIME: L70 > 150,000hrs @ Ta = 25°C (77°F) OPERATING TEMPERATURE: -40°C to +50°C (-40°F to +122°F) ENVIRONMENT: Dry, Damp or Wet Locations, 0-100% humidity IEC CLASS: Class 1 LED Luminaire"
+    ],
+    "spec_sheet": [
+     "https://gvalighting.com/media/products/str9-slim/SP-STR9-SLIM-2021-11-25.pdf"
+    ],
+    "installation": [
+     "https://gvalighting.com/media/2020/07/IG-STR-ELV-2019-08-01.pdf"
+    ],
+    "photometry": [
+     "https://gvalighting.com/media/PH-STR9-SLIM-MONO.zip "
+    ],
+    "drawing_cad": [],
+    "catalog": [
+     "https://gvalighting.com/media/GVA-Brochure-STR9-Series-Overview.pdf"
+    ]
+   },
+   "trace": {
+    "sku": [
+     "read FAIL no matching HTML value"
+    ],
+    "name": [
+     "read ok"
+    ],
+    "description": [
+     "read ok"
+    ],
+    "category": [
+     "read FAIL no matching HTML value"
+    ],
+    "image": [
+     "read ok"
+    ],
+    "specs": [
+     "read ok"
+    ],
+    "spec_sheet": [
+     "read ok"
+    ],
+    "installation": [
+     "read ok"
+    ],
+    "photometry": [
+     "read ok"
+    ],
+    "drawing_cad": [
+     "read FAIL no matching HTML value"
+    ],
+    "catalog": [
+     "read ok"
+    ]
+   },
+   "spec_source": {
+    "source": "linked_spec_sheet_unproven",
+    "url": "https://gvalighting.com/media/products/str9-slim/SP-STR9-SLIM-2021-11-25.pdf"
+   }
+  }
+ ]
+}

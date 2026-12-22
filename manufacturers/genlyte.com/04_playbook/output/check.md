@@ -1,0 +1,1 @@
+pass (site=origin, 0 fields without instructions, learned 6, check-12 = 6 PDP (Philips lamps, 2 per top category) + 6 luminaire families (Lightolier, Gardco, Hadco, Ledalite, Chloride, Lumec), 0 seen; learn replay family name/category/image/installation/catalog/children 4/4, pdp sku/name/category/image/spec_sheet/certificate/specs/drawing 2/2)

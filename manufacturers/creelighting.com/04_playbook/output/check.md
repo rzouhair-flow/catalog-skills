@@ -1,0 +1,2 @@
+pass
+site = https://www.creelighting.com = origin.txt; 0 fields without instructions; learned.txt 10 pages; check-12.txt 12 lines (6 luminaire families/no-matrix across canopy, downlight, troffer, area, flood, retrofit; 1 root-only part; 5 accessories indoor/outdoor), 0 in seen.txt. Seeded from the 2026-12-10 cree-lsi playbook, re-proved: learn-replay 10/10 matched, sku/name/category/description 10/10; click steps rewritten as reads of captured tabs (G3), family sku series via Ordering Matrix td:first-of-type (KBL, OSQP, CR4T).

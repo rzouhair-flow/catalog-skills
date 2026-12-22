@@ -1,0 +1,195 @@
+{
+ "site": "https://isolite.com",
+ "learned": "2026-12-11, isolite ICM agent (sample gap-fill), plain HTTP rung 1 (Crawl-delay 10), shape after mulelighting.com playbook. Walk-through of cached HTML: exp, ph100, bal1400td, lpdc2-lw-hy, elcd-924, rlc-led, plus the 30-page survey sample. One WordPress (The7 + WPBakery + ACF) template for every product; ACF field classes are stable. Round 2 (05): e3max/ variant (h3 code, h2 name, spec-sheet dropdown).",
+ "navigation": {
+  "start": [
+   "https://isolite.com/sitemap.xml"
+  ],
+  "product_links": {
+   "do": "read",
+   "css": "loc",
+   "attr": "text",
+   "all": true
+  },
+  "instructions": "AIOSEO /sitemap.xml lists every /products/<slug>/ page (144; URLs in CDATA). Category listings (/exit-signs/, /emergency-lighting/, /inverters/, /remote-lamp-heads/, /exit-emergency-combos/, /emergency-drivers-ballasts/, /emergency-lighting-control-devices/) link 118 of them, all in the sitemap. Old slugs 301 to merged pages (e.g. /products/ect/ -> /products/ectma/). Discontinued models: /discontinued-products/ (spec PDFs only, no product links).",
+  "not_products": [
+   "/architectural-collection/products/",
+   "/product-categories/",
+   "/webinar-series/",
+   "/highlite-series/",
+   "/discontinued-products/"
+  ]
+ },
+ "variants": [
+  {
+   "name": "product",
+   "match": {
+    "url": "/products/[^/]+/$",
+    "css": ".productname"
+   },
+   "fields": {
+    "sku": {
+     "steps": [
+      {
+       "do": "read",
+       "css": ".productname h2, .productname h3"
+      }
+     ],
+     "instructions": "Small heading directly above the product title (ACF div.productname h2): the model/series code, e.g. 'EXP', 'BAL-1400TD', 'LPDC2-LW-HY'. Also after the last '|' of <title> on most pages. No orderable part code is printed; full codes are built from the spec sheet ordering grid: never build them.",
+     "verify": "equals the h2 above the h1; uppercase code",
+     "pitfalls": [
+      "<title> tail differs on some pages (lpdc2-lw-hy/ title is a category string): read the h2",
+      "e3max/ prints the code as h3 and the name as h2 (layout shifted one level)"
+     ],
+     "not_available_when": "never seen",
+     "sku_kind": "series"
+    },
+    "name": {
+     "steps": [
+      {
+       "do": "read",
+       "css": ".field_5d41f66af2f26 h1, .field_5d41f66af2f26 h2"
+      }
+     ],
+     "instructions": "The page h1 under the code heading (ACF field_5d41f66af2f26), e.g. 'Explosion Proof LED Exit Sign'. Also the <title> before ' | <code>'.",
+     "verify": "descriptive product name, not the code",
+     "pitfalls": [
+      "e3max/: name is the h2 in the same ACF field; its h1 is a marketing headline elsewhere"
+     ],
+     "not_available_when": "never seen"
+    },
+    "description": {
+     "steps": [
+      {
+       "do": "read",
+       "css": ".field_5d41f7b3f2f2c, .field_622a68d75cfc7",
+       "all": true
+      }
+     ],
+     "instructions": "Feature bullet lines under the h1 (ACF field_5d41f7b3f2f2c p) plus the prose under the 'Product Details' h2 (ACF field_622a68d75cfc7); about 1 in 5 pages has no Product Details prose, the bullets are then the description.",
+     "verify": "prose about this product",
+     "pitfalls": [
+      "first paragraph is often generic category copy repeated across a category; the product paragraph follows"
+     ],
+     "not_available_when": "never seen"
+    },
+    "category": {
+     "steps": [
+      {
+       "do": "read",
+       "css": "script[type=\"application/ld+json\"]",
+       "extract": "\"position\":3,\"name\":\"(?:View All )?([^\"]+)\""
+      }
+     ],
+     "instructions": "No visible breadcrumb. The AIOSEO JSON-LD BreadcrumbList is 'Portfolio > View All <Category> > <Subcategory> > <code>'; take position 3 without 'View All ' (e.g. 'Exit Signs', 'Drivers & Ballasts', 'Remote Lamp Heads'). Subcategory = position 4.",
+     "verify": "one of the site's top categories (Exit Signs, Emergency Lights, Exit Sign Combos, Inverters, Remote Lamp Heads, Drivers & Ballasts, Control Devices)",
+     "pitfalls": [
+      "'Portfolio' at position 2 is site furniture"
+     ],
+     "not_available_when": "never seen"
+    },
+    "image": {
+     "steps": [
+      {
+       "do": "read",
+       "css": "meta[property=\"og:image\"]",
+       "attr": "content"
+      }
+     ],
+     "instructions": "Main product photo, also og:image: https://isolite.com/wp-content/uploads/<CODE>-isolite-image1.jpg. Record the URL; never download.",
+     "verify": "URL under /wp-content/uploads/ naming this code",
+     "pitfalls": [
+      "logo and header images are site furniture"
+     ],
+     "not_available_when": "never seen"
+    },
+    "specs": {
+     "steps": [
+      {
+       "do": "read",
+       "css": ".field_5d41f8abf2f34 li, .field_5d41f8b4f2f35 li",
+       "all": true
+      }
+     ],
+     "instructions": "Below 'Available Downloads' a two-column block of ul lists (ACF field_5d41f8abf2f34 and field_5d41f8b4f2f35); each ul starts with a bold label (Construction, Input Power, Battery, Letters, Approvals, ...) then value lines. No label/value table: keep lines in order, a <strong> line starts a new section.",
+     "verify": "lines about this product's ratings and listings",
+     "pitfalls": [
+      "some uls hold the <strong> label outside an li (exp/ 'Letters'): that label is not read, its value lines are"
+     ],
+     "not_available_when": "never seen"
+    },
+    "spec_sheet": {
+     "steps": [
+      {
+       "do": "read",
+       "css": "a[href*=\"/specsheets/\"]",
+       "attr": "href",
+       "all": true
+      }
+     ],
+     "instructions": "Dark 'Available Downloads' box (ACF field_5d41f867f2f30), link 'Specification Sheet' -> /specsheets/<CODE>-ISOLITE-Specification.pdf. Same link as the 'Specification Sheet' button beside the h1. Record href; never open.",
+     "verify": "PDF under /specsheets/ naming this code",
+     "pitfalls": [
+      "e3max/: several sheets in a 'Specification Sheets' dropdown (E3MAX1P/2P/3P/SP + Combined), not in the Downloads box"
+     ],
+     "not_available_when": "never seen"
+    },
+    "installation": {
+     "steps": [
+      {
+       "do": "read",
+       "css": ".field_5d41f867f2f30 a[href]",
+       "attr": "href",
+       "all": true,
+       "text": "Install|Diagnostic"
+      }
+     ],
+     "instructions": "Same box: links labelled 'Installation Guide', 'Installation Guide - AC/EM/Pendant/Mounting...', 'Self-Diagnostic Instructions' -> /downloads/<CODE>-ISOLITE-Install*.pdf or *-Diagnostic.pdf. Record hrefs.",
+     "verify": "PDF in Available Downloads with Install/Diagnostic label",
+     "pitfalls": [],
+     "not_available_when": "about 4 in 30 pages have no installation guide link"
+    },
+    "manual": {
+     "steps": [
+      {
+       "do": "read",
+       "css": ".field_5d41f867f2f30 a[href]",
+       "attr": "href",
+       "all": true,
+       "text": "Operation|Manual|Owner"
+      }
+     ],
+     "instructions": "Same box: rare extra operating documents, e.g. 'Dual Function Operation' on odle/. Record hrefs.",
+     "verify": "PDF in Available Downloads with an operation/manual label",
+     "pitfalls": [],
+     "not_available_when": "about 1 in 30 pages"
+    },
+    "drawing_cad": {
+     "steps": [
+      {
+       "do": "read",
+       "css": ".field_5d41f867f2f30 a[href]",
+       "attr": "href",
+       "all": true,
+       "text": "Drawing|Revit|CAD|BIM|IES|Photometr"
+      }
+     ],
+     "instructions": "Same box: 'Drawing' PDFs and 'Revit Files' ZIPs on a few pages. Record hrefs; never download.",
+     "verify": "Drawing/Revit/IES link in Available Downloads",
+     "pitfalls": [
+      "IP Rating Guide and Product Selection Guide are on most pages: site furniture, not product documents"
+     ],
+     "not_available_when": "about 3 in 30 pages"
+    }
+   }
+  }
+ ],
+ "not_published": {
+  "certificate": "approvals listed as text in specs (UL 924, NFPA 101 ...), no certificate documents",
+  "sds": "none",
+  "catalog": "ISOLITE-PRODUCT-SELECTION-GUIDE.pdf on every page (site furniture)",
+  "lifecycle": "not stated on product pages; discontinued models on /discontinued-products/",
+  "children": "no part list on page; orderable codes only in spec sheet ordering grid",
+  "etim": "not on site"
+ }
+}

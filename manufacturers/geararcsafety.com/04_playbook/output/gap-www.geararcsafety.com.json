@@ -1,0 +1,212 @@
+{
+  "site": "https://www.geararcsafety.com",
+  "learned": "2026-12-11 sample gap run (fixed proxy, browser rung 3): extended from 4 to the 37 REF family pages captured in the playwright_proxy browser; description, install_guide and certificates routed (the last two not published). Earlier note: all four scoped legacy ordering tables inspected and checked.",
+  "navigation": {
+    "instructions": "Family pages gear_pubj_NNN.htm (linked by prev/next arrows and the home catalog). The family page is the product URL for each code in its ordering table or caption."
+  },
+  "variants": [
+    {
+      "name": "ordering_table_family",
+      "match": {
+        "url": "/gear_pubj_\\d{3}\\.htm$",
+        "css": "table"
+      },
+      "children_kind": "listed",
+      "fields": {
+        "name": {
+          "steps": [
+            {
+              "do": "read",
+              "css": "head title",
+              "extract": "/\\s*(.+)"
+            }
+          ],
+          "instructions": "Read the family name in the title after the slash."
+        },
+        "category": {
+          "steps": [
+            {
+              "do": "read",
+              "css": "table tr:not(:has(td)) th, table tr td:only-child, table tr th:nth-child(2):last-child",
+              "all": true
+            }
+          ],
+          "instructions": "Read each ordering group label (single-label header rows) of the ordering tables."
+        },
+        "sku": {
+          "steps": [
+            {
+              "do": "read",
+              "css": "table th, table td",
+              "text": "\\b\\d{5}(?:-[0-9A-Z]{1,2})?\\b",
+              "extract": "(\\d{5}(?:-[0-9A-Z]{1,2})?)",
+              "all": true
+            }
+          ],
+          "instructions": "Read every printed order code (5 digits, optional -NN / -L suffix) in the ordering tables, list rows and size matrices alike."
+        },
+        "children": {
+          "steps": [
+            {
+              "do": "read",
+              "css": "table th, table td",
+              "text": "\\b\\d{5}(?:-[0-9A-Z]{1,2})?\\b",
+              "extract": "(\\d{5}(?:-[0-9A-Z]{1,2})?)",
+              "all": true
+            }
+          ],
+          "instructions": "Keep each printed ordering code as a child of this family URL."
+        },
+        "description": {
+          "steps": [
+            {
+              "do": "read",
+              "css": "table tr",
+              "text": "\\b\\d{5}(?:-[0-9A-Z]{1,2})?\\b",
+              "all": true
+            }
+          ],
+          "instructions": "Each ordering row is the per-code description: list tables print code + text; size matrices print the column header (product type) and row label (size). Pair a matrix code with its column header and row label; a code printed in several rows keeps only the attributes common to all rows."
+        },
+        "specs": {
+          "steps": [
+            {
+              "do": "read",
+              "css": "table tr",
+              "text": "\\b\\d{5}(?:-[0-9A-Z]{1,2})?\\b",
+              "all": true
+            }
+          ],
+          "instructions": "Read each ordering row with its part code, product description and printed dimensions. Keep descriptions paired with their own code."
+        },
+        "image": {
+          "steps": [],
+          "instructions": "Photos are CSS background images from the page stylesheet (image_stylesheet), not <img> tags. Resolve them in a browser (computed background-image) and match to a code by file name (e.g. 40034sm.jpg) or by the code caption placed next to the image; other photos are shared family graphics. Done in the gap run from the browser extract (gap-page-extract.json)."
+        },
+        "image_stylesheet": {
+          "steps": [
+            {
+              "do": "read",
+              "css": "link[rel='stylesheet'][href$='_p.css']",
+              "attr": "href"
+            }
+          ],
+          "instructions": "Read the page-specific stylesheet href as evidence for background-image photos."
+        },
+        "spec_sheet": {
+          "steps": [],
+          "instructions": "Not published: none of the 37 family pages links a PDF or document; the only PDFs are general safety resources on gear_pubi_055.htm (Resources), not product sheets."
+        },
+        "install_guide": {
+          "steps": [],
+          "instructions": "Not published: no installation or instruction link on any family page."
+        },
+        "certificates": {
+          "steps": [],
+          "instructions": "Not published: no UL/CSA/ASTM certificate or declaration link on any family page; ratings (cal/cm², class, ANSI) are printed only as text."
+        }
+      }
+    },
+    {
+      "name": "caption_kit_family",
+      "match": {
+        "url": "/gear_pubj_\\d{3}\\.htm$"
+      },
+      "children_kind": "listed",
+      "fields": {
+        "name": {
+          "steps": [
+            {
+              "do": "read",
+              "css": "head title",
+              "extract": "/\\s*(.+)"
+            }
+          ],
+          "instructions": "Read the family name in the title after the slash."
+        },
+        "category": {
+          "steps": [
+            {
+              "do": "read",
+              "css": "head title",
+              "extract": "/\\s*(.+)"
+            }
+          ],
+          "instructions": "No group labels; the family title is the category."
+        },
+        "sku": {
+          "steps": [
+            {
+              "do": "read",
+              "css": "strong, b, div",
+              "text": "^\\s*\\b\\d{5}(?:-[0-9A-Z]{1,2})?\\b",
+              "extract": "(\\d{5}(?:-[0-9A-Z]{1,2})?)",
+              "all": true
+            }
+          ],
+          "instructions": "Kit pages without a table print each code as a bold caption next to its photo."
+        },
+        "children": {
+          "steps": [
+            {
+              "do": "read",
+              "css": "strong, b, div",
+              "text": "^\\s*\\b\\d{5}(?:-[0-9A-Z]{1,2})?\\b",
+              "extract": "(\\d{5}(?:-[0-9A-Z]{1,2})?)",
+              "all": true
+            }
+          ],
+          "instructions": "Keep each caption code as a child of this family URL."
+        },
+        "description": {
+          "steps": [
+            {
+              "do": "read",
+              "css": "strong, div",
+              "text": "\\b\\d{5}(?:-[0-9A-Z]{1,2})?\\b",
+              "all": true
+            }
+          ],
+          "instructions": "The caption block holding the code is the description (e.g. 'Service Holster Includes: ...'); the kit content list follows it."
+        },
+        "specs": {
+          "steps": [
+            {
+              "do": "read",
+              "css": "strong, div",
+              "text": "\\b\\d{5}(?:-[0-9A-Z]{1,2})?\\b",
+              "all": true
+            }
+          ],
+          "instructions": "The caption block holding the code is the description (e.g. 'Service Holster Includes: ...'); the kit content list follows it."
+        },
+        "image": {
+          "steps": [],
+          "instructions": "Photos are CSS background images from the page stylesheet (image_stylesheet), not <img> tags. Resolve them in a browser (computed background-image) and match to a code by file name (e.g. 40034sm.jpg) or by the code caption placed next to the image; other photos are shared family graphics. Done in the gap run from the browser extract (gap-page-extract.json)."
+        },
+        "image_stylesheet": {
+          "steps": [
+            {
+              "do": "read",
+              "css": "link[rel='stylesheet'][href$='_p.css']",
+              "attr": "href"
+            }
+          ],
+          "instructions": "Read the page-specific stylesheet href as evidence for background-image photos."
+        },
+        "spec_sheet": {
+          "steps": [],
+          "instructions": "Not published: none of the 37 family pages links a PDF or document; the only PDFs are general safety resources on gear_pubi_055.htm (Resources), not product sheets."
+        },
+        "install_guide": {
+          "steps": [],
+          "instructions": "Not published: no installation or instruction link on any family page."
+        },
+        "certificates": {
+          "steps": [],
+          "instructions": "Not published: no UL/CSA/ASTM certificate or declaration link on any family page; ratings (cal/cm², class, ANSI) are printed only as text."
+        }
+      }
+    }
+  ]
+}

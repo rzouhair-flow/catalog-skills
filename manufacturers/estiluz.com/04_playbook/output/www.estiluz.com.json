@@ -1,0 +1,82 @@
+{
+ "site": "https://www.estiluz.com",
+ "learned": "2026-12-11, estiluz ICM agent (sample gap-fill), plain HTTP rung 1, server-rendered Laravel pages (/en_US/ locale only). Shape copied from manufacturers/evenlite.com. Walk-through of cached HTML: wall-lights/tik-4090, wall-lights/frame-4050-4053, wall-lights/circ-3722, suspension-lights/cupolina-3934, ceiling-lights/maine-3410, outdoor/tik-4098X-4099X, plus the 30-page survey sample.",
+ "navigation": {
+  "start": [
+   "https://www.estiluz.com/en_US-sitemap.xml",
+   "https://www.estiluz.com/en_US/suspension-lights",
+   "https://www.estiluz.com/en_US/wall-lights",
+   "https://www.estiluz.com/en_US/floor-lamps",
+   "https://www.estiluz.com/en_US/table-lamps",
+   "https://www.estiluz.com/en_US/ceiling-lights",
+   "https://www.estiluz.com/en_US/outdoor"
+  ],
+  "instructions": "Products = links on the 6 en_US category listings (no pager) unioned with en_US-sitemap.xml (stale: lists 404s and retired pages that redirect to the category). Keep only /en_US/; es and en (UK) are other-locale copies.",
+  "not_products": ["/en_US/rooms/", "/en_US/collections/", "/en_US/designer/", "/en_US/projects-estiluz/", "/en_US/blog/", "/en_US/downloads"]
+ },
+ "variants": [
+  {
+   "name": "product",
+   "match": {"url": "/en_US/(suspension-lights|wall-lights|floor-lamps|table-lamps|ceiling-lights|outdoor)/[^/]+$"},
+   "fields": {
+    "name": {
+     "steps": [{"do": "read", "css": "h1 span.text-uppercase"}],
+     "instructions": "Collection name in the H1 '<Collection> - <category>' (uppercase span, e.g. 'Tik', 'Frame'). Full product name = collection + model code(s) from sku.",
+     "verify": "equals the <title> collection word",
+     "pitfalls": ["H1 text also carries the category label after ' - '"],
+     "not_available_when": "never seen"
+    },
+    "description": {
+     "steps": [{"do": "read", "css": "p.product-description"}],
+     "instructions": "Paragraph under the H1 (often empty on en_US pages).",
+     "verify": "value present and belongs to this product",
+     "pitfalls": [],
+     "not_available_when": "most pages: empty paragraph"
+    },
+    "category": {
+     "steps": [{"do": "read", "css": "ol.breadcrumb li:nth-of-type(2) span[property=name]"}],
+     "instructions": "Breadcrumb second item (Home > <Category> > <codes>), e.g. 'Wall Lights', 'Suspension lights', 'Outdoor'.",
+     "verify": "one of the 6 en_US categories",
+     "pitfalls": ["last breadcrumb item is the model code list, not a category"],
+     "not_available_when": "never seen"
+    },
+    "sku": {
+     "steps": [{"do": "read", "css": ".tech_div p.product-section-title", "all": true, "extract": "(\\S+)\\s*$"}],
+     "instructions": "One 'tech_div' spec block per model; its centered title is '<Collection> <Category> <CODE>' and the model code is the last token (4090, 4053X, 3934S, 3410L). A page with several blocks lists several models (frame-4050-4053: 4050, 4053X, 4051X).",
+     "verify": "code also appears in the breadcrumb last item or the spec-sheet file name (suffix letters may differ in the breadcrumb)",
+     "pitfalls": ["breadcrumb last item drops suffix letters (3410 vs 3410L)", "finish codes ('96 ANTHRACITE') are options, not part of the printed model code"],
+     "not_available_when": "never seen",
+     "sku_kind": "model"
+    },
+    "image": {
+     "steps": [{"do": "read", "css": ".slide_prod_sm img", "attr": "src", "all": true}],
+     "instructions": "Gallery carousel under the H1; /assets/img/cms/NN_<collection>_<code>_..._usa_estiluz.webp. Record URLs only.",
+     "verify": "URL under /assets/img/cms/",
+     "pitfalls": ["head_* banner images and the .tech_div scheme PNG are not gallery photos"],
+     "not_available_when": "never seen"
+    },
+    "specs": {
+     "steps": [{"do": "read", "css": ".tech_div .product-spec-information, .tech_div .product-spec-finish", "all": true}],
+     "instructions": "Per tech_div block: 'Technical' paragraph (W, CCT, beam, CRI, mA, 120V, lumens, dimming) and 'Finish Body' list.",
+     "verify": "contains W / K / V values",
+     "pitfalls": [],
+     "not_available_when": "never seen"
+    },
+    "spec_sheet": {
+     "steps": [{"do": "read", "css": "a[download-type=\"spec_sheet\"]", "attr": "href", "all": true}],
+     "instructions": "'Downloads' column of each tech_div: button 'Spec Sheet' -> /assets/img/cms/estiluz_<collection>_<codes>_<type>_spec-sheet_usa*.pdf. Links only (robots Disallow /*.pdf$, never fetched). Several blocks may share one file.",
+     "verify": "file name carries the collection and a model code + 'spec-sheet_usa'",
+     "pitfalls": ["'BIM / 3D + 2D' and 'More documents' go to /en_US/downloads, an email-gated form: not documents, never submitted"],
+     "not_available_when": "~7% of pages (e.g. cyls-3906P, circ-3722) show no Spec Sheet button"
+    },
+    "lifecycle": {
+     "steps": [{"do": "read", "css": ".product-discontinued", "optional": true}],
+     "instructions": "Not published: retired models 404 or redirect to the category listing (see 02 redirect-only-urls.txt).",
+     "verify": "no marker",
+     "pitfalls": [],
+     "not_available_when": "always"
+    }
+   }
+  }
+ ]
+}

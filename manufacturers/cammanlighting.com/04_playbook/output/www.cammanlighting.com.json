@@ -1,0 +1,313 @@
+{
+ "site": "https://www.cammanlighting.com",
+ "learned": "2026-12-11, camman ICM agent (sample gap-fill), plain HTTP rung 1, shape after manningltg.com playbook. Walk-through of HTML: w412, cmm, ch9400, p4053 (Array, instructions), ow360, hexagon-shapes, infinilite-lines, plus the 30-page survey sample.",
+ "navigation": {
+  "start": [
+   "https://www.cammanlighting.com/products"
+  ],
+  "instructions": "Listing /products (3 pages via the site's frmProducts pager: page=2,3) plus nav category/collection listings /products?search=1&search_category=1..4, search_collection=3,5,6,8. sitemap.xml lists only Infinilite pages.",
+  "not_products": [
+   "/products?"
+  ]
+ },
+ "variants": [
+  {
+   "name": "infinilite",
+   "match": {
+    "url": "/products/(infinilite-|[a-z]+-shapes$)"
+   },
+   "children_kind": "options",
+   "fields": {
+    "name": {
+     "steps": [
+      {
+       "do": "read",
+       "css": "h1"
+      }
+     ],
+     "instructions": "H1 above the Overview/Details/Downloads tabs, printed \"<CODE> | <Name>\" (e.g. 'W412 | Forbes', 'P4053 | Array 8'); Infinilite pages '<Shape> | Shapes' / 'Lines | Pendant'. Keep as printed.",
+     "verify": "equals <title> before ' | Camman'",
+     "pitfalls": [],
+     "not_available_when": "never seen"
+    },
+    "description": {
+     "steps": [
+      {
+       "do": "read",
+       "css": "#tab-panel1 .textbox"
+      }
+     ],
+     "instructions": "Tab 'Overview' (open by default): first .textbox paragraph.",
+     "verify": "prose about this fixture",
+     "pitfalls": [],
+     "not_available_when": "never seen"
+    },
+    "category": {
+     "steps": [
+      {
+       "do": "read",
+       "css": ".tags-listing a",
+       "all": true
+      }
+     ],
+     "instructions": "Collection tag links above the H1 (e.g. 'Plus Customization', 'Camman NOW', 'Infinilite'). Product type (Pendant/Sconce/Ceiling/Exterior) is only shown by which listing /products?search=1&search_category=N lists the page; breadcrumb is Home > Products Listing > <name>.",
+     "verify": "tag link above H1",
+     "pitfalls": [
+      "mega menu 'Browse by Category' is on every page: site furniture"
+     ],
+     "not_available_when": "pages without a collection tag"
+    },
+    "image": {
+     "steps": [
+      {
+       "do": "read",
+       "css": ".product-slider .item a.fancybox",
+       "attr": "href",
+       "all": true
+      }
+     ],
+     "instructions": "Right column slider: links to /files/content/std%2dlanding/r-<code>.png ('Landing', the photo) and /files/content/std%2ddetail/l-<code>.png ('Detail', line drawing). Record URLs only: /files/ is robots-disallowed, never open.",
+     "verify": "URL under /files/content/",
+     "pitfalls": [
+      "megamenu-*.png and x-cmm-misc icons (UL, USA made) are furniture"
+     ],
+     "not_available_when": "never seen"
+    },
+    "specs": {
+     "steps": [
+      {
+       "do": "read",
+       "css": "#accordion-tech-specs .panel",
+       "all": true
+      }
+     ],
+     "instructions": "Accordion below the photos: 'Dimensions & Lamping' (one .item per size: code, A x B x D dimensions, weight, lamping rows like 'LN | LED: Nominal 15W, 900 Delivered Lumens') plus further panels. Tab 'Details' bullets = features.",
+     "verify": "text has dimensions/watts",
+     "pitfalls": [],
+     "not_available_when": "never seen"
+    },
+    "spec_sheet": {
+     "steps": [
+      {
+       "do": "read",
+       "css": ".buttons-group a.btn-primary",
+       "attr": "href",
+       "text": "(?i)spec sheet"
+      }
+     ],
+     "instructions": "Blue button 'View Spec Sheet' under the tabs: /files/content/std%2dspecsheet/camman_<code>.pdf (Infinilite: /files/content/infinilite/camman_infinilite_<shape>.pdf). Record the href, never open (/files/ robots-disallowed).",
+     "verify": "file name carries this page's code or Infinilite shape",
+     "pitfalls": [
+      "Array pages list 6 installation PDFs (std%2dinstructions) before it: not the sheet",
+      "Terms-and-Conditions PDF in footer is furniture"
+     ],
+     "not_available_when": "never seen"
+    },
+    "drawing_cad": {
+     "steps": [
+      {
+       "do": "read",
+       "css": "#tab-panel3 a[href*='std%2drevit']",
+       "attr": "href"
+      }
+     ],
+     "instructions": "Tab 'Downloads': 'Revit Files' zip. ('IES Files' zip next to it is photometry.) Record only.",
+     "verify": "zip under std%2drevit",
+     "pitfalls": [],
+     "not_available_when": "never seen"
+    },
+    "installation": {
+     "steps": [
+      {
+       "do": "read",
+       "css": "a[href*='std%2dinstructions']",
+       "attr": "href",
+       "all": true
+      }
+     ],
+     "instructions": "Array series only: Downloads tab 'Instructions (Integral Drivers, 6\" Canopy, Stem)' etc. Record only.",
+     "verify": "pdf under std%2dinstructions",
+     "pitfalls": [],
+     "not_available_when": "all non-Array pages"
+    },
+    "sku": {
+     "steps": [
+      {
+       "do": "read",
+       "css": "h1",
+       "extract": "^\\s*([A-Z]{1,3}\\d{2,}[A-Z0-9-]*)\\s*\\|"
+      }
+     ],
+     "instructions": "Infinilite shape/line/wall/pattern pages print no catalog code (H1 'Hexagon | Shapes'); sku not published. Ordering grammar only in the Infinilite PDF.",
+     "verify": "no code",
+     "pitfalls": [],
+     "not_available_when": "always on Infinilite pages",
+     "sku_kind": "not published"
+    },
+    "children": {
+     "steps": [
+      {
+       "do": "read",
+       "css": "#accordion-tech-specs .products-specs-listing .item .title",
+       "all": true
+      }
+     ],
+     "instructions": "On Infinilite pages .title rows are output options (LD = direct, LI = indirect, with LD400..LD700 lumen packages), not part codes: record as option codes only.",
+     "verify": "LD/LI",
+     "pitfalls": [
+      "not part codes"
+     ],
+     "not_available_when": "never seen"
+    }
+   }
+  },
+  {
+   "name": "series",
+   "match": {
+    "css": "h1"
+   },
+   "children_kind": "listed",
+   "fields": {
+    "name": {
+     "steps": [
+      {
+       "do": "read",
+       "css": "h1"
+      }
+     ],
+     "instructions": "H1 above the Overview/Details/Downloads tabs, printed \"<CODE> | <Name>\" (e.g. 'W412 | Forbes', 'P4053 | Array 8'); Infinilite pages '<Shape> | Shapes' / 'Lines | Pendant'. Keep as printed.",
+     "verify": "equals <title> before ' | Camman'",
+     "pitfalls": [],
+     "not_available_when": "never seen"
+    },
+    "description": {
+     "steps": [
+      {
+       "do": "read",
+       "css": "#tab-panel1 .textbox"
+      }
+     ],
+     "instructions": "Tab 'Overview' (open by default): first .textbox paragraph.",
+     "verify": "prose about this fixture",
+     "pitfalls": [],
+     "not_available_when": "never seen"
+    },
+    "category": {
+     "steps": [
+      {
+       "do": "read",
+       "css": ".tags-listing a",
+       "all": true
+      }
+     ],
+     "instructions": "Collection tag links above the H1 (e.g. 'Plus Customization', 'Camman NOW', 'Infinilite'). Product type (Pendant/Sconce/Ceiling/Exterior) is only shown by which listing /products?search=1&search_category=N lists the page; breadcrumb is Home > Products Listing > <name>.",
+     "verify": "tag link above H1",
+     "pitfalls": [
+      "mega menu 'Browse by Category' is on every page: site furniture"
+     ],
+     "not_available_when": "pages without a collection tag"
+    },
+    "image": {
+     "steps": [
+      {
+       "do": "read",
+       "css": ".product-slider .item a.fancybox",
+       "attr": "href",
+       "all": true
+      }
+     ],
+     "instructions": "Right column slider: links to /files/content/std%2dlanding/r-<code>.png ('Landing', the photo) and /files/content/std%2ddetail/l-<code>.png ('Detail', line drawing). Record URLs only: /files/ is robots-disallowed, never open.",
+     "verify": "URL under /files/content/",
+     "pitfalls": [
+      "megamenu-*.png and x-cmm-misc icons (UL, USA made) are furniture"
+     ],
+     "not_available_when": "never seen"
+    },
+    "specs": {
+     "steps": [
+      {
+       "do": "read",
+       "css": "#accordion-tech-specs .panel",
+       "all": true
+      }
+     ],
+     "instructions": "Accordion below the photos: 'Dimensions & Lamping' (one .item per size: code, A x B x D dimensions, weight, lamping rows like 'LN | LED: Nominal 15W, 900 Delivered Lumens') plus further panels. Tab 'Details' bullets = features.",
+     "verify": "text has dimensions/watts",
+     "pitfalls": [],
+     "not_available_when": "never seen"
+    },
+    "spec_sheet": {
+     "steps": [
+      {
+       "do": "read",
+       "css": ".buttons-group a.btn-primary",
+       "attr": "href",
+       "text": "(?i)spec sheet"
+      }
+     ],
+     "instructions": "Blue button 'View Spec Sheet' under the tabs: /files/content/std%2dspecsheet/camman_<code>.pdf (Infinilite: /files/content/infinilite/camman_infinilite_<shape>.pdf). Record the href, never open (/files/ robots-disallowed).",
+     "verify": "file name carries this page's code or Infinilite shape",
+     "pitfalls": [
+      "Array pages list 6 installation PDFs (std%2dinstructions) before it: not the sheet",
+      "Terms-and-Conditions PDF in footer is furniture"
+     ],
+     "not_available_when": "never seen"
+    },
+    "drawing_cad": {
+     "steps": [
+      {
+       "do": "read",
+       "css": "#tab-panel3 a[href*='std%2drevit']",
+       "attr": "href"
+      }
+     ],
+     "instructions": "Tab 'Downloads': 'Revit Files' zip. ('IES Files' zip next to it is photometry.) Record only.",
+     "verify": "zip under std%2drevit",
+     "pitfalls": [],
+     "not_available_when": "never seen"
+    },
+    "installation": {
+     "steps": [
+      {
+       "do": "read",
+       "css": "a[href*='std%2dinstructions']",
+       "attr": "href",
+       "all": true
+      }
+     ],
+     "instructions": "Array series only: Downloads tab 'Instructions (Integral Drivers, 6\" Canopy, Stem)' etc. Record only.",
+     "verify": "pdf under std%2dinstructions",
+     "pitfalls": [],
+     "not_available_when": "all non-Array pages"
+    },
+    "sku": {
+     "steps": [
+      {
+       "do": "read",
+       "css": "h1",
+       "extract": "^\\s*([A-Z0-9][A-Z0-9-]*)\\s*\\|"
+      }
+     ],
+     "instructions": "H1 '<CODE> | <Name>': sku = the code before ' | ' (series/catalog code, e.g. W412, CH9400, CMM). Orderable codes come from the spec sheet's ordering grammar: never compose.",
+     "verify": "equals the code in the spec sheet file name camman_<code>.pdf (lower case)",
+     "pitfalls": [],
+     "not_available_when": "never seen",
+     "sku_kind": "series"
+    },
+    "children": {
+     "steps": [
+      {
+       "do": "read",
+       "css": "#accordion-tech-specs .products-specs-listing .item .title",
+       "all": true
+      }
+     ],
+     "instructions": "'Dimensions & Lamping' lists one .title per size (e.g. W412-24, W412-36, W412-48): size codes of this series. Finish/lamping options complete the order code in the sheet.",
+     "verify": "each starts with the sku",
+     "pitfalls": [],
+     "not_available_when": "never seen"
+    }
+   }
+  }
+ ]
+}

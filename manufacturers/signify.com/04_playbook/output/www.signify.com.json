@@ -1,0 +1,189 @@
+{
+  "site": "https://www.signify.com",
+  "learned": "2026-12-11, Claude agent: copied from manufacturers/genlyte.com pdp variant (same Signify AEM platform); walk-through over HTTP of Advance CertaDrive SM 15W (929002750413_NA), FO Strip ST (929002759613_NA), Advance Linear D4i family listing; survey sample of 30",
+  "navigation": {
+    "start": [
+      "https://www.signify.com/advance/en-us/products"
+    ],
+    "product_links": {
+      "do": "read",
+      "css": "#family-products a[href$=\"/product\"]",
+      "attr": "href",
+      "all": true
+    },
+    "instructions": "Products menu -> category (/..._CA/category) -> family (/LP_CF_..._EU/family) -> Products tiles link to /<12NC>_NA/product. Families with more than 8 products: page-size button (8 -> 64) and pager buttons in the browser. Never use sitemap *_EU/product URLs (404) or /family/page/N.",
+    "not_products": [
+      "/category",
+      "/family",
+      "/wishlist"
+    ]
+  },
+  "variants": [
+    {
+      "name": "pdp",
+      "match": {
+        "url": "/advance/en-us/products/.*/[0-9]+_NA/product$"
+      },
+      "fields": {
+        "name": {
+          "steps": [
+            {
+              "do": "read",
+              "css": "h1"
+            }
+          ],
+          "instructions": "Page heading (h1), e.g. \"ADVANCE CertaDrive SM 15W 42V 0-10V BE\"."
+        },
+        "category": {
+          "steps": [
+            {
+              "do": "read",
+              "css": "ol.breadcrumbs__items li.breadcrumbs__item",
+              "all": true
+            }
+          ],
+          "instructions": "Breadcrumb under the header: Home > Products > <top category> > <sub> > ... > <page>. Drop Home, Products and the last item (the page itself).",
+          "pitfalls": [
+            "middle items collapse to '...' on narrow screens; all items are in the HTML"
+          ]
+        },
+        "image": {
+          "steps": [
+            {
+              "do": "read",
+              "css": "meta[name='image']",
+              "attr": "content"
+            }
+          ],
+          "instructions": "Main photo beside the heading. Its URL is in meta name=image (www.assets.signify.com/is/image/Signify/<asset>). Ignore the brand logo (SIG_END_<BRAND>_RGB / Philips_logo_CMYK). Record URL only."
+        },
+        "spec_sheet": {
+          "steps": [
+            {
+              "do": "read",
+              "css": ".resource-item:has(.resource-item__file-info--title:-soup-contains(\"Product Data Sheet\")) .resource-item__download a[href], a.popular-downloads__downloads-link:-soup-contains(\"Product Data Sheet\"), .resource-item:has(.resource-item__file-info--title:-soup-contains(\"Specification\")) .resource-item__download a[href], a.popular-downloads__downloads-link:-soup-contains(\"Specification\")",
+              "attr": "href",
+              "all": true
+            }
+          ],
+          "instructions": "Section \"Downloads\": row titled \"Product Data Sheet\" (sometimes \"Specification sheet\"). Record link only.",
+          "not_available_when": "no Specification row in Downloads"
+        },
+        "installation": {
+          "steps": [
+            {
+              "do": "read",
+              "css": ".resource-item:has(.resource-item__file-info--title:-soup-contains(\"Install\")) .resource-item__download a[href], a.popular-downloads__downloads-link:-soup-contains(\"Install\")",
+              "attr": "href",
+              "all": true
+            }
+          ],
+          "instructions": "Section \"Downloads\", group heading product.download.group.install.instructions, rows titled \"Install instructions\".",
+          "not_available_when": "no Install instructions row (most lamp PDPs)"
+        },
+        "manual": {
+          "steps": [
+            {
+              "do": "read",
+              "css": ".resource-item:has(.resource-item__file-info--title:-soup-contains(\"User manual\")) .resource-item__download a[href]",
+              "attr": "href",
+              "all": true,
+              "optional": true
+            }
+          ],
+          "instructions": "Not published as its own group on sampled pages; a \"User manual\" row would appear in Downloads. Otherwise record not published.",
+          "not_available_when": "not seen on 30 surveyed pages"
+        },
+        "drawing_cad": {
+          "steps": [
+            {
+              "do": "read",
+              "css": ".resource-item:has(.resource-item__file-info--title:-soup-contains(\"CAD Drawings\")) .resource-item__download a[href], a.popular-downloads__downloads-link:-soup-contains(\"CAD Drawings\"), a.diagrams__list-download-cta-link",
+              "attr": "href",
+              "all": true
+            }
+          ],
+          "instructions": "Section \"Downloads\": row \"CAD Drawings\"; dimension drawings in Specifications (.eps). Links only.",
+          "not_available_when": "no Revit/diagram row"
+        },
+        "certificate": {
+          "steps": [
+            {
+              "do": "read",
+              "css": ".resource-item:has(.resource-item__file-info--title:-soup-contains(\"Certificate\")) .resource-item__download a[href], a.popular-downloads__downloads-link:-soup-contains(\"Certificate\"), .resource-item:has(.resource-item__file-info--title:-soup-contains(\"Environmental product declaration\")) .resource-item__download a[href], a.popular-downloads__downloads-link:-soup-contains(\"Environmental product declaration\")",
+              "attr": "href",
+              "all": true
+            }
+          ],
+          "instructions": "Section \"Downloads\": rows \"Certificate\" / \"Environmental product declaration\".",
+          "not_available_when": "no EPD row (most luminaire families)"
+        },
+        "sds": {
+          "steps": [
+            {
+              "do": "read",
+              "css": ".resource-item:has(.resource-item__file-info--title:-soup-contains(\"Safety\")) .resource-item__download a[href]",
+              "attr": "href",
+              "all": true,
+              "optional": true
+            }
+          ],
+          "instructions": "No safety data sheet group seen on this site; record not published.",
+          "not_available_when": "not seen on 30 surveyed pages"
+        },
+        "catalog": {
+          "steps": [
+            {
+              "do": "read",
+              "css": ".resource-item:has(.resource-item__file-info--title:-soup-contains(\"Brochure\")) .resource-item__download a[href], a.popular-downloads__downloads-link:-soup-contains(\"Brochure\"), .resource-item:has(.resource-item__file-info--title:-soup-contains(\"Additional literature\")) .resource-item__download a[href], a.popular-downloads__downloads-link:-soup-contains(\"Additional literature\")",
+              "attr": "href",
+              "all": true
+            }
+          ],
+          "instructions": "Section \"Downloads\": \"Brochure\" or \"Additional literature\".",
+          "not_available_when": "no Literature group"
+        },
+        "sku": {
+          "steps": [
+            {
+              "do": "read",
+              "css": "meta[name='order_code']",
+              "attr": "content"
+            }
+          ],
+          "instructions": "Under \"Product Description\": \"Order code: <code>\" (meta order_code), e.g. CI015C035V042CDM1. The 12NC (spec row \"Material Nr. (12NC)\", URL, JSON-LD sku) is the factory id; for some modules order code = 12NC.",
+          "pitfalls": [
+            "12NC in URL / JSON-LD Product.sku is a different identifier"
+          ]
+        },
+        "specs": {
+          "steps": [
+            {
+              "do": "read",
+              "css": ".specification__list-item",
+              "all": true
+            }
+          ],
+          "instructions": "Section \"Specifications\" (Expand all): groups General Information, Light Technical, Operating and Electrical, ...; each item is label then value(s)."
+        },
+        "description": {
+          "steps": [
+            {
+              "do": "read",
+              "css": ".product-detail__product-description",
+              "all": true
+            },
+            {
+              "do": "read",
+              "css": "meta[name='description']",
+              "attr": "content",
+              "optional": true
+            }
+          ],
+          "instructions": "Under the heading, section \"Product Description\": the line in .product-detail__product-description (commercial description, e.g. \"ADVANCE XITANIUM 25W G2 1A 54V 0-10V SSET 1% BE\"). meta description is only '<name>, | Advance': do not use it alone.",
+          "added": "lighting 2026-12-13 (G8): field was not mapped, description gap on 425/425 rows"
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,626 @@
+{
+ "report": {
+  "site": "https://www.techlighting.com",
+  "pages": 7,
+  "unmatched_pages": [],
+  "variants": {
+   "tl_pdp": {
+    "pages": 7,
+    "fields": {
+     "sku": "7/7",
+     "name": "7/7",
+     "description": "7/7",
+     "category": "7/7",
+     "image": "7/7",
+     "specs": "5/7",
+     "spec_sheet": "7/7",
+     "installation": "7/7",
+     "drawing_cad": "5/7",
+     "catalog": "0/7",
+     "certificate": "0/7"
+    }
+   }
+  },
+  "failing": {
+   "tl_pdp.catalog": [
+    {
+     "page": "https://www.techlighting.com/Products/Fixtures/Chandeliers/Belterra-43-Chandelier",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    },
+    {
+     "page": "https://www.techlighting.com/Products/Fixtures/Chandeliers/Crosby-Large-Chandelier",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    },
+    {
+     "page": "https://www.techlighting.com/Products/Fixtures/Chandeliers/Sedona-Double-Chandelier",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    }
+   ],
+   "tl_pdp.certificate": [
+    {
+     "page": "https://www.techlighting.com/Products/Fixtures/Chandeliers/Belterra-43-Chandelier",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    },
+    {
+     "page": "https://www.techlighting.com/Products/Fixtures/Chandeliers/Crosby-Large-Chandelier",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    },
+    {
+     "page": "https://www.techlighting.com/Products/Fixtures/Chandeliers/Sedona-Double-Chandelier",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    }
+   ],
+   "tl_pdp.drawing_cad": [
+    {
+     "page": "https://www.techlighting.com/Products/Fixtures/Chandeliers/Sedona-Double-Chandelier",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    },
+    {
+     "page": "https://www.techlighting.com/Products/Fixtures/Wall-Monorail/Kable-Lite-Surface-Transformer-150W-Mag",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    }
+   ],
+   "tl_pdp.specs": [
+    {
+     "page": "https://www.techlighting.com/Products/Fixtures/ESSENCE-Fixtures/Surface-0808-Round",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    },
+    {
+     "page": "https://www.techlighting.com/Products/Fixtures/Outdoor-Wall-Sconces/Ash-16-Outdoor-Wall",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    }
+   ]
+  },
+  "missing_instructions": [],
+  "html_only": true,
+  "page_and_robots_requests": 0,
+  "stopped": "",
+  "unattempted": 0,
+  "families": {},
+  "parts_with_parent": 0,
+  "spec_sources": {
+   "linked_spec_sheet_unproven": 7
+  }
+ },
+ "results": [
+  {
+   "url": "https://www.techlighting.com/Products/Fixtures/Chandeliers/Belterra-43-Chandelier",
+   "variant": "tl_pdp",
+   "children_kind": null,
+   "fields": {
+    "sku": [
+     "700BLT43"
+    ],
+    "name": [
+     "BELTERRA 43 CHANDELIER"
+    ],
+    "description": [
+     "The Belterra 43 Chandelier by Sean Lavin is inspired by the lotus flower. This chandelier is designed with petal-shaped LED light guides that beautifully illuminate this modern design and capture the purity of the chandelier's graceful stem-work. Large in scale, Belterra provides a touch of contrast to the light guides when turned on and off. Available in multiple sizes to illuminate the space as a stand-alone piece or make a grand statement by installing in multiples. Lamping options are compatible with most dimmers. Refer to the Dimming Chart for more information. From the brand formerly known as Tech Lighting Designed with LED light guides to illuminate this chandelier inspired by the Lotus flower Includes (2) 6\" and (4) 12\"  rigid stems in coordinating finish. Can be installed on sloped ceiling up to 35° Designed with LED lightguide technology, stunning when turned on and a piece of art when turned off. Dimmable with most LED compatible ELV and Triac dimmers. This item is made of natural brass. It is a living finish that will patina and warm with age which adds richness. If it gets an uneven patina or spots, a brass cleaner can restore the finish"
+    ],
+    "category": [
+     "Chandeliers"
+    ],
+    "image": [
+     "https://v1.techlighting.com/i//Configurator/4/products/2013/large/belterra_43_chan_111111.jpg?rand=3583583"
+    ],
+    "specs": [
+     "Includes 85.8 watts, 6096 total delivered lumens, 3000K LED modules.  Dimmable with most LED compatible ELV and TRIAC dimmers.  Ships with (4) 12\" and (2) 6\" rigid stems in coordinating finish.  Can be installed on a sloped ceiling up to 35°. 120 volt."
+    ],
+    "spec_sheet": [
+     "https://www.techlighting.com/Products/Pdf?productId=3340"
+    ],
+    "installation": [
+     "https://www.techlighting.com/Products/OpenPdf/Belterra Chandeliers _700BLT38_700BLT48_700BLT43_700BLT38G.pdf?type=i&rand=3583583"
+    ],
+    "drawing_cad": [
+     "https://www.techlighting.com/i//Common/ies/Belterra_43_Chandelier.zip?rand=3583583"
+    ],
+    "catalog": [],
+    "certificate": []
+   },
+   "trace": {
+    "sku": [
+     "read ok"
+    ],
+    "name": [
+     "read ok"
+    ],
+    "description": [
+     "read ok"
+    ],
+    "category": [
+     "read ok"
+    ],
+    "image": [
+     "read ok"
+    ],
+    "specs": [
+     "read ok"
+    ],
+    "spec_sheet": [
+     "read ok"
+    ],
+    "installation": [
+     "read ok"
+    ],
+    "drawing_cad": [
+     "read ok"
+    ],
+    "catalog": [
+     "read FAIL no matching HTML value"
+    ],
+    "certificate": [
+     "read FAIL no matching HTML value"
+    ]
+   },
+   "spec_source": {
+    "source": "linked_spec_sheet_unproven",
+    "url": "https://www.techlighting.com/Products/Pdf?productId=3340"
+   }
+  },
+  {
+   "url": "https://www.techlighting.com/Products/Fixtures/Chandeliers/Crosby-Large-Chandelier",
+   "variant": "tl_pdp",
+   "children_kind": null,
+   "fields": {
+    "sku": [
+     "700CRBY9"
+    ],
+    "name": [
+     "CROSBY LARGE CHANDELIER"
+    ],
+    "description": [
+     "The Crosby Large Chandelier by AvroKO blends the radiance of 1970's Italian flair, with a striking yet simple design. Distinctive to its musical delicacy, the glossy black metal armature yields to an elegant brass harp holding a glass globe dispersing light fluidly and illuminating any space with perfection. From the brand formerly known as Tech Lighting Blends the radiance of 1970's Italian flair, with a striking yet simple design. Perfect centerpiece for a large table or feature design space Supplied with a optional brass cap for a customized look This item is made of natural brass. It is a living finish that will patina and warm with age which adds richness. If it gets an uneven patina or spots, a brass cleaner can restore the finish Includes (2) 6\" and (4) 12\" rigid stems in coordinating finish. Fully dimmable integrated LED lamp"
+    ],
+    "category": [
+     "Chandeliers"
+    ],
+    "image": [
+     "https://v1.techlighting.com/i//Configurator/4/products/2013/large/crosby_lg_chan_black_brass.jpg?rand=4216438"
+    ],
+    "specs": [
+     "Includes 42.8 watts, 3368 total delivered lumens, 2700K LED modules. Dimmable with most LED compatible ELV and Triac dimmers.  277V dimmable with 0-10V dimmers.  Ships with (4) 12\" and (2) 6\" rigid stems in coordinating finish. Can be installed on a sloped ceiling up to 20°. 120V or 277V."
+    ],
+    "spec_sheet": [
+     "https://www.techlighting.com/Products/Pdf?productId=3645"
+    ],
+    "installation": [
+     "https://www.techlighting.com/Products/OpenPdf/920CROSBY.pdf?type=i&rand=4216438"
+    ],
+    "drawing_cad": [
+     "https://www.techlighting.com/i//Common/ies/Crosby_Large_Chandelier_IES.zip?rand=4216438"
+    ],
+    "catalog": [],
+    "certificate": []
+   },
+   "trace": {
+    "sku": [
+     "read ok"
+    ],
+    "name": [
+     "read ok"
+    ],
+    "description": [
+     "read ok"
+    ],
+    "category": [
+     "read ok"
+    ],
+    "image": [
+     "read ok"
+    ],
+    "specs": [
+     "read ok"
+    ],
+    "spec_sheet": [
+     "read ok"
+    ],
+    "installation": [
+     "read ok"
+    ],
+    "drawing_cad": [
+     "read ok"
+    ],
+    "catalog": [
+     "read FAIL no matching HTML value"
+    ],
+    "certificate": [
+     "read FAIL no matching HTML value"
+    ]
+   },
+   "spec_source": {
+    "source": "linked_spec_sheet_unproven",
+    "url": "https://www.techlighting.com/Products/Pdf?productId=3645"
+   }
+  },
+  {
+   "url": "https://www.techlighting.com/Products/Fixtures/Chandeliers/Sedona-Double-Chandelier",
+   "variant": "tl_pdp",
+   "children_kind": null,
+   "fields": {
+    "sku": [
+     "700SDNMPL2"
+    ],
+    "name": [
+     "SEDONA DOUBLE CHANDELIER"
+    ],
+    "description": [
+     "The Sedona Double chandelier from VC Modern perhaps is best described as a deconstructed modern chandelier, where four glass orbs are each suspended from the sleek branchlike central hub via contrasting textured cloth covered cords to make a distinctly alluring visual statement. While each transparent clear or transparent smoke glass orb is perfectly spherical and smooth on the exterior surface, the interior surface features gradually thickening bands of glass which are artfully crafted by talented artisans to add alluring visual interest and dimension to your space. Whether you select the single, double or triple chandelier, you are sure to find a option perfect for your kitchen island lighting, dining room lighting or living room lighting application. Its two fully dimmable vintage tubular style LED lamping options are not only energy efficient, but also allow you to customize these pendant lights to your desired ambiance. Add a touch of elegant contemporary style to any space with this beautiful collection of chandeliers Complementary pendant lights and wall sconce light also available from Tech Lighting Fully dimmable warm LED options to create the desired ambiance As each piece is artisan made, slight variations are an inherent part of this hand-blown glass fixture Available in modern finishes and multiple color options Ships with choice of LED lamps included saving you time and money"
+    ],
+    "category": [
+     "Chandeliers"
+    ],
+    "image": [
+     "https://v1.techlighting.com/i//Configurator/4/products/2013/large/sedona_double_chan_clear_aged_brass.jpg?rand=8510950"
+    ],
+    "specs": [
+     "Rated for up to (8) 60 watt max E26 medium based lamps (Lamps Not Included).  LED includes (8) 3.5 watt, 2456 delivered lumens 2700K, medium base LED vintage radio lamps. Fixture provided with sixty inches of variable rigid stems (includes four 12\" stems & two 6\" stems). Ships with 9 inches of field-cuttable black cloth cord. Dimmable with most LED compatible ELV and TRIAC dimmers.  Can be installed on a sloped ceiling up to 45°."
+    ],
+    "spec_sheet": [
+     "https://www.techlighting.com/Products/Pdf?productId=2724"
+    ],
+    "installation": [
+     "https://www.techlighting.com/Products/OpenPdf/ig_920sedona2.pdf?type=i&rand=8510950"
+    ],
+    "drawing_cad": [],
+    "catalog": [],
+    "certificate": []
+   },
+   "trace": {
+    "sku": [
+     "read ok"
+    ],
+    "name": [
+     "read ok"
+    ],
+    "description": [
+     "read ok"
+    ],
+    "category": [
+     "read ok"
+    ],
+    "image": [
+     "read ok"
+    ],
+    "specs": [
+     "read ok"
+    ],
+    "spec_sheet": [
+     "read ok"
+    ],
+    "installation": [
+     "read ok"
+    ],
+    "drawing_cad": [
+     "read FAIL no matching HTML value"
+    ],
+    "catalog": [
+     "read FAIL no matching HTML value"
+    ],
+    "certificate": [
+     "read FAIL no matching HTML value"
+    ]
+   },
+   "spec_source": {
+    "source": "linked_spec_sheet_unproven",
+    "url": "https://www.techlighting.com/Products/Pdf?productId=2724"
+   }
+  },
+  {
+   "url": "https://www.techlighting.com/Products/Fixtures/ESSENCE-Fixtures/Surface-0808-Round",
+   "variant": "tl_pdp",
+   "children_kind": null,
+   "fields": {
+    "sku": [
+     "ESSF080"
+    ],
+    "name": [
+     "SURFACE 0808 ROUND"
+    ],
+    "description": [
+     "ESSENCE architectural light channels provide premium, made-to-order, specification\ngrade, high color quality 24VDC linear task and accent lighting solutions. Backed by short\nlead times and impeccable service, ESSENCE is easy to specify and install. Clean Aesthetic with Minimal Shadowing Concealed mounting hardware, minimal end cap thickness (0.17” thick) Tight LED pitch (Static White. 72 LEDs/ft. Warm Dim. 52 LEDs/ft Ease of Specifying and Installation Fixtures available in various increments up to 8ft, length includes end caps Two mounting options. Fixed mounting includes 3M™ Tape and easy snap-in mechanical mounting clips for ceiling and wall mount. Magnetic mounting allows for tool-less installation to metal surfaces Minimal Voltage Drop and High Reliability Copper substrate minimizes voltage drop for consistent brightness along run Application Versatility Standard reverse-phase, forward-phase, and TRIAC dimming down to 0.2%, Lutron Hi-lume Ecosystem down to 0.1%, Standard 0-10V down to 5%, and eldoLED 0-10V down to 0.1% Registered CEC appliance database. Can be used to comply with CEC 2019 title 24 part 6 ETL listed Class 2, Damp listed."
+    ],
+    "category": [
+     "ESSENCE-Fixtures"
+    ],
+    "image": [
+     "https://v1.techlighting.com/i//Configurator/4/products/2013/large/sur_0808_rnd_black_shown_on.jpg?rand=6637848"
+    ],
+    "specs": [],
+    "spec_sheet": [
+     "https://www.techlighting.com/Products/OpenPdf/sur_0808_rnd.pdf?type=s&rand=6637848"
+    ],
+    "installation": [
+     "https://www.techlighting.com/Products/OpenPdf/920ESSF.pdf?type=i&rand=6637848",
+     "https://www.techlighting.com/Products/OpenPdf/Essence Field Assembled Surface Mount_ESSF.pdf?type=i&rand=6637848"
+    ],
+    "drawing_cad": [
+     "https://www.techlighting.com/i//Common/ies/ESSF0808R.zip?rand=6637848"
+    ],
+    "catalog": [],
+    "certificate": []
+   },
+   "trace": {
+    "sku": [
+     "read ok"
+    ],
+    "name": [
+     "read ok"
+    ],
+    "description": [
+     "read ok"
+    ],
+    "category": [
+     "read ok"
+    ],
+    "image": [
+     "read ok"
+    ],
+    "specs": [
+     "read FAIL no matching HTML value"
+    ],
+    "spec_sheet": [
+     "read ok"
+    ],
+    "installation": [
+     "read ok"
+    ],
+    "drawing_cad": [
+     "read ok"
+    ],
+    "catalog": [
+     "read FAIL no matching HTML value"
+    ],
+    "certificate": [
+     "read FAIL no matching HTML value"
+    ]
+   },
+   "spec_source": {
+    "source": "linked_spec_sheet_unproven",
+    "url": "https://www.techlighting.com/Products/OpenPdf/sur_0808_rnd.pdf?type=s&rand=6637848"
+   }
+  },
+  {
+   "url": "https://www.techlighting.com/Products/Fixtures/Wall-Monorail/Kable-Lite-Surface-Transformer-150W-Mag",
+   "variant": "tl_pdp",
+   "children_kind": null,
+   "fields": {
+    "sku": [
+     "700SRT15"
+    ],
+    "name": [
+     "KABLE LITE SURFACE TRANSFORMER-150W MAG"
+    ],
+    "description": [
+     "This single-feed surface transformer converts standard 120 volt line-voltage to 12 volts to provide the necessary voltage for powering a Kable Lite system."
+    ],
+    "category": [
+     "Wall-Monorail"
+    ],
+    "image": [
+     "https://v1.techlighting.com/i//Configurator/4/products/2013/large/kl_sur_xfmr-150w_mag.jpg?rand=9360018"
+    ],
+    "specs": [
+     "It can power lamps totaling up to 150 watts. The transformer is concealed inside a decorative housing with a fast-acting secondary circuit breaker that will safely turn off the system should a short occur. Once the short has been removed the breaker can be reset."
+    ],
+    "spec_sheet": [
+     "https://www.techlighting.com/Products/Pdf?productId=78"
+    ],
+    "installation": [
+     "https://www.techlighting.com/Products/OpenPdf/Dual Feed Surface Transformer_700SRT.pdf?type=i&rand=9360018",
+     "https://www.techlighting.com/Products/OpenPdf/950RM15012EL.pdf?type=i&rand=9360018"
+    ],
+    "drawing_cad": [],
+    "catalog": [],
+    "certificate": []
+   },
+   "trace": {
+    "sku": [
+     "read ok"
+    ],
+    "name": [
+     "read ok"
+    ],
+    "description": [
+     "read ok"
+    ],
+    "category": [
+     "read ok"
+    ],
+    "image": [
+     "read ok"
+    ],
+    "specs": [
+     "read ok"
+    ],
+    "spec_sheet": [
+     "read ok"
+    ],
+    "installation": [
+     "read ok"
+    ],
+    "drawing_cad": [
+     "read FAIL no matching HTML value"
+    ],
+    "catalog": [
+     "read FAIL no matching HTML value"
+    ],
+    "certificate": [
+     "read FAIL no matching HTML value"
+    ]
+   },
+   "spec_source": {
+    "source": "linked_spec_sheet_unproven",
+    "url": "https://www.techlighting.com/Products/Pdf?productId=78"
+   }
+  },
+  {
+   "url": "https://www.techlighting.com/Products/Fixtures/Outdoor-Wall-Sconces/Ash-16-Outdoor-Wall",
+   "variant": "tl_pdp",
+   "children_kind": null,
+   "fields": {
+    "sku": [
+     "700FMTRASCS"
+    ],
+    "name": [
+     "ASH 16 OUTDOOR WALL"
+    ],
+    "description": [
+     "The Ash outdoor wall by Sean Lavin is a modern take on the classic industrial-style light fixture. The Ash features a sleek metal shade and clear diffuser that is ideal for creating a streamline column of light from under the shade. For added convenience in light output, the diffuser is removable to limit uplight for Dark Sky compliance. Available in modern finishes. Integrated energy efficient lamping makes for a long-lasting trusted source of light. From the brand formerly known as Tech Lighting Powerful, long lasting (L70, 70,000 hours) dimmable LED tested against the highest quality standards to ensure it delivers consistent LED performance and color over time. Die-cast aluminum structure, powder coat finish, and stainless steel hardware for robust durability in harsh elements. Universal 120-277 volt driver with integral transient surge protection at 2.5KV per American National Standard (ANSI) and IEEE standards. Wet listed, IP65 (International Protection rating indicating resistance to dust and water. Suitable and safe for commercial use). Available high or low output with a choice of 2700K or 3000K color temperatures. Available in modern finishes"
+    ],
+    "category": [
+     "Outdoor-Wall-Sconces"
+    ],
+    "image": [
+     "https://v1.techlighting.com/i//Configurator/4/products/2013/large/ash_16_outdoor_wall_bronze_clear_dome.jpg?rand=5791077"
+    ],
+    "specs": [],
+    "spec_sheet": [
+     "https://www.techlighting.com/Products/Pdf?productId=2955"
+    ],
+    "installation": [
+     "https://www.techlighting.com/Products/OpenPdf/700OWASH8 700OWASH12 700OWASH16.pdf?type=i&rand=5791077"
+    ],
+    "drawing_cad": [
+     "https://www.techlighting.com/i//Common/ies/Ash_16_Wall.zip?rand=5791077"
+    ],
+    "catalog": [],
+    "certificate": []
+   },
+   "trace": {
+    "sku": [
+     "read ok"
+    ],
+    "name": [
+     "read ok"
+    ],
+    "description": [
+     "read ok"
+    ],
+    "category": [
+     "read ok"
+    ],
+    "image": [
+     "read ok"
+    ],
+    "specs": [
+     "read FAIL no matching HTML value"
+    ],
+    "spec_sheet": [
+     "read ok"
+    ],
+    "installation": [
+     "read ok"
+    ],
+    "drawing_cad": [
+     "read ok"
+    ],
+    "catalog": [
+     "read FAIL no matching HTML value"
+    ],
+    "certificate": [
+     "read FAIL no matching HTML value"
+    ]
+   },
+   "spec_source": {
+    "source": "linked_spec_sheet_unproven",
+    "url": "https://www.techlighting.com/Products/Pdf?productId=2955"
+   }
+  },
+  {
+   "url": "https://www.techlighting.com/Products/Fixtures/Unilume-LED-Accent-And-Task/Unilume-LED-Slimline",
+   "variant": "tl_pdp",
+   "children_kind": null,
+   "fields": {
+    "sku": [
+     "700UCF0782"
+    ],
+    "name": [
+     "UNILUME LED SLIMLINE"
+    ],
+    "description": [
+     "Unilume LED Slimline is your solution for a low profile undercabinet and task light where 120V input is desirable. Unilume LED Slimline offers a class-leading combination of performance and versatility. With an extremely low profile of less than 1\" height and the ability to link 70 units together, the Unilume LED Slimline undercabinet provides versatility to task lighting needs in both residential and commercial spaces. Available in multiple size options as well as modern finish options. A low-profile solution designed at less than 1” height and 3” wide for task lighting great for residential and commercial spaces Available in multiple size options as well as modern finish options Select from three CRI and color temperatures, 2700K, 3000K, 3500K Standard On/Off switch Link up to 70 units together with a connector (not included) Protected by a 5-year warranty. please visit the “About Us” Page on techlighting.com for more for warranty details"
+    ],
+    "category": [
+     "Unilume-LED-Accent-And-Task"
+    ],
+    "image": [
+     "https://v1.techlighting.com/i//Configurator/4/products/2013/large/unilume_led_slimline.jpg?rand=2005922"
+    ],
+    "specs": [
+     "With four convenient lengths, the ability to power up to 70 linked units from a single outlet, a standard on/off switch, a reliable integrated driver, and color temperature/CRI options; Unilume LED Slimline is perfect for residential or commercial use."
+    ],
+    "spec_sheet": [
+     "https://www.techlighting.com/Products/OpenPdf/Unilume_ss.pdf?type=s&rand=2005922"
+    ],
+    "installation": [
+     "https://www.techlighting.com/Products/OpenPdf/700UCF.pdf?type=i&rand=2005922"
+    ],
+    "drawing_cad": [
+     "https://www.techlighting.com/i//Common/ies/unilume.zip?rand=2005922"
+    ],
+    "catalog": [],
+    "certificate": []
+   },
+   "trace": {
+    "sku": [
+     "read ok"
+    ],
+    "name": [
+     "read ok"
+    ],
+    "description": [
+     "read ok"
+    ],
+    "category": [
+     "read ok"
+    ],
+    "image": [
+     "read ok"
+    ],
+    "specs": [
+     "read ok"
+    ],
+    "spec_sheet": [
+     "read ok"
+    ],
+    "installation": [
+     "read ok"
+    ],
+    "drawing_cad": [
+     "read ok"
+    ],
+    "catalog": [
+     "read FAIL no matching HTML value"
+    ],
+    "certificate": [
+     "read FAIL no matching HTML value"
+    ]
+   },
+   "spec_source": {
+    "source": "linked_spec_sheet_unproven",
+    "url": "https://www.techlighting.com/Products/OpenPdf/Unilume_ss.pdf?type=s&rand=2005922"
+   }
+  }
+ ]
+}

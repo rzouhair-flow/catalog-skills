@@ -1,0 +1,743 @@
+{
+ "report": {
+  "site": "https://hilitemfg.com",
+  "pages": 8,
+  "unmatched_pages": [],
+  "variants": {
+   "product_page": {
+    "pages": 8,
+    "fields": {
+     "sku": "8/8",
+     "name": "8/8",
+     "category": "8/8",
+     "image": "8/8",
+     "description": "3/8",
+     "description_body": "2/8",
+     "specs": "8/8",
+     "spec_sheet": "6/8",
+     "children": "8/8"
+    }
+   }
+  },
+  "failing": {
+   "product_page.description_body": [
+    {
+     "page": "https://hilitemfg.com/vapor-jars/classic-layered-vapor-jar-collection/classic-layered-vapor-jar-stem-mount",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    },
+    {
+     "page": "https://hilitemfg.com/rlm-shades/mod-shade-collection/H-7625",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    },
+    {
+     "page": "https://hilitemfg.com/accessories/gooseneck-arms/b-23-gooseneck-arm",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    }
+   ],
+   "product_page.description": [
+    {
+     "page": "https://hilitemfg.com/newproducts/grill-wall-lights/H-99545-A1B",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    },
+    {
+     "page": "https://hilitemfg.com/accessories/gooseneck-arms/b-23-gooseneck-arm",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    },
+    {
+     "page": "https://hilitemfg.com/architectural-post-tops-and-poles/poles/direct-burial-pole",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    }
+   ],
+   "product_page.spec_sheet": [
+    {
+     "page": "https://hilitemfg.com/newproducts/grill-wall-lights/H-99545-A1B",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    },
+    {
+     "page": "https://hilitemfg.com/rlm-shades/rlm-pendant/vented-tube-shade-stem-mount",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    }
+   ]
+  },
+  "missing_instructions": [],
+  "html_only": true,
+  "page_and_robots_requests": 0,
+  "stopped": "",
+  "unattempted": 0,
+  "families": {
+   "listed": 8
+  },
+  "parts_with_parent": 0,
+  "spec_sources": {
+   "linked_spec_sheet_unproven": 6,
+   "none": 2
+  }
+ },
+ "results": [
+  {
+   "url": "https://hilitemfg.com/vapor-jars/classic-layered-vapor-jar-collection/classic-layered-vapor-jar-stem-mount",
+   "variant": "product_page",
+   "children_kind": "listed",
+   "fields": {
+    "sku": [
+     "H-FGU"
+    ],
+    "name": [
+     "Stem Mount"
+    ],
+    "category": [
+     "Vapor Jars",
+     "Classic Layered Vapor Jar Collection"
+    ],
+    "image": [
+     "https://hilitemfg.com/service/uploads/products/5624/img/0435613001512491102.large.jpg?v=1725944735"
+    ],
+    "description": [
+     "Stem mounted barn style fixture for secure ceiling installation in commercial and covered outdoor settings, providing consistent downward illumination."
+    ],
+    "description_body": [],
+    "specs": [
+     "H-FGU (Shade Size) 4\" 10\" 4\"",
+     "H-LFGU (Shade Size) 5\" 12\" 5\""
+    ],
+    "spec_sheet": [
+     "https://new.hilitemfg.com/uploads/products/5624/H-FGU-STEM, CANOPIES & ACCESSORIES SPECS.pdf"
+    ],
+    "children": [
+     "H-FGU",
+     "H-LFGU"
+    ]
+   },
+   "trace": {
+    "sku": [
+     "read ok"
+    ],
+    "name": [
+     "read ok"
+    ],
+    "category": [
+     "read ok"
+    ],
+    "image": [
+     "read ok"
+    ],
+    "description": [
+     "read ok"
+    ],
+    "description_body": [
+     "read FAIL no matching HTML value"
+    ],
+    "specs": [
+     "read ok"
+    ],
+    "spec_sheet": [
+     "read ok"
+    ],
+    "children": [
+     "read ok"
+    ]
+   },
+   "spec_source": {
+    "source": "linked_spec_sheet_unproven",
+    "url": "https://new.hilitemfg.com/uploads/products/5624/H-FGU-STEM, CANOPIES & ACCESSORIES SPECS.pdf"
+   },
+   "family": {
+    "kind": "listed",
+    "children": [
+     {
+      "code": "",
+      "url": "H-FGU"
+     },
+     {
+      "code": "",
+      "url": "H-LFGU"
+     }
+    ]
+   }
+  },
+  {
+   "url": "https://hilitemfg.com/rlm-shades/mod-shade-collection/H-7625",
+   "variant": "product_page",
+   "children_kind": "listed",
+   "fields": {
+    "sku": [
+     "H-7625"
+    ],
+    "name": [
+     "H-7625"
+    ],
+    "category": [
+     "RLM Shades",
+     "The Modern Shade Collection"
+    ],
+    "image": [
+     "https://hilitemfg.com/service/uploads/products/6499/img/0495282001771004668.large.jpg?v=1771004668"
+    ],
+    "description": [
+     "Modern cord hung pendant suited for restaurants, cafes and retail environments. Easy to install, delivering ambient lighting with a clean, modern aesthetic for commercial interiors."
+    ],
+    "description_body": [],
+    "specs": [
+     "H-7625 (Shade Size) 8\" 12\" 7 7/8\""
+    ],
+    "spec_sheet": [
+     "https://new.hilitemfg.com/uploads/products/6499/H-7610.pdf"
+    ],
+    "children": [
+     "H-7625"
+    ]
+   },
+   "trace": {
+    "sku": [
+     "read ok"
+    ],
+    "name": [
+     "read ok"
+    ],
+    "category": [
+     "read ok"
+    ],
+    "image": [
+     "read ok"
+    ],
+    "description": [
+     "read ok"
+    ],
+    "description_body": [
+     "read FAIL no matching HTML value"
+    ],
+    "specs": [
+     "read ok"
+    ],
+    "spec_sheet": [
+     "read ok"
+    ],
+    "children": [
+     "read ok"
+    ]
+   },
+   "spec_source": {
+    "source": "linked_spec_sheet_unproven",
+    "url": "https://new.hilitemfg.com/uploads/products/6499/H-7610.pdf"
+   },
+   "family": {
+    "kind": "listed",
+    "children": [
+     {
+      "code": "",
+      "url": "H-7625"
+     }
+    ]
+   }
+  },
+  {
+   "url": "https://hilitemfg.com/newproducts/grill-wall-lights/H-99545-A1B",
+   "variant": "product_page",
+   "children_kind": "listed",
+   "fields": {
+    "sku": [
+     "H-99545-A1B"
+    ],
+    "name": [
+     "Wall Sconce"
+    ],
+    "category": [
+     "New Products",
+     "Grill Wall Lights"
+    ],
+    "image": [
+     "https://hilitemfg.com/service/uploads/products/5933/img/0092373001636733940.large.jpg?v=1725944741"
+    ],
+    "description": [],
+    "description_body": [
+     "Finish: Our powder coat finishes undergo a thorough 5-step process that promotes the longevity and durability of our products. A diverse assortment of finishes is available. Mounting: Wall Mount Ceiling Canopy Diameter: 5 ¼” Max Wattage Per Socket: 100 Watt Incandescent with Standard Medium Base Socket. Number of Sockets: 1 Application: UL listed for dry locations. No Returns Accepted on This Product."
+    ],
+    "specs": [
+     "H-99545-A1B (H-99545-A1B, 5\" Grill) 5\" 12 3/4\" 5 1/2\" 10 5/8\"",
+     "H-99548-A1B (H-99548-A1B, 7\" Grill) 7\" 15\" 7 1/4\" 11 1/2\"",
+     "UL Listed",
+     "Dry Rating",
+     "No Return",
+     "Quick Ship"
+    ],
+    "spec_sheet": [],
+    "children": [
+     "H-99545-A1B",
+     "H-99548-A1B"
+    ]
+   },
+   "trace": {
+    "sku": [
+     "read ok"
+    ],
+    "name": [
+     "read ok"
+    ],
+    "category": [
+     "read ok"
+    ],
+    "image": [
+     "read ok"
+    ],
+    "description": [
+     "read FAIL no matching HTML value"
+    ],
+    "description_body": [
+     "read ok"
+    ],
+    "specs": [
+     "read ok"
+    ],
+    "spec_sheet": [
+     "read FAIL no matching HTML value"
+    ],
+    "children": [
+     "read ok"
+    ]
+   },
+   "family": {
+    "kind": "listed",
+    "children": [
+     {
+      "code": "",
+      "url": "H-99545-A1B"
+     },
+     {
+      "code": "",
+      "url": "H-99548-A1B"
+     }
+    ]
+   }
+  },
+  {
+   "url": "https://hilitemfg.com/accessories/gooseneck-arms/b-23-gooseneck-arm",
+   "variant": "product_page",
+   "children_kind": "listed",
+   "fields": {
+    "sku": [
+     "B-23"
+    ],
+    "name": [
+     "B-23 Gooseneck Arm"
+    ],
+    "category": [
+     "Accessories",
+     "Gooseneck Arms"
+    ],
+    "image": [
+     "https://hilitemfg.com/service/uploads/products/4662/img/0440063001747410265.large.jpg?v=1747410265"
+    ],
+    "description": [],
+    "description_body": [],
+    "specs": [
+     "B-23 (B-23, 10\" Arm (3/4\" NPT)) 3.5\" 10.5\"",
+     "Wet Rating **Some finishes and accessories may change fixture rating",
+     "Made in the USA",
+     "Made to Order",
+     "No Return"
+    ],
+    "spec_sheet": [
+     "https://new.hilitemfg.com/uploads/products/4662/b-23.pdf"
+    ],
+    "children": [
+     "B-23"
+    ]
+   },
+   "trace": {
+    "sku": [
+     "read ok"
+    ],
+    "name": [
+     "read ok"
+    ],
+    "category": [
+     "read ok"
+    ],
+    "image": [
+     "read ok"
+    ],
+    "description": [
+     "read FAIL no matching HTML value"
+    ],
+    "description_body": [
+     "read FAIL no matching HTML value"
+    ],
+    "specs": [
+     "read ok"
+    ],
+    "spec_sheet": [
+     "read ok"
+    ],
+    "children": [
+     "read ok"
+    ]
+   },
+   "spec_source": {
+    "source": "linked_spec_sheet_unproven",
+    "url": "https://new.hilitemfg.com/uploads/products/4662/b-23.pdf"
+   },
+   "family": {
+    "kind": "listed",
+    "children": [
+     {
+      "code": "",
+      "url": "B-23"
+     }
+    ]
+   }
+  },
+  {
+   "url": "https://hilitemfg.com/rlm-shades/straight-orion-collection/The-Straight-Orion-Lighting-Post",
+   "variant": "product_page",
+   "children_kind": "listed",
+   "fields": {
+    "sku": [
+     "H-38114"
+    ],
+    "name": [
+     "Post Light"
+    ],
+    "category": [
+     "RLM Shades",
+     "Straight Orion Collection"
+    ],
+    "image": [
+     "https://hilitemfg.com/service/uploads/products/4758/img/0736879001443550597.large.jpg?v=1725944734"
+    ],
+    "description": [
+     "Looking for unique post lighting fixtures for your home or business? Try our Straight Orion Lighting Post. It is the perfect cosmopolitan blend of vintage and modern."
+    ],
+    "description_body": [],
+    "specs": [
+     "H-38114 (Shade Size) 14\" 6.5\" 14\"",
+     "H-38116 (Shade Size) 16\" 6.5\" 16\"",
+     "H-38118 (Shade Size) 18\" 7.5\" 18\"",
+     "UL Listed",
+     "Wet Rating **Some finishes and accessories may change fixture rating",
+     "Energy Efficient",
+     "Made in the USA",
+     "Made to Order",
+     "No Return"
+    ],
+    "spec_sheet": [
+     "https://new.hilitemfg.com/uploads/products/4758/h-38114-page 273.pdf",
+     "https://new.hilitemfg.com/uploads/products/4758/h-38114.pdf",
+     "https://new.hilitemfg.com/uploads/products/4758/h-38116.pdf",
+     "https://new.hilitemfg.com/uploads/products/4758/h-38118.pdf"
+    ],
+    "children": [
+     "H-38114",
+     "H-38116",
+     "H-38118"
+    ]
+   },
+   "trace": {
+    "sku": [
+     "read ok"
+    ],
+    "name": [
+     "read ok"
+    ],
+    "category": [
+     "read ok"
+    ],
+    "image": [
+     "read ok"
+    ],
+    "description": [
+     "read ok"
+    ],
+    "description_body": [
+     "read FAIL no matching HTML value"
+    ],
+    "specs": [
+     "read ok"
+    ],
+    "spec_sheet": [
+     "read ok"
+    ],
+    "children": [
+     "read ok"
+    ]
+   },
+   "spec_source": {
+    "source": "linked_spec_sheet_unproven",
+    "url": "https://new.hilitemfg.com/uploads/products/4758/h-38114-page 273.pdf"
+   },
+   "family": {
+    "kind": "listed",
+    "children": [
+     {
+      "code": "",
+      "url": "H-38114"
+     },
+     {
+      "code": "",
+      "url": "H-38116"
+     },
+     {
+      "code": "",
+      "url": "H-38118"
+     }
+    ]
+   }
+  },
+  {
+   "url": "https://hilitemfg.com/architectural-post-tops-and-poles/poles/direct-burial-pole",
+   "variant": "product_page",
+   "children_kind": "listed",
+   "fields": {
+    "sku": [
+     "3\"-SM"
+    ],
+    "name": [
+     "Direct Burial Pole"
+    ],
+    "category": [
+     "ARCHITECTURAL POST TOPS & POLES",
+     "Poles"
+    ],
+    "image": [
+     "https://hilitemfg.com/service/uploads/products/5710/img/0628545001747692207.large.jpg?v=1747692207"
+    ],
+    "description": [],
+    "description_body": [],
+    "specs": [
+     "3\"-SM (3\" Diameter, Smooth Aluminum Pole) 3\"",
+     "3\"-FL (3\" Diameter, Fluted Aluminum Pole) 3\"",
+     "4\"-SM (4\" Diameter, Smooth Aluminum Pole) 4\"",
+     "4\"-FL (4\" Diameter, Fluted Aluminum Pole) 4\""
+    ],
+    "spec_sheet": [
+     "https://new.hilitemfg.com/uploads/products/5710/Direct Burial Pole-Page 257.pdf"
+    ],
+    "children": [
+     "3\"-SM",
+     "3\"-FL",
+     "4\"-SM",
+     "4\"-FL"
+    ]
+   },
+   "trace": {
+    "sku": [
+     "read ok"
+    ],
+    "name": [
+     "read ok"
+    ],
+    "category": [
+     "read ok"
+    ],
+    "image": [
+     "read ok"
+    ],
+    "description": [
+     "read FAIL no matching HTML value"
+    ],
+    "description_body": [
+     "read FAIL no matching HTML value"
+    ],
+    "specs": [
+     "read ok"
+    ],
+    "spec_sheet": [
+     "read ok"
+    ],
+    "children": [
+     "read ok"
+    ]
+   },
+   "spec_source": {
+    "source": "linked_spec_sheet_unproven",
+    "url": "https://new.hilitemfg.com/uploads/products/5710/Direct Burial Pole-Page 257.pdf"
+   },
+   "family": {
+    "kind": "listed",
+    "children": [
+     {
+      "code": "",
+      "url": "3\"-SM"
+     },
+     {
+      "code": "",
+      "url": "3\"-FL"
+     },
+     {
+      "code": "",
+      "url": "4\"-SM"
+     },
+     {
+      "code": "",
+      "url": "4\"-FL"
+     }
+    ]
+   }
+  },
+  {
+   "url": "https://hilitemfg.com/rlm-shades/rlm-pendant/vented-tube-shade-stem-mount",
+   "variant": "product_page",
+   "children_kind": "listed",
+   "fields": {
+    "sku": [
+     "H-9652"
+    ],
+    "name": [
+     "Stem Mount"
+    ],
+    "category": [
+     "RLM Shades",
+     "RLM Pendants"
+    ],
+    "image": [
+     "https://hilitemfg.com/service/uploads/products/4499/img/0032518001434046641.large.jpg?v=1725944724"
+    ],
+    "description": [],
+    "description_body": [
+     "Additional Information Max Wattage: 100 Watt Incandescent with Standard Medium Base Socket. Bulb Not Included."
+    ],
+    "specs": [
+     "H-9652 (4.5\" Pendant) 4 1/2\" 10\" 4 1/2\"",
+     "UL Listed",
+     "ETL Listed",
+     "Damp Rating **Some finishes and accessories may change fixture rating",
+     "Energy Efficient",
+     "Made in the USA",
+     "Made to Order",
+     "No Return"
+    ],
+    "spec_sheet": [],
+    "children": [
+     "H-9652"
+    ]
+   },
+   "trace": {
+    "sku": [
+     "read ok"
+    ],
+    "name": [
+     "read ok"
+    ],
+    "category": [
+     "read ok"
+    ],
+    "image": [
+     "read ok"
+    ],
+    "description": [
+     "read FAIL no matching HTML value"
+    ],
+    "description_body": [
+     "read ok"
+    ],
+    "specs": [
+     "read ok"
+    ],
+    "spec_sheet": [
+     "read FAIL no matching HTML value"
+    ],
+    "children": [
+     "read ok"
+    ]
+   },
+   "family": {
+    "kind": "listed",
+    "children": [
+     {
+      "code": "",
+      "url": "H-9652"
+     }
+    ]
+   }
+  },
+  {
+   "url": "https://hilitemfg.com/rlm-shades/castguard-bell-shade/castguard-bell-post-light",
+   "variant": "product_page",
+   "children_kind": "listed",
+   "fields": {
+    "sku": [
+     "H-7375"
+    ],
+    "name": [
+     "Post Light"
+    ],
+    "category": [
+     "RLM Shades",
+     "Castguard Bell Shade"
+    ],
+    "image": [
+     "https://hilitemfg.com/service/uploads/products/5683/img/0918545001747163711.large.jpg?v=1747163711"
+    ],
+    "description": [],
+    "description_body": [],
+    "specs": [
+     "H-7375 (Shade Size) 9\" 10\" 9\""
+    ],
+    "spec_sheet": [
+     "https://new.hilitemfg.com/uploads/products/5683/H-7375-POST ARM & ACCESSORIES SPECS.pdf",
+     "https://new.hilitemfg.com/uploads/products/5683/Pole Specifications.pdf"
+    ],
+    "children": [
+     "H-7375"
+    ]
+   },
+   "trace": {
+    "sku": [
+     "read ok"
+    ],
+    "name": [
+     "read ok"
+    ],
+    "category": [
+     "read ok"
+    ],
+    "image": [
+     "read ok"
+    ],
+    "description": [
+     "read FAIL no matching HTML value"
+    ],
+    "description_body": [
+     "read FAIL no matching HTML value"
+    ],
+    "specs": [
+     "read ok"
+    ],
+    "spec_sheet": [
+     "read ok"
+    ],
+    "children": [
+     "read ok"
+    ]
+   },
+   "spec_source": {
+    "source": "linked_spec_sheet_unproven",
+    "url": "https://new.hilitemfg.com/uploads/products/5683/H-7375-POST ARM & ACCESSORIES SPECS.pdf"
+   },
+   "family": {
+    "kind": "listed",
+    "children": [
+     {
+      "code": "",
+      "url": "H-7375"
+     }
+    ]
+   }
+  }
+ ]
+}

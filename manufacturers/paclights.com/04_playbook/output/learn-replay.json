@@ -1,0 +1,916 @@
+{
+ "report": {
+  "site": "https://www.paclights.com",
+  "pages": 7,
+  "unmatched_pages": [],
+  "variants": {
+   "product": {
+    "pages": 7,
+    "fields": {
+     "sku": "7/7",
+     "name": "7/7",
+     "category": "7/7",
+     "image": "7/7",
+     "specs": "6/7",
+     "children": "6/7",
+     "spec_sheet": "7/7",
+     "installation": "6/7",
+     "photometrics": "3/7",
+     "lifecycle": "1/7"
+    }
+   }
+  },
+  "failing": {
+   "product.lifecycle": [
+    {
+     "page": "https://www.paclights.com/product/bw-led-light-bulb/",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    },
+    {
+     "page": "https://www.paclights.com/product/fess-exit-sign/",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    },
+    {
+     "page": "https://www.paclights.com/product/rkln-led-linear-retrofit-kits/",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    }
+   ],
+   "product.specs": [
+    {
+     "page": "https://www.paclights.com/product/fess-exit-sign/",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    }
+   ],
+   "product.children": [
+    {
+     "page": "https://www.paclights.com/product/fess-exit-sign/",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    }
+   ],
+   "product.photometrics": [
+    {
+     "page": "https://www.paclights.com/product/fess-exit-sign/",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    },
+    {
+     "page": "https://www.paclights.com/product/fsta-series-led-roadway-lights/",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    },
+    {
+     "page": "https://www.paclights.com/product/flnt-task-architectural-task-linear/",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    }
+   ],
+   "product.installation": [
+    {
+     "page": "https://www.paclights.com/product/se-pc-photo-control/",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    }
+   ]
+  },
+  "missing_instructions": [],
+  "html_only": true,
+  "page_and_robots_requests": 0,
+  "stopped": "",
+  "unattempted": 0,
+  "families": {
+   "listed": 6
+  },
+  "parts_with_parent": 0,
+  "spec_sources": {
+   "linked_spec_sheet_unproven": 7
+  }
+ },
+ "results": [
+  {
+   "url": "https://www.paclights.com/product/bw-led-light-bulb/",
+   "variant": "product",
+   "children_kind": "listed",
+   "fields": {
+    "sku": [
+     "BW"
+    ],
+    "name": [
+     "BW series LED Light Bulbs"
+    ],
+    "category": [
+     "Home / LED Retrofit / Light Bulbs"
+    ],
+    "image": [
+     "https://www.paclights.com/wp-content/uploads/BW2.jpg"
+    ],
+    "specs": [
+     "Model LED Wattage Lumen@5000K Lumen@4000K Lumen@3000K",
+     "BW/2-012 12w 1,584 lm 1,572 lm 1,560 lm",
+     "BW/2-018 18w 2,376 lm 2,358 lm 2,340 lm",
+     "BW/2-027 27w 3,456 lm 3,429 lm 3,402 lm",
+     "BW/2-036 36w 4,752 lm 4,716 lm 4,680 lm",
+     "BW/2-045 45w 6,390 lm 6,345 lm 6,300 lm",
+     "BW/2-054 54w 7,398 lm 7,344 lm 7,290 lm",
+     "BW/2-063 63w 8,568 lm 8,505 lm 8,442 lm",
+     "BW/2-080 80w 9,840 lm 9,760 lm 9,680 lm",
+     "BW/2-100 100w 13,500 lm 13,400 lm 13,300 lm",
+     "BW/2-120 120w 16,320 lm 16,200 lm 16,080 lm",
+     "Family Model Color Temperature Base Options",
+     "BW/2",
+     "012 - 12w 054 - 54w 1 30 - 3000K M - Mogul Base (E39) PIR - PIR control 3",
+     "018 - 18w 063 - 63w 1 40 - 4000K E - Medium Base (E26) 2 MW - Microwave Control 3",
+     "027 - 27w 1 080 - 80w 1 50 - 5000K X - EX39 480 - 480v capable 4",
+     "036 - 36w 1 100 - 100w 1 3CCT - 3/4/5000K field-selectable SP - secondary 10kV surge protector 4",
+     "045 - 45w 1 120 - 120w 1"
+    ],
+    "children": [
+     "BW/2-012",
+     "BW/2-018",
+     "BW/2-027",
+     "BW/2-036",
+     "BW/2-045",
+     "BW/2-054",
+     "BW/2-063",
+     "BW/2-080",
+     "BW/2-100",
+     "BW/2-120",
+     "BW/2"
+    ],
+    "spec_sheet": [
+     "https://www.paclights.com/wp-content/uploads/spec/PL_SPEC_BW2.pdf",
+     "https://www.paclights.com/wp-content/uploads/spec/03-00037.pdf"
+    ],
+    "installation": [
+     "https://www.paclights.com/wp-content/uploads/install/BW/PL_INST_BW2.pdf"
+    ],
+    "photometrics": [
+     "https://www.paclights.com/wp-content/uploads/ies/BW2/BW2-027.ies",
+     "https://www.paclights.com/wp-content/uploads/ies/BW2/BW2-036.ies",
+     "https://www.paclights.com/wp-content/uploads/ies/BW2/BW2-045.ies",
+     "https://www.paclights.com/wp-content/uploads/ies/BW2/BW2-054.ies",
+     "https://www.paclights.com/wp-content/uploads/ies/BW2/BW2-063.ies",
+     "https://www.paclights.com/wp-content/uploads/ies/BW2/BW2-080.ies",
+     "https://www.paclights.com/wp-content/uploads/ies/BW2/BW2-100.ies",
+     "https://www.paclights.com/wp-content/uploads/ies/BW2/BW2-120.ies",
+     "https://www.paclights.com/wp-content/uploads/ies/BW/BW15.ies",
+     "https://www.paclights.com/wp-content/uploads/ies/BW/BW19.ies",
+     "https://www.paclights.com/wp-content/uploads/ies/BW/BW24.ies",
+     "https://www.paclights.com/wp-content/uploads/ies/BW/BW27.ies",
+     "https://www.paclights.com/wp-content/uploads/ies/BW/BW36.ies",
+     "https://www.paclights.com/wp-content/uploads/ies/BW/BW45.ies",
+     "https://www.paclights.com/wp-content/uploads/ies/BW/BW54.ies",
+     "https://www.paclights.com/wp-content/uploads/ies/BW/BW80.ies",
+     "https://www.paclights.com/wp-content/uploads/ies/BW/BW100.ies",
+     "https://www.paclights.com/wp-content/uploads/ies/BW/BW125.ies"
+    ],
+    "lifecycle": []
+   },
+   "trace": {
+    "sku": [
+     "read ok"
+    ],
+    "name": [
+     "read ok"
+    ],
+    "category": [
+     "read ok"
+    ],
+    "image": [
+     "read ok"
+    ],
+    "specs": [
+     "read ok"
+    ],
+    "children": [
+     "read ok"
+    ],
+    "spec_sheet": [
+     "read ok"
+    ],
+    "installation": [
+     "read ok"
+    ],
+    "photometrics": [
+     "read ok"
+    ],
+    "lifecycle": [
+     "read FAIL no matching HTML value"
+    ]
+   },
+   "spec_source": {
+    "source": "linked_spec_sheet_unproven",
+    "url": "https://www.paclights.com/wp-content/uploads/spec/PL_SPEC_BW2.pdf"
+   },
+   "family": {
+    "kind": "listed",
+    "children": [
+     {
+      "code": "",
+      "url": "BW/2-012"
+     },
+     {
+      "code": "",
+      "url": "BW/2-018"
+     },
+     {
+      "code": "",
+      "url": "BW/2-027"
+     },
+     {
+      "code": "",
+      "url": "BW/2-036"
+     },
+     {
+      "code": "",
+      "url": "BW/2-045"
+     },
+     {
+      "code": "",
+      "url": "BW/2-054"
+     },
+     {
+      "code": "",
+      "url": "BW/2-063"
+     },
+     {
+      "code": "",
+      "url": "BW/2-080"
+     },
+     {
+      "code": "",
+      "url": "BW/2-100"
+     },
+     {
+      "code": "",
+      "url": "BW/2-120"
+     },
+     {
+      "code": "",
+      "url": "BW/2"
+     }
+    ]
+   }
+  },
+  {
+   "url": "https://www.paclights.com/product/fess-exit-sign/",
+   "variant": "product",
+   "children_kind": "listed",
+   "fields": {
+    "sku": [
+     "FESS"
+    ],
+    "name": [
+     "FESS Exit Sign"
+    ],
+    "category": [
+     "Home / Indoor Lighting / Exit & Emergency"
+    ],
+    "image": [
+     "https://www.paclights.com/wp-content/uploads/2025/09/FESS.jpg"
+    ],
+    "specs": [],
+    "children": [],
+    "spec_sheet": [
+     "https://www.paclights.com/wp-content/uploads/spec/PL_SPEC_FESS.pdf"
+    ],
+    "installation": [
+     "https://www.paclights.com/wp-content/uploads/install/PL_INST_FESS.pdf"
+    ],
+    "photometrics": [],
+    "lifecycle": []
+   },
+   "trace": {
+    "sku": [
+     "read ok"
+    ],
+    "name": [
+     "read ok"
+    ],
+    "category": [
+     "read ok"
+    ],
+    "image": [
+     "read ok"
+    ],
+    "specs": [
+     "read FAIL no matching HTML value"
+    ],
+    "children": [
+     "read FAIL no matching HTML value"
+    ],
+    "spec_sheet": [
+     "read ok"
+    ],
+    "installation": [
+     "read ok"
+    ],
+    "photometrics": [
+     "read FAIL no matching HTML value"
+    ],
+    "lifecycle": [
+     "read FAIL no matching HTML value"
+    ]
+   },
+   "spec_source": {
+    "source": "linked_spec_sheet_unproven",
+    "url": "https://www.paclights.com/wp-content/uploads/spec/PL_SPEC_FESS.pdf"
+   }
+  },
+  {
+   "url": "https://www.paclights.com/product/fhu-series-led-high-bays/",
+   "variant": "product",
+   "children_kind": "listed",
+   "fields": {
+    "sku": [
+     "FHU"
+    ],
+    "name": [
+     "(DISCONTINUED) FHU series LED High Bays"
+    ],
+    "category": [
+     "Home / Indoor Lighting / High Bays"
+    ],
+    "image": [
+     "https://www.paclights.com/wp-content/uploads/FHU.jpg"
+    ],
+    "specs": [
+     "100W FHU100 13,000 L Replace 175-250w MH 130 LPW",
+     "150W FHU150 19,000 L Replace 400w MH 126 LPW",
+     "200W FHU200 25,000 L Replace 400-750w MH 125 LPW",
+     "240W FHU240 28,000 L Replace 750w MH 120 LPW"
+    ],
+    "children": [
+     "FHU100",
+     "FHU150",
+     "FHU200",
+     "FHU240"
+    ],
+    "spec_sheet": [
+     "https://www.paclights.com/wp-content/uploads/spec/03-00010.pdf"
+    ],
+    "installation": [
+     "https://www.paclights.com/wp-content/uploads/install/FHU/02-00010-1.pdf",
+     "https://www.paclights.com/wp-content/uploads/install/FHU/02-00010-2.pdf",
+     "https://www.paclights.com/wp-content/uploads/install/FHU/02-00010-3.pdf",
+     "https://www.paclights.com/wp-content/uploads/install/FHU/02-00010-4.pdf",
+     "https://www.paclights.com/wp-content/uploads/install/FHU/02-00010-5.pdf",
+     "https://www.paclights.com/wp-content/uploads/install/FHU/02-00010-6.pdf",
+     "https://www.paclights.com/wp-content/uploads/install/FHU/02-00010-7.pdf",
+     "https://www.paclights.com/wp-content/uploads/install/FHU/02-00010-8.pdf"
+    ],
+    "photometrics": [
+     "https://www.paclights.com/wp-content/uploads/ies/FHU/FHU100.IES",
+     "https://www.paclights.com/wp-content/uploads/ies/FHU/FHU150.IES",
+     "https://www.paclights.com/wp-content/uploads/ies/FHU/FHU200.IES",
+     "https://www.paclights.com/wp-content/uploads/ies/FHU/FHU240.IES",
+     "https://www.paclights.com/wp-content/uploads/ies/FHU/FHU150-60.IES",
+     "https://www.paclights.com/wp-content/uploads/ies/FHU/FHU200-60.IES"
+    ],
+    "lifecycle": [
+     "DISCONTINUED"
+    ]
+   },
+   "trace": {
+    "sku": [
+     "read ok"
+    ],
+    "name": [
+     "read ok"
+    ],
+    "category": [
+     "read ok"
+    ],
+    "image": [
+     "read ok"
+    ],
+    "specs": [
+     "read ok"
+    ],
+    "children": [
+     "read ok"
+    ],
+    "spec_sheet": [
+     "read ok"
+    ],
+    "installation": [
+     "read ok"
+    ],
+    "photometrics": [
+     "read ok"
+    ],
+    "lifecycle": [
+     "read ok"
+    ]
+   },
+   "spec_source": {
+    "source": "linked_spec_sheet_unproven",
+    "url": "https://www.paclights.com/wp-content/uploads/spec/03-00010.pdf"
+   },
+   "family": {
+    "kind": "listed",
+    "children": [
+     {
+      "code": "",
+      "url": "FHU100"
+     },
+     {
+      "code": "",
+      "url": "FHU150"
+     },
+     {
+      "code": "",
+      "url": "FHU200"
+     },
+     {
+      "code": "",
+      "url": "FHU240"
+     }
+    ]
+   }
+  },
+  {
+   "url": "https://www.paclights.com/product/rkln-led-linear-retrofit-kits/",
+   "variant": "product",
+   "children_kind": "listed",
+   "fields": {
+    "sku": [
+     "RKLN"
+    ],
+    "name": [
+     "RKLN series LED Linear Retrofit Kits"
+    ],
+    "category": [
+     "Home / LED Retrofit / Retrofit Kits"
+    ],
+    "image": [
+     "https://www.paclights.com/wp-content/uploads/RKLN.jpg"
+    ],
+    "specs": [
+     "2 X 2' Strips RKLN22N20 20W without Lens 2,450 L Retrofitting total 50w+ Fluorescent",
+     "2 X 2' Strips RKLN22F25 25W Frosted Lens 2,950 L Retrofitting total 50w+ Fluorescent",
+     "2 X 4' Strips RKLN24N32 32W without Lens 4,500 L Retrofitting total 70w+ Fluorescent",
+     "2 X 4' Strips RKLN24F36 36W Frosted Lens 4,150 L Retrofitting total 70w+ Fluorescent",
+     "2 X 4' Strips RKLN24N50 50W without Lens 7,050 L Retrofitting total 120w+ Fluorescent",
+     "3 X 4' Strips RKLN34F40 40W Frosted Lens 5,200 L Retrofitting total 80w+ Fluorescent",
+     "4 X 4' Strips RKLN44F50 50W Frosted Lens 6,450 L Retrofitting total 100w+ Fluorescent",
+     "4 X 4' Strips RKLN44N50 50W without Lens 6,500 L Retrofitting total 120w+ Fluorescent"
+    ],
+    "children": [
+     "RKLN22N20",
+     "RKLN22F25",
+     "RKLN24N32",
+     "RKLN24F36",
+     "RKLN24N50",
+     "RKLN34F40",
+     "RKLN44F50",
+     "RKLN44N50"
+    ],
+    "spec_sheet": [
+     "https://www.paclights.com/wp-content/uploads/spec/03-00024.pdf"
+    ],
+    "installation": [
+     "https://www.paclights.com/wp-content/uploads/install/RKLN/02-00024.pdf"
+    ],
+    "photometrics": [
+     "https://www.paclights.com/wp-content/uploads/ies/RKLN/RKLN22F25.ies",
+     "https://www.paclights.com/wp-content/uploads/ies/RKLN/RKLN22N20.ies",
+     "https://www.paclights.com/wp-content/uploads/ies/RKLN/RKLN24N32.ies",
+     "https://www.paclights.com/wp-content/uploads/ies/RKLN/RKLN24F36.ies",
+     "https://www.paclights.com/wp-content/uploads/ies/RKLN/RKLN24N50.ies",
+     "https://www.paclights.com/wp-content/uploads/ies/RKLN/RKLN34F40.ies",
+     "https://www.paclights.com/wp-content/uploads/ies/RKLN/RKLN44N50.ies",
+     "https://www.paclights.com/wp-content/uploads/ies/RKLN/RKLN44F50.ies"
+    ],
+    "lifecycle": []
+   },
+   "trace": {
+    "sku": [
+     "read ok"
+    ],
+    "name": [
+     "read ok"
+    ],
+    "category": [
+     "read ok"
+    ],
+    "image": [
+     "read ok"
+    ],
+    "specs": [
+     "read ok"
+    ],
+    "children": [
+     "read ok"
+    ],
+    "spec_sheet": [
+     "read ok"
+    ],
+    "installation": [
+     "read ok"
+    ],
+    "photometrics": [
+     "read ok"
+    ],
+    "lifecycle": [
+     "read FAIL no matching HTML value"
+    ]
+   },
+   "spec_source": {
+    "source": "linked_spec_sheet_unproven",
+    "url": "https://www.paclights.com/wp-content/uploads/spec/03-00024.pdf"
+   },
+   "family": {
+    "kind": "listed",
+    "children": [
+     {
+      "code": "",
+      "url": "RKLN22N20"
+     },
+     {
+      "code": "",
+      "url": "RKLN22F25"
+     },
+     {
+      "code": "",
+      "url": "RKLN24N32"
+     },
+     {
+      "code": "",
+      "url": "RKLN24F36"
+     },
+     {
+      "code": "",
+      "url": "RKLN24N50"
+     },
+     {
+      "code": "",
+      "url": "RKLN34F40"
+     },
+     {
+      "code": "",
+      "url": "RKLN44F50"
+     },
+     {
+      "code": "",
+      "url": "RKLN44N50"
+     }
+    ]
+   }
+  },
+  {
+   "url": "https://www.paclights.com/product/fsta-series-led-roadway-lights/",
+   "variant": "product",
+   "children_kind": "listed",
+   "fields": {
+    "sku": [
+     "FSTA"
+    ],
+    "name": [
+     "FSTA series LED Roadway Lights"
+    ],
+    "category": [
+     "Home / Outdoor Lighting / Roadway Lighting"
+    ],
+    "image": [
+     "https://www.paclights.com/wp-content/uploads/FSTA2.jpg"
+    ],
+    "specs": [
+     "MODEL CCT",
+     "Adjustable Wattage / Lumen 60W 50W 40W",
+     "FSTA/2-L-30 3000K 8,280 lm 6,900 lm 5,520 lm",
+     "FSTA/2-L-40 4000K 8,580 lm 7,150 lm 5,720 lm",
+     "FSTA/2-L-50 5000K 8,640 lm 7,200 lm 5,760 lm",
+     "Adjustable Wattage / Lumen 90W 75W 60W",
+     "FSTA/2-M-30 3000K 12,420 lm 10,350 lm 8,280 lm",
+     "FSTA/2-M-40 4000K 12,690 lm 10,575 lm 8,460 lm",
+     "FSTA/2-M-50 5000K 12,960 lm 10,800 lm 8,640 lm",
+     "Adjustable Wattage / Lumen 120W 100W 80W",
+     "FSTA/2-H-30 3000K 16,560 lm 13,800 lm 11,040 lm",
+     "FSTA/2-H-40 4000K 16,920 lm 14,100 lm 11,280 lm",
+     "FSTA/2-H-50 5000K 17,160 lm 14,300 lm 11,440 lm",
+     "Adjustable Wattage / Lumen 240W 200W 150W",
+     "FSTA/2-X-30 3000K 31,440 lm 26,200 lm 19,650 lm",
+     "FSTA/2-X-40 4000K 32,400 lm 27,000 lm 20,250 lm",
+     "FSTA/2-X-50 5000K 33,360 lm 27,800 lm 20,850 lm"
+    ],
+    "children": [
+     "FSTA/2-L-30",
+     "FSTA/2-L-40",
+     "FSTA/2-L-50",
+     "FSTA/2-M-30",
+     "FSTA/2-M-40",
+     "FSTA/2-M-50",
+     "FSTA/2-H-30",
+     "FSTA/2-H-40",
+     "FSTA/2-H-50",
+     "FSTA/2-X-30",
+     "FSTA/2-X-40",
+     "FSTA/2-X-50"
+    ],
+    "spec_sheet": [
+     "https://www.paclights.com/wp-content/uploads/spec/PL_SPEC_FSTA2.pdf",
+     "https://www.paclights.com/wp-content/uploads/spec/PL_SPEC_FSTA.pdf"
+    ],
+    "installation": [
+     "https://www.paclights.com/wp-content/uploads/install/FSTA2/PL_INST_FSTA2.pdf",
+     "https://www.paclights.com/wp-content/uploads/install/FSTA/PL_INST_FSTA.pdf"
+    ],
+    "photometrics": [],
+    "lifecycle": []
+   },
+   "trace": {
+    "sku": [
+     "read ok"
+    ],
+    "name": [
+     "read ok"
+    ],
+    "category": [
+     "read ok"
+    ],
+    "image": [
+     "read ok"
+    ],
+    "specs": [
+     "read ok"
+    ],
+    "children": [
+     "read ok"
+    ],
+    "spec_sheet": [
+     "read ok"
+    ],
+    "installation": [
+     "read ok"
+    ],
+    "photometrics": [
+     "read FAIL no matching HTML value"
+    ],
+    "lifecycle": [
+     "read FAIL no matching HTML value"
+    ]
+   },
+   "spec_source": {
+    "source": "linked_spec_sheet_unproven",
+    "url": "https://www.paclights.com/wp-content/uploads/spec/PL_SPEC_FSTA2.pdf"
+   },
+   "family": {
+    "kind": "listed",
+    "children": [
+     {
+      "code": "",
+      "url": "FSTA/2-L-30"
+     },
+     {
+      "code": "",
+      "url": "FSTA/2-L-40"
+     },
+     {
+      "code": "",
+      "url": "FSTA/2-L-50"
+     },
+     {
+      "code": "",
+      "url": "FSTA/2-M-30"
+     },
+     {
+      "code": "",
+      "url": "FSTA/2-M-40"
+     },
+     {
+      "code": "",
+      "url": "FSTA/2-M-50"
+     },
+     {
+      "code": "",
+      "url": "FSTA/2-H-30"
+     },
+     {
+      "code": "",
+      "url": "FSTA/2-H-40"
+     },
+     {
+      "code": "",
+      "url": "FSTA/2-H-50"
+     },
+     {
+      "code": "",
+      "url": "FSTA/2-X-30"
+     },
+     {
+      "code": "",
+      "url": "FSTA/2-X-40"
+     },
+     {
+      "code": "",
+      "url": "FSTA/2-X-50"
+     }
+    ]
+   }
+  },
+  {
+   "url": "https://www.paclights.com/product/flnt-task-architectural-task-linear/",
+   "variant": "product",
+   "children_kind": "listed",
+   "fields": {
+    "sku": [
+     "FLNT-TASK"
+    ],
+    "name": [
+     "FLNT TASK Architectural Task Linear"
+    ],
+    "category": [
+     "Home / Indoor Lighting / Architectural Linear"
+    ],
+    "image": [
+     "https://www.paclights.com/wp-content/uploads/2025/05/FLNT-TASK.jpg"
+    ],
+    "specs": [
+     "Model Length Wattage 3000K 3500K 4000K",
+     "FLNT-TASK-4D 4 Ft 40W 4,000 lm 4,400 lm 4,400 lm",
+     "FLNT-TASK-6D 6 Ft 60W 6,000 lm 6,600 lm 6,600 lm",
+     "FLNT-TASK-8D 8 Ft 80W 8,000 lm 8,800 lm 8,800 lm"
+    ],
+    "children": [
+     "FLNT-TASK-4D",
+     "FLNT-TASK-6D",
+     "FLNT-TASK-8D"
+    ],
+    "spec_sheet": [
+     "https://www.paclights.com/wp-content/uploads/spec/PL_SPEC_FLNT-TASK.pdf"
+    ],
+    "installation": [
+     "https://www.paclights.com/wp-content/uploads/install/PL_INST_FLNT-TASK.pdf"
+    ],
+    "photometrics": [],
+    "lifecycle": []
+   },
+   "trace": {
+    "sku": [
+     "read ok"
+    ],
+    "name": [
+     "read ok"
+    ],
+    "category": [
+     "read ok"
+    ],
+    "image": [
+     "read ok"
+    ],
+    "specs": [
+     "read ok"
+    ],
+    "children": [
+     "read ok"
+    ],
+    "spec_sheet": [
+     "read ok"
+    ],
+    "installation": [
+     "read ok"
+    ],
+    "photometrics": [
+     "read FAIL no matching HTML value"
+    ],
+    "lifecycle": [
+     "read FAIL no matching HTML value"
+    ]
+   },
+   "spec_source": {
+    "source": "linked_spec_sheet_unproven",
+    "url": "https://www.paclights.com/wp-content/uploads/spec/PL_SPEC_FLNT-TASK.pdf"
+   },
+   "family": {
+    "kind": "listed",
+    "children": [
+     {
+      "code": "",
+      "url": "FLNT-TASK-4D"
+     },
+     {
+      "code": "",
+      "url": "FLNT-TASK-6D"
+     },
+     {
+      "code": "",
+      "url": "FLNT-TASK-8D"
+     }
+    ]
+   }
+  },
+  {
+   "url": "https://www.paclights.com/product/se-pc-photo-control/",
+   "variant": "product",
+   "children_kind": "listed",
+   "fields": {
+    "sku": [
+     "SE-PC"
+    ],
+    "name": [
+     "SE-PC series Electronic Photocontrol"
+    ],
+    "category": [
+     "Home / Lighting Controls / Photo Controls"
+    ],
+    "image": [
+     "https://www.paclights.com/wp-content/uploads/SE-PC.jpg"
+    ],
+    "specs": [
+     "Model Style Light Sensor Load Rating Relay Surge Protection IP Rating",
+     "SE-PC-BT Button Type Cadmium Sulfide 850VA 5 Amp General Purpose Relay - Lens Rain-tight",
+     "SE-PC-SW Stem & Swivel Cadmium Sulfide 850VA 5 Amp General Purpose Relay - IP 64",
+     "SE-PC-SP Stem & Swivel IR filtered Phototransistor 1200VA 8 Amp General Purpose Relay 5kA, 235 Joules MOV IP 65",
+     "Family Model",
+     "SE-PC",
+     "BT - Button",
+     "SW - Stem & Swivel Top Lens",
+     "SP - Stem & Swivel Side Lens, High Performance"
+    ],
+    "children": [
+     "SE-PC-BT",
+     "SE-PC-SW",
+     "SE-PC-SP",
+     "SE-PC"
+    ],
+    "spec_sheet": [
+     "https://www.paclights.com/wp-content/uploads/spec/SE-PC.pdf"
+    ],
+    "installation": [],
+    "photometrics": [],
+    "lifecycle": []
+   },
+   "trace": {
+    "sku": [
+     "read ok"
+    ],
+    "name": [
+     "read ok"
+    ],
+    "category": [
+     "read ok"
+    ],
+    "image": [
+     "read ok"
+    ],
+    "specs": [
+     "read ok"
+    ],
+    "children": [
+     "read ok"
+    ],
+    "spec_sheet": [
+     "read ok"
+    ],
+    "installation": [
+     "read FAIL no matching HTML value"
+    ],
+    "photometrics": [
+     "read FAIL no matching HTML value"
+    ],
+    "lifecycle": [
+     "read FAIL no matching HTML value"
+    ]
+   },
+   "spec_source": {
+    "source": "linked_spec_sheet_unproven",
+    "url": "https://www.paclights.com/wp-content/uploads/spec/SE-PC.pdf"
+   },
+   "family": {
+    "kind": "listed",
+    "children": [
+     {
+      "code": "",
+      "url": "SE-PC-BT"
+     },
+     {
+      "code": "",
+      "url": "SE-PC-SW"
+     },
+     {
+      "code": "",
+      "url": "SE-PC-SP"
+     },
+     {
+      "code": "",
+      "url": "SE-PC"
+     }
+    ]
+   }
+  }
+ ]
+}

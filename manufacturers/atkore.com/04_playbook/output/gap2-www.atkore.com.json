@@ -1,0 +1,148 @@
+{
+ "site": "https://www.atkore.com",
+ "learned": "2026-12-11 sample. Verified public catalog rows in Adjustable Horizontal Splice Plates, Stainless Steel Rigid Conduit Nipples Type 316 and Die Cast Lock Nuts. | 2026-12-11 sample gap run (fixed proxy, Claude): match widened to every /products/ family page; added description, install_guide, certificates routes and a downloads-section spec_sheet route, learned on p4047, p2522, p3810, fpa, custom-cut-whips, Razor-Ribbon Mesh Panels, 304-stainless-steel-ladder-tray. | 2026-12-12 sample gap2 (fixed proxy, Claude): certificates label widened to German/French/UK declaration and certification labels, learned on de-eu d, dkbs, dkg, dki, dklm125vb. spec_sheet and install_guide now match the link's own text (the row label caught SDS documents; 'Cut Sheet' was missed), proven in 05 gap2.",
+ "navigation": {
+  "start": [
+   "https://www.atkore.com/products"
+  ],
+  "instructions": "Follow the published family links. Wait for Catalog Number rows. Set Rows per page to All when that option is available, then capture the rendered HTML."
+ },
+ "variants": [
+  {
+   "name": "Atkore product family page",
+   "match": {
+    "url": "atkore\\.com/(?:[a-z]{2}-[a-z]{2}/)?[Pp]roducts/",
+    "css": "h2.product-family-title"
+   },
+   "fields": {
+    "name": {
+     "instructions": "Read the family title beneath the category banner.",
+     "steps": [
+      {
+       "do": "read",
+       "css": "h2.product-family-title"
+      }
+     ]
+    },
+    "sku": {
+     "instructions": "Read the exact child code before the separator in each Catalog Number tooltip. The visible asterisk is a footnote mark.",
+     "steps": [
+      {
+       "do": "read",
+       "css": ".rdt_TableRow [data-column-id='1'] pre p[title]",
+       "attr": "title",
+       "extract": "^([^ ]+) - ",
+       "all": true,
+       "optional": true
+      }
+     ]
+    },
+    "child_description": {
+     "instructions": "Read each child description after its catalog code and separator in the Catalog Number tooltip.",
+     "steps": [
+      {
+       "do": "read",
+       "css": ".rdt_TableRow [data-column-id='1'] pre p[title]",
+       "attr": "title",
+       "extract": "^[^ ]+ - (.+)$",
+       "all": true,
+       "optional": true
+      }
+     ]
+    },
+    "specs": {
+     "instructions": "Read each complete product row to retain the part number and technical values. The Actions column is a control, not a specification.",
+     "steps": [
+      {
+       "do": "read",
+       "css": ".rdt_TableRow",
+       "all": true,
+       "optional": true
+      }
+     ]
+    },
+    "image": {
+     "instructions": "Record the main family image. It is not an exact child photo.",
+     "steps": [
+      {
+       "do": "read",
+       "css": "img#main-img-0",
+       "attr": "src"
+      }
+     ]
+    },
+    "spec_sheet": {
+     "instructions": "Record a document link whose own text names a cut sheet / spec sheet / submittal / data sheet (Downloads area or an enabled Master Spec row link). SDS / safety data sheets, CAD drawings and catalogs are not spec sheets.",
+     "steps": [
+      {
+       "do": "read",
+       "css": ".downloads-specifications .accordion-body a[href], .rdt_TableRow a.dropdown-item[href]",
+       "attr": "href",
+       "all": true,
+       "optional": true,
+       "text": "^(?!.*\\b(?:SDS|safety data)\\b).*(?:cut ?sheet|spec(?:ification)?s? ?sheet|submittal|data ?sheet|datenblatt|fiche technique|master spec)"
+      }
+     ]
+    },
+    "catalog": {
+     "instructions": "Record links whose labels identify catalogs in the family Downloads area.",
+     "steps": [
+      {
+       "do": "read",
+       "css": ".downloads-specifications .accordion-body a[href]",
+       "attr": "href",
+       "all": true,
+       "optional": true,
+       "label": "catalog"
+      }
+     ]
+    },
+    "category": {
+     "instructions": "Read the product category from the banner H1.",
+     "steps": [
+      {
+       "do": "read",
+       "css": "h1.card-title"
+      }
+     ]
+    },
+    "description": {
+     "instructions": "Read the family description paragraph under the family title (server-rendered). Features bullets are not the description.",
+     "steps": [
+      {
+       "do": "read",
+       "css": ".product-family-description",
+       "optional": true
+      }
+     ]
+    },
+    "install_guide": {
+     "instructions": "Record Downloads links whose own text names installation / cutting / assembly instructions or guides.",
+     "steps": [
+      {
+       "do": "read",
+       "css": ".downloads-specifications .accordion-body a[href]",
+       "attr": "href",
+       "all": true,
+       "optional": true,
+       "text": "install|instruction|montage|anleitung|notice de pose"
+      }
+     ]
+    },
+    "certificates": {
+     "instructions": "Record listing / approval / certification documents: \"Listings & Approvals\" in Electrical Technical Data, the OSHPD OPM approval link in Seismic Design Loads, and any Downloads heading naming certificates, UL, CSA, RoHS or declarations. Localised pages (de-eu, fr-eu, en-gb): Konformitätserklärung / Zertifizierungen / Déclaration de conformité / Declaration of Conformity are certificates.",
+     "steps": [
+      {
+       "do": "read",
+       "css": ".atkore-electrical-technical-data a[href], .atkore-seismic-design-loads a[href], .downloads-specifications .accordion-body a[href]",
+       "text": "listing|approval|OPM-|certif|declaration|conformity|rohs|\\bUL\\b|\\bCSA\\b|zertifi|konformit|erkl[äa]rung|d[ée]claration|conformit[ée]",
+       "attr": "href",
+       "all": true,
+       "optional": true
+      }
+     ]
+    }
+   }
+  }
+ ]
+}

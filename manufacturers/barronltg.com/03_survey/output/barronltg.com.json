@@ -1,0 +1,528 @@
+{
+ "site": "https://barronltg.com",
+ "surveyed": "2026-12-11",
+ "sample_size": 28,
+ "fetch_failures": {
+  "https://barronltg.com/detail.php?product=ARB-Series-LED-Bollard&id=583": "HTTP 403",
+  "https://barronltg.com/detail.php?product=AFM-M-Series-Area-Wallpack-Floodlight&id=581": "HTTP 403"
+ },
+ "product_url_marker": "",
+ "page_kinds": {
+  "product": 28
+ },
+ "not_product_pages": {},
+ "family_pages": {
+  "count": 0,
+  "of": 28,
+  "examples": {}
+ },
+ "page_type": "server_html",
+ "document_sections_seen": [
+  "Literature",
+  "MORE resources",
+  "Installation",
+  "Accessories - Factory Installed",
+  "900EX Series Specialty Signage Edge-lit",
+  "400EX Specialty Signage Die-cast"
+ ],
+ "site_furniture_documents": [
+  "https://barronltg.com/pdf/literature/exitronix-quick-reference-guide.pdf",
+  "https://barronltg.com/pdf/literature/growlite-quick-reference-guide.pdf",
+  "https://barronltg.com/pdf/literature/remote_lamp_compatibility.pdf",
+  "https://barronltg.com/pdf/literature/specialtyled-quick-reference-guide.pdf"
+ ],
+ "site_furniture_routes": [],
+ "fields": {
+  "sku": {
+   "routes": [
+    {
+     "type": "page_state",
+     "how": "embedded JSON key \"mpn\"",
+     "proof": "28/28",
+     "status": "proven",
+     "examples": [
+      {
+       "page": "https://barronltg.com/detail.php?product=FPR4-Series-4-Ultra-Thin-Recessed-LED-Downlight&id=462",
+       "value": "FPR4"
+      },
+      {
+       "page": "https://barronltg.com/detail.php?product=TRITONLED-Series-TRL-Triton-Weatherproof-Die-cast&id=49",
+       "value": "TRITONLED"
+      },
+      {
+       "page": "https://barronltg.com/detail.php?product=SSF-LE-Series-LED-Linear-Stairwell-Fixture-with-Integral-Bluetooth-Controls&id=477",
+       "value": "SSF-LE"
+      }
+     ]
+    },
+    {
+     "type": "page_state",
+     "how": "embedded JSON key \"sku\"",
+     "proof": "28/28",
+     "status": "proven",
+     "examples": [
+      {
+       "page": "https://barronltg.com/detail.php?product=FPR4-Series-4-Ultra-Thin-Recessed-LED-Downlight&id=462",
+       "value": "FPR4"
+      },
+      {
+       "page": "https://barronltg.com/detail.php?product=TRITONLED-Series-TRL-Triton-Weatherproof-Die-cast&id=49",
+       "value": "TRITONLED"
+      },
+      {
+       "page": "https://barronltg.com/detail.php?product=SSF-LE-Series-LED-Linear-Stairwell-Fixture-with-Integral-Bluetooth-Controls&id=477",
+       "value": "SSF-LE"
+      }
+     ]
+    }
+   ],
+   "coverage": "28/28",
+   "status": "proven",
+   "browser_instructions": "",
+   "verify": "equals the code printed on the page heading or spec table, not a page id",
+   "pitfalls": [
+    "JSON-LD mpn/sku is the SERIES code (e.g. FPR4, TRITONLED for 'TRL Triton'); orderable part numbers are the children in tab 'Part Numbers' (#skus)"
+   ],
+   "not_available_when": "",
+   "sku_kind": "series"
+  },
+  "name": {
+   "routes": [
+    {
+     "type": "css",
+     "how": "h1",
+     "proof": "28/28",
+     "status": "proven",
+     "examples": [
+      {
+       "page": "https://barronltg.com/detail.php?product=FPR4-Series-4-Ultra-Thin-Recessed-LED-Downlight&id=462",
+       "value": "FPR4 Series 4\" Ultra-Thin Recessed LED Downlight"
+      },
+      {
+       "page": "https://barronltg.com/detail.php?product=TRITONLED-Series-TRL-Triton-Weatherproof-Die-cast&id=49",
+       "value": "TRL Triton Weatherproof Die-cast Series"
+      },
+      {
+       "page": "https://barronltg.com/detail.php?product=SSF-LE-Series-LED-Linear-Stairwell-Fixture-with-Integral-Bluetooth-Controls&id=477",
+       "value": "SSF-LE Series  LED Linear Stairwell Fixture with Integral Bluetooth Controls"
+      }
+     ]
+    }
+   ],
+   "coverage": "28/28",
+   "status": "proven",
+   "browser_instructions": "",
+   "verify": "value present and belongs to this product",
+   "pitfalls": [],
+   "not_available_when": ""
+  },
+  "category": {
+   "routes": [
+    {
+     "type": "css",
+     "how": "nav[class*=breadcrumb]",
+     "proof": "28/28",
+     "status": "proven",
+     "examples": [
+      {
+       "page": "https://barronltg.com/detail.php?product=FPR4-Series-4-Ultra-Thin-Recessed-LED-Downlight&id=462",
+       "value": "Indoor > FPR4 Series 4\" Ultra-Thin Recessed LED Downlight"
+      },
+      {
+       "page": "https://barronltg.com/detail.php?product=TRITONLED-Series-TRL-Triton-Weatherproof-Die-cast&id=49",
+       "value": "Emergency Lighting > TRL Triton Weatherproof Die-cast Series"
+      },
+      {
+       "page": "https://barronltg.com/detail.php?product=SSF-LE-Series-LED-Linear-Stairwell-Fixture-with-Integral-Bluetooth-Controls&id=477",
+       "value": "Indoor > SSF-LE Series LED Linear Stairwell Fixture with Integral Bluetooth Controls"
+      }
+     ]
+    }
+   ],
+   "coverage": "28/28",
+   "status": "proven",
+   "browser_instructions": "",
+   "verify": "the page breadcrumb, without Home/Products",
+   "pitfalls": [],
+   "not_available_when": ""
+  },
+  "image": {
+   "routes": [
+    {
+     "type": "css",
+     "how": "img#pic@src",
+     "proof": "hand-added",
+     "status": "proven",
+     "examples": [
+      {
+       "page": "https://barronltg.com/detail.php?product=82-1-Series-Weatherproof-LED-Directional-Signage&id=4",
+       "value": "img/products/82-1_1_lg.jpg (relative; same URL as JSON-LD mainEntity.image[0])"
+      }
+     ]
+    },
+    {
+     "type": "page_state",
+     "how": "JSON-LD ItemPage.mainEntity.image[]",
+     "proof": "hand-added",
+     "status": "proven",
+     "examples": [
+      {
+       "page": "https://barronltg.com/detail.php?product=82-1-Series-Weatherproof-LED-Directional-Signage&id=4",
+       "value": "https://barronltg.com/img/products/82-1_1_lg.jpg"
+      }
+     ]
+    }
+   ],
+   "coverage": "0/28",
+   "status": "proven",
+   "browser_instructions": "",
+   "verify": "product photo under /img/products/, not /img/home-images/ menu thumbs",
+   "pitfalls": [
+    "Survey missed it: image sits in JSON-LD nested under ItemPage.mainEntity, and img#pic src is relative"
+   ],
+   "not_available_when": ""
+  },
+  "specs": {
+   "routes": [
+    {
+     "type": "css",
+     "how": "#features-main li",
+     "proof": "hand-added",
+     "status": "partial",
+     "examples": [
+      {
+       "page": "https://barronltg.com/detail.php?product=82-1-Series-Weatherproof-LED-Directional-Signage&id=4",
+       "value": "Features & Benefits bullets (Suitable for Outdoor Locations, ...)"
+      }
+     ]
+    }
+   ],
+   "coverage": "11/28",
+   "status": "partial",
+   "browser_instructions": "",
+   "verify": "value present and belongs to this product",
+   "pitfalls": [
+    "div.row.accessories is the Accessories tab (accessory code + description, e.g. SW1 Single Switch), NOT specs"
+   ],
+   "not_available_when": "no spec table on pages; specs are 'Features & Benefits' bullets and configurator options; full specs live in the spec sheet PDF"
+  },
+  "spec_sheet": {
+   "routes": [
+    {
+     "type": "css",
+     "how": "a[href] document link",
+     "proof": "28/28",
+     "status": "proven",
+     "examples": [
+      {
+       "page": "https://barronltg.com/detail.php?product=FPR4-Series-4-Ultra-Thin-Recessed-LED-Downlight&id=462",
+       "value": "https://barronltg.com/pdf/fpr4.pdf"
+      },
+      {
+       "page": "https://barronltg.com/detail.php?product=TRITONLED-Series-TRL-Triton-Weatherproof-Die-cast&id=49",
+       "value": "https://barronltg.com/pdf/triton_led.pdf"
+      },
+      {
+       "page": "https://barronltg.com/detail.php?product=SSF-LE-Series-LED-Linear-Stairwell-Fixture-with-Integral-Bluetooth-Controls&id=477",
+       "value": "https://barronltg.com/pdf/ssf-le.pdf"
+      }
+     ],
+     "label_variants": [
+      "FPR4 Specification",
+      "TRL Triton Weatherproof Die-cast Series Spec Sheet",
+      "SSF-LE Specifications",
+      "MA700E Specification",
+      "HLC Specification"
+     ]
+    },
+    {
+     "type": "css",
+     "how": "a[href] under heading \"vex wp specialty signage weatherproof serie\"",
+     "proof": "1/28",
+     "status": "partial",
+     "examples": [
+      {
+       "page": "https://barronltg.com/detail.php?product=specialty-sign-VEX-WP-Series-VEX-WP-Specialty-Signage-Weatherproof&id=366",
+       "value": "https://barronltg.com/zip/specialty_sign_VEX-WP.zip"
+      }
+     ],
+     "label_variants": [
+      "Download All (.zip)"
+     ]
+    }
+   ],
+   "coverage": "28/28",
+   "status": "proven",
+   "browser_instructions": "",
+   "verify": "the PDF prints this product's code on a row with ratings (spec_resolve matcher); a family sheet must list this code",
+   "pitfalls": [],
+   "not_available_when": ""
+  },
+  "installation": {
+   "routes": [
+    {
+     "type": "css",
+     "how": "a[href] document link",
+     "proof": "4/28",
+     "status": "partial",
+     "examples": [
+      {
+       "page": "https://barronltg.com/detail.php?product=PHOENIX-PLUS-4-7-21&id=302",
+       "value": "https://barronltg.com/pdf/inverter_factory_installed_accessories.pdf"
+      },
+      {
+       "page": "https://barronltg.com/detail.php?product=SEDONA-3-150-Series-Sedona-Three-Phase-Indoor-Online-Emergency-Lighting-Inverter-3-0-to-150-0KW&id=140",
+       "value": "https://barronltg.com/pdf/inverter_factory_installed_accessories.pdf"
+      },
+      {
+       "page": "https://barronltg.com/detail.php?product=SON3&id=144",
+       "value": "https://barronltg.com/pdf/inverter_factory_installed_accessories.pdf"
+      }
+     ],
+     "label_variants": [
+      "Inverter Factory Installed Accessories",
+      "LPX Cable Mounting Kit - Suspended Installation Instructions",
+      "LPX Surface Mount Kit Installation Instructions",
+      "LPX Flange Mount Kit Installation Instructions"
+     ]
+    }
+   ],
+   "coverage": "4/28",
+   "status": "partial",
+   "browser_instructions": "",
+   "verify": "value present and belongs to this product",
+   "pitfalls": [],
+   "not_available_when": ""
+  },
+  "manual": {
+   "routes": [
+    {
+     "type": "css",
+     "how": "a[href] document link",
+     "proof": "3/28",
+     "status": "partial",
+     "examples": [
+      {
+       "page": "https://barronltg.com/detail.php?product=LE-SW3-Series-LiteLogic-3-Key-Line-Voltage-Wall-Switch&id=452",
+       "value": "https://barronltg.com/pdf/litelogic_manual.pdf"
+      },
+      {
+       "page": "https://barronltg.com/detail.php?product=WPX-G3-Series-Weatherproof-Thermoplastic-LED-Exit-with-GUARDIAN-G3&id=427",
+       "value": "https://barronltg.com/pdf/guardian-g3_software_manual.pdf"
+      },
+      {
+       "page": "https://barronltg.com/detail.php?product=LPX-CP4-Series-Color-and-Power-Switchable-LED-Flat-Panel&id=425",
+       "value": "https://barronltg.com/pdf/litelogic_manual.pdf"
+      }
+     ],
+     "label_variants": [
+      "LiteLogic App Manual",
+      "Guardian G3 Software Manual"
+     ]
+    }
+   ],
+   "coverage": "3/28",
+   "status": "partial",
+   "browser_instructions": "",
+   "verify": "value present and belongs to this product",
+   "pitfalls": [],
+   "not_available_when": ""
+  },
+  "drawing_cad": {
+   "routes": [
+    {
+     "type": "css",
+     "how": "#ies-files a[href*=\"ies/\"]@href",
+     "proof": "12/28",
+     "status": "partial",
+     "examples": [
+      {
+       "page": "https://barronltg.com/detail.php?product=FPR4-Series-4-Ultra-Thin-Recessed-LED-Downlight&id=462",
+       "value": "https://barronltg.com/ies/FPR4-6L-KFS.IES"
+      },
+      {
+       "page": "https://barronltg.com/detail.php?product=TRITONLED-Series-TRL-Triton-Weatherproof-Die-cast&id=49",
+       "value": "https://barronltg.com/ies/TRL-ACEM.IES"
+      },
+      {
+       "page": "https://barronltg.com/detail.php?product=SSF-LE-Series-LED-Linear-Stairwell-Fixture-with-Integral-Bluetooth-Controls&id=477",
+       "value": "https://barronltg.com/ies/SSF-4-CP-3K-40W.IES"
+      }
+     ],
+     "label_variants": [
+      "FPR4-6L-KFS.IES",
+      "TRL-ACEM.IES",
+      "SSF-4-CP-3K-40W.IES",
+      "SSF-4-CP-4K-40W.IES",
+      "HLC-LED-MR16.IES"
+     ]
+    }
+   ],
+   "coverage": "12/28",
+   "status": "partial",
+   "browser_instructions": "",
+   "verify": "value present and belongs to this product",
+   "pitfalls": [
+    "IES hrefs are relative without a leading slash (\"ies/X.IES\"); resolve against the page URL. Each tab also has a \"Download All (.zip)\" link: a ZIP, record only"
+   ],
+   "not_available_when": ""
+  },
+  "certificate": {
+   "routes": [],
+   "coverage": "0/28",
+   "status": "not published",
+   "browser_instructions": "",
+   "verify": "value present and belongs to this product",
+   "pitfalls": [],
+   "not_available_when": "not on 28 sampled detail pages"
+  },
+  "sds": {
+   "routes": [],
+   "coverage": "0/28",
+   "status": "not published",
+   "browser_instructions": "",
+   "verify": "value present and belongs to this product",
+   "pitfalls": [],
+   "not_available_when": "not on 28 sampled detail pages"
+  },
+  "catalog": {
+   "routes": [
+    {
+     "type": "css",
+     "how": "#documents a[href*=\"/literature/\"]@href",
+     "proof": "5/28",
+     "status": "partial",
+     "examples": [
+      {
+       "page": "https://barronltg.com/detail.php?product=FPR4-Series-4-Ultra-Thin-Recessed-LED-Downlight&id=462",
+       "value": "https://barronltg.com/pdf/literature/barron_downlight_brochure.pdf"
+      },
+      {
+       "page": "https://barronltg.com/detail.php?product=LE-SW3-Series-LiteLogic-3-Key-Line-Voltage-Wall-Switch&id=452",
+       "value": "https://barronltg.com/pdf/literature/litelogic_brochure.pdf"
+      },
+      {
+       "page": "https://barronltg.com/detail.php?product=WPX-G3-Series-Weatherproof-Thermoplastic-LED-Exit-with-GUARDIAN-G3&id=427",
+       "value": "https://barronltg.com/pdf/literature/guardian-g3_brochure.pdf"
+      }
+     ],
+     "label_variants": [
+      "Downlight Brochure",
+      "LiteLogic Brochure",
+      "Guardian G3 Remote Monitoring & Reporting"
+     ]
+    }
+   ],
+   "coverage": "5/28",
+   "status": "partial",
+   "browser_instructions": "",
+   "verify": "value present and belongs to this product",
+   "pitfalls": [
+    "a[href*=\"/literature/\"] anywhere also hits the site menu quick-reference guides on every page (site furniture); read only inside #documents"
+   ],
+   "not_available_when": ""
+  },
+  "lifecycle": {
+   "routes": [],
+   "coverage": "0/28",
+   "status": "not published",
+   "browser_instructions": "",
+   "verify": "value present and belongs to this product",
+   "pitfalls": [],
+   "not_available_when": "not on 28 sampled detail pages"
+  },
+  "children": {
+   "routes": [
+    {
+     "type": "css",
+     "how": "#skus div.col-sm-3",
+     "proof": "45/47 (27/28 sample + 18/19 unseen)",
+     "status": "proven",
+     "examples": [
+      {
+       "page": "https://barronltg.com/detail.php?product=82-1-Series-Weatherproof-LED-Directional-Signage&id=4",
+       "value": "82-1-1-01-0, 82-1-1-01-1, ... (56 codes)"
+      }
+     ]
+    }
+   ],
+   "coverage": "0/28",
+   "status": "proven",
+   "browser_instructions": "Tab 'Part Numbers' (div#skus, server HTML, no click needed): each div.col-sm-3 is one orderable part number. Note text 'Contact us or your sales rep if you need a part number that isn't listed here.' is not a code.",
+   "verify": "every child code has its own row/page (family_explode)",
+   "pitfalls": [],
+   "not_available_when": "series with no listed part numbers (configurator only, tab 'Configure Product' lists segment options)",
+   "kind": "listed"
+  },
+  "etim": {
+   "routes": [],
+   "coverage": "0/28",
+   "status": "not published",
+   "browser_instructions": "",
+   "verify": "value present and belongs to this product",
+   "pitfalls": [],
+   "not_available_when": "not on 28 sampled detail pages"
+  },
+  "accessories": {
+   "routes": [
+    {
+     "type": "css",
+     "how": "div.row.accessories (label, value)",
+     "proof": "11/28",
+     "status": "partial",
+     "examples": []
+    }
+   ],
+   "coverage": "11/28",
+   "status": "partial",
+   "browser_instructions": "Tab 'Accessories'",
+   "verify": "accessory code + description",
+   "pitfalls": [],
+   "not_available_when": "no accessories"
+  }
+ },
+ "rules": [
+  "Never compose or guess a URL: every value comes from a listed route or the browser instructions.",
+  "A route below 90% of the sample is partial: try the next route, then the browser instructions, then record not_available_when."
+ ],
+ "sample_urls": [
+  "https://barronltg.com/detail.php?product=FPR4-Series-4-Ultra-Thin-Recessed-LED-Downlight&id=462",
+  "https://barronltg.com/detail.php?product=TRITONLED-Series-TRL-Triton-Weatherproof-Die-cast&id=49",
+  "https://barronltg.com/detail.php?product=SSF-LE-Series-LED-Linear-Stairwell-Fixture-with-Integral-Bluetooth-Controls&id=477",
+  "https://barronltg.com/detail.php?product=MA700E-Series-Wheelchair-Accessible-Steel-LED-Exit&id=527",
+  "https://barronltg.com/detail.php?product=HLC-Series-Hazardous-Location-LED-Exit-Combo&id=514",
+  "https://barronltg.com/detail.php?product=LE-SW3-Series-LiteLogic-3-Key-Line-Voltage-Wall-Switch&id=452",
+  "https://barronltg.com/detail.php?product=CHIC-Series-City-of-Ago-Steel-LED-Exit-Sign-Emergency-Lighting-Combo&id=393",
+  "https://barronltg.com/detail.php?product=HALRE-Series-High-Abuse-Vandal-and-Ligature-Resistant-LED-Exit&id=510",
+  "https://barronltg.com/detail.php?product=WPX-G3-Series-Weatherproof-Thermoplastic-LED-Exit-with-GUARDIAN-G3&id=427",
+  "https://barronltg.com/detail.php?product=ARB-Series-LED-Bollard&id=583",
+  "https://barronltg.com/detail.php?product=PHOENIX-PLUS-4-7-21&id=302",
+  "https://barronltg.com/detail.php?product=FXL-150-500-Series-FXL-150-500W-Universal-Switchable-Floodlight&id=524",
+  "https://barronltg.com/detail.php?product=SEDONA-3-150-Series-Sedona-Three-Phase-Indoor-Online-Emergency-Lighting-Inverter-3-0-to-150-0KW&id=140",
+  "https://barronltg.com/detail.php?product=specialty-sign-VEX-WP-Series-VEX-WP-Specialty-Signage-Weatherproof&id=366",
+  "https://barronltg.com/detail.php?product=AFM-M-Series-Area-Wallpack-Floodlight&id=581",
+  "https://barronltg.com/detail.php?product=RMPC-Series-Running-Man-Thermoplastic&id=95",
+  "https://barronltg.com/detail.php?product=RHL-Series-High-Performance-LED-Round-Highbay&id=340",
+  "https://barronltg.com/detail.php?product=MAB-Series-Patient-Room-LED-Narrow-Recessed-Panel&id=548",
+  "https://barronltg.com/detail.php?product=SON3&id=144",
+  "https://barronltg.com/detail.php?product=RQHL-Series-Round-LED-Highbay&id=397",
+  "https://barronltg.com/detail.php?product=S900RM-Series-Running-Man-Edge-lit&id=98",
+  "https://barronltg.com/detail.php?product=CLED-Series-Revolution-Thermoplastic&id=79",
+  "https://barronltg.com/detail.php?product=CDR6-Series-6-LED-Architectural-Downlight&id=460",
+  "https://barronltg.com/detail.php?product=DMX-CV-DECODER-120V-Series-Waterproof-DMX512-RDM-CV-Decoder-120-240VAC-Input&id=507",
+  "https://barronltg.com/detail.php?product=MAI-Series-MRI-Suite-LED-Recessed-Flat-Panel&id=563",
+  "https://barronltg.com/detail.php?product=VEX-Series-Thermoplastic&id=100",
+  "https://barronltg.com/detail.php?product=LPX-CP4-Series-Color-and-Power-Switchable-LED-Flat-Panel&id=425",
+  "https://barronltg.com/detail.php?product=LE-DC4CH-Series-LiteLogic-RGBW-4-Channels-Controller&id=485",
+  "https://barronltg.com/detail.php?product=700U-Series-Universal-Single-or-Double-face-Steel-LED-EXIT-Sign&id=401",
+  "https://barronltg.com/detail.php?product=E110S-Series-Architectural-LED-Trapezoid-Wallpack&id=473"
+ ],
+ "restricted_pages": {
+  "note": "sitemap lists some detail ids that answer the site's own 'Forbidden 403' page (full site chrome, 'You don't have permission'), same in the browser: unpublished products, not a bot block",
+  "examples": [
+   "https://barronltg.com/detail.php?product=ARB-Series-LED-Bollard&id=583",
+   "https://barronltg.com/detail.php?product=AFM-M-Series-Area-Wallpack-Floodlight&id=581",
+   "https://barronltg.com/detail.php?product=AFM-L-Series-Area-Wallpack-Floodlight&id=582"
+  ]
+ }
+}

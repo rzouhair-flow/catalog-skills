@@ -1,0 +1,373 @@
+{
+ "report": {
+  "site": "https://www.phd-mfg.com",
+  "pages": 4,
+  "unmatched_pages": [],
+  "variants": {
+   "product": {
+    "pages": 4,
+    "fields": {
+     "name": "4/4",
+     "sku": "4/4",
+     "category": "4/4",
+     "image": "4/4",
+     "description": "4/4",
+     "spec_sheet": "4/4",
+     "installation": "0/4",
+     "certificate": "0/4",
+     "specs": "4/4"
+    }
+   }
+  },
+  "failing": {
+   "product.installation": [
+    {
+     "page": "https://www.phd-mfg.com/products/pipe-hangers-devices/band-hangers/copper-tubing-swivel-ring-hangers/",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    },
+    {
+     "page": "https://www.phd-mfg.com/products/pipe-hangers-devices/band-hangers/swivel-ring-hangers/",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    },
+    {
+     "page": "https://www.phd-mfg.com/products/pipe-hangers-devices/structural-attachments/welding-lugs/",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    }
+   ],
+   "product.certificate": [
+    {
+     "page": "https://www.phd-mfg.com/products/pipe-hangers-devices/band-hangers/copper-tubing-swivel-ring-hangers/",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    },
+    {
+     "page": "https://www.phd-mfg.com/products/pipe-hangers-devices/band-hangers/swivel-ring-hangers/",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    },
+    {
+     "page": "https://www.phd-mfg.com/products/pipe-hangers-devices/structural-attachments/welding-lugs/",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    }
+   ]
+  },
+  "missing_instructions": [],
+  "html_only": true,
+  "page_and_robots_requests": 0,
+  "stopped": "",
+  "unattempted": 0,
+  "families": {},
+  "parts_with_parent": 0,
+  "spec_sources": {
+   "linked_spec_sheet_unproven": 4
+  }
+ },
+ "results": [
+  {
+   "url": "https://www.phd-mfg.com/products/pipe-hangers-devices/band-hangers/copper-tubing-swivel-ring-hangers/",
+   "variant": "product",
+   "children_kind": null,
+   "fields": {
+    "name": [
+     "Copper Tubing Swivel Ring Hangers"
+    ],
+    "sku": [
+     "152"
+    ],
+    "category": [
+     "Band Hangers",
+     "Fire Protection / Seismic",
+     "Pipe Hangers & Devices",
+     "Pipe Hangers & Supports"
+    ],
+    "image": [
+     "https://www.phd-mfg.com/wp-content/uploads/2018/05/152-154-PI.jpg"
+    ],
+    "description": [
+     "Figure: 152 & 154",
+     "VIEW DATA SHEET",
+     "FUNCTION: Designed for the suspension of non-insulated stationary copper tubing. The knurled insert allows for vertical adjustment after installation. The PVC coating on Fig. 154 protects the tubing from contact with the metal surface of the hanger.",
+     "MATERIAL: Carbon steel",
+     "FINISH: Copper color epoxy (Fig. 152) Copper color epoxy with PVC coating (Fig. 154)",
+     "Approvals: Complies with Federal Specification A-A-1192A (Type 10) and Manufacturers’ Standardization Society ANSI/MSS SP-58 (Type 10) which supersedes ANSI/MSS SP-69. Ordering: Specify figure number and tube size. View Data Sheet"
+    ],
+    "spec_sheet": [
+     "https://www.phd-mfg.com/wp-content/uploads/2018/05/152154_6-14-21.pdf"
+    ],
+    "installation": [],
+    "certificate": [],
+    "specs": [
+     "Figure: 152 & 154",
+     "VIEW DATA SHEET",
+     "FUNCTION: Designed for the suspension of non-insulated stationary copper tubing. The knurled insert allows for vertical adjustment after installation. The PVC coating on Fig. 154 protects the tubing from contact with the metal surface of the hanger.",
+     "MATERIAL: Carbon steel",
+     "FINISH: Copper color epoxy (Fig. 152) Copper color epoxy with PVC coating (Fig. 154)"
+    ]
+   },
+   "trace": {
+    "name": [
+     "read ok"
+    ],
+    "sku": [
+     "read ok"
+    ],
+    "category": [
+     "read ok"
+    ],
+    "image": [
+     "read ok"
+    ],
+    "description": [
+     "read ok"
+    ],
+    "spec_sheet": [
+     "read ok"
+    ],
+    "installation": [
+     "read FAIL no matching HTML value"
+    ],
+    "certificate": [
+     "read FAIL no matching HTML value"
+    ],
+    "specs": [
+     "read ok"
+    ]
+   },
+   "spec_source": {
+    "source": "linked_spec_sheet_unproven",
+    "url": "https://www.phd-mfg.com/wp-content/uploads/2018/05/152154_6-14-21.pdf"
+   }
+  },
+  {
+   "url": "https://www.phd-mfg.com/products/pipe-hangers-devices/band-hangers/swivel-ring-hangers/",
+   "variant": "product",
+   "children_kind": null,
+   "fields": {
+    "name": [
+     "Swivel Ring Hangers"
+    ],
+    "sku": [
+     "151"
+    ],
+    "category": [
+     "Band Hangers",
+     "Fire Protection / Seismic",
+     "Pipe Hangers & Devices",
+     "Pipe Hangers & Supports"
+    ],
+    "image": [
+     "https://www.phd-mfg.com/wp-content/uploads/2018/05/151-PI.jpg"
+    ],
+    "description": [
+     "Figure: 151 & 151F",
+     "VIEW DATA SHEET",
+     "FUNCTION: Designed for the suspension of non-insulated stationary pipe lines. The knurled insert nut, allows for vertical adjustment after installation. Fig. 151F has a layer of felt which separates the pipe from the hanger to reduce vibration and sound.",
+     "MATERIAL: Carbon steel",
+     "FINISH: Pre-galvanized (Fig. 151) or pre-galvanized with felt lining (Fig. 151F)",
+     "Approvals: Underwriters’ Laboratories Listed in the U.S. (UL) and Canada (CUL), and Factory Mutual Approved for all sizes. Complies with Federal Specification A-A-1192A (Type 10), and Manufacturers’ Standardization Society ANSI/MSS SP-58 (Type 10) which supersedes ANSI/MSS SP-69. Ordering: Specify figure number and pipe size. NOTE: If ordering Fig. 151F felt lined hangers for pipe sizes of 3 1 / 2 ” (90mm) or under, order the next largest size to allow for the thickness of the felt lining . View Data Sheet"
+    ],
+    "spec_sheet": [
+     "https://www.phd-mfg.com/wp-content/uploads/2022/07/151151F_7-7-22.pdf"
+    ],
+    "installation": [],
+    "certificate": [],
+    "specs": [
+     "Figure: 151 & 151F",
+     "VIEW DATA SHEET",
+     "FUNCTION: Designed for the suspension of non-insulated stationary pipe lines. The knurled insert nut, allows for vertical adjustment after installation. Fig. 151F has a layer of felt which separates the pipe from the hanger to reduce vibration and sound.",
+     "MATERIAL: Carbon steel",
+     "FINISH: Pre-galvanized (Fig. 151) or pre-galvanized with felt lining (Fig. 151F)"
+    ]
+   },
+   "trace": {
+    "name": [
+     "read ok"
+    ],
+    "sku": [
+     "read ok"
+    ],
+    "category": [
+     "read ok"
+    ],
+    "image": [
+     "read ok"
+    ],
+    "description": [
+     "read ok"
+    ],
+    "spec_sheet": [
+     "read ok"
+    ],
+    "installation": [
+     "read FAIL no matching HTML value"
+    ],
+    "certificate": [
+     "read FAIL no matching HTML value"
+    ],
+    "specs": [
+     "read ok"
+    ]
+   },
+   "spec_source": {
+    "source": "linked_spec_sheet_unproven",
+    "url": "https://www.phd-mfg.com/wp-content/uploads/2022/07/151151F_7-7-22.pdf"
+   }
+  },
+  {
+   "url": "https://www.phd-mfg.com/products/pipe-hangers-devices/structural-attachments/welding-lugs/",
+   "variant": "product",
+   "children_kind": null,
+   "fields": {
+    "name": [
+     "Welding Lugs"
+    ],
+    "sku": [
+     "935"
+    ],
+    "category": [
+     "Pipe Hangers & Devices",
+     "Structural Attachments"
+    ],
+    "image": [
+     "https://www.phd-mfg.com/wp-content/uploads/2018/06/935-936-PI.jpg"
+    ],
+    "description": [
+     "Figure: 935 & 936",
+     "VIEW DATA SHEET",
+     "FUNCTION: Designed to be welded to the underside of structural members to provide a means of supporting rod attachments. Used in conjunction with Fig. 38 forged steel clevis. Long Welding Lug (Fig. 935) or Short Welding Lug (Fig. 936)",
+     "MATERIAL: Carbon steel (Type 304 or 316 Stainless Steel upon request)",
+     "FINISH: Plain or electro-galvanized (Hot dipped galvanized upon request)",
+     "Approvals: Complies with Federal Specification A-A-1192A (Type 57) and Manufacturers’ Standardization Society ANSI/MSS SP-58 (Type 57) which supersedes ANSI/MSS SP-69. Ordering: Specify figure number, rod size, material, and finish. View Data Sheet"
+    ],
+    "spec_sheet": [
+     "https://www.phd-mfg.com/wp-content/uploads/2022/07/935936_7-7-22.pdf"
+    ],
+    "installation": [],
+    "certificate": [],
+    "specs": [
+     "Figure: 935 & 936",
+     "VIEW DATA SHEET",
+     "FUNCTION: Designed to be welded to the underside of structural members to provide a means of supporting rod attachments. Used in conjunction with Fig. 38 forged steel clevis. Long Welding Lug (Fig. 935) or Short Welding Lug (Fig. 936)",
+     "MATERIAL: Carbon steel (Type 304 or 316 Stainless Steel upon request)",
+     "FINISH: Plain or electro-galvanized (Hot dipped galvanized upon request)"
+    ]
+   },
+   "trace": {
+    "name": [
+     "read ok"
+    ],
+    "sku": [
+     "read ok"
+    ],
+    "category": [
+     "read ok"
+    ],
+    "image": [
+     "read ok"
+    ],
+    "description": [
+     "read ok"
+    ],
+    "spec_sheet": [
+     "read ok"
+    ],
+    "installation": [
+     "read FAIL no matching HTML value"
+    ],
+    "certificate": [
+     "read FAIL no matching HTML value"
+    ],
+    "specs": [
+     "read ok"
+    ]
+   },
+   "spec_source": {
+    "source": "linked_spec_sheet_unproven",
+    "url": "https://www.phd-mfg.com/wp-content/uploads/2022/07/935936_7-7-22.pdf"
+   }
+  },
+  {
+   "url": "https://www.phd-mfg.com/products/strut-products-accessories/continuous-concrete-insert/1-5-8-x-1-x-12-gauge-continuous-concrete-insert/",
+   "variant": "product",
+   "children_kind": null,
+   "fields": {
+    "name": [
+     "1-5/8″ X 1″ X 12 Gauge Continuous Concrete Insert"
+    ],
+    "sku": [
+     "4201"
+    ],
+    "category": [
+     "Continuous Concrete Insert",
+     "Strut Products & Accessories"
+    ],
+    "image": [
+     "https://www.phd-mfg.com/wp-content/uploads/2021/01/4200-PI.jpg"
+    ],
+    "description": [
+     "Figure: 4201 - 4202",
+     "VIEW DATA SHEET",
+     "FUNCTION:",
+     "MATERIAL: Low Carbon Steel",
+     "FINISH: Pre-Galvanized",
+     "ORDERING: Available in various lengths. Specify length and figure number. Note: Furnished with end caps and Expanded Polyethylene filler for clean and easy removal. (Coined steel inserts and plastic closure strips available upon request.) Fig. 4201 – 10′ Fig. 4202 – 20′"
+    ],
+    "spec_sheet": [
+     "https://www.phd-mfg.com/wp-content/uploads/2025/04/4200-SERIES_11-12-24.pdf"
+    ],
+    "installation": [],
+    "certificate": [],
+    "specs": [
+     "Figure: 4201 - 4202",
+     "VIEW DATA SHEET",
+     "FUNCTION:",
+     "MATERIAL: Low Carbon Steel",
+     "FINISH: Pre-Galvanized"
+    ]
+   },
+   "trace": {
+    "name": [
+     "read ok"
+    ],
+    "sku": [
+     "read ok"
+    ],
+    "category": [
+     "read ok"
+    ],
+    "image": [
+     "read ok"
+    ],
+    "description": [
+     "read ok"
+    ],
+    "spec_sheet": [
+     "read ok"
+    ],
+    "installation": [
+     "read FAIL no matching HTML value"
+    ],
+    "certificate": [
+     "read FAIL no matching HTML value"
+    ],
+    "specs": [
+     "read ok"
+    ]
+   },
+   "spec_source": {
+    "source": "linked_spec_sheet_unproven",
+    "url": "https://www.phd-mfg.com/wp-content/uploads/2025/04/4200-SERIES_11-12-24.pdf"
+   }
+  }
+ ]
+}

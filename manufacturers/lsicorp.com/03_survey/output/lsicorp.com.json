@@ -1,0 +1,478 @@
+{
+  "site": "https://lsicorp.com",
+  "surveyed": "2026-12-10",
+  "sample_size": 30,
+  "fetch_failures": {},
+  "product_url_marker": "/product/",
+  "page_kinds": {
+    "product": 30
+  },
+  "not_product_pages": {},
+  "family_pages": {
+    "count": 4,
+    "of": 30,
+    "examples": {
+      "https://lsicorp.com/lighting/product/88-series-wraparound-retrofit-kit/": {
+        "why": "no single product id; heading names a range",
+        "heading": "88-Series LED Wrap Retrofit kit"
+      },
+      "https://lsicorp.com/lighting/product/advantage-backlit-panel/": {
+        "why": "no single product id; heading names a range",
+        "heading": "Advantage Backlit Panel (ABP)"
+      },
+      "https://lsicorp.com/lighting/product/advantage-garage-and-canopy/": {
+        "why": "no single product id; heading names a range",
+        "heading": "Advantage Parking Garage and Canopy (APC)"
+      },
+      "https://lsicorp.com/lighting/product/advantage-high-bay/": {
+        "why": "no single product id; heading names a range",
+        "heading": "Advantage Series High Bay"
+      }
+    }
+  },
+  "page_type": "server_html",
+  "document_sections_seen": [
+    "Features &amp; Specifications",
+    "Resources &amp; Downloads",
+    "Low Profile Surface Mount",
+    "Advantage Low Profile Troffer",
+    "Low Profile Wrap"
+  ],
+  "site_furniture_documents": [
+    "https://lsicorp.com/lighting/wp-content/uploads/sites/2/TDS-Sports-Checklist_v2-1.pdf",
+    "https://lsicorp.com/lighting/wp-content/uploads/sites/2/TDS/TDS_Misc_Resources/TDS-Checklist.pdf"
+  ],
+  "fields": {
+    "sku": {
+      "routes": [
+        {
+          "type": "css",
+          "how": ".product_meta span.sku",
+          "proof": "30/30",
+          "status": "proven",
+          "note": "added by hand: survey scored 0/30; WooCommerce sku span under h1.product_title",
+          "examples": [
+            {
+              "page": "https://lsicorp.com/lighting/product/advantage-high-bay/",
+              "value": "AHB"
+            },
+            {
+              "page": "https://lsicorp.com/lighting/product/16amp-power-pack/",
+              "value": "AL-16A-PP"
+            },
+            {
+              "page": "https://lsicorp.com/lighting/product/4-round-straight-steel-direct-burial-pole/",
+              "value": "4RPDB/5RPDB"
+            }
+          ]
+        }
+      ],
+      "coverage": "30/30",
+      "status": "proven",
+      "browser_instructions": "The code printed directly under the H1 product title (e.g. \"Commercial Bollard\" then \"CBR8\"). It is the series/family code for luminaires (ALN, AHB, XPG4) and a full orderable code for controls and accessories (AL-16A-PP, WS-MNT-24V-WH).",
+      "verify": "equals the code printed on the page heading or spec table, not a page id",
+      "pitfalls": [
+        "Some pages print two codes joined by \"/\" (4RPDB/5RPDB): two products on one page, keep the string, flag as family",
+        "Luminaire codes are series codes; orderable parts live in the spec sheet ordering table (configurable), never compose them",
+        "Related-product cards print \"SKU: XBVR\" for OTHER products (rendered only); use the .product_meta span only"
+      ],
+      "not_available_when": ""
+    },
+    "name": {
+      "routes": [
+        {
+          "type": "css",
+          "how": "h1",
+          "proof": "30/30",
+          "status": "proven",
+          "examples": [
+            {
+              "page": "https://lsicorp.com/lighting/product/15-16-inch-t-bar-surface-mounting-clip-for-deep-tile/",
+              "value": "15/16 Inch T-Bar Surface Mounting Clip for Deep Tile"
+            },
+            {
+              "page": "https://lsicorp.com/lighting/product/15-16-inch-t-bar-surface-mounting-clip-for-flush-tile/",
+              "value": "15/16 Inch T-Bar Surface Mounting Clip for Flush Tile"
+            },
+            {
+              "page": "https://lsicorp.com/lighting/product/16amp-power-pack/",
+              "value": "AirLink Indoor 16AMP Power Pack"
+            }
+          ]
+        }
+      ],
+      "coverage": "30/30",
+      "status": "proven",
+      "browser_instructions": "",
+      "verify": "value present and belongs to this product",
+      "pitfalls": [],
+      "not_available_when": ""
+    },
+    "category": {
+      "routes": [
+        {
+          "type": "json_ld",
+          "how": "BreadcrumbList",
+          "proof": "30/30",
+          "status": "proven",
+          "examples": [
+            {
+              "page": "https://lsicorp.com/lighting/product/15-16-inch-t-bar-surface-mounting-clip-for-deep-tile/",
+              "value": "Indoor Lighting > Commercial > Track > Components & Accessories > 15/16 Inch T-Bar Surface Mounting Clip for Deep Tile"
+            },
+            {
+              "page": "https://lsicorp.com/lighting/product/15-16-inch-t-bar-surface-mounting-clip-for-flush-tile/",
+              "value": "Indoor Lighting > Commercial > Track > Components & Accessories > 15/16 Inch T-Bar Surface Mounting Clip for Flush Tile"
+            },
+            {
+              "page": "https://lsicorp.com/lighting/product/16amp-power-pack/",
+              "value": "Discontinued > AirLink Indoor 16AMP Power Pack"
+            }
+          ]
+        }
+      ],
+      "coverage": "30/30",
+      "status": "proven",
+      "browser_instructions": "",
+      "verify": "the page breadcrumb, without Home/Products",
+      "pitfalls": [],
+      "not_available_when": ""
+    },
+    "image": {
+      "routes": [
+        {
+          "type": "css",
+          "how": "meta[property=\"og:image\"]@content",
+          "proof": "30/30",
+          "status": "proven",
+          "examples": [
+            {
+              "page": "https://lsicorp.com/lighting/product/15-16-inch-t-bar-surface-mounting-clip-for-deep-tile/",
+              "value": "…"
+            },
+            {
+              "page": "https://lsicorp.com/lighting/product/15-16-inch-t-bar-surface-mounting-clip-for-flush-tile/",
+              "value": "…"
+            },
+            {
+              "page": "https://lsicorp.com/lighting/product/16amp-power-pack/",
+              "value": "…"
+            }
+          ]
+        }
+      ],
+      "coverage": "30/30",
+      "status": "proven",
+      "browser_instructions": "",
+      "verify": "a product photo URL, not a logo or placeholder",
+      "pitfalls": [],
+      "not_available_when": ""
+    },
+    "specs": {
+      "routes": [
+        {
+          "type": "css",
+          "how": "div.mega-right-content (label, value)",
+          "proof": "30/30",
+          "status": "proven",
+          "examples": [
+            {
+              "page": "https://lsicorp.com/lighting/product/15-16-inch-t-bar-surface-mounting-clip-for-deep-tile/",
+              "value": "7 rows"
+            },
+            {
+              "page": "https://lsicorp.com/lighting/product/15-16-inch-t-bar-surface-mounting-clip-for-flush-tile/",
+              "value": "7 rows"
+            },
+            {
+              "page": "https://lsicorp.com/lighting/product/16amp-power-pack/",
+              "value": "7 rows"
+            }
+          ]
+        }
+      ],
+      "coverage": "30/30",
+      "status": "proven",
+      "browser_instructions": "#features \"Features & Specifications\": bullet list plus label/value tiles (MAX LUMENS, MIN LUMENS, COLOR TEMPERATURES, ...) in div.mega-right-content.",
+      "verify": "value present and belongs to this product",
+      "pitfalls": [],
+      "not_available_when": ""
+    },
+    "spec_sheet": {
+      "routes": [
+        {
+          "type": "css",
+          "how": "a[href*=\"/2/\"]",
+          "proof": "29/30",
+          "status": "proven",
+          "examples": [
+            {
+              "page": "https://lsicorp.com/lighting/product/15-16-inch-t-bar-surface-mounting-clip-for-deep-tile/",
+              "value": "https://lsicorp.com/lighting/wp-content/uploads/sites/2/TR2-Specsheet-111226.pdf"
+            },
+            {
+              "page": "https://lsicorp.com/lighting/product/15-16-inch-t-bar-surface-mounting-clip-for-flush-tile/",
+              "value": "https://lsicorp.com/lighting/wp-content/uploads/sites/2/TR2-Specsheet-111226.pdf"
+            },
+            {
+              "page": "https://lsicorp.com/lighting/product/16amp-power-pack/",
+              "value": "https://lsicorp.com/lighting/wp-content/uploads/sites/2/documents/products/AL-16A-PP-power-pack-specsheet.pdf"
+            }
+          ],
+          "label_variants": [
+            "TR 2 Specification Sheet TR 2 Specification Sheet",
+            "Updated Windspeed Map Data Sheet Updated Windspeed Map Data ",
+            "16AMP Power Pack Specsheet 16AMP Power Pack Specsheet",
+            "QCALBMSD25 Spec Sheet QCALBMSD25 Spec Sheet",
+            "20AMP Plug Load Controller Specsheet 20AMP Plug Load Control"
+          ]
+        }
+      ],
+      "coverage": "29/30",
+      "status": "proven",
+      "browser_instructions": "Section \"Resources & Downloads\" (#downloads): links in the ul.file-list under the h5 \"Spec Sheets\". Also first PDF under \"Quick Actions\" (\"<code> Spec Sheet\").",
+      "verify": "the PDF prints this product's code on a row with ratings (spec_resolve matcher); a family sheet must list this code",
+      "pitfalls": [
+        "Machine route a[href*=\"/2/\"] matches EVERY upload (wp-content/uploads/sites/2/): it is not a spec-sheet selector; key on the h5 \"Spec Sheets\" list",
+        "Spec Sheets list also holds sensor/option sheets (QCMS35, OMS) for the family; the product sheet is the one whose title holds the page sku",
+        "Accessory pages link the parent sheet (TBMC -> TR2-Specsheet)"
+      ],
+      "not_available_when": ""
+    },
+    "installation": {
+      "routes": [
+        {
+          "type": "css",
+          "how": "a[href*=\"/2/\"]",
+          "proof": "19/30",
+          "status": "partial",
+          "examples": [
+            {
+              "page": "https://lsicorp.com/lighting/product/15-16-inch-t-bar-surface-mounting-clip-for-deep-tile/",
+              "value": "https://lsicorp.com/lighting/wp-content/uploads/sites/2/Track-System-Install-Guide-100726.pdf"
+            },
+            {
+              "page": "https://lsicorp.com/lighting/product/15-16-inch-t-bar-surface-mounting-clip-for-flush-tile/",
+              "value": "https://lsicorp.com/lighting/wp-content/uploads/sites/2/Track-System-Install-Guide-100726.pdf"
+            },
+            {
+              "page": "https://lsicorp.com/lighting/product/2x2-round-recessed/",
+              "value": "https://lsicorp.com/lighting/wp-content/uploads/sites/2/2020/05/xirr-install-guide.pdf"
+            }
+          ],
+          "label_variants": [
+            "TR 2 Installation Guide TR 2 Installation Guide",
+            "RLM Stem Cord Install RLM Stem Cord Install",
+            "ACL3-Recessed Installation-Guide ACL3-Recessed Installation-",
+            "LED Emergency Driver Installation Instructions LED Emergency",
+            "Remote EM- Installation Guide Remote EM- Installation Guide"
+          ]
+        }
+      ],
+      "coverage": "19/30",
+      "status": "partial",
+      "browser_instructions": "#downloads, h5 \"Guides\": items titled \"... Installation Guide\" / \"Installation Instructions\".",
+      "verify": "value present and belongs to this product",
+      "pitfalls": [],
+      "not_available_when": "about 9/30 pages have no Guides list"
+    },
+    "manual": {
+      "routes": [
+        {
+          "type": "css",
+          "how": "a[href*=\"/05/\"]",
+          "proof": "1/30",
+          "status": "partial",
+          "examples": [
+            {
+              "page": "https://lsicorp.com/lighting/product/7-pin-twist-lock-controller/",
+              "value": "https://lsicorp.com/lighting/wp-content/uploads/sites/2/2020/05/remote-configurator-tool-userguide.pdf"
+            }
+          ],
+          "label_variants": [
+            "Remote Configurator Tool User Guide Remote Configurator Tool"
+          ]
+        }
+      ],
+      "coverage": "1/30",
+      "status": "partial",
+      "browser_instructions": "",
+      "verify": "value present and belongs to this product",
+      "pitfalls": [],
+      "not_available_when": "published as Guides; 1/30 separate manual"
+    },
+    "drawing_cad": {
+      "routes": [
+        {
+          "type": "css",
+          "how": "a[href*=\"/TDS_IES_Files/\"]",
+          "proof": "16/30",
+          "status": "partial",
+          "examples": [
+            {
+              "page": "https://lsicorp.com/lighting/product/2x2-round-recessed/",
+              "value": "https://lsicorp.com/lighting/wp-content/uploads/sites/2/TDS/TDS_IES_Files/XIRR_Photometric_files.zip"
+            },
+            {
+              "page": "https://lsicorp.com/lighting/product/4x4-recessed-troffer/",
+              "value": "https://lsicorp.com/lighting/wp-content/uploads/sites/2/TDS/TDS_IES_Files/XRT44_Photometric_files-2.zip"
+            },
+            {
+              "page": "https://lsicorp.com/lighting/product/88-series-wraparound-retrofit-kit/",
+              "value": "https://lsicorp.com/lighting/wp-content/uploads/sites/2/TDS/TDS_IES_Files/88RK_Photometric_Files.zip"
+            }
+          ],
+          "label_variants": [
+            "ACL3R_photometric_files ACL3R_photometric_files",
+            "ACL3 Photometric files ACL3 Photometric files",
+            "XIRR Photometric IES Files XIRR Photometric IES Files",
+            "XRT44 Photometric IES Files XRT44 Photometric IES Files",
+            "88RK Photometric Files 88RK Photometric Files"
+          ]
+        }
+      ],
+      "coverage": "16/30",
+      "status": "partial",
+      "browser_instructions": "Section \"Photometrics & Applications\" (#applications): h5 link \"<code> BIMobject® REVIT® Family\" (external productsite.bimobject.com) and \"<code> Photometric Files\" ZIP under /TDS/TDS_IES_Files/ (IES, not CAD). Record URLs only.",
+      "verify": "value present and belongs to this product",
+      "pitfalls": [
+        "/TDS_IES_Files/ ZIPs are photometric (IES) files, not CAD drawings",
+        "TDS-Checklist, LSI_INDUSTRIES_IES_FILES, LED Fixture Images, ROI calculators appear on every page: site furniture"
+      ],
+      "not_available_when": ""
+    },
+    "certificate": {
+      "routes": [
+        {
+          "type": "css",
+          "how": "a[href*=\"/05/\"]",
+          "proof": "1/30",
+          "status": "partial",
+          "examples": [
+            {
+              "page": "https://lsicorp.com/lighting/product/7-pin-twist-lock-controller/",
+              "value": "https://lsicorp.com/lighting/wp-content/uploads/sites/2/2020/05/airlink-warranty.pdf"
+            }
+          ],
+          "label_variants": [
+            "AirLink Outdoor Warranty AirLink Outdoor Warranty"
+          ]
+        }
+      ],
+      "coverage": "1/30",
+      "status": "partial",
+      "browser_instructions": "",
+      "verify": "value present and belongs to this product",
+      "pitfalls": [],
+      "not_available_when": "1/30; no certificate section on product pages"
+    },
+    "sds": {
+      "routes": [],
+      "coverage": "0/30",
+      "status": "not published",
+      "browser_instructions": "",
+      "verify": "value present and belongs to this product",
+      "pitfalls": [],
+      "not_available_when": "not published (luminaires)"
+    },
+    "catalog": {
+      "routes": [
+        {
+          "type": "css",
+          "how": "a[href*=\"/2/\"]",
+          "proof": "7/30",
+          "status": "partial",
+          "examples": [
+            {
+              "page": "https://lsicorp.com/lighting/product/4-round-straight-steel-direct-burial-pole/",
+              "value": "https://lsicorp.com/lighting/wp-content/uploads/sites/2/all/Poles-brochure.pdf"
+            },
+            {
+              "page": "https://lsicorp.com/lighting/product/4-square-straight-steel-direct-burial-pole/",
+              "value": "https://lsicorp.com/lighting/wp-content/uploads/sites/2/all/Poles-brochure.pdf"
+            },
+            {
+              "page": "https://lsicorp.com/lighting/product/abolite-led-angled-reflector/",
+              "value": "https://lsicorp.com/lighting/wp-content/uploads/sites/2/documents/products/Abolite-Brochure.pdf"
+            }
+          ],
+          "label_variants": [
+            "Abolite Brochure Abolite Brochure",
+            "Poles Brochure Poles Brochure",
+            "Parking Garage Brochure Parking Garage Brochure",
+            "Warehouse Brochure Warehouse Brochure"
+          ]
+        }
+      ],
+      "coverage": "7/30",
+      "status": "partial",
+      "browser_instructions": "#downloads, h5 \"Brochures\" or \"Flyers\" (marketing brochures, often market-wide e.g. Warehouse_Brochure.pdf).",
+      "verify": "value present and belongs to this product",
+      "pitfalls": [],
+      "not_available_when": ""
+    },
+    "lifecycle": {
+      "routes": [],
+      "coverage": "0/30",
+      "status": "not published",
+      "browser_instructions": "",
+      "verify": "value present and belongs to this product",
+      "pitfalls": [],
+      "not_available_when": "not published on product pages; discontinued products live on /lighting/resources/resources-discontinued-products/"
+    },
+    "children": {
+      "routes": [],
+      "coverage": "0/30",
+      "status": "not published",
+      "browser_instructions": "Luminaire pages are configurable families: no child list on the page; part-code grammar is in the spec sheet ordering table (pdf_listed / configurable). Controls/accessories are single parts.",
+      "verify": "every child code has its own row/page (family_explode)",
+      "pitfalls": [],
+      "not_available_when": "children only in spec sheet ordering tables (configurable family); not on the HTML page"
+    },
+    "etim": {
+      "routes": [],
+      "coverage": "0/30",
+      "status": "not published",
+      "browser_instructions": "",
+      "verify": "value present and belongs to this product",
+      "pitfalls": [],
+      "not_available_when": "site states no ETIM class"
+    }
+  },
+  "rules": [
+    "Never compose or guess a URL: every value comes from a listed route or the browser instructions.",
+    "A route below 90% of the sample is partial: try the next route, then the browser instructions, then record not_available_when."
+  ],
+  "sample_urls": [
+    "https://lsicorp.com/lighting/product/15-16-inch-t-bar-surface-mounting-clip-for-deep-tile/",
+    "https://lsicorp.com/lighting/product/15-16-inch-t-bar-surface-mounting-clip-for-flush-tile/",
+    "https://lsicorp.com/lighting/product/16amp-power-pack/",
+    "https://lsicorp.com/lighting/product/2-5-mm-quick-control-airlink-blue-motion-and-daylight-sensor/",
+    "https://lsicorp.com/lighting/product/20amp-plug-load-controller/",
+    "https://lsicorp.com/lighting/product/24v-momentary-self-grounding-switch/",
+    "https://lsicorp.com/lighting/product/2x2-round-recessed/",
+    "https://lsicorp.com/lighting/product/3-way-connector/",
+    "https://lsicorp.com/lighting/product/4-round-straight-steel-direct-burial-pole/",
+    "https://lsicorp.com/lighting/product/4-square-straight-steel-direct-burial-pole/",
+    "https://lsicorp.com/lighting/product/4x4-recessed-troffer/",
+    "https://lsicorp.com/lighting/product/5amp-power-pack/",
+    "https://lsicorp.com/lighting/product/7-pin-twist-lock-controller/",
+    "https://lsicorp.com/lighting/product/88-series-wraparound-retrofit-kit/",
+    "https://lsicorp.com/lighting/product/8amp-with-dimming/",
+    "https://lsicorp.com/lighting/product/abolite-gooseneck-and-wall-brackets/",
+    "https://lsicorp.com/lighting/product/abolite-led-angled-reflector/",
+    "https://lsicorp.com/lighting/product/abolite-led-deep-bowl/",
+    "https://lsicorp.com/lighting/product/abolite-led-standard-dome/",
+    "https://lsicorp.com/lighting/product/adjustable-led-emergency-light/",
+    "https://lsicorp.com/lighting/product/adjustable-output-module/",
+    "https://lsicorp.com/lighting/product/advantage-backlit-panel/",
+    "https://lsicorp.com/lighting/product/advantage-continuous-linear-acl3/",
+    "https://lsicorp.com/lighting/product/advantage-continuous-linear-recessed/",
+    "https://lsicorp.com/lighting/product/advantage-downlight/",
+    "https://lsicorp.com/lighting/product/advantage-garage-and-canopy/",
+    "https://lsicorp.com/lighting/product/advantage-high-bay/",
+    "https://lsicorp.com/lighting/product/advantage-led-wraparound/",
+    "https://lsicorp.com/lighting/product/advantage-linear/",
+    "https://lsicorp.com/lighting/product/advantage-low-profile-troffer/"
+  ]
+}

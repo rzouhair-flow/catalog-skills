@@ -1,0 +1,73 @@
+{
+ "site": "https://www.phd-mfg.com",
+ "pages": 4,
+ "unmatched_pages": [],
+ "variants": {
+  "product": {
+   "pages": 4,
+   "fields": {
+    "name": "4/4",
+    "sku": "4/4",
+    "category": "4/4",
+    "image": "4/4",
+    "description": "4/4",
+    "spec_sheet": "4/4",
+    "installation": "0/4",
+    "certificate": "0/4",
+    "specs": "4/4"
+   }
+  }
+ },
+ "failing": {
+  "product.installation": [
+   {
+    "page": "https://www.phd-mfg.com/products/pipe-hangers-devices/band-hangers/copper-tubing-swivel-ring-hangers/",
+    "trace": [
+     "read FAIL no matching HTML value"
+    ]
+   },
+   {
+    "page": "https://www.phd-mfg.com/products/pipe-hangers-devices/band-hangers/swivel-ring-hangers/",
+    "trace": [
+     "read FAIL no matching HTML value"
+    ]
+   },
+   {
+    "page": "https://www.phd-mfg.com/products/pipe-hangers-devices/structural-attachments/welding-lugs/",
+    "trace": [
+     "read FAIL no matching HTML value"
+    ]
+   }
+  ],
+  "product.certificate": [
+   {
+    "page": "https://www.phd-mfg.com/products/pipe-hangers-devices/band-hangers/copper-tubing-swivel-ring-hangers/",
+    "trace": [
+     "read FAIL no matching HTML value"
+    ]
+   },
+   {
+    "page": "https://www.phd-mfg.com/products/pipe-hangers-devices/band-hangers/swivel-ring-hangers/",
+    "trace": [
+     "read FAIL no matching HTML value"
+    ]
+   },
+   {
+    "page": "https://www.phd-mfg.com/products/pipe-hangers-devices/structural-attachments/welding-lugs/",
+    "trace": [
+     "read FAIL no matching HTML value"
+    ]
+   }
+  ]
+ },
+ "missing_instructions": [],
+ "html_only": true,
+ "page_and_robots_requests": 0,
+ "stopped": "",
+ "unattempted": 0,
+ "families": {},
+ "parts_with_parent": 0,
+ "spec_sources": {
+  "linked_spec_sheet_unproven": 4
+ }
+}

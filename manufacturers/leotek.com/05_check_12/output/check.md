@@ -1,0 +1,1 @@
+pass (lighting lead p4: lines 0-11 = 12 check pages via capture.js batch 000: 12/12 200, desc 12/12, image 12/12, spec 12/12, install 9/12 (LEOLink EB01 IoT, EV + IL railroad crossing modules publish none), IES 4/4 lighting pages, cert 0/12 -> not published; 0 blocks at 2 s, 2 tabs)

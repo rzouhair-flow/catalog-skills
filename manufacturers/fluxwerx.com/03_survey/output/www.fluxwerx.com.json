@@ -1,0 +1,375 @@
+{
+  "site": "https://www.fluxwerx.com",
+  "surveyed": "2026-12-11",
+  "sample_size": 25,
+  "fetch_failures": {},
+  "product_url_marker": "/products/",
+  "page_kinds": {
+    "product": 30
+  },
+  "not_product_pages": {},
+  "family_pages": {
+    "count": 0,
+    "of": 30,
+    "examples": {}
+  },
+  "page_type": "js_app_shell",
+  "document_sections_seen": [
+    "Specification Sheets",
+    "Download",
+    "Downloads",
+    "Installation Documents",
+    "Other Files",
+    "Photometry Files",
+    "Resources",
+    "BIM/CAD Files"
+  ],
+  "site_furniture_documents": [
+    "https://www.fluxwerx.com/files/medias/file/original/57/6/revit-instructions.pdf",
+    "https://www.fluxwerx.com/files/medias/file/original/be/9/light-building-product-compliance-guide-fluxwerx.pdf",
+    "https://www.fluxwerx.com/files/view-file/supportfiles/47d3e20189fab6e786e9f518ddf10acb/261/locale_file/light-building-product-compliance-guide-fluxwerx&quot;,&quot;extension&quot;:&quot;pdf&quot;,&quot;is_remote&quot;:false,&quot;height&quot;:0,&quot;width&quot;:0,&quot;ratio&quot;:0,&quot;file_path&quot;:&quot;/example/files/medias/file/original/be/9/light-building-product-compliance-guide-fluxwerx.pdf",
+    "https://www.fluxwerx.com/files/view-file/supportfiles/565df718489dec06bf308a598799683b/33/locale_file/revit-instructions&quot;,&quot;extension&quot;:&quot;pdf&quot;,&quot;is_remote&quot;:false,&quot;height&quot;:0,&quot;width&quot;:0,&quot;ratio&quot;:0,&quot;file_path&quot;:&quot;/example/files/medias/file/original/57/6/revit-instructions.pdf"
+  ],
+  "site_furniture_routes": [],
+  "fields": {
+    "sku": {
+      "routes": [],
+      "coverage": "0/25",
+      "status": "not published",
+      "browser_instructions": "No orderable or series code on any page: no configurator block (.product-configurator-code absent 30/30), no part table; h1 = family name (Inbox, View). Ordering grammar only in the spec sheet. Never compose.",
+      "verify": "equals the code printed on the page heading or spec table, not a page id",
+      "pitfalls": [],
+      "not_available_when": "all products (30/30 sampled)",
+      "sku_kind": "not published"
+    },
+    "name": {
+      "routes": [
+        {
+          "type": "css",
+          "how": "h1",
+          "proof": "30/30",
+          "status": "proven",
+          "examples": [
+            {
+              "page": "https://www.fluxwerx.com/products/6/inbox",
+              "value": "Inbox"
+            },
+            {
+              "page": "https://www.fluxwerx.com/products/20/rails",
+              "value": "Rails"
+            },
+            {
+              "page": "https://www.fluxwerx.com/products/37/splice",
+              "value": "Splice"
+            }
+          ]
+        }
+      ],
+      "coverage": "25/25",
+      "status": "proven",
+      "browser_instructions": "",
+      "verify": "value present and belongs to this product",
+      "pitfalls": [],
+      "not_available_when": ""
+    },
+    "category": {
+      "routes": [],
+      "coverage": "0/25",
+      "status": "not published",
+      "browser_instructions": "Product type (Pendant/Recessed/Surface/Suspended/Wall) only in the site menu filter /products?spectype_214=..., not on the product page; no breadcrumb.",
+      "verify": "the page breadcrumb, without Home/Products",
+      "pitfalls": [],
+      "not_available_when": "all products (30/30 sampled)"
+    },
+    "image": {
+      "routes": [
+        {
+          "type": "css",
+          "how": "meta[property=\"og:image\"]@content",
+          "proof": "30/30",
+          "status": "proven",
+          "examples": [
+            {
+              "page": "https://www.fluxwerx.com/products/6/inbox",
+              "value": "https://www.fluxwerx.com/files/formats/large/b8/7/eff76_inbox-landing-page-normal-web-852x1052.jpg"
+            },
+            {
+              "page": "https://www.fluxwerx.com/products/20/rails",
+              "value": "https://www.fluxwerx.com/files/formats/large/a7/4/1acc4_rails-landing-page-normal-web-852x1052.jpg"
+            },
+            {
+              "page": "https://www.fluxwerx.com/products/37/splice",
+              "value": "https://www.fluxwerx.com/files/formats/large/7f/7/20e2f_splice-related.png"
+            }
+          ]
+        }
+      ],
+      "coverage": "25/25",
+      "status": "proven",
+      "browser_instructions": "",
+      "verify": "a product photo URL, not a logo or placeholder",
+      "pitfalls": [],
+      "not_available_when": ""
+    },
+    "specs": {
+      "routes": [
+        {
+          "type": "css",
+          "how": "<table> th/td pairs",
+          "proof": "30/30",
+          "status": "proven",
+          "examples": [
+            {
+              "page": "https://www.fluxwerx.com/products/6/inbox",
+              "value": "≥5 spec values"
+            },
+            {
+              "page": "https://www.fluxwerx.com/products/20/rails",
+              "value": "≥5 spec values"
+            },
+            {
+              "page": "https://www.fluxwerx.com/products/37/splice",
+              "value": "≥5 spec values"
+            }
+          ]
+        }
+      ],
+      "coverage": "25/25",
+      "status": "proven",
+      "browser_instructions": "First table on the page (not table.product-data-table, which is application layouts): CCT, Colour Accuracy, Efficacy, Outputs...",
+      "verify": "value present and belongs to this product",
+      "pitfalls": [],
+      "not_available_when": ""
+    },
+    "spec_sheet": {
+      "routes": [
+        {
+          "type": "page_state",
+          "how": "PDF in embedded JSON",
+          "proof": "30/30",
+          "status": "proven",
+          "examples": [
+            {
+              "page": "https://www.fluxwerx.com/products/6/inbox",
+              "value": "https://www.fluxwerx.com/files/view-file/supportfiles/64628a08b1362b8610bdd5cd312fa87c/521/locale_file/spec-fluxwerx-inbox-na-en&quot;,&quot;extension&quot;:&qu"
+            },
+            {
+              "page": "https://www.fluxwerx.com/products/20/rails",
+              "value": "https://www.fluxwerx.com/files/view-file/supportfiles/40ff9f577b01d96b7ce0d16ffdf31da4/101/locale_file/spec-fluxwerx-rails-na-en&quot;,&quot;extension&quot;:&qu"
+            },
+            {
+              "page": "https://www.fluxwerx.com/products/37/splice",
+              "value": "https://www.fluxwerx.com/files/view-file/supportfiles/255bbab5172bb20f954473d765fa401d/607/locale_file/spec-fluxwerx-splice-na-en&quot;,&quot;extension&quot;:&q"
+            }
+          ],
+          "label_variants": [
+            "&quot; &quot;webp&quot; &quot;",
+            "-fluxwerx-idc-drywall-na-en.pdf&quot; &quot;url&quot; &quot;",
+            "pec-fluxwerx-idc-grid-na-en.pdf&quot; &quot;url&quot; &quot;",
+            "luxwerx-idc-structure-na-en.pdf&quot; &quot;url&quot; &quot;",
+            "c-fluxwerx-idc-remote-na-en.pdf&quot; &quot;url&quot; &quot;"
+          ]
+        }
+      ],
+      "coverage": "25/25",
+      "status": "proven",
+      "browser_instructions": "Downloads JSON .js-files-support[data-initial-data] list[category=\"Specification Sheets\"].files[].file.url (/files/view-file/supportfiles/...; record only).",
+      "verify": "the PDF prints this product's code on a row with ratings (spec_resolve matcher); a family sheet must list this code",
+      "pitfalls": [],
+      "not_available_when": ""
+    },
+    "installation": {
+      "routes": [
+        {
+          "type": "page_state",
+          "how": "PDF in embedded JSON",
+          "proof": "30/30",
+          "status": "proven",
+          "examples": [
+            {
+              "page": "https://www.fluxwerx.com/products/6/inbox",
+              "value": "https://www.fluxwerx.com/files/view-file/supportfiles/594991d020feac0a8338c3002633df4f/190/locale_file/install-inbox-inboxmini&quot;,&quot;extension&quot;:&quot"
+            },
+            {
+              "page": "https://www.fluxwerx.com/products/20/rails",
+              "value": "https://www.fluxwerx.com/files/view-file/supportfiles/a22aa493aa2f53a04b6a5280b699b924/35/locale_file/install-drywall-flange-kit&quot;,&quot;extension&quot;:&qu"
+            },
+            {
+              "page": "https://www.fluxwerx.com/products/37/splice",
+              "value": "https://www.fluxwerx.com/files/view-file/supportfiles/27e5cccb25ea5659ebc1e6e011c1c103/614/locale_file/install-splice-fixture&quot;,&quot;extension&quot;:&quot;"
+            }
+          ],
+          "label_variants": [
+            "&quot; &quot;webp&quot; &quot;",
+            "29_ad/7/install-idc-drywall.pdf&quot; &quot;url&quot; &quot;",
+            "/install-drywall-flange-kit.pdf&quot; &quot;url&quot; &quot;",
+            "b/install-controls-recessed.pdf&quot; &quot;url&quot; &quot;",
+            "recess-structure-mount-encl.pdf&quot; &quot;url&quot; &quot;"
+          ]
+        }
+      ],
+      "coverage": "25/25",
+      "status": "proven",
+      "browser_instructions": "",
+      "verify": "value present and belongs to this product",
+      "pitfalls": [],
+      "not_available_when": ""
+    },
+    "manual": {
+      "routes": [],
+      "coverage": "0/25",
+      "status": "not published",
+      "browser_instructions": "No manual category in the downloads JSON; installation docs under Installation Documents.",
+      "verify": "value present and belongs to this product",
+      "pitfalls": [],
+      "not_available_when": "all products (30/30 sampled)"
+    },
+    "drawing_cad": {
+      "routes": [],
+      "coverage": "0/25",
+      "status": "partial",
+      "browser_instructions": "Downloads JSON .js-files-support[data-initial-data] list[category=\"BIM/CAD Files\"].files[].file.url (Revit). Record only.",
+      "verify": "value present and belongs to this product",
+      "pitfalls": [],
+      "not_available_when": "some products"
+    },
+    "certificate": {
+      "routes": [
+        {
+          "type": "page_state",
+          "how": "PDF in embedded JSON",
+          "proof": "7/30",
+          "status": "partial",
+          "examples": [
+            {
+              "page": "https://www.fluxwerx.com/products/17/profile-mini",
+              "value": "https://www.fluxwerx.com/files/view-file/supportfiles/ccfb1af45a83dcf8538acfe85f889f4e/310/locale_file/tm-6566-fluxwerx-compliance-report-na&quot;,&quot;extensi"
+            },
+            {
+              "page": "https://www.fluxwerx.com/products/2/fold",
+              "value": "https://www.fluxwerx.com/files/view-file/supportfiles/ccfb1af45a83dcf8538acfe85f889f4e/310/locale_file/tm-6566-fluxwerx-compliance-report-na&quot;,&quot;extensi"
+            },
+            {
+              "page": "https://www.fluxwerx.com/products/22/view",
+              "value": "https://www.fluxwerx.com/files/view-file/supportfiles/ccfb1af45a83dcf8538acfe85f889f4e/310/locale_file/tm-6566-fluxwerx-compliance-report-na&quot;,&quot;extensi"
+            }
+          ],
+          "label_variants": [
+            "uxwerx-compliance-report-na.pdf&quot; &quot;url&quot; &quot;",
+            "&quot; &quot;webp&quot; &quot;"
+          ]
+        }
+      ],
+      "coverage": "5/25",
+      "status": "partial",
+      "browser_instructions": "Downloads JSON group Other Files (compliance references); partial.",
+      "verify": "value present and belongs to this product",
+      "pitfalls": [],
+      "not_available_when": ""
+    },
+    "sds": {
+      "routes": [],
+      "coverage": "0/25",
+      "status": "not published",
+      "browser_instructions": "No SDS on this site.",
+      "verify": "value present and belongs to this product",
+      "pitfalls": [],
+      "not_available_when": "all products (30/30 sampled)"
+    },
+    "catalog": {
+      "routes": [
+        {
+          "type": "page_state",
+          "how": "PDF in embedded JSON",
+          "proof": "15/30",
+          "status": "partial",
+          "examples": [
+            {
+              "page": "https://www.fluxwerx.com/products/20/rails",
+              "value": "https://www.fluxwerx.com/files/view-file/supportfiles/f8fdc0ea3e3d690dc75320e5ae0a55a7/504/locale_file/rails-catalog-compressed-digital&quot;,&quot;extension&qu"
+            },
+            {
+              "page": "https://www.fluxwerx.com/products/37/splice",
+              "value": "https://www.fluxwerx.com/files/view-file/supportfiles/888254a45a427b734572375bbb6e4e31/613/locale_file/splice-by-fluxwerx-digital-catalogue&quot;,&quot;extensio"
+            },
+            {
+              "page": "https://www.fluxwerx.com/products/10/notch-1",
+              "value": "https://www.fluxwerx.com/files/view-file/supportfiles/516111fb3e799953876c6eb62e15bd92/508/locale_file/fluxwerx-notch-catalog-digital-spreads-compressed&quot;,&"
+            }
+          ],
+          "label_variants": [
+            "&quot; &quot;webp&quot; &quot;",
+            "brochure-spreads-compressed.pdf&quot; &quot;url&quot; &quot;",
+            "-digital-spreads-compressed.pdf&quot; &quot;url&quot; &quot;",
+            "profilemini-catalog-spreads.pdf&quot; &quot;url&quot; &quot;",
+            "oke-catalog-web-2020-update.pdf&quot; &quot;url&quot; &quot;"
+          ]
+        }
+      ],
+      "coverage": "13/25",
+      "status": "partial",
+      "browser_instructions": "Downloads JSON group Other Files (Lookbook / Digital Catalogue); partial.",
+      "verify": "value present and belongs to this product",
+      "pitfalls": [],
+      "not_available_when": ""
+    },
+    "lifecycle": {
+      "routes": [],
+      "coverage": "0/25",
+      "status": "not published",
+      "browser_instructions": "No discontinued tag on any page; menu lists current products only.",
+      "verify": "value present and belongs to this product",
+      "pitfalls": [],
+      "not_available_when": "all products (30/30 sampled)"
+    },
+    "children": {
+      "routes": [],
+      "coverage": "0/25",
+      "status": "not published",
+      "browser_instructions": "No child/part rows; configurable families.",
+      "verify": "every child code has its own row/page (family_explode)",
+      "pitfalls": [],
+      "not_available_when": "all products (30/30 sampled)"
+    },
+    "etim": {
+      "routes": [],
+      "coverage": "0/25",
+      "status": "not published",
+      "browser_instructions": "No ETIM on this site.",
+      "verify": "value present and belongs to this product",
+      "pitfalls": [],
+      "not_available_when": "all products (30/30 sampled)"
+    }
+  },
+  "rules": [
+    "Never compose or guess a URL: every value comes from a listed route or the browser instructions.",
+    "A route below 90% of the sample is partial: try the next route, then the browser instructions, then record not_available_when."
+  ],
+  "sample_urls": [
+    "https://www.fluxwerx.com/products/6/inbox",
+    "https://www.fluxwerx.com/products/20/rails",
+    "https://www.fluxwerx.com/products/37/splice",
+    "https://www.fluxwerx.com/products/21/transom",
+    "https://www.fluxwerx.com/products/10/notch-1",
+    "https://www.fluxwerx.com/products/17/profile-mini",
+    "https://www.fluxwerx.com/products/24/lines-onwall",
+    "https://www.fluxwerx.com/products/23/lines-cantilever",
+    "https://www.fluxwerx.com/products/8/loop-recessed",
+    "https://www.fluxwerx.com/products/18/profile-mini-frame",
+    "https://www.fluxwerx.com/products/36/speak-surface",
+    "https://www.fluxwerx.com/products/2/fold",
+    "https://www.fluxwerx.com/products/3/fold-spoke",
+    "https://www.fluxwerx.com/products/15/portal-surface",
+    "https://www.fluxwerx.com/products/7/lines-suspended",
+    "https://www.fluxwerx.com/products/13/portal-pendant",
+    "https://www.fluxwerx.com/products/33/speak-downlight",
+    "https://www.fluxwerx.com/products/11/notch-2",
+    "https://www.fluxwerx.com/products/35/speak-pendant",
+    "https://www.fluxwerx.com/products/5/hyphen-surface",
+    "https://www.fluxwerx.com/products/34/speak-multiple",
+    "https://www.fluxwerx.com/products/22/view",
+    "https://www.fluxwerx.com/products/4/hyphen-recessed",
+    "https://www.fluxwerx.com/products/9/loop-suspended",
+    "https://www.fluxwerx.com/products/16/profile"
+  ]
+}

@@ -1,0 +1,111 @@
+{
+ "site": "https://www.glpllc.co",
+ "learned": "2026-12-11 sample gap, playwright_proxy fixed proxy; learned from https://www.glpllc.co/products/p/2ba4-24-banner-arm",
+ "navigation": {
+  "start": [
+   "https://www.glpllc.co/products"
+  ],
+  "product_links": {
+   "do": "read",
+   "css": "a[href*=\"/products/p/\"]",
+   "attr": "href",
+   "all": true
+  },
+  "instructions": "Open the Products store listing and read each /products/p/ link. Verify the code in the product title.",
+  "not_products": [
+   "/cart",
+   "/account",
+   "/search"
+  ]
+ },
+ "variants": [
+  {
+   "name": "squarespace product",
+   "match": {
+    "url": "/products/p/",
+    "css": ".product-detail h1.product-title"
+   },
+   "fields": {
+    "sku": {
+     "instructions": "Read the code at the start of the product title (e.g. 2BA4-24 in '2BA4-24 Banner Arm').",
+     "steps": [
+      {
+       "do": "read",
+       "css": ".product-detail h1.product-title"
+      }
+     ]
+    },
+    "name": {
+     "instructions": "Read the product title.",
+     "steps": [
+      {
+       "do": "read",
+       "css": ".product-detail h1.product-title"
+      }
+     ]
+    },
+    "image": {
+     "instructions": "Read the first product gallery image (data-src).",
+     "steps": [
+      {
+       "do": "read",
+       "css": ".product-gallery-slides-item-image[data-src]",
+       "attr": "data-src"
+      }
+     ]
+    },
+    "description": {
+     "instructions": "Read the product excerpt under the title; on these pages it holds only a dimension line, not a description.",
+     "steps": [
+      {
+       "do": "read",
+       "css": ".product-detail .product-description.hidden-down-md"
+      }
+     ]
+    },
+    "spec_sheet": {
+     "instructions": "Links to PDF / spec sheet inside the product details block.",
+     "steps": [
+      {
+       "do": "read",
+       "css": "main a[href$=\".pdf\" i], main a:-soup-contains(\"Spec Sheet\"), main a:-soup-contains(\"Specification\")",
+       "attr": "href",
+       "all": true
+      }
+     ]
+    },
+    "install_guide": {
+     "instructions": "Links naming installation inside the product details block.",
+     "steps": [
+      {
+       "do": "read",
+       "css": "main a[href*=\"install\" i], main a:-soup-contains(\"Install\")",
+       "attr": "href",
+       "all": true
+      }
+     ]
+    },
+    "certificates": {
+     "instructions": "Links naming UL / certificate / RoHS inside the product details block.",
+     "steps": [
+      {
+       "do": "read",
+       "css": "main a[href*=\"cert\" i], main a:-soup-contains(\"Certificate\"), main a:-soup-contains(\"RoHS\"), main a:-soup-contains(\"UL Listed\")",
+       "attr": "href",
+       "all": true
+      }
+     ]
+    },
+    "lifecycle": {
+     "instructions": "Read the 'COMING SOON!' notice in the text block under the product.",
+     "steps": [
+      {
+       "do": "read",
+       "css": "main .sqs-html-content strong:-soup-contains(\"COMING SOON\")"
+      }
+     ]
+    }
+   }
+  }
+ ]
+}

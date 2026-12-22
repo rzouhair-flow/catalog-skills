@@ -1,0 +1,1 @@
+pass (Laravel product template: JSON-LD Product name/sku/description, og:image, h2 Features/Specifications/Finishes blocks, Downloads accordion #spec-sheets #ies #revit #instruction-sheets #literature #tech-info; fetch HTML = goto HTML (19/19 doc links on AVX, same on S10, LLM))

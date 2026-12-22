@@ -1,0 +1,34 @@
+# Secrets: never commit
+.env*
+*.token
+*.pem
+setup/answers.local.yaml
+
+# Work in progress and caches
+/runs/
+/catalog-data/
+/.playwright-mcp/
+.venv/
+__pycache__/
+.pytest_cache/
+.ruff_cache/
+.DS_Store
+
+# Outputs travel as data packs, not in git
+/manufacturers/*/*/output/*
+!/manufacturers/*/*/output/check.md
+!/manufacturers/*/03_survey/output/*.json
+!/manufacturers/*/04_playbook/output/*.json
+/manufacturers/**/*.csv
+/manufacturers/**/*.jsonl
+/deliverables/**/*.csv
+/deliverables/**/*.jsonl
+/deliverables/**/*.json
+/deliverables/**/*.zip
+/deliverables/**/*.xlsx
+
+# Private working records
+/_shared/firms/*
+!/_shared/firms/example-firm.md
+/deliverables/*/
+!/deliverables/_tools/

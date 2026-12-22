@@ -1,0 +1,298 @@
+{
+ "site": "https://www.lumenpulse.com",
+ "learned": "2026-12-11, lumenpulse ICM agent (sample gap-fill). Seeded from the 2026-12-10 lutron-small playbook (same LMPG platform as pacolighting.com). robots * Crawl-delay 300 -> rung 2: 362 sitemap product pages captured in the Playwright MCP browser (5 s gap), replayed --html-only from cache. Walk-through on cached HTML: 5668, 5099, 4023, 4020, 5754, 82 (controls) + 30-page survey sample.",
+ "navigation": {
+  "start": [
+   "https://www.lumenpulse.com/sitemap-lumenpulse.xml"
+  ],
+  "product_links": {
+   "do": "read",
+   "css": "a[href*='/products/']",
+   "attr": "href",
+   "all": true
+  },
+  "instructions": "sitemap.xml (XSL index) -> sitemap-lumenpulse.xml lists 362 /products/<id> (no slug; each 302s to /products/<id>/<slug>). The /products listing has no product links in HTML (JS from robots-disallowed /api/). Old ids (e.g. /products/1574/decorative-downlight-nio) 302 to new ids. Skip /fr/, /es/ and ?region= variants (page header region 'North America'). robots Crawl-delay 300: plain HTTP is not usable, use the browser at 5 s.",
+  "not_products": [
+   "/products?",
+   "/products/discovery",
+   "/projects",
+   "/applications",
+   "/company",
+   "/resources",
+   "/services",
+   "/fr/",
+   "/es/",
+   "?region="
+  ]
+ },
+ "variants": [
+  {
+   "name": "product",
+   "match": {
+    "css": "h1 .u-mr-1"
+   },
+   "children_kind": "configurable",
+   "fields": {
+    "sku": {
+     "steps": [
+      {
+       "do": "read",
+       "css": ".product-configurator-code h2",
+       "extract": "^\\s*([A-Z0-9][A-Z0-9/.]*)"
+      }
+     ],
+     "instructions": "Series code = first token of 'Your Product Code' in the Product Configurator (#configurator), e.g. LCRN-A-FD-__-__-... -> LCRN; single-code accessories print a full code (GESA120 1C TRACK SYSTEM -> GESA120). sku_kind series; never fill the blanks or compose a part.",
+     "verify": "equals the first token of the configurator code",
+     "sku_kind": "series",
+     "pitfalls": [
+      "embedded JSON 'catalog_number' is the form label 'Catalog Number'",
+      "series shared by sibling mounts (LCRN = every Recessed Nano page)"
+     ],
+     "not_available_when": "no configurator: discontinued products, controls/software pages (~78/362)"
+    },
+    "name": {
+     "steps": [
+      {
+       "do": "read",
+       "css": "h1 .u-mr-1"
+      }
+     ],
+     "instructions": "H1 first div (.u-mr-1), e.g. 'Lumencore Recessed Opticolor+ Nano Downlight'. The H1 also holds tags (Discontinued / DarkSky Approved / EZ Ship): read .u-mr-1 only.",
+     "verify": "equals <title> first part",
+     "pitfalls": [
+      "plain h1 text carries the tag text"
+     ],
+     "not_available_when": "never seen"
+    },
+    "description": {
+     "steps": [
+      {
+       "do": "read",
+       "css": ".product-details-section .content-wysiwyg"
+      }
+     ],
+     "instructions": "Text under the H2 tagline (.product-details-title) in the first .product-details-section. meta description is cut with '...'.",
+     "verify": "value present and belongs to this product",
+     "pitfalls": [
+      "meta/og description truncated"
+     ],
+     "not_available_when": "never seen"
+    },
+    "image": {
+     "steps": [
+      {
+       "do": "read",
+       "css": "meta[property='og:image']",
+       "attr": "content"
+      }
+     ],
+     "instructions": "og:image = hero photo (www.lumenpulse.com/files/formats/large/...). Record URL only.",
+     "verify": "a product photo, not the logo",
+     "pitfalls": [
+      "/media/ is robots-disallowed: record, never fetch"
+     ],
+     "not_available_when": "never seen"
+    },
+    "lifecycle": {
+     "steps": [
+      {
+       "do": "read",
+       "css": "h1 .tag--title",
+       "text": "Discontinued"
+      }
+     ],
+     "instructions": "Tag next to the H1: 'Discontinued' (77/362 pages). Other H1 tags ('DarkSky Approved', 'Available for EZ Ship (North America)') are not lifecycle. No tag = current.",
+     "verify": "text is 'Discontinued'",
+     "pitfalls": [
+      "discontinued pages stay in the sitemap"
+     ],
+     "not_available_when": "current products (~285/362)"
+    },
+    "family": {
+     "steps": [
+      {
+       "do": "read",
+       "css": "a.xb-block__link[href^='https://www.lumenpulse.com/']",
+       "attr": "href",
+       "all": true
+      }
+     ],
+     "instructions": "'Meet the Collection' tile near the top links the family landing page (e.g. https://www.lumenpulse.com/lumencore). Take that link as the parent family.",
+     "pitfalls": [
+      "other page-builder tiles (e.g. 'Explore Opticolor+') also use xb-block__link: keep the one under 'Meet the Collection'"
+     ],
+     "not_available_when": "343/362 pages have no 'Meet the Collection' tile"
+    },
+    "specs": {
+     "steps": [
+      {
+       "do": "read",
+       "css": "#spectypes_web .open-collapse",
+       "all": true
+      }
+     ],
+     "instructions": "Section 'Options' (anchor #options): collapsible groups 'Label (n)' followed by the n allowed values (e.g. 'Output (Nominal Lumens) (2): 700 lm, 1000 lm'). Strip the icon text 'keyboard_arrow_down'. These are option values, not one product's fixed specs.",
+     "verify": "value present and belongs to this product",
+     "pitfalls": [
+      "'Show More (k)' / 'Show Less' toggles appear in the text"
+     ],
+     "not_available_when": "controls/software pages (Lumentalk, Lumentouch, Pharos...) have no Options box"
+    },
+    "spec_sheet": {
+     "steps": [
+      {
+       "do": "read",
+       "css": ".js-files-support",
+       "attr": "data-initial-data",
+       "json_select": {
+        "groups": "list",
+        "label_key": "category",
+        "label": "^Specification Sheets$",
+        "items": "files",
+        "values": "file.url"
+       }
+      }
+     ],
+     "instructions": "Section 'Downloads' (#downloads, 'Product Documentation'). The list is JSON in the data-initial-data attribute of .js-files-support (list[].category, files[].title, files[].file.url). Category 'Specification Sheets': 'Complete Specsheet - Metric' (storage.googleapis.com/lumenpulse-medias/prod/document/products-<id>-specsheet-fullspecsheet-na-en-metric.pdf), 'Short Specsheet - Metric', cable/accessory sheets. The NA page lists Metric only (no Imperial link). Record only.",
+     "verify": "file name carries products-<this page id>-specsheet (accessory sheets excepted)",
+     "pitfalls": [
+      "accessory sheets (Jumper/Leader Cable) listed with the luminaire sheet"
+     ],
+     "not_available_when": "6/362"
+    },
+    "installation": {
+     "steps": [
+      {
+       "do": "read",
+       "css": ".js-files-support",
+       "attr": "data-initial-data",
+       "json_select": {
+        "groups": "list",
+        "label_key": "category",
+        "label": "^(Installation Instructions|Technical Files)$",
+        "items": "files",
+        "values": "file.url",
+        "item_key": "title",
+        "item_label": "^(?!(IES|LDT|Beacon IES|CAD|Revit|3DS|BIM|Lumenpulse on BIMsmith|Photometr|DXF|Sketch))"
+       }
+      }
+     ],
+     "instructions": "Section 'Downloads' (#downloads, 'Product Documentation'). The list is JSON in the data-initial-data attribute of .js-files-support (list[].category, files[].title, files[].file.url). Category 'Installation Instructions' (one per mount/installation type). lighting 2026-12-13: some pages (Lumencove XT 4937/4938/4939/5160/5161) put the guide under 'Technical Files' titled 'Installation Instructions': read both categories; item_label drops the Technical Files models/photometry (IES, LDT, CAD, Revit, 3DS, BIM), so every Installation Instructions item stays.",
+     "verify": "value present and belongs to this product",
+     "pitfalls": [],
+     "not_available_when": "~17/362"
+    },
+    "photometry": {
+     "steps": [
+      {
+       "do": "read",
+       "css": ".js-files-support",
+       "attr": "data-initial-data",
+       "json_select": {
+        "groups": "list",
+        "label_key": "category",
+        "label": "^Technical Files$",
+        "items": "files",
+        "values": "file.url",
+        "item_key": "title",
+        "item_label": "^(IES|ies|LDT|Beacon IES)"
+       }
+      }
+     ],
+     "instructions": "Section 'Downloads' (#downloads, 'Product Documentation'). The list is JSON in the data-initial-data attribute of .js-files-support (list[].category, files[].title, files[].file.url). Category 'Technical Files', items titled 'IES' / 'LDT' (ZIP).",
+     "verify": "value present and belongs to this product",
+     "pitfalls": [],
+     "not_available_when": "~70/362 (controls, accessories, discontinued)"
+    },
+    "drawing_cad": {
+     "steps": [
+      {
+       "do": "read",
+       "css": ".js-files-support",
+       "attr": "data-initial-data",
+       "json_select": {
+        "groups": "list",
+        "label_key": "category",
+        "label": "^Technical Files$",
+        "items": "files",
+        "values": "file.url",
+        "item_key": "title",
+        "item_label": "^(CAD|Revit|3DS)"
+       }
+      }
+     ],
+     "instructions": "Section 'Downloads' (#downloads, 'Product Documentation'). The list is JSON in the data-initial-data attribute of .js-files-support (list[].category, files[].title, files[].file.url). Category 'Technical Files', items 'CAD Drawing*', 'Revit (BIM)*', '3DS'.",
+     "verify": "value present and belongs to this product",
+     "pitfalls": [
+      "'Lumenpulse on BIMsmith Market' is an external link, not a file"
+     ],
+     "not_available_when": "~80/362"
+    },
+    "catalog": {
+     "steps": [
+      {
+       "do": "read",
+       "css": ".js-files-support",
+       "attr": "data-initial-data",
+       "json_select": {
+        "groups": "list",
+        "label_key": "category",
+        "label": "^Brochures$",
+        "items": "files",
+        "values": "file.url"
+       }
+      }
+     ],
+     "instructions": "Section 'Downloads' (#downloads, 'Product Documentation'). The list is JSON in the data-initial-data attribute of .js-files-support (list[].category, files[].title, files[].file.url). Category 'Brochures' (collection brochure, one pager).",
+     "verify": "value present and belongs to this product",
+     "pitfalls": [
+      "collection-wide brochure shared by siblings"
+     ],
+     "not_available_when": "~71/362"
+    },
+    "certificate": {
+     "steps": [
+      {
+       "do": "read",
+       "css": ".js-files-support",
+       "attr": "data-initial-data",
+       "json_select": {
+        "groups": "list",
+        "label_key": "category",
+        "label": "^Certifications$",
+        "items": "files",
+        "values": "file.url"
+       }
+      }
+     ],
+     "instructions": "Section 'Downloads' (#downloads, 'Product Documentation'). The list is JSON in the data-initial-data attribute of .js-files-support (list[].category, files[].title, files[].file.url). Category 'Certifications' (UL Certificate of Compliance, EU DoC).",
+     "verify": "value present and belongs to this product",
+     "pitfalls": [],
+     "not_available_when": "~40/362"
+    },
+    "other_docs": {
+     "steps": [
+      {
+       "do": "read",
+       "css": ".js-files-support",
+       "attr": "data-initial-data",
+       "json_select": {
+        "groups": "list",
+        "label_key": "category",
+        "label": "^(Related Documents|Reference Guides)$",
+        "items": "files",
+        "values": "file.url"
+       }
+      }
+     ],
+     "instructions": "Section 'Downloads' (#downloads, 'Product Documentation'). The list is JSON in the data-initial-data attribute of .js-files-support (list[].category, files[].title, files[].file.url). Categories 'Related Documents' / 'Reference Guides' (cable guides, optics reference, TM-30 guide).",
+     "verify": "value present",
+     "pitfalls": [
+      "mostly collection-wide guides"
+     ],
+     "not_available_when": "~30/362"
+    }
+   }
+  }
+ ]
+}

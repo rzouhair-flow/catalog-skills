@@ -1,0 +1,169 @@
+{
+ "site": "https://www.basor.com",
+ "pages": 6,
+ "unmatched_pages": [],
+ "variants": {
+  "family": {
+   "pages": 6,
+   "fields": {
+    "name": "6/6",
+    "sku": "6/6",
+    "children": "6/6",
+    "category": "5/6",
+    "image": "6/6",
+    "specs": "5/6",
+    "spec_sheet": "3/6",
+    "drawing_cad": "4/6",
+    "catalog": "0/6",
+    "installation": "0/6",
+    "certificate": "0/6",
+    "description": "0/6"
+   }
+  }
+ },
+ "failing": {
+  "family.spec_sheet": [
+   {
+    "page": "https://www.basor.com/ecatalogo/en/view/products/basorcanal_-_watertight/ct_gsp/accessories_ct_gsp/buprene_tape_jbp",
+    "trace": [
+     "read FAIL no matching HTML value"
+    ]
+   },
+   {
+    "page": "https://www.basor.com/ecatalogo/en/view/products/basorfil_-_wire_mesh_cable_trays/accesories_basorfil/conduits_exit_stb2",
+    "trace": [
+     "read FAIL no matching HTML value"
+    ]
+   },
+   {
+    "page": "https://www.basor.com/ecatalogo/en/view/results/mml",
+    "trace": [
+     "read FAIL no matching HTML value"
+    ]
+   }
+  ],
+  "family.catalog": [
+   {
+    "page": "https://www.basor.com/ecatalogo/en/view/products/basorcanal_-_watertight/ct_gsp/accessories_ct_gsp/buprene_tape_jbp",
+    "trace": [
+     "read FAIL no matching HTML value"
+    ]
+   },
+   {
+    "page": "https://www.basor.com/ecatalogo/en/view/products/basorfil_-_wire_mesh_cable_trays/accesories_basorfil/conduits_exit_stb2",
+    "trace": [
+     "read FAIL no matching HTML value"
+    ]
+   },
+   {
+    "page": "https://www.basor.com/ecatalogo/en/view/products/basorfil_-_wire_mesh_cable_trays/accesories_basorfil/foot_ground_pbf",
+    "trace": [
+     "read FAIL no matching HTML value"
+    ]
+   }
+  ],
+  "family.installation": [
+   {
+    "page": "https://www.basor.com/ecatalogo/en/view/products/basorcanal_-_watertight/ct_gsp/accessories_ct_gsp/buprene_tape_jbp",
+    "trace": [
+     "read FAIL no matching HTML value"
+    ]
+   },
+   {
+    "page": "https://www.basor.com/ecatalogo/en/view/products/basorfil_-_wire_mesh_cable_trays/accesories_basorfil/conduits_exit_stb2",
+    "trace": [
+     "read FAIL no matching HTML value"
+    ]
+   },
+   {
+    "page": "https://www.basor.com/ecatalogo/en/view/products/basorfil_-_wire_mesh_cable_trays/accesories_basorfil/foot_ground_pbf",
+    "trace": [
+     "read FAIL no matching HTML value"
+    ]
+   }
+  ],
+  "family.certificate": [
+   {
+    "page": "https://www.basor.com/ecatalogo/en/view/products/basorcanal_-_watertight/ct_gsp/accessories_ct_gsp/buprene_tape_jbp",
+    "trace": [
+     "read FAIL no matching HTML value"
+    ]
+   },
+   {
+    "page": "https://www.basor.com/ecatalogo/en/view/products/basorfil_-_wire_mesh_cable_trays/accesories_basorfil/conduits_exit_stb2",
+    "trace": [
+     "read FAIL no matching HTML value"
+    ]
+   },
+   {
+    "page": "https://www.basor.com/ecatalogo/en/view/products/basorfil_-_wire_mesh_cable_trays/accesories_basorfil/foot_ground_pbf",
+    "trace": [
+     "read FAIL no matching HTML value"
+    ]
+   }
+  ],
+  "family.description": [
+   {
+    "page": "https://www.basor.com/ecatalogo/en/view/products/basorcanal_-_watertight/ct_gsp/accessories_ct_gsp/buprene_tape_jbp",
+    "trace": [
+     "read FAIL no matching HTML value"
+    ]
+   },
+   {
+    "page": "https://www.basor.com/ecatalogo/en/view/products/basorfil_-_wire_mesh_cable_trays/accesories_basorfil/conduits_exit_stb2",
+    "trace": [
+     "read FAIL no matching HTML value"
+    ]
+   },
+   {
+    "page": "https://www.basor.com/ecatalogo/en/view/products/basorfil_-_wire_mesh_cable_trays/accesories_basorfil/foot_ground_pbf",
+    "trace": [
+     "read FAIL no matching HTML value"
+    ]
+   }
+  ],
+  "family.specs": [
+   {
+    "page": "https://www.basor.com/ecatalogo/en/view/products/basorfil_-_wire_mesh_cable_trays/accesories_basorfil/conduits_exit_stb2",
+    "trace": [
+     "read FAIL no matching HTML value"
+    ]
+   }
+  ],
+  "family.drawing_cad": [
+   {
+    "page": "https://www.basor.com/ecatalogo/en/view/products/basorfil_-_wire_mesh_cable_trays/accesories_basorfil/conduits_exit_stb2",
+    "trace": [
+     "read FAIL no matching HTML value"
+    ]
+   },
+   {
+    "page": "https://www.basor.com/ecatalogo/en/view/results/mml",
+    "trace": [
+     "read FAIL no matching HTML value"
+    ]
+   }
+  ],
+  "family.category": [
+   {
+    "page": "https://www.basor.com/ecatalogo/en/view/results/mml",
+    "trace": [
+     "read FAIL no matching HTML value"
+    ]
+   }
+  ]
+ },
+ "missing_instructions": [],
+ "html_only": true,
+ "page_and_robots_requests": 0,
+ "stopped": "",
+ "unattempted": 0,
+ "families": {
+  "listed": 6
+ },
+ "parts_with_parent": 0,
+ "spec_sources": {
+  "none": 3,
+  "linked_spec_sheet_unproven": 3
+ }
+}

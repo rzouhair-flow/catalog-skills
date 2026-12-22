@@ -1,0 +1,181 @@
+{
+  "site": "https://www.lutron.com",
+  "learned": "2026-12-10, lighting-icm lutron agent; shape copied from te.com (JSON-LD), rewritten from recipe 03_survey/output/www.lutron.com.json and the browser-captured HTML of the 30 surveyed pages + palladiom?sku=mwp-s-44w-sn (rung 2, Playwright MCP isolated context). Pages: learned.txt | 2026-12-13 lighting: description field added (Overview paragraph), proved on 12 cached pages.",
+  "navigation": {
+    "start": [
+      "https://www.lutron.com/us/en/sitemap.xml"
+    ],
+    "product_links": {
+      "do": "read",
+      "css": "loc",
+      "attr": "text",
+      "all": true
+    },
+    "instructions": "robots.txt names https://www.lutron.com/sitemap_index.xml, which lists /us/en/sitemap.xml (2,727 URLs). Product pages are the URLs with '?sku=' (2,439 in 56 families under /us/en/control/, /controls/, /lighting/, /window-treatments/). Each ?sku= URL is one orderable variant; the path without ?sku is the family. Never compose a ?sku= URL. The site root redirects to /uk/en from outside the US: use only the US URLs the sitemap lists. Ignore Region picker, Sign In, Request a Quote, Book a Tour and the OneTrust cookie banner.",
+    "not_products": [
+      "/us/en/articles/",
+      "/us/en/case-studies/",
+      "/us/en/applications/",
+      "/us/en/experience-lutron",
+      "/us/en/controls/systems/",
+      "/us/en/resources/"
+    ]
+  },
+  "variants": [
+    {
+      "name": "single_variant",
+      "match": {
+        "css": "script[type='application/ld+json']",
+        "text": "\"@type\"\\s*:\\s*\"Product\""
+      },
+      "fields": {
+        "sku": {
+          "steps": [
+            {
+              "do": "read",
+              "css": "script[type='application/ld+json']",
+              "text": "\"@type\":\\s*\"Product\"",
+              "attr": "text",
+              "extract": "\"sku\":\\s*\"([^\"]+)\""
+            }
+          ],
+          "instructions": "Under the H1 the page prints 'Model # <code>' on controls (dimmers, switches, fan controls, sensors, timers), e.g. 'Model # AYCL-153P-AL'. Keypads, remotes and Ketra/Lumaris fixtures show the code in the JSON-LD Product.sku (uppercase, e.g. HQWA-KP5-DN-AU) and in the page title in [brackets] on some pages. Take that code.",
+          "pitfalls": [
+            "window-treatments pages (shades, drapery, blinds) are configured, quote-only: Product.sku is a config slug like 'sivoia-wired-117-roman-shades', not a part code; keep it as page id only",
+            "the ?sku= slug in the URL can differ from the code: s30-downlight-trim?sku=s30-fx has Product.sku UN-S30A-TM5K",
+            "embedded page JSON 'sku' is the lowercase slug; do not use it",
+            "jsonld steps fail with --html-only (\"requires browser DOM\"): read the JSON-LD script text with extract instead"
+          ],
+          "verify": "equals the 'Model #' text when printed; uppercase; differs per page",
+          "not_available_when": "window-treatments pages: no part code published"
+        },
+        "name": {
+          "steps": [
+            {
+              "do": "read",
+              "css": "script[type='application/ld+json']",
+              "text": "\"@type\":\\s*\"Product\"",
+              "attr": "text",
+              "extract": "\"name\":\\s*\"((?:[^\"\\\\]|\\\\.)+)\",\\s*\"sku\""
+            }
+          ],
+          "instructions": "Page data product name, e.g. 'Ariadni / Toggler LED+ Dimmer Switch - [AYCL-153P-AL], 150W LED, Single Pole / 3-Way, LED+ | 150W'. The H1 is the shorter family name ('Ariadni/Toggler LED+ Dimmer'); use it when the page data name is missing.",
+          "pitfalls": [
+            "the long name embeds the code in [brackets] and the options; it is the variant name, keep as is",
+            "names can hold escaped inch marks (Lumaris 3\\\" Remodeler): the extract keeps the backslash; unescape when exporting"
+          ],
+          "not_available_when": ""
+        },
+        "description": {
+          "steps": [
+            {
+              "do": "read",
+              "css": "#product-details-overview-description p.description-content",
+              "attr": "text"
+            }
+          ],
+          "instructions": "Tab 'Overview', section 'Overview': the paragraph under the header (p.product-details__text.description-content inside #product-details-overview-description). Already in the page HTML (the 'Read More' button only unclamps it).",
+          "pitfalls": [
+            "JSON-LD Product.description and the WebSite JSON-LD are a site-wide boilerplate ('Create transformative experiences with Lutron's ...'); never use them",
+            "meta description is an SEO teaser ('Discover Lutron's ... Explore specs'), not the product text",
+            "text can carry &nbsp; between words; normalise whitespace"
+          ],
+          "not_available_when": ""
+        },
+        "image": {
+          "steps": [
+            {
+              "do": "read",
+              "css": "meta[property='og:image']",
+              "attr": "content"
+            }
+          ],
+          "instructions": "Main product photo at the top of the page; URL under https://assets.lutron.com/a/pdp/<family>/<file>.jpg. Record the URL, never download.",
+          "pitfalls": [
+            "og:image is the same photo as JSON-LD Product.image.url; the jsonld step needs a browser DOM and fails with --html-only"
+          ],
+          "not_available_when": ""
+        },
+        "specs": {
+          "steps": [
+            {
+              "do": "read",
+              "css": "div.tabular-view__row",
+              "attr": "text",
+              "all": true
+            }
+          ],
+          "instructions": "Under 'Product Details' open the tab 'Specifications & Documents' (its rows are already in the page HTML). Each row is a label (div.tabular-view__label, e.g. 'Color/Finish') and one or more values (div.tabular-view__value, e.g. 'Toggle Switch', 'Slide Dimmer'). Take every row label + values. 9-21 rows per page.",
+          "pitfalls": [
+            "a row can hold several values; keep them all",
+            "'Availability varies by country.' and the Regional Availability Notice modal are boilerplate, not specs"
+          ],
+          "not_available_when": ""
+        },
+        "spec_sheet": {
+          "steps": [
+            {
+              "do": "read",
+              "css": "a.link-with-icon__link[aria-label^='Open Spec Sheet']",
+              "attr": "href",
+              "all": true
+            }
+          ],
+          "instructions": "Tab 'Specifications & Documents', document list: the link labelled 'Spec Sheet' (PDF under https://assets.lutron.com/a/documents/, e.g. 369686.pdf). A second one may be labelled 'Spec Sheet#2'. Also shown as the card 'See the Spec Sheet'. Record the href only.",
+          "pitfalls": [
+            "'CSI Spec ...' links are .doc specifier texts, not the spec sheet",
+            "spec sheets are often family-wide (one PDF for all finishes)"
+          ],
+          "not_available_when": ""
+        },
+        "installation": {
+          "steps": [
+            {
+              "do": "read",
+              "css": "a.link-with-icon__link[aria-label^='Open Install Guide']",
+              "attr": "href",
+              "all": true
+            }
+          ],
+          "instructions": "Document list in 'Specifications & Documents' (also the 'Installation & Tools' section card 'Find Installation Guide'): link labelled 'Install Guide' (PDF under assets.lutron.com/a/documents/). Record the href only.",
+          "pitfalls": [],
+          "not_available_when": "about 1 in 3 pages (window treatments, some keypads) list no install guide"
+        },
+        "drawing_cad": {
+          "steps": [
+            {
+              "do": "read",
+              "css": "a.link-with-icon__link[aria-label^='Open CAD File'], a.link-with-icon__link[aria-label^='Open BIM']",
+              "attr": "href",
+              "all": true
+            }
+          ],
+          "instructions": "Document list: links labelled 'CAD File' (ZIP) or 'BIM'. Record the href, never download.",
+          "pitfalls": [
+            "a CAD ZIP can be a system-wide bundle (lutron_cad_homeworks_ivalo_by_zentek_v2.zip), not this product's drawing"
+          ],
+          "not_available_when": "only Ketra/Lumaris fixtures (lighting/*) publish CAD/BIM; controls and window treatments do not"
+        },
+        "catalog": {
+          "steps": [
+            {
+              "do": "read",
+              "css": "a.link-with-icon__link[aria-label^='Open Brochure'], a.link-with-icon__link[aria-label^='Open Selection Guide']",
+              "attr": "href",
+              "all": true
+            }
+          ],
+          "instructions": "Document list: links labelled 'Brochure/Sell Sheet' or 'Selection Guide'. Record the href only.",
+          "pitfalls": [],
+          "not_available_when": "mostly window-treatments pages (4/30 in the survey)"
+        }
+      }
+    }
+  ],
+  "notes": [
+    "Not published on product pages (survey 0/30): category (no breadcrumb or JSON-LD category; the sitemap path segment is the only grouping), manual, certificate, sds, lifecycle, etim.",
+    "Families: kind 'variants'. Each ?sku= page is one variant; siblings are the other ?sku= URLs of the same path in the sitemap (CONFIGURE selectors: Finish / Colors, Control Technology). No family table on the page.",
+    "IES files ('Open IES File document', 6/30, Ketra/Lumaris) and CSI Spec .doc links exist but have no field in this playbook shape (gap).",
+    "Host 403s plain HTTP (curl and engine); pages for replay come from the MCP browser (rung 2) via _tools/import_browser_pages.py."
+  ]
+}

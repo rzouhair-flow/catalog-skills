@@ -1,0 +1,554 @@
+{
+ "report": {
+  "site": "https://soleracorp.com",
+  "pages": 6,
+  "unmatched_pages": [],
+  "variants": {
+   "series": {
+    "pages": 6,
+    "fields": {
+     "sku": "6/6",
+     "name": "6/6",
+     "category": "6/6",
+     "description": "6/6",
+     "image": "6/6",
+     "specs": "6/6",
+     "spec_sheet": "6/6",
+     "installation": "3/6",
+     "drawing_cad": "5/6",
+     "catalog": "1/6"
+    }
+   }
+  },
+  "failing": {
+   "series.catalog": [
+    {
+     "page": "https://soleracorp.com/cedro.html",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    },
+    {
+     "page": "https://soleracorp.com/tic-tac-toe.html",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    },
+    {
+     "page": "https://soleracorp.com/zilla.html",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    }
+   ],
+   "series.installation": [
+    {
+     "page": "https://soleracorp.com/tic-tac-toe.html",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    },
+    {
+     "page": "https://soleracorp.com/bc.html",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    },
+    {
+     "page": "https://soleracorp.com/embassy.html",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    }
+   ],
+   "series.drawing_cad": [
+    {
+     "page": "https://soleracorp.com/embassy.html",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    }
+   ]
+  },
+  "missing_instructions": [],
+  "html_only": true,
+  "page_and_robots_requests": 0,
+  "stopped": "",
+  "unattempted": 0,
+  "families": {},
+  "parts_with_parent": 0,
+  "spec_sources": {
+   "linked_spec_sheet_unproven": 6
+  }
+ },
+ "results": [
+  {
+   "url": "https://soleracorp.com/cedro.html",
+   "variant": "series",
+   "children_kind": null,
+   "fields": {
+    "sku": [
+     "CEDRO"
+    ],
+    "name": [
+     "CEDRO"
+    ],
+    "category": [
+     "Exterior",
+     "Surface"
+    ],
+    "description": [
+     "Created to illuminate exterior spaces such building entrance ways, walls and other pedestrian scale walkways.",
+     "Luminaire housing consists of a rectangular aluminum prism with an opal acrylic lens on two sides. Suitable for wet location applications.",
+     "Specifiable highlights and options include:"
+    ],
+    "image": [
+     "https://soleracorp.com/images/luminaires/cedro.jpg"
+    ],
+    "specs": [
+     "Dimming",
+     "Tamperproof Hardware",
+     "Tamperproof Screws",
+     "Single Fuse",
+     "Deep Back Box",
+     "Remote Driver",
+     "RGBW programmable LEDs"
+    ],
+    "spec_sheet": [
+     "https://soleracorp.com/files/luminaires/cedro-093035.pdf"
+    ],
+    "installation": [
+     "https://soleracorp.com/files/luminaires/cedro-158778.pdf"
+    ],
+    "drawing_cad": [
+     "https://soleracorp.com/files/luminaires/cedro-550711.ies",
+     "https://soleracorp.com/files/luminaires/cedro-227791.ies",
+     "https://soleracorp.com/files/luminaires/cedro-366148.ies"
+    ],
+    "catalog": []
+   },
+   "trace": {
+    "sku": [
+     "read ok"
+    ],
+    "name": [
+     "read ok"
+    ],
+    "category": [
+     "read ok"
+    ],
+    "description": [
+     "read ok"
+    ],
+    "image": [
+     "read ok"
+    ],
+    "specs": [
+     "read ok"
+    ],
+    "spec_sheet": [
+     "read ok"
+    ],
+    "installation": [
+     "read ok"
+    ],
+    "drawing_cad": [
+     "read ok"
+    ],
+    "catalog": [
+     "read FAIL no matching HTML value"
+    ]
+   },
+   "spec_source": {
+    "source": "linked_spec_sheet_unproven",
+    "url": "https://soleracorp.com/files/luminaires/cedro-093035.pdf"
+   }
+  },
+  {
+   "url": "https://soleracorp.com/tic-tac-toe.html",
+   "variant": "series",
+   "children_kind": null,
+   "fields": {
+    "sku": [
+     "TIC-TAC-TOE"
+    ],
+    "name": [
+     "TIC-TAC-TOE"
+    ],
+    "category": [
+     "Interior",
+     "Surface"
+    ],
+    "description": [
+     "Designed for indoor spaces such as walls along hallways, lobbies, corridors, lounges, waiting areas.",
+     "Luminaire housing consists of fabricated aluminum frame with square cuts that lays over a white opal acrylic lens. There are 2 sizes to choose from and the depth is 4”.",
+     "Standard illumination is up & down light with front glow.",
+     "Specifiable highlights and options include:"
+    ],
+    "image": [
+     "https://soleracorp.com/images/luminaires/tic-tac-toe.jpg"
+    ],
+    "specs": [
+     "Dimming",
+     "Tamperproof Hardware & Screws",
+     "Varying lens colors and light patterns",
+     "Wet location option"
+    ],
+    "spec_sheet": [
+     "https://soleracorp.com/files/luminaires/tic-tac-toe-152601.pdf"
+    ],
+    "installation": [],
+    "drawing_cad": [
+     "https://soleracorp.com/files/luminaires/tic-tac-toe.ies",
+     "https://soleracorp.com/files/luminaires/tic-tac-toe-649087.ies"
+    ],
+    "catalog": []
+   },
+   "trace": {
+    "sku": [
+     "read ok"
+    ],
+    "name": [
+     "read ok"
+    ],
+    "category": [
+     "read ok"
+    ],
+    "description": [
+     "read ok"
+    ],
+    "image": [
+     "read ok"
+    ],
+    "specs": [
+     "read ok"
+    ],
+    "spec_sheet": [
+     "read ok"
+    ],
+    "installation": [
+     "read FAIL no matching HTML value"
+    ],
+    "drawing_cad": [
+     "read ok"
+    ],
+    "catalog": [
+     "read FAIL no matching HTML value"
+    ]
+   },
+   "spec_source": {
+    "source": "linked_spec_sheet_unproven",
+    "url": "https://soleracorp.com/files/luminaires/tic-tac-toe-152601.pdf"
+   }
+  },
+  {
+   "url": "https://soleracorp.com/bc.html",
+   "variant": "series",
+   "children_kind": null,
+   "fields": {
+    "sku": [
+     "BC"
+    ],
+    "name": [
+     "BC"
+    ],
+    "category": [
+     "Interior",
+     "Pendant"
+    ],
+    "description": [
+     "Created to illuminate interior spaces, especially areas with high ceilings. Examples include offices, lounges, unique rooms, entrances, mixed-use areas, and atria.",
+     "Luminaire housing is constructed of a cast aluminum frame and a spun aluminum hood. Select between three (3) different hood options, see spec sheet for more details.",
+     "Specifiable highlights and options include:"
+    ],
+    "image": [
+     "https://soleracorp.com/images/luminaires/bc-048358.jpg"
+    ],
+    "specs": [
+     "Dimming",
+     "Emergency Battery Backup",
+     "Ceiling mount - where luminaire secures flush to the ceiling surface"
+    ],
+    "spec_sheet": [
+     "https://soleracorp.com/files/luminaires/bc-661354.pdf"
+    ],
+    "installation": [],
+    "drawing_cad": [
+     "https://soleracorp.com/files/luminaires/bc-032345.ies",
+     "https://soleracorp.com/files/luminaires/bc-871339.ies",
+     "https://soleracorp.com/files/luminaires/bc-719330.ies"
+    ],
+    "catalog": [
+     "https://soleracorp.com/files/luminaires/bc-774096.pdf"
+    ]
+   },
+   "trace": {
+    "sku": [
+     "read ok"
+    ],
+    "name": [
+     "read ok"
+    ],
+    "category": [
+     "read ok"
+    ],
+    "description": [
+     "read ok"
+    ],
+    "image": [
+     "read ok"
+    ],
+    "specs": [
+     "read ok"
+    ],
+    "spec_sheet": [
+     "read ok"
+    ],
+    "installation": [
+     "read FAIL no matching HTML value"
+    ],
+    "drawing_cad": [
+     "read ok"
+    ],
+    "catalog": [
+     "read ok"
+    ]
+   },
+   "spec_source": {
+    "source": "linked_spec_sheet_unproven",
+    "url": "https://soleracorp.com/files/luminaires/bc-661354.pdf"
+   }
+  },
+  {
+   "url": "https://soleracorp.com/zilla.html",
+   "variant": "series",
+   "children_kind": null,
+   "fields": {
+    "sku": [
+     "ZILLA"
+    ],
+    "name": [
+     "ZILLA"
+    ],
+    "category": [
+     "Exterior",
+     "Surface"
+    ],
+    "description": [
+     "Created to illuminate exterior spaces such as pathways, building entry ways, walls, and other pedestrian walkways.",
+     "Luminaire housing is constructed of cast aluminum and is configured with an opal polycarbonate lens. Lens is at a 45-degree slant providing a directional angled beam. Suitable for wet location applications.",
+     "Specifiable highlights and options include:"
+    ],
+    "image": [
+     "https://soleracorp.com/images/luminaires/zilla.jpg"
+    ],
+    "specs": [
+     "Tamperproof Hardware",
+     "Tamperproof Screws"
+    ],
+    "spec_sheet": [
+     "https://soleracorp.com/files/luminaires/zilla-791720.pdf"
+    ],
+    "installation": [
+     "https://soleracorp.com/files/luminaires/zilla-692036.pdf"
+    ],
+    "drawing_cad": [
+     "https://soleracorp.com/files/luminaires/zilla.ies",
+     "https://soleracorp.com/files/luminaires/zilla-005127.ies",
+     "https://soleracorp.com/files/luminaires/zilla-758611.ies"
+    ],
+    "catalog": []
+   },
+   "trace": {
+    "sku": [
+     "read ok"
+    ],
+    "name": [
+     "read ok"
+    ],
+    "category": [
+     "read ok"
+    ],
+    "description": [
+     "read ok"
+    ],
+    "image": [
+     "read ok"
+    ],
+    "specs": [
+     "read ok"
+    ],
+    "spec_sheet": [
+     "read ok"
+    ],
+    "installation": [
+     "read ok"
+    ],
+    "drawing_cad": [
+     "read ok"
+    ],
+    "catalog": [
+     "read FAIL no matching HTML value"
+    ]
+   },
+   "spec_source": {
+    "source": "linked_spec_sheet_unproven",
+    "url": "https://soleracorp.com/files/luminaires/zilla-791720.pdf"
+   }
+  },
+  {
+   "url": "https://soleracorp.com/aurora.html",
+   "variant": "series",
+   "children_kind": null,
+   "fields": {
+    "sku": [
+     "AURORA"
+    ],
+    "name": [
+     "AURORA"
+    ],
+    "category": [
+     "Interior",
+     "Surface"
+    ],
+    "description": [
+     "Created to illuminate interior spaces such as corridors, hallways, entrances, unique rooms, and mixed-use areas.",
+     "Luminaire housing consists of an opal polycarbonate lens enveloped by a cast aluminum frame. Direct down and side light is standard. Faces can be closed for down light or side light only.",
+     "Specifiable highlights and options include:"
+    ],
+    "image": [
+     "https://soleracorp.com/images/luminaires/aurora.jpg"
+    ],
+    "specs": [
+     "Dimming",
+     "RGBW programmable LEDs",
+     "Mesh around lens for a subtle glow",
+     "Customizable dimensions",
+     "Different mounting arrangements"
+    ],
+    "spec_sheet": [
+     "https://soleracorp.com/files/luminaires/aurora-131588.pdf"
+    ],
+    "installation": [
+     "https://soleracorp.com/files/luminaires/aurora-143827.pdf"
+    ],
+    "drawing_cad": [
+     "https://soleracorp.com/files/luminaires/aurora-cm-139717.ies",
+     "https://soleracorp.com/files/luminaires/aurora-cm-532635.ies",
+     "https://soleracorp.com/files/luminaires/aurora-cm-519325.ies"
+    ],
+    "catalog": []
+   },
+   "trace": {
+    "sku": [
+     "read ok"
+    ],
+    "name": [
+     "read ok"
+    ],
+    "category": [
+     "read ok"
+    ],
+    "description": [
+     "read ok"
+    ],
+    "image": [
+     "read ok"
+    ],
+    "specs": [
+     "read ok"
+    ],
+    "spec_sheet": [
+     "read ok"
+    ],
+    "installation": [
+     "read ok"
+    ],
+    "drawing_cad": [
+     "read ok"
+    ],
+    "catalog": [
+     "read FAIL no matching HTML value"
+    ]
+   },
+   "spec_source": {
+    "source": "linked_spec_sheet_unproven",
+    "url": "https://soleracorp.com/files/luminaires/aurora-131588.pdf"
+   }
+  },
+  {
+   "url": "https://soleracorp.com/embassy.html",
+   "variant": "series",
+   "children_kind": null,
+   "fields": {
+    "sku": [
+     "EMBASSY"
+    ],
+    "name": [
+     "EMBASSY"
+    ],
+    "category": [
+     "Interior",
+     "Pendant"
+    ],
+    "description": [
+     "This is a square pendant. EMBASSY is created mainly as decorative addition to interior spaces such as lobbies, atria, lounges, unique rooms, mixed-use areas, and halls.",
+     "Luminaire housing consists of lightweight aluminum extrusion with smooth, sharp, defined corners featuring precise laser cut designs customizable to any shape, look, or inscription. Comes with silicone-sealed opal lens exuding an encompassing glow to highlight the unique design on the luminaire body.",
+     "Can be mounted as a single pendant or in clusters. Also available as wall-mount.",
+     "Specifiable highlights and options include:"
+    ],
+    "image": [
+     "https://soleracorp.com/images/luminaires/embassy.jpg"
+    ],
+    "specs": [
+     "Dimming",
+     "RGBW Programmable LEDs",
+     "Directional down light in addition to an encompassing glow for the 6-inch luminaire",
+     "Remote Driver"
+    ],
+    "spec_sheet": [
+     "https://soleracorp.com/files/luminaires/embassy.pdf"
+    ],
+    "installation": [],
+    "drawing_cad": [],
+    "catalog": []
+   },
+   "trace": {
+    "sku": [
+     "read ok"
+    ],
+    "name": [
+     "read ok"
+    ],
+    "category": [
+     "read ok"
+    ],
+    "description": [
+     "read ok"
+    ],
+    "image": [
+     "read ok"
+    ],
+    "specs": [
+     "read ok"
+    ],
+    "spec_sheet": [
+     "read ok"
+    ],
+    "installation": [
+     "read FAIL no matching HTML value"
+    ],
+    "drawing_cad": [
+     "read FAIL no matching HTML value"
+    ],
+    "catalog": [
+     "read FAIL no matching HTML value"
+    ]
+   },
+   "spec_source": {
+    "source": "linked_spec_sheet_unproven",
+    "url": "https://soleracorp.com/files/luminaires/embassy.pdf"
+   }
+  }
+ ]
+}

@@ -1,0 +1,216 @@
+{
+ "report": {
+  "site": "https://luxdynamics.com",
+  "pages": 3,
+  "unmatched_pages": [],
+  "variants": {
+   "series": {
+    "pages": 3,
+    "fields": {
+     "name": "3/3",
+     "sku": "3/3",
+     "spec_sheet": "3/3",
+     "installation": "3/3",
+     "photometry": "3/3"
+    }
+   }
+  },
+  "failing": {},
+  "missing_instructions": [],
+  "html_only": true,
+  "page_and_robots_requests": 0,
+  "stopped": "",
+  "unattempted": 0,
+  "families": {},
+  "parts_with_parent": 0,
+  "spec_sources": {
+   "linked_spec_sheet_unproven": 3
+  }
+ },
+ "results": [
+  {
+   "url": "https://luxdynamics.com/lit/",
+   "variant": "series",
+   "children_kind": null,
+   "fields": {
+    "name": [
+     "LIT"
+    ],
+    "sku": [
+     "LIT"
+    ],
+    "spec_sheet": [
+     "https://luxdynamics.com/wp-content/uploads/2025/02/LiT-Specification-Sheet.pdf"
+    ],
+    "installation": [
+     "https://luxdynamics.com/wp-content/uploads/2024/05/LiT_Installation-Instructions.pdf"
+    ],
+    "photometry": [
+     "https://luxdynamics.com/wp-content/uploads/2021/10/LiT-CRN-850-x.zip",
+     "https://luxdynamics.com/wp-content/uploads/2021/10/LiT-2-850-x.zip",
+     "https://luxdynamics.com/wp-content/uploads/2021/10/LiT-4-850-x.zip",
+     "https://luxdynamics.com/wp-content/uploads/2021/10/LiT-8-850-x.zip"
+    ]
+   },
+   "trace": {
+    "name": [
+     "read ok"
+    ],
+    "sku": [
+     "read ok"
+    ],
+    "spec_sheet": [
+     "read ok"
+    ],
+    "installation": [
+     "read ok"
+    ],
+    "photometry": [
+     "read ok"
+    ]
+   },
+   "spec_source": {
+    "source": "linked_spec_sheet_unproven",
+    "url": "https://luxdynamics.com/wp-content/uploads/2025/02/LiT-Specification-Sheet.pdf"
+   }
+  },
+  {
+   "url": "https://luxdynamics.com/ik10-series/",
+   "variant": "series",
+   "children_kind": null,
+   "fields": {
+    "name": [
+     "IK10+"
+    ],
+    "sku": [
+     "IK10+"
+    ],
+    "spec_sheet": [
+     "https://luxdynamics.com/wp-content/uploads/2026/12/IK10P-L-Series-Specification.pdf",
+     "https://luxdynamics.com/wp-content/uploads/2026/12/IK10P-E-Series_Specification.pdf"
+    ],
+    "installation": [
+     "https://luxdynamics.com/wp-content/uploads/2025/11/IK10-Installation_Instructions.pdf"
+    ],
+    "photometry": [
+     "https://luxdynamics.com/wp-content/uploads/2021/09/L-1-xx-850-2-x-CA-HO5.zip",
+     "https://luxdynamics.com/wp-content/uploads/2021/09/L-2-xx-850-2-x-CA-HO5_18K.zip",
+     "https://luxdynamics.com/wp-content/uploads/2021/09/L-2-xx-850-2-x-CA-HO5.zip",
+     "https://luxdynamics.com/wp-content/uploads/2021/09/L-3-xx-850-2-x-CA-HO5.zip",
+     "https://luxdynamics.com/wp-content/uploads/2021/09/L-4-xx-850-2-x-CA-HO5.zip",
+     "https://luxdynamics.com/wp-content/uploads/2021/09/L-5-xx-850-2-x-CA-HO5.zip",
+     "https://luxdynamics.com/wp-content/uploads/2021/09/L-6-xx-850-2-x-CA-HO5.zip",
+     "https://luxdynamics.com/wp-content/uploads/2021/09/L-7-xx-850-2-x-CA-HO5.zip",
+     "https://luxdynamics.com/wp-content/uploads/2021/09/L-8-xx-850-2-x-CA-HO5.zip",
+     "https://luxdynamics.com/wp-content/uploads/2021/09/L-1-xx-850-4-x-CA-HO5.zip",
+     "https://luxdynamics.com/wp-content/uploads/2021/10/L-2-xx-850-4-x-CA-HO5.zip",
+     "https://luxdynamics.com/wp-content/uploads/2021/09/L-3-xx-850-4-x-CA-HO5.zip",
+     "https://luxdynamics.com/wp-content/uploads/2021/09/L-4-xx-850-4-x-CA-HO5.zip",
+     "https://luxdynamics.com/wp-content/uploads/2021/09/L-5-xx-850-4-x-CA-HO5.zip",
+     "https://luxdynamics.com/wp-content/uploads/2021/09/L-6-xx-850-4-x-CA-HO5.zip",
+     "https://luxdynamics.com/wp-content/uploads/2021/09/L-7-xx-850-4-x-CA-HO5.zip",
+     "https://luxdynamics.com/wp-content/uploads/2021/09/L-8-TA-850-4-x-CA-HO5.zip",
+     "https://luxdynamics.com/wp-content/uploads/2026/04/L-1-SA-850-2-U10-N.zip",
+     "https://luxdynamics.com/wp-content/uploads/2026/04/L-2-SA-850-2-U10-N.zip",
+     "https://luxdynamics.com/wp-content/uploads/2026/04/L-3-SA-850-2-U10-N.zip",
+     "https://luxdynamics.com/wp-content/uploads/2026/04/L-1-SA-850-4-U10-N.zip",
+     "https://luxdynamics.com/wp-content/uploads/2026/04/L-2-SA-850-4-U10-N.zip",
+     "https://luxdynamics.com/wp-content/uploads/2026/04/L-3-SA-850-4-U10-N.zip",
+     "https://luxdynamics.com/wp-content/uploads/2021/09/E-1-xx-850-2-x-CA-HO5.zip",
+     "https://luxdynamics.com/wp-content/uploads/2021/09/E-2-xx-850-2-x-CA-HO5.zip",
+     "https://luxdynamics.com/wp-content/uploads/2021/09/E-3-xx-850-2-x-CA-HO5.zip",
+     "https://luxdynamics.com/wp-content/uploads/2021/09/E-4-xx-850-2-x-CA-HO5.zip",
+     "https://luxdynamics.com/wp-content/uploads/2021/09/E-5-xx-850-2-x-CA-HO5.zip",
+     "https://luxdynamics.com/wp-content/uploads/2021/09/E-6-xx-850-2-x-CA-HO5.zip",
+     "https://luxdynamics.com/wp-content/uploads/2021/09/E-7-xx-850-2-x-CA-HO5.zip",
+     "https://luxdynamics.com/wp-content/uploads/2021/09/E-8-xx-850-2-x-CA-HO5.zip",
+     "https://luxdynamics.com/wp-content/uploads/2021/09/E-9-xx-850-2-x-CA-HO5.zip",
+     "https://luxdynamics.com/wp-content/uploads/2021/09/E-10-xx-850-2-x-CA-HO5.zip",
+     "https://luxdynamics.com/wp-content/uploads/2021/09/E-11-xx-850-2-x-CA-HO5.zip",
+     "https://luxdynamics.com/wp-content/uploads/2021/09/E-12-xx-850-2-x-CA-HO5.zip",
+     "https://luxdynamics.com/wp-content/uploads/2021/09/E-1-xx-850-4-x-CA-HO5.zip",
+     "https://luxdynamics.com/wp-content/uploads/2021/09/E-2-xx-850-4-x-CA-HO5.zip",
+     "https://luxdynamics.com/wp-content/uploads/2021/09/E-3-xx-850-4-x-CA-HO5.zip",
+     "https://luxdynamics.com/wp-content/uploads/2021/09/E-4-xx-850-4-x-CA-HO5.zip",
+     "https://luxdynamics.com/wp-content/uploads/2021/09/E-5-xx-850-4-x-CA-HO5.zip",
+     "https://luxdynamics.com/wp-content/uploads/2021/09/E-6-xx-850-4-x-CA-HO5.zip",
+     "https://luxdynamics.com/wp-content/uploads/2021/09/E-7-xx-850-4-x-CA-HO5.zip",
+     "https://luxdynamics.com/wp-content/uploads/2021/09/E-8-xx-850-4-x-CA-HO5.zip",
+     "https://luxdynamics.com/wp-content/uploads/2021/09/E-9-xx-850-4-x-CA-HO5.zip",
+     "https://luxdynamics.com/wp-content/uploads/2021/09/E-10-xx-850-4-x-CA-HO5.zip",
+     "https://luxdynamics.com/wp-content/uploads/2021/09/E-11-xx-850-4-x-CA-HO5.zip",
+     "https://luxdynamics.com/wp-content/uploads/2021/09/E-12-xx-850-4-x-CA-HO5.zip"
+    ]
+   },
+   "trace": {
+    "name": [
+     "read ok"
+    ],
+    "sku": [
+     "read ok"
+    ],
+    "spec_sheet": [
+     "read ok"
+    ],
+    "installation": [
+     "read ok"
+    ],
+    "photometry": [
+     "read ok"
+    ]
+   },
+   "spec_source": {
+    "source": "linked_spec_sheet_unproven",
+    "url": "https://luxdynamics.com/wp-content/uploads/2026/12/IK10P-L-Series-Specification.pdf"
+   }
+  },
+  {
+   "url": "https://luxdynamics.com/wave-series/",
+   "variant": "series",
+   "children_kind": null,
+   "fields": {
+    "name": [
+     "WAVE+"
+    ],
+    "sku": [
+     "WAVE+"
+    ],
+    "spec_sheet": [
+     "https://luxdynamics.com/wp-content/uploads/2025/09/WAVE-Specification-Sheet-HO5.pdf"
+    ],
+    "installation": [
+     "https://luxdynamics.com/wp-content/uploads/2024/05/WAVE-Installation-Instructions.pdf"
+    ],
+    "photometry": [
+     "https://luxdynamics.com/wp-content/uploads/2021/10/WAVEP-1-840-U10-WSA1-DEF1.zip",
+     "https://luxdynamics.com/wp-content/uploads/2021/10/WAVEP-1-840-U10-WSA1.zip",
+     "https://luxdynamics.com/wp-content/uploads/2021/10/WAVEP-2-840-U10-WSA2-DEF2.zip",
+     "https://luxdynamics.com/wp-content/uploads/2021/10/WAVEP-2-840-U10-WSA2.zip",
+     "https://luxdynamics.com/wp-content/uploads/2021/10/WAVEP-4-840-U10-WSA4-DEF4.zip",
+     "https://luxdynamics.com/wp-content/uploads/2021/10/WAVEP-4-840-U10-WSA4.zip"
+    ]
+   },
+   "trace": {
+    "name": [
+     "read ok"
+    ],
+    "sku": [
+     "read ok"
+    ],
+    "spec_sheet": [
+     "read ok"
+    ],
+    "installation": [
+     "read ok"
+    ],
+    "photometry": [
+     "read ok"
+    ]
+   },
+   "spec_source": {
+    "source": "linked_spec_sheet_unproven",
+    "url": "https://luxdynamics.com/wp-content/uploads/2025/09/WAVE-Specification-Sheet-HO5.pdf"
+   }
+  }
+ ]
+}

@@ -1,0 +1,1 @@
+pass flagged: sku example_part_number (12/12 pages; sku/name/description/category/image/specs/spec_sheet 12/12, installation 10/12, drawing_cad 8/12, photometrics 7/12; 3 rounds: category moved off unstable breadcrumb, then matched singular "Category:")

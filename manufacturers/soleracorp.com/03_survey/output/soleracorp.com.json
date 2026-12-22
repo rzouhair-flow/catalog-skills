@@ -1,0 +1,364 @@
+{
+ "site": "https://soleracorp.com",
+ "surveyed": "2026-12-11",
+ "sample_size": 30,
+ "fetch_failures": {},
+ "product_url_marker": ".ip-r > h1 and .ipr-files (flat /<slug>.html; survey classified all 30 as \"other\", gap G2)",
+ "page_kinds": {
+  "product": 30
+ },
+ "not_product_pages": {},
+ "family_pages": {
+  "count": 0,
+  "of": 0,
+  "examples": {}
+ },
+ "page_type": "server_html",
+ "document_sections_seen": [],
+ "site_furniture_documents": [],
+ "site_furniture_routes": [],
+ "fields": {
+  "sku": {
+   "routes": [
+    {
+     "type": "css",
+     "how": ".ip-r > h1",
+     "proof": "30/30",
+     "status": "proven",
+     "examples": [
+      {
+       "page": "https://soleracorp.com/aurora.html",
+       "value": "AURORA"
+      },
+      {
+       "page": "https://soleracorp.com/axd-s.html",
+       "value": "AXD-S"
+      },
+      {
+       "page": "https://soleracorp.com/bc.html",
+       "value": "BC"
+      }
+     ]
+    }
+   ],
+   "coverage": "30/30",
+   "status": "proven",
+   "browser_instructions": "",
+   "verify": "equals the code printed on the page heading or spec table, not a page id",
+   "pitfalls": [
+    "no orderable code on any page: h1 is the series code (SRB-3-F, WND-1, AXD-S) or a series name (ROCK BOLLARD, OUTDOOR GLOBES); codes in IES file names (CEDRO-8W-LED-3000K-OPL.ies) are file names, never proof",
+    "h1 appears twice (title banner and .ip-r): read .ip-r > h1"
+   ],
+   "not_available_when": "every page: sku = printed series code (sku_kind series); orderable codes only in the spec sheet ordering grid",
+   "sku_kind": "series"
+  },
+  "name": {
+   "routes": [
+    {
+     "type": "css",
+     "how": ".ip-r > h1",
+     "proof": "30/30",
+     "status": "proven",
+     "examples": [
+      {
+       "page": "https://soleracorp.com/aurora.html",
+       "value": "AURORA"
+      },
+      {
+       "page": "https://soleracorp.com/axd-s.html",
+       "value": "AXD-S"
+      },
+      {
+       "page": "https://soleracorp.com/bc.html",
+       "value": "BC"
+      }
+     ]
+    }
+   ],
+   "coverage": "30/30",
+   "status": "proven",
+   "browser_instructions": "",
+   "verify": "value present and belongs to this product",
+   "pitfalls": [
+    "subtitle .ip-r > h2 is the mount type (Wall Mount, Bollard), not part of the name; empty on some pages (aurora)"
+   ],
+   "not_available_when": ""
+  },
+  "category": {
+   "routes": [
+    {
+     "type": "css",
+     "how": ".breadcrumbs a span",
+     "proof": "30/30",
+     "status": "proven",
+     "examples": [
+      {
+       "page": "https://soleracorp.com/aurora.html",
+       "value": "Luminaires > Interior > Surface > AURORA"
+      },
+      {
+       "page": "https://soleracorp.com/axd-s.html",
+       "value": "Luminaires > Exterior > Post Top/Pole Mount > AXD-S"
+      },
+      {
+       "page": "https://soleracorp.com/bc.html",
+       "value": "Luminaires > Interior > Pendant > BC"
+      }
+     ]
+    }
+   ],
+   "coverage": "30/30",
+   "status": "proven",
+   "browser_instructions": "",
+   "verify": "the page breadcrumb, without Home/Products",
+   "pitfalls": [
+    "breadcrumb starts with Luminaires and ends with the product itself: category = the middle items (Exterior > Surface)"
+   ],
+   "not_available_when": ""
+  },
+  "image": {
+   "routes": [
+    {
+     "type": "css",
+     "how": ".ip-gallery a.ipg-main@href",
+     "proof": "30/30",
+     "status": "proven",
+     "examples": [
+      {
+       "page": "https://soleracorp.com/aurora.html",
+       "value": "/images/luminaires/aurora.jpg"
+      },
+      {
+       "page": "https://soleracorp.com/axd-s.html",
+       "value": "/images/luminaires/axd-s.jpg"
+      },
+      {
+       "page": "https://soleracorp.com/bc.html",
+       "value": "/images/luminaires/bc-048358.jpg"
+      }
+     ]
+    }
+   ],
+   "coverage": "30/30",
+   "status": "proven",
+   "browser_instructions": "",
+   "verify": "a product photo URL, not a logo or placeholder",
+   "pitfalls": [
+    "relative /images/luminaires/<file>; some are .png placeholders such as discuss.png on sds.html"
+   ],
+   "not_available_when": ""
+  },
+  "specs": {
+   "routes": [
+    {
+     "type": "css",
+     "how": ".ip-r .ipr-descr li",
+     "proof": "27/30",
+     "status": "partial",
+     "examples": [
+      {
+       "page": "https://soleracorp.com/aurora.html",
+       "value": "Dimming > RGBW programmable LEDs > Mesh around lens for a subtle glow > Customizable dimensions > Different mounting arrangements"
+      },
+      {
+       "page": "https://soleracorp.com/axd-s.html",
+       "value": "Step Dimming > Motion Sensor > Trespass Cut Off > Tamperproof Hardware > Tamperproof Screws > Button Photocell > Single Fuse"
+      },
+      {
+       "page": "https://soleracorp.com/bc.html",
+       "value": "Dimming > Emergency Battery Backup > Ceiling mount - where luminaire secures flush to the ceiling surface"
+      }
+     ]
+    }
+   ],
+   "coverage": "27/30",
+   "status": "partial",
+   "browser_instructions": "Read the text block right of the photo (.ipr-descr): paragraphs + the bulleted options list.",
+   "verify": "value present and belongs to this product",
+   "pitfalls": [
+    "no spec table: bullets under \"Specifiable highlights and options include:\" are options; prose paragraphs above them; full specs only in the spec sheet PDF"
+   ],
+   "not_available_when": "prose only, no option bullets on about 1 in 6 pages (sample 27/30, 05 check 8/12: wedge-wm, mill, sox-bld, gm-bollard, jupiter-495, delta-rail, bases-and-poles-options)"
+  },
+  "spec_sheet": {
+   "routes": [
+    {
+     "type": "css",
+     "how": ".ipr-files a[href$=\".pdf\"]@href",
+     "proof": "30/30",
+     "status": "proven",
+     "examples": [
+      {
+       "page": "https://soleracorp.com/aurora.html",
+       "value": "/files/luminaires/aurora-131588.pdf"
+      },
+      {
+       "page": "https://soleracorp.com/axd-s.html",
+       "value": "/files/luminaires/axd-s-445746.pdf"
+      },
+      {
+       "page": "https://soleracorp.com/bc.html",
+       "value": "/files/luminaires/bc-661354.pdf"
+      }
+     ]
+    }
+   ],
+   "coverage": "30/30",
+   "status": "proven",
+   "browser_instructions": "",
+   "verify": "the PDF prints this product's code on a row with ratings (spec_resolve matcher); a family sheet must list this code",
+   "pitfalls": [
+    "the link text is always \"General Spec Sheet\"; title attr holds the file name; \"IES Files\", \"Installation instructions\", \"Brochures\" are popup anchors (#ies-popup etc.), not sheets"
+   ],
+   "not_available_when": ""
+  },
+  "installation": {
+   "routes": [
+    {
+     "type": "css",
+     "how": "#instruct-popup a[href]@href",
+     "proof": "2/30",
+     "status": "partial",
+     "examples": [
+      {
+       "page": "https://soleracorp.com/aurora.html",
+       "value": "/files/luminaires/aurora-143827.pdf"
+      },
+      {
+       "page": "https://soleracorp.com/zilla.html",
+       "value": "/files/luminaires/zilla-692036.pdf"
+      }
+     ]
+    }
+   ],
+   "coverage": "2/30",
+   "status": "partial",
+   "browser_instructions": "Button \"Installation instructions\" opens a popup; its links are in the static HTML div#instruct-popup.",
+   "verify": "value present and belongs to this product",
+   "pitfalls": [],
+   "not_available_when": "only pages with an \"Installation instructions\" button (2/30); the file sits in the #instruct-popup div in the static HTML"
+  },
+  "manual": {
+   "routes": [],
+   "coverage": "0/30",
+   "status": "not published",
+   "browser_instructions": "",
+   "verify": "value present and belongs to this product",
+   "pitfalls": [],
+   "not_available_when": "no manual documents; only spec sheet, IES, installation, brochure"
+  },
+  "drawing_cad": {
+   "routes": [],
+   "coverage": "0/30",
+   "status": "not published",
+   "browser_instructions": "",
+   "verify": "value present and belongs to this product",
+   "pitfalls": [],
+   "not_available_when": "no CAD/BIM links; IES photometry only (#ies-popup a.data-ies, a[download])"
+  },
+  "certificate": {
+   "routes": [],
+   "coverage": "0/30",
+   "status": "not published",
+   "browser_instructions": "",
+   "verify": "value present and belongs to this product",
+   "pitfalls": [],
+   "not_available_when": "no certificate links on product pages"
+  },
+  "sds": {
+   "routes": [],
+   "coverage": "0/30",
+   "status": "not published",
+   "browser_instructions": "",
+   "verify": "value present and belongs to this product",
+   "pitfalls": [],
+   "not_available_when": "no SDS"
+  },
+  "catalog": {
+   "routes": [
+    {
+     "type": "css",
+     "how": "#brochure-popup a[href]@href",
+     "proof": "1/30",
+     "status": "partial",
+     "examples": [
+      {
+       "page": "https://soleracorp.com/bc.html",
+       "value": "/files/luminaires/bc-774096.pdf"
+      }
+     ]
+    }
+   ],
+   "coverage": "1/30",
+   "status": "partial",
+   "browser_instructions": "Button \"Brochures\" opens a popup; links in div#brochure-popup.",
+   "verify": "value present and belongs to this product",
+   "pitfalls": [],
+   "not_available_when": "only pages with a \"Brochures\" button (1/30); links in div#brochure-popup"
+  },
+  "lifecycle": {
+   "routes": [],
+   "coverage": "0/30",
+   "status": "not published",
+   "browser_instructions": "",
+   "verify": "value present and belongs to this product",
+   "pitfalls": [],
+   "not_available_when": "no lifecycle/discontinued marker on pages"
+  },
+  "children": {
+   "routes": [],
+   "coverage": "0/30",
+   "status": "not published",
+   "browser_instructions": "",
+   "verify": "every child code has its own row/page (family_explode)",
+   "pitfalls": [],
+   "not_available_when": "series pages, no parts table; ordering grid only in the spec sheet"
+  },
+  "etim": {
+   "routes": [],
+   "coverage": "0/30",
+   "status": "not published",
+   "browser_instructions": "",
+   "verify": "value present and belongs to this product",
+   "pitfalls": [],
+   "not_available_when": "no ETIM code stated on pages"
+  }
+ },
+ "rules": [
+  "Never compose or guess a URL: every value comes from a listed route or the browser instructions.",
+  "A route below 90% of the sample is partial: try the next route, then the browser instructions, then record not_available_when."
+ ],
+ "sample_urls": [
+  "https://soleracorp.com/sqb-conc.html",
+  "https://soleracorp.com/axd-s.html",
+  "https://soleracorp.com/mrc.html",
+  "https://soleracorp.com/wedge-wm.html",
+  "https://soleracorp.com/torch.html",
+  "https://soleracorp.com/sox-bld.html",
+  "https://soleracorp.com/quard.html",
+  "https://soleracorp.com/tic-tac-toe.html",
+  "https://soleracorp.com/scss.html",
+  "https://soleracorp.com/lan.html",
+  "https://soleracorp.com/velo.html",
+  "https://soleracorp.com/embassy.html",
+  "https://soleracorp.com/outdoor-globes-612.html",
+  "https://soleracorp.com/zilla.html",
+  "https://soleracorp.com/comac.html",
+  "https://soleracorp.com/mill.html",
+  "https://soleracorp.com/erb-bld.html",
+  "https://soleracorp.com/rock-bollard.html",
+  "https://soleracorp.com/bc.html",
+  "https://soleracorp.com/sds.html",
+  "https://soleracorp.com/aurora.html",
+  "https://soleracorp.com/srbp-o.html",
+  "https://soleracorp.com/srb-3-f-464.html",
+  "https://soleracorp.com/sbk.html",
+  "https://soleracorp.com/froma.html",
+  "https://soleracorp.com/mar-430.html",
+  "https://soleracorp.com/otay.html",
+  "https://soleracorp.com/vela-bld.html",
+  "https://soleracorp.com/groove.html",
+  "https://soleracorp.com/wnd-1.html"
+ ],
+ "ies_route": "#ies-popup a.data-ies@href (IES photometry, 27/30; recorded as link only)"
+}

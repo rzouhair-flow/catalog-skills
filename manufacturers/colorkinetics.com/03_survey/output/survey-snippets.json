@@ -1,0 +1,22 @@
+{
+ "recipe": "manufacturers/colorkinetics.com/03_survey/output/www.docs.colorkinetics.com.json",
+ "sample": 29,
+ "page_type": "server_html",
+ "fields": {
+  "sku": "0/29 not_found_on_sample",
+  "name": "29/29 proven",
+  "category": "0/29 not_found_on_sample",
+  "image": "0/29 not_found_on_sample",
+  "specs": "13/29 partial",
+  "spec_sheet": "20/29 partial",
+  "installation": "24/29 partial",
+  "manual": "4/29 partial",
+  "drawing_cad": "18/29 partial",
+  "certificate": "20/29 partial",
+  "sds": "0/29 not_found_on_sample",
+  "catalog": "1/29 partial",
+  "lifecycle": "0/29 not_found_on_sample",
+  "children": "26/29 partial",
+  "etim": "0/29 not_found_on_sample"
+ }
+}

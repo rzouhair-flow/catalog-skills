@@ -1,0 +1,460 @@
+{
+ "site": "https://www.techlighting.com",
+ "surveyed": "2026-12-13",
+ "sample_size": 30,
+ "fetch_failures": [],
+ "product_url_marker": "/Products/",
+ "page_kinds": {
+  "product": 30
+ },
+ "not_product_pages": {},
+ "family_pages": {
+  "count": 3,
+  "of": 30,
+  "examples": {
+   "https://www.techlighting.com/Products/Fixtures/Outdoor-Wall-Sconces/Ash-16-Outdoor-Wall": {
+    "why": "children listed on page",
+    "how": "parts table (child_links)"
+   },
+   "https://www.techlighting.com/Products/Fixtures/Chandeliers/Linger-18-Light-Chandelier": {
+    "why": "children listed on page",
+    "how": "parts table (child_links)"
+   },
+   "https://www.techlighting.com/Products/Fixtures/Chandeliers/Belterra-38-Chandelier": {
+    "why": "children listed on page",
+    "how": "parts table (child_links)"
+   }
+  }
+ },
+ "page_type": "server_html",
+ "document_sections_seen": [],
+ "site_furniture_documents": [],
+ "site_furniture_routes": [],
+ "fields": {
+  "sku": {
+   "routes": [
+    {
+     "type": "css",
+     "how": "#buildDropDown input#skuPrefix@sku-part + input#system@sku-part + input#prodAbbr@sku-part (+ the only option of the Shape/Size select)",
+     "proof": "29/30 (hand walk-through of the browser-captured sample, fixed proxy, 2026-12-13)",
+     "status": "proven",
+     "examples": [
+      {
+       "page": "https://www.techlighting.com/Products/Fixtures/Chandeliers/Sedona-Double-Chandelier",
+       "value": "700SDNMPL2"
+      },
+      {
+       "page": "https://www.techlighting.com/Products/Fixtures/Floor/Klee-70-Floor-Lamp",
+       "value": "700PRTKLE70"
+      },
+      {
+       "page": "https://www.techlighting.com/Products/Fixtures/Bath-Collection/Esfera-Medium-Bath",
+       "value": "KWBA275"
+      }
+     ]
+    }
+   ],
+   "coverage": "29/30",
+   "status": "proven",
+   "browser_instructions": "",
+   "verify": "equals the code printed on the page heading or spec table, not a page id",
+   "pitfalls": [
+    "Item Builder builds the orderable part number from selects (finish, lamp, ...): the printed series code is TYPE+MODEL (e.g. 700BLT, KWBA275); full part numbers appear in instruction PDF names and application image names",
+    "ESSENCE light channels (/ESSENCE-Fixtures/) use another builder: sku empty on those pages"
+   ],
+   "not_available_when": "",
+   "sku_kind": "series"
+  },
+  "name": {
+   "routes": [
+    {
+     "type": "css",
+     "how": "h1",
+     "proof": "30/30",
+     "status": "proven",
+     "examples": [
+      {
+       "page": "https://www.techlighting.com/Products/Fixtures/Table/Karam-Large-Table-Lamp",
+       "value": "KARAM LARGE TABLE LAMP"
+      },
+      {
+       "page": "https://www.techlighting.com/Products/Fixtures/Wall-Monorail/Kable-Lite-Surface-Transformer-150W-Mag",
+       "value": "KABLE LITE SURFACE TRANSFORMER-150W MAG"
+      },
+      {
+       "page": "https://www.techlighting.com/Products/Fixtures/Flush-Mounts/Mara-Flush-Mount",
+       "value": "MARA FLUSH MOUNT"
+      }
+     ]
+    }
+   ],
+   "coverage": "30/30",
+   "status": "proven",
+   "browser_instructions": "",
+   "verify": "value present and belongs to this product",
+   "pitfalls": [],
+   "not_available_when": ""
+  },
+  "category": {
+   "routes": [
+    {
+     "type": "url",
+     "how": "path segment after /Products/Fixtures/ (Chandeliers, Line-Voltage-Pendants, Outdoor-Wall-Sconces ...)",
+     "proof": "30/30",
+     "status": "proven"
+    }
+   ],
+   "coverage": "30/30",
+   "status": "proven",
+   "browser_instructions": "",
+   "verify": "the page breadcrumb, without Home/Products",
+   "pitfalls": [],
+   "not_available_when": ""
+  },
+  "image": {
+   "routes": [
+    {
+     "type": "css",
+     "how": "first img[src*='/products/2013/large/'] not under /applications/ (host v1.techlighting.com or www); strip ?rand=",
+     "proof": "30/30 (hand walk-through of the browser-captured sample, fixed proxy, 2026-12-13)",
+     "status": "proven",
+     "examples": [
+      {
+       "page": "https://www.techlighting.com/Products/Fixtures/Chandeliers/Sedona-Double-Chandelier",
+       "value": "https://v1.techlighting.com/i//Configurator/4/products/2013/large/sedona_double_chan_clear_aged_brass.jpg"
+      },
+      {
+       "page": "https://www.techlighting.com/Products/Fixtures/Floor/Klee-70-Floor-Lamp",
+       "value": "https://v1.techlighting.com/i//Configurator/4/products/2013/large/klee_70_floor_lamp_polished_nickel___white_marble.jpg"
+      },
+      {
+       "page": "https://www.techlighting.com/Products/Fixtures/Bath-Collection/Esfera-Medium-Bath",
+       "value": "https://v1.techlighting.com/i//Configurator/4/products/2013/large/esfera_md_bath_natural_brass_off.jpg"
+      }
+     ]
+    }
+   ],
+   "coverage": "30/30",
+   "status": "proven",
+   "browser_instructions": "",
+   "verify": "a product photo URL, not a logo or placeholder",
+   "pitfalls": [
+    "no og:image; images under /applications/large/ are room scenes"
+   ],
+   "not_available_when": ""
+  },
+  "specs": {
+   "routes": [
+    {
+     "type": "css",
+     "how": "#collapse-lamping .card-body text (+ #collapse-description li features)",
+     "proof": "28/30",
+     "status": "proven",
+     "examples": [
+      {
+       "page": "https://www.techlighting.com/Products/Fixtures/Chandeliers/Sedona-Double-Chandelier",
+       "value": "Rated for up to (8) 60 watt max E26 medium based lamps (Lamps Not Included). LED includes (8) 3.5 watt, 2456 delivered lumens 2700K, medium base LED vintage radio lamps. Fixture provided with sixty inches of variable rigid stems (includes four 12\" stems & two 6\" stems). Ships with 9 inches of field-cuttable black cloth cord. Dimmable with most LED compatible ELV and TRIAC dimmers. Can be installed on a sloped ceiling up to 45°."
+      },
+      {
+       "page": "https://www.techlighting.com/Products/Fixtures/Floor/Klee-70-Floor-Lamp",
+       "value": "Includes 120-240 volt 22.2 watts, 1821.2 delivered lumens, 90 CRI 2700K LED module. Built-in three way dimming. Includes 6 feet of black cloth cord."
+      },
+      {
+       "page": "https://www.techlighting.com/Products/Fixtures/Bath-Collection/Esfera-Medium-Bath",
+       "value": "Includes 22.4 watt, 1925 delivered lumens, 2700K LED module. 120V Dimmable with most LED compatible ELV and TRIAC dimmers. 277V dimmable with 0-10V dimmers. Mounts horizontal only. Up or downlight. 120V or 277V."
+      }
+     ]
+    }
+   ],
+   "coverage": "28/30",
+   "status": "proven",
+   "browser_instructions": "",
+   "verify": "value present and belongs to this product",
+   "pitfalls": [],
+   "not_available_when": ""
+  },
+  "spec_sheet": {
+   "routes": [
+    {
+     "type": "css",
+     "how": "#collapse-downloads a named 'Spec Sheet' (/Products/Pdf?productId=<id>, server-generated PDF; some pages /Products/OpenPdf/<file>.pdf?type=s)",
+     "proof": "30/30 (hand walk-through of the browser-captured sample, fixed proxy, 2026-12-13)",
+     "status": "proven",
+     "examples": [
+      {
+       "page": "https://www.techlighting.com/Products/Fixtures/Chandeliers/Sedona-Double-Chandelier",
+       "value": "https://www.techlighting.com/Products/Pdf?productId=2724"
+      },
+      {
+       "page": "https://www.techlighting.com/Products/Fixtures/Floor/Klee-70-Floor-Lamp",
+       "value": "https://www.techlighting.com/Products/Pdf?productId=3425"
+      },
+      {
+       "page": "https://www.techlighting.com/Products/Fixtures/Bath-Collection/Esfera-Medium-Bath",
+       "value": "https://www.techlighting.com/Products/Pdf?productId=4039"
+      }
+     ]
+    }
+   ],
+   "coverage": "30/30",
+   "status": "proven",
+   "browser_instructions": "",
+   "verify": "the PDF prints this product's code on a row with ratings (spec_resolve matcher); a family sheet must list this code",
+   "pitfalls": [],
+   "not_available_when": ""
+  },
+  "installation": {
+   "routes": [
+    {
+     "type": "css",
+     "how": "#collapse-downloads a named 'Instructions' / '* Instructions' (/Products/OpenPdf/<file>.pdf?type=i)",
+     "proof": "30/30",
+     "status": "proven",
+     "examples": [
+      {
+       "page": "https://www.techlighting.com/Products/Fixtures/Table/Karam-Large-Table-Lamp",
+       "value": "https://www.techlighting.com/Products/OpenPdf/700PRTKRM24 700PRTKRM.pdf?type=i&rand=5153807"
+      },
+      {
+       "page": "https://www.techlighting.com/Products/Fixtures/Wall-Monorail/Kable-Lite-Surface-Transformer-150W-Mag",
+       "value": "https://www.techlighting.com/Products/OpenPdf/Dual Feed Surface Transformer_700SRT.pdf?type=i&rand=9360018"
+      },
+      {
+       "page": "https://www.techlighting.com/Products/Fixtures/Flush-Mounts/Mara-Flush-Mount",
+       "value": "https://www.techlighting.com/Products/OpenPdf/700FMMRA.pdf?type=i&rand=7971534"
+      }
+     ],
+     "label_variants": [
+      "Instructions",
+      "Factory Assemble Surface Instructions",
+      "Field Assembled Surface Instructions"
+     ]
+    },
+    {
+     "type": "page_state",
+     "how": "PDF in embedded JSON",
+     "proof": "2/30",
+     "status": "partial",
+     "examples": [
+      {
+       "page": "https://www.techlighting.com/Products/Fixtures/Unilume-LED-Accent-And-Task/Unilume-LED-Slimline",
+       "value": "https://Tech/documents/dimmers/Unilume-LED-Slimline.pdf"
+      },
+      {
+       "page": "https://www.techlighting.com/Products/Fixtures/Chandeliers/Turret-6-Light-Chandelier",
+       "value": "https://Tech/documents/brochures/Turret-6-Light-Chandelier.pdf"
+      }
+     ],
+     "label_variants": [
+      "/700UCF.pdf?type=i&rand=2005922'>Instructions</a><a href='/i",
+      "00TRSSC.pdf?type=i&rand=3669344'>Instructions</a><a href='/i"
+     ]
+    }
+   ],
+   "coverage": "30/30",
+   "status": "proven",
+   "browser_instructions": "",
+   "verify": "value present and belongs to this product",
+   "pitfalls": [],
+   "not_available_when": ""
+  },
+  "manual": {
+   "routes": [],
+   "coverage": "0/30",
+   "status": "not published",
+   "browser_instructions": "",
+   "verify": "value present and belongs to this product",
+   "pitfalls": [],
+   "not_available_when": "",
+   "reason": "no manual beyond the Instructions PDF (30/30)"
+  },
+  "drawing_cad": {
+   "routes": [
+    {
+     "type": "css",
+     "how": "#collapse-downloads a named 'IES' (/i//Common/ies/*.zip); Revit, SketchUp, '2D & 3D CAD Block' zips beside it",
+     "proof": "17/30 IES (hand walk-through of the browser-captured sample, fixed proxy, 2026-12-13)",
+     "status": "partial",
+     "examples": [
+      {
+       "page": "https://www.techlighting.com/Products/Fixtures/Floor/Klee-70-Floor-Lamp",
+       "value": "https://www.techlighting.com/i//Common/ies/KLEE_70_FLOOR_LAMP.zip"
+      },
+      {
+       "page": "https://www.techlighting.com/Products/Fixtures/Bath-Collection/Esfera-Medium-Bath",
+       "value": "https://www.techlighting.com/i//Common/ies/Esfera_Medium_Bath.zip"
+      },
+      {
+       "page": "https://www.techlighting.com/Products/Fixtures/Flush-Mounts/Mara-Flush-Mount",
+       "value": "https://www.techlighting.com/i//Common/ies/Mara_Flush_Mount.zip"
+      }
+     ]
+    }
+   ],
+   "coverage": "17/30",
+   "status": "partial",
+   "browser_instructions": "",
+   "verify": "value present and belongs to this product",
+   "pitfalls": [],
+   "not_available_when": "decorative/hardware items without photometry (transformers, swag hooks, turnbuckles)"
+  },
+  "certificate": {
+   "routes": [],
+   "coverage": "0/30",
+   "status": "not published",
+   "browser_instructions": "",
+   "verify": "value present and belongs to this product",
+   "pitfalls": [],
+   "not_available_when": "",
+   "reason": "no certificate/UL/DLC document on 30/30 product pages"
+  },
+  "sds": {
+   "routes": [],
+   "coverage": "0/30",
+   "status": "not published",
+   "browser_instructions": "",
+   "verify": "value present and belongs to this product",
+   "pitfalls": [],
+   "not_available_when": "",
+   "reason": "no SDS on 30/30"
+  },
+  "catalog": {
+   "routes": [
+    {
+     "type": "css",
+     "how": "a[href*=\"/brochures/\"]",
+     "proof": "1/30",
+     "status": "partial",
+     "examples": [
+      {
+       "page": "https://www.techlighting.com/Products/Fixtures/Chandeliers/Turret-6-Light-Chandelier",
+       "value": "https://www.techlighting.com/i//Tech/documents/brochures/Turret-6-Light-Chandelier.pdf?rand=3669344"
+      }
+     ],
+     "label_variants": [
+      "Brochure"
+     ]
+    }
+   ],
+   "coverage": "1/30",
+   "status": "partial",
+   "browser_instructions": "",
+   "verify": "value present and belongs to this product",
+   "pitfalls": [],
+   "not_available_when": "",
+   "reason": "a 'Brochure' link in Downloads on 1/30 (Turret); full-line catalogs live on /Media/OnlineCatalog/* (11 in the sitemap)"
+  },
+  "lifecycle": {
+   "routes": [],
+   "coverage": "0/30",
+   "status": "not published",
+   "browser_instructions": "",
+   "verify": "value present and belongs to this product",
+   "pitfalls": [],
+   "not_available_when": "",
+   "reason": "no discontinued/lifecycle marker on 30/30"
+  },
+  "children": {
+   "routes": [
+    {
+     "type": "css",
+     "how": "parts table (child_links)",
+     "proof": "5/30",
+     "status": "partial",
+     "examples": [
+      {
+       "page": "https://www.techlighting.com/Products/Fixtures/Outdoor-Wall-Sconces/Ash-16-Outdoor-Wall",
+       "value": "3 parts"
+      },
+      {
+       "page": "https://www.techlighting.com/Products/Fixtures/Floor/Klee-70-Floor-Lamp",
+       "value": "1 parts"
+      },
+      {
+       "page": "https://www.techlighting.com/Products/Fixtures/Chandeliers/Linger-18-Light-Chandelier",
+       "value": "2 parts"
+      }
+     ]
+    }
+   ],
+   "coverage": "5/30",
+   "status": "partial",
+   "browser_instructions": "",
+   "verify": "every child code has its own row/page (family_explode)",
+   "pitfalls": [],
+   "not_available_when": ""
+  },
+  "etim": {
+   "routes": [],
+   "coverage": "0/30",
+   "status": "not published",
+   "browser_instructions": "",
+   "verify": "value present and belongs to this product",
+   "pitfalls": [],
+   "not_available_when": "",
+   "reason": "no ETIM data on the site"
+  },
+  "description": {
+   "routes": [
+    {
+     "type": "css",
+     "how": "#collapse-description .card-body text without its ul (ul = feature bullets; drop 'From the brand formerly known as Tech Lighting')",
+     "proof": "30/30",
+     "status": "proven",
+     "examples": [
+      {
+       "page": "https://www.techlighting.com/Products/Fixtures/Chandeliers/Sedona-Double-Chandelier",
+       "value": "The Sedona Double chandelier from VC Modern perhaps is best described as a deconstructed modern chandelier, where four glass orbs are each suspended from the sleek branchlike central hub via contrasting textured cloth covered cords to make a distinctly alluring visual statement. While each transparent clear or transparent smoke glass orb is perfectly spherical and smooth on the exterior surface, the interior surface features gradually thickening bands of glass which are artfully crafted by talented artisans to add alluring visual interest and dimension to your space. Whether you select the single, double or triple chandelier, you are sure to find a option perfect for your kitchen island lighting, dining room lighting or living room lighting application. Its two fully dimmable vintage tubular style LED lamping options are not only energy efficient, but also allow you to customize these pendant lights to your desired ambiance."
+      },
+      {
+       "page": "https://www.techlighting.com/Products/Fixtures/Floor/Klee-70-Floor-Lamp",
+       "value": "Klee 70 Table Lamp by Sean Lavin features a modern minimalist design with clean, geometric lines inspired by the Bauhaus movement. Designed with an integrated 3-step touch-dimmer to achieve your desired ambiance. Available in modern finishes. Complete the look with the full Klee Collection including a shorter Floor Lamp with pivoting head, Table Lamp, Wall Sconce and Chandelier."
+      },
+      {
+       "page": "https://www.techlighting.com/Products/Fixtures/Bath-Collection/Esfera-Medium-Bath",
+       "value": "The Esfera Medium Bath by Kelly Wearstler realizes the beauty of elemental materials and spatial symmetries. In an elevated exchange of visual textures and clarity of form, the transitional design of this piece is a modern portrait of the convergence of cylindrical multi-dimensional prisms as integral sources of light with simple, linear metal detailing."
+      }
+     ]
+    }
+   ],
+   "status": "proven",
+   "coverage": "30/30"
+  }
+ },
+ "rules": [
+  "Never compose or guess a URL: every value comes from a listed route or the browser instructions.",
+  "A route below 90% of the sample is partial: try the next route, then the browser instructions, then record not_available_when."
+ ],
+ "sample_urls": [
+  "https://www.techlighting.com/Products/Fixtures/Table/Karam-Large-Table-Lamp",
+  "https://www.techlighting.com/Products/Fixtures/Wall-Monorail/Kable-Lite-Surface-Transformer-150W-Mag",
+  "https://www.techlighting.com/Products/Fixtures/Flush-Mounts/Mara-Flush-Mount",
+  "https://www.techlighting.com/Products/Fixtures/Accessories/Line-voltage-Swag-Hook",
+  "https://www.techlighting.com/Products/Fixtures/ESSENCE-Fixtures/Surface-0808-Round",
+  "https://www.techlighting.com/Products/Fixtures/Line-Voltage-Pendants/Allea-Pendant",
+  "https://www.techlighting.com/Products/Fixtures/Kable-Lite/Kable-Lite-Soft-Turnbuckles",
+  "https://www.techlighting.com/Products/Fixtures/Unilume-LED-Accent-And-Task/Unilume-LED-Slimline",
+  "https://www.techlighting.com/Products/Fixtures/Outdoor-Wall-Sconces/Ash-16-Outdoor-Wall",
+  "https://www.techlighting.com/Products/Fixtures/Chandeliers/Turret-6-Light-Chandelier",
+  "https://www.techlighting.com/Products/Fixtures/Brox-Surface-Transformer/Brox-Remote-Transformer",
+  "https://www.techlighting.com/Products/Fixtures/Low-Voltage-Pendants/Seguro-Pendant",
+  "https://www.techlighting.com/Products/Fixtures/Bath-Collection/Esfera-Medium-Bath",
+  "https://www.techlighting.com/Products/Fixtures/Floor/Moneta-Medium-Rechargeable-Floor-Lamp",
+  "https://www.techlighting.com/Products/Fixtures/Wall-Collection/Dessau-8-Picture-Light",
+  "https://www.techlighting.com/Products/Fixtures/Monorail/MonoRail-4-Round-Direct-End-Power-Feed",
+  "https://www.techlighting.com/Products/Fixtures/Table/Fio-Accent-Table-Lamp",
+  "https://www.techlighting.com/Products/Fixtures/Flush-Mounts/Cerne-Medium-Flush",
+  "https://www.techlighting.com/Products/Fixtures/Line-Voltage-Pendants/Paravo-Pendant",
+  "https://www.techlighting.com/Products/Fixtures/Kable-Lite/Remote-Transformer-300W-Mag-12v",
+  "https://www.techlighting.com/Products/Fixtures/Chandeliers/Viaggio-Chandelier",
+  "https://www.techlighting.com/Products/Fixtures/Low-Voltage-Pendants/Selina-Pendant",
+  "https://www.techlighting.com/Products/Fixtures/Floor/Klee-70-Floor-Lamp",
+  "https://www.techlighting.com/Products/Fixtures/Wall-Collection/Fielle-Small-Sconce",
+  "https://www.techlighting.com/Products/Fixtures/Chandeliers/Linger-18-Light-Chandelier",
+  "https://www.techlighting.com/Products/Fixtures/Wall-Collection/Banda-13-Wall-Bath",
+  "https://www.techlighting.com/Products/Fixtures/Chandeliers/Helium-Small-5-Light-Chandelier",
+  "https://www.techlighting.com/Products/Fixtures/Wall-Collection/Joni-16-Wall",
+  "https://www.techlighting.com/Products/Fixtures/Chandeliers/Belterra-38-Chandelier",
+  "https://www.techlighting.com/Products/Fixtures/Chandeliers/Sedona-Double-Chandelier"
+ ]
+}

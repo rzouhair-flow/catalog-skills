@@ -1,0 +1,49 @@
+{
+ "site": "https://www.led-llc.com",
+ "pages": 2,
+ "unmatched_pages": [],
+ "variants": {
+  "uv_c_tower_family": {
+   "pages": 1,
+   "fields": {
+    "name": "1/1",
+    "sku": "1/1",
+    "children": "1/1",
+    "specs": "1/1",
+    "spec_sheet": "1/1",
+    "image": "0/1"
+   }
+  },
+  "t5_t8_glass_family": {
+   "pages": 1,
+   "fields": {
+    "name": "1/1",
+    "sku": "1/1",
+    "children": "1/1",
+    "specs": "1/1",
+    "spec_sheet": "1/1",
+    "image": "1/1"
+   }
+  }
+ },
+ "failing": {
+  "uv_c_tower_family.image": [
+   {
+    "page": "https://www.led-llc.com/lumicleanse-sample",
+    "trace": []
+   }
+  ]
+ },
+ "missing_instructions": [],
+ "html_only": true,
+ "page_and_robots_requests": 0,
+ "stopped": "",
+ "unattempted": 0,
+ "families": {
+  "listed": 2
+ },
+ "parts_with_parent": 0,
+ "spec_sources": {
+  "linked_spec_sheet_unproven": 2
+ }
+}

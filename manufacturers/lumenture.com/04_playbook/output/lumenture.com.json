@@ -1,0 +1,24 @@
+{
+  "site": "https://lumenture.com",
+  "learned": "2026-12-11, lumenture ICM agent (sample gap-fill), plain HTTP rung 1 (robots * empty Disallow, no Crawl-delay, DELAY 2). WordPress + Elementor, Yoast. Shape after paclights.com playbook (one variant, CSS reads). 12 product pages = family pages listing models with Spec Sheet / Instructions / IES buttons. Pages walked: /products/downlights/, /products/track-systems/k-beam/, /products/track-heads/t40/.",
+  "navigation": {
+    "start": ["https://lumenture.com/page-sitemap.xml"],
+    "product_links": {"do": "read", "css": "loc", "attr": "text", "all": true},
+    "instructions": "Yoast page-sitemap.xml: 12 /products/<category>/[<model>/] pages + /products/ (listing). The /products/ listing links /products/SDLA70/ (301 to /products/downlights/sdla70/)."
+  },
+  "variants": [
+    {
+      "name": "family",
+      "match": {"url": "/products/.+/$"},
+      "children_kind": "listed",
+      "fields": {
+        "name": {"steps": [{"do": "read", "css": "meta[property=\"og:title\"]", "attr": "content", "extract": "^(.+?)(?:\\s+[–|-]\\s+.*)?$"}], "instructions": "Page title (og:title) before the first ' – ', ' | ' or ' - ' (e.g. Downlights, T40 Track Fixtures, K-Beam, SDLA70 Sphere Downlight).", "verify": "matches the hero heading", "pitfalls": ["hero heading is h1 on some pages, h2 on others"], "not_available_when": "never seen"},
+        "category": {"steps": [{"do": "read", "css": "script[type=\"application/ld+json\"]", "extract": "\"position\":3,\"name\":\"([^\"]+)\""}], "instructions": "Yoast breadcrumb (JSON-LD BreadcrumbList): Home > Products > <category> [> <model>]: take position 3.", "verify": "category of the products menu", "pitfalls": [], "not_available_when": "never seen"},
+        "image": {"steps": [{"do": "read", "css": "meta[property=\"og:image\"]", "attr": "content"}], "instructions": "og:image (hero/banner image of the family page). Record URL only.", "verify": "image of this family", "pitfalls": ["banner image, may show several models"], "not_available_when": "never seen"},
+        "spec_sheet": {"steps": [{"do": "read", "css": "a.eael-creative-button[href$=\".pdf\"]:not([href*=\"nstruction\"])", "attr": "href", "all": true}], "instructions": "Downloads section: each model row's 'Spec Sheet' button (Lumenture-<MODEL>-<Family>.pdf). Ignore Instructions and IES. Record URLs only.", "verify": "sheet named for a model of this page", "pitfalls": ["one sheet per model on family pages"], "not_available_when": "never seen"},
+        "installation": {"steps": [{"do": "read", "css": "a[href*=\"nstruction\"]", "attr": "href", "all": true}], "instructions": "Downloads section: 'Instructions' buttons (…Installation-Instructions.pdf).", "verify": "installation PDF", "pitfalls": [], "not_available_when": "never seen"},
+        "children": {"steps": [{"do": "read", "css": "#downloads ~ section h4.elementor-heading-title", "all": true}], "instructions": "Downloads section (#downloads): h4 model code at the start of each model row (SDLA70, DL35 ... C70-220 Wall Mount). Listed codes only; never build codes.", "verify": "count equals the model rows", "pitfalls": ["pages without a #downloads section name models only in spec-sheet file names"], "not_available_when": "7/12 pages (track heads, multiples, wall washers, hallway, k-beam)"}
+      }
+    }
+  ]
+}

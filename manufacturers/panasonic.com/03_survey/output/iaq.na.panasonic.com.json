@@ -1,0 +1,309 @@
+{
+ "site": "https://iaq.na.panasonic.com",
+ "surveyed": "2026-12-11",
+ "sample_size": 1,
+ "fetch_failures": {},
+ "product_url_marker": "/contractor-packs/",
+ "page_kinds": {
+  "other": 5,
+  "product": 1
+ },
+ "not_product_pages": {
+  "https://iaq.na.panasonic.com/ventilation/accessories/whisperfresh-select-merv-13-filter": "other",
+  "https://iaq.na.panasonic.com/smart-controls/swidget/on-off-switch": "other",
+  "https://iaq.na.panasonic.com/ventilation/accessories/whisperfresh-select-merv-8-filter": "other",
+  "https://iaq.na.panasonic.com/ventilation/accessories/intelli-balance-100-merv-8-filter": "other",
+  "https://iaq.na.panasonic.com/ventilation/accessories/intelli-balance-100-merv-13-filter": "other"
+ },
+ "family_pages": {
+  "count": 0,
+  "of": 1,
+  "examples": {}
+ },
+ "page_type": "server_html",
+ "document_sections_seen": [
+  "Installation Manuals",
+  "Support",
+  "Featured Specs",
+  "Service Manuals"
+ ],
+ "site_furniture_documents": [],
+ "site_furniture_routes": [],
+ "fields": {
+  "sku": {
+   "routes": [
+    {
+     "type": "css",
+     "how": "tr row \"Model\" -> value cell",
+     "proof": "1/1",
+     "status": "proven",
+     "examples": [
+      {
+       "page": "https://iaq.na.panasonic.com/ventilation/contractor-packs/whispervalue-with-multi-speed-and-pick-a-flow-80-100-cfm",
+       "value": "FV-0510VSA1 + FV-0810VSSB1"
+      }
+     ]
+    }
+   ],
+   "coverage": "1/1",
+   "status": "proven",
+   "browser_instructions": "",
+   "verify": "equals the code printed on the page heading or spec table, not a page id",
+   "pitfalls": [],
+   "not_available_when": ""
+  },
+  "name": {
+   "routes": [
+    {
+     "type": "css",
+     "how": "h1",
+     "proof": "1/1",
+     "status": "proven",
+     "examples": [
+      {
+       "page": "https://iaq.na.panasonic.com/ventilation/contractor-packs/whispervalue-with-multi-speed-and-pick-a-flow-80-100-cfm",
+       "value": "WhisperValue® DC Fan with Multi-Speed and Pick-A-Flow®, 80/100 CFM - Contractor "
+      }
+     ]
+    }
+   ],
+   "coverage": "1/1",
+   "status": "proven",
+   "browser_instructions": "",
+   "verify": "value present and belongs to this product",
+   "pitfalls": [],
+   "not_available_when": ""
+  },
+  "category": {
+   "routes": [
+    {
+     "type": "css",
+     "how": "nav[class*=breadcrumb]",
+     "proof": "1/1",
+     "status": "proven",
+     "examples": [
+      {
+       "page": "https://iaq.na.panasonic.com/ventilation/contractor-packs/whispervalue-with-multi-speed-and-pick-a-flow-80-100-cfm",
+       "value": "Ventilation > Contractor packs > WhisperValue® DC Fan with Multi-Speed and Pick-A-Flow®, 80/100 CFM (Contractor Pack)"
+      }
+     ]
+    }
+   ],
+   "coverage": "1/1",
+   "status": "proven",
+   "browser_instructions": "",
+   "verify": "the page breadcrumb, without Home/Products",
+   "pitfalls": [],
+   "not_available_when": ""
+  },
+  "image": {
+   "routes": [],
+   "coverage": "0/1",
+   "status": "not_found_on_sample",
+   "browser_instructions": "",
+   "verify": "a product photo URL, not a logo or placeholder",
+   "pitfalls": [],
+   "not_available_when": ""
+  },
+  "specs": {
+   "routes": [
+    {
+     "type": "css",
+     "how": "<table> th/td pairs",
+     "proof": "1/1",
+     "status": "proven",
+     "examples": [
+      {
+       "page": "https://iaq.na.panasonic.com/ventilation/contractor-packs/whispervalue-with-multi-speed-and-pick-a-flow-80-100-cfm",
+       "value": "≥5 spec values"
+      }
+     ]
+    },
+    {
+     "type": "css",
+     "how": "table.product-detail__table tr (label, value)",
+     "proof": "1/1",
+     "status": "proven",
+     "examples": [
+      {
+       "page": "https://iaq.na.panasonic.com/ventilation/contractor-packs/whispervalue-with-multi-speed-and-pick-a-flow-80-100-cfm",
+       "value": "24 rows"
+      }
+     ]
+    }
+   ],
+   "coverage": "1/1",
+   "status": "proven",
+   "browser_instructions": "",
+   "verify": "value present and belongs to this product",
+   "pitfalls": [],
+   "not_available_when": ""
+  },
+  "spec_sheet": {
+   "routes": [
+    {
+     "type": "css",
+     "how": "a[href] under heading \"submittal sheet\"",
+     "proof": "1/1",
+     "status": "proven",
+     "examples": [
+      {
+       "page": "https://iaq.na.panasonic.com/ventilation/contractor-packs/whispervalue-with-multi-speed-and-pick-a-flow-80-100-cfm",
+       "value": "https://ftp.panasonic.com/ventilationfan/whispervalue/wv_FV-0510VSA1_FV-0810VSSB1_submittal.pdf"
+      }
+     ],
+     "label_variants": [
+      "Submittal Sheets --> FV-0810VSS1: FV-0510VSA1 + FV-0510VSSB1"
+     ]
+    }
+   ],
+   "coverage": "1/1",
+   "status": "proven",
+   "browser_instructions": "",
+   "verify": "the PDF prints this product's code on a row with ratings (spec_resolve matcher); a family sheet must list this code",
+   "pitfalls": [],
+   "not_available_when": ""
+  },
+  "installation": {
+   "routes": [
+    {
+     "type": "css",
+     "how": "a[href] under heading \"installation manual\"",
+     "proof": "1/1",
+     "status": "proven",
+     "examples": [
+      {
+       "page": "https://iaq.na.panasonic.com/ventilation/contractor-packs/whispervalue-with-multi-speed-and-pick-a-flow-80-100-cfm",
+       "value": "https://ftp.panasonic.com/ventilationfan/whispervalue/wvdc_en_install.pdf"
+      }
+     ],
+     "label_variants": [
+      "Installation Manuals --> FV-0510VSA1 + FV-0510VSSB1 Installa"
+     ]
+    }
+   ],
+   "coverage": "1/1",
+   "status": "proven",
+   "browser_instructions": "",
+   "verify": "value present and belongs to this product",
+   "pitfalls": [],
+   "not_available_when": ""
+  },
+  "manual": {
+   "routes": [
+    {
+     "type": "css",
+     "how": "a[href] under heading \"service manual\"",
+     "proof": "1/1",
+     "status": "proven",
+     "examples": [
+      {
+       "page": "https://iaq.na.panasonic.com/ventilation/contractor-packs/whispervalue-with-multi-speed-and-pick-a-flow-80-100-cfm",
+       "value": "https://ftp.panasonic.com/ventilationfan/whispervalue/FV-0810VSSAB1_sm.pdf"
+      }
+     ],
+     "label_variants": [
+      "Service Manuals --> FV-0510VSA1 + FV-0810VSSB1 Service Manua"
+     ]
+    }
+   ],
+   "coverage": "1/1",
+   "status": "proven",
+   "browser_instructions": "",
+   "verify": "value present and belongs to this product",
+   "pitfalls": [],
+   "not_available_when": ""
+  },
+  "drawing_cad": {
+   "routes": [],
+   "coverage": "0/1",
+   "status": "not_found_on_sample",
+   "browser_instructions": "",
+   "verify": "value present and belongs to this product",
+   "pitfalls": [],
+   "not_available_when": ""
+  },
+  "certificate": {
+   "routes": [],
+   "coverage": "0/1",
+   "status": "not_found_on_sample",
+   "browser_instructions": "",
+   "verify": "value present and belongs to this product",
+   "pitfalls": [],
+   "not_available_when": ""
+  },
+  "sds": {
+   "routes": [],
+   "coverage": "0/1",
+   "status": "not_found_on_sample",
+   "browser_instructions": "",
+   "verify": "value present and belongs to this product",
+   "pitfalls": [],
+   "not_available_when": ""
+  },
+  "catalog": {
+   "routes": [
+    {
+     "type": "css",
+     "how": "a[href] under heading \"catalog\"",
+     "proof": "1/1",
+     "status": "proven",
+     "examples": [
+      {
+       "page": "https://iaq.na.panasonic.com/ventilation/contractor-packs/whispervalue-with-multi-speed-and-pick-a-flow-80-100-cfm",
+       "value": "https://ftp.panasonic.com/ventilationfan/catalog/iaq_catalog.pdf"
+      }
+     ],
+     "label_variants": [
+      "Catalogs --> Ventilation and Indoor Air Quality Solutions"
+     ]
+    }
+   ],
+   "coverage": "1/1",
+   "status": "proven",
+   "browser_instructions": "",
+   "verify": "value present and belongs to this product",
+   "pitfalls": [],
+   "not_available_when": ""
+  },
+  "lifecycle": {
+   "routes": [],
+   "coverage": "0/1",
+   "status": "not_found_on_sample",
+   "browser_instructions": "",
+   "verify": "value present and belongs to this product",
+   "pitfalls": [],
+   "not_available_when": ""
+  },
+  "children": {
+   "routes": [],
+   "coverage": "0/1",
+   "status": "not_found_on_sample",
+   "browser_instructions": "",
+   "verify": "every child code has its own row/page (family_explode)",
+   "pitfalls": [],
+   "not_available_when": ""
+  },
+  "etim": {
+   "routes": [],
+   "coverage": "0/1",
+   "status": "not_found_on_sample",
+   "browser_instructions": "",
+   "verify": "value present and belongs to this product",
+   "pitfalls": [],
+   "not_available_when": ""
+  }
+ },
+ "rules": [
+  "Never compose or guess a URL: every value comes from a listed route or the browser instructions.",
+  "A route below 90% of the sample is partial: try the next route, then the browser instructions, then record not_available_when."
+ ],
+ "sample_urls": [
+  "https://iaq.na.panasonic.com/ventilation/accessories/whisperfresh-select-merv-13-filter",
+  "https://iaq.na.panasonic.com/ventilation/contractor-packs/whispervalue-with-multi-speed-and-pick-a-flow-80-100-cfm",
+  "https://iaq.na.panasonic.com/smart-controls/swidget/on-off-switch",
+  "https://iaq.na.panasonic.com/ventilation/accessories/whisperfresh-select-merv-8-filter",
+  "https://iaq.na.panasonic.com/ventilation/accessories/intelli-balance-100-merv-8-filter",
+  "https://iaq.na.panasonic.com/ventilation/accessories/intelli-balance-100-merv-13-filter"
+ ]
+}

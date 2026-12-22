@@ -1,0 +1,1 @@
+pass flagged: sku series (heading series code; 12/12 sku/name/category/image/spec_sheet, photometrics 10/12, installation 3/12, drawing_cad 2/12, catalog 0/12 = none listed on those pages; 2 rounds: SEPC-typo spec link fixed)

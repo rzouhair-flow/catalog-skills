@@ -1,0 +1,247 @@
+{
+ "site": "https://www.crestron.com",
+ "pages": 40,
+ "unmatched_pages": [],
+ "variants": {
+  "single_part": {
+   "pages": 40,
+   "fields": {
+    "sku": "40/40",
+    "factory_part_number": "36/40",
+    "name": "40/40",
+    "description": "39/40",
+    "category": "40/40",
+    "image": "34/40",
+    "spec_sheet": "40/40",
+    "specs": "34/40",
+    "installation": "24/40",
+    "manual": "27/40",
+    "drawing_cad": "19/40",
+    "certificate": "11/40",
+    "catalog": "5/40",
+    "lifecycle": "2/40",
+    "etim": "0/40"
+   }
+  }
+ },
+ "failing": {
+  "single_part.certificate": [
+   {
+    "page": "https://www.crestron.com/Products/Catalog/Lighting-and-Environmental/Shades/Power-Supplies/CSA-PWS40",
+    "trace": [
+     "read FAIL no matching HTML value"
+    ]
+   },
+   {
+    "page": "https://www.crestron.com/Products/Catalog/Lighting-and-Environmental/Cameo-International/Keypad-Buttons/CLWI-BTN-SM-ANTH_ENGRAVED",
+    "trace": [
+     "read FAIL no matching HTML value"
+    ]
+   },
+   {
+    "page": "https://www.crestron.com/Products/Catalog/Control-and-Management/Software/Programming-Commissioning/D3PRO",
+    "trace": [
+     "read FAIL no matching HTML value"
+    ]
+   }
+  ],
+  "single_part.catalog": [
+   {
+    "page": "https://www.crestron.com/Products/Catalog/Lighting-and-Environmental/Shades/Power-Supplies/CSA-PWS40",
+    "trace": [
+     "read FAIL no matching HTML value"
+    ]
+   },
+   {
+    "page": "https://www.crestron.com/Products/Catalog/Lighting-and-Environmental/Cameo-International/Keypad-Buttons/CLWI-BTN-SM-ANTH_ENGRAVED",
+    "trace": [
+     "read FAIL no matching HTML value"
+    ]
+   },
+   {
+    "page": "https://www.crestron.com/Products/Catalog/Lighting-and-Environmental/Horizon/Keystone-and-Receptacles/HZ2A-KEY4-W",
+    "trace": [
+     "read FAIL no matching HTML value"
+    ]
+   }
+  ],
+  "single_part.lifecycle": [
+   {
+    "page": "https://www.crestron.com/Products/Catalog/Lighting-and-Environmental/Shades/Power-Supplies/CSA-PWS40",
+    "trace": [
+     "read FAIL no matching HTML value"
+    ]
+   },
+   {
+    "page": "https://www.crestron.com/Products/Catalog/Lighting-and-Environmental/Cameo-International/Keypad-Buttons/CLWI-BTN-SM-ANTH_ENGRAVED",
+    "trace": [
+     "read FAIL no matching HTML value"
+    ]
+   },
+   {
+    "page": "https://www.crestron.com/Products/Catalog/Control-and-Management/Software/Programming-Commissioning/D3PRO",
+    "trace": [
+     "read FAIL no matching HTML value"
+    ]
+   }
+  ],
+  "single_part.etim": [
+   {
+    "page": "https://www.crestron.com/Products/Catalog/Lighting-and-Environmental/Shades/Power-Supplies/CSA-PWS40",
+    "trace": [
+     "read FAIL no matching HTML value"
+    ]
+   },
+   {
+    "page": "https://www.crestron.com/Products/Catalog/Lighting-and-Environmental/Cameo-International/Keypad-Buttons/CLWI-BTN-SM-ANTH_ENGRAVED",
+    "trace": [
+     "read FAIL no matching HTML value"
+    ]
+   },
+   {
+    "page": "https://www.crestron.com/Products/Catalog/Control-and-Management/Software/Programming-Commissioning/D3PRO",
+    "trace": [
+     "read FAIL no matching HTML value"
+    ]
+   }
+  ],
+  "single_part.image": [
+   {
+    "page": "https://www.crestron.com/Products/Catalog/Lighting-and-Environmental/Cameo-International/Keypad-Buttons/CLWI-BTN-SM-ANTH_ENGRAVED",
+    "trace": [
+     "read FAIL no matching HTML value"
+    ]
+   },
+   {
+    "page": "https://www.crestron.com/Products/Catalog/Control-and-Management/Software/Programming-Commissioning/D3PRO",
+    "trace": [
+     "read FAIL no matching HTML value"
+    ]
+   },
+   {
+    "page": "https://www.crestron.com/Products/Catalog/Lighting-and-Environmental/Integrated-Lighting-Systems/Cabinets-Enclosures/GLEX-FT-56-HC",
+    "trace": [
+     "read FAIL no matching HTML value"
+    ]
+   }
+  ],
+  "single_part.specs": [
+   {
+    "page": "https://www.crestron.com/Products/Catalog/Lighting-and-Environmental/Cameo-International/Keypad-Buttons/CLWI-BTN-SM-ANTH_ENGRAVED",
+    "trace": [
+     "read FAIL no matching HTML value"
+    ]
+   },
+   {
+    "page": "https://www.crestron.com/Products/Catalog/Lighting-and-Environmental/Shades/Power-Supply-Accessories/CSA-PWS-TBLOCK-3",
+    "trace": [
+     "read FAIL no matching HTML value"
+    ]
+   },
+   {
+    "page": "https://www.crestron.com/Products/Catalog/Lighting-and-Environmental/Shades/Samples/CSF-FABRIC-COLLECTION-HSHEER-2",
+    "trace": [
+     "read FAIL no matching HTML value"
+    ]
+   }
+  ],
+  "single_part.installation": [
+   {
+    "page": "https://www.crestron.com/Products/Catalog/Lighting-and-Environmental/Cameo-International/Keypad-Buttons/CLWI-BTN-SM-ANTH_ENGRAVED",
+    "trace": [
+     "read FAIL no matching HTML value"
+    ]
+   },
+   {
+    "page": "https://www.crestron.com/Products/Catalog/Control-and-Management/Software/Programming-Commissioning/D3PRO",
+    "trace": [
+     "read FAIL no matching HTML value"
+    ]
+   },
+   {
+    "page": "https://www.crestron.com/Products/Catalog/Lighting-and-Environmental/Integrated-Lighting-Systems/Cabinets-Enclosures/GLEX-FT-56-HC",
+    "trace": [
+     "read FAIL no matching HTML value"
+    ]
+   }
+  ],
+  "single_part.manual": [
+   {
+    "page": "https://www.crestron.com/Products/Catalog/Lighting-and-Environmental/Cameo-International/Keypad-Buttons/CLWI-BTN-SM-ANTH_ENGRAVED",
+    "trace": [
+     "read FAIL no matching HTML value"
+    ]
+   },
+   {
+    "page": "https://www.crestron.com/Products/Catalog/Control-and-Management/Software/Programming-Commissioning/D3PRO",
+    "trace": [
+     "read FAIL no matching HTML value"
+    ]
+   },
+   {
+    "page": "https://www.crestron.com/Products/Catalog/Lighting-and-Environmental/Integrated-Lighting-Systems/Cabinets-Enclosures/GLEX-FT-56-HC",
+    "trace": [
+     "read FAIL no matching HTML value"
+    ]
+   }
+  ],
+  "single_part.drawing_cad": [
+   {
+    "page": "https://www.crestron.com/Products/Catalog/Lighting-and-Environmental/Cameo-International/Keypad-Buttons/CLWI-BTN-SM-ANTH_ENGRAVED",
+    "trace": [
+     "read FAIL no matching HTML value"
+    ]
+   },
+   {
+    "page": "https://www.crestron.com/Products/Catalog/Control-and-Management/Software/Programming-Commissioning/D3PRO",
+    "trace": [
+     "read FAIL no matching HTML value"
+    ]
+   },
+   {
+    "page": "https://www.crestron.com/Products/Catalog/Lighting-and-Environmental/Horizon/Keypad-Buttons/HZ2-BTNS-1-BR-BLK-ENGRAVED",
+    "trace": [
+     "read FAIL no matching HTML value"
+    ]
+   }
+  ],
+  "single_part.factory_part_number": [
+   {
+    "page": "https://www.crestron.com/Products/Catalog/Control-and-Management/Software/Programming-Commissioning/D3PRO",
+    "trace": [
+     "read FAIL no matching HTML value"
+    ]
+   },
+   {
+    "page": "https://www.crestron.com/Products/Catalog/Accessories/Power-Supplies/Power-Packs/PW-2420RUL",
+    "trace": [
+     "read FAIL no matching HTML value"
+    ]
+   },
+   {
+    "page": "https://www.crestron.com/Products/Catalog/Lighting-and-Environmental/Shades/Hardware/CSS-ARCH3",
+    "trace": [
+     "read FAIL no matching HTML value"
+    ]
+   }
+  ],
+  "single_part.description": [
+   {
+    "page": "https://www.crestron.com/Products/Catalog/Lighting-and-Environmental/Integrated-Lighting-Systems/Accessories/GLA-ISP-4R-DC-RJ45A",
+    "trace": [
+     "read FAIL no matching HTML value"
+    ]
+   }
+  ]
+ },
+ "missing_instructions": [],
+ "html_only": true,
+ "page_and_robots_requests": 0,
+ "stopped": "",
+ "unattempted": 0,
+ "families": {},
+ "parts_with_parent": 0,
+ "spec_sources": {
+  "linked_spec_sheet_unproven": 40
+ }
+}

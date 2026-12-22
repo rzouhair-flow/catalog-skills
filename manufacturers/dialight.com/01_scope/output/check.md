@@ -1,0 +1,1 @@
+pass (lighting lead p2 2026-12-13: host www.dialight.com confirmed (59/59 family+category pages 200, Vigilant/SafeSite/DuroSite/ProSite lines); bot tier open (nginx + WP cache, no bot service, fetch 200 107/107 at 2 s); robots open except /readme.html; no REF -> full-site)

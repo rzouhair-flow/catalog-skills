@@ -1,0 +1,546 @@
+{
+ "report": {
+  "site": "https://www.luxxbox.com",
+  "pages": 6,
+  "unmatched_pages": [],
+  "variants": {
+   "product": {
+    "pages": 6,
+    "fields": {
+     "sku": "0/6",
+     "name": "6/6",
+     "category": "0/6",
+     "image": "6/6",
+     "spec_sheet": "5/6",
+     "installation": "5/6",
+     "manual": "5/6",
+     "photometry": "5/6",
+     "drawing_cad": "3/6",
+     "certificate": "5/6"
+    }
+   }
+  },
+  "failing": {
+   "product.sku": [
+    {
+     "page": "https://www.luxxbox.com/product/blade/",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    },
+    {
+     "page": "https://www.luxxbox.com/product/linea-mesh/",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    },
+    {
+     "page": "https://www.luxxbox.com/product/kurtain/",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    }
+   ],
+   "product.category": [
+    {
+     "page": "https://www.luxxbox.com/product/blade/",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    },
+    {
+     "page": "https://www.luxxbox.com/product/linea-mesh/",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    },
+    {
+     "page": "https://www.luxxbox.com/product/kurtain/",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    }
+   ],
+   "product.drawing_cad": [
+    {
+     "page": "https://www.luxxbox.com/product/blade/",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    },
+    {
+     "page": "https://www.luxxbox.com/product/linea-mesh/",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    },
+    {
+     "page": "https://www.luxxbox.com/product/adhesive-tape/",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    }
+   ],
+   "product.spec_sheet": [
+    {
+     "page": "https://www.luxxbox.com/product/adhesive-tape/",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    }
+   ],
+   "product.installation": [
+    {
+     "page": "https://www.luxxbox.com/product/adhesive-tape/",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    }
+   ],
+   "product.manual": [
+    {
+     "page": "https://www.luxxbox.com/product/adhesive-tape/",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    }
+   ],
+   "product.photometry": [
+    {
+     "page": "https://www.luxxbox.com/product/adhesive-tape/",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    }
+   ],
+   "product.certificate": [
+    {
+     "page": "https://www.luxxbox.com/product/adhesive-tape/",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    }
+   ]
+  },
+  "missing_instructions": [],
+  "html_only": true,
+  "page_and_robots_requests": 0,
+  "stopped": "",
+  "unattempted": 0,
+  "families": {},
+  "parts_with_parent": 0,
+  "spec_sources": {
+   "linked_spec_sheet_unproven": 5,
+   "none": 1
+  }
+ },
+ "results": [
+  {
+   "url": "https://www.luxxbox.com/product/blade/",
+   "variant": "product",
+   "children_kind": null,
+   "fields": {
+    "sku": [],
+    "name": [
+     "Blade"
+    ],
+    "category": [],
+    "image": [
+     "https://www.luxxbox.com/wp-content/uploads/2020/07/LX-BL-00.0-768x768.png"
+    ],
+    "spec_sheet": [
+     "https://www.luxxbox.com/wp-content/uploads/2024/09/LX-Blade-Spec-Sheet.pdf"
+    ],
+    "installation": [
+     "https://www.luxxbox.com/wp-content/uploads/2022/10/Luxxbox-Master-Installation-Instructions-Universal.pdf",
+     "https://www.luxxbox.com/wp-content/uploads/2022/10/Luxxbox-Master-Installation-Instructions-Global.pdf"
+    ],
+    "manual": [
+     "https://www.luxxbox.com/wp-content/uploads/2021/09/Luxxbox-Care-Manual-USA-1.pdf"
+    ],
+    "photometry": [
+     "https://www.luxxbox.com/wp-content/uploads/2020/07/LX-BL_IES-LDT.zip"
+    ],
+    "drawing_cad": [],
+    "certificate": [
+     "https://www.luxxbox.com/wp-content/uploads/2021/10/Luxxbox-Sustainable-Materials-V3.pdf",
+     "https://www.luxxbox.com/wp-content/uploads/2020/07/Luxxbox-Blade-Declare-Label-scaled.jpg"
+    ]
+   },
+   "trace": {
+    "sku": [
+     "read FAIL no matching HTML value"
+    ],
+    "name": [
+     "read ok"
+    ],
+    "category": [
+     "read FAIL no matching HTML value"
+    ],
+    "image": [
+     "read ok"
+    ],
+    "spec_sheet": [
+     "read ok"
+    ],
+    "installation": [
+     "read ok"
+    ],
+    "manual": [
+     "read ok"
+    ],
+    "photometry": [
+     "read ok"
+    ],
+    "drawing_cad": [
+     "read FAIL no matching HTML value"
+    ],
+    "certificate": [
+     "read ok"
+    ]
+   },
+   "spec_source": {
+    "source": "linked_spec_sheet_unproven",
+    "url": "https://www.luxxbox.com/wp-content/uploads/2024/09/LX-Blade-Spec-Sheet.pdf"
+   }
+  },
+  {
+   "url": "https://www.luxxbox.com/product/linea-mesh/",
+   "variant": "product",
+   "children_kind": null,
+   "fields": {
+    "sku": [],
+    "name": [
+     "Linea Mesh"
+    ],
+    "category": [],
+    "image": [
+     "https://www.luxxbox.com/wp-content/uploads/2025/11/LX-ME-00.4-768x768.png"
+    ],
+    "spec_sheet": [
+     "https://www.luxxbox.com/wp-content/uploads/2025/11/LX-Linea-Mesh-Spec-Sheet_US.pdf"
+    ],
+    "installation": [
+     "https://www.luxxbox.com/wp-content/uploads/2025/12/LX-Linea-Mesh-Installation-Guidelines.pdf",
+     "https://www.luxxbox.com/wp-content/uploads/2021/11/Linea-Installation-Instructions-v1.1.pdf"
+    ],
+    "manual": [
+     "https://www.luxxbox.com/wp-content/uploads/2021/09/Luxxbox-Care-Manual-USA-1.pdf"
+    ],
+    "photometry": [
+     "https://www.luxxbox.com/wp-content/uploads/2020/07/LX-LN_IES-LDT.zip"
+    ],
+    "drawing_cad": [],
+    "certificate": [
+     "https://www.luxxbox.com/wp-content/uploads/2021/10/Luxxbox-Sustainable-Materials-V3.pdf",
+     "https://www.luxxbox.com/wp-content/uploads/2020/07/Luxxbox-Linea-Declare-Label-scaled.jpg"
+    ]
+   },
+   "trace": {
+    "sku": [
+     "read FAIL no matching HTML value"
+    ],
+    "name": [
+     "read ok"
+    ],
+    "category": [
+     "read FAIL no matching HTML value"
+    ],
+    "image": [
+     "read ok"
+    ],
+    "spec_sheet": [
+     "read ok"
+    ],
+    "installation": [
+     "read ok"
+    ],
+    "manual": [
+     "read ok"
+    ],
+    "photometry": [
+     "read ok"
+    ],
+    "drawing_cad": [
+     "read FAIL no matching HTML value"
+    ],
+    "certificate": [
+     "read ok"
+    ]
+   },
+   "spec_source": {
+    "source": "linked_spec_sheet_unproven",
+    "url": "https://www.luxxbox.com/wp-content/uploads/2025/11/LX-Linea-Mesh-Spec-Sheet_US.pdf"
+   }
+  },
+  {
+   "url": "https://www.luxxbox.com/product/kurtain/",
+   "variant": "product",
+   "children_kind": null,
+   "fields": {
+    "sku": [],
+    "name": [
+     "Kurtain"
+    ],
+    "category": [],
+    "image": [
+     "https://www.luxxbox.com/wp-content/uploads/2024/02/LX-KU-L-4G-Hero-square-768x768.png"
+    ],
+    "spec_sheet": [
+     "https://www.luxxbox.com/wp-content/uploads/2024/09/LX-Kurtain-Spec-Sheet-1.pdf"
+    ],
+    "installation": [
+     "https://www.luxxbox.com/wp-content/uploads/2022/10/Luxxbox-Master-Installation-Instructions-Universal.pdf",
+     "https://www.luxxbox.com/wp-content/uploads/2022/10/Luxxbox-Master-Installation-Instructions-Global.pdf"
+    ],
+    "manual": [
+     "https://www.luxxbox.com/wp-content/uploads/2021/09/Luxxbox-Care-Manual-USA-1.pdf"
+    ],
+    "photometry": [
+     "https://www.luxxbox.com/wp-content/uploads/2024/03/LX-KU_IES-LDT.zip"
+    ],
+    "drawing_cad": [
+     "https://www.luxxbox.com/wp-content/uploads/2024/03/LX-KU_REVIT.zip",
+     "https://www.luxxbox.com/wp-content/uploads/2024/03/LX-KU_DWG.zip"
+    ],
+    "certificate": [
+     "https://www.luxxbox.com/wp-content/uploads/2021/10/Luxxbox-Sustainable-Materials-V3.pdf"
+    ]
+   },
+   "trace": {
+    "sku": [
+     "read FAIL no matching HTML value"
+    ],
+    "name": [
+     "read ok"
+    ],
+    "category": [
+     "read FAIL no matching HTML value"
+    ],
+    "image": [
+     "read ok"
+    ],
+    "spec_sheet": [
+     "read ok"
+    ],
+    "installation": [
+     "read ok"
+    ],
+    "manual": [
+     "read ok"
+    ],
+    "photometry": [
+     "read ok"
+    ],
+    "drawing_cad": [
+     "read ok"
+    ],
+    "certificate": [
+     "read ok"
+    ]
+   },
+   "spec_source": {
+    "source": "linked_spec_sheet_unproven",
+    "url": "https://www.luxxbox.com/wp-content/uploads/2024/09/LX-Kurtain-Spec-Sheet-1.pdf"
+   }
+  },
+  {
+   "url": "https://www.luxxbox.com/product/adhesive-tape/",
+   "variant": "product",
+   "children_kind": null,
+   "fields": {
+    "sku": [],
+    "name": [
+     "Adhesive Tape"
+    ],
+    "category": [],
+    "image": [
+     "https://www.luxxbox.com/wp-content/uploads/2026/09/Step1.png"
+    ],
+    "spec_sheet": [],
+    "installation": [],
+    "manual": [],
+    "photometry": [],
+    "drawing_cad": [],
+    "certificate": []
+   },
+   "trace": {
+    "sku": [
+     "read FAIL no matching HTML value"
+    ],
+    "name": [
+     "read ok"
+    ],
+    "category": [
+     "read FAIL no matching HTML value"
+    ],
+    "image": [
+     "read ok"
+    ],
+    "spec_sheet": [
+     "read FAIL no matching HTML value"
+    ],
+    "installation": [
+     "read FAIL no matching HTML value"
+    ],
+    "manual": [
+     "read FAIL no matching HTML value"
+    ],
+    "photometry": [
+     "read FAIL no matching HTML value"
+    ],
+    "drawing_cad": [
+     "read FAIL no matching HTML value"
+    ],
+    "certificate": [
+     "read FAIL no matching HTML value"
+    ]
+   }
+  },
+  {
+   "url": "https://www.luxxbox.com/product/vapor-echo/",
+   "variant": "product",
+   "children_kind": null,
+   "fields": {
+    "sku": [],
+    "name": [
+     "Vapor Echo"
+    ],
+    "category": [],
+    "image": [
+     "https://www.luxxbox.com/wp-content/uploads/2020/07/LX-VE-M-LB-ISO-768x768.png"
+    ],
+    "spec_sheet": [
+     "https://www.luxxbox.com/wp-content/uploads/2024/09/LX-Vapor-Echo-Spec-Sheet.pdf"
+    ],
+    "installation": [
+     "https://www.luxxbox.com/wp-content/uploads/2022/10/Luxxbox-Master-Installation-Instructions-Universal.pdf",
+     "https://www.luxxbox.com/wp-content/uploads/2022/10/Luxxbox-Master-Installation-Instructions-Global.pdf",
+     "https://www.luxxbox.com/wp-content/uploads/2020/07/LX-VE-Flat-Pack_Install.pdf"
+    ],
+    "manual": [
+     "https://www.luxxbox.com/wp-content/uploads/2021/09/Luxxbox-Care-Manual-USA-1.pdf"
+    ],
+    "photometry": [
+     "https://www.luxxbox.com/wp-content/uploads/2020/07/LX-VE_IES-LDT.zip"
+    ],
+    "drawing_cad": [
+     "https://example.invalid/document",
+     "https://example.invalid/document",
+     "https://example.invalid/document",
+     "https://example.invalid/document"
+    ],
+    "certificate": [
+     "https://www.luxxbox.com/wp-content/uploads/2021/10/Luxxbox-Sustainable-Materials-V3.pdf",
+     "https://www.luxxbox.com/wp-content/uploads/2021/01/Luxxbox-Vapor-Echo-Declare-Label-scaled.jpg"
+    ]
+   },
+   "trace": {
+    "sku": [
+     "read FAIL no matching HTML value"
+    ],
+    "name": [
+     "read ok"
+    ],
+    "category": [
+     "read FAIL no matching HTML value"
+    ],
+    "image": [
+     "read ok"
+    ],
+    "spec_sheet": [
+     "read ok"
+    ],
+    "installation": [
+     "read ok"
+    ],
+    "manual": [
+     "read ok"
+    ],
+    "photometry": [
+     "read ok"
+    ],
+    "drawing_cad": [
+     "read ok"
+    ],
+    "certificate": [
+     "read ok"
+    ]
+   },
+   "spec_source": {
+    "source": "linked_spec_sheet_unproven",
+    "url": "https://www.luxxbox.com/wp-content/uploads/2024/09/LX-Vapor-Echo-Spec-Sheet.pdf"
+   }
+  },
+  {
+   "url": "https://www.luxxbox.com/product/illi/",
+   "variant": "product",
+   "children_kind": null,
+   "fields": {
+    "sku": [],
+    "name": [
+     "illi"
+    ],
+    "category": [],
+    "image": [
+     "https://www.luxxbox.com/wp-content/uploads/2021/07/LX-IL12-Specs-e1660537197784-768x802.png"
+    ],
+    "spec_sheet": [
+     "https://www.luxxbox.com/wp-content/uploads/2024/09/LX-Illi-Spec-Sheet.pdf"
+    ],
+    "installation": [
+     "https://www.luxxbox.com/wp-content/uploads/2022/10/Luxxbox-Master-Installation-Instructions-Universal.pdf",
+     "https://www.luxxbox.com/wp-content/uploads/2022/10/Luxxbox-Master-Installation-Instructions-Global.pdf"
+    ],
+    "manual": [
+     "https://www.luxxbox.com/wp-content/uploads/2021/09/Luxxbox-Care-Manual-USA-1.pdf"
+    ],
+    "photometry": [
+     "https://www.luxxbox.com/wp-content/uploads/2021/07/LX-IL_IES-LDT.zip"
+    ],
+    "drawing_cad": [
+     "https://www.luxxbox.com/wp-content/uploads/2021/07/LX-IL-REVIT-v2.0.zip"
+    ],
+    "certificate": [
+     "https://www.luxxbox.com/wp-content/uploads/2021/10/Luxxbox-Sustainable-Materials-V3.pdf"
+    ]
+   },
+   "trace": {
+    "sku": [
+     "read FAIL no matching HTML value"
+    ],
+    "name": [
+     "read ok"
+    ],
+    "category": [
+     "read FAIL no matching HTML value"
+    ],
+    "image": [
+     "read ok"
+    ],
+    "spec_sheet": [
+     "read ok"
+    ],
+    "installation": [
+     "read ok"
+    ],
+    "manual": [
+     "read ok"
+    ],
+    "photometry": [
+     "read ok"
+    ],
+    "drawing_cad": [
+     "read ok"
+    ],
+    "certificate": [
+     "read ok"
+    ]
+   },
+   "spec_source": {
+    "source": "linked_spec_sheet_unproven",
+    "url": "https://www.luxxbox.com/wp-content/uploads/2024/09/LX-Illi-Spec-Sheet.pdf"
+   }
+  }
+ ]
+}

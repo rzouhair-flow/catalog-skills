@@ -1,0 +1,208 @@
+{
+ "site": "https://www.usailighting.com",
+ "surveyed": "2026-12-13",
+ "sample_size": 0,
+ "fetch_failures": {},
+ "product_url_marker": "",
+ "page_kinds": {
+  "other": 22
+ },
+ "not_product_pages": {
+  "https://www.usailighting.com/beveled-mini-basic-b3sd-t24-l2-square-3-inch-led-downlight-fixtures-title-24": "other",
+  "https://www.usailighting.com/beveled-2-2-basic-b4rd-g1-round-4-inch-led-downlights": "other",
+  "https://www.usailighting.com/beveled-mini-basic-b3rd-l2-t24-round-3-inch-led-downlight-fixtures-title-24": "other",
+  "https://www.usailighting.com/sliverled-primary-nxt-t24-p2ra-nxt-round-1-75-inch-led-adjustable-downlights": "other",
+  "https://www.usailighting.com/beveled-mini-basic-b3sw-t24-l2-square-3-inch-led-wall-wash-title-24": "other",
+  "https://www.usailighting.com/beveled-mini-basic-b3sd-l2-square-3-inch-led-downlight-fixtures": "other",
+  "https://www.usailighting.com/beveled-mini-basic-b3rw-l2-t24-round-3-inch-led-wall-wash-title-24": "other",
+  "https://www.usailighting.com/beveled-mini-basic-b3ra-l2-t24-round-3-inch-led-adjustable-downlights-title-24": "other",
+  "https://www.usailighting.com/beveled-2-2-primary-nxt-pb4sa-t24-square-4-inch-led-title-24-adj-downlights": "other",
+  "https://www.usailighting.com/sliverled-primary-nxt-t24-p2rd-nxt-round-1-75-inch-led-downlights": "other",
+  "https://www.usailighting.com/beveled-2-2-primary-nxt-pb4ra-t24-round-4-inch-led-title-24-adj-downlights": "other",
+  "https://www.usailighting.com/sliverled-primary-nxt-t24-p2sa-nxt-square-1-75-inch-led-adjustable-downlights": "other",
+  "https://www.usailighting.com/beveled-2-2-basic-b4rw-g1-round-4-inch-led-downlights": "other",
+  "https://www.usailighting.com/beveled-2-2-primary-nxt-pb4rw-t24-round-4-inch-led-title-24-wall-wash": "other",
+  "https://www.usailighting.com/sliverled-primary-nxt-t24-p2rw-nxt-round-1-75-inch-led-wall-wash": "other",
+  "https://www.usailighting.com/beveled-2-2-primary-nxt-pb4sw-t24-square-4-inch-led-title-24-wall-wash": "other",
+  "https://www.usailighting.com/beveled-2-2-basic-b4ra-g1-round-4-inch-led-downlights": "other",
+  "https://www.usailighting.com/beveled-mini-basic-b3sa-l2-square-3-inch-led-adjustable-downlights": "other",
+  "https://www.usailighting.com/beveled-mini-basic-b3sw-l2-square-3-inch-led-wall-wash": "other",
+  "https://www.usailighting.com/beveled-mini-basic-b3sa-t24-l2-square-3-inch-led-adjustable-downlights-title-24": "other",
+  "https://www.usailighting.com/sliverled-primary-nxt-t24-p2sw-nxt-square-1-75-inch-led-wall-wash": "other",
+  "https://www.usailighting.com/sliverled-primary-nxt-t24-p2sd-nxt-square-1-75-inch-led-downlights": "other"
+ },
+ "family_pages": {
+  "count": 0,
+  "of": 0,
+  "examples": {}
+ },
+ "page_type": "server_html",
+ "document_sections_seen": [],
+ "site_furniture_documents": [],
+ "site_furniture_routes": [],
+ "fields": {
+  "sku": {
+   "routes": [],
+   "coverage": "0/0",
+   "status": "no_product_pages_in_sample",
+   "browser_instructions": "",
+   "verify": "equals the code printed on the page heading or spec table, not a page id",
+   "pitfalls": [],
+   "not_available_when": ""
+  },
+  "name": {
+   "routes": [],
+   "coverage": "0/0",
+   "status": "no_product_pages_in_sample",
+   "browser_instructions": "",
+   "verify": "value present and belongs to this product",
+   "pitfalls": [],
+   "not_available_when": ""
+  },
+  "category": {
+   "routes": [],
+   "coverage": "0/0",
+   "status": "no_product_pages_in_sample",
+   "browser_instructions": "",
+   "verify": "the page breadcrumb, without Home/Products",
+   "pitfalls": [],
+   "not_available_when": ""
+  },
+  "image": {
+   "routes": [],
+   "coverage": "0/0",
+   "status": "no_product_pages_in_sample",
+   "browser_instructions": "",
+   "verify": "a product photo URL, not a logo or placeholder",
+   "pitfalls": [],
+   "not_available_when": ""
+  },
+  "specs": {
+   "routes": [],
+   "coverage": "0/0",
+   "status": "no_product_pages_in_sample",
+   "browser_instructions": "",
+   "verify": "value present and belongs to this product",
+   "pitfalls": [],
+   "not_available_when": ""
+  },
+  "spec_sheet": {
+   "routes": [],
+   "coverage": "0/0",
+   "status": "no_product_pages_in_sample",
+   "browser_instructions": "",
+   "verify": "the PDF prints this product's code on a row with ratings (spec_resolve matcher); a family sheet must list this code",
+   "pitfalls": [],
+   "not_available_when": ""
+  },
+  "installation": {
+   "routes": [],
+   "coverage": "0/0",
+   "status": "no_product_pages_in_sample",
+   "browser_instructions": "",
+   "verify": "value present and belongs to this product",
+   "pitfalls": [],
+   "not_available_when": ""
+  },
+  "manual": {
+   "routes": [],
+   "coverage": "0/0",
+   "status": "no_product_pages_in_sample",
+   "browser_instructions": "",
+   "verify": "value present and belongs to this product",
+   "pitfalls": [],
+   "not_available_when": ""
+  },
+  "drawing_cad": {
+   "routes": [],
+   "coverage": "0/0",
+   "status": "no_product_pages_in_sample",
+   "browser_instructions": "",
+   "verify": "value present and belongs to this product",
+   "pitfalls": [],
+   "not_available_when": ""
+  },
+  "certificate": {
+   "routes": [],
+   "coverage": "0/0",
+   "status": "no_product_pages_in_sample",
+   "browser_instructions": "",
+   "verify": "value present and belongs to this product",
+   "pitfalls": [],
+   "not_available_when": ""
+  },
+  "sds": {
+   "routes": [],
+   "coverage": "0/0",
+   "status": "no_product_pages_in_sample",
+   "browser_instructions": "",
+   "verify": "value present and belongs to this product",
+   "pitfalls": [],
+   "not_available_when": ""
+  },
+  "catalog": {
+   "routes": [],
+   "coverage": "0/0",
+   "status": "no_product_pages_in_sample",
+   "browser_instructions": "",
+   "verify": "value present and belongs to this product",
+   "pitfalls": [],
+   "not_available_when": ""
+  },
+  "lifecycle": {
+   "routes": [],
+   "coverage": "0/0",
+   "status": "no_product_pages_in_sample",
+   "browser_instructions": "",
+   "verify": "value present and belongs to this product",
+   "pitfalls": [],
+   "not_available_when": ""
+  },
+  "children": {
+   "routes": [],
+   "coverage": "0/0",
+   "status": "no_product_pages_in_sample",
+   "browser_instructions": "",
+   "verify": "every child code has its own row/page (family_explode)",
+   "pitfalls": [],
+   "not_available_when": ""
+  },
+  "etim": {
+   "routes": [],
+   "coverage": "0/0",
+   "status": "no_product_pages_in_sample",
+   "browser_instructions": "",
+   "verify": "value present and belongs to this product",
+   "pitfalls": [],
+   "not_available_when": ""
+  }
+ },
+ "rules": [
+  "Never compose or guess a URL: every value comes from a listed route or the browser instructions.",
+  "A route below 90% of the sample is partial: try the next route, then the browser instructions, then record not_available_when."
+ ],
+ "sample_urls": [
+  "https://www.usailighting.com/beveled-mini-basic-b3sd-t24-l2-square-3-inch-led-downlight-fixtures-title-24",
+  "https://www.usailighting.com/beveled-2-2-basic-b4rd-g1-round-4-inch-led-downlights",
+  "https://www.usailighting.com/beveled-mini-basic-b3rd-l2-t24-round-3-inch-led-downlight-fixtures-title-24",
+  "https://www.usailighting.com/sliverled-primary-nxt-t24-p2ra-nxt-round-1-75-inch-led-adjustable-downlights",
+  "https://www.usailighting.com/beveled-mini-basic-b3sw-t24-l2-square-3-inch-led-wall-wash-title-24",
+  "https://www.usailighting.com/beveled-mini-basic-b3sd-l2-square-3-inch-led-downlight-fixtures",
+  "https://www.usailighting.com/beveled-mini-basic-b3rw-l2-t24-round-3-inch-led-wall-wash-title-24",
+  "https://www.usailighting.com/beveled-mini-basic-b3ra-l2-t24-round-3-inch-led-adjustable-downlights-title-24",
+  "https://www.usailighting.com/beveled-2-2-primary-nxt-pb4sa-t24-square-4-inch-led-title-24-adj-downlights",
+  "https://www.usailighting.com/sliverled-primary-nxt-t24-p2rd-nxt-round-1-75-inch-led-downlights",
+  "https://www.usailighting.com/beveled-2-2-primary-nxt-pb4ra-t24-round-4-inch-led-title-24-adj-downlights",
+  "https://www.usailighting.com/sliverled-primary-nxt-t24-p2sa-nxt-square-1-75-inch-led-adjustable-downlights",
+  "https://www.usailighting.com/beveled-2-2-basic-b4rw-g1-round-4-inch-led-downlights",
+  "https://www.usailighting.com/beveled-2-2-primary-nxt-pb4rw-t24-round-4-inch-led-title-24-wall-wash",
+  "https://www.usailighting.com/sliverled-primary-nxt-t24-p2rw-nxt-round-1-75-inch-led-wall-wash",
+  "https://www.usailighting.com/beveled-2-2-primary-nxt-pb4sw-t24-square-4-inch-led-title-24-wall-wash",
+  "https://www.usailighting.com/beveled-2-2-basic-b4ra-g1-round-4-inch-led-downlights",
+  "https://www.usailighting.com/beveled-mini-basic-b3sa-l2-square-3-inch-led-adjustable-downlights",
+  "https://www.usailighting.com/beveled-mini-basic-b3sw-l2-square-3-inch-led-wall-wash",
+  "https://www.usailighting.com/beveled-mini-basic-b3sa-t24-l2-square-3-inch-led-adjustable-downlights-title-24",
+  "https://www.usailighting.com/sliverled-primary-nxt-t24-p2sw-nxt-square-1-75-inch-led-wall-wash",
+  "https://www.usailighting.com/sliverled-primary-nxt-t24-p2sd-nxt-square-1-75-inch-led-downlights"
+ ]
+}

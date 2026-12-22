@@ -1,0 +1,564 @@
+{
+ "site": "https://www.jescolighting.com",
+ "learned": "2026-12-20, gapfill-disc-jescolighting.com (Gemini Neon, browser): built and proved on 40 gap-sample URLs (23 product, 1 overstock_product, 3 multi_component_list, 13 family_or_category); resumed from 2026-12-13 lighting workspace. Rung 1 plain HTTP (--html-only) returns full WordPress GoodLayers server HTML identical to visible browser.",
+ "navigation": {
+  "start": [
+   "https://www.jescolighting.com/products/"
+  ],
+  "product_links": {
+   "do": "read",
+   "css": "a[href*='/portfolio/']",
+   "attr": "href",
+   "all": true
+  },
+  "instructions": "WordPress GoodLayers catalog. Product and family/category pages both live under /portfolio/<slug>/ (listed in portfolio-sitemap.xml). Follow links on the page or sitemap; never compose URLs. Ignore /resources/photometric/, /downloads/photometric/, /3d-flip-book/, and /contact-jesco/ as product pages (those are document hubs).",
+  "not_products": [
+   "/resources/photometric/",
+   "/downloads/photometric/",
+   "/3d-flip-book/",
+   "/contact-jesco/"
+  ]
+ },
+ "variants": [
+  {
+   "name": "product",
+   "match": {
+    "css": "h4.gdlr-core-title-item-title"
+   },
+   "fields": {
+    "sku": {
+     "steps": [
+      {
+       "do": "read",
+       "css": "h4.gdlr-core-title-item-title"
+      }
+     ],
+     "instructions": "Model/SKU heading inside the product hero right column (h4.gdlr-core-title-item-title). Some pages list multiple wattage/component models separated by <br> (e.g. DL-PS-30/24-JB-OD-S / 60W / 96W) or combined kit codes (RLET-P355 + RLH-P355).",
+     "verify": "matches the model code printed on the page heading and spec sheet",
+     "pitfalls": [
+      "multi-model headings use <br> inside a single h4; split on line breaks or whitespace boundaries when exploding models"
+     ]
+    },
+    "name": {
+     "steps": [
+      {
+       "do": "read",
+       "css": "title",
+       "extract": "^(.+?)\\s+-\\s+JESCO Lighting Group\\s*$"
+      }
+     ],
+     "instructions": "Document <title> with the trailing ' - JESCO Lighting Group' stripped. Combines the product title and SKU cleanly; h1 is absent on most GoodLayers portfolio pages (h3 is the series/category banner, h4 is the SKU).",
+     "pitfalls": [
+      "h1 exists on only ~3/40 pages; h3.gdlr-core-title-item-title is the parent category/series banner, not the product name"
+     ]
+    },
+    "category": {
+     "steps": [
+      {
+       "do": "read",
+       "css": ".gdlr-core-text-box-item-content",
+       "text": "^Home\\s*>"
+      }
+     ],
+     "instructions": "On-page breadcrumb line 'Home > Products > ... > <SKU>' inside .gdlr-core-text-box-item-content (also mirrored in Yoast BreadcrumbList JSON-LD). Strip 'Home', 'Products', and the trailing product segment.",
+     "pitfalls": [
+      "Overstock items have 'Home > Products > Overstock > <Category> > <SKU>'"
+     ]
+    },
+    "image": {
+     "steps": [
+      {
+       "do": "read",
+       "css": "meta[property='og:image']",
+       "attr": "content"
+      }
+     ],
+     "instructions": "Primary product photo URL from meta[property='og:image'] (WordPress Yoast featured image under /wp-content/uploads/). Never download images; record the URL only.",
+     "pitfalls": [
+      "Some older pages use .jpg, newer pages use .webp; all are direct wp-content/uploads URLs"
+     ]
+    },
+    "description": {
+     "steps": [
+      {
+       "do": "read",
+       "css": ".gdlr-core-pbf-column:has(h4.gdlr-core-title-item-title) .gdlr-core-title-item-caption, .gdlr-core-pbf-column:has(h4.gdlr-core-title-item-title) .gdlr-core-text-box-item p, .gdlr-core-pbf-column:has(h4.gdlr-core-title-item-title) .gdlr-core-text-box-item li",
+       "text": "^(?!Home\\s*>|What is P22\\?\\s*$|Note:\\s*$|\\*\\s*Only available)",
+       "all": true
+      }
+     ],
+     "instructions": "Read the product hero column (.gdlr-core-pbf-column containing h4.gdlr-core-title-item-title): the subtitle caption (.gdlr-core-title-item-caption) plus narrative paragraphs (<p>) and feature bullets (<li>) inside .gdlr-core-text-box-item. Never read paragraphs from later accessory columns. Yoast meta[name='description'] is an alternative concise summary when present (~half of product pages).",
+     "pitfalls": [
+      "meta[name='description'] is absent on ~half of product pages",
+      "later columns contain accessory descriptions (e.g. 'CH-SM-36-ECS End Cap Set') which must not be taken as the product description",
+      "P22 pages include a short 'What is P22?' video link paragraph below the narrative"
+     ]
+    },
+    "spec_sheet": {
+     "steps": [
+      {
+       "do": "read",
+       "css": ".gdlr-core-icon-list-item a[href*='/specsheets/']",
+       "attr": "href",
+       "all": true
+      }
+     ],
+     "instructions": "Product document icon list (.gdlr-core-icon-list-item, placed either under the product photo or under the SKU heading) containing links to /wp-content/specsheets/*.pdf (labels: 'Spec Sheet', 'Specifications', 'Specificatons', '<wattage>W Spec Sheet'). Ignore spec sheet links inside lower 'Accessories & Connectors' sections (those sit outside .gdlr-core-icon-list-item). robots.txt disallows *.pdf: record links only, never fetch.",
+     "verify": "URL points to /wp-content/specsheets/*.pdf and matches this product's model/series",
+     "pitfalls": [
+      "related accessory spec sheets appear further down the page in <strong> tags outside .gdlr-core-icon-list-item (e.g. cvx-cob)",
+      "label is occasionally misspelled 'Specificatons' or 'Specifications'",
+      "some multi-wattage pages list 2-3 spec sheets in the icon list (e.g. 30W/60W/96W)"
+     ],
+     "not_available_when": "discontinued/overstock adaptor pages with only a catalog PDF (e.g. ma-ta-h)"
+    },
+    "installation": {
+     "steps": [
+      {
+       "do": "read",
+       "css": ".gdlr-core-icon-list-item a[href*='/installation/']",
+       "attr": "href",
+       "all": true
+      }
+     ],
+     "instructions": "Installation sheet PDF links under /wp-content/installation/ inside the product's .gdlr-core-icon-list-item (labels: 'Install Sheet', 'Installation', 'Install', 'NC Install', 'IC Install', 'REM Install'). Links only (robots disallows *.pdf).",
+     "not_available_when": "no /installation/ link in the product icon list (~half of product pages)"
+    },
+    "catalog": {
+     "steps": [
+      {
+       "do": "read",
+       "css": ".gdlr-core-icon-list-item a[href*='flip-book'], .gdlr-core-icon-list-item a[href*='LCAT'], .gdlr-core-icon-list-item a[href*='catalog' i], .gdlr-core-icon-list-item a[href*='brochure' i]",
+       "attr": "href",
+       "all": true
+      }
+     ],
+     "instructions": "Catalog or brochure link inside .gdlr-core-icon-list-item: either a /3d-flip-book/<slug>/ viewer URL or an LCAT-*.pdf under /wp-content/uploads/.",
+     "not_available_when": "no Catalog/Brochure link in the product icon list"
+    },
+    "drawing_cad": {
+     "steps": [
+      {
+       "do": "read",
+       "css": ".gdlr-core-icon-list-item a[href*='photometr' i], .gdlr-core-icon-list-item a[href$='.ies' i]",
+       "attr": "href",
+       "all": true
+      }
+     ],
+     "instructions": "IES / Photometrics link inside .gdlr-core-icon-list-item, typically pointing to /resources/photometric/<page>/#ies-<id> or /downloads/photometric/<page>/#ies-<id>.",
+     "not_available_when": "no IES/Photometric link in the icon list"
+    },
+    "certificate": {
+     "steps": [
+      {
+       "do": "read",
+       "css": ".gdlr-core-icon-list-item a[href$='.pdf' i]",
+       "label": "certif|declaration|\\bUL\\b|\\bCSA\\b|\\bDLC\\b",
+       "attr": "href",
+       "all": true
+      }
+     ],
+     "instructions": "JESCO does not publish certificate PDFs on product pages (only c-UL-us / c-ETL-us text in Spec Overview and badge images). Record only if a real PDF link appears with a certificate/UL/CSA/DLC label.",
+     "not_available_when": "always so far: certificate documents are not published (0/40 sample)"
+    },
+    "specs": {
+     "steps": [
+      {
+       "do": "read",
+       "css": ".gdlr-core-port-info",
+       "all": true
+      }
+     ],
+     "instructions": "Structured 'Spec Overview' or 'Brief Specs' key/value rows rendered as div.gdlr-core-port-info containing span.gdlr-core-port-info-key (attribute name, sometimes with trailing ':' or '*') and span.gdlr-core-port-info-value (attribute value). Present on single-column and two-column GoodLayers layouts alike (Input, Wattage, Lumen, Efficacy, CCTs, CRI, Beam Angle, Dimensions, Dimming, LM80, Certifications, Environment, Warranty, etc.).",
+     "pitfalls": [
+      "strip trailing colons/asterisks on keys when normalizing to key:value pairs",
+      "some pages split Spec Overview across two side-by-side columns; .gdlr-core-port-info captures both"
+     ]
+    },
+    "etim": {
+     "steps": [
+      {
+       "do": "read",
+       "css": ".gdlr-core-page-builder-body",
+       "extract": "\\b(EC00\\d{4})\\b"
+      }
+     ],
+     "instructions": "Check page HTML/text for any printed ETIM class code (EC00xxxx) or ETIM feature code (EF00xxxx). Never infer a class here (inferred ETIM belongs to 09_etim).",
+     "not_available_when": "always so far: ETIM class is not published on jescolighting.com (0/40 sample)"
+    }
+   }
+  },
+  {
+   "name": "overstock_product",
+   "match": {
+    "css": ".gdlr-core-icon-list-item a[href*='/specsheets/']"
+   },
+   "fields": {
+    "sku": {
+     "steps": [
+      {
+       "do": "read",
+       "css": "title",
+       "extract": "^([A-Z0-9][A-Z0-9\\-\\/+]+)\\s+-"
+      }
+     ],
+     "instructions": "Overstock product pages without an h4 SKU heading (e.g. esg-led): the model code is the leading token of <title> before ' - ' and the last segment of the on-page breadcrumb.",
+     "verify": "matches the code printed in the page text box and spec sheet filename"
+    },
+    "name": {
+     "steps": [
+      {
+       "do": "read",
+       "css": "title",
+       "extract": "^(.+?)\\s+-\\s+JESCO Lighting Group\\s*$"
+      }
+     ],
+     "instructions": "Document <title> minus ' - JESCO Lighting Group'."
+    },
+    "category": {
+     "steps": [
+      {
+       "do": "read",
+       "css": ".gdlr-core-text-box-item-content",
+       "text": "^Home\\s*>"
+      }
+     ],
+     "instructions": "On-page breadcrumb line 'Home > Products > Overstock > <Category> > <SKU>'."
+    },
+    "image": {
+     "steps": [
+      {
+       "do": "read",
+       "css": "meta[property='og:image']",
+       "attr": "content"
+      }
+     ],
+     "instructions": "Featured product photo URL from meta[property='og:image']."
+    },
+    "description": {
+     "steps": [
+      {
+       "do": "read",
+       "css": ".gdlr-core-page-builder-body .gdlr-core-text-box-item p",
+       "text": "^(?!Home\\s*>).{20,}"
+      }
+     ],
+     "instructions": "Product narrative paragraph when present (excluding 'Home >' breadcrumb); many minimal overstock pages publish only the SKU code and Spec Sheet link with no narrative description.",
+     "not_available_when": "minimal overstock pages showing only SKU + image + spec sheet PDF (e.g. esg-led)"
+    },
+    "spec_sheet": {
+     "steps": [
+      {
+       "do": "read",
+       "css": ".gdlr-core-icon-list-item a[href*='/specsheets/']",
+       "attr": "href",
+       "all": true
+      }
+     ],
+     "instructions": "Spec sheet PDF link inside .gdlr-core-icon-list-item (/wp-content/specsheets/*.pdf). Links only."
+    },
+    "installation": {
+     "steps": [
+      {
+       "do": "read",
+       "css": ".gdlr-core-icon-list-item a[href*='/installation/']",
+       "attr": "href",
+       "all": true
+      }
+     ],
+     "instructions": "Installation sheet PDF link inside .gdlr-core-icon-list-item when present.",
+     "not_available_when": "no /installation/ link on overstock page"
+    },
+    "specs": {
+     "steps": [
+      {
+       "do": "read",
+       "css": ".gdlr-core-port-info",
+       "all": true
+      }
+     ],
+     "instructions": "Read .gdlr-core-port-info rows if present; minimal overstock pages omit Spec Overview.",
+     "not_available_when": "minimal overstock page with specs only inside the linked PDF"
+    },
+    "etim": {
+     "steps": [
+      {
+       "do": "read",
+       "css": ".gdlr-core-page-builder-body",
+       "extract": "\\b(EC00\\d{4})\\b"
+      }
+     ],
+     "instructions": "Check page body for printed ETIM class code (EC00xxxx).",
+     "not_available_when": "ETIM class not published on jescolighting.com"
+    }
+   }
+  },
+  {
+   "name": "multi_component_list",
+   "match": {
+    "css": ".gdlr-core-page-builder-body a[href*='/specsheets/']"
+   },
+   "fields": {
+    "name": {
+     "steps": [
+      {
+       "do": "read",
+       "css": "title",
+       "extract": "^(.+?)\\s+-\\s+JESCO Lighting Group\\s*$"
+      }
+     ],
+     "instructions": "Multi-component / accessory / lamp listing page (e.g. J1 T-Bar Ceiling, J1 Fixture Extensions, LED Medium Base Lamps): document <title> minus ' - JESCO Lighting Group'. Lists multiple individual SKUs in .gdlr-core-text-box-item-content blocks without an h4 hero heading."
+    },
+    "category": {
+     "steps": [
+      {
+       "do": "read",
+       "css": ".gdlr-core-text-box-item-content",
+       "text": "^Home\\s*>"
+      }
+     ],
+     "instructions": "On-page breadcrumb line 'Home > Products > ...'."
+    },
+    "image": {
+     "steps": [
+      {
+       "do": "read",
+       "css": "meta[property='og:image']",
+       "attr": "content"
+      }
+     ],
+     "instructions": "Featured photo URL from meta[property='og:image']."
+    },
+    "description": {
+     "steps": [
+      {
+       "do": "read",
+       "css": ".gdlr-core-page-builder-body .gdlr-core-text-box-item-content p",
+       "text": "^(?!Home\\s*>).{25,}"
+      }
+     ],
+     "instructions": "First substantive component description paragraph inside .gdlr-core-text-box-item-content (skipping the Home > breadcrumb).",
+     "pitfalls": [
+      "Page lists multiple components; each component block has its own model code, short description, and inline spec sheet link"
+     ]
+    },
+    "spec_sheet": {
+     "steps": [
+      {
+       "do": "read",
+       "css": ".gdlr-core-page-builder-body a[href*='/specsheets/']",
+       "attr": "href",
+       "all": true
+      }
+     ],
+     "instructions": "Inline /wp-content/specsheets/*.pdf links inside the component text blocks (may be deduplicated when several components share one system spec sheet like Track-J1_Specs.pdf). Note: on led-medium-base-lamps some links labeled 'Installation' actually point to /wp-content/specsheets/*_Specs.pdf. Links only."
+    },
+    "specs": {
+     "steps": [
+      {
+       "do": "read",
+       "css": ".gdlr-core-page-builder-body .gdlr-core-text-box-item-content p",
+       "text": "(?:Input|Wattage|Socket Base|CCT|CRI|Dimensions|Beam|Finish|Length)\\s*:",
+       "all": true
+      }
+     ],
+     "instructions": "Inline 'Key: Value' specification lines inside component text blocks (e.g. 'Input: 120V AC', 'Wattage: 7W', 'Finish: BK - Black, WH - White') when present.",
+     "not_available_when": "component pages with prose-only descriptions and no Key: Value lines (e.g. j1-t-bar-ceiling)"
+    },
+    "etim": {
+     "steps": [
+      {
+       "do": "read",
+       "css": ".gdlr-core-page-builder-body",
+       "extract": "\\b(EC00\\d{4})\\b"
+      }
+     ],
+     "instructions": "Check page body for printed ETIM class code (EC00xxxx).",
+     "not_available_when": "ETIM class not published on jescolighting.com"
+    }
+   }
+  },
+  {
+   "name": "multi_component_specs",
+   "match": {
+    "css": ".gdlr-core-page-builder-body .gdlr-core-text-box-item-content p",
+    "text": "(?:Input|Wattage|Socket Base|Certifications|Environment|Finish)\\s*:"
+   },
+   "fields": {
+    "name": {
+     "steps": [
+      {
+       "do": "read",
+       "css": "title",
+       "extract": "^(.+?)\\s+-\\s+JESCO Lighting Group\\s*$"
+      }
+     ],
+     "instructions": "Multi-component lamp/accessory listing page without /specsheets/ PDF links (e.g. Halogen & Xenon Bi-Pin Lamps, MSD-483-LB Stem Mount Components). Document <title> minus ' - JESCO Lighting Group'."
+    },
+    "category": {
+     "steps": [
+      {
+       "do": "read",
+       "css": ".gdlr-core-text-box-item-content",
+       "text": "^Home\\s*>"
+      }
+     ],
+     "instructions": "On-page breadcrumb line 'Home > Products > ...'."
+    },
+    "image": {
+     "steps": [
+      {
+       "do": "read",
+       "css": "meta[property='og:image']",
+       "attr": "content"
+      }
+     ],
+     "instructions": "Featured photo URL from meta[property='og:image']."
+    },
+    "description": {
+     "steps": [
+      {
+       "do": "read",
+       "css": ".gdlr-core-page-builder-body .gdlr-core-text-box-item-content p",
+       "text": "^(?!Home\\s*>|Input\\s*:).{20,}",
+       "all": true
+      }
+     ],
+     "instructions": "Component heading/description paragraphs inside .gdlr-core-text-box-item-content (excluding the 'Home >' breadcrumb and inline Input: spec lines)."
+    },
+    "spec_sheet": {
+     "steps": [
+      {
+       "do": "read",
+       "css": ".gdlr-core-page-builder-body a[href*='/specsheets/']",
+       "attr": "href",
+       "all": true
+      }
+     ],
+     "instructions": "No /specsheets/ PDF link published on these component pages (specs are printed inline).",
+     "not_available_when": "inline-spec component page with no PDF links (e.g. halogen-xenon-bi-pin-lamps, msd-483-lb-stem-mount-accessories)"
+    },
+    "specs": {
+     "steps": [
+      {
+       "do": "read",
+       "css": ".gdlr-core-page-builder-body .gdlr-core-text-box-item-content p",
+       "text": "(?:Input|Wattage|Socket Base|CCT|CRI|Dimensions|Beam|Certifications|Environment|Finish|Length)\\s*:",
+       "all": true
+      }
+     ],
+     "instructions": "Inline 'Key: Value' specification lines inside each component block (e.g. 'Input: 120V AC Wattage: 40W Socket Base: G9 Certifications: c-UL-us Listed, FCC Environment: Indoor - Dry')."
+    },
+    "etim": {
+     "steps": [
+      {
+       "do": "read",
+       "css": ".gdlr-core-page-builder-body",
+       "extract": "\\b(EC00\\d{4})\\b"
+      }
+     ],
+     "instructions": "Check page body for printed ETIM class code (EC00xxxx).",
+     "not_available_when": "ETIM class not published on jescolighting.com"
+    }
+   }
+  },
+  {
+   "name": "family_or_category",
+   "match": {
+    "url": "/portfolio/"
+   },
+   "fields": {
+    "name": {
+     "steps": [
+      {
+       "do": "read",
+       "css": "title",
+       "extract": "^(.+?)\\s+-\\s+JESCO Lighting Group\\s*$"
+      }
+     ],
+     "instructions": "Family, series, category, application, or overstock landing page under /portfolio/. Read document <title> minus ' - JESCO Lighting Group' (or h3.gdlr-core-title-item-title / h1)."
+    },
+    "category": {
+     "steps": [
+      {
+       "do": "read",
+       "css": ".gdlr-core-text-box-item-content",
+       "text": "^Home\\s*>"
+      }
+     ],
+     "instructions": "On-page breadcrumb line 'Home > Products > ...'."
+    },
+    "image": {
+     "steps": [
+      {
+       "do": "read",
+       "css": "meta[property='og:image']",
+       "attr": "content"
+      }
+     ],
+     "instructions": "Featured family/category photo URL from meta[property='og:image'].",
+     "pitfalls": [
+      "Application pages (e.g. outdoor) may use a stock lifestyle image"
+     ]
+    },
+    "description": {
+     "steps": [
+      {
+       "do": "read",
+       "css": "meta[name='description']",
+       "attr": "content"
+      }
+     ],
+     "instructions": "Yoast meta[name='description'] authored for the family/category landing page (~half of family/category pages). Pure portfolio-grid category pages without meta description publish no intro copy beyond the heading; accessory component lists without spec sheets (e.g. msd-483-lb-stem-mount-accessories) list component rows in .gdlr-core-text-box-item-content.",
+     "not_available_when": "pure portfolio-grid landing pages with no meta description (e.g. rough-in-mounting-channels, j1-single-circuit-track, rgb-controllers)"
+    },
+    "children": {
+     "steps": [
+      {
+       "do": "read",
+       "css": ".gdlr-core-portfolio-item a[href*='/portfolio/'], .gdlr-core-portfolio-content-wrap a[href*='/portfolio/']",
+       "attr": "href",
+       "all": true
+      }
+     ],
+     "instructions": "Links to child product/sub-family /portfolio/ pages rendered in GoodLayers portfolio grids.",
+     "not_available_when": "non-grid application or static accessory list pages"
+    },
+    "spec_sheet": {
+     "steps": [
+      {
+       "do": "read",
+       "css": ".gdlr-core-page-builder-body a[href*='/specsheets/']",
+       "attr": "href",
+       "all": true
+      }
+     ],
+     "instructions": "Family/category landing pages do not carry product spec sheets (spec sheets live on child product pages).",
+     "not_available_when": "family, category, application, or overstock grid landing page"
+    },
+    "specs": {
+     "steps": [
+      {
+       "do": "read",
+       "css": ".gdlr-core-port-info",
+       "all": true
+      }
+     ],
+     "instructions": "Family/category landing pages do not carry a Spec Overview table.",
+     "not_available_when": "family, category, application, or overstock grid landing page"
+    },
+    "etim": {
+     "steps": [
+      {
+       "do": "read",
+       "css": ".gdlr-core-page-builder-body",
+       "extract": "\\b(EC00\\d{4})\\b"
+      }
+     ],
+     "instructions": "Check page body for printed ETIM class code (EC00xxxx).",
+     "not_available_when": "ETIM class not published on jescolighting.com"
+    }
+   }
+  }
+ ]
+}

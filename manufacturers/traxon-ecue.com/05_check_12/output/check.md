@@ -1,0 +1,1 @@
+pass (check-12+6 res-000/001/002 (lines 0-5, 97-108): 18/18 200, name/image/spec 18/18, desc 18/18 (eu. desc fixed after 001: re-extract res-001 desc from cache at merge), install 14/18, IES 10/18, cert docs 7/18 (+logos 12/18), catalog 6/18, tech specs 6/6 na.; 0 blocks)

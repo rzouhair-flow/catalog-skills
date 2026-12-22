@@ -1,0 +1,993 @@
+{
+ "report": {
+  "site": "https://www.genlyte.com",
+  "pages": 6,
+  "unmatched_pages": [],
+  "variants": {
+   "family": {
+    "pages": 4,
+    "fields": {
+     "name": "4/4",
+     "category": "4/4",
+     "image": "4/4",
+     "spec_sheet": "2/4",
+     "installation": "4/4",
+     "manual": "0/4",
+     "drawing_cad": "2/4",
+     "certificate": "0/4",
+     "sds": "0/4",
+     "catalog": "4/4",
+     "sku": "0/4",
+     "specs": "3/4",
+     "children": "4/4"
+    }
+   },
+   "pdp": {
+    "pages": 2,
+    "fields": {
+     "name": "2/2",
+     "category": "2/2",
+     "image": "2/2",
+     "spec_sheet": "2/2",
+     "installation": "0/2",
+     "manual": "0/2",
+     "drawing_cad": "2/2",
+     "certificate": "2/2",
+     "sds": "0/2",
+     "catalog": "0/2",
+     "sku": "2/2",
+     "specs": "2/2"
+    }
+   }
+  },
+  "failing": {
+   "family.manual": [
+    {
+     "page": "https://www.genlyte.com/en-us/products/indoor-luminaires/downlights-cylinders/specification-downlighting/lightolier/calculite-led-2-round-downlights-wall-wash-and-accents/LP_CF_8218390_EU/family",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    },
+    {
+     "page": "https://www.genlyte.com/en-us/products/outdoor-luminaires/garage-and-canopy/recessed-canopy/gardco/slenderform-led-recessed-canopy-sfcr-gen2/LP_CF_OGC009_EU/family",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    },
+    {
+     "page": "https://www.genlyte.com/en-us/products/outdoor-luminaires/floodlighting/spot-lighting/color-kinetics/reachelite-high-punch-powercore-gen2-rgbw/LP_CF_9172063_EU/family",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    }
+   ],
+   "family.certificate": [
+    {
+     "page": "https://www.genlyte.com/en-us/products/indoor-luminaires/downlights-cylinders/specification-downlighting/lightolier/calculite-led-2-round-downlights-wall-wash-and-accents/LP_CF_8218390_EU/family",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    },
+    {
+     "page": "https://www.genlyte.com/en-us/products/outdoor-luminaires/garage-and-canopy/recessed-canopy/gardco/slenderform-led-recessed-canopy-sfcr-gen2/LP_CF_OGC009_EU/family",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    },
+    {
+     "page": "https://www.genlyte.com/en-us/products/outdoor-luminaires/floodlighting/spot-lighting/color-kinetics/reachelite-high-punch-powercore-gen2-rgbw/LP_CF_9172063_EU/family",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    }
+   ],
+   "family.sds": [
+    {
+     "page": "https://www.genlyte.com/en-us/products/indoor-luminaires/downlights-cylinders/specification-downlighting/lightolier/calculite-led-2-round-downlights-wall-wash-and-accents/LP_CF_8218390_EU/family",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    },
+    {
+     "page": "https://www.genlyte.com/en-us/products/outdoor-luminaires/garage-and-canopy/recessed-canopy/gardco/slenderform-led-recessed-canopy-sfcr-gen2/LP_CF_OGC009_EU/family",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    },
+    {
+     "page": "https://www.genlyte.com/en-us/products/outdoor-luminaires/floodlighting/spot-lighting/color-kinetics/reachelite-high-punch-powercore-gen2-rgbw/LP_CF_9172063_EU/family",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    }
+   ],
+   "family.sku": [
+    {
+     "page": "https://www.genlyte.com/en-us/products/indoor-luminaires/downlights-cylinders/specification-downlighting/lightolier/calculite-led-2-round-downlights-wall-wash-and-accents/LP_CF_8218390_EU/family",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    },
+    {
+     "page": "https://www.genlyte.com/en-us/products/outdoor-luminaires/garage-and-canopy/recessed-canopy/gardco/slenderform-led-recessed-canopy-sfcr-gen2/LP_CF_OGC009_EU/family",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    },
+    {
+     "page": "https://www.genlyte.com/en-us/products/outdoor-luminaires/floodlighting/spot-lighting/color-kinetics/reachelite-high-punch-powercore-gen2-rgbw/LP_CF_9172063_EU/family",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    }
+   ],
+   "pdp.installation": [
+    {
+     "page": "https://www.genlyte.com/en-us/products/led-lamps-and-tubes/led-tubes/philips/flexfit-hybrid-ul-type-a-+-b-t8/929004257834_NA/product",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    },
+    {
+     "page": "https://www.genlyte.com/en-us/products/led-lamps-and-tubes/led-pl-lamps/philips/flexfit-hybrid-ul-type-a-b-plc-t/929003807304_NA/product",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    }
+   ],
+   "pdp.manual": [
+    {
+     "page": "https://www.genlyte.com/en-us/products/led-lamps-and-tubes/led-tubes/philips/flexfit-hybrid-ul-type-a-+-b-t8/929004257834_NA/product",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    },
+    {
+     "page": "https://www.genlyte.com/en-us/products/led-lamps-and-tubes/led-pl-lamps/philips/flexfit-hybrid-ul-type-a-b-plc-t/929003807304_NA/product",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    }
+   ],
+   "pdp.sds": [
+    {
+     "page": "https://www.genlyte.com/en-us/products/led-lamps-and-tubes/led-tubes/philips/flexfit-hybrid-ul-type-a-+-b-t8/929004257834_NA/product",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    },
+    {
+     "page": "https://www.genlyte.com/en-us/products/led-lamps-and-tubes/led-pl-lamps/philips/flexfit-hybrid-ul-type-a-b-plc-t/929003807304_NA/product",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    }
+   ],
+   "pdp.catalog": [
+    {
+     "page": "https://www.genlyte.com/en-us/products/led-lamps-and-tubes/led-tubes/philips/flexfit-hybrid-ul-type-a-+-b-t8/929004257834_NA/product",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    },
+    {
+     "page": "https://www.genlyte.com/en-us/products/led-lamps-and-tubes/led-pl-lamps/philips/flexfit-hybrid-ul-type-a-b-plc-t/929003807304_NA/product",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    }
+   ],
+   "family.spec_sheet": [
+    {
+     "page": "https://www.genlyte.com/en-us/products/outdoor-luminaires/floodlighting/spot-lighting/color-kinetics/reachelite-high-punch-powercore-gen2-rgbw/LP_CF_9172063_EU/family",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    },
+    {
+     "page": "https://www.genlyte.com/en-us/products/outdoor-luminaires/direct-view/direct-view-point/color-kinetics/flexelite-rgbw/LP_CF_7171766_EU/family",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    }
+   ],
+   "family.drawing_cad": [
+    {
+     "page": "https://www.genlyte.com/en-us/products/outdoor-luminaires/floodlighting/spot-lighting/color-kinetics/reachelite-high-punch-powercore-gen2-rgbw/LP_CF_9172063_EU/family",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    },
+    {
+     "page": "https://www.genlyte.com/en-us/products/outdoor-luminaires/direct-view/direct-view-point/color-kinetics/flexelite-rgbw/LP_CF_7171766_EU/family",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    }
+   ],
+   "family.specs": [
+    {
+     "page": "https://www.genlyte.com/en-us/products/outdoor-luminaires/floodlighting/spot-lighting/color-kinetics/reachelite-high-punch-powercore-gen2-rgbw/LP_CF_9172063_EU/family",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    }
+   ]
+  },
+  "missing_instructions": [],
+  "html_only": true,
+  "page_and_robots_requests": 0,
+  "stopped": "",
+  "unattempted": 0,
+  "families": {
+   "listed": 4
+  },
+  "parts_with_parent": 0,
+  "spec_sources": {
+   "linked_spec_sheet_unproven": 4,
+   "none": 2
+  }
+ },
+ "results": [
+  {
+   "url": "https://www.genlyte.com/en-us/products/indoor-luminaires/downlights-cylinders/specification-downlighting/lightolier/calculite-led-2-round-downlights-wall-wash-and-accents/LP_CF_8218390_EU/family",
+   "variant": "family",
+   "children_kind": "listed",
+   "fields": {
+    "name": [
+     "Lightolier Calculite LED 2\" Round Downlights, Wall Wash and Accents"
+    ],
+    "category": [
+     "Indoor luminaires",
+     "Downlights & Cylinders",
+     "Specification downlighting",
+     "Calculite LED 2\" Round Downlights, Wall Wash and Accents"
+    ],
+    "image": [
+     "https://www.assets.signify.com/is/image/Signify/C2RDLWT-BSP"
+    ],
+    "spec_sheet": [
+     "https://www.genlyte.com/api/assets/v1/file/Signify/content/b6504808a7e4488c91b5ad0100e21fbd/Lightolier_Calculite_LED_2__Recessed_Downlight___Spec_Sheet.pdf",
+     "https://www.genlyte.com/api/assets/v1/file/Signify/content/2e966cce15ea4252894ead0100e21889/Lightolier_Calculite_LED_2__Recessed_Adjustable_Accent___Spec_Sheet.pdf",
+     "https://www.genlyte.com/api/assets/v1/file/Signify/content/c1a5807dc2e24265abf2ad0100e22878/Lightolier_Calculite_LED_2__Recessed_Lensed_Wall_Wash___Spec_Sheet.pdf"
+    ],
+    "installation": [
+     "https://www.genlyte.com/api/assets/v1/file/Signify/content/3edbbb9b6d0c4e9a9ab9ad010114048c/C2_Frames_Light_Engines___Installation_Instructions_EN_FR.pdf",
+     "https://www.genlyte.com/api/assets/v1/file/Signify/content/9055e7ffe922495da3f8ad0101140a07/C2_Recessed_Trims___Installation_Instructions_EN_FR.pdf"
+    ],
+    "manual": [],
+    "drawing_cad": [
+     "https://www.genlyte.com/api/assets/v1/file/Signify/content/0e828973a9874df7b6b2ad1d015948f6/Calculite_LED_2__round_recessed___BIM_Revit.zip"
+    ],
+    "certificate": [],
+    "sds": [],
+    "catalog": [
+     "https://www.genlyte.com/api/assets/v1/file/Signify/content/PLi-2006BN-Lightolier-Calculite-2in-Accent-1/PLi_2006BN_Calculite_2_Recessed___Bulletin_.pdf"
+    ],
+    "sku": [],
+    "specs": [
+     "Wattage (W) 13 23 9",
+     "CCT (K) 2700 3000 3500 4000",
+     "Luminous flux (lm) 600 900 1,500",
+     "Fixture size 2 in"
+    ],
+    "children": [
+     "C2RDL09935SPUPZU",
+     "C2RA09935SPUPZU",
+     "C2RLW09935FLUPZU",
+     "C2RAWT",
+     "C2RLWWT",
+     "C2RDL",
+     "C2RLW",
+     "C2RA"
+    ]
+   },
+   "trace": {
+    "name": [
+     "read ok"
+    ],
+    "category": [
+     "read ok"
+    ],
+    "image": [
+     "read ok"
+    ],
+    "spec_sheet": [
+     "read ok"
+    ],
+    "installation": [
+     "read ok"
+    ],
+    "manual": [
+     "read FAIL no matching HTML value"
+    ],
+    "drawing_cad": [
+     "read ok"
+    ],
+    "certificate": [
+     "read FAIL no matching HTML value"
+    ],
+    "sds": [
+     "read FAIL no matching HTML value"
+    ],
+    "catalog": [
+     "read ok"
+    ],
+    "sku": [
+     "read FAIL no matching HTML value"
+    ],
+    "specs": [
+     "read ok"
+    ],
+    "children": [
+     "read ok"
+    ]
+   },
+   "spec_source": {
+    "source": "linked_spec_sheet_unproven",
+    "url": "https://www.genlyte.com/api/assets/v1/file/Signify/content/b6504808a7e4488c91b5ad0100e21fbd/Lightolier_Calculite_LED_2__Recessed_Downlight___Spec_Sheet.pdf"
+   },
+   "family": {
+    "kind": "listed",
+    "children": [
+     {
+      "code": "",
+      "url": "C2RDL09935SPUPZU"
+     },
+     {
+      "code": "",
+      "url": "C2RA09935SPUPZU"
+     },
+     {
+      "code": "",
+      "url": "C2RLW09935FLUPZU"
+     },
+     {
+      "code": "",
+      "url": "C2RAWT"
+     },
+     {
+      "code": "",
+      "url": "C2RLWWT"
+     },
+     {
+      "code": "",
+      "url": "C2RDL"
+     },
+     {
+      "code": "",
+      "url": "C2RLW"
+     },
+     {
+      "code": "",
+      "url": "C2RA"
+     }
+    ]
+   }
+  },
+  {
+   "url": "https://www.genlyte.com/en-us/products/led-lamps-and-tubes/led-tubes/philips/flexfit-hybrid-ul-type-a-+-b-t8/929004257834_NA/product",
+   "variant": "pdp",
+   "children_kind": null,
+   "fields": {
+    "name": [
+     "Philips CorePro, LEDtube, T8-1U, 23-5/8 inch, 11.5 W, 13 W, 15 W, 3000 K, 3500 K, 4000 K, 5000 K, 6500 K, 1800 lm, 2000 lm, 2200 lm, 50000 hour(s)"
+    ],
+    "category": [
+     "LED lamps and tubes",
+     "LED tubes",
+     "FlexFit (Hybrid UL Type A + B) T8",
+     "15T8-1U/COR/24-5CCT/FF22/G 10/1"
+    ],
+    "image": [
+     "https://www.assets.signify.com/is/image/Signify/U-bent-1U-COR-5CCT-20250219-RTP"
+    ],
+    "spec_sheet": [
+     "https://www.docs.signify.com/assets/Leaflet/Philips_PROF/FP/en_US/929004257834_NA.en_US.PROF.FP.pdf"
+    ],
+    "installation": [],
+    "manual": [],
+    "drawing_cad": [
+     "https://www.genlyte.com/en-us/products/led-lamps-and-tubes/led-tubes/philips/flexfit-hybrid-ul-type-a-+-b-t8/929004257834_NA/Product_Diagrams_929004257834_NA.zip",
+     "https://www.genlyte.com/api/assets/v1/file/Signify/image/CapBase_2G13/2G13.eps",
+     "https://www.genlyte.com/api/assets/v1/file/Signify/image/U-bent-1U-15T8-COR-5CCT-20260803-GVT/Dimension_Drawing__with_table____15T8_1U_COR_24_5CCT_FF22_G_10_1.eps",
+     "https://www.genlyte.com/api/assets/v1/file/Signify/content/15T8-1U-COR-24-5CCT-FF22-G-10-1-9290042578-LGU/General_uniform_lighting___15T8_1U_COR_24_5CCT_FF22_G_10_1.pdf",
+     "https://www.genlyte.com/api/assets/v1/file/Signify/image/15T8-1U-COR-24-5CCT-FF22-G-10-1-9290042578-DI1/Light_Distribution_Diagram___15T8_1U_COR_24_5CCT_FF22_G_10_1.eps",
+     "https://www.genlyte.com/api/assets/v1/file/Signify/image/15T8-1U-COR-24-5CCT-FF22-G-10-1-9290042578-LS2/Spectral_Power_Distribution_Colour___15T8_1U_COR_24_5CCT_FF22_G_10_1.eps",
+     "https://www.genlyte.com/api/assets/v1/file/Signify/image/LEDtube_50K_5070_FailureRate-LED/FailureRate.eps",
+     "https://www.genlyte.com/api/assets/v1/file/Signify/image/LEDtube_50K-LMP/Lumen_Maintenance_Diagram___15T8_1U_COR_24_5CCT_FF22_G_10_1.eps",
+     "https://www.genlyte.com/api/assets/v1/file/Signify/image/LEDtube_50K_5070_LifetimeVsTc-LED/LifetimeVsTc.eps",
+     "https://www.genlyte.com/api/assets/v1/file/Signify/image/LEDtube_50K-LED/Life_Expectancy_Diagram.eps",
+     "https://www.genlyte.com/api/assets/v1/file/Signify/image/15T8-1U-COR-24-5CCT-FF22-G-10-1-9290042578-LumenVsTc-LMG/Lumen_Maintenance_Diagram___15T8_1U_COR_24_5CCT_FF22_G_10_1.eps"
+    ],
+    "certificate": [
+     "https://www.genlyte.com/api/assets/v1/file/Signify/content/Philips-FlexFit-Hybrid-UL-Type-A-and-B-T8-COMF-9434992-Ref-929004236104-EPD/EPD_Philips_FlexFit_Hybrid_UL_Type_A_and_B_T8_COMF_9434992_Ref_929004236104.pdf"
+    ],
+    "sds": [],
+    "catalog": [],
+    "sku": [
+     "606150"
+    ],
+    "specs": [
+     "Cap-Base 2G13",
+     "Nominal lifetime 50,000 hour(s)",
+     "Switching Cycle 50,000",
+     "Lighting Technology LEDtube",
+     "Color Code 3000K/3500K/4000K/5000K/6500K",
+     "Beam Angle (Nom) 150 degree(s)",
+     "Luminous Flux 1,800 lm 2,000 lm 2,200 lm",
+     "Color Designation 3000K/3500K/4000K/5000K/6500K",
+     "Correlated Color Temperature (Nom) 3000 K 3500 K 4000 K 5000 K 6500 K",
+     "Luminous Efficacy (rated) (Nom) 146 lm/W",
+     "Color Consistency <6",
+     "Color rendering index (CRI) 80",
+     "LLMF At End Of Nominal Lifetime (Nom) 70 %",
+     "All-in Type All-in, Multi Color Temperature",
+     "Input Frequency 50 to 60 Hz",
+     "Power Consumption 11.5 W 13 W 15 W",
+     "Lamp Current (Max) 192 mA",
+     "Lamp Current (Min) 148 mA",
+     "Wattage Equivalent 31 W",
+     "Starting Time (Nom) 0.5 s",
+     "Warm-up time to 60% light 0.9 s",
+     "Power Factor (Fraction) 0.9",
+     "Voltage (Nom) 120-277 V",
+     "UL Type UL Type A+B",
+     "T-Case Maximum (Nom) 122 °F",
+     "Dimmable Limited",
+     "Bulb Finish Frosted",
+     "Bulb Material Glass",
+     "Product Length 23-5/8 inch",
+     "Bulb Shape T8-1U",
+     "Net Weight (Piece) 0.5 lb",
+     "Energy Saving Product Yes",
+     "Approval Marks RoHS compliance UL certificate DLC compliance",
+     "EU RoHS compliant Yes",
+     "Ambient temperature range -4 to +113 °F",
+     "can it be used in closed luminaires Yes",
+     "Wireless Technology Not applicable",
+     "Order product name 15T8-1U/COR/24-5CCT/FF22/G 10/1",
+     "Full product name 15T8-1U/COR/24-5CCT/FF22/G 10/1",
+     "Order code 606150",
+     "Material Nr. (12NC) 929004257834",
+     "Numerator - Quantity Per Pack 1",
+     "EAN/UPC - Product/Case 046677606152",
+     "Numerator - Packs per outer box 10",
+     "EAN/UPC - Case 50046677606157"
+    ]
+   },
+   "trace": {
+    "name": [
+     "read ok"
+    ],
+    "category": [
+     "read ok"
+    ],
+    "image": [
+     "read ok"
+    ],
+    "spec_sheet": [
+     "read ok"
+    ],
+    "installation": [
+     "read FAIL no matching HTML value"
+    ],
+    "manual": [
+     "read FAIL no matching HTML value"
+    ],
+    "drawing_cad": [
+     "read ok"
+    ],
+    "certificate": [
+     "read ok"
+    ],
+    "sds": [
+     "read FAIL no matching HTML value"
+    ],
+    "catalog": [
+     "read FAIL no matching HTML value"
+    ],
+    "sku": [
+     "read ok"
+    ],
+    "specs": [
+     "read ok"
+    ]
+   },
+   "spec_source": {
+    "source": "linked_spec_sheet_unproven",
+    "url": "https://www.docs.signify.com/assets/Leaflet/Philips_PROF/FP/en_US/929004257834_NA.en_US.PROF.FP.pdf"
+   }
+  },
+  {
+   "url": "https://www.genlyte.com/en-us/products/led-lamps-and-tubes/led-pl-lamps/philips/flexfit-hybrid-ul-type-a-b-plc-t/929003807304_NA/product",
+   "variant": "pdp",
+   "children_kind": null,
+   "fields": {
+    "name": [
+     "Philips CorePro, LED, PL-C;PL-T, 6-1/8 inch, 16 W, 2700 K, 3000 K, 3500 K, 4000 K, 5000 K, 1750 lm, 1750 lm, 1750 lm, 1850 lm, 1850 lm, 50000 hour(s)"
+    ],
+    "category": [
+     "LED lamps and tubes",
+     "LED PL lamps",
+     "FlexFit (Hybrid UL Type A + B) PLC/T",
+     "16PL-C/T/COR/42HV-5CCT/FF18/4P/10/1"
+    ],
+    "image": [
+     "https://www.assets.signify.com/is/image/Signify/16PL-C-T-COR-42HV-5CCT-20240322-RTP"
+    ],
+    "spec_sheet": [
+     "https://www.docs.signify.com/assets/Leaflet/Philips_PROF/FP/en_US/929003807304_NA.en_US.PROF.FP.pdf"
+    ],
+    "installation": [],
+    "manual": [],
+    "drawing_cad": [
+     "https://www.genlyte.com/en-us/products/led-lamps-and-tubes/led-pl-lamps/philips/flexfit-hybrid-ul-type-a-b-plc-t/929003807304_NA/Product_Diagrams_929003807304_NA.zip",
+     "https://www.genlyte.com/api/assets/v1/file/Signify/image/16PL-C-T-COR-42HV-5CCT-FF18-4P-10-1-20260730-GVT/Dimension_Drawing__with_table____16PL_C_T_COR_42HV_5CCT_FF18_4P_10_1.eps",
+     "https://www.genlyte.com/api/assets/v1/file/Signify/content/16PL-C-T-COR-42HV-5CCT-FF18-4P-10-1-929003807304-LGU/General_uniform_lighting___16PL_C_T_COR_42HV_5CCT_FF18_4P_10_1.pdf",
+     "https://www.genlyte.com/api/assets/v1/file/Signify/image/16PL-C-T-COR-42HV-5CCT-FF18-4P-10-1-929003807304-LS2/Spectral_Power_Distribution_Colour___16PL_C_T_COR_42HV_5CCT_FF18_4P_10_1.eps",
+     "https://www.genlyte.com/api/assets/v1/file/Signify/image/16PL-C-T-COR-42HV-5CCT-FF18-4P-10-1-929003807304-DI1/Light_Distribution_Diagram___16PL_C_T_COR_42HV_5CCT_FF18_4P_10_1.eps",
+     "https://www.genlyte.com/api/assets/v1/file/Signify/image/LEDTube-50K-85105-FailureRate-LED/Life_Expectancy_Diagram.eps",
+     "https://www.genlyte.com/api/assets/v1/file/Signify/image/LEDtube_50K-LED/Life_Expectancy_Diagram.eps",
+     "https://www.genlyte.com/api/assets/v1/file/Signify/image/LEDTube-50K-85105-LifetimeVsTc-LED/Life_Expectancy_Diagram.eps",
+     "https://www.genlyte.com/api/assets/v1/file/Signify/image/16PL-C-T-COR-42HV-5CCT-FF18-4P-10-1-929003807304-LumenVsTc-LMG/Lumen_Maintenance_Diagram___16PL_C_T_COR_42HV_5CCT_FF18_4P_10_1.eps",
+     "https://www.genlyte.com/api/assets/v1/file/Signify/image/LEDtube_50K-LMP/Lumen_Maintenance_Diagram___16PL_C_T_COR_42HV_5CCT_FF18_4P_10_1.eps"
+    ],
+    "certificate": [
+     "https://www.genlyte.com/api/assets/v1/file/Signify/content/Philips-PLED-Corepro-PLC-T-Universal-Hybrid-FAM-11017660-Ref-929003807304-EPD/EPD_Philips_PLED_Corepro_PLC_T_Universal_Hybrid_FAM_11017660_Ref_929003807304.pdf"
+    ],
+    "sds": [],
+    "catalog": [],
+    "sku": [
+     "589788"
+    ],
+    "specs": [
+     "Cap-Base G24Q/GX24Q",
+     "Nominal lifetime 50,000 hour(s)",
+     "Switching Cycle 50,000",
+     "Lighting Technology LED",
+     "Color Code 2700/3000/3500/4000/5000",
+     "Beam Angle (Nom) 120 degree(s)",
+     "Luminous Flux 1,750 lm 1,750 lm 1,750 lm 1,850 lm 1,850 lm",
+     "Color Designation 2700/3000/3500/4000/5000",
+     "Correlated Color Temperature (Nom) 2700 K 3000 K 3500 K 4000 K 5000 K",
+     "Luminous Efficacy (rated) (Nom) 115 lm/W",
+     "Color Consistency <6",
+     "Color rendering index (CRI) 82",
+     "LLMF At End Of Nominal Lifetime (Nom) 70 %",
+     "All-in Type All-in, Multi Color Temperature",
+     "Input Frequency 50 to 60 Hz",
+     "Power Consumption 16 W",
+     "Lamp Current (Nom) 166 mA",
+     "Wattage Equivalent 42 W",
+     "Starting Time (Nom) 0.5 s",
+     "Warm-up time to 60% light 0.5 s",
+     "Power Factor (Fraction) 0.9",
+     "Voltage (Nom) 120-277 V",
+     "UL Type UL Type A+B",
+     "T-Case Maximum (Nom) 185 °F",
+     "Dimmable Only with specific dimmers",
+     "Bulb Finish Frosted",
+     "Bulb Material Plastic",
+     "Product Length 6-1/8 inch",
+     "Bulb Shape PL-C;PL-T",
+     "Net Weight (Piece) 0.419 lb",
+     "Energy Saving Product Yes",
+     "Approval Marks RoHS compliance UL certificate DLC compliance",
+     "EU RoHS compliant Yes",
+     "Ambient temperature range -4 to +113 °F",
+     "can it be used in closed luminaires Yes",
+     "Wireless Technology Not applicable",
+     "Order product name 16PL-C/T/COR/42HV-5CCT/FF18/4P/10/1",
+     "Full product name 16PL-C/T/COR/42HV-5CCT/FF18/4P/10/1",
+     "Order code 589788",
+     "Material Nr. (12NC) 929003807304",
+     "Numerator - Quantity Per Pack 1",
+     "EAN/UPC - Product/Case 046677589783",
+     "Numerator - Packs per outer box 10",
+     "EAN/UPC - Case 50046677589788"
+    ]
+   },
+   "trace": {
+    "name": [
+     "read ok"
+    ],
+    "category": [
+     "read ok"
+    ],
+    "image": [
+     "read ok"
+    ],
+    "spec_sheet": [
+     "read ok"
+    ],
+    "installation": [
+     "read FAIL no matching HTML value"
+    ],
+    "manual": [
+     "read FAIL no matching HTML value"
+    ],
+    "drawing_cad": [
+     "read ok"
+    ],
+    "certificate": [
+     "read ok"
+    ],
+    "sds": [
+     "read FAIL no matching HTML value"
+    ],
+    "catalog": [
+     "read FAIL no matching HTML value"
+    ],
+    "sku": [
+     "read ok"
+    ],
+    "specs": [
+     "read ok"
+    ]
+   },
+   "spec_source": {
+    "source": "linked_spec_sheet_unproven",
+    "url": "https://www.docs.signify.com/assets/Leaflet/Philips_PROF/FP/en_US/929003807304_NA.en_US.PROF.FP.pdf"
+   }
+  },
+  {
+   "url": "https://www.genlyte.com/en-us/products/outdoor-luminaires/garage-and-canopy/recessed-canopy/gardco/slenderform-led-recessed-canopy-sfcr-gen2/LP_CF_OGC009_EU/family",
+   "variant": "family",
+   "children_kind": "listed",
+   "fields": {
+    "name": [
+     "Gardco SlenderForm LED recessed canopy SFCR Gen2"
+    ],
+    "category": [
+     "Outdoor luminaires",
+     "Garage and canopy",
+     "Recessed canopy",
+     "SlenderForm LED recessed canopy SFCR Gen2"
+    ],
+    "image": [
+     "https://www.assets.signify.com/is/image/Signify/SlenderForm%20Recessed%20BSP"
+    ],
+    "spec_sheet": [
+     "https://www.genlyte.com/api/assets/v1/file/Signify/content/SlenderForm%20Canopy%20and%20Recessed%20SFC%20and%20SFCR%20specification%20sheet/Gardco_SlenderForm_Canopy_and_Recessed_SFC_and_SFCR_Spec_Sheet_EN.pdf"
+    ],
+    "installation": [
+     "https://www.genlyte.com/api/assets/v1/file/Signify/content/SlenderForm%20Canopy%20Recessed%20SFCR%20installation%20instructions%20sheet_French/SlenderForm_Canopy_Recessed_SFCR_installation_instructions_sheet__French.pdf",
+     "https://www.genlyte.com/api/assets/v1/file/Signify/content/SlenderForm%20Canopy%20Recessed%20SFCR%20installation%20sheet/SlenderForm_Canopy_Recessed_SFCR_installation_instructions_sheet_EN.pdf"
+    ],
+    "manual": [],
+    "drawing_cad": [
+     "https://www.genlyte.com/api/assets/v1/file/Signify/content/SFCR%20BIM%20Revit/SlenderForm_Recessed___BIM_Revit.zip"
+    ],
+    "certificate": [],
+    "sds": [],
+    "catalog": [
+     "https://www.genlyte.com/api/assets/v1/file/Signify/content/2b17b7b832544a3ebd9caac700cafdf6/SlenderForm_Canopy_and_Recessed_SFC_and_SFCR_bulletin.pdf"
+    ],
+    "sku": [],
+    "specs": [
+     "Wattage (W) 38",
+     "CCT (K) 4000",
+     "Luminous flux (lm) 4,636",
+     "Efficacy (lm/W) 121",
+     "Wattage (W) 82",
+     "Luminous flux (lm) 9,323",
+     "Efficacy (lm/W) 114",
+     "Luminous flux (lm) 4,656",
+     "Efficacy (lm/W) 122",
+     "Luminous flux (lm) 9,364",
+     "Efficacy (lm/W) 115",
+     "Luminous flux (lm) 4,804",
+     "Efficacy (lm/W) 125",
+     "Luminous flux (lm) 9,660",
+     "Efficacy (lm/W) 119",
+     "Luminous flux (lm) 4,660",
+     "Luminous flux (lm) 9,372"
+    ],
+    "children": [
+     "SFCR-3-48L-250-NW-G2",
+     "SFCR-3-48L-550-NW-G2",
+     "SFCR-CD-48L-250-NW-G2",
+     "SFCR-CD-48L-550-NW-G2",
+     "SFCR-5W-48L-250-NW-G2",
+     "SFCR-5W-48L-550-NW-G2",
+     "SFCR-5R-48L-250-NW-G2",
+     "SFCR-5R-48L-550-NW-G2"
+    ]
+   },
+   "trace": {
+    "name": [
+     "read ok"
+    ],
+    "category": [
+     "read ok"
+    ],
+    "image": [
+     "read ok"
+    ],
+    "spec_sheet": [
+     "read ok"
+    ],
+    "installation": [
+     "read ok"
+    ],
+    "manual": [
+     "read FAIL no matching HTML value"
+    ],
+    "drawing_cad": [
+     "read ok"
+    ],
+    "certificate": [
+     "read FAIL no matching HTML value"
+    ],
+    "sds": [
+     "read FAIL no matching HTML value"
+    ],
+    "catalog": [
+     "read ok"
+    ],
+    "sku": [
+     "read FAIL no matching HTML value"
+    ],
+    "specs": [
+     "read ok"
+    ],
+    "children": [
+     "read ok"
+    ]
+   },
+   "spec_source": {
+    "source": "linked_spec_sheet_unproven",
+    "url": "https://www.genlyte.com/api/assets/v1/file/Signify/content/SlenderForm%20Canopy%20and%20Recessed%20SFC%20and%20SFCR%20specification%20sheet/Gardco_SlenderForm_Canopy_and_Recessed_SFC_and_SFCR_Spec_Sheet_EN.pdf"
+   },
+   "family": {
+    "kind": "listed",
+    "children": [
+     {
+      "code": "",
+      "url": "SFCR-3-48L-250-NW-G2"
+     },
+     {
+      "code": "",
+      "url": "SFCR-3-48L-550-NW-G2"
+     },
+     {
+      "code": "",
+      "url": "SFCR-CD-48L-250-NW-G2"
+     },
+     {
+      "code": "",
+      "url": "SFCR-CD-48L-550-NW-G2"
+     },
+     {
+      "code": "",
+      "url": "SFCR-5W-48L-250-NW-G2"
+     },
+     {
+      "code": "",
+      "url": "SFCR-5W-48L-550-NW-G2"
+     },
+     {
+      "code": "",
+      "url": "SFCR-5R-48L-250-NW-G2"
+     },
+     {
+      "code": "",
+      "url": "SFCR-5R-48L-550-NW-G2"
+     }
+    ]
+   }
+  },
+  {
+   "url": "https://www.genlyte.com/en-us/products/outdoor-luminaires/floodlighting/spot-lighting/color-kinetics/reachelite-high-punch-powercore-gen2-rgbw/LP_CF_9172063_EU/family",
+   "variant": "family",
+   "children_kind": "listed",
+   "fields": {
+    "name": [
+     "Color Kinetics ReachElite High Punch Powercore gen2, RGBW"
+    ],
+    "category": [
+     "Outdoor luminaires",
+     "Floodlighting",
+     "Architectural floodlights",
+     "ReachElite High Punch Powercore gen2, RGBW"
+    ],
+    "image": [
+     "https://www.assets.signify.com/is/image/Signify/402882acf705464c8150a841011546be"
+    ],
+    "spec_sheet": [],
+    "installation": [
+     "https://www.genlyte.com/api/assets/v1/file/Signify/content/68012f11d6f540c79352af15014329a4/ReachElite_IntelliHue_RGBA_RGBW_Powercore_100_Installation_Instructions.pdf",
+     "https://www.genlyte.com/api/assets/v1/file/Signify/content/c1795d9b5e7c4b70baaea8f7010bf0d5/ReachElite_Powercore_300_IntelliHue_RGBA_RGBW_Installation_Instructions.pdf",
+     "https://www.genlyte.com/api/assets/v1/file/Signify/content/1cde641e11f8404592bea8f7010c0c6b/ReachElite_Powercore_200_IntelliHue_RGBA_RGBW_Installation_Instructions.pdf"
+    ],
+    "manual": [],
+    "drawing_cad": [],
+    "certificate": [],
+    "sds": [],
+    "catalog": [
+     "https://www.genlyte.com/api/assets/v1/file/Signify/content/e20f8680a47e48b98aadaf1800f2b754/ReachElite_High_Punch_Powercore__gen2__RGBW_Product_Data_Sheet.pdf"
+    ],
+    "sku": [],
+    "specs": [],
+    "children": [
+     "423-000102-00"
+    ]
+   },
+   "trace": {
+    "name": [
+     "read ok"
+    ],
+    "category": [
+     "read ok"
+    ],
+    "image": [
+     "read ok"
+    ],
+    "spec_sheet": [
+     "read FAIL no matching HTML value"
+    ],
+    "installation": [
+     "read ok"
+    ],
+    "manual": [
+     "read FAIL no matching HTML value"
+    ],
+    "drawing_cad": [
+     "read FAIL no matching HTML value"
+    ],
+    "certificate": [
+     "read FAIL no matching HTML value"
+    ],
+    "sds": [
+     "read FAIL no matching HTML value"
+    ],
+    "catalog": [
+     "read ok"
+    ],
+    "sku": [
+     "read FAIL no matching HTML value"
+    ],
+    "specs": [
+     "read FAIL no matching HTML value"
+    ],
+    "children": [
+     "read ok"
+    ]
+   },
+   "family": {
+    "kind": "listed",
+    "children": [
+     {
+      "code": "",
+      "url": "423-000102-00"
+     }
+    ]
+   }
+  },
+  {
+   "url": "https://www.genlyte.com/en-us/products/outdoor-luminaires/direct-view/direct-view-point/color-kinetics/flexelite-rgbw/LP_CF_7171766_EU/family",
+   "variant": "family",
+   "children_kind": "listed",
+   "fields": {
+    "name": [
+     "Color Kinetics FlexElite RGBW"
+    ],
+    "category": [
+     "Outdoor luminaires",
+     "Direct view",
+     "Direct view point",
+     "FlexElite RGBW"
+    ],
+    "image": [
+     "https://www.assets.signify.com/is/image/Signify/3ba900ed6df24d43ba50a9220100e7c9"
+    ],
+    "spec_sheet": [],
+    "installation": [
+     "https://www.genlyte.com/api/assets/v1/file/Signify/content/2ec00c04ab364cceb868a92f01527d0a/Installation_instructions_for_FlexElite_IntelliHue__RGBA__and_RGBW.pdf"
+    ],
+    "manual": [],
+    "drawing_cad": [],
+    "certificate": [],
+    "sds": [],
+    "catalog": [
+     "https://www.genlyte.com/api/assets/v1/file/Signify/content/f23280c92bca40908bc2ac8400db1db1/FlexElite_RGBW_Product_Overview.pdf"
+    ],
+    "sku": [],
+    "specs": [
+     "Wattage (W) 2.5",
+     "Luminous flux (lm) 111",
+     "Efficacy (lm/W) 44.4"
+    ],
+    "children": [
+     "401-000002-00",
+     "401-000002-01",
+     "401-000002-03",
+     "401-000002-04",
+     "401-000002-05",
+     "401-000002-06",
+     "401-000002-08",
+     "401-000002-09"
+    ]
+   },
+   "trace": {
+    "name": [
+     "read ok"
+    ],
+    "category": [
+     "read ok"
+    ],
+    "image": [
+     "read ok"
+    ],
+    "spec_sheet": [
+     "read FAIL no matching HTML value"
+    ],
+    "installation": [
+     "read ok"
+    ],
+    "manual": [
+     "read FAIL no matching HTML value"
+    ],
+    "drawing_cad": [
+     "read FAIL no matching HTML value"
+    ],
+    "certificate": [
+     "read FAIL no matching HTML value"
+    ],
+    "sds": [
+     "read FAIL no matching HTML value"
+    ],
+    "catalog": [
+     "read ok"
+    ],
+    "sku": [
+     "read FAIL no matching HTML value"
+    ],
+    "specs": [
+     "read ok"
+    ],
+    "children": [
+     "read ok"
+    ]
+   },
+   "family": {
+    "kind": "listed",
+    "children": [
+     {
+      "code": "",
+      "url": "401-000002-00"
+     },
+     {
+      "code": "",
+      "url": "401-000002-01"
+     },
+     {
+      "code": "",
+      "url": "401-000002-03"
+     },
+     {
+      "code": "",
+      "url": "401-000002-04"
+     },
+     {
+      "code": "",
+      "url": "401-000002-05"
+     },
+     {
+      "code": "",
+      "url": "401-000002-06"
+     },
+     {
+      "code": "",
+      "url": "401-000002-08"
+     },
+     {
+      "code": "",
+      "url": "401-000002-09"
+     }
+    ]
+   }
+  }
+ ]
+}

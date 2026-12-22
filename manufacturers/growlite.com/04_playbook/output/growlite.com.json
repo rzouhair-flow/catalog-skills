@@ -1,0 +1,248 @@
+{
+ "site": "https://growlite.com",
+ "learned": "2026-12-11 sample-icm growlite agent: BigCommerce Stencil theme, pages captured in Playwright MCP browser (engine client 403), replayed --html-only from cache. Pages: og-315, archon-de, lamps/315w-mogul-base-ceramic-metal-halide-full-spectrum, green-exit, 8-bar-connector, varius. Copied shape from barronltg.com.",
+ "navigation": {
+  "start": [
+   "https://growlite.com/xmlsitemap.php?type=products&page=1"
+  ],
+  "product_links": {
+   "do": "read",
+   "css": "loc",
+   "attr": "text",
+   "all": true
+  },
+  "instructions": "xmlsitemap.php -> type=products lists 32 URLs: 28 product pages + 4 lamp landing pages with no product view (real-red-hps, ceramic-metal-halide-cmh, true-blue-metal-halide, t5-fluorescent). Category listings (a.btn-category) add none. Several menu/sample URLs answer 404 (flat-panel-veg, rope-ratchets, wide-body-veg -> /wbvb/, lamps/tru-blue-mogul-base-mh-1000w)."
+ },
+ "variants": [
+  {
+   "name": "with_ordering_table",
+   "match": {
+    "css": "h3:-soup-contains(\"Ordering Information\") + div.divTable .divTableBody .divTableRow > .divTableCell:first-child"
+   },
+   "children_kind": "listed",
+   "fields": {
+    "sku": {
+     "steps": [
+      {
+       "do": "read",
+       "css": "h3:-soup-contains(\"Ordering Information\") + div.divTable .divTableBody .divTableRow > .divTableCell:first-child",
+       "extract": "^\\s*([A-Z0-9][A-Z0-9/_.-]{2,})"
+      }
+     ],
+     "instructions": "Section 'Ordering Information': table 'Part Number | Description'; the first non-empty Part Number cell, e.g. 'GLL-315-CSI', 'CLN-200L'. Green Exit prints 'GLE-S1 = Single-face': the code is before ' ='.",
+     "pitfalls": [
+      "Table 'Compatible Lamps' also has a Part Number column: other products, never this sku",
+      "a first row may hold only 'AVAILABLE WHILE SUPPLIES LAST' with an empty part cell"
+     ]
+    },
+    "name": {
+     "steps": [
+      {
+       "do": "read",
+       "css": "h2.black-line-product-title"
+      }
+     ],
+     "instructions": "Product heading right of the photo (h2 'black-line-product-title'), e.g. 'OG-315-E CMH Grow Light Reflector'. The page h1 is the section heading 'Features': ignore it."
+    },
+    "description": {
+     "steps": [
+      {
+       "do": "read",
+       "css": ".share-block span"
+      }
+     ],
+     "instructions": "Short paragraph under the product heading, e.g. 'Full spectrum Ceramic Metal Halide. Available as a complete system or reflector only.'"
+    },
+    "category": {
+     "steps": [
+      {
+       "do": "read",
+       "css": "[itemtype*=BreadcrumbList] a",
+       "all": true
+      }
+     ],
+     "instructions": "Breadcrumb above the photo: 'Home > <Category>' (e.g. 'HID Grow Lights', 'Accessories'). Lamp pages under /lamps/ show only 'Home'.",
+     "not_available_when": "lamp pages (breadcrumb is 'Home' only)"
+    },
+    "image": {
+     "steps": [
+      {
+       "do": "read",
+       "css": "meta[property='og:image']",
+       "attr": "content"
+      }
+     ],
+     "instructions": "Main product photo (BigCommerce CDN, cdn11.bigcommerce.com/s-240bm0dqez/products/<id>/images/...); same as og:image. Record the URL only."
+    },
+    "specs": {
+     "steps": [
+      {
+       "do": "read",
+       "css": "h3:-soup-contains(\"Technical Specifications\") + div.divTable .divTableBody .divTableRow",
+       "all": true
+      }
+     ],
+     "instructions": "Section 'Technical Specifications': table 'ATTRIBUTE | DESCRIPTION', one row per spec, e.g. 'Wattage: 315W', 'Input Voltage: 120-277VAC', 'Weight: 13.60 LBS'.",
+     "pitfalls": [
+      "dl/dt 'Maximum Purchase' rows are store furniture, not specs"
+     ]
+    },
+    "spec_sheet": {
+     "steps": [
+      {
+       "do": "read",
+       "css": "a.sheets-blk[href*='/content/pdf/spec/']",
+       "attr": "href",
+       "all": true
+      }
+     ],
+     "instructions": "Document buttons under the description: 'Spec Sheet', 'System Spec', 'Reflector Only Spec' (/content/pdf/spec/). Record, never open.",
+     "not_available_when": "none seen on product pages"
+    },
+    "installation": {
+     "steps": [
+      {
+       "do": "read",
+       "css": "a.sheets-blk[href*='/content/pdf/install/']",
+       "attr": "href",
+       "all": true
+      }
+     ],
+     "instructions": "Document button 'Install Instructions' (/content/pdf/install/).",
+     "not_available_when": "lamps and accessories"
+    },
+    "catalog": {
+     "steps": [
+      {
+       "do": "read",
+       "css": "a.sheets-blk[href*='/content/pdf/sell/']",
+       "attr": "href",
+       "all": true
+      }
+     ],
+     "instructions": "Document button 'Sell Sheet' (/content/pdf/sell/), the product brochure.",
+     "not_available_when": "lamps, accessories, ballasts"
+    },
+    "children": {
+     "steps": [
+      {
+       "do": "read",
+       "css": "h3:-soup-contains(\"Ordering Information\") + div.divTable .divTableBody .divTableRow > .divTableCell:first-child",
+       "extract": "^\\s*([A-Z0-9][A-Z0-9/_.-]{2,})",
+       "all": true
+      }
+     ],
+     "instructions": "Same 'Ordering Information' table: every non-empty Part Number cell (system pages: reflector-only part + complete kits, e.g. GLH-OG-315-E, GLH-OG-315-E-315-CSI-120/277).",
+     "not_available_when": "single-part pages list one code (= sku)"
+    }
+   }
+  },
+  {
+   "name": "accessory_no_part_number",
+   "match": {
+    "css": "h2.black-line-product-title"
+   },
+   "children_kind": "none",
+   "fields": {
+    "sku": {
+     "steps": [
+      {
+       "do": "read",
+       "css": "h3:-soup-contains('Ordering Information')"
+      }
+     ],
+     "instructions": "Not published: accessory pages (cords, brackets, connectors, mounting frame) have no 'Ordering Information' table and print no part number. Leave empty; never take it from a PDF file name.",
+     "not_available_when": "always on accessory pages"
+    },
+    "name": {
+     "steps": [
+      {
+       "do": "read",
+       "css": "h2.black-line-product-title"
+      }
+     ],
+     "instructions": "Product heading right of the photo (h2 'black-line-product-title'), e.g. 'OG-315-E CMH Grow Light Reflector'. The page h1 is the section heading 'Features': ignore it."
+    },
+    "description": {
+     "steps": [
+      {
+       "do": "read",
+       "css": ".share-block span"
+      }
+     ],
+     "instructions": "Short paragraph under the product heading, e.g. 'Full spectrum Ceramic Metal Halide. Available as a complete system or reflector only.'"
+    },
+    "category": {
+     "steps": [
+      {
+       "do": "read",
+       "css": "[itemtype*=BreadcrumbList] a",
+       "all": true
+      }
+     ],
+     "instructions": "Breadcrumb above the photo: 'Home > <Category>' (e.g. 'HID Grow Lights', 'Accessories'). Lamp pages under /lamps/ show only 'Home'.",
+     "not_available_when": "lamp pages (breadcrumb is 'Home' only)"
+    },
+    "image": {
+     "steps": [
+      {
+       "do": "read",
+       "css": "meta[property='og:image']",
+       "attr": "content"
+      }
+     ],
+     "instructions": "Main product photo (BigCommerce CDN, cdn11.bigcommerce.com/s-240bm0dqez/products/<id>/images/...); same as og:image. Record the URL only."
+    },
+    "specs": {
+     "steps": [
+      {
+       "do": "read",
+       "css": "h3:-soup-contains(\"Technical Specifications\") + div.divTable .divTableBody .divTableRow",
+       "all": true
+      }
+     ],
+     "instructions": "Section 'Technical Specifications': table 'ATTRIBUTE | DESCRIPTION', one row per spec, e.g. 'Wattage: 315W', 'Input Voltage: 120-277VAC', 'Weight: 13.60 LBS'.",
+     "pitfalls": [
+      "dl/dt 'Maximum Purchase' rows are store furniture, not specs"
+     ]
+    },
+    "spec_sheet": {
+     "steps": [
+      {
+       "do": "read",
+       "css": "a.sheets-blk[href*='/content/pdf/spec/']",
+       "attr": "href",
+       "all": true
+      }
+     ],
+     "instructions": "Document buttons under the description: 'Spec Sheet', 'System Spec', 'Reflector Only Spec' (/content/pdf/spec/). Record, never open.",
+     "not_available_when": "none seen on product pages"
+    },
+    "installation": {
+     "steps": [
+      {
+       "do": "read",
+       "css": "a.sheets-blk[href*='/content/pdf/install/']",
+       "attr": "href",
+       "all": true
+      }
+     ],
+     "instructions": "Document button 'Install Instructions' (/content/pdf/install/).",
+     "not_available_when": "lamps and accessories"
+    },
+    "catalog": {
+     "steps": [
+      {
+       "do": "read",
+       "css": "a.sheets-blk[href*='/content/pdf/sell/']",
+       "attr": "href",
+       "all": true
+      }
+     ],
+     "instructions": "Document button 'Sell Sheet' (/content/pdf/sell/), the product brochure.",
+     "not_available_when": "lamps, accessories, ballasts"
+    }
+   }
+  }
+ ]
+}

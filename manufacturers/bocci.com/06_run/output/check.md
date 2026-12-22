@@ -1,0 +1,1 @@
+pass (lighting 2026-12-13: 619/619 pages 200 via fetch, 23 res files (lead 15 + split-2 8) merged per Update 2: 619 url keys, 0 repeats, dupcheck GATE PASS; products 619, models 671; desc 592, image 619, spec 601, install 527, catalog 534, IES 0 + cert docs 0 (not published); 0 blocks)

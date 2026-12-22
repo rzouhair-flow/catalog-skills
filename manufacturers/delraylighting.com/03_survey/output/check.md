@@ -1,0 +1,2 @@
+pass flagged: sku series (Model Number table first cell, e.g. SLT92 LO, AG950, 6713 LO white; full order codes built from the spec sheet options, not printed; checked stick-slt9, dusk-ag950, cylindro-670)
+sample 30 (survey classed 29 `other`, G1; recipe hand-routed from the 30 cached pages); site_survey check 20 unseen: name/category/image/spec_sheet 20/20, drawing_cad 18/20, sku/specs/children/installation 17/20; manual/certificate/sds/catalog/lifecycle/etim not published. Rung 1 (HTTP).

@@ -1,0 +1,507 @@
+{
+ "report": {
+  "site": "https://www.lightingservicesinc.com",
+  "pages": 5,
+  "unmatched_pages": [],
+  "variants": {
+   "series": {
+    "pages": 5,
+    "fields": {
+     "sku": "5/5",
+     "name": "5/5",
+     "specs": "5/5",
+     "description": "4/5",
+     "image": "5/5",
+     "spec_sheet": "5/5",
+     "installation": "4/5",
+     "drawing_cad": "5/5",
+     "certificate": "4/5",
+     "catalog": "3/5"
+    }
+   }
+  },
+  "failing": {
+   "series.description": [
+    {
+     "page": "https://www.lightingservicesinc.com/product/5-series-unitrack-housings",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    }
+   ],
+   "series.catalog": [
+    {
+     "page": "https://www.lightingservicesinc.com/product/5-series-unitrack-housings",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    },
+    {
+     "page": "https://www.lightingservicesinc.com/product/wireless-dmx-controltrack",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    }
+   ],
+   "series.installation": [
+    {
+     "page": "https://www.lightingservicesinc.com/product/sslgr30-series",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    }
+   ],
+   "series.certificate": [
+    {
+     "page": "https://www.lightingservicesinc.com/product/wireless-dmx-controltrack",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    }
+   ]
+  },
+  "missing_instructions": [],
+  "html_only": true,
+  "page_and_robots_requests": 0,
+  "stopped": "",
+  "unattempted": 0,
+  "families": {},
+  "parts_with_parent": 0,
+  "spec_sources": {
+   "linked_spec_sheet_unproven": 5
+  }
+ },
+ "results": [
+  {
+   "url": "https://www.lightingservicesinc.com/product/lp1-superspot-series",
+   "variant": "series",
+   "children_kind": null,
+   "fields": {
+    "sku": [
+     "LP1 SuperSPOT Series"
+    ],
+    "name": [
+     "LP1 SuperSPOT Series"
+    ],
+    "specs": [
+     "Effective Throw Medium (15-30 Ft.) and Long (30-60 Ft.) throws",
+     "Beam Spread 4°, 12°, 25°",
+     "Delivered Lumens Up to 990",
+     "Size and Weight 7.32\" (186mm) x 5.39\" (136mm) 3 lb  (1.36 kg)",
+     "Colors",
+     "Lifetime 50, 000 Hours",
+     "Wattage 17 Watts",
+     "Availability Consult Factory for Lutron Driver Availability",
+     "Warranty 12 Year Limited Warranty"
+    ],
+    "description": [
+     "Designed for a COB LED module up to 17 Watts",
+     "4° optic produces 97,776 CBCP with 1090 lumens",
+     "Delivered Lumens up to 727",
+     "Controls/ Dimming options: ELV, TRIAC, 0-10V, Lutron, DMX, Integral dimmer available",
+     "All modules and drivers are replaceable",
+     "Tested to LM79 and LM80 Protocols",
+     "Choice of beam spread (fixed optics)",
+     "Internal multiple accessory clips accept B size LSI gels and accessories"
+    ],
+    "image": [
+     "https://www.lightingservicesinc.com/sites/default/files/styles/extra_large/public/2021-07/lp1.jpg.webp"
+    ],
+    "spec_sheet": [
+     "https://www.lightingservicesinc.com/sites/default/files/2025-08/lp1-spec-sheet-08-25.pdf",
+     "https://www.lightingservicesinc.com/sites/default/files/2025-08/lp1-accessories-08-25.pdf",
+     "https://www.lightingservicesinc.com/sites/default/files/2025-01/lp1_controltrack_spec_sheet_01-25.pdf"
+    ],
+    "installation": [
+     "https://www.lightingservicesinc.com/sites/default/files/_/resources/is-0213_a_lp1_lp2_installation_instructions.pdf"
+    ],
+    "drawing_cad": [
+     "https://www.lightingservicesinc.com/sites/default/files/_/resources/lp1_cad_symbol.dxf",
+     "https://www.lightingservicesinc.com/sites/default/files/_/resources/lsi_lp1_track.rfa"
+    ],
+    "certificate": [
+     "https://www.lightingservicesinc.com/sites/default/files/2022-05/is-0335_-_final_-_lumileds_z_esr_led_series_reliability_reports.pdf",
+     "https://www.lightingservicesinc.com/sites/default/files/_/resources/striking_angle_mounting_position.pdf"
+    ],
+    "catalog": [
+     "https://www.lightingservicesinc.com/sites/default/files/2022-05/led-lighting-brochure.pdf",
+     "https://www.lightingservicesinc.com/sites/default/files/_/resources/led_lighting_for_museums.pdf"
+    ]
+   },
+   "trace": {
+    "sku": [
+     "read ok"
+    ],
+    "name": [
+     "read ok"
+    ],
+    "specs": [
+     "read ok"
+    ],
+    "description": [
+     "read ok"
+    ],
+    "image": [
+     "read ok"
+    ],
+    "spec_sheet": [
+     "read ok"
+    ],
+    "installation": [
+     "read ok"
+    ],
+    "drawing_cad": [
+     "read ok"
+    ],
+    "certificate": [
+     "read ok"
+    ],
+    "catalog": [
+     "read ok"
+    ]
+   },
+   "spec_source": {
+    "source": "linked_spec_sheet_unproven",
+    "url": "https://www.lightingservicesinc.com/sites/default/files/2025-08/lp1-spec-sheet-08-25.pdf"
+   }
+  },
+  {
+   "url": "https://www.lightingservicesinc.com/product/5-series-unitrack-housings",
+   "variant": "series",
+   "children_kind": null,
+   "fields": {
+    "sku": [
+     "5 Series: UniTrack Housings"
+    ],
+    "name": [
+     "5 Series: UniTrack Housings"
+    ],
+    "specs": [
+     "Size and Weight Nominal: 4 foot (1.2m), 8 foot (2.4m) and 12 foot (3.7m) field cuttable lengths to match standard surface track lengths complete with mounting hardware for surface track Weight: 1.5 lbs per ft. (housing only) 2.1 lbs per ft (housing & track included) 4 foot: 6 lbs (housing only) 8.4 lbs (housing & track included) 8 foot: 12 lbs (housing only) 16.8 lbs (housing & track included) 12 foot: 18 lbs (housing only) 25.2 lbs (housing & track included)",
+     "Colors",
+     "Warranty 12 Year Limited Warranty"
+    ],
+    "description": [],
+    "image": [
+     "https://www.lightingservicesinc.com/sites/default/files/styles/extra_large/public/2021-08/unitrack.jpg.webp"
+    ],
+    "spec_sheet": [
+     "https://www.lightingservicesinc.com/sites/default/files/2023-05/unitrack_housing_spec_sheet_05-23.pdf"
+    ],
+    "installation": [
+     "https://www.lightingservicesinc.com/sites/default/files/2023-05/is-0346_unitrack_housing_installation_instructions_05-23.pdf"
+    ],
+    "drawing_cad": [
+     "https://www.lightingservicesinc.com/sites/default/files/_/resources/unitrack_cad_symbol.dxf"
+    ],
+    "certificate": [
+     "https://www.lightingservicesinc.com/sites/default/files/_/resources/unitrack_submittal_drawings.zip"
+    ],
+    "catalog": []
+   },
+   "trace": {
+    "sku": [
+     "read ok"
+    ],
+    "name": [
+     "read ok"
+    ],
+    "specs": [
+     "read ok"
+    ],
+    "description": [
+     "read FAIL no matching HTML value"
+    ],
+    "image": [
+     "read ok"
+    ],
+    "spec_sheet": [
+     "read ok"
+    ],
+    "installation": [
+     "read ok"
+    ],
+    "drawing_cad": [
+     "read ok"
+    ],
+    "certificate": [
+     "read ok"
+    ],
+    "catalog": [
+     "read FAIL no matching HTML value"
+    ]
+   },
+   "spec_source": {
+    "source": "linked_spec_sheet_unproven",
+    "url": "https://www.lightingservicesinc.com/sites/default/files/2023-05/unitrack_housing_spec_sheet_05-23.pdf"
+   }
+  },
+  {
+   "url": "https://www.lightingservicesinc.com/product/sslgr30-series",
+   "variant": "series",
+   "children_kind": null,
+   "fields": {
+    "sku": [
+     "SSLGR30 Series"
+    ],
+    "name": [
+     "SSLGR30 Series"
+    ],
+    "specs": [
+     "Effective Throw Short (5-15 Ft.) and Medium (15-30 Ft.) throws",
+     "Beam Spread 9° - 60°",
+     "Size and Weight 6.75\" (171mm) x 4.05\" (103mm) 1.5lb  (0.68 kg)",
+     "Colors",
+     "Lifetime 35,000 Hours",
+     "Wattage 20 Watts",
+     "Warranty 12 Year Limited Warranty"
+    ],
+    "description": [
+     "Designed for most medium screw base Solid State LED Retrofit lamps up to 20 watts (or up to 75 watt incandescent)",
+     "Sturdy aluminum housing",
+     "Rugged steel self-locking yoke allows for horizontal and vertical focusing",
+     "On /off safety switch (on most mounting types)"
+    ],
+    "image": [
+     "https://www.lightingservicesinc.com/sites/default/files/styles/extra_large/public/2021-08/sslgr30.jpg.webp"
+    ],
+    "spec_sheet": [
+     "https://www.lightingservicesinc.com/sites/default/files/2023-06/sslgr30_accessories_01-20.pdf",
+     "https://www.lightingservicesinc.com/sites/default/files/2023-06/sslgr30_spec_sheet.pdf"
+    ],
+    "installation": [],
+    "drawing_cad": [
+     "https://www.lightingservicesinc.com/sites/default/files/_/resources/sslgr30_cad_symbol.dxf"
+    ],
+    "certificate": [
+     "https://www.lightingservicesinc.com/sites/default/files/_/resources/striking_angle_mounting_position.pdf"
+    ],
+    "catalog": [
+     "https://www.lightingservicesinc.com/sites/default/files/2022-05/led-lighting-brochure.pdf",
+     "https://www.lightingservicesinc.com/sites/default/files/_/resources/led_lighting_for_museums.pdf"
+    ]
+   },
+   "trace": {
+    "sku": [
+     "read ok"
+    ],
+    "name": [
+     "read ok"
+    ],
+    "specs": [
+     "read ok"
+    ],
+    "description": [
+     "read ok"
+    ],
+    "image": [
+     "read ok"
+    ],
+    "spec_sheet": [
+     "read ok"
+    ],
+    "installation": [
+     "read FAIL no matching HTML value"
+    ],
+    "drawing_cad": [
+     "read ok"
+    ],
+    "certificate": [
+     "read ok"
+    ],
+    "catalog": [
+     "read ok"
+    ]
+   },
+   "spec_source": {
+    "source": "linked_spec_sheet_unproven",
+    "url": "https://www.lightingservicesinc.com/sites/default/files/2023-06/sslgr30_accessories_01-20.pdf"
+   }
+  },
+  {
+   "url": "https://www.lightingservicesinc.com/product/wireless-dmx-controltrack",
+   "variant": "series",
+   "children_kind": null,
+   "fields": {
+    "sku": [
+     "Wireless DMX CONTROLTrack"
+    ],
+    "name": [
+     "Wireless DMX CONTROLTrack"
+    ],
+    "specs": [
+     "Colors",
+     "Warranty Limited 12 Year Warranty"
+    ],
+    "description": [
+     "Patented hybrid system",
+     "New or existing CONTROLTrack infrastructure made SMART & flexible with no need for data wiring",
+     "Wireless Flexibility with robust, safe, and secure DMX protocol",
+     "Available in 900 MHz or 2.4 GHz frequencies",
+     "900 MHz: up to 4 Universes of DMX per radio,  transmission Distance +/-300’ Radius (North America Only)",
+     "900 MHz: less crowded band (i.e. critical infrastructure)",
+     "2.4 GHz: up to 5 Universes of DMX per radio, transmission Distance +/-200’ Radius (Global)",
+     "2.4 GHz: more crowded band (i.e. consumer products)"
+    ],
+    "image": [
+     "https://www.lightingservicesinc.com/sites/default/files/styles/extra_large/public/2023-11/wireless-dmx-end-feed_0.jpg.webp"
+    ],
+    "spec_sheet": [
+     "https://www.lightingservicesinc.com/sites/default/files/2025-02/surface-wireless-dmx-controltrack-specifications-02-25_0.pdf"
+    ],
+    "installation": [
+     "https://www.lightingservicesinc.com/sites/default/files/2025-02/surface-wireless-dmx-controltrack-installation-instructions-02-25_0.pdf"
+    ],
+    "drawing_cad": [
+     "https://www.lightingservicesinc.com/sites/default/files/2023-11/wireless_dmx_track_end_feed_cad_symbol.dxf"
+    ],
+    "certificate": [],
+    "catalog": []
+   },
+   "trace": {
+    "sku": [
+     "read ok"
+    ],
+    "name": [
+     "read ok"
+    ],
+    "specs": [
+     "read ok"
+    ],
+    "description": [
+     "read ok"
+    ],
+    "image": [
+     "read ok"
+    ],
+    "spec_sheet": [
+     "read ok"
+    ],
+    "installation": [
+     "read ok"
+    ],
+    "drawing_cad": [
+     "read ok"
+    ],
+    "certificate": [
+     "read FAIL no matching HTML value"
+    ],
+    "catalog": [
+     "read FAIL no matching HTML value"
+    ]
+   },
+   "spec_source": {
+    "source": "linked_spec_sheet_unproven",
+    "url": "https://www.lightingservicesinc.com/sites/default/files/2025-02/surface-wireless-dmx-controltrack-specifications-02-25_0.pdf"
+   }
+  },
+  {
+   "url": "https://www.lightingservicesinc.com/product/lx2048-series",
+   "variant": "series",
+   "children_kind": null,
+   "fields": {
+    "sku": [
+     "LX2048 Series"
+    ],
+    "name": [
+     "LX2048 Series"
+    ],
+    "specs": [
+     "Effective Throw Short (5-15 Ft.), Medium (15-30 Ft.) and Long (30-60 Ft.) throws",
+     "Beam Spread Xicato XTM TS9: 10°, 24°, 40°, 62° Xicato XTM T19: 15°, 20°, 35°, 40°, 60° Bridgelux V18:  20°, 35°, 40°, 60° Tunable White B18: 15°, 20°, 30°, 40°, 50° COB: 4° Dim to Warm: 15°, 20°, 30°, 40°, 50°",
+     "Delivered Lumens Xicato XTM TS9: up to 1014 Xicato XTM T19: up to 2241 Bridgelux V18: up to 1942 Tunable White B18: up to 1278 COB: up to 370 Dim to Warm: up to 1305",
+     "Size and Weight 4.25\" (108mm) x 14.5\" (368mm) 3 lb  (1.36 kg)",
+     "Colors",
+     "Lifetime 50,000 Hours",
+     "Wattage 11-28 Watts",
+     "Availability Consult Factory for Lutron Driver Availability",
+     "Warranty 12 Year Limited Warranty"
+    ],
+    "description": [
+     "Designed for an LED module up to 28 Watts in six formats: Xicato 19mm (most versatile), Xicato 9mm (narrow beams), Bridgelux, Tunable White, COB (very narrow spot) and Dim to Warm",
+     "Delivered Lumens up to 2241",
+     "Controls/ Dimming options: ELV, 0-10V, Lutron, DMX, Integral dimmer available",
+     "All modules and drivers are replaceable",
+     "Xicato Module: Tightest color consistency backed by 10 year Color Consistency and Lumen Maintenance Warranty",
+     "Bridgelux Module: High power, static white light",
+     "Tunable White: Color temperature range of 2700K to 6500K with preset color points",
+     "COB: Narrowest beam spread available at 4° produces 70000 CBCP",
+     "Dim to Warm: Mimics halogen 2800K to 2000K",
+     "Tested to LM79 and LM80 Protocols, TM-30 available",
+     "Accessory holder accepts up to two size-AA LSI filters and accessories"
+    ],
+    "image": [
+     "https://www.lightingservicesinc.com/sites/default/files/styles/extra_large/public/2021-10/lx2048_3.jpg.webp"
+    ],
+    "spec_sheet": [
+     "https://www.lightingservicesinc.com/sites/default/files/2025-08/lx2048-xicato-19mm-spec-sheet-08-25.pdf",
+     "https://www.lightingservicesinc.com/sites/default/files/2025-08/lx2048-xicato-9mm-spec-sheet-08-25.pdf",
+     "https://www.lightingservicesinc.com/sites/default/files/2025-08/lx2048-dim-to-warm-spec-sheet-08-25.pdf",
+     "https://www.lightingservicesinc.com/sites/default/files/2025-08/lx2048-cob-spec-sheet-08-25.pdf",
+     "https://www.lightingservicesinc.com/sites/default/files/2025-08/lx2048-accessories-08-25.pdf",
+     "https://www.lightingservicesinc.com/sites/default/files/2025-08/lx2048-bridgelux-18mm-spec-sheet-08-25_0.pdf",
+     "https://www.lightingservicesinc.com/sites/default/files/2025-08/lx2048-controltrack-bridgelux-18mm-spec-sheet-08-25.pdf",
+     "https://www.lightingservicesinc.com/sites/default/files/2025-01/lx2048_controltrack_cob_spec_sheet_01-25_0.pdf",
+     "https://www.lightingservicesinc.com/sites/default/files/2023-06/lx2048_controltrack_dim_to_warm_spec_sheet_11-22.pdf",
+     "https://www.lightingservicesinc.com/sites/default/files/2025-01/lx2048_controltrack_tunable_white_18mm_spec_sheet_06-24.pdf",
+     "https://www.lightingservicesinc.com/sites/default/files/2023-06/lx2048_controltrack_xicato_19mm_spec_sheet_06-23.pdf",
+     "https://www.lightingservicesinc.com/sites/default/files/2023-06/lx2048_controltrack_xicato_9mm_spec_sheet_11-22.pdf",
+     "https://www.lightingservicesinc.com/sites/default/files/2025-01/lx2048_tunable_white_18mm_spec_sheet_06-24.pdf"
+    ],
+    "installation": [
+     "https://www.lightingservicesinc.com/sites/default/files/_/resources/is-0223_a_-_lumelex_2048_series.pdf"
+    ],
+    "drawing_cad": [
+     "https://www.lightingservicesinc.com/sites/default/files/_/resources/lx2048_cad_symbol.dxf"
+    ],
+    "certificate": [
+     "https://www.lightingservicesinc.com/sites/default/files/_/resources/lumelex_2000_ambient_conditions.pdf",
+     "https://www.lightingservicesinc.com/sites/default/files/_/resources/lumelex_2000_product_consistency_datasheet.pdf",
+     "https://www.lightingservicesinc.com/sites/default/files/_/resources/striking_angle_mounting_position.pdf",
+     "https://www.lightingservicesinc.com/sites/default/files/2022-02/is-0328-_a-xicato-reliability-lumelex-2000-series-datasheet.pdf"
+    ],
+    "catalog": [
+     "https://www.lightingservicesinc.com/sites/default/files/2022-05/led-lighting-brochure.pdf",
+     "https://www.lightingservicesinc.com/sites/default/files/_/resources/led_lighting_for_museums.pdf",
+     "https://www.lightingservicesinc.com/sites/default/files/_/resources/lumelex_pendant_downlight_brochure.pdf"
+    ]
+   },
+   "trace": {
+    "sku": [
+     "read ok"
+    ],
+    "name": [
+     "read ok"
+    ],
+    "specs": [
+     "read ok"
+    ],
+    "description": [
+     "read ok"
+    ],
+    "image": [
+     "read ok"
+    ],
+    "spec_sheet": [
+     "read ok"
+    ],
+    "installation": [
+     "read ok"
+    ],
+    "drawing_cad": [
+     "read ok"
+    ],
+    "certificate": [
+     "read ok"
+    ],
+    "catalog": [
+     "read ok"
+    ]
+   },
+   "spec_source": {
+    "source": "linked_spec_sheet_unproven",
+    "url": "https://www.lightingservicesinc.com/sites/default/files/2025-08/lx2048-xicato-19mm-spec-sheet-08-25.pdf"
+   }
+  }
+ ]
+}

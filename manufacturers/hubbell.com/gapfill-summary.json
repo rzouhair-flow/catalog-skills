@@ -1,0 +1,19 @@
+{
+ "host": "hubbell.com",
+ "gap_urls": 74389,
+ "loaded": 17554,
+ "filled_urls": {
+  "image": 206,
+  "spec": 15217,
+  "desc": 15572,
+  "cls": 0,
+  "feat": 12352
+ },
+ "filled_products": {
+  "image": 229,
+  "spec": 21266,
+  "desc": 21886,
+  "cls": 0,
+  "feat": 18763
+ }
+}

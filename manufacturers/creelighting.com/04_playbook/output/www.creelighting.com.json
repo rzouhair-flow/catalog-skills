@@ -1,0 +1,582 @@
+{
+ "site": "https://www.creelighting.com",
+ "learned": "2026-12-11, cree 01-06 agent: re-proved the 2026-12-10 cree-lsi seed on cached pages (kbl-series, pt-2h-180, osq-series-3, crt-series, wg-ap, kr6ts, xa-ps22kit) and in the visible browser (kbl-series, all tabs). Rewritten for --html-only: click steps replaced by reads of div[data-cree-tab=<label>] that the rung-2 capture writes (G3); fallbacks are CSS comma unions (steps overwrite each other).",
+ "regions": "Cree Lighting Canada is served by the same site: header buttons 'United States' / 'Canada' (client-side switch, no URL) and language links ?lang=fr -> /<path>/fr/. Canada spec sheets are separate rows titled '(Canada)' in the same Spec Sheets tab.",
+ "navigation": {
+  "start": [
+   "https://www.creelighting.com/sitemap/sitemap-index.xml",
+   "https://www.creelighting.com/products/"
+  ],
+  "product_links": {
+   "do": "read",
+   "css": "a[href*='/products/']",
+   "attr": "href",
+   "all": true
+  },
+  "instructions": "Use the sitemap (robots.txt -> /sitemap/sitemap-index.xml -> sitemap-0.xml). Product pages are /products/<indoor|outdoor>/<category>/<slug>/ (luminaire families) and /products/<indoor|outdoor>/<accessories|accessories-outdoor>/<code-slug>/ (accessories, one orderable code each). Skip /fr/ (French copies), category landing pages (2-level paths) and 'Archives' listing pages (e.g. /indoor/accessories/indoor-controls/). Root-level slugs (/osq-c-dvrkt/) duplicate accessory pages. The slug is not always the code (s-ct-cnctr-tbar-adj-1c-w -> S-CT-CNCTR-TBAR-ADJ-1C-WH).",
+  "not_products": [
+   "/fr/",
+   "/insights/",
+   "/applications/",
+   "/resources/",
+   "/news/"
+  ]
+ },
+ "variants": [
+  {
+   "name": "family",
+   "match": {
+    "css": "[role=tab]",
+    "text": "^Ordering Matrix$"
+   },
+   "children_kind": "configurable",
+   "fields": {
+    "sku": {
+     "steps": [
+      {
+       "do": "read",
+       "css": "#product-details .react-tabs__tab-panel--selected table tbody tr td:first-of-type",
+       "extract": "^(\\S+)"
+      }
+     ],
+     "sku_kind": "series",
+     "instructions": "Families print no orderable code. Series code = the 'Family' cell (first column, first row) of the Ordering Matrix table, e.g. KBL on KBL Series. sku_kind series; never build a full code from the matrix. The cell may add the size after the code ('CR4T 4″' on CR-T Series): take the first token.",
+     "verify": "equals the Family cell of the Ordering Matrix",
+     "pitfalls": [
+      "some Family cells print the family name ('Guideway ® Series' on /gwy/ stub)",
+      "emotion <style> tags sit inside rows: td:first-child misses, use td:first-of-type"
+     ],
+     "not_available_when": "no Ordering Matrix"
+    },
+    "name": {
+     "steps": [
+      {
+       "do": "read",
+       "css": "h1"
+      }
+     ],
+     "instructions": "Page heading (h1) beside the photo carousel, e.g. 'KBL Series', 'OSQ® Area'. Ignore the tab title (SEO text).",
+     "pitfalls": [
+      "registered marks are <sup>: text reads 'OSQ ® Area'"
+     ]
+    },
+    "description": {
+     "steps": [
+      {
+       "do": "read",
+       "css": "#product-details h2 ~ div",
+       "all": false
+      }
+     ],
+     "instructions": "Section 'Product Details' (#product-details): the block right after the heading. Families: 'Label: value' lines (Light Output, Wattage, CCT Options...); parts: one paragraph.",
+     "pitfalls": [
+      "the Ordering Matrix tables are further down the same section: not the description"
+     ]
+    },
+    "category": {
+     "steps": [
+      {
+       "do": "read",
+       "css": "nav[aria-label='Breadcrumb'] li:has(a)",
+       "all": true
+      }
+     ],
+     "instructions": "Breadcrumb under the header: 'Products > <Indoor Lighting|Outdoor LED Lighting Fixtures> > <category> > <product>'. Take the linked items, drop 'Products'; the last, unlinked item is the product itself (its code on part pages).",
+     "pitfalls": [
+      "same product listed under two categories has two URLs (zr-rk under Troffers and Upgrade Solutions; s-ct-lmt-feed-end-2c-wh under Accessories and Track): one product, both categories",
+      "root-only pages (/rul-2/) show only 'Products > <code>'"
+     ]
+    },
+    "image": {
+     "steps": [
+      {
+       "do": "read",
+       "css": "meta[property='og:image']",
+       "attr": "content",
+       "optional": true
+      },
+      {
+       "do": "read",
+       "css": ".slick-slide:not(.slick-cloned) .gatsby-image-wrapper noscript img",
+       "attr": "src",
+       "all": true,
+       "optional": true
+      }
+     ],
+     "instructions": "Photo carousel beside the heading. og:image meta = first product photo; else each non-cloned slide's image (gatsby /static/<hash>/<size>/<file>). Ignore badge icons (DLC, DarkSky, synapse.svg).",
+     "pitfalls": [
+      "replacement-kit pages often reuse the parent family's photo (kbl-c-ebkit-1 shows KBL-C)"
+     ],
+     "not_available_when": "no og:image and no carousel (zr-rk-2, sl-c): absent"
+    },
+    "ordering_matrix": {
+     "steps": [
+      {
+       "do": "read",
+       "css": "#product-details .react-tabs__tab-panel--selected table tbody tr",
+       "all": true
+      }
+     ],
+     "instructions": "Tab 'Ordering Matrix' (selected by default) in Product Details: table 'Family | Series/Size | Version | Lumen Package | CRI/CCT | Optic | Voltage | Mounting | Controls | Options'. The part-code grammar; children are real codes that fit it, never generated.",
+     "pitfalls": [
+      "table printed twice (desktop/mobile)",
+      "option footnotes ('- Not available with ...') are constraints, not options"
+     ]
+    },
+    "spec_sheet": {
+     "steps": [
+      {
+       "do": "read",
+       "css": "#cree-captured-tabs div[data-cree-tab='Spec Sheets'] a[href*='cms.creelighting.com/download/'], body:not(:has(#cree-captured-tabs)) #downloads:has([role=tab][aria-selected=true]:-soup-contains('Spec Sheets')) .react-tabs__tab-panel--selected a[href*='cms.creelighting.com/download/']",
+       "attr": "href",
+       "all": true
+      }
+     ],
+     "instructions": "Section 'Downloads', tab 'Spec Sheets' (first tab, selected by default when present): rows 'Title | Download File'; take every 'Download File' link (cms.creelighting.com/download/<id>). Families list one sheet per size/version/country: rows titled '(Canada)' are the Canadian sheet.",
+     "pitfalls": [
+      "the 'Accessories & Options' table also has 'Download File' links: other parts' sheets, never these",
+      "no Spec Sheets tab (cp4-jbox-q9, flx-pfd-4: Installation Guides only): absent"
+     ],
+     "not_available_when": "no Spec Sheets tab (~15%)"
+    },
+    "installation": {
+     "steps": [
+      {
+       "do": "read",
+       "css": "#cree-captured-tabs div[data-cree-tab='Installation Guides'] a[href*='cms.creelighting.com/download/'], body:not(:has(#cree-captured-tabs)) #downloads:has([role=tab][aria-selected=true]:-soup-contains('Installation Guides')) .react-tabs__tab-panel--selected a[href*='cms.creelighting.com/download/']",
+       "attr": "href",
+       "all": true
+      }
+     ],
+     "instructions": "Section 'Downloads': tab 'Installation Guides'. Only the selected (first) tab is in server HTML; the others are filled by JavaScript on click. In the visible browser click the tab and take the 'Download File' link of every row (install guides / instructions); the rung-2 capture stores each opened panel as hidden div[data-cree-tab='Installation Guides'] in the cached page, which this step reads. Record links only, never open the files.",
+     "pitfalls": [
+      "the 'Accessories & Options' table below Downloads also has 'Download File' links (other parts' documents): never read outside the Downloads tabs",
+      "each panel table is printed twice (desktop/mobile): duplicate links"
+     ],
+     "not_available_when": "page has no 'Installation Guides' tab: absent, not a miss"
+    },
+    "ies_design": {
+     "steps": [
+      {
+       "do": "read",
+       "css": "#cree-captured-tabs div[data-cree-tab='IES & Design Files'] a[href*='cms.creelighting.com/download/'], body:not(:has(#cree-captured-tabs)) #downloads:has([role=tab][aria-selected=true]:-soup-contains('IES & Design Files')) .react-tabs__tab-panel--selected a[href*='cms.creelighting.com/download/']",
+       "attr": "href",
+       "all": true
+      }
+     ],
+     "instructions": "Section 'Downloads': tab 'IES & Design Files'. Only the selected (first) tab is in server HTML; the others are filled by JavaScript on click. In the visible browser click the tab and take the 'Download File' link of every row (IES photometry, BIM/Revit, CAD); the rung-2 capture stores each opened panel as hidden div[data-cree-tab='IES & Design Files'] in the cached page, which this step reads. Record links only, never open the files.",
+     "pitfalls": [
+      "the 'Accessories & Options' table below Downloads also has 'Download File' links (other parts' documents): never read outside the Downloads tabs",
+      "each panel table is printed twice (desktop/mobile): duplicate links"
+     ],
+     "not_available_when": "page has no 'IES & Design Files' tab: absent, not a miss"
+    },
+    "technical": {
+     "steps": [
+      {
+       "do": "read",
+       "css": "#cree-captured-tabs div[data-cree-tab='Technical Documents'] a[href*='cms.creelighting.com/download/'], body:not(:has(#cree-captured-tabs)) #downloads:has([role=tab][aria-selected=true]:-soup-contains('Technical Documents')) .react-tabs__tab-panel--selected a[href*='cms.creelighting.com/download/']",
+       "attr": "href",
+       "all": true
+      }
+     ],
+     "instructions": "Section 'Downloads': tab 'Technical Documents'. Only the selected (first) tab is in server HTML; the others are filled by JavaScript on click. In the visible browser click the tab and take the 'Download File' link of every row (technical documents); the rung-2 capture stores each opened panel as hidden div[data-cree-tab='Technical Documents'] in the cached page, which this step reads. Record links only, never open the files.",
+     "pitfalls": [
+      "the 'Accessories & Options' table below Downloads also has 'Download File' links (other parts' documents): never read outside the Downloads tabs",
+      "each panel table is printed twice (desktop/mobile): duplicate links"
+     ],
+     "not_available_when": "page has no 'Technical Documents' tab: absent, not a miss"
+    },
+    "warranty": {
+     "steps": [
+      {
+       "do": "read",
+       "css": "#cree-captured-tabs div[data-cree-tab='Warranty'] a[href*='cms.creelighting.com/download/'], body:not(:has(#cree-captured-tabs)) #downloads:has([role=tab][aria-selected=true]:-soup-contains('Warranty')) .react-tabs__tab-panel--selected a[href*='cms.creelighting.com/download/']",
+       "attr": "href",
+       "all": true
+      }
+     ],
+     "instructions": "Section 'Downloads': tab 'Warranty'. Only the selected (first) tab is in server HTML; the others are filled by JavaScript on click. In the visible browser click the tab and take the 'Download File' link of every row (warranty documents); the rung-2 capture stores each opened panel as hidden div[data-cree-tab='Warranty'] in the cached page, which this step reads. Record links only, never open the files.",
+     "pitfalls": [
+      "the 'Accessories & Options' table below Downloads also has 'Download File' links (other parts' documents): never read outside the Downloads tabs",
+      "each panel table is printed twice (desktop/mobile): duplicate links"
+     ],
+     "not_available_when": "page has no 'Warranty' tab: absent, not a miss"
+    },
+    "literature": {
+     "steps": [
+      {
+       "do": "read",
+       "css": "#cree-captured-tabs div[data-cree-tab='Literature'] a[href*='cms.creelighting.com/download/'], body:not(:has(#cree-captured-tabs)) #downloads:has([role=tab][aria-selected=true]:-soup-contains('Literature')) .react-tabs__tab-panel--selected a[href*='cms.creelighting.com/download/']",
+       "attr": "href",
+       "all": true
+      }
+     ],
+     "instructions": "Section 'Downloads': tab 'Literature'. Only the selected (first) tab is in server HTML; the others are filled by JavaScript on click. In the visible browser click the tab and take the 'Download File' link of every row (brochures, literature); the rung-2 capture stores each opened panel as hidden div[data-cree-tab='Literature'] in the cached page, which this step reads. Record links only, never open the files.",
+     "pitfalls": [
+      "the 'Accessories & Options' table below Downloads also has 'Download File' links (other parts' documents): never read outside the Downloads tabs",
+      "each panel table is printed twice (desktop/mobile): duplicate links"
+     ],
+     "not_available_when": "page has no 'Literature' tab: absent, not a miss"
+    },
+    "certifications": {
+     "steps": [
+      {
+       "do": "read",
+       "css": "#cree-captured-tabs div[data-cree-tab='Certifications'] img",
+       "attr": "alt",
+       "all": true
+      }
+     ],
+     "instructions": "Tab 'Certifications' next to 'Ordering Matrix' (JS tab: click it): certification logos (cULus, DLC, DarkSky...). Record the logo names (img alt).",
+     "not_available_when": "no Certifications tab or logos without alt text"
+    }
+   }
+  },
+  {
+   "name": "luminaire_no_matrix",
+   "match": {
+    "css": "[role=tab]",
+    "text": "^IES & Design Files$"
+   },
+   "fields": {
+    "name": {
+     "steps": [
+      {
+       "do": "read",
+       "css": "h1"
+      }
+     ],
+     "instructions": "Page heading (h1) beside the photo carousel, e.g. 'KBL Series', 'OSQ® Area'. Ignore the tab title (SEO text). Luminaire pages without an Ordering Matrix (e.g. C-Lite flat panel): no series code printed; codes only in the spec sheet.",
+     "pitfalls": [
+      "registered marks are <sup>: text reads 'OSQ ® Area'"
+     ]
+    },
+    "description": {
+     "steps": [
+      {
+       "do": "read",
+       "css": "#product-details h2 ~ div",
+       "all": false
+      }
+     ],
+     "instructions": "Section 'Product Details' (#product-details): the block right after the heading. Families: 'Label: value' lines (Light Output, Wattage, CCT Options...); parts: one paragraph.",
+     "pitfalls": [
+      "the Ordering Matrix tables are further down the same section: not the description"
+     ]
+    },
+    "category": {
+     "steps": [
+      {
+       "do": "read",
+       "css": "nav[aria-label='Breadcrumb'] li:has(a)",
+       "all": true
+      }
+     ],
+     "instructions": "Breadcrumb under the header: 'Products > <Indoor Lighting|Outdoor LED Lighting Fixtures> > <category> > <product>'. Take the linked items, drop 'Products'; the last, unlinked item is the product itself (its code on part pages).",
+     "pitfalls": [
+      "same product listed under two categories has two URLs (zr-rk under Troffers and Upgrade Solutions; s-ct-lmt-feed-end-2c-wh under Accessories and Track): one product, both categories",
+      "root-only pages (/rul-2/) show only 'Products > <code>'"
+     ]
+    },
+    "image": {
+     "steps": [
+      {
+       "do": "read",
+       "css": "meta[property='og:image']",
+       "attr": "content",
+       "optional": true
+      },
+      {
+       "do": "read",
+       "css": ".slick-slide:not(.slick-cloned) .gatsby-image-wrapper noscript img",
+       "attr": "src",
+       "all": true,
+       "optional": true
+      }
+     ],
+     "instructions": "Photo carousel beside the heading. og:image meta = first product photo; else each non-cloned slide's image (gatsby /static/<hash>/<size>/<file>). Ignore badge icons (DLC, DarkSky, synapse.svg).",
+     "pitfalls": [
+      "replacement-kit pages often reuse the parent family's photo (kbl-c-ebkit-1 shows KBL-C)"
+     ],
+     "not_available_when": "no og:image and no carousel (zr-rk-2, sl-c): absent"
+    },
+    "spec_sheet": {
+     "steps": [
+      {
+       "do": "read",
+       "css": "#cree-captured-tabs div[data-cree-tab='Spec Sheets'] a[href*='cms.creelighting.com/download/'], body:not(:has(#cree-captured-tabs)) #downloads:has([role=tab][aria-selected=true]:-soup-contains('Spec Sheets')) .react-tabs__tab-panel--selected a[href*='cms.creelighting.com/download/']",
+       "attr": "href",
+       "all": true
+      }
+     ],
+     "instructions": "Section 'Downloads', tab 'Spec Sheets' (first tab, selected by default when present): rows 'Title | Download File'; take every 'Download File' link (cms.creelighting.com/download/<id>). Families list one sheet per size/version/country: rows titled '(Canada)' are the Canadian sheet.",
+     "pitfalls": [
+      "the 'Accessories & Options' table also has 'Download File' links: other parts' sheets, never these",
+      "no Spec Sheets tab (cp4-jbox-q9, flx-pfd-4: Installation Guides only): absent"
+     ],
+     "not_available_when": "no Spec Sheets tab (~15%)"
+    },
+    "installation": {
+     "steps": [
+      {
+       "do": "read",
+       "css": "#cree-captured-tabs div[data-cree-tab='Installation Guides'] a[href*='cms.creelighting.com/download/'], body:not(:has(#cree-captured-tabs)) #downloads:has([role=tab][aria-selected=true]:-soup-contains('Installation Guides')) .react-tabs__tab-panel--selected a[href*='cms.creelighting.com/download/']",
+       "attr": "href",
+       "all": true
+      }
+     ],
+     "instructions": "Section 'Downloads': tab 'Installation Guides'. Only the selected (first) tab is in server HTML; the others are filled by JavaScript on click. In the visible browser click the tab and take the 'Download File' link of every row (install guides / instructions); the rung-2 capture stores each opened panel as hidden div[data-cree-tab='Installation Guides'] in the cached page, which this step reads. Record links only, never open the files.",
+     "pitfalls": [
+      "the 'Accessories & Options' table below Downloads also has 'Download File' links (other parts' documents): never read outside the Downloads tabs",
+      "each panel table is printed twice (desktop/mobile): duplicate links"
+     ],
+     "not_available_when": "page has no 'Installation Guides' tab: absent, not a miss"
+    },
+    "ies_design": {
+     "steps": [
+      {
+       "do": "read",
+       "css": "#cree-captured-tabs div[data-cree-tab='IES & Design Files'] a[href*='cms.creelighting.com/download/'], body:not(:has(#cree-captured-tabs)) #downloads:has([role=tab][aria-selected=true]:-soup-contains('IES & Design Files')) .react-tabs__tab-panel--selected a[href*='cms.creelighting.com/download/']",
+       "attr": "href",
+       "all": true
+      }
+     ],
+     "instructions": "Section 'Downloads': tab 'IES & Design Files'. Only the selected (first) tab is in server HTML; the others are filled by JavaScript on click. In the visible browser click the tab and take the 'Download File' link of every row (IES photometry, BIM/Revit, CAD); the rung-2 capture stores each opened panel as hidden div[data-cree-tab='IES & Design Files'] in the cached page, which this step reads. Record links only, never open the files.",
+     "pitfalls": [
+      "the 'Accessories & Options' table below Downloads also has 'Download File' links (other parts' documents): never read outside the Downloads tabs",
+      "each panel table is printed twice (desktop/mobile): duplicate links"
+     ],
+     "not_available_when": "page has no 'IES & Design Files' tab: absent, not a miss"
+    },
+    "technical": {
+     "steps": [
+      {
+       "do": "read",
+       "css": "#cree-captured-tabs div[data-cree-tab='Technical Documents'] a[href*='cms.creelighting.com/download/'], body:not(:has(#cree-captured-tabs)) #downloads:has([role=tab][aria-selected=true]:-soup-contains('Technical Documents')) .react-tabs__tab-panel--selected a[href*='cms.creelighting.com/download/']",
+       "attr": "href",
+       "all": true
+      }
+     ],
+     "instructions": "Section 'Downloads': tab 'Technical Documents'. Only the selected (first) tab is in server HTML; the others are filled by JavaScript on click. In the visible browser click the tab and take the 'Download File' link of every row (technical documents); the rung-2 capture stores each opened panel as hidden div[data-cree-tab='Technical Documents'] in the cached page, which this step reads. Record links only, never open the files.",
+     "pitfalls": [
+      "the 'Accessories & Options' table below Downloads also has 'Download File' links (other parts' documents): never read outside the Downloads tabs",
+      "each panel table is printed twice (desktop/mobile): duplicate links"
+     ],
+     "not_available_when": "page has no 'Technical Documents' tab: absent, not a miss"
+    },
+    "warranty": {
+     "steps": [
+      {
+       "do": "read",
+       "css": "#cree-captured-tabs div[data-cree-tab='Warranty'] a[href*='cms.creelighting.com/download/'], body:not(:has(#cree-captured-tabs)) #downloads:has([role=tab][aria-selected=true]:-soup-contains('Warranty')) .react-tabs__tab-panel--selected a[href*='cms.creelighting.com/download/']",
+       "attr": "href",
+       "all": true
+      }
+     ],
+     "instructions": "Section 'Downloads': tab 'Warranty'. Only the selected (first) tab is in server HTML; the others are filled by JavaScript on click. In the visible browser click the tab and take the 'Download File' link of every row (warranty documents); the rung-2 capture stores each opened panel as hidden div[data-cree-tab='Warranty'] in the cached page, which this step reads. Record links only, never open the files.",
+     "pitfalls": [
+      "the 'Accessories & Options' table below Downloads also has 'Download File' links (other parts' documents): never read outside the Downloads tabs",
+      "each panel table is printed twice (desktop/mobile): duplicate links"
+     ],
+     "not_available_when": "page has no 'Warranty' tab: absent, not a miss"
+    },
+    "literature": {
+     "steps": [
+      {
+       "do": "read",
+       "css": "#cree-captured-tabs div[data-cree-tab='Literature'] a[href*='cms.creelighting.com/download/'], body:not(:has(#cree-captured-tabs)) #downloads:has([role=tab][aria-selected=true]:-soup-contains('Literature')) .react-tabs__tab-panel--selected a[href*='cms.creelighting.com/download/']",
+       "attr": "href",
+       "all": true
+      }
+     ],
+     "instructions": "Section 'Downloads': tab 'Literature'. Only the selected (first) tab is in server HTML; the others are filled by JavaScript on click. In the visible browser click the tab and take the 'Download File' link of every row (brochures, literature); the rung-2 capture stores each opened panel as hidden div[data-cree-tab='Literature'] in the cached page, which this step reads. Record links only, never open the files.",
+     "pitfalls": [
+      "the 'Accessories & Options' table below Downloads also has 'Download File' links (other parts' documents): never read outside the Downloads tabs",
+      "each panel table is printed twice (desktop/mobile): duplicate links"
+     ],
+     "not_available_when": "page has no 'Literature' tab: absent, not a miss"
+    }
+   }
+  },
+  {
+   "name": "single_part",
+   "match": {
+    "css": "h1"
+   },
+   "fields": {
+    "sku": {
+     "steps": [
+      {
+       "do": "read",
+       "css": "h1"
+      }
+     ],
+     "instructions": "Accessory/part pages: the heading (h1) IS the order code, e.g. 'PT-2H(180)', 'WSW-08-PS'. Keep it exactly as printed; the URL slug is not the code.",
+     "verify": "h1 text",
+     "pitfalls": [
+      "slug != code: pt-2h-180 -> PT-2H(180)",
+      "a few h1 carry a wildcard (CP5-BZ-SP-* on 16-square-sparkle-bezel): keep as printed, flag"
+     ]
+    },
+    "name": {
+     "steps": [
+      {
+       "do": "read",
+       "css": "h1 ~ .e1it8vuj3, .e1it8vuj3"
+      }
+     ],
+     "instructions": "The short product name printed right under the code heading (h1), e.g. 'Bird Spikes', 'Pendant Mounting Kits'. Not the longer Product Details paragraph.",
+     "pitfalls": [
+      "class .e1it8vuj3 is build-generated: if it stops matching, read the line under h1 (also the meta description)"
+     ]
+    },
+    "description": {
+     "steps": [
+      {
+       "do": "read",
+       "css": "#product-details h2 ~ div",
+       "all": false
+      }
+     ],
+     "instructions": "Section 'Product Details' (#product-details): the block right after the heading. Families: 'Label: value' lines (Light Output, Wattage, CCT Options...); parts: one paragraph.",
+     "pitfalls": [
+      "the Ordering Matrix tables are further down the same section: not the description"
+     ]
+    },
+    "category": {
+     "steps": [
+      {
+       "do": "read",
+       "css": "nav[aria-label='Breadcrumb'] li:has(a)",
+       "all": true
+      }
+     ],
+     "instructions": "Breadcrumb under the header: 'Products > <Indoor Lighting|Outdoor LED Lighting Fixtures> > <category> > <product>'. Take the linked items, drop 'Products'; the last, unlinked item is the product itself (its code on part pages).",
+     "pitfalls": [
+      "same product listed under two categories has two URLs (zr-rk under Troffers and Upgrade Solutions; s-ct-lmt-feed-end-2c-wh under Accessories and Track): one product, both categories",
+      "root-only pages (/rul-2/) show only 'Products > <code>'"
+     ]
+    },
+    "image": {
+     "steps": [
+      {
+       "do": "read",
+       "css": "meta[property='og:image']",
+       "attr": "content",
+       "optional": true
+      },
+      {
+       "do": "read",
+       "css": ".slick-slide:not(.slick-cloned) .gatsby-image-wrapper noscript img",
+       "attr": "src",
+       "all": true,
+       "optional": true
+      }
+     ],
+     "instructions": "Photo carousel beside the heading. og:image meta = first product photo; else each non-cloned slide's image (gatsby /static/<hash>/<size>/<file>). Ignore badge icons (DLC, DarkSky, synapse.svg).",
+     "pitfalls": [
+      "replacement-kit pages often reuse the parent family's photo (kbl-c-ebkit-1 shows KBL-C)"
+     ],
+     "not_available_when": "no og:image and no carousel (zr-rk-2, sl-c): absent"
+    },
+    "spec_sheet": {
+     "steps": [
+      {
+       "do": "read",
+       "css": "#cree-captured-tabs div[data-cree-tab='Spec Sheets'] a[href*='cms.creelighting.com/download/'], body:not(:has(#cree-captured-tabs)) #downloads:has([role=tab][aria-selected=true]:-soup-contains('Spec Sheets')) .react-tabs__tab-panel--selected a[href*='cms.creelighting.com/download/']",
+       "attr": "href",
+       "all": true
+      }
+     ],
+     "instructions": "Section 'Downloads', tab 'Spec Sheets' (first tab, selected by default when present): rows 'Title | Download File'; take every 'Download File' link (cms.creelighting.com/download/<id>). Families list one sheet per size/version/country: rows titled '(Canada)' are the Canadian sheet.",
+     "pitfalls": [
+      "the 'Accessories & Options' table also has 'Download File' links: other parts' sheets, never these",
+      "no Spec Sheets tab (cp4-jbox-q9, flx-pfd-4: Installation Guides only): absent"
+     ],
+     "not_available_when": "no Spec Sheets tab (~15%)"
+    },
+    "installation": {
+     "steps": [
+      {
+       "do": "read",
+       "css": "#cree-captured-tabs div[data-cree-tab='Installation Guides'] a[href*='cms.creelighting.com/download/'], body:not(:has(#cree-captured-tabs)) #downloads:has([role=tab][aria-selected=true]:-soup-contains('Installation Guides')) .react-tabs__tab-panel--selected a[href*='cms.creelighting.com/download/']",
+       "attr": "href",
+       "all": true
+      }
+     ],
+     "instructions": "Section 'Downloads': tab 'Installation Guides'. Only the selected (first) tab is in server HTML; the others are filled by JavaScript on click. In the visible browser click the tab and take the 'Download File' link of every row (install guides / instructions); the rung-2 capture stores each opened panel as hidden div[data-cree-tab='Installation Guides'] in the cached page, which this step reads. Record links only, never open the files.",
+     "pitfalls": [
+      "the 'Accessories & Options' table below Downloads also has 'Download File' links (other parts' documents): never read outside the Downloads tabs",
+      "each panel table is printed twice (desktop/mobile): duplicate links"
+     ],
+     "not_available_when": "page has no 'Installation Guides' tab: absent, not a miss"
+    },
+    "ies_design": {
+     "steps": [
+      {
+       "do": "read",
+       "css": "#cree-captured-tabs div[data-cree-tab='IES & Design Files'] a[href*='cms.creelighting.com/download/'], body:not(:has(#cree-captured-tabs)) #downloads:has([role=tab][aria-selected=true]:-soup-contains('IES & Design Files')) .react-tabs__tab-panel--selected a[href*='cms.creelighting.com/download/']",
+       "attr": "href",
+       "all": true
+      }
+     ],
+     "instructions": "Section 'Downloads': tab 'IES & Design Files'. Only the selected (first) tab is in server HTML; the others are filled by JavaScript on click. In the visible browser click the tab and take the 'Download File' link of every row (IES photometry, BIM/Revit, CAD); the rung-2 capture stores each opened panel as hidden div[data-cree-tab='IES & Design Files'] in the cached page, which this step reads. Record links only, never open the files.",
+     "pitfalls": [
+      "the 'Accessories & Options' table below Downloads also has 'Download File' links (other parts' documents): never read outside the Downloads tabs",
+      "each panel table is printed twice (desktop/mobile): duplicate links"
+     ],
+     "not_available_when": "page has no 'IES & Design Files' tab: absent, not a miss"
+    },
+    "technical": {
+     "steps": [
+      {
+       "do": "read",
+       "css": "#cree-captured-tabs div[data-cree-tab='Technical Documents'] a[href*='cms.creelighting.com/download/'], body:not(:has(#cree-captured-tabs)) #downloads:has([role=tab][aria-selected=true]:-soup-contains('Technical Documents')) .react-tabs__tab-panel--selected a[href*='cms.creelighting.com/download/']",
+       "attr": "href",
+       "all": true
+      }
+     ],
+     "instructions": "Section 'Downloads': tab 'Technical Documents'. Only the selected (first) tab is in server HTML; the others are filled by JavaScript on click. In the visible browser click the tab and take the 'Download File' link of every row (technical documents); the rung-2 capture stores each opened panel as hidden div[data-cree-tab='Technical Documents'] in the cached page, which this step reads. Record links only, never open the files.",
+     "pitfalls": [
+      "the 'Accessories & Options' table below Downloads also has 'Download File' links (other parts' documents): never read outside the Downloads tabs",
+      "each panel table is printed twice (desktop/mobile): duplicate links"
+     ],
+     "not_available_when": "page has no 'Technical Documents' tab: absent, not a miss"
+    },
+    "warranty": {
+     "steps": [
+      {
+       "do": "read",
+       "css": "#cree-captured-tabs div[data-cree-tab='Warranty'] a[href*='cms.creelighting.com/download/'], body:not(:has(#cree-captured-tabs)) #downloads:has([role=tab][aria-selected=true]:-soup-contains('Warranty')) .react-tabs__tab-panel--selected a[href*='cms.creelighting.com/download/']",
+       "attr": "href",
+       "all": true
+      }
+     ],
+     "instructions": "Section 'Downloads': tab 'Warranty'. Only the selected (first) tab is in server HTML; the others are filled by JavaScript on click. In the visible browser click the tab and take the 'Download File' link of every row (warranty documents); the rung-2 capture stores each opened panel as hidden div[data-cree-tab='Warranty'] in the cached page, which this step reads. Record links only, never open the files.",
+     "pitfalls": [
+      "the 'Accessories & Options' table below Downloads also has 'Download File' links (other parts' documents): never read outside the Downloads tabs",
+      "each panel table is printed twice (desktop/mobile): duplicate links"
+     ],
+     "not_available_when": "page has no 'Warranty' tab: absent, not a miss"
+    },
+    "literature": {
+     "steps": [
+      {
+       "do": "read",
+       "css": "#cree-captured-tabs div[data-cree-tab='Literature'] a[href*='cms.creelighting.com/download/'], body:not(:has(#cree-captured-tabs)) #downloads:has([role=tab][aria-selected=true]:-soup-contains('Literature')) .react-tabs__tab-panel--selected a[href*='cms.creelighting.com/download/']",
+       "attr": "href",
+       "all": true
+      }
+     ],
+     "instructions": "Section 'Downloads': tab 'Literature'. Only the selected (first) tab is in server HTML; the others are filled by JavaScript on click. In the visible browser click the tab and take the 'Download File' link of every row (brochures, literature); the rung-2 capture stores each opened panel as hidden div[data-cree-tab='Literature'] in the cached page, which this step reads. Record links only, never open the files.",
+     "pitfalls": [
+      "the 'Accessories & Options' table below Downloads also has 'Download File' links (other parts' documents): never read outside the Downloads tabs",
+      "each panel table is printed twice (desktop/mobile): duplicate links"
+     ],
+     "not_available_when": "page has no 'Literature' tab: absent, not a miss"
+    }
+   }
+  }
+ ]
+}

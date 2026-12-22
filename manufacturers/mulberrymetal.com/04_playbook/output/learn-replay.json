@@ -1,0 +1,611 @@
+{
+ "report": {
+  "site": "https://mulberrymetal.com",
+  "pages": 5,
+  "unmatched_pages": [],
+  "variants": {
+   "product": {
+    "pages": 5,
+    "fields": {
+     "name": "5/5",
+     "sku": "5/5",
+     "children": "5/5",
+     "category": "5/5",
+     "image": "5/5",
+     "specs": "5/5",
+     "description": "5/5",
+     "spec_sheet": "0/5",
+     "installation": "0/5",
+     "certificate": "0/5"
+    }
+   }
+  },
+  "failing": {
+   "product.spec_sheet": [
+    {
+     "page": "https://mulberrymetal.com/shop/conduit-bodies/assembled-die-cast-aluminum/2-inch-assembled-die-cast-aluminum/assembled-aluminum-conduit-body-2-inch-tb/",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    },
+    {
+     "page": "https://mulberrymetal.com/shop/steel-box-covers/fs-covers/2-gang-fs-covers/2-gang-fs-cover-1-toggle-1-duplex/",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    },
+    {
+     "page": "https://mulberrymetal.com/shop/wallplates/thermoplastic/3-gang/3-gang-blank-standard-size-thermoplastic-wallplate/",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    }
+   ],
+   "product.installation": [
+    {
+     "page": "https://mulberrymetal.com/shop/conduit-bodies/assembled-die-cast-aluminum/2-inch-assembled-die-cast-aluminum/assembled-aluminum-conduit-body-2-inch-tb/",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    },
+    {
+     "page": "https://mulberrymetal.com/shop/steel-box-covers/fs-covers/2-gang-fs-covers/2-gang-fs-cover-1-toggle-1-duplex/",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    },
+    {
+     "page": "https://mulberrymetal.com/shop/wallplates/thermoplastic/3-gang/3-gang-blank-standard-size-thermoplastic-wallplate/",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    }
+   ],
+   "product.certificate": [
+    {
+     "page": "https://mulberrymetal.com/shop/conduit-bodies/assembled-die-cast-aluminum/2-inch-assembled-die-cast-aluminum/assembled-aluminum-conduit-body-2-inch-tb/",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    },
+    {
+     "page": "https://mulberrymetal.com/shop/steel-box-covers/fs-covers/2-gang-fs-covers/2-gang-fs-cover-1-toggle-1-duplex/",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    },
+    {
+     "page": "https://mulberrymetal.com/shop/wallplates/thermoplastic/3-gang/3-gang-blank-standard-size-thermoplastic-wallplate/",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    }
+   ]
+  },
+  "missing_instructions": [],
+  "html_only": true,
+  "page_and_robots_requests": 0,
+  "stopped": "",
+  "unattempted": 0,
+  "families": {
+   "listed": 5
+  },
+  "parts_with_parent": 0,
+  "spec_sources": {
+   "none": 5
+  }
+ },
+ "results": [
+  {
+   "url": "https://mulberrymetal.com/shop/conduit-bodies/assembled-die-cast-aluminum/2-inch-assembled-die-cast-aluminum/assembled-aluminum-conduit-body-2-inch-tb/",
+   "variant": "product",
+   "children_kind": "listed",
+   "fields": {
+    "name": [
+     "Assembled aluminum conduit body, 2 inch, TB"
+    ],
+    "sku": [
+     "12926"
+    ],
+    "children": [
+     "STYLE CAT. NO. / UPC Type",
+     "Assembled Conduit Body 12926 UPC UPC 095327129268 Threaded for Rigid and IMC"
+    ],
+    "category": [
+     "Conduit Bodies",
+     "Assembled Die-Cast Aluminum",
+     "2 inch"
+    ],
+    "image": [
+     "https://mulberrymetal.com/wp-content/uploads/2025/03/3025562tb-1.jpg"
+    ],
+    "specs": [
+     "Product Type: Conduit Bodies",
+     "Assembled conduit bodies",
+     "Application: Conduit bodies can be attached to either Rigid conduit or IMC when it is necessary to correct or change the direction of conduit runs. They provide access to conductors when wire pulling, splicing or for maintenance.",
+     "Material: Die-cast aluminum.",
+     "Mechanical: Type: Threaded Hub Size: 2 inch Configuration: TB Internal Volume: 71.2 cubic inches Maximum Wire Size: 3 #3/0 AWG",
+     "Packaging: Carton Quantity: 1 pc.",
+     "Product Features:"
+    ],
+    "description": [
+     "Category: Assembled conduit bodies Application: Conduit bodies provide access to conductors for wire pulling, splicing and maintenance. Material: Die-cast aluminum. Mechanical: Threaded conduit body assembled with steel cover and neoprene gasket."
+    ],
+    "spec_sheet": [],
+    "installation": [],
+    "certificate": []
+   },
+   "trace": {
+    "name": [
+     "read ok"
+    ],
+    "sku": [
+     "read ok"
+    ],
+    "children": [
+     "read ok"
+    ],
+    "category": [
+     "read ok"
+    ],
+    "image": [
+     "read ok"
+    ],
+    "specs": [
+     "read ok"
+    ],
+    "description": [
+     "read ok"
+    ],
+    "spec_sheet": [
+     "read FAIL no matching HTML value"
+    ],
+    "installation": [
+     "read FAIL no matching HTML value"
+    ],
+    "certificate": [
+     "read FAIL no matching HTML value"
+    ]
+   },
+   "family": {
+    "kind": "listed",
+    "children": [
+     {
+      "code": "",
+      "url": "STYLE CAT. NO. / UPC Type"
+     },
+     {
+      "code": "",
+      "url": "Assembled Conduit Body 12926 UPC UPC 095327129268 Threaded for Rigid and IMC"
+     }
+    ]
+   }
+  },
+  {
+   "url": "https://mulberrymetal.com/shop/steel-box-covers/fs-covers/2-gang-fs-covers/2-gang-fs-cover-1-toggle-1-duplex/",
+   "variant": "product",
+   "children_kind": "listed",
+   "fields": {
+    "name": [
+     "2 gang FS cover, (1) toggle (1) duplex"
+    ],
+    "sku": [
+     "11615.0"
+    ],
+    "children": [
+     "CAT. NO. / UPC TYPE SIZE",
+     "11615.0 UPC UPC 95327116152 (1) Toggle (1) Duplex FS Type Cover--2 Gang"
+    ],
+    "category": [
+     "Steel Box Covers",
+     "FS covers",
+     "2 gang FS covers"
+    ],
+    "image": [
+     "https://mulberrymetal.com/wp-content/uploads/2025/03/11615-1.jpg"
+    ],
+    "specs": [
+     "Product Type: Steel Box Covers",
+     "UPC UPC 95327116152",
+     "Category: FS type cover, 2 gang, (1) toggle (1) duplex",
+     "Application: When mounted to a 2-gang FS box, these items cover and support exposed switches, receptacles and other wiring devices.",
+     "Construction: Galvanized steel with a powder coat finish; 0.030 inches thick",
+     "Size: 4.60 in. high x 4.562 in. wide",
+     "Certification: UL Listed CSA Cerified",
+     "Product Features:",
+     ".",
+     "Carton Quantity: 10 pcs."
+    ],
+    "description": [
+     "Category: FS type cover, 2 gang, (1) toggle (1) duplex Application: When mounted to a 2-gang FS box, these items cover and support exposed switches, receptacles and other wiring devices. Construction: Galvanized steel with a powder coat finish; 0.030 inches thick"
+    ],
+    "spec_sheet": [],
+    "installation": [],
+    "certificate": []
+   },
+   "trace": {
+    "name": [
+     "read ok"
+    ],
+    "sku": [
+     "read ok"
+    ],
+    "children": [
+     "read ok"
+    ],
+    "category": [
+     "read ok"
+    ],
+    "image": [
+     "read ok"
+    ],
+    "specs": [
+     "read ok"
+    ],
+    "description": [
+     "read ok"
+    ],
+    "spec_sheet": [
+     "read FAIL no matching HTML value"
+    ],
+    "installation": [
+     "read FAIL no matching HTML value"
+    ],
+    "certificate": [
+     "read FAIL no matching HTML value"
+    ]
+   },
+   "family": {
+    "kind": "listed",
+    "children": [
+     {
+      "code": "",
+      "url": "CAT. NO. / UPC TYPE SIZE"
+     },
+     {
+      "code": "",
+      "url": "11615.0 UPC UPC 95327116152 (1) Toggle (1) Duplex FS Type Cover--2 Gang"
+     }
+    ]
+   }
+  },
+  {
+   "url": "https://mulberrymetal.com/shop/wallplates/thermoplastic/3-gang/3-gang-blank-standard-size-thermoplastic-wallplate/",
+   "variant": "product",
+   "children_kind": "listed",
+   "fields": {
+    "name": [
+     "3-gang blank, standard size, thermoplastic wallplate"
+    ],
+    "sku": [
+     "32153",
+     "33153",
+     "34153"
+    ],
+    "children": [
+     "FINISH CAT. NO. / UPC",
+     "White 32153 95327321532.0",
+     "Light Almond 33153 95327331531.0",
+     "Ivory 34153 95327341530.0"
+    ],
+    "category": [
+     "Wallplates",
+     "Thermoplastic",
+     "3-Gang"
+    ],
+    "image": [
+     "https://mulberrymetal.com/wp-content/uploads/2025/03/153_WEB.jpg"
+    ],
+    "specs": [
+     "Product Type: Wallplates",
+     "About Us: Mulberry offers an extensive wallplate selection in 40 materials and finishes–painted metal, stainless steel, brass, bronze, chrome, aluminum, and unbreakable thermoplastic. We make over 7,000 different wallplates, in hundreds of openings and combinations. Most are in stock.",
+     "Material: Construction: Molded thermoplastic; .07 inches thick",
+     "Mechanical: Gang: 3 Size: Standard (4.5 in. high x 6.38 in. wide) Size / Shape: Standard Opening: (3) Blank Mounting: Box (3.281 in. between mounting holes)",
+     "Standards: Applicable Standards: UL 514D Certification: c-UL-us Listed",
+     "Finishes: Available in a choice of (3) three thermoplastic finishes. Comes with 1/2 inch standard slotted 6-32 oval head screws in matching finishes.",
+     "Product Features:",
+     "Box Quantity: 10"
+    ],
+    "description": [
+     "Construction: Molded thermoplastic; .07 inches thick Gang: 3 Size: Standard (4.5 in. high x 6.38 in. wide) Opening: (3) Blank Mounting: Box (3.281 in. between mounting holes)"
+    ],
+    "spec_sheet": [],
+    "installation": [],
+    "certificate": []
+   },
+   "trace": {
+    "name": [
+     "read ok"
+    ],
+    "sku": [
+     "read ok"
+    ],
+    "children": [
+     "read ok"
+    ],
+    "category": [
+     "read ok"
+    ],
+    "image": [
+     "read ok"
+    ],
+    "specs": [
+     "read ok"
+    ],
+    "description": [
+     "read ok"
+    ],
+    "spec_sheet": [
+     "read FAIL no matching HTML value"
+    ],
+    "installation": [
+     "read FAIL no matching HTML value"
+    ],
+    "certificate": [
+     "read FAIL no matching HTML value"
+    ]
+   },
+   "family": {
+    "kind": "listed",
+    "children": [
+     {
+      "code": "",
+      "url": "FINISH CAT. NO. / UPC"
+     },
+     {
+      "code": "",
+      "url": "White 32153 95327321532.0"
+     },
+     {
+      "code": "",
+      "url": "Light Almond 33153 95327331531.0"
+     },
+     {
+      "code": "",
+      "url": "Ivory 34153 95327341530.0"
+     }
+    ]
+   }
+  },
+  {
+   "url": "https://mulberrymetal.com/shop/weatherproof/boxes/2-gang-deep/2-gang-deep-weatherproof-box-with-five-1-inch-outlets-2-in-each-end1-in-back/",
+   "variant": "product",
+   "children_kind": "listed",
+   "fields": {
+    "name": [
+     "2-gang deep weatherproof box with five 1 inch outlets- 2 in each end,1 in back"
+    ],
+    "sku": [
+     "30596"
+    ],
+    "children": [
+     "FINISH CAT. NO. / UPC",
+     "Gray with mounting lugs 30596 UPC UPC 095327305969"
+    ],
+    "category": [
+     "Weatherproof",
+     "Boxes",
+     "2 gang deep"
+    ],
+    "image": [
+     "https://mulberrymetal.com/wp-content/uploads/2025/03/30596.jpg"
+    ],
+    "specs": [
+     "Product Type: Weatherproof Boxes",
+     "Category: Weatherproof boxes",
+     "Application: For use in branch circuit wiring in wet, damp or dry locations. May be used as a weatherproof junction box or as a housing for various devices.",
+     "Material: Die-cast aluminum, .094 inches thick",
+     "Gang: 2-gang deep Dimensions: 4.5 inches wide x 4.5 inches high x 2.625 inches deep Number of Outlets: (5) five threaded outlets Hub Size: 1 inch Outlet Locations: 2 in each end, 1 in back Cubic Capacity: 37.3 cubic inches",
+     "Finishes: State-of-the-art powder coat paint finish. Available in gray.",
+     "Product Features:",
+     "Packaging: Individually packaged (shrink wrapped and bar coded) Box Quantity: 10 pcs."
+    ],
+    "description": [
+     "Category: Weatherproof boxes Application: For use in branch circuit wiring in wet, damp or dry locations. May be used as a weatherproof junction box or as a housing for various devices. Material: Die-cast aluminum, .094 inches thick"
+    ],
+    "spec_sheet": [],
+    "installation": [],
+    "certificate": []
+   },
+   "trace": {
+    "name": [
+     "read ok"
+    ],
+    "sku": [
+     "read ok"
+    ],
+    "children": [
+     "read ok"
+    ],
+    "category": [
+     "read ok"
+    ],
+    "image": [
+     "read ok"
+    ],
+    "specs": [
+     "read ok"
+    ],
+    "description": [
+     "read ok"
+    ],
+    "spec_sheet": [
+     "read FAIL no matching HTML value"
+    ],
+    "installation": [
+     "read FAIL no matching HTML value"
+    ],
+    "certificate": [
+     "read FAIL no matching HTML value"
+    ]
+   },
+   "family": {
+    "kind": "listed",
+    "children": [
+     {
+      "code": "",
+      "url": "FINISH CAT. NO. / UPC"
+     },
+     {
+      "code": "",
+      "url": "Gray with mounting lugs 30596 UPC UPC 095327305969"
+     }
+    ]
+   }
+  },
+  {
+   "url": "https://mulberrymetal.com/shop/wallplates/metallic-finishes-standard/1-gang-metallic-finishes-standard/1-gang-blank-standard-size-metallic-finish-wallplate/",
+   "variant": "product",
+   "children_kind": "listed",
+   "fields": {
+    "name": [
+     "1-gang blank, standard size, metallic finish wallplate"
+    ],
+    "sku": [
+     "83151",
+     "95151",
+     "93151",
+     "68151",
+     "70151",
+     "97151",
+     "69151",
+     "65151",
+     "94151",
+     "96151",
+     "66151",
+     "64151"
+    ],
+    "children": [
+     "FINISH CAT. NO. / UPC",
+     "Chrome Plate Mirror 83151 95327831512.0",
+     "Anodized Aluminum-Clear 95151 95327951517.0",
+     "Stainless Steel-Type 304-Satin 93151 95327931519.0",
+     "Stainless Steel-Type 304-Mirror 68151 95327681513.0",
+     "Stainless Steel-Type 304-Satin (.060 in.) 70151 95327701518.0",
+     "Stainless Steel-Type 430-Satin 97151 95327971515.0",
+     "Statuary Bronze-Dark 69151 95327691512.0",
+     "Bank Bronze-Medium 65151 95327651516.0",
+     "Satin Brass 94151 95327941518.0",
+     "Satin Brass (.060 in.) 96151 95327961516.0",
+     "Satin Bronze 66151 95327661515.0",
+     "Polished Brass-Mirror 64151 95327641517.0"
+    ],
+    "category": [
+     "Wallplates",
+     "Metallic Finishes-Standard",
+     "1-Gang"
+    ],
+    "image": [
+     "https://mulberrymetal.com/wp-content/uploads/2025/03/151_WEB-1.jpg"
+    ],
+    "specs": [
+     "Product Type: Wallplates",
+     "Material:",
+     "Type 304 Stainless Steel: Satin or Mirror finish, non-magnetic, .030 inches thick (except 70000 Series which measures .060 inches in thickness). This alloy contains 18% chromium and 8% nickel and offers superior resistance to corrosion. Ideal for hospitals, schools and other public institutions, as well as computer rooms. Type 430 Stainless Steel: Satin finish, .030 inches thick. Good corrosion resistance, but, not as resistant as Type 304 nor does it have the same non-magnetic properties. Ideal for industrial and commercial applications in a less corrosive atmosphere. Solid Brass: This distinctive copper / zinc alloy is available in Polished Brass, .040 inches thick, and, two grades of Satin Brass–one measuring .040 inches and the other, .060 inches in thickness. Polished Brass wallplates are packaged with protective film to inhibit oxidation. These superior brass wallplates will add a touch of warmth and elegance to any room. Bronze: Available in Statuary Bronze, Bank Bronze and Satin Bronze, each .040 inches thick–providing a rich, decorative look. Aluminum: Made of anodized aluminum, .040 inches thick, with a smooth finish. Appropriate for most commercial and industrial applications. Chrome: Plated chrome with a mirror finish, .030 inches thick.",
+     "Mechanical:",
+     "Gang: 1 Size: Standard (4.5 in. high x 2.75 in. wide) Size / Shape: Standard Opening: Blank Mounting: Box (3.281 in. between mounting holes)",
+     "Standards:",
+     "Applicable Standards: UL 514D Certification: UL Listed",
+     "Finishes: Available in a choice of (12) twelve finishes in stainless steel, brass, bronze, chrome and aluminum. Comes with 1/2 inch standard slotted 6-32 oval head screws in matching finishes.",
+     "Product Features:",
+     "Box Quantity: 25"
+    ],
+    "description": [
+     "Gang: 1 Size: Standard (4.5 in. high x 2.75 in. wide) Opening: Blank Mounting: Box (3.281 in. between mounting holes)"
+    ],
+    "spec_sheet": [],
+    "installation": [],
+    "certificate": []
+   },
+   "trace": {
+    "name": [
+     "read ok"
+    ],
+    "sku": [
+     "read ok"
+    ],
+    "children": [
+     "read ok"
+    ],
+    "category": [
+     "read ok"
+    ],
+    "image": [
+     "read ok"
+    ],
+    "specs": [
+     "read ok"
+    ],
+    "description": [
+     "read ok"
+    ],
+    "spec_sheet": [
+     "read FAIL no matching HTML value"
+    ],
+    "installation": [
+     "read FAIL no matching HTML value"
+    ],
+    "certificate": [
+     "read FAIL no matching HTML value"
+    ]
+   },
+   "family": {
+    "kind": "listed",
+    "children": [
+     {
+      "code": "",
+      "url": "FINISH CAT. NO. / UPC"
+     },
+     {
+      "code": "",
+      "url": "Chrome Plate Mirror 83151 95327831512.0"
+     },
+     {
+      "code": "",
+      "url": "Anodized Aluminum-Clear 95151 95327951517.0"
+     },
+     {
+      "code": "",
+      "url": "Stainless Steel-Type 304-Satin 93151 95327931519.0"
+     },
+     {
+      "code": "",
+      "url": "Stainless Steel-Type 304-Mirror 68151 95327681513.0"
+     },
+     {
+      "code": "",
+      "url": "Stainless Steel-Type 304-Satin (.060 in.) 70151 95327701518.0"
+     },
+     {
+      "code": "",
+      "url": "Stainless Steel-Type 430-Satin 97151 95327971515.0"
+     },
+     {
+      "code": "",
+      "url": "Statuary Bronze-Dark 69151 95327691512.0"
+     },
+     {
+      "code": "",
+      "url": "Bank Bronze-Medium 65151 95327651516.0"
+     },
+     {
+      "code": "",
+      "url": "Satin Brass 94151 95327941518.0"
+     },
+     {
+      "code": "",
+      "url": "Satin Brass (.060 in.) 96151 95327961516.0"
+     },
+     {
+      "code": "",
+      "url": "Satin Bronze 66151 95327661515.0"
+     },
+     {
+      "code": "",
+      "url": "Polished Brass-Mirror 64151 95327641517.0"
+     }
+    ]
+   }
+  }
+ ]
+}

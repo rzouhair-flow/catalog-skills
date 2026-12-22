@@ -1,0 +1,187 @@
+{
+ "site": "https://flexiblewiringconduits.anacondasealtite.com",
+ "surveyed": "2026-12-10",
+ "sample_size": 0,
+ "fetch_failures": {
+  "https://flexiblewiringconduits.anacondasealtite.com/item/flexible-wiring-conduits-cord-grips/g-conduits-fittings-316-stainless-steel-cord-grips/73871892": "HTTP 403",
+  "https://flexiblewiringconduits.anacondasealtite.com/item/flexible-wiring-conduits-cord-grips/g-conduits-fittings-nickel-plated-brass-cord-grips/7387232": "HTTP 403",
+  "https://flexiblewiringconduits.anacondasealtite.com/item/flexible-wiring-conduits-cord-grips/g-conduits-fittings-316-stainless-steel-cord-grips/73872092": "HTTP 403",
+  "https://flexiblewiringconduits.anacondasealtite.com/item/flexible-wiring-conduits-cord-grips/g-conduits-fittings-nickel-plated-brass-cord-grips/7387182": "HTTP 403",
+  "https://flexiblewiringconduits.anacondasealtite.com/item/flexible-wiring-conduits-cord-grips/g-conduits-fittings-316-stainless-steel-cord-grips/73873592": "HTTP 403",
+  "https://flexiblewiringconduits.anacondasealtite.com/item/flexible-wiring-conduits-cord-grips/g-conduits-fittings-nickel-plated-brass-cord-grips/7387382": "HTTP 403",
+  "https://flexiblewiringconduits.anacondasealtite.com/item/flexible-wiring-conduits-cord-grips/g-conduits-fittings-316-stainless-steel-cord-grips/73874092": "HTTP 403",
+  "https://flexiblewiringconduits.anacondasealtite.com/item/flexible-wiring-conduits-cord-grips/g-conduits-fittings-nickel-plated-brass-cord-grips/7387122": "HTTP 403",
+  "https://flexiblewiringconduits.anacondasealtite.com/item/flexible-wiring-conduits-cord-grips/g-conduits-fittings-316-stainless-steel-cord-grips/73871692": "HTTP 403",
+  "https://flexiblewiringconduits.anacondasealtite.com/item/flexible-wiring-conduits-cord-grips/g-conduits-fittings-nickel-plated-brass-cord-grips/7387352": "HTTP 403",
+  "https://flexiblewiringconduits.anacondasealtite.com/item/flexible-wiring-conduits-cord-grips/g-conduits-fittings-316-stainless-steel-cord-grips/73872692": "HTTP 403",
+  "https://flexiblewiringconduits.anacondasealtite.com/item/flexible-wiring-conduits-cord-grips/g-conduits-fittings-nickel-plated-brass-cord-grips/7387162": "HTTP 403",
+  "https://flexiblewiringconduits.anacondasealtite.com/item/flexible-wiring-conduits-cord-grips/g-conduits-fittings-316-stainless-steel-cord-grips/73873092": "HTTP 403",
+  "https://flexiblewiringconduits.anacondasealtite.com/item/flexible-wiring-conduits-cord-grips/g-conduits-fittings-nickel-plated-brass-cord-grips/7387202": "HTTP 403",
+  "https://flexiblewiringconduits.anacondasealtite.com/item/flexible-wiring-conduits-cord-grips/g-conduits-fittings-316-stainless-steel-cord-grips/73871292": "HTTP 403",
+  "https://flexiblewiringconduits.anacondasealtite.com/item/flexible-wiring-conduits-cord-grips/g-conduits-fittings-nickel-plated-brass-cord-grips/7387302": "HTTP 403",
+  "https://flexiblewiringconduits.anacondasealtite.com/item/flexible-wiring-conduits-cord-grips/g-conduits-fittings-316-stainless-steel-cord-grips/73873892": "HTTP 403",
+  "https://flexiblewiringconduits.anacondasealtite.com/item/flexible-wiring-conduits-cord-grips/g-conduits-fittings-nickel-plated-brass-cord-grips/7387262": "HTTP 403",
+  "https://flexiblewiringconduits.anacondasealtite.com/item/flexible-wiring-conduits-cord-grips/g-conduits-fittings-316-stainless-steel-cord-grips/73872392": "HTTP 403",
+  "https://flexiblewiringconduits.anacondasealtite.com/item/flexible-wiring-conduits-cord-grips/g-conduits-fittings-nickel-plated-brass-cord-grips/7387402": "HTTP 403"
+ },
+ "product_url_marker": "",
+ "page_kinds": {},
+ "not_product_pages": {},
+ "page_type": "server_html",
+ "document_sections_seen": [],
+ "site_furniture_documents": [],
+ "fields": {
+  "sku": {
+   "routes": [],
+   "coverage": "0/0",
+   "status": "proven",
+   "browser_instructions": "",
+   "verify": "equals the code printed on the page heading or spec table, not a page id",
+   "pitfalls": [],
+   "not_available_when": ""
+  },
+  "name": {
+   "routes": [],
+   "coverage": "0/0",
+   "status": "proven",
+   "browser_instructions": "",
+   "verify": "value present and belongs to this product",
+   "pitfalls": [],
+   "not_available_when": ""
+  },
+  "category": {
+   "routes": [],
+   "coverage": "0/0",
+   "status": "proven",
+   "browser_instructions": "",
+   "verify": "the page breadcrumb, without Home/Products",
+   "pitfalls": [],
+   "not_available_when": ""
+  },
+  "image": {
+   "routes": [],
+   "coverage": "0/0",
+   "status": "proven",
+   "browser_instructions": "",
+   "verify": "a product photo URL, not a logo or placeholder",
+   "pitfalls": [],
+   "not_available_when": ""
+  },
+  "specs": {
+   "routes": [],
+   "coverage": "0/0",
+   "status": "proven",
+   "browser_instructions": "",
+   "verify": "value present and belongs to this product",
+   "pitfalls": [],
+   "not_available_when": ""
+  },
+  "spec_sheet": {
+   "routes": [],
+   "coverage": "0/0",
+   "status": "proven",
+   "browser_instructions": "",
+   "verify": "the PDF prints this product's code on a row with ratings (spec_resolve matcher); a family sheet must list this code",
+   "pitfalls": [],
+   "not_available_when": ""
+  },
+  "installation": {
+   "routes": [],
+   "coverage": "0/0",
+   "status": "proven",
+   "browser_instructions": "",
+   "verify": "value present and belongs to this product",
+   "pitfalls": [],
+   "not_available_when": ""
+  },
+  "manual": {
+   "routes": [],
+   "coverage": "0/0",
+   "status": "proven",
+   "browser_instructions": "",
+   "verify": "value present and belongs to this product",
+   "pitfalls": [],
+   "not_available_when": ""
+  },
+  "drawing_cad": {
+   "routes": [],
+   "coverage": "0/0",
+   "status": "proven",
+   "browser_instructions": "",
+   "verify": "value present and belongs to this product",
+   "pitfalls": [],
+   "not_available_when": ""
+  },
+  "certificate": {
+   "routes": [],
+   "coverage": "0/0",
+   "status": "proven",
+   "browser_instructions": "",
+   "verify": "value present and belongs to this product",
+   "pitfalls": [],
+   "not_available_when": ""
+  },
+  "sds": {
+   "routes": [],
+   "coverage": "0/0",
+   "status": "proven",
+   "browser_instructions": "",
+   "verify": "value present and belongs to this product",
+   "pitfalls": [],
+   "not_available_when": ""
+  },
+  "catalog": {
+   "routes": [],
+   "coverage": "0/0",
+   "status": "proven",
+   "browser_instructions": "",
+   "verify": "value present and belongs to this product",
+   "pitfalls": [],
+   "not_available_when": ""
+  },
+  "lifecycle": {
+   "routes": [],
+   "coverage": "0/0",
+   "status": "proven",
+   "browser_instructions": "",
+   "verify": "value present and belongs to this product",
+   "pitfalls": [],
+   "not_available_when": ""
+  },
+  "children": {
+   "routes": [],
+   "coverage": "0/0",
+   "status": "proven",
+   "browser_instructions": "",
+   "verify": "every child code has its own row/page (family_explode)",
+   "pitfalls": [],
+   "not_available_when": ""
+  }
+ },
+ "rules": [
+  "Never compose or guess a URL: every value comes from a listed route or the browser instructions.",
+  "A route below 90% of the sample is partial: try the next route, then the browser instructions, then record not_available_when."
+ ],
+ "sample_urls": [
+  "https://flexiblewiringconduits.anacondasealtite.com/item/flexible-wiring-conduits-cord-grips/g-conduits-fittings-316-stainless-steel-cord-grips/73871892",
+  "https://flexiblewiringconduits.anacondasealtite.com/item/flexible-wiring-conduits-cord-grips/g-conduits-fittings-nickel-plated-brass-cord-grips/7387232",
+  "https://flexiblewiringconduits.anacondasealtite.com/item/flexible-wiring-conduits-cord-grips/g-conduits-fittings-316-stainless-steel-cord-grips/73872092",
+  "https://flexiblewiringconduits.anacondasealtite.com/item/flexible-wiring-conduits-cord-grips/g-conduits-fittings-nickel-plated-brass-cord-grips/7387182",
+  "https://flexiblewiringconduits.anacondasealtite.com/item/flexible-wiring-conduits-cord-grips/g-conduits-fittings-316-stainless-steel-cord-grips/73873592",
+  "https://flexiblewiringconduits.anacondasealtite.com/item/flexible-wiring-conduits-cord-grips/g-conduits-fittings-nickel-plated-brass-cord-grips/7387382",
+  "https://flexiblewiringconduits.anacondasealtite.com/item/flexible-wiring-conduits-cord-grips/g-conduits-fittings-316-stainless-steel-cord-grips/73874092",
+  "https://flexiblewiringconduits.anacondasealtite.com/item/flexible-wiring-conduits-cord-grips/g-conduits-fittings-nickel-plated-brass-cord-grips/7387122",
+  "https://flexiblewiringconduits.anacondasealtite.com/item/flexible-wiring-conduits-cord-grips/g-conduits-fittings-316-stainless-steel-cord-grips/73871692",
+  "https://flexiblewiringconduits.anacondasealtite.com/item/flexible-wiring-conduits-cord-grips/g-conduits-fittings-nickel-plated-brass-cord-grips/7387352",
+  "https://flexiblewiringconduits.anacondasealtite.com/item/flexible-wiring-conduits-cord-grips/g-conduits-fittings-316-stainless-steel-cord-grips/73872692",
+  "https://flexiblewiringconduits.anacondasealtite.com/item/flexible-wiring-conduits-cord-grips/g-conduits-fittings-nickel-plated-brass-cord-grips/7387162",
+  "https://flexiblewiringconduits.anacondasealtite.com/item/flexible-wiring-conduits-cord-grips/g-conduits-fittings-316-stainless-steel-cord-grips/73873092",
+  "https://flexiblewiringconduits.anacondasealtite.com/item/flexible-wiring-conduits-cord-grips/g-conduits-fittings-nickel-plated-brass-cord-grips/7387202",
+  "https://flexiblewiringconduits.anacondasealtite.com/item/flexible-wiring-conduits-cord-grips/g-conduits-fittings-316-stainless-steel-cord-grips/73871292",
+  "https://flexiblewiringconduits.anacondasealtite.com/item/flexible-wiring-conduits-cord-grips/g-conduits-fittings-nickel-plated-brass-cord-grips/7387302",
+  "https://flexiblewiringconduits.anacondasealtite.com/item/flexible-wiring-conduits-cord-grips/g-conduits-fittings-316-stainless-steel-cord-grips/73873892",
+  "https://flexiblewiringconduits.anacondasealtite.com/item/flexible-wiring-conduits-cord-grips/g-conduits-fittings-nickel-plated-brass-cord-grips/7387262",
+  "https://flexiblewiringconduits.anacondasealtite.com/item/flexible-wiring-conduits-cord-grips/g-conduits-fittings-316-stainless-steel-cord-grips/73872392",
+  "https://flexiblewiringconduits.anacondasealtite.com/item/flexible-wiring-conduits-cord-grips/g-conduits-fittings-nickel-plated-brass-cord-grips/7387402"
+ ]
+}

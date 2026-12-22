@@ -1,0 +1,22 @@
+{
+ "recipe": "manufacturers/liton.com/03_survey/output/liton.com.json",
+ "sample": 24,
+ "page_type": "server_html",
+ "fields": {
+  "sku": "0/24 not_found_on_sample",
+  "name": "24/24 proven",
+  "category": "0/24 not_found_on_sample",
+  "image": "24/24 proven",
+  "specs": "18/24 partial",
+  "spec_sheet": "24/24 proven",
+  "installation": "23/24 proven",
+  "manual": "0/24 not_found_on_sample",
+  "drawing_cad": "19/24 partial",
+  "certificate": "0/24 not_found_on_sample",
+  "sds": "0/24 not_found_on_sample",
+  "catalog": "6/24 partial",
+  "lifecycle": "0/24 not_found_on_sample",
+  "children": "0/24 not_found_on_sample",
+  "etim": "0/24 not_found_on_sample"
+ }
+}

@@ -1,0 +1,1 @@
+pass (lighting 5 browsers p1-p5 2026-12-13: 4934/4934 lines captured (lead 0-561 + split-1/2/3/4), 0 blocks; 4914 products = 4914 models (20 listing pages dropped); spec 4866, install 2188, IES 2802, CE cert 3596, image/desc 4914, catalog 0 (not published per product); dupcheck ligman.com GATE PASS (0 repeated, 0 shared URL keys))

@@ -1,0 +1,171 @@
+{
+  "site": "https://www.basor.com",
+  "learned": "2026-12-11 sample gap run, fixed proxy (playwright_proxy). Walk-through: conduits_exit_stb2, foot_ground_pbf, results/mml, buprene_tape_jbp, support_sp4 (wall), cable_tray_bsl_h125. Server HTML eCatalogue: family page per product; Downloads accordion links carry the URL in onclick window.open().",
+  "navigation": {
+    "start": [
+      "https://www.basor.com/ecatalogo/en/view/products"
+    ],
+    "instructions": "English eCatalogue. Left menu lists product lines > sections > products; each product link opens a family page. Search results (/view/results/<code>) open the same layout. Follow stated links only; never compose a slug. Ignore Lists/Favorites (add-to-list links) and the 'Worldwide' locale picker.",
+    "not_products": [
+      "/select_list/",
+      "/agregar_favoritos/",
+      "/create_list"
+    ]
+  },
+  "variants": [
+    {
+      "name": "family",
+      "match": {
+        "css": "article .producto_imas h1"
+      },
+      "fields": {
+        "name": {
+          "steps": [
+            {
+              "do": "read",
+              "css": "article .producto_imas h1"
+            }
+          ],
+          "instructions": "Read the H1 above the main photo (e.g. 'Conduits exit STB2')."
+        },
+        "sku": {
+          "steps": [
+            {
+              "do": "read",
+              "css": "article > table a[href*='select_list']",
+              "all": true,
+              "extract": "^\\s*(\\d{4,})\\s*$"
+            }
+          ],
+          "instructions": "Family page: read every linked Reference code (6-digit number) in the 'Characteristics and references' table; one per model row and finish column (GS, GC, EZ, i304, i316, AL...). Rows inside HTML comments are not shown and are not read. The model label (first cell, e.g. 'STB2 12-32') is not an orderable code.",
+          "pitfalls": [
+            "A linked cell can read '-' (no code for that finish): not a code"
+          ]
+        },
+        "children": {
+          "steps": [
+            {
+              "do": "read",
+              "css": "article > table tr",
+              "all": true
+            }
+          ],
+          "instructions": "Each row of the 'Characteristics and references' table: model label, width/height/length, then Reference + Weight per finish. Each linked Reference is one child code."
+        },
+        "category": {
+          "steps": [
+            {
+              "do": "read",
+              "css": ".breadcrumb p a",
+              "all": true,
+              "optional": true
+            }
+          ],
+          "instructions": "Breadcrumb after 'Products': product line > section (> product). On /view/results/ pages the breadcrumb is 'Products › Search results › <code>' with no links: category not published there."
+        },
+        "image": {
+          "steps": [
+            {
+              "do": "read",
+              "css": "article img.foto_principal",
+              "attr": "src"
+            }
+          ],
+          "instructions": "Main photo img.foto_principal (/ecatalogo/img/productos/foto_principal_<id>.jpg). Gallery photos sit under the 'Gallery' accordion; not the main image."
+        },
+        "specs": {
+          "steps": [
+            {
+              "do": "read",
+              "css": ".caracteristicas table tr",
+              "all": true,
+              "optional": true
+            }
+          ],
+          "instructions": "'General characteristics' accordion: rows of an icon (title Ancho/Alto/Largo/Peso = width/height/length/weight) and a value range. Per-model values are in the references table."
+        },
+        "spec_sheet": {
+          "steps": [
+            {
+              "do": "read",
+              "css": "table.downloads a[onclick]",
+              "text": "(?i)data\\s*sheet",
+              "attr": "onclick",
+              "extract": "window\\.open\\('([^']+)'",
+              "all": true,
+              "optional": true
+            }
+          ],
+          "instructions": "'Downloads' accordion: link labelled 'Data sheet ...' or 'Data Sheet'. The href is javascript:void(0); the PDF URL is the first argument of onclick window.open('<url>', '_blank'). Record the URL, never open it. Many families have only a 'B## Detail' drawing: then spec sheet is not published."
+        },
+        "drawing_cad": {
+          "steps": [
+            {
+              "do": "read",
+              "css": "table.downloads a[onclick]",
+              "text": "(?i)detail|BIM",
+              "attr": "onclick",
+              "extract": "window\\.open\\('([^']+)'",
+              "all": true,
+              "optional": true
+            }
+          ],
+          "instructions": "'Downloads' accordion: 'B## Detail' (dimensioned drawing PDF) and 'BIM Models (Autodesk REVIT)' links; URL in onclick window.open."
+        },
+        "catalog": {
+          "steps": [
+            {
+              "do": "read",
+              "css": "table.downloads a[onclick]",
+              "text": "(?i)flyer|catalogue|catalog",
+              "attr": "onclick",
+              "extract": "window\\.open\\('([^']+)'",
+              "all": true,
+              "optional": true
+            }
+          ],
+          "instructions": "'Downloads' accordion: 'FLYER' or 'Catalogue' links; URL in onclick window.open."
+        },
+        "installation": {
+          "steps": [
+            {
+              "do": "read",
+              "css": "table.downloads a[onclick]",
+              "text": "(?i)install|assembly|mounting|montaje|instruc",
+              "attr": "onclick",
+              "extract": "window\\.open\\('([^']+)'",
+              "all": true,
+              "optional": true
+            }
+          ],
+          "instructions": "'Downloads' accordion: a link labelled installation / assembly / mounting instructions. Census of 159 REF pages 2026-12-11: none published (labels seen: Detail, Data sheet, FLYER, Catalogue, BIM Models)."
+        },
+        "certificate": {
+          "steps": [
+            {
+              "do": "read",
+              "css": "table.downloads a[onclick]",
+              "text": "(?i)certif|declaration|conformity|RoHS|\\bUL\\b|\\bCSA\\b|AENOR|DoP",
+              "attr": "onclick",
+              "extract": "window\\.open\\('([^']+)'",
+              "all": true,
+              "optional": true
+            }
+          ],
+          "instructions": "'Downloads' accordion: certificate / declaration of conformity / RoHS / UL / CSA / AENOR / DoP links. Census of 159 REF pages: none published; 'Data sheet ... (UNE-EN IEC 61537)' is a test data sheet, kept as spec_sheet."
+        },
+        "description": {
+          "steps": [
+            {
+              "do": "read",
+              "css": "meta[name='description']",
+              "attr": "content",
+              "optional": true
+            }
+          ],
+          "instructions": "No prose description on eCatalogue pages: meta description is empty on 159/159 REF pages and the article holds only the title, photo, accordions and the references table. Record 'not published'."
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,772 @@
+{
+ "report": {
+  "site": "https://www.lumenpulse.com",
+  "pages": 6,
+  "unmatched_pages": [],
+  "variants": {
+   "product": {
+    "pages": 6,
+    "fields": {
+     "sku": "4/6",
+     "name": "6/6",
+     "description": "6/6",
+     "image": "6/6",
+     "lifecycle": "1/6",
+     "family": "0/6",
+     "specs": "5/6",
+     "spec_sheet": "5/6",
+     "installation": "6/6",
+     "photometry": "4/6",
+     "drawing_cad": "4/6",
+     "catalog": "6/6",
+     "certificate": "4/6",
+     "other_docs": "5/6"
+    }
+   }
+  },
+  "failing": {
+   "product.lifecycle": [
+    {
+     "page": "https://www.lumenpulse.com/products/5668",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    },
+    {
+     "page": "https://www.lumenpulse.com/products/5099",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    },
+    {
+     "page": "https://www.lumenpulse.com/products/4023",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    }
+   ],
+   "product.family": [
+    {
+     "page": "https://www.lumenpulse.com/products/5668",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    },
+    {
+     "page": "https://www.lumenpulse.com/products/5099",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    },
+    {
+     "page": "https://www.lumenpulse.com/products/4023",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    }
+   ],
+   "product.drawing_cad": [
+    {
+     "page": "https://www.lumenpulse.com/products/5668",
+     "trace": [
+      "read FAIL no matching JSON value"
+     ]
+    },
+    {
+     "page": "https://www.lumenpulse.com/products/82",
+     "trace": [
+      "read FAIL no matching JSON value"
+     ]
+    }
+   ],
+   "product.photometry": [
+    {
+     "page": "https://www.lumenpulse.com/products/4020",
+     "trace": [
+      "read FAIL no matching JSON value"
+     ]
+    },
+    {
+     "page": "https://www.lumenpulse.com/products/82",
+     "trace": [
+      "read FAIL no matching JSON value"
+     ]
+    }
+   ],
+   "product.certificate": [
+    {
+     "page": "https://www.lumenpulse.com/products/4020",
+     "trace": [
+      "read FAIL no matching JSON value"
+     ]
+    },
+    {
+     "page": "https://www.lumenpulse.com/products/82",
+     "trace": [
+      "read FAIL no matching JSON value"
+     ]
+    }
+   ],
+   "product.other_docs": [
+    {
+     "page": "https://www.lumenpulse.com/products/4020",
+     "trace": [
+      "read FAIL no matching JSON value"
+     ]
+    }
+   ],
+   "product.sku": [
+    {
+     "page": "https://www.lumenpulse.com/products/5754",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    },
+    {
+     "page": "https://www.lumenpulse.com/products/82",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    }
+   ],
+   "product.specs": [
+    {
+     "page": "https://www.lumenpulse.com/products/82",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    }
+   ],
+   "product.spec_sheet": [
+    {
+     "page": "https://www.lumenpulse.com/products/82",
+     "trace": [
+      "read FAIL no matching JSON value"
+     ]
+    }
+   ]
+  },
+  "missing_instructions": [],
+  "html_only": true,
+  "page_and_robots_requests": 0,
+  "stopped": "",
+  "unattempted": 0,
+  "families": {},
+  "parts_with_parent": 0,
+  "spec_sources": {
+   "linked_spec_sheet_unproven": 5,
+   "none": 1
+  }
+ },
+ "results": [
+  {
+   "url": "https://www.lumenpulse.com/products/5668",
+   "variant": "product",
+   "children_kind": null,
+   "fields": {
+    "sku": [
+     "LCRN"
+    ],
+    "name": [
+     "Lumencore Recessed Opticolor+ Nano Downlight"
+    ],
+    "description": [
+     "The Lumencore Recessed Opticolor+ Nano Downlight is a high-performance, colour-changing interior LED luminaire. This versatile three-in-one fixture offers Dynamic RGBW Colours, Dynamic White with Dim-to-Warm, and Premium Static White, all while upholding Lumenpulse's renowned quality of light and precision."
+    ],
+    "image": [
+     "https://www.lumenpulse.com/files/formats/large/7b/7/6f5c3_th-lcrn-standard-1-1.png"
+    ],
+    "lifecycle": [],
+    "family": [],
+    "specs": [
+     "keyboard_arrow_down Output (Nominal Lumens) (3) 700 lm 1000 lm 1300 lm",
+     "keyboard_arrow_down Color Rendering (1) CRI 90+ (White Light Only)",
+     "keyboard_arrow_down Control (2) DMX/RDM Enabled Dimming 0.1% DALI 2 T8 Enabled Dimming 0.1%",
+     "keyboard_arrow_down Trim Finish (6) Matte White Matte Black Matte Silver Nickel Satin Custom Color Trim Special Point Source Color",
+     "keyboard_arrow_down Mounting (1) Recessed",
+     "keyboard_arrow_down Color and Color Temperature (2) Opticolor+® Mix-at-Source Red, Green, Blue Plus White Settable Range 22K to 65K Opticolor+® Mix-at-Source Red, Green, Royal Blue Plus White Settable Range 22K to 65K",
+     "keyboard_arrow_down Optics (Nominal Distribution) (8) Narrow Spot Distribution 15° Narrow Distribution 25° Medium 40° 40˚ Faceted Reflector Wide 60° 60˚ Faceted Reflector 80˚ Reflector 80˚ Faceted Reflector Show More\n    (2) Show Less keyboard_arrow_down",
+     "keyboard_arrow_down Decorative Bezel Finish (9) Matte White Matte Black Matte Silver Nickel Satin Dark Chrome Bright Chrome Satin Wheat Custom Color Trim Special Point Source Color Show More\n    (3) Show Less keyboard_arrow_down",
+     "keyboard_arrow_down Accessories (10) Honeycomb Louver Concentric Ring Louver Clear Glass Lens Softening Glass Lens Prismatic Diffuser Linear Spread Lens Narrow  (1° x 40°) Linear Spread Lens Wide (1° x 60°) Beam Widening Lens (+10°) Beam Widening Lens (+20°) Beam Widening Lens (+30°) Show More\n    (4) Show Less keyboard_arrow_down",
+     "keyboard_arrow_down Option (1) IP54 Rating Suitable for Wet Locations",
+     "keyboard_arrow_down Certifications (4) UL RoHS Class I 5-Year Warranty"
+    ],
+    "spec_sheet": [
+     "https://storage.googleapis.com/lumenpulse-medias/prod/document/products-5668-specsheet-shortspecsheet-na-en-metric.pdf?t=1787317797",
+     "https://storage.googleapis.com/lumenpulse-medias/prod/document/products-5668-specsheet-fullspecsheet-na-en-metric.pdf?t=1787317896"
+    ],
+    "installation": [
+     "https://www.lumenpulse.com/files/view-file/supportfiles/a4c2c3aba397293f5de1b6b7720143f1/3858/locale_file/206736-lumenpulse-lumencore-recessed-nano-lcrn-fd-p-wa-rm-installation-instructions",
+     "https://www.lumenpulse.com/files/view-file/supportfiles/321efb34abfd82b8f5f721f6d5b8b859/4004/locale_file/206735-lumenpulse-lumencore-recessed-nano-lcrn-fd-p-wa-nc-installation-instructions",
+     "https://www.lumenpulse.com/files/view-file/supportfiles/9e7105ee80cc0dfaeee40bf605704916/4005/locale_file/206734-lumenpulse-lumencore-recessed-nano-lcrn-fd-p-wa-pc-ic-icat-installation-instructions",
+     "https://www.lumenpulse.com/files/view-file/supportfiles/c44040c8a2f14120e032c367fe1afdf7/5111/locale_file/233408-lumenpulse-lumencore-driver-replacement-installation-instruction",
+     "https://www.lumenpulse.com/files/view-file/supportfiles/8bd4250e447a73ea3d1f3877baf897ff/6054/locale_file/lumenpulse-lumencore-recessed-opticolor-ceiling-cavity-space-requirements-na-metric-1",
+     "https://www.youtube.com/playlist?list=PLDPveJ2dWFOB8izE3V-RGMjtvkO7G9uCl"
+    ],
+    "photometry": [
+     "https://www.lumenpulse.com/files/download-file/supportfiles/0ef18e6f486b69ada363149e9f0f72b8/6029/locale_file/lcrn-mrgbwp-fixed-down"
+    ],
+    "drawing_cad": [],
+    "catalog": [
+     "https://www.lumenpulse.com/files/view-file/supportfiles/71b24bc332366cc6ecceb6829ed0fdcb/6051/locale_file/cat-lumencore-opticolor-plus-brochure-na-en-rev2",
+     "https://www.lumenpulse.com/files/view-file/supportfiles/51eeed973c7b6629da2d0b77c78ddebd/6061/locale_file/lumencore-opticolorplus-onepager-na-en"
+    ],
+    "certificate": [
+     "https://www.lumenpulse.com/files/download-file/supportfiles/017c4db2ab1c9565f622cb111b96e4d3/3864/locale_file/e354332-20241219-certificateofcompliance-rm-nc-ic"
+    ],
+    "other_docs": [
+     "https://www.lumenpulse.com/files/view-file/supportfiles/1efb1dedb7bdfbc5f7b9a1b4a946bf15/4392/locale_file/145105-lumenpulse-lumencore-recessed-lcrn-lcrs-spare-part-guide-2",
+     "https://www.lumenpulse.com/files/view-file/supportfiles/907948f48e870139891ce7cc601c3576/4010/locale_file/lumenpulse-lumencore-recessed-optics-interchangeability-reference-guide-na-en-2",
+     "https://www.lumenpulse.com/files/view-file/supportfiles/fc6ed30c73d6f27d8349e073ffbe0b55/6053/locale_file/lumenpulse-lumencore-recessed-opticolor-tm-30-reference-guide",
+     "https://www.lumenpulse.com/files/view-file/supportfiles/0937a22640fd03af775356e4f8d041b5/6056/locale_file/lumencore-recessed-opticolornano-photometric-guide-en-metric-2",
+     "https://www.lumenpulse.com/files/view-file/supportfiles/313efb7bd41257a591dae8c1dedbcb5a/6256/locale_file/functionality-guide-opticolor-plus-na-en-rev2",
+     "https://www.lumenpulse.com/files/view-file/supportfiles/beec1fc9ae3344c8d833d6071797afc5/6280/locale_file/160542-lumenpulse-product-end-of-life-guidelines"
+    ]
+   },
+   "trace": {
+    "sku": [
+     "read ok"
+    ],
+    "name": [
+     "read ok"
+    ],
+    "description": [
+     "read ok"
+    ],
+    "image": [
+     "read ok"
+    ],
+    "lifecycle": [
+     "read FAIL no matching HTML value"
+    ],
+    "family": [
+     "read FAIL no matching HTML value"
+    ],
+    "specs": [
+     "read ok"
+    ],
+    "spec_sheet": [
+     "read ok"
+    ],
+    "installation": [
+     "read ok"
+    ],
+    "photometry": [
+     "read ok"
+    ],
+    "drawing_cad": [
+     "read FAIL no matching JSON value"
+    ],
+    "catalog": [
+     "read ok"
+    ],
+    "certificate": [
+     "read ok"
+    ],
+    "other_docs": [
+     "read ok"
+    ]
+   },
+   "spec_source": {
+    "source": "linked_spec_sheet_unproven",
+    "url": "https://storage.googleapis.com/lumenpulse-medias/prod/document/products-5668-specsheet-shortspecsheet-na-en-metric.pdf?t=1787317797"
+   }
+  },
+  {
+   "url": "https://www.lumenpulse.com/products/5099",
+   "variant": "product",
+   "children_kind": null,
+   "fields": {
+    "sku": [
+     "LADN"
+    ],
+    "name": [
+     "Lumencore Recessed Discreet Nano"
+    ],
+    "description": [
+     "The Lumencore Recessed Discreet Nano achieves a sleek, trimless appearance without the cost and complexity of plastering in small luminaires. Designed with a deep-set soft reflector, the luminaire blends harmoniously into ceilings, making it ideal for commercial and residential applications looking for a clean, minimalist look. The luminaire offers wide a choice of outputs, beam angles, colour temperatures, colour rendering options and accessories."
+    ],
+    "image": [
+     "https://www.lumenpulse.com/files/formats/large/a3/3/43ed8_th-ladn.jpg"
+    ],
+    "lifecycle": [],
+    "family": [],
+    "specs": [
+     "keyboard_arrow_down Output (Nominal Lumens) (4) 700 lm 1000 lm 1300 lm 2000 lm",
+     "keyboard_arrow_down Color Rendering (5) CRI 80+ CRI 90+ CRI 95+ Radiant CRI 80+ Radiant CRI 95+",
+     "keyboard_arrow_down Trim Shape (1) Round",
+     "keyboard_arrow_down Control (15) On/Off Control Standard 0-10V Dimming 1% Linear Curve Standard 0-10V Dimming 1% Linear Curve Standard 1-10V Dimming 1% Logarithmic Curve Professional 0-10V Dimming 0.1% Linear Curve Professional 0-10V Dimming 0.1% Logarithmic Curve Standard DALI Dimming 1% Linear Curve Standard DALI Dimming 1% Logarithmic Curve Professional DALI Dimming 0.1% Linear Curve Professional DALI Dimming 0.1% Logarithmic Curve DALI-2 T8 Enabled Dimming 1% DMX/RDM Enabled Dimming 1% Phase Dimming (Consult Factory) Phase Dimming MAGTECH® QM Series Lumentalk Enabled Dimming Show More\n    (9) Show Less keyboard_arrow_down",
+     "keyboard_arrow_down Accessories (7) Softening Glass Lens Honeycomb Louver Concentric Ring Louver Clear Glass Lens Prismatic Diffuser Linear Spread Lens Narrow  (1° x 40°) Linear Spread Lens Wide (1° x 60°) Show More\n    (1) Show Less keyboard_arrow_down",
+     "keyboard_arrow_down Color and Color Temperature (8) 2200K 2700K 3000K 3500K 4000K Dynamic White (2700K to 6500K) Dynamic Warm White (2200K to 3000K) Dynamic Warm White Plus (2200K to 3500K) Show More\n    (2) Show Less keyboard_arrow_down",
+     "keyboard_arrow_down Optics (Nominal Distribution) (8) Extra Narrow Spot  5° Very Narrow Spot 10° Narrow Spot 15° Narrow  25° Medium 40° Medium Faceted Reflector 40° Wide 60° Wide Faceted Reflector 60° Show More\n    (2) Show Less keyboard_arrow_down",
+     "keyboard_arrow_down Trim Finish (4) White Black Gray Custom",
+     "keyboard_arrow_down Options (1) Emergency Battery Backup",
+     "keyboard_arrow_down Mounting (1) Recessed",
+     "keyboard_arrow_down Certifications (4) UL RoHS Class I 5-Year Warranty"
+    ],
+    "spec_sheet": [
+     "https://storage.googleapis.com/lumenpulse-medias/prod/document/products-5099-specsheet-fullspecsheet-na-en-metric.pdf?t=1795473009"
+    ],
+    "installation": [
+     "https://www.lumenpulse.com/files/view-file/supportfiles/3dd4188456e82c7f62fd7f54573703af/1596/locale_file/bsl17c-c2inststd443529061251",
+     "https://www.lumenpulse.com/files/view-file/supportfiles/d600efa010b27c041026037377257e60/1597/locale_file/ilbcpamanual",
+     "https://www.lumenpulse.com/files/view-file/supportfiles/6928e8121d634b85fb23558a1587beea/4671/locale_file/lumencore-recessed-minimum-ceiling-height-reference-guide-na-metric-en-1",
+     "https://www.lumenpulse.com/files/view-file/supportfiles/5cbb53d3bbea58a68dff3d981b78665f/5126/locale_file/218096-lumenpulse-lumencore-recessed-ladn-tilt-rm-installation-instructions",
+     "https://www.lumenpulse.com/files/view-file/supportfiles/6028d8b500a6777d9a412569cdd56706/5128/locale_file/218103-lumenpulse-lumencore-recessed-ladn-tilt-ic-installation-instructions",
+     "https://www.lumenpulse.com/files/view-file/supportfiles/617a287ca0fcd8dbef619610e6110fc9/5127/locale_file/218101-lumenpulse-lumencore-recessed-ladn-tilt-nc-installation-instructions"
+    ],
+    "photometry": [
+     "https://www.lumenpulse.com/files/download-file/supportfiles/35a8be1c3d272cd7c9b4fd340129c1a7/5972/locale_file/ladn-ies-files-1"
+    ],
+    "drawing_cad": [
+     "https://www.lumenpulse.com/files/download-file/supportfiles/89e0fc1c8a23d71da5e62c8fe5a6c746/1666/locale_file/lumenpulse-lumencore-recessed-discreet-nano-ladn-a-cad",
+     "https://www.lumenpulse.com/files/download-file/supportfiles/62282b050c5f015e2ac4479f42eb8ca5/4669/locale_file/lumenpulse-lumencore-recessed-installation-types-a-cad"
+    ],
+    "catalog": [
+     "https://www.lumenpulse.com/files/view-file/supportfiles/00d11a83dae4b5d152081a790f61c7c0/1592/locale_file/cat-lumencore-point-sources-na-en-rev12"
+    ],
+    "certificate": [
+     "https://www.lumenpulse.com/files/download-file/supportfiles/6e7be0c7f95f3a32a2987bedc50a3c5f/811/locale_file/ul-certificat-of-compliance-downlights",
+     "https://www.lumenpulse.com/files/view-file/supportfiles/5b67a831b099552f55e80850d6148b60/1623/locale_file/e493189-20170612-certificateofcompliance"
+    ],
+    "other_docs": [
+     "https://www.lumenpulse.com/files/view-file/supportfiles/28bfcd6c68bceacaadd9bcaf7f292b05/4451/locale_file/lumenpulse-dimmer-compatibility-chart-na-en-1",
+     "https://www.lumenpulse.com/files/view-file/supportfiles/907948f48e870139891ce7cc601c3576/4010/locale_file/lumenpulse-lumencore-recessed-optics-interchangeability-reference-guide-na-en-2",
+     "https://www.lumenpulse.com/files/view-file/supportfiles/beec1fc9ae3344c8d833d6071797afc5/6280/locale_file/160542-lumenpulse-product-end-of-life-guidelines"
+    ]
+   },
+   "trace": {
+    "sku": [
+     "read ok"
+    ],
+    "name": [
+     "read ok"
+    ],
+    "description": [
+     "read ok"
+    ],
+    "image": [
+     "read ok"
+    ],
+    "lifecycle": [
+     "read FAIL no matching HTML value"
+    ],
+    "family": [
+     "read FAIL no matching HTML value"
+    ],
+    "specs": [
+     "read ok"
+    ],
+    "spec_sheet": [
+     "read ok"
+    ],
+    "installation": [
+     "read ok"
+    ],
+    "photometry": [
+     "read ok"
+    ],
+    "drawing_cad": [
+     "read ok"
+    ],
+    "catalog": [
+     "read ok"
+    ],
+    "certificate": [
+     "read ok"
+    ],
+    "other_docs": [
+     "read ok"
+    ]
+   },
+   "spec_source": {
+    "source": "linked_spec_sheet_unproven",
+    "url": "https://storage.googleapis.com/lumenpulse-medias/prod/document/products-5099-specsheet-fullspecsheet-na-en-metric.pdf?t=1795473009"
+   }
+  },
+  {
+   "url": "https://www.lumenpulse.com/products/4023",
+   "variant": "product",
+   "children_kind": null,
+   "fields": {
+    "sku": [
+     "LATSM2"
+    ],
+    "name": [
+     "Lumencore Track M2 Spot"
+    ],
+    "description": [
+     "The Lumencore Track M2 Spot is a LED spotlight available in both 1-circuit and 2-circuit configurations. The Lumencore Track M2 Spot offers a wide range of outputs, field-changeable accessories, multiple finishes, and optics, including Extra Narrow Spot (XN 5°) and Very Narrow Spot (VN 10°)."
+    ],
+    "image": [
+     "https://www.lumenpulse.com/files/formats/large/3f/f/501b3_th-spot-m2.jpg"
+    ],
+    "lifecycle": [],
+    "family": [],
+    "specs": [
+     "keyboard_arrow_down Output (Nominal Lumens) (4) 700 lm 1000 lm 1300 lm 2000 lm",
+     "keyboard_arrow_down Color Rendering (5) CRI 80+ CRI 90+ CRI 95+ Radiant CRI 80+ Radiant CRI 95+",
+     "keyboard_arrow_down Finish (19) Matte White Matte Black Matte Brown Matte Orange Matte Green Matte Blue Matte Silver Glossy White Glossy Black Glossy Yellow Glossy Red Glossy Violet Glossy Green Glossy Ivory Concrete Gray Metalized Gray Italian Brick Red Parget White Custom Color & Finish Show More\n    (13) Show Less keyboard_arrow_down",
+     "keyboard_arrow_down Accessories (7) Softening Glass Lens Honeycomb Louver Concentric Ring Louver Clear Glass Lens Prismatic Diffuser Linear Spread Lens Narrow (1° x 40°) Linear Spread Lens Wide (1° x 60°) Show More\n    (1) Show Less keyboard_arrow_down",
+     "keyboard_arrow_down Color and Color Temperature (5) 2200K 2700K 3000K 3500K 4000K",
+     "keyboard_arrow_down Optics (Nominal Distribution) (8) Extra Narrow Spot 5° Very Narrow Spot 10° Narrow Spot 15° Narrow  25° Medium 40° Medium Faceted Reflector 40° Wide 60° Wide Faceted Reflector 60° Show More\n    (2) Show Less keyboard_arrow_down",
+     "keyboard_arrow_down Control (2) On/Off Control Phase Dimming",
+     "keyboard_arrow_down Adjustability (1) +/- 90° Tilt — 355° Rotation",
+     "keyboard_arrow_down Certifications (4) UL RoHS Class I 5-Year Warranty"
+    ],
+    "spec_sheet": [
+     "https://storage.googleapis.com/lumenpulse-medias/prod/document/products-4023-specsheet-fullspecsheet-na-en-metric.pdf?t=1776517590",
+     "https://www.lumenpulse.com/files/view-file/supportfiles/76abb3b3ed508adcc2864e63ba160948/2990/locale_file/lumenpulse-lumencore-track-single-circuit-system-gesa120-complete-specsheet-na-metric",
+     "https://www.lumenpulse.com/files/view-file/supportfiles/d84d121bcc8e8b76797aa2226fb83e41/2002/locale_file/lumenpulse-lumencore-track-double-circuit-system-tek4a120-complete-specsheet-na-metric"
+    ],
+    "installation": [
+     "https://www.lumenpulse.com/files/view-file/supportfiles/6a2a37428f5f95c1fe308408c4d8699a/3221/locale_file/133140-lumenpulse-lumencore-track-latsm2-latsm3-latsm4-single-circuit-system-installation-instructions",
+     "https://www.lumenpulse.com/files/view-file/supportfiles/19af7867242210380522ed253b4ef2d3/1999/locale_file/218106-lumenpulse-lumencore-track-latsm2-3-4-small-large-double-circuit-track-system-installation-instructions"
+    ],
+    "photometry": [
+     "https://www.lumenpulse.com/files/download-file/supportfiles/1a2fd48ec2a53fd2441baa0cc31e7463/5978/locale_file/latsm2-ies-files"
+    ],
+    "drawing_cad": [
+     "https://www.lumenpulse.com/files/download-file/supportfiles/6515ef182a65a2c52aed7a7a29e7d6b2/2287/locale_file/lumenpulse-lumencore-track-m2-spot-latsm2-a-cad",
+     "https://www.lumenpulse.com/files/download-file/supportfiles/564a39c1c14b910fd57a9c3c2291536a/3453/locale_file/latsm2-bim-model"
+    ],
+    "catalog": [
+     "https://www.lumenpulse.com/files/view-file/supportfiles/00d11a83dae4b5d152081a790f61c7c0/1592/locale_file/cat-lumencore-point-sources-na-en-rev12"
+    ],
+    "certificate": [
+     "https://www.lumenpulse.com/files/view-file/supportfiles/f9b7b27ff800cba17b24b31e246b045e/3321/locale_file/e473999-20170720-certificateofcompliance"
+    ],
+    "other_docs": [
+     "https://www.lumenpulse.com/files/view-file/supportfiles/28bfcd6c68bceacaadd9bcaf7f292b05/4451/locale_file/lumenpulse-dimmer-compatibility-chart-na-en-1",
+     "https://www.lumenpulse.com/files/view-file/supportfiles/907948f48e870139891ce7cc601c3576/4010/locale_file/lumenpulse-lumencore-recessed-optics-interchangeability-reference-guide-na-en-2",
+     "https://www.lumenpulse.com/files/view-file/supportfiles/beec1fc9ae3344c8d833d6071797afc5/6280/locale_file/160542-lumenpulse-product-end-of-life-guidelines"
+    ]
+   },
+   "trace": {
+    "sku": [
+     "read ok"
+    ],
+    "name": [
+     "read ok"
+    ],
+    "description": [
+     "read ok"
+    ],
+    "image": [
+     "read ok"
+    ],
+    "lifecycle": [
+     "read FAIL no matching HTML value"
+    ],
+    "family": [
+     "read FAIL no matching HTML value"
+    ],
+    "specs": [
+     "read ok"
+    ],
+    "spec_sheet": [
+     "read ok"
+    ],
+    "installation": [
+     "read ok"
+    ],
+    "photometry": [
+     "read ok"
+    ],
+    "drawing_cad": [
+     "read ok"
+    ],
+    "catalog": [
+     "read ok"
+    ],
+    "certificate": [
+     "read ok"
+    ],
+    "other_docs": [
+     "read ok"
+    ]
+   },
+   "spec_source": {
+    "source": "linked_spec_sheet_unproven",
+    "url": "https://storage.googleapis.com/lumenpulse-medias/prod/document/products-4023-specsheet-fullspecsheet-na-en-metric.pdf?t=1776517590"
+   }
+  },
+  {
+   "url": "https://www.lumenpulse.com/products/4020",
+   "variant": "product",
+   "children_kind": null,
+   "fields": {
+    "sku": [
+     "GESA120"
+    ],
+    "name": [
+     "Lumencore Track Single Circuit System"
+    ],
+    "description": [
+     "The Lumencore Track Single Circuit System is a high-quality, 1 Circuit/1 Neutral lighting track system. Easy to install and available in surface and suspended versions, the Lumencore Track Single Circuit System provides the flexibility to configure a wide range of layouts."
+    ],
+    "image": [
+     "https://www.lumenpulse.com/files/formats/large/13/d/a33f3_th-spot-track.jpg"
+    ],
+    "lifecycle": [],
+    "family": [],
+    "specs": [
+     "keyboard_arrow_down Mounting  Options (2) Pendant Mounting Surface",
+     "keyboard_arrow_down Finish (2) Black White",
+     "keyboard_arrow_down Certifications (3) UL RoHS 5-Year Warranty"
+    ],
+    "spec_sheet": [
+     "https://www.lumenpulse.com/files/view-file/supportfiles/76abb3b3ed508adcc2864e63ba160948/2990/locale_file/lumenpulse-lumencore-track-single-circuit-system-gesa120-complete-specsheet-na-metric"
+    ],
+    "installation": [
+     "https://www.lumenpulse.com/files/view-file/supportfiles/6a2a37428f5f95c1fe308408c4d8699a/3221/locale_file/133140-lumenpulse-lumencore-track-latsm2-latsm3-latsm4-single-circuit-system-installation-instructions"
+    ],
+    "photometry": [],
+    "drawing_cad": [
+     "https://www.lumenpulse.com/files/download-file/supportfiles/6ef548dbeff1c7f73341117cd376457d/3456/locale_file/single-circuit-track-ges-bim-model"
+    ],
+    "catalog": [
+     "https://www.lumenpulse.com/files/view-file/supportfiles/00d11a83dae4b5d152081a790f61c7c0/1592/locale_file/cat-lumencore-point-sources-na-en-rev12"
+    ],
+    "certificate": [],
+    "other_docs": []
+   },
+   "trace": {
+    "sku": [
+     "read ok"
+    ],
+    "name": [
+     "read ok"
+    ],
+    "description": [
+     "read ok"
+    ],
+    "image": [
+     "read ok"
+    ],
+    "lifecycle": [
+     "read FAIL no matching HTML value"
+    ],
+    "family": [
+     "read FAIL no matching HTML value"
+    ],
+    "specs": [
+     "read ok"
+    ],
+    "spec_sheet": [
+     "read ok"
+    ],
+    "installation": [
+     "read ok"
+    ],
+    "photometry": [
+     "read FAIL no matching JSON value"
+    ],
+    "drawing_cad": [
+     "read ok"
+    ],
+    "catalog": [
+     "read ok"
+    ],
+    "certificate": [
+     "read FAIL no matching JSON value"
+    ],
+    "other_docs": [
+     "read FAIL no matching JSON value"
+    ]
+   },
+   "spec_source": {
+    "source": "linked_spec_sheet_unproven",
+    "url": "https://www.lumenpulse.com/files/view-file/supportfiles/76abb3b3ed508adcc2864e63ba160948/2990/locale_file/lumenpulse-lumencore-track-single-circuit-system-gesa120-complete-specsheet-na-metric"
+   }
+  },
+  {
+   "url": "https://www.lumenpulse.com/products/5754",
+   "variant": "product",
+   "children_kind": null,
+   "fields": {
+    "sku": [],
+    "name": [
+     "Lumenfacade Inground"
+    ],
+    "description": [
+     "The Lumenfacade Inground is an LED luminaire designed for ground-recessed lighting applications, including asymmetric wall washing, grazing, and linear wayfinding. An innovative, plug and play design simplifies installation, protecting the system from water infiltration and ensuring long-lasting performance. Featuring second generation LED technology, the Lumenfacade Inground is available in four different sizes (305 mm, 610 mm, 914 mm or 1219 mm), with a wide choice of outputs, colour temperatures, colour-mixing systems, optics and controls. A unique asymmetric wallwash distribution is also available, providing exceptional uniformity and brightness for walls and signage."
+    ],
+    "image": [
+     "https://www.lumenpulse.com/files/formats/large/c7/7/4c96c_th-loi-side-view-wh-2.jpg"
+    ],
+    "lifecycle": [
+     "Discontinued"
+    ],
+    "family": [],
+    "specs": [
+     "keyboard_arrow_down Color and Color Temperature (8) 2200K 2700K 3000K 3500K 4000K Red Green Blue Show More\n    (2) Show Less keyboard_arrow_down",
+     "keyboard_arrow_down Optical Option (1) Internal Louver",
+     "keyboard_arrow_down Option (2) Anti-Slip Lens CE (European certification)",
+     "keyboard_arrow_down Optic (14) Asymmetric Wallwash 8° x 8° 10° x 10° 10° x 30° 10° x 60° 10° x 90° 15° x 25° 30° x 30° 30° x 60° 35° x 35° 50° x 80° 60° x 60° 80° x 80° 90° x 90° Show More\n    (8) Show Less keyboard_arrow_down",
+     "keyboard_arrow_down Control (5) On/Off Control Lumentalk 0-10V Dimming DALI Dimming DMX/RDM Enabled Dimming",
+     "keyboard_arrow_down Mounting (1) Ground Recessed",
+     "keyboard_arrow_down Certifications (5) UL CE RoHS Class I 5-Year Warranty"
+    ],
+    "spec_sheet": [
+     "https://storage.googleapis.com/lumenpulse-medias/prod/document/products-5754-specsheet-fullspecsheet-na-en-metric.pdf?t=1785865637",
+     "https://www.lumenpulse.com/files/view-file/supportfiles/1eac46e88d6a778d2957c1874a799ec7/3874/locale_file/lumenpulse-lumenfacade-inground-leader-cable-loilc-specsheet-na-metric",
+     "https://www.lumenpulse.com/files/view-file/supportfiles/99fa5c4e90fc12dc940afe4fce187b35/3876/locale_file/lumenpulse-lumenfacade-inground-jumper-cable-loijc-specsheet-na-metric"
+    ],
+    "installation": [
+     "https://www.lumenpulse.com/files/view-file/supportfiles/39fd77be83db1eb28129201250e62ff2/626/locale_file/117632-lumenpulse-lumenfacade-loi-blockout-installation-instructions-2",
+     "https://www.lumenpulse.com/files/view-file/supportfiles/18a18cad74b255d13588f846b4d31b78/627/locale_file/117633-lumenpulse-lumenfacade-loi-optical-chamber-installation-instructions-1",
+     "https://www.lumenpulse.com/files/view-file/supportfiles/edc15073b9da4e21db2246bd74cd81cc/643/locale_file/122197-lumenpulse-lumenfacade-inground-junction-box-loi-jbox-installation-instructions"
+    ],
+    "photometry": [
+     "https://www.lumenpulse.com/files/download-file/supportfiles/a0abeb728a682536f7caf36e7645a44c/5451/locale_file/loi-white-and-static-colors"
+    ],
+    "drawing_cad": [
+     "https://www.lumenpulse.com/files/download-file/supportfiles/c4c14dbd8af440b88cc2d578ecbf5017/609/locale_file/lumenpulse-lumenfacade-inground-direct-view-loid-cad",
+     "https://www.lumenpulse.com/files/download-file/supportfiles/3f55a377021edf3f0717bca5094c25dc/673/locale_file/loi-bim-model",
+     "https://www.lumenpulse.com/files/download-file/supportfiles/b91b362a6186fb27b8291ea40e1f4fbf/1994/locale_file/loi-3ds-models"
+    ],
+    "catalog": [
+     "https://www.lumenpulse.com/files/view-file/supportfiles/5440f01c3c011fc446aedf738b5b5bf9/601/locale_file/cat-lumenfacade-inground-brochure-na-en-2024-rev5",
+     "https://www.lumenpulse.com/files/view-file/supportfiles/748fbed9842ae1ffacac9c7dde930ce7/5087/locale_file/lumepulse-infrastructure-2022-na-en-rev-1-lr"
+    ],
+    "certificate": [
+     "https://www.lumenpulse.com/files/download-file/supportfiles/2afbc9ad7b43546384ee9beed623b97d/746/locale_file/ul-certificate-of-compliance-4"
+    ],
+    "other_docs": [
+     "https://www.lumenpulse.com/files/view-file/supportfiles/ae9fda25dec69c81f3ae14341e42ab45/5110/locale_file/146415-lumenpulse-power-and-data-cable-installation-guide-5-conductor",
+     "https://www.lumenpulse.com/files/view-file/supportfiles/02b22ee5e2d9c93f5af18b9c78bb478a/5466/locale_file/lumenpulse-tm-30-and-spectral-power-distribution-guide-2",
+     "https://www.lumenpulse.com/files/view-file/supportfiles/beec1fc9ae3344c8d833d6071797afc5/6280/locale_file/160542-lumenpulse-product-end-of-life-guidelines"
+    ]
+   },
+   "trace": {
+    "sku": [
+     "read FAIL no matching HTML value"
+    ],
+    "name": [
+     "read ok"
+    ],
+    "description": [
+     "read ok"
+    ],
+    "image": [
+     "read ok"
+    ],
+    "lifecycle": [
+     "read ok"
+    ],
+    "family": [
+     "read FAIL no matching HTML value"
+    ],
+    "specs": [
+     "read ok"
+    ],
+    "spec_sheet": [
+     "read ok"
+    ],
+    "installation": [
+     "read ok"
+    ],
+    "photometry": [
+     "read ok"
+    ],
+    "drawing_cad": [
+     "read ok"
+    ],
+    "catalog": [
+     "read ok"
+    ],
+    "certificate": [
+     "read ok"
+    ],
+    "other_docs": [
+     "read ok"
+    ]
+   },
+   "spec_source": {
+    "source": "linked_spec_sheet_unproven",
+    "url": "https://storage.googleapis.com/lumenpulse-medias/prod/document/products-5754-specsheet-fullspecsheet-na-en-metric.pdf?t=1785865637"
+   }
+  },
+  {
+   "url": "https://www.lumenpulse.com/products/82",
+   "variant": "product",
+   "children_kind": null,
+   "fields": {
+    "sku": [],
+    "name": [
+     "Lumentalk"
+    ],
+    "description": [
+     "Lumentalk™ enables you to introduce modern lighting control over your existing electrical wires without having to install separate data cables, saving you time, money, and hassle. With Lumentalk, Lumenpulse luminaires can be dimmed, colour changed or tuned in colour temperature, using the power line to send data. The technology is compatible with DMX, DALI, 0-10V or TRIAC, works on any AC voltage (100VAC - 277VAC), and operates within frequency bands allocated by worldwide regulations (FCC, CENELEC, ARIB). Lumentalk enables traditional lighting systems to be upgraded to LED without the cost and disruption of opening up walls and ceilings to rewire for data, a big win for the preservation of historic architecture and greatly reducing the cost of retrofit projects."
+    ],
+    "image": [
+     "https://www.lumenpulse.com/files/formats/large/53/0/10465_th-lumentalk.jpg"
+    ],
+    "lifecycle": [],
+    "family": [],
+    "specs": [],
+    "spec_sheet": [],
+    "installation": [
+     "https://www.lumenpulse.com/files/view-file/supportfiles/703f4b089786c2cdfae5d7d35cd49072/3491/locale_file/113205-lp-lumentalkid-manual-rev-5"
+    ],
+    "photometry": [],
+    "drawing_cad": [],
+    "catalog": [
+     "https://www.lumenpulse.com/files/view-file/supportfiles/5ecaca3cd7d832020733df4be433ed87/3488/locale_file/cat-lumentalk-na-en-2022-rev3-spread"
+    ],
+    "certificate": [],
+    "other_docs": [
+     "https://www.lumenpulse.com/files/view-file/supportfiles/2331843c03bdf433e559390afc27913c/517/locale_file/lumenpulse-lumentranslator-dimmer-compatibility-chart",
+     "https://www.lumenpulse.com/files/view-file/supportfiles/703f4b089786c2cdfae5d7d35cd49072/568/locale_file/113205-lp-lumentalkid-manual-rev-5",
+     "https://www.lumenpulse.com/files/download-file/supportfiles/ba7df57d8cda6b722e65e29a5ee07fff/565/locale_file/cdm212364-setup",
+     "https://www.lumenpulse.com/files/download-file/supportfiles/86769d48a6c5a419b4519327683bb51c/6383/locale_file/lumenpulse-lumentalkid-software-v1720-september-2026"
+    ]
+   },
+   "trace": {
+    "sku": [
+     "read FAIL no matching HTML value"
+    ],
+    "name": [
+     "read ok"
+    ],
+    "description": [
+     "read ok"
+    ],
+    "image": [
+     "read ok"
+    ],
+    "lifecycle": [
+     "read FAIL no matching HTML value"
+    ],
+    "family": [
+     "read FAIL no matching HTML value"
+    ],
+    "specs": [
+     "read FAIL no matching HTML value"
+    ],
+    "spec_sheet": [
+     "read FAIL no matching JSON value"
+    ],
+    "installation": [
+     "read ok"
+    ],
+    "photometry": [
+     "read FAIL no matching JSON value"
+    ],
+    "drawing_cad": [
+     "read FAIL no matching JSON value"
+    ],
+    "catalog": [
+     "read ok"
+    ],
+    "certificate": [
+     "read FAIL no matching JSON value"
+    ],
+    "other_docs": [
+     "read ok"
+    ]
+   }
+  }
+ ]
+}

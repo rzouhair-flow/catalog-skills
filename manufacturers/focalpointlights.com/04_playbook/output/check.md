@@ -1,0 +1,1 @@
+pass (site = origin; 0 fields without instructions; learned.txt 30; check-12 = 12, 0 overlap; 3 lines swapped for category spread: suspended linear, linear baffle, pendant; acoustic_data field added in 05 round 2)

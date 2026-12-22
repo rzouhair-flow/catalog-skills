@@ -1,0 +1,77 @@
+{
+ "site": "https://americanglowlighting.com",
+ "pages": 6,
+ "unmatched_pages": [
+  "https://americanglowlighting.com/product/azuria-premium-fire-glass/"
+ ],
+ "variants": {
+  "product": {
+   "pages": 5,
+   "fields": {
+    "sku": "5/5",
+    "name": "5/5",
+    "description": "5/5",
+    "category": "5/5",
+    "image": "5/5",
+    "spec_sheet": "4/5",
+    "installation": "3/5",
+    "catalog": "1/5"
+   }
+  }
+ },
+ "failing": {
+  "product.catalog": [
+   {
+    "page": "https://americanglowlighting.com/product/the-apollo/",
+    "trace": [
+     "read FAIL no matching HTML value"
+    ]
+   },
+   {
+    "page": "https://americanglowlighting.com/product/ventilator-aluminum/",
+    "trace": [
+     "read FAIL no matching HTML value"
+    ]
+   },
+   {
+    "page": "https://americanglowlighting.com/product/the-colonial/",
+    "trace": [
+     "read FAIL no matching HTML value"
+    ]
+   }
+  ],
+  "product.installation": [
+   {
+    "page": "https://americanglowlighting.com/product/ventilator-aluminum/",
+    "trace": [
+     "read FAIL no matching HTML value"
+    ]
+   },
+   {
+    "page": "https://americanglowlighting.com/product/the-vesuvius-bowl-48/",
+    "trace": [
+     "read FAIL no matching HTML value"
+    ]
+   }
+  ],
+  "product.spec_sheet": [
+   {
+    "page": "https://americanglowlighting.com/product/the-vesuvius-bowl-48/",
+    "trace": [
+     "read FAIL no matching HTML value"
+    ]
+   }
+  ]
+ },
+ "missing_instructions": [],
+ "html_only": true,
+ "page_and_robots_requests": 0,
+ "stopped": "",
+ "unattempted": 0,
+ "families": {},
+ "parts_with_parent": 0,
+ "spec_sources": {
+  "linked_spec_sheet_unproven": 4,
+  "none": 2
+ }
+}

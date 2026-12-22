@@ -1,0 +1,22 @@
+{
+ "recipe": "manufacturers/jlc-tech.com/03_survey/output/www.jlc-tech.com.json",
+ "sample": 8,
+ "page_type": "server_html",
+ "fields": {
+  "sku": "0/8 not_found_on_sample",
+  "name": "0/8 not_found_on_sample",
+  "category": "0/8 not_found_on_sample",
+  "image": "8/8 proven",
+  "specs": "0/8 not_found_on_sample",
+  "spec_sheet": "8/8 proven",
+  "installation": "7/8 partial",
+  "manual": "0/8 not_found_on_sample",
+  "drawing_cad": "8/8 proven",
+  "certificate": "0/8 not_found_on_sample",
+  "sds": "0/8 not_found_on_sample",
+  "catalog": "0/8 not_found_on_sample",
+  "lifecycle": "0/8 not_found_on_sample",
+  "children": "0/8 not_found_on_sample",
+  "etim": "0/8 not_found_on_sample"
+ }
+}

@@ -1,0 +1,176 @@
+{
+ "site": "https://iaq.na.panasonic.com",
+ "pages": 6,
+ "unmatched_pages": [],
+ "variants": {
+  "product_detail": {
+   "pages": 6,
+   "fields": {
+    "name": "6/6",
+    "sku": "6/6",
+    "category": "6/6",
+    "image": "6/6",
+    "description": "2/6",
+    "features": "2/6",
+    "spec_sheet": "4/6",
+    "spec_sheet_label": "4/6",
+    "architectural_specs": "3/6",
+    "install_guide": "4/6",
+    "install_guide_label": "4/6",
+    "certificates": "0/6",
+    "resources": "6/6"
+   }
+  }
+ },
+ "failing": {
+  "product_detail.description": [
+   {
+    "page": "https://iaq.na.panasonic.com/ventilation/accessories/intelli-balance-100-merv-13-filter",
+    "trace": [
+     "read FAIL no matching HTML value"
+    ]
+   },
+   {
+    "page": "https://iaq.na.panasonic.com/ventilation/accessories/intelli-balance-100-merv-8-filter",
+    "trace": [
+     "read FAIL no matching HTML value"
+    ]
+   },
+   {
+    "page": "https://iaq.na.panasonic.com/ventilation/accessories/whisperfresh-select-merv-13-filter",
+    "trace": [
+     "read FAIL no matching HTML value"
+    ]
+   }
+  ],
+  "product_detail.features": [
+   {
+    "page": "https://iaq.na.panasonic.com/ventilation/accessories/intelli-balance-100-merv-13-filter",
+    "trace": [
+     "read FAIL no matching HTML value"
+    ]
+   },
+   {
+    "page": "https://iaq.na.panasonic.com/ventilation/accessories/intelli-balance-100-merv-8-filter",
+    "trace": [
+     "read FAIL no matching HTML value"
+    ]
+   },
+   {
+    "page": "https://iaq.na.panasonic.com/ventilation/accessories/whisperfresh-select-merv-13-filter",
+    "trace": [
+     "read FAIL no matching HTML value"
+    ]
+   }
+  ],
+  "product_detail.certificates": [
+   {
+    "page": "https://iaq.na.panasonic.com/ventilation/accessories/intelli-balance-100-merv-13-filter",
+    "trace": [
+     "read FAIL no matching HTML value"
+    ]
+   },
+   {
+    "page": "https://iaq.na.panasonic.com/ventilation/accessories/intelli-balance-100-merv-8-filter",
+    "trace": [
+     "read FAIL no matching HTML value"
+    ]
+   },
+   {
+    "page": "https://iaq.na.panasonic.com/ventilation/accessories/whisperfresh-select-merv-13-filter",
+    "trace": [
+     "read FAIL no matching HTML value"
+    ]
+   }
+  ],
+  "product_detail.spec_sheet": [
+   {
+    "page": "https://iaq.na.panasonic.com/ventilation/accessories/whisperfresh-select-merv-13-filter",
+    "trace": [
+     "read FAIL no matching HTML value"
+    ]
+   },
+   {
+    "page": "https://iaq.na.panasonic.com/ventilation/accessories/whisperfresh-select-merv-8-filter",
+    "trace": [
+     "read FAIL no matching HTML value"
+    ]
+   }
+  ],
+  "product_detail.spec_sheet_label": [
+   {
+    "page": "https://iaq.na.panasonic.com/ventilation/accessories/whisperfresh-select-merv-13-filter",
+    "trace": [
+     "read FAIL no matching HTML value"
+    ]
+   },
+   {
+    "page": "https://iaq.na.panasonic.com/ventilation/accessories/whisperfresh-select-merv-8-filter",
+    "trace": [
+     "read FAIL no matching HTML value"
+    ]
+   }
+  ],
+  "product_detail.architectural_specs": [
+   {
+    "page": "https://iaq.na.panasonic.com/ventilation/accessories/whisperfresh-select-merv-13-filter",
+    "trace": [
+     "read FAIL no matching HTML value"
+    ]
+   },
+   {
+    "page": "https://iaq.na.panasonic.com/ventilation/accessories/whisperfresh-select-merv-8-filter",
+    "trace": [
+     "read FAIL no matching HTML value"
+    ]
+   },
+   {
+    "page": "https://iaq.na.panasonic.com/ventilation/contractor-packs/whispervalue-with-multi-speed-and-pick-a-flow-80-100-cfm",
+    "trace": [
+     "read FAIL no matching HTML value"
+    ]
+   }
+  ],
+  "product_detail.install_guide": [
+   {
+    "page": "https://iaq.na.panasonic.com/ventilation/accessories/whisperfresh-select-merv-13-filter",
+    "trace": [
+     "read FAIL no matching HTML value"
+    ]
+   },
+   {
+    "page": "https://iaq.na.panasonic.com/ventilation/accessories/whisperfresh-select-merv-8-filter",
+    "trace": [
+     "read FAIL no matching HTML value"
+    ]
+   }
+  ],
+  "product_detail.install_guide_label": [
+   {
+    "page": "https://iaq.na.panasonic.com/ventilation/accessories/whisperfresh-select-merv-13-filter",
+    "trace": [
+     "read FAIL no matching HTML value"
+    ]
+   },
+   {
+    "page": "https://iaq.na.panasonic.com/ventilation/accessories/whisperfresh-select-merv-8-filter",
+    "trace": [
+     "read FAIL no matching HTML value"
+    ]
+   }
+  ]
+ },
+ "missing_instructions": [
+  "navigation"
+ ],
+ "html_only": true,
+ "page_and_robots_requests": 0,
+ "stopped": "",
+ "unattempted": 0,
+ "families": {},
+ "parts_with_parent": 0,
+ "spec_sources": {
+  "linked_spec_sheet_unproven": 4,
+  "none": 2
+ }
+}

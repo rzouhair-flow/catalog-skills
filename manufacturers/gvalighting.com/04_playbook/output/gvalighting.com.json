@@ -1,0 +1,203 @@
+{
+ "site": "https://gvalighting.com",
+ "learned": "2026-12-11, gva ICM agent (sample gap-fill), rung 2 browser capture (engine client disconnected). WordPress/Elementor. Walk-through of cached HTML: fl100-gen2-color-changing-om, str7, pdc-ac, pharos, str9-slim.",
+ "navigation": {
+  "start": [
+   "https://gvalighting.com/products-sitemap.xml",
+   "https://gvalighting.com/products/"
+  ],
+  "product_links": {
+   "do": "read",
+   "css": "a[href*='/products/']",
+   "attr": "href",
+   "all": true
+  },
+  "instructions": "sitemap_index.xml -> products-sitemap.xml lists 54 /products/<slug>/ (+ /products/). /products/ listing links 52 (not ducat-iv, krona-iv). Series pages (/fl-series/, /infinity/...) are family pages.",
+  "not_products": [
+   "/products/$",
+   "-series/",
+   "/infinity/",
+   "/unibody/",
+   "/color-amp/",
+   "/color-stream/"
+  ]
+ },
+ "variants": [
+  {
+   "name": "product",
+   "match": {
+    "url": "/products/[^/]+/?$"
+   },
+   "children_kind": "configurable",
+   "fields": {
+    "sku": {
+     "steps": [
+      {
+       "do": "read",
+       "css": ".gva-order-code",
+       "optional": true
+      }
+     ],
+     "instructions": "Not published: no ordering code on any page; h1 is the product name. Codes only in photometry file names (not proof) and spec sheets. Never compose.",
+     "verify": "no code",
+     "pitfalls": [],
+     "not_available_when": "always",
+     "sku_kind": "not published"
+    },
+    "name": {
+     "steps": [
+      {
+       "do": "read",
+       "css": "h1"
+      }
+     ],
+     "instructions": "H1 product title (e.g. 'FL100-GEN2 COLOR CHANGING OUTER MIXING', 'STR7\u2122', 'PDC-AC').",
+     "verify": "equals BreadcrumbList last item (modulo dashes)",
+     "pitfalls": [
+      "H2 tagline below is the product type line"
+     ],
+     "not_available_when": "never seen"
+    },
+    "description": {
+     "steps": [
+      {
+       "do": "read",
+       "css": "meta[name='description'], meta[property='og:description']",
+       "attr": "content",
+       "optional": true
+      }
+     ],
+     "instructions": "Meta description when present.",
+     "verify": "names this product",
+     "pitfalls": [],
+     "not_available_when": "some pages"
+    },
+    "category": {
+     "steps": [
+      {
+       "do": "read",
+       "css": ".breadcrumb-category",
+       "optional": true
+      }
+     ],
+     "instructions": "Not published: BreadcrumbList is Home > product; series only on series landing pages.",
+     "verify": "none",
+     "pitfalls": [],
+     "not_available_when": "always"
+    },
+    "image": {
+     "steps": [
+      {
+       "do": "read",
+       "css": "meta[property='og:image']",
+       "attr": "content"
+      }
+     ],
+     "instructions": "og:image = product thumbnail (/media/products/<slug>/...-THUMBNAIL-1080X1080.png). Record URL only.",
+     "verify": "file name carries product code",
+     "pitfalls": [],
+     "not_available_when": "never seen"
+    },
+    "specs": {
+     "steps": [
+      {
+       "do": "read",
+       "css": ".elementor-widget-text-editor",
+       "text": "(DELIVERED LUMENS|LIGHT SOURCE|INPUT VOLTAGE|POWER|Input)\\s*:",
+       "all": true
+      }
+     ],
+     "instructions": "Elementor text block of LABEL: value lines (DELIVERED LUMENS, LIGHT SOURCE, CRI, POWER, INPUT VOLTAGE; converters: Input:/Output:).",
+     "verify": "values belong to this product",
+     "pitfalls": [
+      "first text block is the feature bullet list"
+     ],
+     "not_available_when": "third-party control pages (Pharos, Nicolaudie), some accessories"
+    },
+    "spec_sheet": {
+     "steps": [
+      {
+       "do": "read",
+       "css": "a[href*='/media/']",
+       "text": "Specification Sheet",
+       "attr": "href",
+       "all": true
+      }
+     ],
+     "instructions": "Anchor 'Specification Sheet' (/media/products/<slug>/SP-*.pdf). Record URL only.",
+     "verify": "file name carries this product code",
+     "pitfalls": [
+      "footer links Quality Policy / Terms & Conditions of Sale / Accessibility Plan are site furniture"
+     ],
+     "not_available_when": "third-party control pages"
+    },
+    "installation": {
+     "steps": [
+      {
+       "do": "read",
+       "css": "a[href*='/media/']",
+       "text": "Installation Guide",
+       "attr": "href",
+       "all": true
+      }
+     ],
+     "instructions": "Anchor 'Installation Guide' (/media/IG-*.pdf, often shared by a series). Record URL only.",
+     "verify": "file name carries this product code",
+     "pitfalls": [
+      "footer links Quality Policy / Terms & Conditions of Sale / Accessibility Plan are site furniture"
+     ],
+     "not_available_when": "~30%"
+    },
+    "photometry": {
+     "steps": [
+      {
+       "do": "read",
+       "css": "a[href*='/media/']",
+       "text": "Photometry Report",
+       "attr": "href",
+       "all": true
+      }
+     ],
+     "instructions": "Anchor 'Photometry Report (All)' (PH-*.zip). Per-optic .IES/.PDF also under .photometry_download (not read).",
+     "verify": "file name carries product code",
+     "pitfalls": [],
+     "not_available_when": "accessories, controls"
+    },
+    "drawing_cad": {
+     "steps": [
+      {
+       "do": "read",
+       "css": "a[href*='/media/']",
+       "text": "CAD",
+       "attr": "href",
+       "all": true
+      }
+     ],
+     "instructions": "Anchor '<series> 2D CAD Library' (.dwg). Record URL only.",
+     "verify": "file name carries this product code",
+     "pitfalls": [
+      "footer links Quality Policy / Terms & Conditions of Sale / Accessibility Plan are site furniture"
+     ],
+     "not_available_when": "~half"
+    },
+    "catalog": {
+     "steps": [
+      {
+       "do": "read",
+       "css": "a[href*='/media/']",
+       "text": "Brochure",
+       "attr": "href",
+       "all": true
+      }
+     ],
+     "instructions": "Anchor with 'Brochure' (series overview). Record URL only.",
+     "verify": "file name carries this product code",
+     "pitfalls": [
+      "footer links Quality Policy / Terms & Conditions of Sale / Accessibility Plan are site furniture"
+     ],
+     "not_available_when": "most"
+    }
+   }
+  }
+ ]
+}

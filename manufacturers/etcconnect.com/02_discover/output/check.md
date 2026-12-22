@@ -1,0 +1,1 @@
+pass: Sitemap.xml (single urlset, 3667 URLs; 1840 under /products/) -> 456 product folders (features/documentation/tech-specs tabs), 55 single product pages, 51 listing roots = 962 lines in lighting-ref-urls.txt (product-dirs.txt = 456). No REF by-host file. Listing vs sitemap comparison runs on captured prodlinks at merge.

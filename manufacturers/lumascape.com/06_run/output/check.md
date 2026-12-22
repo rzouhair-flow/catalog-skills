@@ -1,0 +1,1 @@
+pass (lighting 2026-12-13: 250/250 product pages captured (lead p1 0-124, split-2 p2 125-249), 0 blocks, 0 soft404; products 250, models 174; spec 130, install 130, IES 88, image 235; dupcheck GATE PASS)

@@ -1,0 +1,138 @@
+{
+  "site": "https://mulberrymetal.com",
+  "learned": "2026-12-12 sample gap2 lead, fixed proxy (playwright_proxy; server HTML via the browser, Crawl-delay 10 -> 10 s/page). WooCommerce (Uncode theme + ACF) product pages /shop/<cat>/<sub>/<group>/<slug>/, one page per product with an ordering table (FINISH or STYLE/TYPE, CAT. NO. / UPC). Walk-through: 2-gang-fs-cover-1-toggle-1-duplex, 3-gang-blank-standard-size-thermoplastic-wallplate, assembled-aluminum-conduit-body-2-inch-tb, 1-gang-blank-standard-size-metallic-finish-wallplate, 2-gang-deep-weatherproof-box-with-five-1-inch-outlets. No product page links a PDF: the only document control is 'Download and Print PDF' -> <page>?print=true (HTML print view, window.print()).",
+  "navigation": {
+    "start": [
+      "https://mulberrymetal.com/shop/"
+    ],
+    "instructions": "WooCommerce shop: /product-category/<cat>/... listings link to /shop/<cat>/<sub>/<group>/<slug>/ product pages. Follow stated links only; never compose a slug. Never open ?add-to-cart= links (robots Disallow). The site search (FiboSearch box 'Search Catalog') finds products by name words or catalog number.",
+    "not_products": [
+      "/product-category/",
+      "add-to-cart=",
+      "/find-a-rep/",
+      "/contact-us/",
+      "?print=true"
+    ]
+  },
+  "variants": [
+    {
+      "name": "product",
+      "match": {
+        "css": "div.type-product h1.product_title"
+      },
+      "fields": {
+        "name": {
+          "steps": [
+            {
+              "do": "read",
+              "css": "h1.product_title"
+            }
+          ],
+          "instructions": "Read the H1 product title (e.g. '2 gang FS cover, (1) toggle (1) duplex')."
+        },
+        "sku": {
+          "steps": [
+            {
+              "do": "read",
+              "css": "table.custom-specification td strong",
+              "text": "^\\d{4,6}[A-Z]{0,3}(\\.0)?$",
+              "all": true
+            }
+          ],
+          "instructions": "No WooCommerce SKU meta. The orderable catalog numbers are the 'CAT. NO. / UPC' cells of the 'Additional Information' ordering table (table.custom-specification): bold 4-6 digit code (sometimes printed with a trailing '.0', e.g. '11615.0' = 11615), then 'UPC <12 digits>'. Wallplate pages list one code per FINISH row (e.g. White 32153, Ivory 34153); conduit bodies/boxes list one code. All codes on the page are this page's orderable parts (children)."
+        },
+        "children": {
+          "steps": [
+            {
+              "do": "read",
+              "css": "table.custom-specification tr",
+              "all": true,
+              "optional": true
+            }
+          ],
+          "instructions": "Ordering table rows (FINISH or STYLE/TYPE/SIZE, CAT. NO. / UPC): one row per orderable code of this product; a second table on conduit bodies holds dimensions (Size, A, B, C), not parts."
+        },
+        "category": {
+          "steps": [
+            {
+              "do": "read",
+              "css": ".product_meta .posted_in a",
+              "all": true,
+              "optional": true
+            }
+          ],
+          "instructions": "Product meta 'Categories' links under the short description (e.g. Steel Box Covers, FS covers, 2 gang FS covers)."
+        },
+        "image": {
+          "steps": [
+            {
+              "do": "read",
+              "css": ".woocommerce-product-gallery__image a",
+              "attr": "href"
+            }
+          ],
+          "instructions": "First WooCommerce gallery image link (full-size /wp-content/uploads/<yyyy>/<mm>/<code>.jpg)."
+        },
+        "specs": {
+          "steps": [
+            {
+              "do": "read",
+              "css": ".acf-product-details p",
+              "all": true,
+              "optional": true
+            }
+          ],
+          "instructions": "'Additional Information' block below the gallery: label: value paragraphs (Product Type, Material, Mechanical, Size, Standards, Certification, Product Features, Box/Carton Quantity)."
+        },
+        "description": {
+          "steps": [
+            {
+              "do": "read",
+              "css": ".woocommerce-product-details__short-description",
+              "optional": true
+            }
+          ],
+          "instructions": "Short description under the H1 (label: value lines such as Category / Application / Material / Construction, or Gang / Size / Opening / Mounting on wallplates)."
+        },
+        "spec_sheet": {
+          "steps": [
+            {
+              "do": "read",
+              "css": "div.type-product a[href*='.pdf']",
+              "attr": "href",
+              "all": true,
+              "optional": true
+            }
+          ],
+          "instructions": "Not published as a document: no product page links a PDF (5 walk-through + 26 survey pages, 2026-12-12). The 'Download and Print PDF' button opens <page>?print=true, an HTML print view of the same page (window.print()), not a spec sheet; never record it as one. The route reads any PDF link in the product block in case one appears."
+        },
+        "installation": {
+          "steps": [
+            {
+              "do": "read",
+              "css": "div.type-product a[href*='.pdf']",
+              "text": "(?i)install|instruction|manual|guide",
+              "attr": "href",
+              "all": true,
+              "optional": true
+            }
+          ],
+          "instructions": "Not published: no install PDF link on product pages. Route reads a PDF link labelled install / instructions / manual if one appears."
+        },
+        "certificate": {
+          "steps": [
+            {
+              "do": "read",
+              "css": "div.type-product a[href*='.pdf']",
+              "text": "(?i)certif|declaration|conformity|RoHS|\\bUL\\b|\\bCSA\\b",
+              "attr": "href",
+              "all": true,
+              "optional": true
+            }
+          ],
+          "instructions": "No certificate documents: certification is text only in Additional Information ('Certification: UL Listed CSA Certified', 'c-UL-us Listed'), recorded in specs. Route reads a PDF link labelled certificate / UL / CSA / RoHS if one appears."
+        }
+      }
+    }
+  ]
+}

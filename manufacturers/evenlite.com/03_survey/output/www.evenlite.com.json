@@ -1,0 +1,318 @@
+{
+ "site": "https://www.evenlite.com",
+ "surveyed": "2026-12-11",
+ "sample_size": 30,
+ "fetch_failures": {},
+ "product_url_marker": "/lex-cms/product/",
+ "page_kinds": {
+  "product": 30
+ },
+ "not_product_pages": {
+  "https://www.evenlite.com/lex-cms/product/42442-razor-mk3": "other",
+  "https://www.evenlite.com/lex-cms/product/295078-elcd-924": "other",
+  "https://www.evenlite.com/lex-cms/product/336650-ev650c-2": "other",
+  "https://www.evenlite.com/lex-cms/product/47387-telesis-twl": "other",
+  "https://www.evenlite.com/lex-cms/product/47379-telesis-tcs": "other",
+  "https://www.evenlite.com/lex-cms/product/42018-remote-test-switch-monitor-rt-option": "other",
+  "https://www.evenlite.com/lex-cms/product/338365-evolve": "other",
+  "https://www.evenlite.com/lex-cms/product/45689-sovereign-socii": "other",
+  "https://www.evenlite.com/lex-cms/product/37633-mirrorlite": "other",
+  "https://www.evenlite.com/lex-cms/product/336632-l-head": "other",
+  "https://www.evenlite.com/lex-cms/product/47386-telesis-tlx": "other",
+  "https://www.evenlite.com/lex-cms/product/319672-ems750": "other",
+  "https://www.evenlite.com/lex-cms/product/336870-liteminder-optimus-two-phase": "other",
+  "https://www.evenlite.com/lex-cms/product/48439-tufflite-s": "other",
+  "https://www.evenlite.com/lex-cms/product/319659-telesis-texz": "other",
+  "https://www.evenlite.com/lex-cms/product/336648-ev3000td": "other",
+  "https://www.evenlite.com/lex-cms/product/319674-trer": "other",
+  "https://www.evenlite.com/lex-cms/product/342317-sentry-shy": "other",
+  "https://www.evenlite.com/lex-cms/product/319660-sentry-ccds": "other",
+  "https://www.evenlite.com/lex-cms/product/319653-sentry-cdw": "other",
+  "https://www.evenlite.com/lex-cms/product/35220-lifeline-custom-graphics": "other",
+  "https://www.evenlite.com/lex-cms/product/45688-sovereign-ii-new-york-approved": "other",
+  "https://www.evenlite.com/lex-cms/product/336869-liteminder-modular-split-phase": "other",
+  "https://www.evenlite.com/lex-cms/product/296021-telesis-tcl": "other",
+  "https://www.evenlite.com/lex-cms/product/319682-tufflite-ixhl": "other",
+  "https://www.evenlite.com/lex-cms/product/48441-tufflite-txp": "other",
+  "https://www.evenlite.com/lex-cms/product/319677-telesis-tcswl": "other",
+  "https://www.evenlite.com/lex-cms/product/340413-telesis-texzu": "other",
+  "https://www.evenlite.com/lex-cms/product/343543-telesis-tcrh-led": "other",
+  "https://www.evenlite.com/lex-cms/product/45352-slimline-recessed": "other"
+ },
+ "family_pages": {
+  "count": 0,
+  "of": 0,
+  "examples": {}
+ },
+ "page_type": "server_html (Next.js SSR, __NEXT_DATA__ props.pageProps.product holds the same data)",
+ "document_sections_seen": [],
+ "site_furniture_documents": [],
+ "site_furniture_routes": [],
+ "fields": {
+  "sku": {
+   "routes": [],
+   "coverage": "0/30",
+   "status": "not published",
+   "browser_instructions": "No orderable code on any page: __NEXT_DATA__ product.model_code is null/\"\" on 30/30, no *-sku attribute, no part table. The product name (h2) is the series name (e.g. \"Telesis TEXZ\", \"EV650C-2\"); orderable codes come from the spec sheet ordering grammar (configurable). Never compose.",
+   "verify": "equals the code printed on the page heading or spec table, not a page id",
+   "pitfalls": [],
+   "not_available_when": "all products (30/30 sampled)",
+   "sku_kind": "not published"
+  },
+  "name": {
+   "routes": [
+    {
+     "type": "css",
+     "how": "h2.lexcms-product-name",
+     "proof": "30/30 (site_survey check, cache)",
+     "status": "proven",
+     "examples": []
+    }
+   ],
+   "coverage": "30/30",
+   "status": "proven",
+   "browser_instructions": "Name = the H2 above the H1 tagline in the details column (H1 .lexcms-product-subname is the tagline, not the name).",
+   "verify": "value present and belongs to this product",
+   "pitfalls": [
+    "H1 is the tagline e.g. \"Ultra-Thin Die-Cast LED Exit Sign\"; related-product tiles repeat .lexcms-product-tile-name: never read those"
+   ],
+   "not_available_when": ""
+  },
+  "category": {
+   "routes": [
+    {
+     "type": "css",
+     "how": ".lexcms-product-collections-section h3.lexcms-product-section-heading",
+     "proof": "27/30 (site_survey check, cache)",
+     "status": "proven",
+     "examples": []
+    }
+   ],
+   "coverage": "45/50",
+   "status": "partial",
+   "browser_instructions": "Section \"<Collection> Collection\" near page bottom (e.g. \"BAA/TAA Compliant Collection\", \"Exit Signs & Combos Collection\"); first heading = first collection. No breadcrumb.",
+   "verify": "the page breadcrumb, without Home/Products",
+   "pitfalls": [
+    "BAA/TAA Compliant is a compliance collection listed first on many pages, not a product type"
+   ],
+   "not_available_when": ""
+  },
+  "image": {
+   "routes": [
+    {
+     "type": "css",
+     "how": "img.image-gallery-image@src",
+     "proof": "30/30 (site_survey check, cache)",
+     "status": "proven",
+     "examples": []
+    }
+   ],
+   "coverage": "30/30",
+   "status": "proven",
+   "browser_instructions": "Main gallery: first img.image-gallery-image src (s3.amazonaws.com/lex-images/products/...). Record URL only.",
+   "verify": "a product photo URL, not a logo or placeholder",
+   "pitfalls": [],
+   "not_available_when": ""
+  },
+  "specs": {
+   "routes": [
+    {
+     "type": "css",
+     "how": ".lexcms-product-attribute-container (label, value)",
+     "proof": "27/30 (site_survey check, cache)",
+     "status": "partial",
+     "examples": []
+    }
+   ],
+   "coverage": "44/50 (27/30 sample + 17/20 unseen)",
+   "status": "partial",
+   "browser_instructions": "Resources > attributes: each .lexcms-product-attribute-container = h4 heading (label) + li values.",
+   "verify": "value present and belongs to this product",
+   "pitfalls": [],
+   "not_available_when": "~12% of pages (some accessories/discontinued) have no attribute list; description text holds the features"
+  },
+  "spec_sheet": {
+   "routes": [
+    {
+     "type": "css",
+     "how": "a.lexcms-spec-sheet-button@href",
+     "proof": "30/30 (site_survey check, cache)",
+     "status": "proven",
+     "examples": [],
+     "label_variants": [
+      "Specification Sheet"
+     ]
+    },
+    {
+     "type": "css",
+     "how": "#download-cateogry-specsheets a@href",
+     "proof": "30/30 (site_survey check, cache)",
+     "status": "proven",
+     "examples": [],
+     "label_variants": [
+      "Specsheets"
+     ]
+    }
+   ],
+   "coverage": "30/30",
+   "status": "proven",
+   "browser_instructions": "\"Specification Sheet\" button under the description, or Resources > \"Specsheets\" list. href /lex-cms/download_referral/m-129/<hash>/<name>.pdf redirects to www.lighting.exchange/downloads/m-129/<hash>/... (the site document service, same hash): record, never download.",
+   "verify": "the PDF prints this product's code on a row with ratings (spec_resolve matcher); a family sheet must list this code",
+   "pitfalls": [
+    "related-product tiles carry other products' spec links (.lexcms-product-tile-spec-sheet-button): never read those"
+   ],
+   "not_available_when": ""
+  },
+  "installation": {
+   "routes": [
+    {
+     "type": "css",
+     "how": "#download-cateogry-install-guides a@href",
+     "proof": "22/30 (site_survey check, cache)",
+     "status": "partial",
+     "examples": [],
+     "label_variants": [
+      "Install Guides"
+     ]
+    }
+   ],
+   "coverage": "22/30",
+   "status": "partial",
+   "browser_instructions": "Resources > \"Install Guides\" list.",
+   "verify": "value present and belongs to this product",
+   "pitfalls": [
+    "EVENLITE_Conductor-Size-For-Remote-Loads.pdf is a generic guide repeated on many pages"
+   ],
+   "not_available_when": "~25% of products have no install guide"
+  },
+  "manual": {
+   "routes": [],
+   "coverage": "0/30",
+   "status": "not published",
+   "browser_instructions": "",
+   "verify": "value present and belongs to this product",
+   "pitfalls": [],
+   "not_available_when": "no Manuals category on 30 sampled pages (categories seen: Specsheets, Install Guides, BIM & CAD Files, Photometry, Options & Accessories, Sell Sheets, Additional Product Resources, Shipping Terms)"
+  },
+  "drawing_cad": {
+   "routes": [
+    {
+     "type": "css",
+     "how": "#download-cateogry-bim-and-cad-files a@href",
+     "proof": "7/30 (site_survey check, cache)",
+     "status": "partial",
+     "examples": [],
+     "label_variants": [
+      "BIM & CAD Files"
+     ]
+    }
+   ],
+   "coverage": "7/30",
+   "status": "partial",
+   "browser_instructions": "Resources > \"BIM & CAD Files\" (Revit .rfa).",
+   "verify": "value present and belongs to this product",
+   "pitfalls": [],
+   "not_available_when": "most products (7/30 have one)"
+  },
+  "certificate": {
+   "routes": [],
+   "coverage": "0/30",
+   "status": "not published",
+   "browser_instructions": "Certification logos (UL, Title 20) are images only, no documents.",
+   "verify": "value present and belongs to this product",
+   "pitfalls": [],
+   "not_available_when": "no certificate documents on 30 sampled pages"
+  },
+  "sds": {
+   "routes": [],
+   "coverage": "0/30",
+   "status": "not published",
+   "browser_instructions": "",
+   "verify": "value present and belongs to this product",
+   "pitfalls": [],
+   "not_available_when": "none on 30 sampled pages"
+  },
+  "catalog": {
+   "routes": [],
+   "coverage": "0/30",
+   "status": "not published",
+   "browser_instructions": "",
+   "verify": "value present and belongs to this product",
+   "pitfalls": [],
+   "not_available_when": "none on 30 sampled pages (\"Sell Sheets\" on 3/30 are brochures for one product)"
+  },
+  "lifecycle": {
+   "routes": [
+    {
+     "type": "css",
+     "how": ".lexcms-product-details-container .lexcms-product-tile-discontinued-product",
+     "proof": "5/30 (site_survey check, cache)",
+     "status": "partial",
+     "examples": []
+    }
+   ],
+   "coverage": "5/30",
+   "status": "partial",
+   "browser_instructions": "Discontinued products show \"Discontinued Product\" under the H2 name; some active pages say \"(Discontinued)\" in the H1 tagline or \"To Be Discontinued\" in the description.",
+   "verify": "value present and belongs to this product",
+   "pitfalls": [],
+   "not_available_when": "active products (no badge)"
+  },
+  "children": {
+   "routes": [],
+   "coverage": "0/30",
+   "status": "not published",
+   "browser_instructions": "No part list on pages; options are attribute values, codes only in the spec sheet ordering table (configurable).",
+   "verify": "every child code has its own row/page (family_explode)",
+   "pitfalls": [],
+   "not_available_when": "all",
+   "children_kind": "configurable (spec sheet ordering grammar)"
+  },
+  "etim": {
+   "routes": [],
+   "coverage": "0/30",
+   "status": "not published",
+   "browser_instructions": "",
+   "verify": "value present and belongs to this product",
+   "pitfalls": [],
+   "not_available_when": "no ETIM code on 30 sampled pages"
+  }
+ },
+ "rules": [
+  "Never compose or guess a URL: every value comes from a listed route or the browser instructions.",
+  "A route below 90% of the sample is partial: try the next route, then the browser instructions, then record not_available_when."
+ ],
+ "sample_urls": [
+  "https://www.evenlite.com/lex-cms/product/42442-razor-mk3",
+  "https://www.evenlite.com/lex-cms/product/295078-elcd-924",
+  "https://www.evenlite.com/lex-cms/product/336650-ev650c-2",
+  "https://www.evenlite.com/lex-cms/product/47387-telesis-twl",
+  "https://www.evenlite.com/lex-cms/product/47379-telesis-tcs",
+  "https://www.evenlite.com/lex-cms/product/42018-remote-test-switch-monitor-rt-option",
+  "https://www.evenlite.com/lex-cms/product/338365-evolve",
+  "https://www.evenlite.com/lex-cms/product/45689-sovereign-socii",
+  "https://www.evenlite.com/lex-cms/product/37633-mirrorlite",
+  "https://www.evenlite.com/lex-cms/product/336632-l-head",
+  "https://www.evenlite.com/lex-cms/product/47386-telesis-tlx",
+  "https://www.evenlite.com/lex-cms/product/319672-ems750",
+  "https://www.evenlite.com/lex-cms/product/336870-liteminder-optimus-two-phase",
+  "https://www.evenlite.com/lex-cms/product/48439-tufflite-s",
+  "https://www.evenlite.com/lex-cms/product/319659-telesis-texz",
+  "https://www.evenlite.com/lex-cms/product/336648-ev3000td",
+  "https://www.evenlite.com/lex-cms/product/319674-trer",
+  "https://www.evenlite.com/lex-cms/product/342317-sentry-shy",
+  "https://www.evenlite.com/lex-cms/product/319660-sentry-ccds",
+  "https://www.evenlite.com/lex-cms/product/319653-sentry-cdw",
+  "https://www.evenlite.com/lex-cms/product/35220-lifeline-custom-graphics",
+  "https://www.evenlite.com/lex-cms/product/45688-sovereign-ii-new-york-approved",
+  "https://www.evenlite.com/lex-cms/product/336869-liteminder-modular-split-phase",
+  "https://www.evenlite.com/lex-cms/product/296021-telesis-tcl",
+  "https://www.evenlite.com/lex-cms/product/319682-tufflite-ixhl",
+  "https://www.evenlite.com/lex-cms/product/48441-tufflite-txp",
+  "https://www.evenlite.com/lex-cms/product/319677-telesis-tcswl",
+  "https://www.evenlite.com/lex-cms/product/340413-telesis-texzu",
+  "https://www.evenlite.com/lex-cms/product/343543-telesis-tcrh-led",
+  "https://www.evenlite.com/lex-cms/product/45352-slimline-recessed"
+ ],
+ "page_kinds_note": "engine called all 30 'other' (no h1 name, no JSON-LD/og:image); every sample is a Lighting Exchange product page (h2.lexcms-product-name + Specsheets download). Routes below hand-written 2026-12-11 and proven with site_survey check."
+}

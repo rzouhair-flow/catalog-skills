@@ -1,0 +1,22 @@
+{
+ "recipe": "manufacturers/blackjacklighting.com/03_survey/output/blackjacklighting.com.json",
+ "sample": 30,
+ "page_type": "server_html",
+ "fields": {
+  "sku": "0/30 not_found_on_sample",
+  "name": "29/30 proven",
+  "category": "29/30 proven",
+  "image": "29/30 proven",
+  "specs": "0/30 not_found_on_sample",
+  "spec_sheet": "19/30 partial",
+  "installation": "17/30 partial",
+  "manual": "0/30 not_found_on_sample",
+  "drawing_cad": "8/30 partial",
+  "certificate": "0/30 not_found_on_sample",
+  "sds": "0/30 not_found_on_sample",
+  "catalog": "0/30 not_found_on_sample",
+  "lifecycle": "0/30 not_found_on_sample",
+  "children": "0/30 not_found_on_sample",
+  "etim": "0/30 not_found_on_sample"
+ }
+}

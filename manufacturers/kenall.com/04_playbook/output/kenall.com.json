@@ -1,0 +1,180 @@
+{
+ "site": "https://kenall.com",
+ "learned": "2026-12-13, lighting TBD lead (fixed proxy), rung 2 (playwright_proxy, same-origin fetch of server HTML; full page loads take ~47 s because of third-party scripts, fetch 1-4 s). Walk-through of cached HTML: BHSD, AMB-BIOS, AUCLED, CSEDI, CSEA3I, DFK, BHWHS (lines 0-82 of lighting-ref-urls.txt). One NWS/Titan CMS DataDetail template for every product. A page holds 1-4 related-model tabs (e.g. AMB, AMB-BIOS, AMB-TW), each with its own photos, specs and downloads; the page's own model is always tab 1, so every field reads inside #tabpanel-1. Listing first (rules 3.11): listing cards state sku (h4), line name (h6), short description, image, spec sheets and IES for 365/366 products (02_discover/output/lighting-cards.json); product pages are still loaded for install guides, sell sheets, declarations and Revit (on product pages only), so 0 product pages drop out.",
+ "navigation": {
+  "start": [
+   "https://kenall.com/Home/Products/Product-Selector"
+  ],
+  "product_links": {
+   "do": "read",
+   "css": ".DataList .item h4 a",
+   "attr": "href",
+   "all": true
+  },
+  "instructions": "Product detail pages /Products/<SKU>.htm are NOT in the sitemap (sitemap_18.xml holds 409 category/content pages). Product-Selector lists 291 products 24 per page via the page's own Next button (NWS.Block.DataList.PageEvent -> POST /DataAjax/GetDataListResults). Technology listings (/Tunable-White-Lighting-Technology/*, /Home/Products/BIOS-SkyBlue/*, /Indigo-Clean/*, narrow-spectrum amber/red pages) add 75 variant pages (-TW, -BIOS, -ICT, -NS, -Amber, -Green) missing from the selector. Union of all 262 listing pages = 366.",
+  "not_products": [
+   "/Product-Detail",
+   "/Products/Patents",
+   "/Products/TekLink",
+   "/off-nav/",
+   "/News-Events/"
+  ]
+ },
+ "variants": [
+  {
+   "name": "product",
+   "match": {
+    "url": "/Products/[^/]+\\.htm$",
+    "css": ".DataDetail #tabpanel-1"
+   },
+   "fields": {
+    "sku": {
+     "steps": [
+      {
+       "do": "read",
+       "css": "#tabpanel-1 #FeatureSpecsContainer tr:first-child td"
+      }
+     ],
+     "instructions": "First row of the feature table in tab 1, 'Model #:' -> the catalog code, e.g. 'BHSD', 'AMB-BIOS'. Same as the tab-1 button text and the URL file name.",
+     "verify": "uppercase code equal to the URL stem",
+     "pitfalls": [
+      "other tabs hold related models (AMB-TW on the AMB page): never read beyond #tabpanel-1"
+     ],
+     "not_available_when": "never seen",
+     "sku_kind": "series"
+    },
+    "name": {
+     "steps": [
+      {
+       "do": "read",
+       "css": ".DataDetail h1"
+      }
+     ],
+     "instructions": "Page h1, the line name, e.g. 'MedMaster Saturn'. Related tabs share it.",
+     "verify": "line name, not the code",
+     "pitfalls": [],
+     "not_available_when": "never seen"
+    },
+    "description": {
+     "steps": [
+      {
+       "do": "read",
+       "css": "#tabpanel-1 #FeatureSpecsContainer tr:nth-child(2) li",
+       "all": true
+      }
+     ],
+     "instructions": "'Features:' bullet list in tab 1 (second row of the feature table). No prose paragraph on the page; the listing card adds a one-line description (lighting-cards.json).",
+     "verify": "bullets about this model",
+     "pitfalls": [],
+     "not_available_when": "a few pages have no Features row (read listing card text then)"
+    },
+    "image": {
+     "steps": [
+      {
+       "do": "read",
+       "css": "#tabpanel-1 .mainPhoto img",
+       "attr": "src",
+       "extract": "^([^?]+)"
+      }
+     ],
+     "instructions": "Main photo of tab 1: /Kenall-Files/Product-Files/Images/<SKU>_HS01.png. Record the URL (query '?Product Detail' is a size template); never download.",
+     "verify": "URL under /Product-Files/Images/ naming this code",
+     "pitfalls": [],
+     "not_available_when": "never seen"
+    },
+    "specs": {
+     "steps": [
+      {
+       "do": "read",
+       "css": "#tabpanel-1 .techSpecs tr",
+       "all": true
+      }
+     ],
+     "instructions": "'Technical Specifications' table in tab 1: Controls, Electrical, Housing, Installation, Lamping, Listings, Optics, Photometrics, Warranty (th label, td text). Feature table rows Application(s), Lens Type(s), Lamp Type(s), Size(s) are extra specs.",
+     "verify": "label + text rows about this model",
+     "pitfalls": [],
+     "not_available_when": "never seen"
+    },
+    "spec_sheet": {
+     "steps": [
+      {
+       "do": "read",
+       "css": "#tabpanel-1 #prodDownloads a[href*=\"/SpecificationSheets/\"]",
+       "attr": "href",
+       "all": true
+      }
+     ],
+     "instructions": "Downloads box, 'Product Documentation': /Kenall-Files/Product-Files/SpecificationSheets/<SKU>.pdf (several finishes/options on some pages). Same link as the SPEC SHEET button. Record hrefs; never open.",
+     "verify": "PDF under /SpecificationSheets/",
+     "pitfalls": [],
+     "not_available_when": "never seen"
+    },
+    "installation": {
+     "steps": [
+      {
+       "do": "read",
+       "css": "#tabpanel-1 #prodDownloads a[href*=\"/InstallationInstructions/\"]",
+       "attr": "href",
+       "all": true
+      }
+     ],
+     "instructions": "Downloads box, 'Installation Files': /Kenall-Files/Product-Files/InstallationInstructions/<...>_install.pdf, plus install videos (.mp4) on a few pages. Record hrefs.",
+     "verify": "file under /InstallationInstructions/",
+     "pitfalls": [],
+     "not_available_when": "a few pages (DFK, CSEA3I, CSEA4I) have no Installation Files group"
+    },
+    "catalog": {
+     "steps": [
+      {
+       "do": "read",
+       "css": "#tabpanel-1 #prodDownloads a[href*=\"/AdditionalResources/\"]",
+       "attr": "href",
+       "all": true,
+       "text": "^(?!.*declare)"
+      }
+     ],
+     "instructions": "Downloads box, 'Additional Resources': sell sheets, brochures (iMAGINE, Downlight), product selection guides (Sealed Enclosure PSG), tech sheets, quick guides. Declarations are certificates, not catalog.",
+     "verify": "PDF under /AdditionalResources/ that is not a declaration",
+     "pitfalls": [],
+     "not_available_when": "about 1 in 4 pages has no Additional Resources group"
+    },
+    "certificate": {
+     "steps": [
+      {
+       "do": "read",
+       "css": "#tabpanel-1 #prodDownloads a[href*=\"/AdditionalResources/\"]",
+       "attr": "href",
+       "all": true,
+       "text": "declare"
+      }
+     ],
+     "instructions": "Additional Resources declarations: SimpleSeal_declare.pdf, CSERI-CSERO-M4SEDI_declare.pdf (cleanroom/compliance declarations). UL/ETL/NSF listings are icons and text (Listings row), not documents.",
+     "verify": "PDF named *_declare*",
+     "pitfalls": [],
+     "not_available_when": "only SimpleSeal/cleanroom models"
+    },
+    "drawing_cad": {
+     "steps": [
+      {
+       "do": "read",
+       "css": "#tabpanel-1 #prodDownloads a[href*=\"/IESData/\"], #tabpanel-1 #prodDownloads a[href*=\"/Revit/\"]",
+       "attr": "href",
+       "all": true
+      }
+     ],
+     "instructions": "Downloads box, 'Photometry (IES)' (/IESData/<SKU>_ies.zip) and 'REVIT Files' (/Revit/...). Record hrefs; never download.",
+     "verify": "zip under /IESData/ or /Revit/",
+     "pitfalls": [],
+     "not_available_when": "IES missing on some non-luminaire pages; Revit on about 1 in 4"
+    }
+   }
+  }
+ ],
+ "not_published": {
+  "category": "page breadcrumb is always 'Products > Product Selector / All Products > Product Detail'; category comes from the listing pages that link the product (lighting-cards.json seen_on)",
+  "sds": "none",
+  "lifecycle": "not stated; /Indigo-Clean/Discontinued is a content page without product links",
+  "children": "no part list on page; orderable codes only in the spec sheet ordering grid; related-model tabs are separate product pages",
+  "etim": "not on site"
+ }
+}

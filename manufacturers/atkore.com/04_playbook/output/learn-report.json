@@ -1,0 +1,54 @@
+{
+ "site": "https://www.atkore.com",
+ "pages": 2,
+ "unmatched_pages": [],
+ "variants": {
+  "Atkore React family table": {
+   "pages": 2,
+   "fields": {
+    "name": "2/2",
+    "sku": "2/2",
+    "child_description": "2/2",
+    "specs": "2/2",
+    "image": "2/2",
+    "spec_sheet": "0/2",
+    "catalog": "1/2",
+    "category": "2/2"
+   }
+  }
+ },
+ "failing": {
+  "Atkore React family table.spec_sheet": [
+   {
+    "page": "https://www.atkore.com/products/cable-tray-systems/adjustable-horizontal-splice-plates",
+    "trace": [
+     "read FAIL no matching HTML value"
+    ]
+   },
+   {
+    "page": "https://www.atkore.com/products/conduit-and-cable-fittings/stainless-steel-rigid-conduit-nipples-type-316",
+    "trace": [
+     "read FAIL no matching HTML value"
+    ]
+   }
+  ],
+  "Atkore React family table.catalog": [
+   {
+    "page": "https://www.atkore.com/products/cable-tray-systems/adjustable-horizontal-splice-plates",
+    "trace": [
+     "read FAIL no matching HTML value"
+    ]
+   }
+  ]
+ },
+ "missing_instructions": [],
+ "html_only": true,
+ "page_and_robots_requests": 0,
+ "stopped": "",
+ "unattempted": 0,
+ "families": {},
+ "parts_with_parent": 0,
+ "spec_sources": {
+  "none": 2
+ }
+}

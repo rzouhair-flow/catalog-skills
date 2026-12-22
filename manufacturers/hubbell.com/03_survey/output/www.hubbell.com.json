@@ -1,0 +1,555 @@
+{
+  "site": "https://www.hubbell.com",
+  "surveyed": "2026-12-11",
+  "sample_size": 30,
+  "fetch_failures": {},
+  "product_url_marker": "/en/",
+  "page_kinds": {
+    "product": 30
+  },
+  "not_product_pages": {},
+  "family_pages": {
+    "count": 3,
+    "of": 30,
+    "examples": {
+      "https://www.hubbell.com/hawke/en/products/501453univ-ex-d-ex-e-cable-gland/p/3913696": {
+        "why": "no single product id; heading names a range",
+        "heading": "501/453/UNIV | Ex d & Ex e | Cable Gland"
+      },
+      "https://www.hubbell.com/hawke/en/products/icg653univl-ex-d-ex-e-cable-gland/p/3913704": {
+        "why": "no single product id; heading names a range",
+        "heading": "ICG/653/UNIV/L | Ex d & Ex e | Cable Gland"
+      },
+      "https://www.hubbell.com/hubbellpowersystems/en/products/double-center-side-break-switch-aluminum-atr/p/2359098": {
+        "why": "no single product id; heading names a range",
+        "heading": "Double Center Side Break Switch, Aluminum (ATR)"
+      }
+    }
+  },
+  "page_type": "js_app_shell",
+  "document_sections_seen": [],
+  "site_furniture_documents": [],
+  "site_furniture_routes": [],
+  "fields": {
+    "sku": {
+      "routes": [
+        {
+          "type": "json_ld",
+          "how": "Product.sku",
+          "proof": "27/30",
+          "status": "proven",
+          "examples": [
+            {
+              "page": "https://www.hubbell.com/hubbell/en/products/recessed-10-series-sub-plate-center-single-gang-1-1-60-opening/p/19450435",
+              "value": "S1R10CSPG"
+            },
+            {
+              "page": "https://www.hubbell.com/wiringdevice-kellems/en/products/category-6-netselect-series-jack/p/20300672",
+              "value": "NSJ6OR24"
+            },
+            {
+              "page": "https://www.hubbell.com/acmeelectric/en/products/low-voltage-distribution-transformer-three-phase-480-208y120v-300kva-seismic/p/19653510",
+              "value": "T3300K0013BE"
+            }
+          ]
+        },
+        {
+          "type": "json_ld",
+          "how": "Product.mpn",
+          "proof": "27/30",
+          "status": "proven",
+          "examples": [
+            {
+              "page": "https://www.hubbell.com/hubbell/en/products/recessed-10-series-sub-plate-center-single-gang-1-1-60-opening/p/19450435",
+              "value": "S1R10CSPG"
+            },
+            {
+              "page": "https://www.hubbell.com/wiringdevice-kellems/en/products/category-6-netselect-series-jack/p/20300672",
+              "value": "NSJ6OR24"
+            },
+            {
+              "page": "https://www.hubbell.com/acmeelectric/en/products/low-voltage-distribution-transformer-three-phase-480-208y120v-300kva-seismic/p/19653510",
+              "value": "T3300K0013BE"
+            }
+          ]
+        },
+        {
+          "type": "page_state",
+          "how": "embedded JSON key \"sku\"",
+          "proof": "27/30",
+          "status": "proven",
+          "examples": [
+            {
+              "page": "https://www.hubbell.com/hubbell/en/products/recessed-10-series-sub-plate-center-single-gang-1-1-60-opening/p/19450435",
+              "value": "S1R10CSPG"
+            },
+            {
+              "page": "https://www.hubbell.com/wiringdevice-kellems/en/products/category-6-netselect-series-jack/p/20300672",
+              "value": "NSJ6OR24"
+            },
+            {
+              "page": "https://www.hubbell.com/acmeelectric/en/products/low-voltage-distribution-transformer-three-phase-480-208y120v-300kva-seismic/p/19653510",
+              "value": "T3300K0013BE"
+            }
+          ]
+        },
+        {
+          "type": "page_state",
+          "how": "embedded JSON key \"mpn\"",
+          "proof": "27/30",
+          "status": "proven",
+          "examples": [
+            {
+              "page": "https://www.hubbell.com/hubbell/en/products/recessed-10-series-sub-plate-center-single-gang-1-1-60-opening/p/19450435",
+              "value": "S1R10CSPG"
+            },
+            {
+              "page": "https://www.hubbell.com/wiringdevice-kellems/en/products/category-6-netselect-series-jack/p/20300672",
+              "value": "NSJ6OR24"
+            },
+            {
+              "page": "https://www.hubbell.com/acmeelectric/en/products/low-voltage-distribution-transformer-three-phase-480-208y120v-300kva-seismic/p/19653510",
+              "value": "T3300K0013BE"
+            }
+          ]
+        }
+      ],
+      "coverage": "27/30",
+      "status": "proven",
+      "browser_instructions": "1. Open the product page. 2. The orderable code is in the page heading when the page is ONE part (e.g. heading '5320-0' style). 3. If the heading is a range/family name with separators ('501/453/UNIV | Ex d & Ex e | Cable Gland'), the page is a FAMILY: there is no single SKU on the page; do not use the /p/<id> number (a page id). Go to field 'children'.",
+      "verify": "equals the code printed on the page heading or spec table, not a page id",
+      "pitfalls": [
+        "/p/<id> is a page id, never the SKU",
+        "Family pages (Hawke, Chalmit) carry no Product.sku: 10/30 of the sample"
+      ],
+      "not_available_when": "family pages: use children"
+    },
+    "name": {
+      "routes": [
+        {
+          "type": "json_ld",
+          "how": "Product.name",
+          "proof": "30/30",
+          "status": "proven",
+          "examples": [
+            {
+              "page": "https://www.hubbell.com/hubbell/en/products/recessed-10-series-sub-plate-center-single-gang-1-1-60-opening/p/19450435",
+              "value": "Recessed 10\" Series, Sub Plate, Center, Single Gang, (1) 1.60\" Opening"
+            },
+            {
+              "page": "https://www.hubbell.com/wiringdevice-kellems/en/products/category-6-netselect-series-jack/p/20300672",
+              "value": "Category 6 netSELECT™ Series Jack"
+            },
+            {
+              "page": "https://www.hubbell.com/acmeelectric/en/products/low-voltage-distribution-transformer-three-phase-480-208y120v-300kva-seismic/p/19653510",
+              "value": "Low Voltage Distribution Transformer - Three Phase, 480Δ - 208Y/120V, 300kVA - Seismic"
+            }
+          ]
+        },
+        {
+          "type": "css",
+          "how": "h1",
+          "proof": "30/30",
+          "status": "proven",
+          "examples": [
+            {
+              "page": "https://www.hubbell.com/hubbell/en/products/recessed-10-series-sub-plate-center-single-gang-1-1-60-opening/p/19450435",
+              "value": "Recessed 10\" Series, Sub Plate, Center, Single Gang, (1) 1.60\" Opening"
+            },
+            {
+              "page": "https://www.hubbell.com/wiringdevice-kellems/en/products/category-6-netselect-series-jack/p/20300672",
+              "value": "Category 6 netSELECT™ Series Jack"
+            },
+            {
+              "page": "https://www.hubbell.com/acmeelectric/en/products/low-voltage-distribution-transformer-three-phase-480-208y120v-300kva-seismic/p/19653510",
+              "value": "Low Voltage Distribution Transformer - Three Phase, 480Δ - 208Y/120V, 300kVA - S"
+            }
+          ]
+        }
+      ],
+      "coverage": "30/30",
+      "status": "proven",
+      "browser_instructions": "",
+      "verify": "value present and belongs to this product",
+      "pitfalls": [],
+      "not_available_when": ""
+    },
+    "category": {
+      "routes": [
+        {
+          "type": "json_ld",
+          "how": "BreadcrumbList",
+          "proof": "30/30",
+          "status": "proven",
+          "examples": [
+            {
+              "page": "https://www.hubbell.com/hubbell/en/products/recessed-10-series-sub-plate-center-single-gang-1-1-60-opening/p/19450435",
+              "value": "Electrical & Electronic > Fire-Rated Poke-Throughs > Recessed > 10 Inch > Device Sub-Plates > Recessed 10\" Series, Sub Plate, Center, Single Gang, (1) 1.60\" Ope"
+            },
+            {
+              "page": "https://www.hubbell.com/wiringdevice-kellems/en/products/category-6-netselect-series-jack/p/20300672",
+              "value": "Data & Communications > Connectors > Copper > Jacks > Category 6 netSELECT™ Series Jack"
+            },
+            {
+              "page": "https://www.hubbell.com/acmeelectric/en/products/low-voltage-distribution-transformer-three-phase-480-208y120v-300kva-seismic/p/19653510",
+              "value": "Electrical & Electronic > Power Quality & Conversion > Seismic Distribution Transformer > Low Voltage Distribution Transformer - Three Phase, 480Δ - 208Y/120V, "
+            }
+          ]
+        }
+      ],
+      "coverage": "30/30",
+      "status": "proven",
+      "browser_instructions": "",
+      "verify": "the page breadcrumb, without Home/Products",
+      "pitfalls": [],
+      "not_available_when": ""
+    },
+    "image": {
+      "routes": [
+        {
+          "type": "json_ld",
+          "how": "Product.image",
+          "proof": "30/30",
+          "status": "proven",
+          "examples": [
+            {
+              "page": "https://www.hubbell.com/hubbell/en/products/recessed-10-series-sub-plate-center-single-gang-1-1-60-opening/p/19450435",
+              "value": "https://hubbellcdn.com/prodimage300/WBP_S1R10CSPG_PRODIMAGE_300.webp"
+            },
+            {
+              "page": "https://www.hubbell.com/wiringdevice-kellems/en/products/category-6-netselect-series-jack/p/20300672",
+              "value": "https://hubbellcdn.com/prodimage300/WBP_NSJ6OR_PRODIMAGE_300.webp"
+            },
+            {
+              "page": "https://www.hubbell.com/acmeelectric/en/products/low-voltage-distribution-transformer-three-phase-480-208y120v-300kva-seismic/p/19653510",
+              "value": "https://hubbellcdn.com/prodimage300/ACME_T3500K0013B_ 01_PRODIMAGE_300.webp"
+            }
+          ]
+        }
+      ],
+      "coverage": "30/30",
+      "status": "proven",
+      "browser_instructions": "",
+      "verify": "a product photo URL, not a logo or placeholder",
+      "pitfalls": [],
+      "not_available_when": ""
+    },
+    "specs": {
+      "routes": [
+        {
+          "type": "css",
+          "how": "div.border-gray-200.grid (label, value)",
+          "proof": "23/30",
+          "status": "partial",
+          "examples": [
+            {
+              "page": "https://www.hubbell.com/hubbell/en/products/recessed-10-series-sub-plate-center-single-gang-1-1-60-opening/p/19450435",
+              "value": "17 rows"
+            },
+            {
+              "page": "https://www.hubbell.com/wiringdevice-kellems/en/products/category-6-netselect-series-jack/p/20300672",
+              "value": "29 rows"
+            },
+            {
+              "page": "https://www.hubbell.com/acmeelectric/en/products/low-voltage-distribution-transformer-three-phase-480-208y120v-300kva-seismic/p/19653510",
+              "value": "31 rows"
+            }
+          ]
+        }
+      ],
+      "coverage": "23/30",
+      "status": "partial",
+      "browser_instructions": "Section 'Product details' shows label/value rows grouped under 'General', 'Certifications And Compliance', 'Operational' (2-column grid, label grey on the left, value on the right).",
+      "verify": "value present and belongs to this product",
+      "pitfalls": [],
+      "not_available_when": ""
+    },
+    "spec_sheet": {
+      "routes": [
+        {
+          "type": "page_state",
+          "how": "PDF in embedded JSON",
+          "proof": "8/30",
+          "status": "partial",
+          "examples": [
+            {
+              "page": "https://www.hubbell.com/hubbell/en/products/recessed-10-series-sub-plate-center-single-gang-1-1-60-opening/p/19450435",
+              "value": "https://hubbellcdn.com/specsheet/WIRING_S1R10CSPG_spec.pdf"
+            },
+            {
+              "page": "https://www.hubbell.com/hubbellpowersystems/en/products/hbm10e-modular-aluminum-heated-insulated-enclosure/p/4174090",
+              "value": "https://hubbellcdn.com/specsheet/Specification-Modular.pdf"
+            },
+            {
+              "page": "https://www.hubbell.com/hawke/en/products/501453univ-ex-d-ex-e-cable-gland/p/3913696",
+              "value": "https://hubbellcdn.com/specsheet/HHI-HKE-SPEC-UK-03959.pdf"
+            }
+          ],
+          "label_variants": [
+            "SPECIFICATIONS",
+            "58 link 20 locale 252 accessRequired 12 assetOwningBrand 259"
+          ]
+        }
+      ],
+      "coverage": "8/30",
+      "status": "partial",
+      "browser_instructions": "Open Resources and downloads. Use the product resource labeled Specifications or the embedded SPECIFICATIONS asset. A NEMA chart, catalog or sales drawing is a different document type.",
+      "verify": "the PDF prints this product's code on a row with ratings (spec_resolve matcher); a family sheet must list this code",
+      "pitfalls": [
+        "salesdrawings/<CODE>.pdf carries the code but is a drawing",
+        "Never compose hubbellcdn.com/specsheet/<prefix>-<sku>-SPEC-EN.pdf: 10,873 such guesses were 404"
+      ],
+      "not_available_when": "22 of 30 scoped samples had no specification asset detected. Retain a catalog or drawing separately when published."
+    },
+    "installation": {
+      "routes": [
+        {
+          "type": "page_state",
+          "how": "PDF in embedded JSON",
+          "proof": "19/30",
+          "status": "partial",
+          "examples": [
+            {
+              "page": "https://www.hubbell.com/hubbell/en/products/recessed-10-series-sub-plate-center-single-gang-1-1-60-opening/p/19450435",
+              "value": "https://hubbellcdn.com/installationmanuals/PD2815.pdf"
+            },
+            {
+              "page": "https://www.hubbell.com/gleasonreel/en/products/wca16335-bc-nema-4-yellow-industrial-reel-ul-type-4-35-ft-163-sow-10-a-250-vac/p/4841749",
+              "value": "https://hubbellcdn.com/installationmanuals/PDS-2847.pdf"
+            },
+            {
+              "page": "https://www.hubbell.com/hubbellpowersystems/en/products/hbm10e-modular-aluminum-heated-insulated-enclosure/p/4174090",
+              "value": "https://hubbellcdn.com/installationmanuals/Installation-HBM-C2D4A2.pdf"
+            }
+          ],
+          "label_variants": [
+            "INSTALLATION_MANUALS",
+            "urlold=",
+            "332 link 20 locale 20 accessRequired 12 assetOwningBrand 333",
+            "locale 20 accessRequired 12 assetOwningBrand 413 CaseStudies",
+            "418 link 20 locale 20 accessRequired 12 assetOwningBrand 419"
+          ]
+        }
+      ],
+      "coverage": "19/30",
+      "status": "partial",
+      "browser_instructions": "In 'Resources and downloads' take entries typed 'Installation Manuals' (state label INSTALLATION_MANUALS) or 'Instructions'. Ignore 'Installation Warranty Instructions' and 'Certified Installer Program': brand-wide pages, not this product.",
+      "verify": "value present and belongs to this product",
+      "pitfalls": [
+        "warranty/installer-program links appear on many pages of a brand"
+      ],
+      "not_available_when": ""
+    },
+    "manual": {
+      "routes": [],
+      "coverage": "0/30",
+      "status": "not_found_on_sample",
+      "browser_instructions": "",
+      "verify": "value present and belongs to this product",
+      "pitfalls": [],
+      "not_available_when": "No eligible product value observed on the 30 scoped sample pages."
+    },
+    "drawing_cad": {
+      "routes": [
+        {
+          "type": "page_state",
+          "how": "PDF in embedded JSON",
+          "proof": "6/30",
+          "status": "partial",
+          "examples": [
+            {
+              "page": "https://www.hubbell.com/hubbell/en/products/recessed-10-series-sub-plate-center-single-gang-1-1-60-opening/p/19450435",
+              "value": "https://hubbellcdn.com/salesdrawings/WDK_S1R10PT_DRAWING_PDF.pdf"
+            },
+            {
+              "page": "https://www.hubbell.com/hubbellpowersystems/en/products/hbm10e-modular-aluminum-heated-insulated-enclosure/p/4174090",
+              "value": "https://hubbellcdn.com/salesdrawings/HK038142080.pdf"
+            },
+            {
+              "page": "https://www.hubbell.com/wiley/en/products/wch2-bundle-hanger-stainless-steel-2-dia-bundle/p/8426842",
+              "value": "https://hubbellcdn.com/salesdrawings/50125657.pdf"
+            }
+          ],
+          "label_variants": [
+            "SALES_DRAWINGS"
+          ]
+        }
+      ],
+      "coverage": "6/30",
+      "status": "partial",
+      "browser_instructions": "In Resources and downloads capture Sales Drawing or the CAD model when listed for this product.",
+      "verify": "value present and belongs to this product",
+      "pitfalls": [],
+      "not_available_when": ""
+    },
+    "certificate": {
+      "routes": [
+        {
+          "type": "page_state",
+          "how": "PDF in embedded JSON",
+          "proof": "4/30",
+          "status": "partial",
+          "examples": [
+            {
+              "page": "https://www.hubbell.com/wiley/en/products/wch2-bundle-hanger-stainless-steel-2-dia-bundle/p/8426842",
+              "value": "https://hubbellcdn.com/certificationdoc/WIL-WCH-UL1565-CSA222-CERT.pdf"
+            },
+            {
+              "page": "https://www.hubbell.com/hawke/en/products/501453univ-ex-d-ex-e-cable-gland/p/3913696",
+              "value": "https://hubbellcdn.com/certificationdoc/23-2419600-PDA.pdf"
+            },
+            {
+              "page": "https://www.hubbell.com/hawke/en/products/icg653univl-ex-d-ex-e-cable-gland/p/3913704",
+              "value": "https://hubbellcdn.com/certificationdoc/ABS_19-LD1876514-1-PDA.pdf"
+            }
+          ],
+          "label_variants": [
+            "CERTIFICATIONS",
+            "ISO_CERTIFICATES"
+          ]
+        }
+      ],
+      "coverage": "4/30",
+      "status": "partial",
+      "browser_instructions": "Open Resources and downloads. Capture Certifications or ISO Certificates from the product resources. Exclude footer warranties and terms and conditions.",
+      "verify": "value present and belongs to this product",
+      "pitfalls": [],
+      "not_available_when": ""
+    },
+    "sds": {
+      "routes": [],
+      "coverage": "0/30",
+      "status": "not_found_on_sample",
+      "browser_instructions": "",
+      "verify": "value present and belongs to this product",
+      "pitfalls": [],
+      "not_available_when": "No eligible product value observed on the 30 scoped sample pages."
+    },
+    "catalog": {
+      "routes": [
+        {
+          "type": "page_state",
+          "how": "PDF in embedded JSON",
+          "proof": "18/30",
+          "status": "partial",
+          "examples": [
+            {
+              "page": "https://www.hubbell.com/hubbell/en/products/recessed-10-series-sub-plate-center-single-gang-1-1-60-opening/p/19450435",
+              "value": "https://hubbellcdn.com/catalogfull/EP-WDK-CAT-EN-02193.pdf"
+            },
+            {
+              "page": "https://www.hubbell.com/wiringdevice-kellems/en/products/category-6-netselect-series-jack/p/20300672",
+              "value": "https://hubbellcdn.com/catalogfull/EP-WDK-CAT-EN-02193.pdf"
+            },
+            {
+              "page": "https://www.hubbell.com/gleasonreel/en/products/wca16335-bc-nema-4-yellow-industrial-reel-ul-type-4-35-ft-163-sow-10-a-250-vac/p/4841749",
+              "value": "https://hubbellcdn.com/brochure/HHI-GR-BR-EN-01880.pdf"
+            }
+          ],
+          "label_variants": [
+            "CATALOGS",
+            "BROCHURES",
+            "urlold=",
+            "en-US 12",
+            "CATALOG_PAGE"
+          ]
+        },
+        {
+          "type": "css",
+          "how": "a[href*=\"/catalogfull/\"]",
+          "proof": "3/30",
+          "status": "partial",
+          "examples": [
+            {
+              "page": "https://www.hubbell.com/cpi/en/products/159294-xl-shear-bolt-wejtap-series-connector/p/16555619",
+              "value": "https://hubbellcdn.com/catalogfull/BURNDY_Master_Catalog.pdf"
+            },
+            {
+              "page": "https://www.hubbell.com/cpi/en/products/135135-xl-shear-bolt-wejtap-series-connector/p/16555576",
+              "value": "https://hubbellcdn.com/catalogfull/BURNDY_Master_Catalog.pdf"
+            },
+            {
+              "page": "https://www.hubbell.com/cpi/en/products/102009-3c-copper-shear-bolt-stirrup-connector/p/16555536",
+              "value": "https://hubbellcdn.com/catalogfull/BURNDY_Master_Catalog.pdf"
+            }
+          ],
+          "label_variants": [
+            "Burndy Master Catalog Burndy Master Catalog",
+            "Burndy Catalog - Section J - WEJTAP™ Burndy Catalog - Sectio"
+          ]
+        }
+      ],
+      "coverage": "18/30",
+      "status": "partial",
+      "browser_instructions": "Prefer the entry typed 'Catalog Page' (CATALOG_PAGE: the pages for this product) over 'Catalogs' (CATALOGS: the full brand catalog, hundreds of pages).",
+      "verify": "value present and belongs to this product",
+      "pitfalls": [
+        "catalogfull/*.pdf is the whole brand catalog: record the page number with the product code, not just the file"
+      ],
+      "not_available_when": ""
+    },
+    "lifecycle": {
+      "routes": [],
+      "coverage": "0/30",
+      "status": "not_found_on_sample",
+      "browser_instructions": "",
+      "verify": "value present and belongs to this product",
+      "pitfalls": [],
+      "not_available_when": "No eligible product value observed on the 30 scoped sample pages."
+    },
+    "children": {
+      "routes": [],
+      "coverage": "0/30",
+      "status": "not_found_on_sample",
+      "browser_instructions": "Inspect the family page for complete orderable codes in a table or list. Hawke 501/453/UNIV is a configurable series with no HTML orderable-code list in the sample. Save the linked Specifications asset and mark child codes unproven for this links-only run.",
+      "verify": "every child code has its own row/page (family_explode)",
+      "pitfalls": [],
+      "not_available_when": "No listed orderable children detected in the static sample. For Hawke configurable series, retain the official series code and existing configuration guidance. Only collect children when Hubbell lists complete orderable codes."
+    },
+    "etim": {
+      "routes": [],
+      "coverage": "0/30",
+      "status": "not_found_on_sample",
+      "browser_instructions": "",
+      "verify": "value present and belongs to this product",
+      "pitfalls": [],
+      "not_available_when": "No publisher ETIM class or feature printed on any of the 30 sampled pages."
+    }
+  },
+  "rules": [
+    "Never compose or guess a URL: every value comes from a listed route or the browser instructions.",
+    "A route below 90% of the sample is partial: try the next route, then the browser instructions, then record not_available_when."
+  ],
+  "sample_urls": [
+    "https://www.hubbell.com/hubbell/en/products/recessed-10-series-sub-plate-center-single-gang-1-1-60-opening/p/19450435",
+    "https://www.hubbell.com/wiringdevice-kellems/en/products/category-6-netselect-series-jack/p/20300672",
+    "https://www.hubbell.com/acmeelectric/en/products/low-voltage-distribution-transformer-three-phase-480-208y120v-300kva-seismic/p/19653510",
+    "https://www.hubbell.com/gleasonreel/en/products/wca16335-bc-nema-4-yellow-industrial-reel-ul-type-4-35-ft-163-sow-10-a-250-vac/p/4841749",
+    "https://www.hubbell.com/hubbellpowersystems/en/products/hbm10e-modular-aluminum-heated-insulated-enclosure/p/4174090",
+    "https://www.hubbell.com/cpi/en/products/159294-xl-shear-bolt-wejtap-series-connector/p/16555619",
+    "https://www.hubbell.com/burndy/en/products/obde14-8-15-5pe-opgw-bolted-dead-end/p/16862476",
+    "https://www.hubbell.com/wiley/en/products/wch2-bundle-hanger-stainless-steel-2-dia-bundle/p/8426842",
+    "https://www.hubbell.com/hawke/en/products/501453univ-ex-d-ex-e-cable-gland/p/3913696",
+    "https://www.hubbell.com/hubbellpremisewiring/en/products/recessed-10-series-furniture-feed-cover-assembly-gray-powder-coat/p/20294302",
+    "https://www.hubbell.com/powerohm/en/products/cr500-1000-type-cr-resistor/p/2540786",
+    "https://www.hubbell.com/austdac/en/products/voip-plant-pagingintercom-station/p/10696794",
+    "https://www.hubbell.com/hubbell/en/products/recessed-10-series-sub-plate-center-four-gang-4-duplex-openings/p/19450447",
+    "https://www.hubbell.com/wiringdevice-kellems/en/products/category-5e-xcelerator-series-jack/p/20302018",
+    "https://www.hubbell.com/acmeelectric/en/products/low-voltage-distribution-transformer-three-phase-480-240120v-300kva-seismic/p/19653541",
+    "https://www.hubbell.com/gleasonreel/en/products/nema-4-yellow-industrial-reel-ul-type-4-35-ft-143-sow-15-a-250-vac/p/4841703",
+    "https://www.hubbell.com/hubbellpowersystems/en/products/lbm6n-modular-aluminum-unheated-insulated-enclosure/p/4174093",
+    "https://www.hubbell.com/cpi/en/products/135135-xl-shear-bolt-wejtap-series-connector/p/16555576",
+    "https://www.hubbell.com/burndy/en/products/htc200ae-hot-line-tap-connector-angled-body-tap-eyebolt/p/16860421",
+    "https://www.hubbell.com/wiley/en/products/wchp2gs-bundle-hanger-galvanized-steel-2-dia-bundle/p/13707753",
+    "https://www.hubbell.com/hawke/en/products/icg653univl-ex-d-ex-e-cable-gland/p/3913704",
+    "https://www.hubbell.com/hubbellpremisewiring/en/products/recessed-10-series-bottom-feed-plate-outer-1-emt/p/20294310",
+    "https://www.hubbell.com/powerohm/en/products/er3-15-type-er-resistor/p/2540815",
+    "https://www.hubbell.com/austdac/en/products/plant-pagingintercom-subset/p/10696459",
+    "https://www.hubbell.com/hubbell/en/products/ph4-arrester-60-kv-rated-2130-mm-creep-aa-hardware/p/1203080",
+    "https://www.hubbell.com/wiringdevice-kellems/en/products/category-6-xcelerator-series-jack/p/20301973",
+    "https://www.hubbell.com/acmeelectric/en/products/low-voltage-distribution-transformer-three-phase-480-240120v-500kva-seismic/p/19653611",
+    "https://www.hubbell.com/gleasonreel/en/products/nema-4-yellow-industrial-reel/p/4841546",
+    "https://www.hubbell.com/hubbellpowersystems/en/products/double-center-side-break-switch-aluminum-atr/p/2359098",
+    "https://www.hubbell.com/cpi/en/products/102009-3c-copper-shear-bolt-stirrup-connector/p/16555536"
+  ]
+}

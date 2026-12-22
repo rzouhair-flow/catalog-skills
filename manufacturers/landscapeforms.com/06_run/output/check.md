@@ -1,0 +1,1 @@
+pass (260/260 product pages 200 over 3 browsers (p3 lead 96, p4 split-4 82, p2 split-2 82), 0 blocks; lighting-results.csv 260 lines, dupcheck GATE PASS; models.csv not written: no model numbers on pages)

@@ -1,0 +1,439 @@
+{
+  "site": "https://www.hubbell.com",
+  "learned": "2026-12-11, sample Hubbell stage 04. Learned URLs and prior sample exclusions recorded in the stage outputs.",
+  "navigation": {
+    "start": [
+      "https://www.hubbell.com/hubbell/en/products"
+    ],
+    "product_links": {
+      "do": "read",
+      "css": "a[href*='/p/']",
+      "attr": "href",
+      "all": true
+    },
+    "instructions": "Start at the brand's 'Products' menu; categories open lists of product cards; each card links to a /p/<id> page. Lists paginate with numbered page buttons at the bottom (or 'Load more'). Never type or compose a /p/ URL: the id is not the catalog number. If a card leads to a range page (family), open its spec sheet for the children.",
+    "not_products": [
+      "/markets/",
+      "/about-us",
+      "/terms/",
+      "/request-quote",
+      "/cl/"
+    ]
+  },
+  "variants": [
+    {
+      "name": "category_listing",
+      "match": {
+        "url": "/c/\\d+",
+        "css": "div.app-tile__content-wrapper"
+      },
+      "children_kind": "listed",
+      "fields": {
+        "name": {
+          "steps": [
+            {
+              "do": "read",
+              "css": "h1"
+            }
+          ],
+          "instructions": "Category title at the top.",
+          "not_available_when": ""
+        },
+        "result_count": {
+          "steps": [
+            {
+              "do": "read",
+              "css": "body",
+              "extract": "([\\d,]+)\\s+Results"
+            }
+          ],
+          "instructions": "'<n> Results' above the product tiles: how many products the category holds.",
+          "not_available_when": ""
+        },
+        "children": {
+          "steps": [
+            {
+              "do": "read",
+              "css": "div.app-tile__content-wrapper",
+              "all": true,
+              "extract": "Catalog ID:\\s*(\\S+)"
+            }
+          ],
+          "instructions": "Each product tile shows 'Catalog ID: <code>' (the real catalog number) and a 'VIEW DETAILS' link to its /p/<id> page.",
+          "pitfalls": [
+            "only the first page of tiles (15) is read; result_count says how many exist",
+            "a catalog row whose SKU is the /c/ id is a category, not a product"
+          ],
+          "not_available_when": ""
+        },
+        "child_urls": {
+          "steps": [
+            {
+              "do": "read",
+              "css": "div.app-tile__content-wrapper a[href*='/p/']",
+              "attr": "href",
+              "all": true
+            }
+          ],
+          "instructions": "The tile's VIEW DETAILS link: the child's product page. Read it, never compose it.",
+          "not_available_when": ""
+        }
+      }
+    },
+    {
+      "name": "single_part",
+      "match": {
+        "css": "div.border-t-2.grid-cols-2",
+        "text": "^Catalog Number",
+        "url": "/p/[0-9]+(?:$|[?#])"
+      },
+      "fields": {
+        "sku": {
+          "steps": [
+            {
+              "do": "read",
+              "css": "div.border-t-2.grid-cols-2:has(> div:first-child:-soup-contains(\"Catalog Number\")) > div:nth-child(2)"
+            }
+          ],
+          "instructions": "Tab 'Product details', group 'General', row 'Catalog Number'. Also shown as 'Catalog ID:' under the heading.",
+          "verify": "matches the catalog row's code"
+        },
+        "name": {
+          "steps": [
+            {
+              "do": "read",
+              "css": "h1"
+            }
+          ],
+          "instructions": "The page heading (largest text, top left): '<description> | <code>' style. Do not use the browser tab title."
+        },
+        "category": {
+          "steps": [
+            {
+              "do": "read",
+              "css": "[data-testid=\"breadcrumb-item\"]",
+              "all": true
+            }
+          ],
+          "instructions": "No visible breadcrumb; the path is only in the page data (BreadcrumbList)."
+        },
+        "image": {
+          "steps": [
+            {
+              "do": "read",
+              "css": "img[src*='prodimage515']",
+              "attr": "src"
+            }
+          ],
+          "pitfalls": [
+            "prodimage96/65 are thumbnails: take prodimage515"
+          ],
+          "instructions": "Main product photo on the left of the heading. Right-click > copy image address; prefer the URL containing 'prodimage515' (largest). Ignore logos and 'image coming soon'."
+        },
+        "specs": {
+          "steps": [
+            {
+              "do": "read",
+              "css": "div.border-t-2.grid-cols-2",
+              "all": true
+            }
+          ],
+          "instructions": "Tab 'Product details': groups General, Dimensions, Certifications And Compliance, Configuration, Logistics; each row label left, value right.",
+          "pitfalls": [
+            "div.grid-cols-2 alone also matches the button bar; rows have border-t-2",
+            "row 'Series' names the part's family: parent link"
+          ]
+        },
+        "spec_sheet": {
+          "steps": [
+            {
+              "do": "read",
+              "css": "a[href*='/specsheet/']",
+              "attr": "href",
+              "all": true,
+              "optional": true
+            },
+            {
+              "do": "read",
+              "css": "script#__NUXT_DATA__",
+              "extract": "\"(https?:(?:/|\\\\u002[fF]){2}hubbellcdn\\.com(?:/|\\\\u002[fF])(?:specsheet)(?:/|\\\\u002[fF])[^\"]+)\"",
+              "optional": true
+            }
+          ],
+          "instructions": "Capture product resources in the publisher specsheet folder labeled Specifications. Keep catalog, drawing, and installation links in their own fields.",
+          "verify": "spec_resolve matcher: the code is printed on a row",
+          "not_available_when": "about half of products: no specsheet link; use catalog page"
+        },
+        "installation": {
+          "steps": [
+            {
+              "do": "read",
+              "css": "a[href*=\"/installationmanuals/\"], a[href*=\"/instruction/\"], a[href*=\"/instructions/\"]",
+              "attr": "href",
+              "all": true,
+              "optional": true
+            },
+            {
+              "do": "read",
+              "css": "script#__NUXT_DATA__",
+              "extract": "\"(https?:(?:/|\\\\u002[fF]){2}hubbellcdn\\.com(?:/|\\\\u002[fF])(?:installationmanuals|instructions?)(?:/|\\\\u002[fF])[^\"]+)\"",
+              "optional": true
+            }
+          ],
+          "pitfalls": [
+            "'Installation Warranty Instructions' is brand-wide"
+          ],
+          "instructions": "Tab 'Resources and downloads'. Take links whose title says Installation, Instruction or Instruction Sheet for THIS product. Skip 'Installation Warranty Instructions' and 'Certified Installer Program' (brand-wide)."
+        },
+        "drawing_cad": {
+          "steps": [
+            {
+              "do": "read",
+              "css": "a[href*=\"/salesdrawings/\"], a[href*=\"/cad/\"]",
+              "attr": "href",
+              "all": true,
+              "optional": true
+            },
+            {
+              "do": "read",
+              "css": "script#__NUXT_DATA__",
+              "extract": "\"(https?:(?:/|\\\\u002[fF]){2}hubbellcdn\\.com(?:/|\\\\u002[fF])(?:salesdrawings|cad)(?:/|\\\\u002[fF])[^\"]+)\"",
+              "optional": true
+            }
+          ],
+          "instructions": "Tab 'Resources and downloads'. Take 'Sales Drawing', 'Dimensional Drawing', '2D'/'3D'/'CAD' entries. Some CAD sits behind a 'Download CAD' button that opens a third-party viewer: record the button exists, do not register or log in."
+        },
+        "certificate": {
+          "steps": [
+            {
+              "do": "read",
+              "css": "a[href*='/certificationdoc/']",
+              "attr": "href",
+              "all": true,
+              "optional": true
+            },
+            {
+              "do": "read",
+              "css": "script#__NUXT_DATA__",
+              "extract": "\"(https?:(?:/|\\\\u002[fF]){2}hubbellcdn\\.com(?:/|\\\\u002[fF])(?:certificationdoc)(?:/|\\\\u002[fF])[^\"]+)\"",
+              "optional": true
+            }
+          ],
+          "instructions": "Tab 'Resources and downloads'. Entries titled 'UL COC - E…', 'CSA …', 'Declaration of Conformity' (folder certificationdoc)."
+        },
+        "sds": {
+          "steps": [
+            {
+              "do": "read",
+              "css": "a[href*='/msds/']",
+              "attr": "href",
+              "all": true,
+              "optional": true
+            },
+            {
+              "do": "read",
+              "css": "script#__NUXT_DATA__",
+              "extract": "\"(https?:(?:/|\\\\u002[fF]){2}hubbellcdn\\.com(?:/|\\\\u002[fF])(?:msds)(?:/|\\\\u002[fF])[^\"]+)\"",
+              "optional": true
+            }
+          ],
+          "instructions": "Tab 'Resources and downloads'. Entries titled '… SDS' (folder msds). Ignore 'Prop 65 - Cancer & Reproductive Harm Notice': it is on every page."
+        },
+        "catalog": {
+          "steps": [
+            {
+              "do": "read",
+              "css": "a[href*='/catalogpage/'], a[href*='/catalogfull/']",
+              "attr": "href",
+              "all": true,
+              "optional": true
+            },
+            {
+              "do": "read",
+              "css": "script#__NUXT_DATA__",
+              "extract": "\"(https?:(?:/|\\\\u002[fF]){2}hubbellcdn\\.com(?:/|\\\\u002[fF])(?:catalogpage|catalogfull)(?:/|\\\\u002[fF])[^\"]+)\"",
+              "optional": true
+            }
+          ],
+          "pitfalls": [
+            "catalogfull = whole brand catalog; prefer catalogpage"
+          ],
+          "instructions": "Tab 'Resources and downloads'. Prefer the entry under 'Catalog Page' (folder catalogpage: the pages for this product); the 'Catalogs' entry (folder catalogfull) is the whole brand catalog: record its title and the page range in its title (e.g. 'D1-D50')."
+        }
+      }
+    },
+    {
+      "name": "family",
+      "match": {
+        "css": "h1",
+        "url": "/p/[0-9]+(?:$|[?#])"
+      },
+      "fields": {
+        "name": {
+          "steps": [
+            {
+              "do": "read",
+              "css": "h1"
+            }
+          ],
+          "instructions": "Page heading. A family heading lists a range or several codes separated by '|' or '/' (e.g. '501/453/UNIV | Ex d & Ex e | Cable Gland')."
+        },
+        "spec_sheet": {
+          "steps": [
+            {
+              "do": "read",
+              "css": "a[href*=\"/specsheet/\"]",
+              "attr": "href",
+              "all": true,
+              "optional": true
+            },
+            {
+              "do": "read",
+              "css": "script#__NUXT_DATA__",
+              "extract": "\"(https?:(?:/|\\\\u002[fF]){2}hubbellcdn\\.com(?:/|\\\\u002[fF])(?:specsheet)(?:/|\\\\u002[fF])[^\"]+)\"",
+              "optional": true
+            }
+          ],
+          "instructions": "Tab 'Resources and downloads'. Take the Specification/Data Sheet entry; it covers the whole family, so mark it family_sheet and use it for children."
+        },
+        "children": {
+          "steps": [],
+          "instructions": "Collect complete orderable codes only from an official family ordering table or list. Hawke configurable series have no list in the sampled HTML. Retain the family Specifications link and record the child codes as unavailable for the links-only replay."
+        },
+        "image": {
+          "steps": [
+            {
+              "do": "read",
+              "css": "img[src*='prodimage515']",
+              "attr": "src"
+            }
+          ],
+          "pitfalls": [
+            "prodimage96/65 are thumbnails: take prodimage515"
+          ],
+          "instructions": "Main product photo on the left of the heading. Right-click > copy image address; prefer the URL containing 'prodimage515' (largest). Ignore logos and 'image coming soon'."
+        },
+        "category": {
+          "steps": [
+            {
+              "do": "read",
+              "css": "[data-testid=\"breadcrumb-item\"]",
+              "all": true
+            }
+          ],
+          "instructions": "No visible breadcrumb; the path is only in the page data (BreadcrumbList)."
+        },
+        "specs": {
+          "steps": [
+            {
+              "do": "read",
+              "css": "div.border-t-2.grid-cols-2",
+              "all": true
+            }
+          ],
+          "instructions": "Tab 'Product details': groups General, Dimensions, Certifications And Compliance, Configuration, Logistics; each row label left, value right.",
+          "pitfalls": [
+            "div.grid-cols-2 alone also matches the button bar; rows have border-t-2",
+            "row 'Series' names the part's family: parent link"
+          ]
+        },
+        "installation": {
+          "steps": [
+            {
+              "do": "read",
+              "css": "a[href*=\"/installationmanuals/\"], a[href*=\"/instruction/\"], a[href*=\"/instructions/\"]",
+              "attr": "href",
+              "all": true,
+              "optional": true
+            },
+            {
+              "do": "read",
+              "css": "script#__NUXT_DATA__",
+              "extract": "\"(https?:(?:/|\\\\u002[fF]){2}hubbellcdn\\.com(?:/|\\\\u002[fF])(?:installationmanuals|instructions?)(?:/|\\\\u002[fF])[^\"]+)\"",
+              "optional": true
+            }
+          ],
+          "pitfalls": [
+            "'Installation Warranty Instructions' is brand-wide"
+          ],
+          "instructions": "Tab 'Resources and downloads'. Take links whose title says Installation, Instruction or Instruction Sheet for THIS product. Skip 'Installation Warranty Instructions' and 'Certified Installer Program' (brand-wide)."
+        },
+        "drawing_cad": {
+          "steps": [
+            {
+              "do": "read",
+              "css": "a[href*=\"/salesdrawings/\"], a[href*=\"/cad/\"]",
+              "attr": "href",
+              "all": true,
+              "optional": true
+            },
+            {
+              "do": "read",
+              "css": "script#__NUXT_DATA__",
+              "extract": "\"(https?:(?:/|\\\\u002[fF]){2}hubbellcdn\\.com(?:/|\\\\u002[fF])(?:salesdrawings|cad)(?:/|\\\\u002[fF])[^\"]+)\"",
+              "optional": true
+            }
+          ],
+          "instructions": "Tab 'Resources and downloads'. Take 'Sales Drawing', 'Dimensional Drawing', '2D'/'3D'/'CAD' entries. Some CAD sits behind a 'Download CAD' button that opens a third-party viewer: record the button exists, do not register or log in."
+        },
+        "certificate": {
+          "steps": [
+            {
+              "do": "read",
+              "css": "a[href*='/certificationdoc/']",
+              "attr": "href",
+              "all": true,
+              "optional": true
+            },
+            {
+              "do": "read",
+              "css": "script#__NUXT_DATA__",
+              "extract": "\"(https?:(?:/|\\\\u002[fF]){2}hubbellcdn\\.com(?:/|\\\\u002[fF])(?:certificationdoc)(?:/|\\\\u002[fF])[^\"]+)\"",
+              "optional": true
+            }
+          ],
+          "instructions": "Tab 'Resources and downloads'. Entries titled 'UL COC - E…', 'CSA …', 'Declaration of Conformity' (folder certificationdoc)."
+        },
+        "sds": {
+          "steps": [
+            {
+              "do": "read",
+              "css": "a[href*='/msds/']",
+              "attr": "href",
+              "all": true,
+              "optional": true
+            },
+            {
+              "do": "read",
+              "css": "script#__NUXT_DATA__",
+              "extract": "\"(https?:(?:/|\\\\u002[fF]){2}hubbellcdn\\.com(?:/|\\\\u002[fF])(?:msds)(?:/|\\\\u002[fF])[^\"]+)\"",
+              "optional": true
+            }
+          ],
+          "instructions": "Tab 'Resources and downloads'. Entries titled '… SDS' (folder msds). Ignore 'Prop 65 - Cancer & Reproductive Harm Notice': it is on every page."
+        },
+        "catalog": {
+          "steps": [
+            {
+              "do": "read",
+              "css": "a[href*='/catalogpage/'], a[href*='/catalogfull/']",
+              "attr": "href",
+              "all": true,
+              "optional": true
+            },
+            {
+              "do": "read",
+              "css": "script#__NUXT_DATA__",
+              "extract": "\"(https?:(?:/|\\\\u002[fF]){2}hubbellcdn\\.com(?:/|\\\\u002[fF])(?:catalogpage|catalogfull)(?:/|\\\\u002[fF])[^\"]+)\"",
+              "optional": true
+            }
+          ],
+          "pitfalls": [
+            "catalogfull = whole brand catalog; prefer catalogpage"
+          ],
+          "instructions": "Tab 'Resources and downloads'. Prefer the entry under 'Catalog Page' (folder catalogpage: the pages for this product); the 'Catalogs' entry (folder catalogfull) is the whole brand catalog: record its title and the page range in its title (e.g. 'D1-D50')."
+        }
+      }
+    }
+  ]
+}

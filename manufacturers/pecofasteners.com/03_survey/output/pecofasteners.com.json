@@ -1,0 +1,265 @@
+{
+ "site": "https://pecofasteners.com",
+ "surveyed": "2026-12-10",
+ "sample_size": 30,
+ "fetch_failures": {},
+ "product_url_marker": "/details/",
+ "page_kinds": {
+  "product": 30
+ },
+ "not_product_pages": {},
+ "family_pages": {
+  "count": 0,
+  "of": 30,
+  "examples": {}
+ },
+ "page_type": "server_html",
+ "document_sections_seen": [],
+ "site_furniture_documents": [],
+ "fields": {
+  "sku": {
+   "routes": [
+    {
+     "type": "page_state",
+     "how": "embedded JSON key \"iitm_item\"",
+     "proof": "30/30",
+     "status": "proven",
+     "examples": [
+      {
+       "page": "https://pecofasteners.com/details/item?itemid=14X212HB",
+       "value": "14X212HB"
+      },
+      {
+       "page": "https://pecofasteners.com/details/item?itemid=14X3HB",
+       "value": "14X3HB"
+      },
+      {
+       "page": "https://pecofasteners.com/details/item?itemid=516X312HB",
+       "value": "516X312HB"
+      }
+     ]
+    },
+    {
+     "type": "page_state",
+     "how": "embedded JSON key \"iweb_item\"",
+     "proof": "30/30",
+     "status": "proven",
+     "examples": [
+      {
+       "page": "https://pecofasteners.com/details/item?itemid=14X212HB",
+       "value": "14X212HB"
+      },
+      {
+       "page": "https://pecofasteners.com/details/item?itemid=14X3HB",
+       "value": "14X3HB"
+      },
+      {
+       "page": "https://pecofasteners.com/details/item?itemid=516X312HB",
+       "value": "516X312HB"
+      }
+     ]
+    },
+    {
+     "type": "page_state",
+     "how": "embedded JSON key \"iwis_item\"",
+     "proof": "30/30",
+     "status": "proven",
+     "examples": [
+      {
+       "page": "https://pecofasteners.com/details/item?itemid=14X212HB",
+       "value": "14X212HB"
+      },
+      {
+       "page": "https://pecofasteners.com/details/item?itemid=14X3HB",
+       "value": "14X3HB"
+      },
+      {
+       "page": "https://pecofasteners.com/details/item?itemid=516X312HB",
+       "value": "516X312HB"
+      }
+     ]
+    }
+   ],
+   "coverage": "30/30",
+   "status": "proven",
+   "browser_instructions": "",
+   "verify": "equals the code printed on the page heading or spec table, not a page id",
+   "pitfalls": [],
+   "not_available_when": ""
+  },
+  "name": {
+   "routes": [],
+   "coverage": "0/30",
+   "status": "not_found_on_sample",
+   "browser_instructions": "",
+   "verify": "value present and belongs to this product",
+   "pitfalls": [],
+   "not_available_when": ""
+  },
+  "category": {
+   "routes": [],
+   "coverage": "0/30",
+   "status": "not_found_on_sample",
+   "browser_instructions": "",
+   "verify": "the page breadcrumb, without Home/Products",
+   "pitfalls": [],
+   "not_available_when": ""
+  },
+  "image": {
+   "routes": [
+    {
+     "type": "css",
+     "how": "meta[property=\"og:image\"]@content",
+     "proof": "30/30",
+     "status": "proven",
+     "examples": [
+      {
+       "page": "https://pecofasteners.com/details/item?itemid=14X212HB",
+       "value": "…"
+      },
+      {
+       "page": "https://pecofasteners.com/details/item?itemid=14X3HB",
+       "value": "…"
+      },
+      {
+       "page": "https://pecofasteners.com/details/item?itemid=516X312HB",
+       "value": "…"
+      }
+     ]
+    }
+   ],
+   "coverage": "30/30",
+   "status": "proven",
+   "browser_instructions": "",
+   "verify": "a product photo URL, not a logo or placeholder",
+   "pitfalls": [],
+   "not_available_when": ""
+  },
+  "specs": {
+   "routes": [],
+   "coverage": "0/30",
+   "status": "not_found_on_sample",
+   "browser_instructions": "",
+   "verify": "value present and belongs to this product",
+   "pitfalls": [],
+   "not_available_when": ""
+  },
+  "spec_sheet": {
+   "routes": [],
+   "coverage": "0/30",
+   "status": "not_found_on_sample",
+   "browser_instructions": "",
+   "verify": "the PDF prints this product's code on a row with ratings (spec_resolve matcher); a family sheet must list this code",
+   "pitfalls": [],
+   "not_available_when": ""
+  },
+  "installation": {
+   "routes": [],
+   "coverage": "0/30",
+   "status": "not_found_on_sample",
+   "browser_instructions": "",
+   "verify": "value present and belongs to this product",
+   "pitfalls": [],
+   "not_available_when": ""
+  },
+  "manual": {
+   "routes": [],
+   "coverage": "0/30",
+   "status": "not_found_on_sample",
+   "browser_instructions": "",
+   "verify": "value present and belongs to this product",
+   "pitfalls": [],
+   "not_available_when": ""
+  },
+  "drawing_cad": {
+   "routes": [],
+   "coverage": "0/30",
+   "status": "not_found_on_sample",
+   "browser_instructions": "",
+   "verify": "value present and belongs to this product",
+   "pitfalls": [],
+   "not_available_when": ""
+  },
+  "certificate": {
+   "routes": [],
+   "coverage": "0/30",
+   "status": "not_found_on_sample",
+   "browser_instructions": "",
+   "verify": "value present and belongs to this product",
+   "pitfalls": [],
+   "not_available_when": ""
+  },
+  "sds": {
+   "routes": [],
+   "coverage": "0/30",
+   "status": "not_found_on_sample",
+   "browser_instructions": "",
+   "verify": "value present and belongs to this product",
+   "pitfalls": [],
+   "not_available_when": ""
+  },
+  "catalog": {
+   "routes": [],
+   "coverage": "0/30",
+   "status": "not_found_on_sample",
+   "browser_instructions": "",
+   "verify": "value present and belongs to this product",
+   "pitfalls": [],
+   "not_available_when": ""
+  },
+  "lifecycle": {
+   "routes": [],
+   "coverage": "0/30",
+   "status": "not_found_on_sample",
+   "browser_instructions": "",
+   "verify": "value present and belongs to this product",
+   "pitfalls": [],
+   "not_available_when": ""
+  },
+  "children": {
+   "routes": [],
+   "coverage": "0/30",
+   "status": "not_found_on_sample",
+   "browser_instructions": "",
+   "verify": "every child code has its own row/page (family_explode)",
+   "pitfalls": [],
+   "not_available_when": ""
+  }
+ },
+ "rules": [
+  "Never compose or guess a URL: every value comes from a listed route or the browser instructions.",
+  "A route below 90% of the sample is partial: try the next route, then the browser instructions, then record not_available_when."
+ ],
+ "sample_urls": [
+  "https://pecofasteners.com/details/item?itemid=14X212HB",
+  "https://pecofasteners.com/details/item?itemid=14X3HB",
+  "https://pecofasteners.com/details/item?itemid=516X312HB",
+  "https://pecofasteners.com/details/item?itemid=LSD14",
+  "https://pecofasteners.com/details/item?itemid=LSD38",
+  "https://pecofasteners.com/details/item?itemid=12WNZ",
+  "https://pecofasteners.com/details/item?itemid=14WNZJ",
+  "https://pecofasteners.com/details/item?itemid=38WNZ",
+  "https://pecofasteners.com/details/item?itemid=516WNZJ",
+  "https://pecofasteners.com/details/item?itemid=3114J",
+  "https://pecofasteners.com/details/item?itemid=3124J",
+  "https://pecofasteners.com/details/item?itemid=3717",
+  "https://pecofasteners.com/details/item?itemid=3717J",
+  "https://pecofasteners.com/details/item?itemid=3730",
+  "https://pecofasteners.com/details/item?itemid=5815J",
+  "https://pecofasteners.com/details/item?itemid=GRCJ",
+  "https://pecofasteners.com/details/item?itemid=MBEVHOOK",
+  "https://pecofasteners.com/details/item?itemid=MBSVHOOK",
+  "https://pecofasteners.com/details/item?itemid=112SH",
+  "https://pecofasteners.com/details/item?itemid=112SHJ",
+  "https://pecofasteners.com/details/item?itemid=1SH",
+  "https://pecofasteners.com/details/item?itemid=1SHJ",
+  "https://pecofasteners.com/details/item?itemid=1SHSS",
+  "https://pecofasteners.com/details/item?itemid=EB125",
+  "https://pecofasteners.com/details/item?itemid=EB150",
+  "https://pecofasteners.com/details/item?itemid=12X4JBZ",
+  "https://pecofasteners.com/details/item?itemid=12X5JBSS",
+  "https://pecofasteners.com/details/item?itemid=12X6JBZ",
+  "https://pecofasteners.com/details/item?itemid=38X334JBZ",
+  "https://pecofasteners.com/details/item?itemid=38X5JBZ"
+ ]
+}

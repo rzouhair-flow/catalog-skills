@@ -1,0 +1,4 @@
+pass sample 3/3 (fixed proxy): article /en/products/spy-ii/spy-ii-39-m26l/spy-ii-39-m26l-cri97-4000k-26deg-dali-04040404-black loaded (DOM 8 /asset/file links) and fetched (same h1, sku, 8 links; server HTML); line /en/products/spy-ii/spy-ii-39-m26l fetched (data-props JSON 564 KB with 14 product skus x colours); en-us line page loaded (description present) but en-us article = 404.
+walk-through: name = h1.productdetail-title; tagline = .productdetail-shortdescription; sku = div after h1 "<colour> - <reference>" (e.g. "Black - 123053210500-9740M4-04040404-0000", "White - 10212 9208 W");
+image = og:image (product shot); specs = tr .compare-property / .compare-column (General, Electrical, Lightsource, Additional); downloads = a[href*=/asset/file/] before #finish-specifications (labels Spec sheet, Installation manual, LDT/IES, ULD, 3D, Revit, EPD, Brochure).
+Article pages are heavy (0.5-5 MB HTML): fetch + DOMParser in page, no HTML kept.

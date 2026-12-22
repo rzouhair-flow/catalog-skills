@@ -1,0 +1,199 @@
+{
+ "site": "https://www.finelite.com",
+ "learned": "2026-12-10, finelite ICM agent (copied shape from creelighting.com playbook), HTML-only walk-through of browser-captured cached pages: hp2/standard/direct, hp1/standard/direct, hp4/standard/indirect-direct, lv3, hp2/standard, hp2/wet-location (plus the 30-page survey sample). Rung 2: engine httpx gets 403; pages enter the cache via _tools/import_browser_pages.py. Updated 2026-12-13 lighting: collection.description + collection.catalog mapped (G12).",
+ "navigation": {
+  "start": [
+   "https://www.finelite.com/products"
+  ],
+  "product_links": {
+   "do": "read",
+   "css": "a[href*='/products/']",
+   "attr": "href",
+   "all": true
+  },
+  "instructions": "No sitemap. The Products megamenu (on every page, also /products) links every collection and product page under /products/. Drop /products/finelite-finishes and /products/collection (not products) and query strings (?utm_..., ?filterby=...). Collection pages (/products/hp2, /products/hp2/standard) list their child product pages.",
+  "not_products": [
+   "/products/finelite-finishes",
+   "/products/collection",
+   "/products?filterby",
+   "/photo-gallery",
+   "/about-us/"
+  ]
+ },
+ "variants": [
+  {
+   "name": "product",
+   "match": {
+    "css": ".accordion-button"
+   },
+   "children_kind": "configurable",
+   "fields": {
+    "sku": {
+     "steps": [],
+     "instructions": "Not published: Finelite products are configurable families; no SKU, catalog number or ordering code is printed on the page. The ordering grammar is only in the Tech Sheet PDF (record its link, never open it, never build codes from it). Use the page URL as the row identity.",
+     "pitfalls": [
+      "menu abbreviations such as 'HP-2 D', 'HP-4 WW-R' are family names, not orderable codes"
+     ]
+    },
+    "name": {
+     "steps": [
+      {
+       "do": "read",
+       "css": "[data-paragraph='body_text'] .field--name-field-text > h1:first-child, [data-paragraph='body_text'] .field--name-field-text > h2:first-child"
+      }
+     ],
+     "instructions": "Heading at the top of the text block under the hero banner, e.g. 'HP-2 Direct'. Most pages use an h1; HP-1 pages use an h2 ('HP-1 Direct'). Ignore the 'Downloads' heading and the browser tab title (abbreviated: 'HP-2 Circle D | Finelite').",
+     "pitfalls": [
+      "the tab title abbreviates ('HP-2 Wet Location D') while the heading spells out ('HP-2 Wet Location Direct')"
+     ]
+    },
+    "description": {
+     "steps": [
+      {
+       "do": "read",
+       "css": "[data-paragraph='body_text'] p.intro"
+      }
+     ],
+     "instructions": "First paragraph under the heading (class intro). No meta description on these pages."
+    },
+    "category": {
+     "steps": [],
+     "instructions": "Not published: no breadcrumb on product pages; categories exist only as Product Finder filters (/products?filterby=...). Do not derive one from the URL."
+    },
+    "image": {
+     "steps": [
+      {
+       "do": "read",
+       "css": "[data-paragraph='header_image_1600x600'] img",
+       "attr": "src"
+      }
+     ],
+     "instructions": "Hero banner at the top of the page content (image style banner_with_grey_field_1440x540). Record the URL only.",
+     "pitfalls": [
+      "megamenu images (nav_carousel_*, *_primary.jpg) appear on every page",
+      "badges (badge-10-yr-warranty.png, badge-baa.png) are not product photos"
+     ]
+    },
+    "spec_sheet": {
+     "steps": [
+      {
+       "do": "read",
+       "css": "[data-paragraph='a11y_paragraphs_tabs_wrapper'] .accordion-item:first-child li:first-child a[href$='.pdf']",
+       "attr": "href"
+      }
+     ],
+     "instructions": "Downloads accordion under the description. Section 'Tech Sheets' (variants 'Tech Sheet', 'Tech sheets', 'TECH SHEETS', 'Tech Sheets *'), always the first section. Each row is a label (span.filename, e.g. 'HP-2 Pendant Tech Sheet') + a 'Download' link. Take the FIRST row's link (/sites/default/files/<yyyy-mm>/FL_*_TS.pdf). Links only.",
+     "pitfalls": [
+      "later rows are shared accessory sheets: '10W Battery Backup Tech Sheet', '18W Battery Backup Tech Sheet', 'Automatic Load Control Relay (ALCR) Tech Sheet', 'Daylight Sensor Tech Sheet', 'Occupancy Sensor Tech Sheet'",
+      "every link reads 'Download': the section title types the document",
+      "some families list two own sheets (S11 MP + S11 MP Tunable White, HPR + HPR EP): the first is the spec sheet"
+     ],
+     "not_available_when": "collection pages (no Downloads accordion)"
+    },
+    "installation": {
+     "steps": [
+      {
+       "do": "read",
+       "css": "[data-paragraph='a11y_paragraphs_tabs_wrapper'] .accordion-item:nth-child(2) a[href$='.pdf']",
+       "attr": "href",
+       "all": true
+      }
+     ],
+     "instructions": "Downloads accordion, second section 'Instructions' (variants 'Installation', 'INSTRUCTIONS'): every row's 'Download' link. Shared rows ('Fixture ID Label', 'GridBox', 'Caddy 512 Installation') apply to many families.",
+     "not_available_when": "collection pages"
+    },
+    "drawing_cad": {
+     "steps": [
+      {
+       "do": "read",
+       "css": "[data-paragraph='a11y_paragraphs_tabs_wrapper'] a[href$='.zip']",
+       "attr": "href",
+       "all": true
+      }
+     ],
+     "instructions": "Downloads accordion: sections 'IES & Photometry' (IES + photometry ZIPs), 'Cross Sections' (ZIP) and 'Revit' (ZIP). Record every ZIP link with its section title. Do not open.",
+     "not_available_when": "collection pages; wet-location pages have no Revit section"
+    },
+    "catalog": {
+     "steps": [
+      {
+       "do": "read",
+       "css": "[data-paragraph='a11y_paragraphs_tabs_wrapper'] a[href*='Brochure']",
+       "attr": "href",
+       "all": true
+      }
+     ],
+     "instructions": "Downloads accordion, section 'Collateral': the '<family> Brochure' row (FL_*_Brochure.pdf).",
+     "not_available_when": "a family with no brochure row"
+    }
+   }
+  },
+  {
+   "name": "collection",
+   "match": {
+    "css": "[data-paragraph='aesthetic_options_wrapper']"
+   },
+   "children_kind": "listed",
+   "fields": {
+    "sku": {
+     "steps": [],
+     "instructions": "Collection landing page (heading '<Family> Standard Collection', '<Family> Wet Location Collection'): no SKU and no documents; follow its tiles to the child product pages."
+    },
+    "name": {
+     "steps": [
+      {
+       "do": "read",
+       "css": "[data-paragraph='body_text'] .field--name-field-text > h1:first-child, [data-paragraph='body_text'] .field--name-field-text > h2:first-child"
+      }
+     ],
+     "instructions": "Heading under the hero banner, e.g. 'HP-2 Standard Collection'. HP-1 collection uses an h2."
+    },
+    "description": {
+     "steps": [
+      {
+       "do": "read",
+       "css": "[data-paragraph='body_text'] p.intro"
+      }
+     ],
+     "instructions": "First paragraph under the collection heading (class intro), same element as product pages. Added 2026-12-13 (lighting G12): collection pages publish it; earlier playbook left it unmapped."
+    },
+    "image": {
+     "steps": [
+      {
+       "do": "read",
+       "css": "[data-paragraph='header_image_1600x600'] img",
+       "attr": "src"
+      }
+     ],
+     "instructions": "Hero banner at the top of the page content."
+    },
+    "children": {
+     "steps": [
+      {
+       "do": "read",
+       "css": "[data-paragraph='aesthetic_options_wrapper'] a[href^='/products/']",
+       "attr": "href",
+       "all": true
+      }
+     ],
+     "instructions": "Tiles below the description: each links one child product page one level deeper (e.g. /products/hp2/standard/direct). These children are configurable families themselves (see the product variant's sku).",
+     "pitfalls": [
+      "the same wrapper on product pages holds 'Related Products' (siblings), not children: this variant only applies when the page has no Downloads accordion"
+     ]
+    },
+    "catalog": {
+     "steps": [
+      {
+       "do": "read",
+       "css": "a[href*='Brochure'][href$='.pdf']",
+       "attr": "href",
+       "all": true
+      }
+     ],
+     "instructions": "Collection brochure (FL_*_Brochure.pdf) linked on the collection landing page. Added 2026-12-13 (lighting G12): 11/12 browsed collection pages publish it.",
+     "not_available_when": "HP-2 and HP-4 Collection landings (no brochure link)"
+    }
+   }
+  }
+ ]
+}

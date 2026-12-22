@@ -1,0 +1,427 @@
+{
+ "site": "https://www.polywater.com",
+ "surveyed": "2026-12-11",
+ "sample_size": 39,
+ "fetch_failures": {},
+ "product_url_marker": "/product/",
+ "page_kinds": {
+  "product": 39
+ },
+ "not_product_pages": {},
+ "family_pages": {
+  "count": 20,
+  "of": 39,
+  "examples": {
+   "https://www.polywater.com/en/product/polywater-aquakleen-fiber-cleaner/": {
+    "why": "children listed on page",
+    "how": "parts table (html_table)"
+   },
+   "https://www.polywater.com/en/product/polywater-bonduit-conduit-adhesive/": {
+    "why": "children listed on page",
+    "how": "parts table (html_table)"
+   },
+   "https://www.polywater.com/en/product/polywater-zipseal-foam-sealant-system/": {
+    "why": "children listed on page",
+    "how": "parts table (html_table)"
+   },
+   "https://www.polywater.com/en/product/polywater-type-spw-solar-panel-cleaner/": {
+    "why": "children listed on page",
+    "how": "parts table (html_table)"
+   },
+   "https://www.polywater.com/en/product/polywater-upr-wood-utility-pole-repair/": {
+    "why": "children listed on page",
+    "how": "parts table (html_table)"
+   }
+  }
+ },
+ "page_type": "server_html",
+ "document_sections_seen": [
+  "Related Resources"
+ ],
+ "site_furniture_documents": [],
+ "site_furniture_routes": [
+  {
+   "field": "specs",
+   "how": "li.CybotCookiebotDialogDetailBodyContentCookieGroup (label, value)",
+   "value": "f2784a6742d9"
+  }
+ ],
+ "fields": {
+  "sku": {
+   "routes": [],
+   "coverage": "0/39",
+   "status": "not published",
+   "browser_instructions": "Use the product line code in the h1 as series.",
+   "verify": "equals the code printed on the page heading or spec table, not a page id",
+   "pitfalls": [],
+   "not_available_when": "no product page prints an orderable catalog number (3 pages: AFT, Prelube 2000, UPR); the heading names the product line (series)",
+   "sku_kind": "series"
+  },
+  "name": {
+   "routes": [
+    {
+     "type": "css",
+     "how": "h1",
+     "proof": "39/39",
+     "status": "proven",
+     "examples": [
+      {
+       "page": "https://www.polywater.com/it/product/polywater-bonduit-adesivo-per-condotti/",
+       "value": "Adesivo per condotti Polywater ®  BonDuit ®"
+      },
+      {
+       "page": "https://www.polywater.com/en/product/polywater-type-p7-penetrating-oil/",
+       "value": "Polywater ®  Type P7™ Penetrating Oil"
+      },
+      {
+       "page": "https://www.polywater.com/it/product/polywater-type-fo-detergente-per-fibre-ottiche/",
+       "value": "Detergente per fibre ottiche Polywater ®  Type FO™"
+      }
+     ]
+    }
+   ],
+   "coverage": "39/39",
+   "status": "proven",
+   "browser_instructions": "",
+   "verify": "value present and belongs to this product",
+   "pitfalls": [],
+   "not_available_when": ""
+  },
+  "category": {
+   "routes": [
+    {
+     "type": "json_ld",
+     "how": "BreadcrumbList",
+     "proof": "39/39",
+     "status": "proven",
+     "examples": [
+      {
+       "page": "https://www.polywater.com/it/product/polywater-bonduit-adesivo-per-condotti/",
+       "value": "Adesivo per condotti Polywater® BonDuit®"
+      },
+      {
+       "page": "https://www.polywater.com/en/product/polywater-type-p7-penetrating-oil/",
+       "value": "Polywater® Type P7™ Penetrating Oil"
+      },
+      {
+       "page": "https://www.polywater.com/it/product/polywater-type-fo-detergente-per-fibre-ottiche/",
+       "value": "Detergente per fibre ottiche Polywater® Type FO™"
+      }
+     ]
+    }
+   ],
+   "coverage": "39/39",
+   "status": "not published",
+   "browser_instructions": "",
+   "verify": "the page breadcrumb, without Home/Products",
+   "pitfalls": [
+    "JSON-LD BreadcrumbList is Home > <product name>: it repeats the name, not a category"
+   ],
+   "not_available_when": "no category trail on product pages"
+  },
+  "image": {
+   "routes": [
+    {
+     "type": "css",
+     "how": "meta[property=\"og:image\"]@content",
+     "proof": "39/39",
+     "status": "proven",
+     "examples": [
+      {
+       "page": "https://www.polywater.com/it/product/polywater-bonduit-adesivo-per-condotti/",
+       "value": "https://www.polywater.com/wp-content/uploads/2020/09/DSC_7529.jpg"
+      },
+      {
+       "page": "https://www.polywater.com/en/product/polywater-type-p7-penetrating-oil/",
+       "value": "https://www.polywater.com/wp-content/uploads/2021/01/P7-12_7139ACR.jpg"
+      },
+      {
+       "page": "https://www.polywater.com/it/product/polywater-type-fo-detergente-per-fibre-ottiche/",
+       "value": "https://www.polywater.com/wp-content/uploads/2020/10/FO_ActionHR2.jpg"
+      }
+     ]
+    }
+   ],
+   "coverage": "39/39",
+   "status": "proven",
+   "browser_instructions": "",
+   "verify": "a product photo URL, not a logo or placeholder",
+   "pitfalls": [],
+   "not_available_when": ""
+  },
+  "specs": {
+   "routes": [
+    {
+     "type": "css",
+     "how": "<table> th/td pairs",
+     "proof": "10/39",
+     "status": "partial",
+     "examples": [
+      {
+       "page": "https://www.polywater.com/it/product/lubrificante-polywater-f/",
+       "value": "≥5 spec values"
+      },
+      {
+       "page": "https://www.polywater.com/it/product/polywater-prelube-2000-lubrificante/",
+       "value": "≥5 spec values"
+      },
+      {
+       "page": "https://www.polywater.com/it/product/lubrificante-polywater-j/",
+       "value": "≥5 spec values"
+      }
+     ]
+    },
+    {
+     "type": "css",
+     "how": "div.CybotCookiebotDialogDetailBodyContentCookieInfoCount.CybotCookiebotDialogDetailBulkConsentCount (label, value)",
+     "proof": "2/39",
+     "status": "partial",
+     "examples": [
+      {
+       "page": "https://www.polywater.com/it/product/polywater-bonduit-adesivo-per-condotti/",
+       "value": "23 rows"
+      },
+      {
+       "page": "https://www.polywater.com/en/product/polywater-cipp-lubricant/",
+       "value": "23 rows"
+      }
+     ]
+    },
+    {
+     "type": "css",
+     "how": "li.CybotCookiebotDialogDetailBodyContentCookieGroup (label, value)",
+     "proof": "36/39",
+     "status": "site_furniture",
+     "examples": [
+      {
+       "page": "https://www.polywater.com/it/product/polywater-type-fo-detergente-per-fibre-ottiche/",
+       "value": "20 rows"
+      },
+      {
+       "page": "https://www.polywater.com/en/product/polywater-aquakleen-fiber-cleaner/",
+       "value": "20 rows"
+      },
+      {
+       "page": "https://www.polywater.com/it/product/polywater-cjr-riparazione-rivestimento-guaina-cavi/",
+       "value": "20 rows"
+      }
+     ],
+     "why": "same value on 36/39 products: f2784a6742d9"
+    }
+   ],
+   "coverage": "10/39",
+   "status": "partial",
+   "browser_instructions": "",
+   "verify": "value present and belongs to this product",
+   "pitfalls": [],
+   "not_available_when": ""
+  },
+  "spec_sheet": {
+   "routes": [
+    {
+     "type": "css",
+     "how": "a[href*=\"/01/\"]",
+     "proof": "1/39",
+     "status": "partial",
+     "examples": [
+      {
+       "page": "https://www.polywater.com/en/product/polywater-upr-wood-utility-pole-repair/",
+       "value": "https://www.polywater.com/wp-content/uploads/2022/01/UPR_NF_TDS.pdf"
+      }
+     ],
+     "label_variants": [
+      "UPR-NF Tech Data Sheet",
+      "UPR-PR Tech Data Sheet"
+     ]
+    }
+   ],
+   "coverage": "1/39",
+   "status": "partial",
+   "browser_instructions": "Related Resources accordion (#singleProductRelatedResourcesPanel) > 'Technical Data Sheet' / 'Scheda tecnica' / 'Technical Brief': mostly an HTML page /<lang>/technical-data-sheet/<slug>/, sometimes a PDF in wp-content/uploads. The survey only counts PDF links (1/39); hand route in the 04 playbook.",
+   "verify": "the PDF prints this product's code on a row with ratings (spec_resolve matcher); a family sheet must list this code",
+   "pitfalls": [
+    "header menu SDS link is site-wide"
+   ],
+   "not_available_when": ""
+  },
+  "installation": {
+   "routes": [
+    {
+     "type": "css",
+     "how": "a[href*=\"/07/\"]",
+     "proof": "1/39",
+     "status": "partial",
+     "examples": [
+      {
+       "page": "https://www.polywater.com/en/product/polywater-upr-wood-utility-pole-repair/",
+       "value": "https://www.polywater.com/wp-content/uploads/2021/07/87951-004-UPR-PR250-1.pdf"
+      }
+     ],
+     "label_variants": [
+      "PR Use Instructions",
+      "NF Use Instructions"
+     ]
+    }
+   ],
+   "coverage": "1/39",
+   "status": "partial",
+   "browser_instructions": "Related Resources > 'Application Instructions' / 'Use Instructions' / 'Installation Guide' / 'Istruzioni per l'applicazione' (HTML /resource/ pages or PDFs). Hand route in 04.",
+   "verify": "value present and belongs to this product",
+   "pitfalls": [],
+   "not_available_when": ""
+  },
+  "manual": {
+   "routes": [],
+   "coverage": "0/39",
+   "status": "not_found_on_sample",
+   "browser_instructions": "",
+   "verify": "value present and belongs to this product",
+   "pitfalls": [],
+   "not_available_when": ""
+  },
+  "drawing_cad": {
+   "routes": [],
+   "coverage": "0/39",
+   "status": "not_found_on_sample",
+   "browser_instructions": "",
+   "verify": "value present and belongs to this product",
+   "pitfalls": [],
+   "not_available_when": ""
+  },
+  "certificate": {
+   "routes": [],
+   "coverage": "0/39",
+   "status": "partial",
+   "browser_instructions": "Related Resources links titled UL / CSA / certificate / compliance (seen: 'Rapporto di Test di Riconoscimento UL 746A' on BonDuit). Hand route in 04.",
+   "verify": "value present and belongs to this product",
+   "pitfalls": [],
+   "not_available_when": ""
+  },
+  "sds": {
+   "routes": [],
+   "coverage": "0/39",
+   "status": "partial",
+   "browser_instructions": "Related Resources > Product Information > 'SDS' links (/sds/<slug>/ HTML pages).",
+   "verify": "value present and belongs to this product",
+   "pitfalls": [],
+   "not_available_when": ""
+  },
+  "catalog": {
+   "routes": [],
+   "coverage": "0/39",
+   "status": "not_found_on_sample",
+   "browser_instructions": "",
+   "verify": "value present and belongs to this product",
+   "pitfalls": [],
+   "not_available_when": ""
+  },
+  "lifecycle": {
+   "routes": [],
+   "coverage": "0/39",
+   "status": "not_found_on_sample",
+   "browser_instructions": "",
+   "verify": "value present and belongs to this product",
+   "pitfalls": [],
+   "not_available_when": ""
+  },
+  "children": {
+   "routes": [
+    {
+     "type": "css",
+     "how": "parts table (html_table)",
+     "proof": "24/39",
+     "status": "partial",
+     "examples": [
+      {
+       "page": "https://www.polywater.com/en/product/polywater-type-p7-penetrating-oil/",
+       "value": "1 parts"
+      },
+      {
+       "page": "https://www.polywater.com/en/product/polywater-aquakleen-fiber-cleaner/",
+       "value": "4 parts"
+      },
+      {
+       "page": "https://www.polywater.com/en/product/polywater-bonduit-conduit-adhesive/",
+       "value": "10 parts"
+      }
+     ]
+    }
+   ],
+   "coverage": "24/39",
+   "status": "not published",
+   "browser_instructions": "",
+   "verify": "every child code has its own row/page (family_explode)",
+   "pitfalls": [
+    "the /product/ links found are the Related Products cards, not children"
+   ],
+   "not_available_when": "one product line per page; pack sizes only in the TDS/flyer"
+  },
+  "etim": {
+   "routes": [],
+   "coverage": "0/39",
+   "status": "not_found_on_sample",
+   "browser_instructions": "",
+   "verify": "value present and belongs to this product",
+   "pitfalls": [],
+   "not_available_when": ""
+  },
+  "description": {
+   "status": "proven",
+   "routes": [
+    {
+     "type": "css",
+     "how": ".pxblock--featured-product-slider__content .wysiwyg h2, p (without buttons)",
+     "proof": "39/39 (browser capture res-000..003)",
+     "status": "proven"
+    }
+   ],
+   "browser_instructions": "Text under the h1: h2 summary + paragraphs, above Request a Quote / How to Buy."
+  }
+ },
+ "rules": [
+  "Never compose or guess a URL: every value comes from a listed route or the browser instructions.",
+  "A route below 90% of the sample is partial: try the next route, then the browser instructions, then record not_available_when."
+ ],
+ "sample_urls": [
+  "https://www.polywater.com/it/product/polywater-bonduit-adesivo-per-condotti/",
+  "https://www.polywater.com/en/product/polywater-type-p7-penetrating-oil/",
+  "https://www.polywater.com/it/product/polywater-type-fo-detergente-per-fibre-ottiche/",
+  "https://www.polywater.com/en/product/polywater-aquakleen-fiber-cleaner/",
+  "https://www.polywater.com/it/product/polywater-cjr-riparazione-rivestimento-guaina-cavi/",
+  "https://www.polywater.com/en/product/polywater-bonduit-conduit-adhesive/",
+  "https://www.polywater.com/it/product/polywater-type-s-1-detergente-e-salviette-idrorepellenti/",
+  "https://www.polywater.com/en/product/polywater-polywater-fiberglass-wax-buff-kit/",
+  "https://www.polywater.com/it/product/detergente-per-cavi-a-rapida-evaporazione-tipo-polywater-rp/",
+  "https://www.polywater.com/en/product/polywater-zipseal-foam-sealant-system/",
+  "https://www.polywater.com/it/product/lubrificante-polywater-dyna-blue/",
+  "https://www.polywater.com/en/product/polywater-type-spw-solar-panel-cleaner/",
+  "https://www.polywater.com/it/product/polywater-squeekykleen-detergente/",
+  "https://www.polywater.com/en/product/polywater-upr-wood-utility-pole-repair/",
+  "https://www.polywater.com/it/product/lubrificante-polywater-f/",
+  "https://www.polywater.com/en/product/polywater-splicemaster-dt-dry-towels/",
+  "https://www.polywater.com/it/product/polywater-wld-fluido-rilevatore-di-perdite/",
+  "https://www.polywater.com/en/product/polywater-powerpatch-transformer-leak-repair/",
+  "https://www.polywater.com/it/product/polywater-prelube-2000-lubrificante/",
+  "https://www.polywater.com/en/product/polywater-splicemaster-sanding-cloth-rolls/",
+  "https://www.polywater.com/it/product/lubrificante-polywater-j/",
+  "https://www.polywater.com/en/product/polywater-cablefree-loosener/",
+  "https://www.polywater.com/it/product/polywater-spy-lubrificante-per-posa-cavi-spray/",
+  "https://www.polywater.com/en/product/polywater-type-s-1-cleaner-and-water-repellent-wipe/",
+  "https://www.polywater.com/it/product/sistema-di-riparazione-perdite-polywater-airrepair/",
+  "https://www.polywater.com/en/product/polywater-type-fo-fiber-optic-cleaner/",
+  "https://www.polywater.com/it/product/lubrificante-per-giunzioni-di-tubi-polywater-grandslam/",
+  "https://www.polywater.com/en/product/polywater-type-hp-multipurpose-solvent-cleaner/",
+  "https://www.polywater.com/en/product/polywater-cipp-lubricant/",
+  "https://www.polywater.com/en/product/polywater-grandslam-pipe-joint-lubricant/",
+  "https://www.polywater.com/en/product/polywater-fttx-lubricant/",
+  "https://www.polywater.com/en/product/polywater-dura-plate-100-concrete-epoxy-mortar/",
+  "https://www.polywater.com/en/product/polywater-f-lubricant/",
+  "https://www.polywater.com/en/product/polywater-grime-away/",
+  "https://www.polywater.com/en/product/polywater-lz-lubricant/",
+  "https://www.polywater.com/en/product/polywater-prelube-2000-lubricant/",
+  "https://www.polywater.com/en/product/polywater-nn-lubricant/",
+  "https://www.polywater.com/en/product/polywater-icefree-encapsulating-antifreeze-gel-system/",
+  "https://www.polywater.com/en/product/polywater-dyna-blue-lubricant/"
+ ],
+ "hand_edits": "2026-12-11 sample gap lead: sku/category/children not published; spec_sheet/installation/certificate/sds/description routes from the Related Resources accordion (survey counts only PDF links; Italian pages classed listing by /en/ marker)."
+}

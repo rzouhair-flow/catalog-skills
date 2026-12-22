@@ -1,0 +1,1 @@
+pass (WordPress Elementor + JetEngine, server HTML via goto; h1 name, og:image, Overview / Technical Specifications / Models tabs, download repeaters by heading; eu. older elementor tabs + LUXPOINT plain links)

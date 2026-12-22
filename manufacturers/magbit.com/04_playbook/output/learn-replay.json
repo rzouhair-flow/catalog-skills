@@ -1,0 +1,570 @@
+{
+ "report": {
+  "site": "https://www.magbit.com",
+  "pages": 3,
+  "unmatched_pages": [],
+  "variants": {
+   "product": {
+    "pages": 3,
+    "fields": {
+     "name": "3/3",
+     "sku": "3/3",
+     "children": "3/3",
+     "category": "3/3",
+     "image": "3/3",
+     "specs": "3/3",
+     "description": "3/3",
+     "spec_sheet": "0/3",
+     "installation": "0/3",
+     "certificate": "0/3"
+    }
+   }
+  },
+  "failing": {
+   "product.spec_sheet": [
+    {
+     "page": "https://www.magbit.com/product/drill-bits/auger-bits/1-1-16-x-13-single-spur-auger-bit-704-series/",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    },
+    {
+     "page": "https://www.magbit.com/product/drill-bits/auger-bits/1-1-2-x-6-ship-auger-bit-715-series/",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    },
+    {
+     "page": "https://www.magbit.com/product/drill-bits/auger-bits/1-1-16-x-18-single-spur-auger-bit-710-series/",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    }
+   ],
+   "product.installation": [
+    {
+     "page": "https://www.magbit.com/product/drill-bits/auger-bits/1-1-16-x-13-single-spur-auger-bit-704-series/",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    },
+    {
+     "page": "https://www.magbit.com/product/drill-bits/auger-bits/1-1-2-x-6-ship-auger-bit-715-series/",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    },
+    {
+     "page": "https://www.magbit.com/product/drill-bits/auger-bits/1-1-16-x-18-single-spur-auger-bit-710-series/",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    }
+   ],
+   "product.certificate": [
+    {
+     "page": "https://www.magbit.com/product/drill-bits/auger-bits/1-1-16-x-13-single-spur-auger-bit-704-series/",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    },
+    {
+     "page": "https://www.magbit.com/product/drill-bits/auger-bits/1-1-2-x-6-ship-auger-bit-715-series/",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    },
+    {
+     "page": "https://www.magbit.com/product/drill-bits/auger-bits/1-1-16-x-18-single-spur-auger-bit-710-series/",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    }
+   ]
+  },
+  "missing_instructions": [],
+  "html_only": true,
+  "page_and_robots_requests": 0,
+  "stopped": "",
+  "unattempted": 0,
+  "families": {
+   "listed": 3
+  },
+  "parts_with_parent": 0,
+  "spec_sources": {
+   "none": 3
+  }
+ },
+ "results": [
+  {
+   "url": "https://www.magbit.com/product/drill-bits/auger-bits/1-1-16-x-13-single-spur-auger-bit-704-series/",
+   "variant": "product",
+   "children_kind": "listed",
+   "fields": {
+    "name": [
+     "1-1/16″ x 13″ Single SPUR Auger Bit (704 series)"
+    ],
+    "sku": [
+     "704.1716"
+    ],
+    "children": [
+     "SIZE SHANK SIZE PART NUMBER UPC NUMBER",
+     "5/16″ 5/16″ 704.0516 72217070413",
+     "3/8″ 5/16″ 704.0616 72217070414",
+     "7/16″ 5/16″ 704.0716 72217070415",
+     "1/2″ 7/16″ 704.0816 72217070416",
+     "9/16″ 7/16″ 704.0916 72217070417",
+     "5/8″ 7/16″ 704.1016 72217070418",
+     "11/16″ 7/16″ 704.1116 72217070401",
+     "3/4″ 7/16″ 704.1216 72217070402",
+     "13/16″ 7/16″ 704.1316 72217070403",
+     "7/8″ 7/16″ 704.1416 72217070404",
+     "15/16″ 7/16″ 704.1516 72217070405",
+     "1″ 7/16″ 704.1616 72217070406",
+     "1-1/16″ 7/16″ 704.1716 72217070410",
+     "1-1/8″ 7/16″ 704.1816 72217070407",
+     "1-3/16″ 7/16″ 704.1916 72217070411",
+     "1-1/4″ 7/16″ 704.2016 72217070408",
+     "1-5/16″ 7/16″ 704.2116 72217070412",
+     "1-1/2″ 7/16″ 704.2416 72217070409"
+    ],
+    "category": [
+     "Auger Bits",
+     "Drill Bits"
+    ],
+    "image": [
+     "https://www.magbit.com/wp-content/uploads/704_710-SPUR-AUGER-BIT-e1681166056775.jpg"
+    ],
+    "specs": [
+     "Application Wood/Plastic Cutting",
+     "Bit Size 1-1/16\"",
+     "Length 13\""
+    ],
+    "description": [
+     "These MAGBIT exclusive industrial grade high carbon steel auger bits feature a self feed screw point to eliminate the need for a center punch hole. Black oxide flutes makes the bit drill cooler and a quick change hex shank creates a firm grip with drill chucks. Single SPUR tip outlines the hole while drilling for a rounder and more precise hole. The overall length is 13″ and twist flute length is 9.5″. Extended reach makes this auger bit perfect for drilling hard to reach spots. Each bit is packaged in a clear heavy duty reusable tube."
+    ],
+    "spec_sheet": [],
+    "installation": [],
+    "certificate": []
+   },
+   "trace": {
+    "name": [
+     "read ok"
+    ],
+    "sku": [
+     "read ok"
+    ],
+    "children": [
+     "read ok"
+    ],
+    "category": [
+     "read ok"
+    ],
+    "image": [
+     "read ok"
+    ],
+    "specs": [
+     "read ok"
+    ],
+    "description": [
+     "read ok"
+    ],
+    "spec_sheet": [
+     "read FAIL no matching HTML value"
+    ],
+    "installation": [
+     "read FAIL no matching HTML value"
+    ],
+    "certificate": [
+     "read FAIL no matching HTML value"
+    ]
+   },
+   "family": {
+    "kind": "listed",
+    "children": [
+     {
+      "code": "",
+      "url": "SIZE SHANK SIZE PART NUMBER UPC NUMBER"
+     },
+     {
+      "code": "",
+      "url": "5/16″ 5/16″ 704.0516 72217070413"
+     },
+     {
+      "code": "",
+      "url": "3/8″ 5/16″ 704.0616 72217070414"
+     },
+     {
+      "code": "",
+      "url": "7/16″ 5/16″ 704.0716 72217070415"
+     },
+     {
+      "code": "",
+      "url": "1/2″ 7/16″ 704.0816 72217070416"
+     },
+     {
+      "code": "",
+      "url": "9/16″ 7/16″ 704.0916 72217070417"
+     },
+     {
+      "code": "",
+      "url": "5/8″ 7/16″ 704.1016 72217070418"
+     },
+     {
+      "code": "",
+      "url": "11/16″ 7/16″ 704.1116 72217070401"
+     },
+     {
+      "code": "",
+      "url": "3/4″ 7/16″ 704.1216 72217070402"
+     },
+     {
+      "code": "",
+      "url": "13/16″ 7/16″ 704.1316 72217070403"
+     },
+     {
+      "code": "",
+      "url": "7/8″ 7/16″ 704.1416 72217070404"
+     },
+     {
+      "code": "",
+      "url": "15/16″ 7/16″ 704.1516 72217070405"
+     },
+     {
+      "code": "",
+      "url": "1″ 7/16″ 704.1616 72217070406"
+     },
+     {
+      "code": "",
+      "url": "1-1/16″ 7/16″ 704.1716 72217070410"
+     },
+     {
+      "code": "",
+      "url": "1-1/8″ 7/16″ 704.1816 72217070407"
+     },
+     {
+      "code": "",
+      "url": "1-3/16″ 7/16″ 704.1916 72217070411"
+     },
+     {
+      "code": "",
+      "url": "1-1/4″ 7/16″ 704.2016 72217070408"
+     },
+     {
+      "code": "",
+      "url": "1-5/16″ 7/16″ 704.2116 72217070412"
+     },
+     {
+      "code": "",
+      "url": "1-1/2″ 7/16″ 704.2416 72217070409"
+     }
+    ]
+   }
+  },
+  {
+   "url": "https://www.magbit.com/product/drill-bits/auger-bits/1-1-2-x-6-ship-auger-bit-715-series/",
+   "variant": "product",
+   "children_kind": "listed",
+   "fields": {
+    "name": [
+     "1-1/2″ x 6″ SHIP Auger Bit (715 series)"
+    ],
+    "sku": [
+     "715.2416"
+    ],
+    "children": [
+     "SIZE SHANK SIZE PART NUMBER UPC NUMBER",
+     "1/2″ 3/8″ 715.0816 72217071501",
+     "9/16″ 7/16″ 715.0916 72217071502",
+     "5/8″ 7/16″ 715.1016 72217071503",
+     "11/16″ 7/16″ 715.1116 72217071504",
+     "3/4″ 7/16″ 735.1216 72217071505",
+     "13/16″ 7/16″ 715.1316 72217071506",
+     "7/8″ 7/16″ 715.1416 72217071507",
+     "15/16″ 7/16″ 715.1516 72217071508",
+     "1″ 7/16″ 715.1616 72217071509",
+     "1-1/8″ 7/16″ 715.1816 72217071510",
+     "1-1/4″ 7/16″ 715.2016 72217071511",
+     "1-3/8″ 7/16″ 715.2216 72217071512",
+     "1-1/2″ 7/16″ 715.2416 72217071513"
+    ],
+    "category": [
+     "Auger Bits",
+     "Drill Bits"
+    ],
+    "image": [
+     "https://www.magbit.com/wp-content/uploads/715-AUGER-BIT.jpg"
+    ],
+    "specs": [
+     "Application Wood/Plastic Cutting",
+     "Bit Size 1-1/2\"",
+     "Length 6\""
+    ],
+    "description": [
+     "These industrial grade high carbon steel auger bits feature a self feed screw point to eliminate the need for a center punch hole. Black oxide flutes makes the bit drill cooler and a quick change hex shank allows for a firm grip with drill chucks. NO SPUR tip makes drilling with this bit faster and more efficient. The overall length is 6″ and twist flute length is 4″. Extended reach makes this auger bit perfect for drilling hard to reach spots. Individual packaged and bulk packaging is available for these items"
+    ],
+    "spec_sheet": [],
+    "installation": [],
+    "certificate": []
+   },
+   "trace": {
+    "name": [
+     "read ok"
+    ],
+    "sku": [
+     "read ok"
+    ],
+    "children": [
+     "read ok"
+    ],
+    "category": [
+     "read ok"
+    ],
+    "image": [
+     "read ok"
+    ],
+    "specs": [
+     "read ok"
+    ],
+    "description": [
+     "read ok"
+    ],
+    "spec_sheet": [
+     "read FAIL no matching HTML value"
+    ],
+    "installation": [
+     "read FAIL no matching HTML value"
+    ],
+    "certificate": [
+     "read FAIL no matching HTML value"
+    ]
+   },
+   "family": {
+    "kind": "listed",
+    "children": [
+     {
+      "code": "",
+      "url": "SIZE SHANK SIZE PART NUMBER UPC NUMBER"
+     },
+     {
+      "code": "",
+      "url": "1/2″ 3/8″ 715.0816 72217071501"
+     },
+     {
+      "code": "",
+      "url": "9/16″ 7/16″ 715.0916 72217071502"
+     },
+     {
+      "code": "",
+      "url": "5/8″ 7/16″ 715.1016 72217071503"
+     },
+     {
+      "code": "",
+      "url": "11/16″ 7/16″ 715.1116 72217071504"
+     },
+     {
+      "code": "",
+      "url": "3/4″ 7/16″ 735.1216 72217071505"
+     },
+     {
+      "code": "",
+      "url": "13/16″ 7/16″ 715.1316 72217071506"
+     },
+     {
+      "code": "",
+      "url": "7/8″ 7/16″ 715.1416 72217071507"
+     },
+     {
+      "code": "",
+      "url": "15/16″ 7/16″ 715.1516 72217071508"
+     },
+     {
+      "code": "",
+      "url": "1″ 7/16″ 715.1616 72217071509"
+     },
+     {
+      "code": "",
+      "url": "1-1/8″ 7/16″ 715.1816 72217071510"
+     },
+     {
+      "code": "",
+      "url": "1-1/4″ 7/16″ 715.2016 72217071511"
+     },
+     {
+      "code": "",
+      "url": "1-3/8″ 7/16″ 715.2216 72217071512"
+     },
+     {
+      "code": "",
+      "url": "1-1/2″ 7/16″ 715.2416 72217071513"
+     }
+    ]
+   }
+  },
+  {
+   "url": "https://www.magbit.com/product/drill-bits/auger-bits/1-1-16-x-18-single-spur-auger-bit-710-series/",
+   "variant": "product",
+   "children_kind": "listed",
+   "fields": {
+    "name": [
+     "1-1/16″ x 18″ Single SPUR Auger Bit (710 series)"
+    ],
+    "sku": [
+     "710.1716"
+    ],
+    "children": [
+     "SIZE SHANK SIZE PART NUMBER UPC NUMBER",
+     "3/8″ 5/16″ 710.0616 72217071001",
+     "7/16″ 5/16″ 710.0716 72217071002",
+     "1/2″ 5/16″ 710.0816 72217071003",
+     "9/16″ 7/16″ 710.0916 72217071004",
+     "5/8″ 7/16″ 710.1016 72217071005",
+     "11/16″ 7/16″ 710.1116 72217071006",
+     "3/4″ 7/16″ 710.1216 72217071007",
+     "13/16″ 7/16″ 710.1316 72217071008",
+     "7/8″ 7/16″ 710.1416 72217071009",
+     "15/16″ 7/16″ 710.1516 72217071010",
+     "1″ 7/16″ 710.1616 72217071011",
+     "1-1/16″ 7/16″ 710.1716 72217071016",
+     "1-1/8″ 7/16″ 710.1816 72217071012",
+     "1-3/16″ 7/16″ 710.1916 72217071017",
+     "1-1/4″ 7/16″ 710.2016 72217071013",
+     "1-5/16″ 7/16″ 710.2116 72217071018",
+     "1-3/8″ 7/16″ 710.2216 72217071014",
+     "1-1/2″ 7/16″ 710.2416 72217071015"
+    ],
+    "category": [
+     "Auger Bits",
+     "Drill Bits"
+    ],
+    "image": [
+     "https://www.magbit.com/wp-content/uploads/704_710-SPUR-AUGER-BIT-e1681166056775.jpg"
+    ],
+    "specs": [
+     "Application Wood/Plastic Cutting",
+     "Bit Size 1-1/16\"",
+     "Length 18\""
+    ],
+    "description": [
+     "These MAGBIT exclusive industrial grade high carbon steel auger bits feature a self feed screw point to eliminate the need for a center punch hole. Black oxide flutes makes the bit drill cooler and a quick change hex shank creates a firm grip with drill chucks. Single SPUR tip outlines the hole while drilling for a rounder and more precise hole. The overall length is 18″ and twist flute length is 12″. Extended reach makes this auger bit perfect for drilling hard to reach spots. Each bit is packaged in a clear heavy duty reusable tube."
+    ],
+    "spec_sheet": [],
+    "installation": [],
+    "certificate": []
+   },
+   "trace": {
+    "name": [
+     "read ok"
+    ],
+    "sku": [
+     "read ok"
+    ],
+    "children": [
+     "read ok"
+    ],
+    "category": [
+     "read ok"
+    ],
+    "image": [
+     "read ok"
+    ],
+    "specs": [
+     "read ok"
+    ],
+    "description": [
+     "read ok"
+    ],
+    "spec_sheet": [
+     "read FAIL no matching HTML value"
+    ],
+    "installation": [
+     "read FAIL no matching HTML value"
+    ],
+    "certificate": [
+     "read FAIL no matching HTML value"
+    ]
+   },
+   "family": {
+    "kind": "listed",
+    "children": [
+     {
+      "code": "",
+      "url": "SIZE SHANK SIZE PART NUMBER UPC NUMBER"
+     },
+     {
+      "code": "",
+      "url": "3/8″ 5/16″ 710.0616 72217071001"
+     },
+     {
+      "code": "",
+      "url": "7/16″ 5/16″ 710.0716 72217071002"
+     },
+     {
+      "code": "",
+      "url": "1/2″ 5/16″ 710.0816 72217071003"
+     },
+     {
+      "code": "",
+      "url": "9/16″ 7/16″ 710.0916 72217071004"
+     },
+     {
+      "code": "",
+      "url": "5/8″ 7/16″ 710.1016 72217071005"
+     },
+     {
+      "code": "",
+      "url": "11/16″ 7/16″ 710.1116 72217071006"
+     },
+     {
+      "code": "",
+      "url": "3/4″ 7/16″ 710.1216 72217071007"
+     },
+     {
+      "code": "",
+      "url": "13/16″ 7/16″ 710.1316 72217071008"
+     },
+     {
+      "code": "",
+      "url": "7/8″ 7/16″ 710.1416 72217071009"
+     },
+     {
+      "code": "",
+      "url": "15/16″ 7/16″ 710.1516 72217071010"
+     },
+     {
+      "code": "",
+      "url": "1″ 7/16″ 710.1616 72217071011"
+     },
+     {
+      "code": "",
+      "url": "1-1/16″ 7/16″ 710.1716 72217071016"
+     },
+     {
+      "code": "",
+      "url": "1-1/8″ 7/16″ 710.1816 72217071012"
+     },
+     {
+      "code": "",
+      "url": "1-3/16″ 7/16″ 710.1916 72217071017"
+     },
+     {
+      "code": "",
+      "url": "1-1/4″ 7/16″ 710.2016 72217071013"
+     },
+     {
+      "code": "",
+      "url": "1-5/16″ 7/16″ 710.2116 72217071018"
+     },
+     {
+      "code": "",
+      "url": "1-3/8″ 7/16″ 710.2216 72217071014"
+     },
+     {
+      "code": "",
+      "url": "1-1/2″ 7/16″ 710.2416 72217071015"
+     }
+    ]
+   }
+  }
+ ]
+}

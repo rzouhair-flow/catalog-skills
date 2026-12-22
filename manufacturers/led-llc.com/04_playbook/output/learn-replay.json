@@ -1,0 +1,363 @@
+{
+ "report": {
+  "site": "https://www.led-llc.com",
+  "pages": 2,
+  "unmatched_pages": [],
+  "variants": {
+   "uv_c_tower_family": {
+    "pages": 1,
+    "fields": {
+     "name": "1/1",
+     "sku": "1/1",
+     "children": "1/1",
+     "specs": "1/1",
+     "spec_sheet": "1/1",
+     "image": "0/1"
+    }
+   },
+   "t5_t8_glass_family": {
+    "pages": 1,
+    "fields": {
+     "name": "1/1",
+     "sku": "1/1",
+     "children": "1/1",
+     "specs": "1/1",
+     "spec_sheet": "1/1",
+     "image": "1/1"
+    }
+   }
+  },
+  "failing": {
+   "uv_c_tower_family.image": [
+    {
+     "page": "https://www.led-llc.com/lumicleanse-sample",
+     "trace": []
+    }
+   ]
+  },
+  "missing_instructions": [],
+  "html_only": true,
+  "page_and_robots_requests": 0,
+  "stopped": "",
+  "unattempted": 0,
+  "families": {
+   "listed": 2
+  },
+  "parts_with_parent": 0,
+  "spec_sources": {
+   "linked_spec_sheet_unproven": 2
+  }
+ },
+ "results": [
+  {
+   "url": "https://www.led-llc.com/lumicleanse-sample",
+   "variant": "uv_c_tower_family",
+   "children_kind": "listed",
+   "fields": {
+    "name": [
+     "UV-C Portable Tower"
+    ],
+    "sku": [
+     "LED-9210",
+     "LED-9003-5PK",
+     "LED-9003-10PK",
+     "LED-9009",
+     "LED-9006",
+     "LED-9010",
+     "LED-9015"
+    ],
+    "children": [
+     "LED-9210",
+     "LED-9003-5PK",
+     "LED-9003-10PK",
+     "LED-9009",
+     "LED-9006",
+     "LED-9010",
+     "LED-9015"
+    ],
+    "specs": [
+     "LED-9210 100W 400W HID file file file",
+     "LED-9003-5PK 40W 300W HID file file file",
+     "LED-9003-10PK 80W 600W HID file",
+     "LED-9009 100W 400W HID file file file",
+     "LED-9006 60W 250W HID file file file",
+     "LED-9010 100W 400W HID file",
+     "LED-9015 150W 400W HID file"
+    ],
+    "spec_sheet": [
+     "https://assets.led-llc.com/spec-sheets/LED-9210_Spec_Sheet.pdf"
+    ],
+    "image": []
+   },
+   "trace": {
+    "name": [
+     "read ok"
+    ],
+    "sku": [
+     "read ok"
+    ],
+    "children": [
+     "read ok"
+    ],
+    "specs": [
+     "read ok"
+    ],
+    "spec_sheet": [
+     "read ok"
+    ],
+    "image": []
+   },
+   "spec_source": {
+    "source": "linked_spec_sheet_unproven",
+    "url": "https://assets.led-llc.com/spec-sheets/LED-9210_Spec_Sheet.pdf"
+   },
+   "family": {
+    "kind": "listed",
+    "children": [
+     {
+      "code": "",
+      "url": "LED-9210"
+     },
+     {
+      "code": "",
+      "url": "LED-9003-5PK"
+     },
+     {
+      "code": "",
+      "url": "LED-9003-10PK"
+     },
+     {
+      "code": "",
+      "url": "LED-9009"
+     },
+     {
+      "code": "",
+      "url": "LED-9006"
+     },
+     {
+      "code": "",
+      "url": "LED-9010"
+     },
+     {
+      "code": "",
+      "url": "LED-9015"
+     }
+    ]
+   }
+  },
+  {
+   "url": "https://www.led-llc.com/t5-t8-glass",
+   "variant": "t5_t8_glass_family",
+   "children_kind": "listed",
+   "fields": {
+    "name": [
+     "Linear T5/T8 Glass Tube Retrofit"
+    ],
+    "sku": [
+     "LED-18T8-840SE48-G3",
+     "LED-25T5HO-835BC48-G3",
+     "LED-42T82P-840HO96-G4",
+     "LED-42T82P-850HO96-G4",
+     "LED-12T8-835DE48-G3",
+     "LED-9T8-850DE24-G3",
+     "LED-9T8-840DE24-G3",
+     "LED-12T8-850DE36-G3",
+     "LED-15T8-840DE48-G3",
+     "LED-18T8-850SE48-G3",
+     "LED-12T8-835DE36-G3",
+     "LED-12T8-850DE48-G3",
+     "LED-15T8-850DE48-G3",
+     "LED-25T5HO-840DE48-G3",
+     "LED-25T5HO-840BC48-G3",
+     "LED-43T8-840B96-G3",
+     "LED-18U6-835SE-G3",
+     "LED-15T8-835DE48-G3",
+     "LED-25T5HO-835DE48-G3",
+     "LED-12T8-840DE36-G3",
+     "LED-25T5HO-850DE48-G3",
+     "LED-12T8-840DE48-G3",
+     "LED-42T82P-850DE96-G4",
+     "LED-9T8-835DE24-G3",
+     "LED-18U6-840SE-G3"
+    ],
+    "children": [
+     "LED-18T8-840SE48-G3",
+     "LED-25T5HO-835BC48-G3",
+     "LED-42T82P-840HO96-G4",
+     "LED-42T82P-850HO96-G4",
+     "LED-12T8-835DE48-G3",
+     "LED-9T8-850DE24-G3",
+     "LED-9T8-840DE24-G3",
+     "LED-12T8-850DE36-G3",
+     "LED-15T8-840DE48-G3",
+     "LED-18T8-850SE48-G3",
+     "LED-12T8-835DE36-G3",
+     "LED-12T8-850DE48-G3",
+     "LED-15T8-850DE48-G3",
+     "LED-25T5HO-840DE48-G3",
+     "LED-25T5HO-840BC48-G3",
+     "LED-43T8-840B96-G3",
+     "LED-18U6-835SE-G3",
+     "LED-15T8-835DE48-G3",
+     "LED-25T5HO-835DE48-G3",
+     "LED-12T8-840DE36-G3",
+     "LED-25T5HO-850DE48-G3",
+     "LED-12T8-840DE48-G3",
+     "LED-42T82P-850DE96-G4",
+     "LED-9T8-835DE24-G3",
+     "LED-18U6-840SE-G3"
+    ],
+    "specs": [
+     "LED-8.5T8 8.5W 32W HID B G13 4 FT file Coming Soon file",
+     "LED-9T8 9W 17W HID B G13 2 FT file file file",
+     "LED-12T8 12W Up to 32W HID B G13 3 FT",
+     "LED-42T82P 42W Up to 86W HID B FA8/R17D 8 FT (2 PIECE) file file file",
+     "LED-18T8 18W 32W HID B G13 4 FT file file file",
+     "LED-11T5HO 11W 24W HID A G5 2 FT file file file",
+     "LED-25T5HO-BC 25W 54W HID A G5 4 FT",
+     "LED-25T5HO-DE 25W 54W HID B G5 4 FT file file file"
+    ],
+    "spec_sheet": [
+     "https://assets.led-llc.com/spec-sheets/LED-8.5T8-B-DS_Spec_Sheet.pdf",
+     "https://assets.led-llc.com/spec-sheets/LED-Linear-T8-B-DE_Spec_Sheet.pdf",
+     "https://assets.led-llc.com/spec-sheets/LED-8FT-T8_Spec_Sheet.pdf",
+     "https://assets.led-llc.com/spec-sheets/LED-Linear-T8-B-SE_Spec_Sheet.pdf",
+     "https://assets.led-llc.com/spec-sheets/LED-Linear-T5-A-BC_Spec_Sheet.pdf",
+     "https://assets.led-llc.com/spec-sheets/LED-T5-B-DE_Spec_Sheet.pdf"
+    ],
+    "image": [
+     "https://d163axztg8am2h.cloudfront.net/static/img/4d/7c/0660f310d6e6ee6814f173793d71.webp"
+    ]
+   },
+   "trace": {
+    "name": [
+     "read ok"
+    ],
+    "sku": [
+     "read ok"
+    ],
+    "children": [
+     "read ok"
+    ],
+    "specs": [
+     "read ok"
+    ],
+    "spec_sheet": [
+     "read ok"
+    ],
+    "image": [
+     "read ok"
+    ]
+   },
+   "spec_source": {
+    "source": "linked_spec_sheet_unproven",
+    "url": "https://assets.led-llc.com/spec-sheets/LED-8.5T8-B-DS_Spec_Sheet.pdf"
+   },
+   "family": {
+    "kind": "listed",
+    "children": [
+     {
+      "code": "",
+      "url": "LED-18T8-840SE48-G3"
+     },
+     {
+      "code": "",
+      "url": "LED-25T5HO-835BC48-G3"
+     },
+     {
+      "code": "",
+      "url": "LED-42T82P-840HO96-G4"
+     },
+     {
+      "code": "",
+      "url": "LED-42T82P-850HO96-G4"
+     },
+     {
+      "code": "",
+      "url": "LED-12T8-835DE48-G3"
+     },
+     {
+      "code": "",
+      "url": "LED-9T8-850DE24-G3"
+     },
+     {
+      "code": "",
+      "url": "LED-9T8-840DE24-G3"
+     },
+     {
+      "code": "",
+      "url": "LED-12T8-850DE36-G3"
+     },
+     {
+      "code": "",
+      "url": "LED-15T8-840DE48-G3"
+     },
+     {
+      "code": "",
+      "url": "LED-18T8-850SE48-G3"
+     },
+     {
+      "code": "",
+      "url": "LED-12T8-835DE36-G3"
+     },
+     {
+      "code": "",
+      "url": "LED-12T8-850DE48-G3"
+     },
+     {
+      "code": "",
+      "url": "LED-15T8-850DE48-G3"
+     },
+     {
+      "code": "",
+      "url": "LED-25T5HO-840DE48-G3"
+     },
+     {
+      "code": "",
+      "url": "LED-25T5HO-840BC48-G3"
+     },
+     {
+      "code": "",
+      "url": "LED-43T8-840B96-G3"
+     },
+     {
+      "code": "",
+      "url": "LED-18U6-835SE-G3"
+     },
+     {
+      "code": "",
+      "url": "LED-15T8-835DE48-G3"
+     },
+     {
+      "code": "",
+      "url": "LED-25T5HO-835DE48-G3"
+     },
+     {
+      "code": "",
+      "url": "LED-12T8-840DE36-G3"
+     },
+     {
+      "code": "",
+      "url": "LED-25T5HO-850DE48-G3"
+     },
+     {
+      "code": "",
+      "url": "LED-12T8-840DE48-G3"
+     },
+     {
+      "code": "",
+      "url": "LED-42T82P-850DE96-G4"
+     },
+     {
+      "code": "",
+      "url": "LED-9T8-835DE24-G3"
+     },
+     {
+      "code": "",
+      "url": "LED-18U6-840SE-G3"
+     }
+    ]
+   }
+  }
+ ]
+}

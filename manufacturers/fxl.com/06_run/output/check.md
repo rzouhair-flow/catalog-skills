@@ -1,0 +1,1 @@
+pass (lighting 06: 391 URLs (340 + 51 list b) = 387 URL keys (4 /node redirects merged), 399 page loads (8 double: lines 318-325 hand-off overlap), 0 blocks; 385 products (140 product pages + 245 accessory SKUs), found 380, page_only 5, not_found 2 photo nodes; dupcheck GATE PASS)

@@ -1,0 +1,367 @@
+{
+  "site": "https://www.acuitybrands.com",
+  "surveyed": "2026-12-10",
+  "sample_size": 30,
+  "fetch_failures": {},
+  "product_url_marker": "/detail/",
+  "page_kinds": {
+    "product": 30
+  },
+  "not_product_pages": {},
+  "family_pages": {
+    "count": 1,
+    "of": 30,
+    "examples": {
+      "https://www.acuitybrands.com/products/detail/122064/lithonia-lighting/6-p-series-led-modules/p-series-6-led-module": {
+        "why": "no single product id; heading names a range",
+        "heading": "6\" P Series LED Modules"
+      }
+    }
+  },
+  "page_type": "server_html",
+  "document_sections_seen": [
+    "Download Selected",
+    "Build Cat. # / Submittal Spec Sheet"
+  ],
+  "site_furniture_documents": [],
+  "fields": {
+    "sku": {
+      "routes": [
+        {
+          "type": "css",
+          "how": "table.specifications-table tr: td[0] text == \"Series\" -> td[1] text (comma list)",
+          "proof": "30/30 (hand check of cached sample)",
+          "status": "proven",
+          "examples": [
+            {
+              "page": "https://www.acuitybrands.com/products/detail/47462/lithonia-lighting/rsao/omerot-round-straight-aluminum-decorative-pole",
+              "value": "RSAO"
+            },
+            {
+              "page": "https://www.acuitybrands.com/products/detail/1657535/gotham-lighting/evor-6-square-downlight/general-illumination-led-downlight",
+              "value": "EVO6SQ, EVO6SQSH"
+            },
+            {
+              "page": "https://www.acuitybrands.com/products/detail/1755459/juno/quick-connect-new-construction-housing/qc-series-ic-rated-4-5-and-6-housing-for-use-with-led-retrofit-trims",
+              "value": "QC4, QC5, QC6"
+            }
+          ]
+        }
+      ],
+      "coverage": "30/30",
+      "status": "proven",
+      "browser_instructions": "1. Open the product page. 2. In the Specifications table (tab \"Specifications\" next to \"Overview\") find the row labelled exactly \"Series\". 3. Its value is the series code(s): one code = the page is one configurable series; a comma list (e.g. \"EVO6SQ, EVO6SQSH\") = several series on one page, record each. 4. These are SERIES prefixes, not full catalog numbers: full catalog numbers are built in \"BUILD CAT. # / SUBMITTAL SPEC SHEET\" (configurator, do not click) or listed in \"View Stocked Products\" (agent/distributor login only).",
+      "verify": "equals the Series row printed on the page; H1 usually starts with the same code (RSAO, PPSQL2, T1051L) but marketing names (EVO 6\" Square Downlight, Lowell 45) do not",
+      "pitfalls": [
+        "The /products/detail/<id>/ number (e.g. 1657535) is a page id, never a SKU.",
+        "Gotham pages have both \"Product Series\" (EVO) and \"Series\" (EVO6SQ, EVO6SQSH): read \"Series\".",
+        "Series is a configuration prefix; a series code alone does not verify a stored full catalog number (rule 1.3)."
+      ],
+      "not_available_when": "never in 30/30 sample"
+    },
+    "name": {
+      "routes": [
+        {
+          "type": "css",
+          "how": "h1",
+          "proof": "30/30",
+          "status": "proven",
+          "examples": [
+            {
+              "page": "https://www.acuitybrands.com/products/detail/47462/lithonia-lighting/rsao/omerot-round-straight-aluminum-decorative-pole",
+              "value": "RSAO"
+            },
+            {
+              "page": "https://www.acuitybrands.com/products/detail/832577/lithonia-lighting/6jbk-adj-downlight/lithonia-oneupt-6-inch-round-adjustable-direct-wire-led-downlight",
+              "value": "6JBK ADJ Downlight"
+            },
+            {
+              "page": "https://www.acuitybrands.com/products/detail/122064/lithonia-lighting/6-p-series-led-modules/p-series-6-led-module",
+              "value": "6\" P Series LED Modules"
+            }
+          ]
+        }
+      ],
+      "coverage": "30/30",
+      "status": "proven",
+      "browser_instructions": "",
+      "verify": "h1 text (HTML entities decoded, e.g. &amp;)",
+      "pitfalls": [],
+      "not_available_when": ""
+    },
+    "category": {
+      "routes": [
+        {
+          "type": "css",
+          "how": "table.specifications-table tr: td[0] == \"Product Type\" -> td[1]",
+          "proof": "30/30",
+          "status": "proven",
+          "examples": [
+            {
+              "page": "https://www.acuitybrands.com/products/detail/47462/lithonia-lighting/rsao/omerot-round-straight-aluminum-decorative-pole",
+              "value": "Pole"
+            },
+            {
+              "page": "https://www.acuitybrands.com/products/detail/1770036/juno/t1051l-htek-trac-head/trac-masterr-narrow-profile-wall-wash-flood-led-trac-head-with-htek-adapter",
+              "value": "Track Head"
+            },
+            {
+              "page": "https://www.acuitybrands.com/products/detail/817171/nlight/rsbor/nlightr-air-outdoor-pole-and-fixture-mount-sensor",
+              "value": "Sensor"
+            }
+          ]
+        }
+      ],
+      "coverage": "30/30",
+      "status": "proven",
+      "browser_instructions": "Specifications table, row \"Product Type\".",
+      "verify": "value of the Product Type row",
+      "pitfalls": [
+        "JSON-LD BreadcrumbList is only \"Acuity Brands Lighting > Products > <name>\": it carries NO category (survey route rejected)."
+      ],
+      "not_available_when": ""
+    },
+    "image": {
+      "routes": [
+        {
+          "type": "css",
+          "how": "img.pdp-gallery-image@data-src (first = hero)",
+          "proof": "30/30",
+          "status": "proven",
+          "examples": [
+            {
+              "page": "https://www.acuitybrands.com/products/detail/1657535/gotham-lighting/evor-6-square-downlight/general-illumination-led-downlight",
+              "value": "https://img.acuitybrands.com/public-assets/catalog/1657535/evo6sq-01-hero-image_mid.png?abl_version=..."
+            }
+          ]
+        }
+      ],
+      "coverage": "30/30",
+      "status": "proven",
+      "browser_instructions": "Product gallery at top of page; first image is the hero.",
+      "verify": "host img.acuitybrands.com/public-assets/catalog/<page id>/",
+      "pitfalls": [
+        "meta og:image is the BRAND LOGO (/-/media/abl/shared-content/images/pdp-logos/logo_png-<brand>.png) on 30/30 pages: survey marked it proven, it is wrong."
+      ],
+      "not_available_when": ""
+    },
+    "specs": {
+      "routes": [
+        {
+          "type": "css",
+          "how": "table.specifications-table tr (td[0] span = label, td[1] = value)",
+          "proof": "30/30",
+          "status": "proven",
+          "examples": [
+            {
+              "page": "https://www.acuitybrands.com/products/detail/1657535/gotham-lighting/evor-6-square-downlight/general-illumination-led-downlight",
+              "value": "Aperture Size=6 IN; Shape=Square; CCT / LED Color=2700 K, 3000 K, ..."
+            }
+          ]
+        }
+      ],
+      "coverage": "30/30",
+      "status": "proven",
+      "browser_instructions": "Tab \"Specifications\": two-column table of label/value rows.",
+      "verify": "label/value pairs from the specifications table",
+      "pitfalls": [
+        "Survey routes div.popup-header / tr.document-row* are the documents table, not specs.",
+        "Values are option RANGES across the series (e.g. lumens 101 to 300, 301 to 500...), not one product."
+      ],
+      "not_available_when": ""
+    },
+    "spec_sheet": {
+      "routes": [
+        {
+          "type": "css",
+          "how": "tr.document-row: td.document-type text == \"Spec Sheet\" -> a.document-link@href (absolute on https://www.acuitybrands.com)",
+          "proof": "30/30",
+          "status": "proven",
+          "examples": [
+            {
+              "page": "https://www.acuitybrands.com/products/detail/1657535/gotham-lighting/evor-6-square-downlight/general-illumination-led-downlight",
+              "value": "/api/products/getasset/gotham-lighting/1657535/1b464a48-f93a-4ef7-9bb6-e4f4be0ca7aa/evo6sq.pdf?...&DOC_Type=SPEC_SHEET"
+            }
+          ]
+        }
+      ],
+      "coverage": "30/30",
+      "status": "proven",
+      "browser_instructions": "PRODUCT INFORMATION > \"Spec Sheets\" accordion: rows with Document Type \"Spec Sheet\"; the \"View\" link is the sheet URL. Several rows per page = one per series/variant.",
+      "verify": "document-type cell reads Spec Sheet; record every row, links only",
+      "pitfalls": [
+        "Document URLs are under /api/ which robots.txt disallows: record them, never fetch them.",
+        "\"Replacement Part Spec Sheet\" is a different type.",
+        "Ignore the BUILD CAT. # / SUBMITTAL SPEC SHEET configurator."
+      ],
+      "not_available_when": ""
+    },
+    "installation": {
+      "routes": [
+        {
+          "type": "css",
+          "how": "tr.document-row: td.document-type == \"Installation Instructions\" -> a.document-link@href",
+          "proof": "25/30",
+          "status": "partial",
+          "examples": []
+        }
+      ],
+      "coverage": "25/30",
+      "status": "partial",
+      "browser_instructions": "PRODUCT INFORMATION > \"Technical Documents\" (or \"Spec Sheets\") accordion: rows whose Document Type cell reads the label in the route; the \"View\" link is the URL (links only).",
+      "verify": "value present and belongs to this product",
+      "pitfalls": [],
+      "not_available_when": "5/30 pages list none (accessories, controllers: lspread, tr25, mgc-arm, aers, 6\" P series)"
+    },
+    "manual": {
+      "routes": [
+        {
+          "type": "css",
+          "how": "document-type == \"User Manual\"",
+          "proof": "5/30",
+          "status": "partial",
+          "examples": []
+        }
+      ],
+      "coverage": "2/30",
+      "status": "partial",
+      "browser_instructions": "PRODUCT INFORMATION > \"Technical Documents\" (or \"Spec Sheets\") accordion: rows whose Document Type cell reads the label in the route; the \"View\" link is the URL (links only).",
+      "verify": "value present and belongs to this product",
+      "pitfalls": [],
+      "not_available_when": "most fixtures publish no user manual (5/30, mostly controls)"
+    },
+    "drawing_cad": {
+      "routes": [
+        {
+          "type": "css",
+          "how": "document-type in (\"2D Model\",\"CAD\",\"BIM Models\",\"Riser Model\")",
+          "proof": "2/30",
+          "status": "partial",
+          "examples": []
+        }
+      ],
+      "coverage": "2/30",
+      "status": "partial",
+      "browser_instructions": "\"Photometry & Revit (BIM)\" accordion (30/30) lists .ies/BIM files in a JS search widget whose links are template-filled ({{- raw.productsyncieslink}}); \"Technical Documents\" accordion lists CAD/2D Model rows on a few pages.",
+      "verify": "document type label",
+      "pitfalls": [
+        "IES/BIM links are not in the page HTML until the widget renders; do not call its search API."
+      ],
+      "not_available_when": "IES/BIM: JS widget only; CAD rows 2/30"
+    },
+    "certificate": {
+      "routes": [],
+      "coverage": "0/30",
+      "status": "not published",
+      "browser_instructions": "",
+      "verify": "value present and belongs to this product",
+      "pitfalls": [],
+      "not_available_when": "no certificate documents on 30/30; listings appear only as spec rows (Regulatory Listing, Compliance)"
+    },
+    "sds": {
+      "routes": [
+        {
+          "type": "css",
+          "how": "document-type == \"Material Safety Data Sheet\"",
+          "proof": "4/30",
+          "status": "partial",
+          "examples": []
+        }
+      ],
+      "coverage": "4/30",
+      "status": "partial",
+      "browser_instructions": "PRODUCT INFORMATION > \"Technical Documents\" (or \"Spec Sheets\") accordion: rows whose Document Type cell reads the label in the route; the \"View\" link is the URL (links only).",
+      "verify": "value present and belongs to this product",
+      "pitfalls": [],
+      "not_available_when": "only products with batteries/chemicals (4/30)"
+    },
+    "catalog": {
+      "routes": [
+        {
+          "type": "css",
+          "how": "document-type == \"Brochures\" (also \"Sell Sheet\")",
+          "proof": "15/30",
+          "status": "partial",
+          "examples": []
+        }
+      ],
+      "coverage": "13/30",
+      "status": "partial",
+      "browser_instructions": "PRODUCT INFORMATION > \"Technical Documents\" (or \"Spec Sheets\") accordion: rows whose Document Type cell reads the label in the route; the \"View\" link is the URL (links only).",
+      "verify": "value present and belongs to this product",
+      "pitfalls": [],
+      "not_available_when": "15/30 pages list no brochure"
+    },
+    "lifecycle": {
+      "routes": [],
+      "coverage": "0/30",
+      "status": "not published",
+      "browser_instructions": "",
+      "verify": "value present and belongs to this product",
+      "pitfalls": [],
+      "not_available_when": "no product status on live pages; \"(Discontinued)\" appears only on document rows (span.document-status-text) and in a search-template placeholder"
+    },
+    "children": {
+      "routes": [],
+      "coverage": "0/30",
+      "status": "not published",
+      "browser_instructions": "Pages are configurable series. Children (full catalog numbers) live in the \"BUILD CAT. #\" configurator (do not click) and in \"View Stocked Products\", which requires agent/distributor login (\"View Price & Availability\" -> /login). Family kind = configurable; the ordering grammar is in each Spec Sheet PDF.",
+      "verify": "n/a",
+      "pitfalls": [
+        "Never call the stocked-products API (login-gated, robots /api/*)."
+      ],
+      "not_available_when": "30/30: no anonymous child list"
+    },
+    "etim": {
+      "routes": [],
+      "coverage": "0/30",
+      "status": "not published",
+      "browser_instructions": "",
+      "verify": "value present and belongs to this product",
+      "pitfalls": [],
+      "not_available_when": "no ETIM code on 30/30 pages"
+    }
+  },
+  "rules": [
+    "Never compose or guess a URL: every value comes from a listed route or the browser instructions.",
+    "A route below 90% of the sample is partial: try the next route, then the browser instructions, then record not_available_when."
+  ],
+  "sample_urls": [
+    "https://www.acuitybrands.com/products/detail/47462/lithonia-lighting/rsao/omerot-round-straight-aluminum-decorative-pole",
+    "https://www.acuitybrands.com/products/detail/832577/lithonia-lighting/6jbk-adj-downlight/lithonia-oneupt-6-inch-round-adjustable-direct-wire-led-downlight",
+    "https://www.acuitybrands.com/products/detail/122064/lithonia-lighting/6-p-series-led-modules/p-series-6-led-module",
+    "https://www.acuitybrands.com/products/detail/926432/lithonia-lighting/fmlsdl-led-low-profile-square/decorative-indoor-flush---semi-flush",
+    "https://www.acuitybrands.com/products/detail/1313192/holophane/ppsql2-canopy/parkpakr-led-parking-garage-lighting",
+    "https://www.acuitybrands.com/products/detail/1312888/holophane/nya-nyc-nys-pole/north-yorkshire-decorative-cast-aluminum-and-cast-iron-steel-poles",
+    "https://www.acuitybrands.com/products/detail/1312560/holophane/mgc-arm/mgc-decorative-roadway-arm",
+    "https://www.acuitybrands.com/products/detail/842947/holophane/aers/automatic-energy-reduction-system",
+    "https://www.acuitybrands.com/products/detail/1657535/gotham-lighting/evor-6-square-downlight/general-illumination-led-downlight",
+    "https://www.acuitybrands.com/products/detail/1657476/gotham-lighting/incitot-2-round-pendant-mount-cylinder/high-center-beam-led-downlight-wall-wash-adjustable-cylinder",
+    "https://www.acuitybrands.com/products/detail/1657539/gotham-lighting/evor-6-square-food-service/general-illumination-led-downlight-for-food-service",
+    "https://www.acuitybrands.com/products/detail/1657497/gotham-lighting/evor-4-square-wall-wash/general-illumination-led-wall-wash",
+    "https://www.acuitybrands.com/products/detail/662891/juno/lspread-filter-accessory/beam-control-linear-spread-lens",
+    "https://www.acuitybrands.com/products/detail/2274850/juno/tr25-recessed-system-connector/recessed-track-t-connector-housing-for-trac-masterr-or-trac-litest-systems",
+    "https://www.acuitybrands.com/products/detail/1755459/juno/quick-connect-new-construction-housing/qc-series-ic-rated-4-5-and-6-housing-for-use-with-led-retrofit-trims",
+    "https://www.acuitybrands.com/products/detail/1770036/juno/t1051l-htek-trac-head/trac-masterr-narrow-profile-wall-wash-flood-led-trac-head-with-htek-adapter",
+    "https://www.acuitybrands.com/products/detail/2726323/mark-architectural-lighting/slot-6-recessed-pattern/recessed-linear-and-wall-lighting-pattern-offering-static-tunable-white-dynamic-rgbw",
+    "https://www.acuitybrands.com/products/detail/627988/mark-architectural-lighting/rubik-clac-architectural-recessed/rubik-led-dynamic-color-accent-luminaire",
+    "https://www.acuitybrands.com/products/detail/2726294/mark-architectural-lighting/slot-4-recessed/recessed-linear-lighting-offering-static-tunable-white-dynamic-rgbw",
+    "https://www.acuitybrands.com/products/detail/1117811/mark-architectural-lighting/slot-1-wall/wall-mount-linear-lighting-offering-direct-indirect-or-directindirect-in-both-static-tunable-white",
+    "https://www.acuitybrands.com/products/detail/4335272/peerless/aptitude-2-surface-system-for-linear-runs-curves-patterns/distinctive-linear-surface-system-with-grooved-aesthetic-for-straight-runs-patterns-or-curves-that-can-transition-to-wall-and-pendant",
+    "https://www.acuitybrands.com/products/detail/4350087/peerless/prim-2-linear-wall-balances-performance-with-visual-restraint/a-downlight-like-experience-in-linear-form-with-a-50cutoff-enhanced-visual-comfort-with-reduced-glare",
+    "https://www.acuitybrands.com/products/detail/3921899/peerless/apex-linear-recessed-for-powerful-yet-discreet-ambient-lighting/a-recessed-luminaire-for-powerful-ambient-lighting-precise-viewing-cut-off-recessed-cell-lens-technology-for-a-discreet-presence",
+    "https://www.acuitybrands.com/products/detail/1760816/hydrel/lowell-45/led-indirect-direct-outdoor-wall-fixture-with-45o-angle-cut-external-cap",
+    "https://www.acuitybrands.com/products/detail/1240262/hydrel/hyline100-led/exterior-high-output-linear-low-voltage-static-white-led-surface-mount",
+    "https://www.acuitybrands.com/products/detail/1784170/hydrel/4421c-led-swm/wet-niche-led-underwater-swimming-pool-fixture-static-white",
+    "https://www.acuitybrands.com/products/detail/2198364/hydrel/wander3-sm/exterior-surface-mount-luminaire",
+    "https://www.acuitybrands.com/products/detail/987237/nlight/rpodl-switch/nlight-air-wireless-line-powered-wall-switch",
+    "https://www.acuitybrands.com/products/detail/1137611/nlight/rpodla-switch/nlightr-air-wireless-line-powered-wall-switch",
+    "https://www.acuitybrands.com/products/detail/817171/nlight/rsbor/nlightr-air-outdoor-pole-and-fixture-mount-sensor"
+  ],
+  "site_notes": [
+    "Rung 2 only (Cloudflare 403 to plain HTTP). Pages captured in the Playwright MCP browser and imported into runs/_cache/spec-resolve (G6 stopgap); survey read the cache.",
+    "Sample = 30 URLs hand-spread over the 8 in-scope brands (engine stratified() groups by /products/detail/<id> so it degenerates to file order: gap).",
+    "Documents: all under /api/products/getasset/... (robots Disallow /api/*): links only, never fetched.",
+    "family-urls (/products/family/) are marketing landings that client-redirect to brand subdomains."
+  ]
+}

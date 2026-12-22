@@ -1,0 +1,22 @@
+{
+ "recipe": "manufacturers/brkelectronics.com/03_survey/output/www.brkelectronics.com.json",
+ "sample": 12,
+ "page_type": "server_html",
+ "fields": {
+  "sku": "12/12 proven",
+  "name": "12/12 proven",
+  "category": "0/12 not_found_on_sample",
+  "image": "12/12 proven",
+  "specs": "12/12 proven",
+  "spec_sheet": "0/12 not_found_on_sample",
+  "installation": "12/12 proven",
+  "manual": "0/12 not_found_on_sample",
+  "drawing_cad": "0/12 not_found_on_sample",
+  "certificate": "4/12 partial",
+  "sds": "3/12 partial",
+  "catalog": "0/12 not_found_on_sample",
+  "lifecycle": "0/12 not_found_on_sample",
+  "children": "0/12 not_found_on_sample",
+  "etim": "0/12 not_found_on_sample"
+ }
+}

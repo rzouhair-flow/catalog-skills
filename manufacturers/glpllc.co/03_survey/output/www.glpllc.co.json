@@ -1,0 +1,270 @@
+{
+ "site": "https://www.glpllc.co",
+ "surveyed": "2026-12-11",
+ "sample_size": 4,
+ "fetch_failures": {},
+ "product_url_marker": "/products/",
+ "page_kinds": {
+  "product": 4
+ },
+ "not_product_pages": {},
+ "family_pages": {
+  "count": 0,
+  "of": 4,
+  "examples": {}
+ },
+ "page_type": "server_html",
+ "document_sections_seen": [],
+ "site_furniture_documents": [],
+ "site_furniture_routes": [],
+ "fields": {
+  "sku": {
+   "routes": [
+    {
+     "type": "page_state",
+     "how": "embedded JSON key \"sku\"",
+     "proof": "4/4",
+     "status": "proven",
+     "examples": [
+      {
+       "page": "https://www.glpllc.co/products/p/gt1413-traditional-lantern-e4taz-w43zx-wpah2-z69za-tdd7s-96s8t-gzeyx-zs3c6",
+       "value": "SQ0660301"
+      },
+      {
+       "page": "https://www.glpllc.co/products/p/2ba4-24-banner-arm",
+       "value": "SQ4464036"
+      },
+      {
+       "page": "https://www.glpllc.co/products/p/ba4-24-eh-banner-arm",
+       "value": "SQ4363468"
+      }
+     ]
+    }
+   ],
+   "coverage": "4/4",
+   "status": "proven",
+   "browser_instructions": "",
+   "verify": "equals the code printed on the page heading or spec table, not a page id",
+   "pitfalls": [],
+   "not_available_when": ""
+  },
+  "name": {
+   "routes": [
+    {
+     "type": "json_ld",
+     "how": "Product.name",
+     "proof": "4/4",
+     "status": "proven",
+     "examples": [
+      {
+       "page": "https://www.glpllc.co/products/p/gt1413-traditional-lantern-e4taz-w43zx-wpah2-z69za-tdd7s-96s8t-gzeyx-zs3c6",
+       "value": "2DBA4-24 Banner Arm — Global Lighting Perspectives"
+      },
+      {
+       "page": "https://www.glpllc.co/products/p/2ba4-24-banner-arm",
+       "value": "2BA4-24 Banner Arm — Global Lighting Perspectives"
+      },
+      {
+       "page": "https://www.glpllc.co/products/p/ba4-24-eh-banner-arm",
+       "value": "BA4-24-EH Banner Arm — Global Lighting Perspectives"
+      }
+     ]
+    },
+    {
+     "type": "css",
+     "how": "h1",
+     "proof": "4/4",
+     "status": "proven",
+     "examples": [
+      {
+       "page": "https://www.glpllc.co/products/p/gt1413-traditional-lantern-e4taz-w43zx-wpah2-z69za-tdd7s-96s8t-gzeyx-zs3c6",
+       "value": "2DBA4-24 Banner Arm"
+      },
+      {
+       "page": "https://www.glpllc.co/products/p/2ba4-24-banner-arm",
+       "value": "2BA4-24 Banner Arm"
+      },
+      {
+       "page": "https://www.glpllc.co/products/p/ba4-24-eh-banner-arm",
+       "value": "BA4-24-EH Banner Arm"
+      }
+     ]
+    }
+   ],
+   "coverage": "4/4",
+   "status": "proven",
+   "browser_instructions": "",
+   "verify": "value present and belongs to this product",
+   "pitfalls": [],
+   "not_available_when": ""
+  },
+  "category": {
+   "routes": [],
+   "coverage": "0/4",
+   "status": "not_found_on_sample",
+   "browser_instructions": "",
+   "verify": "the page breadcrumb, without Home/Products",
+   "pitfalls": [],
+   "not_available_when": ""
+  },
+  "image": {
+   "routes": [
+    {
+     "type": "json_ld",
+     "how": "Product.image",
+     "proof": "4/4",
+     "status": "proven",
+     "examples": [
+      {
+       "page": "https://www.glpllc.co/products/p/gt1413-traditional-lantern-e4taz-w43zx-wpah2-z69za-tdd7s-96s8t-gzeyx-zs3c6",
+       "value": "http://static1.squarespace.com/static/5b8fc8bf89c1725aefa956be/5d87e77db41b640ba54b3b16/5dc26405449ab61155c1e95e/1787687741257/%28ACC%29_2DBA4-24.png?format=150"
+      },
+      {
+       "page": "https://www.glpllc.co/products/p/2ba4-24-banner-arm",
+       "value": "http://static1.squarespace.com/static/5b8fc8bf89c1725aefa956be/5d87e77db41b640ba54b3b16/5dc2637c67488341e242f046/1787687741249/%28ACC%29_2BA4-24.png?format=1500"
+      },
+      {
+       "page": "https://www.glpllc.co/products/p/ba4-24-eh-banner-arm",
+       "value": "http://static1.squarespace.com/static/5b8fc8bf89c1725aefa956be/5d87e77db41b640ba54b3b16/5dc2656f342a3076ed8cfda9/1787687741268/%28ACC%29_BA4-24-EH.png?format=15"
+      }
+     ]
+    },
+    {
+     "type": "css",
+     "how": "meta[property=\"og:image\"]@content",
+     "proof": "4/4",
+     "status": "proven",
+     "examples": [
+      {
+       "page": "https://www.glpllc.co/products/p/gt1413-traditional-lantern-e4taz-w43zx-wpah2-z69za-tdd7s-96s8t-gzeyx-zs3c6",
+       "value": "http://static1.squarespace.com/static/5b8fc8bf89c1725aefa956be/5d87e77db41b640ba54b3b16/5dc26405449ab61155c1e95e/1787687741257/%28ACC%29_2DBA4-24.png?format=150"
+      },
+      {
+       "page": "https://www.glpllc.co/products/p/2ba4-24-banner-arm",
+       "value": "http://static1.squarespace.com/static/5b8fc8bf89c1725aefa956be/5d87e77db41b640ba54b3b16/5dc2637c67488341e242f046/1787687741249/%28ACC%29_2BA4-24.png?format=1500"
+      },
+      {
+       "page": "https://www.glpllc.co/products/p/ba4-24-eh-banner-arm",
+       "value": "http://static1.squarespace.com/static/5b8fc8bf89c1725aefa956be/5d87e77db41b640ba54b3b16/5dc2656f342a3076ed8cfda9/1787687741268/%28ACC%29_BA4-24-EH.png?format=15"
+      }
+     ]
+    }
+   ],
+   "coverage": "4/4",
+   "status": "proven",
+   "browser_instructions": "",
+   "verify": "a product photo URL, not a logo or placeholder",
+   "pitfalls": [],
+   "not_available_when": ""
+  },
+  "specs": {
+   "routes": [],
+   "coverage": "0/4",
+   "status": "not_found_on_sample",
+   "browser_instructions": "",
+   "verify": "value present and belongs to this product",
+   "pitfalls": [],
+   "not_available_when": ""
+  },
+  "spec_sheet": {
+   "routes": [],
+   "coverage": "0/4",
+   "status": "not_found_on_sample",
+   "browser_instructions": "",
+   "verify": "the PDF prints this product's code on a row with ratings (spec_resolve matcher); a family sheet must list this code",
+   "pitfalls": [],
+   "not_available_when": ""
+  },
+  "installation": {
+   "routes": [],
+   "coverage": "0/4",
+   "status": "not_found_on_sample",
+   "browser_instructions": "",
+   "verify": "value present and belongs to this product",
+   "pitfalls": [],
+   "not_available_when": ""
+  },
+  "manual": {
+   "routes": [],
+   "coverage": "0/4",
+   "status": "not_found_on_sample",
+   "browser_instructions": "",
+   "verify": "value present and belongs to this product",
+   "pitfalls": [],
+   "not_available_when": ""
+  },
+  "drawing_cad": {
+   "routes": [],
+   "coverage": "0/4",
+   "status": "not_found_on_sample",
+   "browser_instructions": "",
+   "verify": "value present and belongs to this product",
+   "pitfalls": [],
+   "not_available_when": ""
+  },
+  "certificate": {
+   "routes": [],
+   "coverage": "0/4",
+   "status": "not_found_on_sample",
+   "browser_instructions": "",
+   "verify": "value present and belongs to this product",
+   "pitfalls": [],
+   "not_available_when": ""
+  },
+  "sds": {
+   "routes": [],
+   "coverage": "0/4",
+   "status": "not_found_on_sample",
+   "browser_instructions": "",
+   "verify": "value present and belongs to this product",
+   "pitfalls": [],
+   "not_available_when": ""
+  },
+  "catalog": {
+   "routes": [],
+   "coverage": "0/4",
+   "status": "not_found_on_sample",
+   "browser_instructions": "",
+   "verify": "value present and belongs to this product",
+   "pitfalls": [],
+   "not_available_when": ""
+  },
+  "lifecycle": {
+   "routes": [],
+   "coverage": "0/4",
+   "status": "not_found_on_sample",
+   "browser_instructions": "",
+   "verify": "value present and belongs to this product",
+   "pitfalls": [],
+   "not_available_when": ""
+  },
+  "children": {
+   "routes": [],
+   "coverage": "0/4",
+   "status": "not_found_on_sample",
+   "browser_instructions": "",
+   "verify": "every child code has its own row/page (family_explode)",
+   "pitfalls": [],
+   "not_available_when": ""
+  },
+  "etim": {
+   "routes": [],
+   "coverage": "0/4",
+   "status": "not_found_on_sample",
+   "browser_instructions": "",
+   "verify": "value present and belongs to this product",
+   "pitfalls": [],
+   "not_available_when": ""
+  }
+ },
+ "rules": [
+  "Never compose or guess a URL: every value comes from a listed route or the browser instructions.",
+  "A route below 90% of the sample is partial: try the next route, then the browser instructions, then record not_available_when."
+ ],
+ "sample_urls": [
+  "https://www.glpllc.co/products/p/gt1413-traditional-lantern-e4taz-w43zx-wpah2-z69za-tdd7s-96s8t-gzeyx-zs3c6",
+  "https://www.glpllc.co/products/p/2ba4-24-banner-arm",
+  "https://www.glpllc.co/products/p/ba4-24-eh-banner-arm",
+  "https://www.glpllc.co/products/p/gt1413-traditional-lantern-e4taz-w43zx-wpah2-z69za-tdd7s-96s8t-gzeyx-p9z8z"
+ ]
+}

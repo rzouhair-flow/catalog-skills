@@ -1,0 +1,22 @@
+{
+ "recipe": "manufacturers/pacolighting.com/03_survey/output/www.pacolighting.com.json",
+ "sample": 30,
+ "page_type": "js_app_shell",
+ "fields": {
+  "sku": "0/30 not_found_on_sample",
+  "name": "30/30 proven",
+  "category": "0/30 not_found_on_sample",
+  "image": "30/30 proven",
+  "specs": "0/30 not_found_on_sample",
+  "spec_sheet": "29/30 proven",
+  "installation": "28/30 proven",
+  "manual": "0/30 not_found_on_sample",
+  "drawing_cad": "0/30 not_found_on_sample",
+  "certificate": "0/30 not_found_on_sample",
+  "sds": "0/30 not_found_on_sample",
+  "catalog": "1/30 partial",
+  "lifecycle": "0/30 not_found_on_sample",
+  "children": "0/30 not_found_on_sample",
+  "etim": "0/30 not_found_on_sample"
+ }
+}

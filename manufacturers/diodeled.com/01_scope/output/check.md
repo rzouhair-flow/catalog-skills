@@ -1,0 +1,1 @@
+pass (lighting lead p3 2026-12-13: diodeled.com confirmed (Diode LED, Magento 1); one brand; bot tier guarded (Cloudflare, no challenge, fetch 200 at 2 s with credentials omit); robots blocks no product/doc path; sitemap 263 products + 11 listings; no REF -> full site)

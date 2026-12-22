@@ -1,0 +1,1 @@
+pass (check pages = all 48 family pages (res-f000/f001) + 36 part-list page 1 (res-p000/p001): 84/84 200; family name/desc/image/specs 48/48, spec 47/48, install 41/48 (7 IECEx/GRP/NSF/flood lines publish none), IES 33/48, catalog 28/48, cert 29/48; part rows sku+description 12/12 per full page, 0 empty; 0 blocks)

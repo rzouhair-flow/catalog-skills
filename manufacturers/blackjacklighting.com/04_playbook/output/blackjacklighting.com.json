@@ -1,0 +1,196 @@
+{
+ "site": "https://blackjacklighting.com",
+ "learned": "2026-12-11, blackjack ICM agent (sample gap-fill), plain HTTP rung 1, shape after mulelighting.com playbook (WordPress). WooCommerce + Customizr theme. Walk-through of cached HTML: boxer-pendant, compass, surface-acrylic-globe, jacktrack-1-4-wall, extension-stem, bls2-wall-up-down, plus the 30-page survey sample.",
+ "navigation": {
+  "start": [
+   "https://blackjacklighting.com/product-sitemap.xml"
+  ],
+  "product_links": {
+   "do": "read",
+   "css": "loc",
+   "attr": "text",
+   "all": true
+  },
+  "instructions": "Yoast product-sitemap.xml (from /sitemap_index.xml; /wp-sitemap.xml 301s there) lists 141 /product/<slug>/ pages + /shop/; /product-category/all-products/ links the same 141, no pagers.",
+  "not_products": [
+   "/shop/",
+   "/product-category/",
+   "/wp-content/uploads/",
+   "/brand/"
+  ]
+ },
+ "variants": [
+  {
+   "name": "product",
+   "match": {
+    "url": "/product/[^/]+/$",
+    "css": "h1"
+   },
+   "fields": {
+    "sku": {
+     "steps": [
+      {
+       "do": "read",
+       "css": "#tab-description p",
+       "text": "Example Part Number",
+       "extract": "Example Part Number:?\\s*(\\S.*)"
+      }
+     ],
+     "instructions": "Description tab: paragraph \"<strong>Example Part Number:</strong> CODE\" below the Finish/Size/CCT bullets. Value = the code after the colon (e.g. BOX-06P-PC-12T-30K).",
+     "verify": "a dash-separated code starting with the family prefix (BOX-, LWA-, SP-NVT-, 92002-PC)",
+     "pitfalls": [
+      "one example configuration of a configurable family, not every orderable code",
+      "placeholders on some pages (SSM2-096P-XX-27U-XXX)"
+     ],
+     "not_available_when": "password-protected pages (bls2-custom)",
+     "sku_kind": "example_part_number"
+    },
+    "name": {
+     "steps": [
+      {
+       "do": "read",
+       "css": "h1"
+      }
+     ],
+     "instructions": "Page heading h1 (e.g. 'Boxer', 'JackTrack 1.4 – Wall'); also <title> before ' - Blackjack Lighting'.",
+     "verify": "equals the last breadcrumb item",
+     "pitfalls": [],
+     "not_available_when": "never seen"
+    },
+    "description": {
+     "steps": [
+      {
+       "do": "read",
+       "css": "#tab-description p.wp-block-paragraph:not(:-soup-contains(\"Part Number\")), #tab-description ul.wp-block-list li",
+       "all": true
+      }
+     ],
+     "instructions": "Description tab: prose paragraph, then Finish/Size/CCT bullets, then 'Example Part Number'.",
+     "verify": "prose about this product",
+     "pitfalls": [
+      "the Example Part Number paragraph is the sku, not prose"
+     ],
+     "not_available_when": "never seen"
+    },
+    "category": {
+     "steps": [
+      {
+       "do": "read",
+       "css": ".product_meta span.posted_in:-soup-contains(\"Categor\") a",
+       "all": true
+      }
+     ],
+     "instructions": "Below the title, product meta line 'Categories: <a>, <a>, ...' (singular 'Category:' when only one, e.g. extension-stem) (e.g. 'Spec Series, New Products, Multi-Light Pendant'); take every link. Next line 'Brand: <series>'. The breadcrumb 'Home » All Products » <category> » <name>' shows only one of these and which one varies between fetches.",
+     "verify": "each value is a /product-category/ link on the 'Categories:' line",
+     "pitfalls": [
+      "breadcrumb category is not stable: twin-pendant showed 'Spec Series' in one fetch and 'Multi-Light Pendant' in the next",
+      "Categories mixes product type (Single Pendant) with series (Spec Series) and tags (New Products, Quick Ship)"
+     ],
+     "not_available_when": "never seen"
+    },
+    "image": {
+     "steps": [
+      {
+       "do": "read",
+       "css": "div.woocommerce-product-gallery__image a",
+       "attr": "href",
+       "all": true
+      }
+     ],
+     "instructions": "Product gallery left: each thumbnail links the full-size /wp-content/uploads/ image (hero, photo, lineart). og:image = first one. Record URLs; never download.",
+     "verify": "URL under /wp-content/uploads/",
+     "pitfalls": [
+      "img src has -600x600 ?crop=1 resized copies: take the a href"
+     ],
+     "not_available_when": "never seen"
+    },
+    "specs": {
+     "steps": [
+      {
+       "do": "read",
+       "css": "table.woocommerce-product-attributes tr",
+       "all": true
+      }
+     ],
+     "instructions": "Tab 'Additional information': table rows th label / td value (Source, Finish, Size, Type, Product CCT, IP Rating ...).",
+     "verify": "rows of label value",
+     "pitfalls": [],
+     "not_available_when": "password-protected pages"
+    },
+    "spec_sheet": {
+     "steps": [
+      {
+       "do": "read",
+       "css": "a.wp-block-button__link",
+       "text": "Specification Sheet",
+       "attr": "href",
+       "all": true
+      }
+     ],
+     "instructions": "Under heading 'DOWNLOADS': buttons whose text contains 'Specification Sheet' ('24in Specification Sheet', 'Track Specification Sheet', 'Clear Large Globe Specification Sheet'). Several = one per size/variant; take all. Record hrefs; never open.",
+     "verify": "PDF under /wp-content/uploads/ named *SpecSheet*",
+     "pitfalls": [
+      "size variants link 2-4 sheets on one page"
+     ],
+     "not_available_when": "never seen"
+    },
+    "installation": {
+     "steps": [
+      {
+       "do": "read",
+       "css": "a.wp-block-button__link",
+       "text": "Install",
+       "attr": "href",
+       "all": true
+      }
+     ],
+     "instructions": "DOWNLOADS buttons containing 'Installation Instruction(s)' (also '24in Installation Instructions', 'Installation Instructions – Main').",
+     "verify": "PDF under /wp-content/uploads/",
+     "pitfalls": [
+      "surface-acrylic-globe 'Installation Instructions' buttons point at SpecSheet PDFs (site's own links)"
+     ],
+     "not_available_when": "about 1 in 8 pages has none (tga, tgd, extension-stem)"
+    },
+    "drawing_cad": {
+     "steps": [
+      {
+       "do": "read",
+       "css": "a.wp-block-button__link",
+       "text": "Revit",
+       "attr": "href",
+       "all": true
+      }
+     ],
+     "instructions": "DOWNLOADS buttons 'Revit Files' / 'Revit File' (ZIP). Record URL only; never download.",
+     "verify": "ZIP under /wp-content/uploads/",
+     "pitfalls": [],
+     "not_available_when": "about half the products publish no Revit file"
+    },
+    "photometrics": {
+     "steps": [
+      {
+       "do": "read",
+       "css": "a.wp-block-button__link",
+       "text": "IES|LM-79",
+       "attr": "href",
+       "all": true
+      }
+     ],
+     "instructions": "DOWNLOADS buttons 'IES Files', 'LM-79 File(s)' (ZIP/PDF). Record URLs only.",
+     "verify": "ZIP/PDF under /wp-content/uploads/",
+     "pitfalls": [],
+     "not_available_when": "many products have none"
+    }
+   }
+  }
+ ],
+ "not_published": {
+  "manual": "none (only installation sheets)",
+  "certificate": "none on page",
+  "sds": "none",
+  "catalog": "Brochures page is site-level, not per product",
+  "lifecycle": "not stated",
+  "children": "no part list on page; codes are configured from the spec sheet ordering table",
+  "etim": "not on site"
+ }
+}

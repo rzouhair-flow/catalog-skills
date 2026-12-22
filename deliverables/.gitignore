@@ -1,0 +1,6 @@
+# data stays on disk only; markdown is tracked
+*
+!*/
+!*.md
+!.gitignore
+!_tools/*.py

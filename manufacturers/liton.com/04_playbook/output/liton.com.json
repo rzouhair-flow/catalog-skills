@@ -1,0 +1,23 @@
+{
+  "site": "https://liton.com",
+  "learned": "2026-12-11 sample-icm liton agent: browser-captured scc12, ss2-rgbw-8r-04, 4-recessed-rgbw-downlight, ss3-rgbw-3r, 4-round-1-direction wall mount",
+  "navigation": {
+    "start": ["https://liton.com/featured-collections1/coloronix-rgb-w-lighting.html"],
+    "product_links": {"do": "read", "css": "#maincontent a.heading, #maincontent a.product-item-link", "attr": "href", "all": true},
+    "instructions": "Cloudflare: rung 2 only (own context, 1 tab, 5 s; first load may need one reload). Coloronix collection -> 8 subcategories -> leaf listings; product links are a.heading (flat /<slug>.html) or a.product-item-link (nested wall-mount/ceiling pages). No sitemap."
+  },
+  "variants": [
+    {
+      "name": "product",
+      "match": {"url": "\\.html$", "css": "form[data-product-sku]"},
+      "fields": {
+        "name": {"steps": [{"do": "read", "css": "h1 span[itemprop=\"name\"]"}], "instructions": "h1 reads 'CODE : Name'; the name is the span[itemprop=name].", "verify": "matches title", "pitfalls": [], "not_available_when": "never seen"},
+        "sku": {"steps": [{"do": "read", "css": "form[data-product-sku]", "attr": "data-product-sku"}], "instructions": "Catalog code = add-to-cart form data-product-sku, same as the h1 prefix (SCC12, SS2-RGBW-8R-04, WD1Q340).", "verify": "equals h1 prefix", "pitfalls": [], "not_available_when": "never seen"},
+        "spec_sheet": {"steps": [{"do": "read", "css": "a[href*=\"/media/files/cutsheets/\"]", "attr": "href"}], "instructions": "'Specification Sheets' link /media/files/cutsheets/<CODE>_CS.pdf. Record URL only.", "verify": "file name holds the code", "pitfalls": [], "not_available_when": "never seen"},
+        "installation": {"steps": [{"do": "read", "css": "a[href*=\"/media/files/instructions/\"]", "attr": "href", "optional": true}], "instructions": "'Instruction Sheet' link under /media/files/instructions/. Record URL only.", "verify": "pdf", "pitfalls": [], "not_available_when": "controllers"},
+        "drawing_cad": {"steps": [{"do": "read", "css": "a[href*=\"/media/files/ies/\"]", "attr": "href", "optional": true}], "instructions": "'IES File' zip /media/files/ies/<CODE>.zip (Revit under /media/files/revit/). Record URL only.", "verify": "code in file name", "pitfalls": [], "not_available_when": "controllers"},
+        "image": {"steps": [{"do": "read", "css": "meta[property=\"og:image\"]", "attr": "content"}], "instructions": "og:image (media/catalog/product/cache/...).", "verify": "product photo", "pitfalls": [], "not_available_when": "never seen"}
+      }
+    }
+  ]
+}

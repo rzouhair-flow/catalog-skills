@@ -1,0 +1,1 @@
+pass 17 urls (sitemap-products 12 + all-products listing 16 (4 listing-only: jill, jill_asymmetric, nolan, ashley; 0 sitemap-only) + /solutions/bwa250-acoustic line page; solutions links bw165_tw, bw165-qo, bwa250 = soft 404; site search 9 (subset); no product finder)

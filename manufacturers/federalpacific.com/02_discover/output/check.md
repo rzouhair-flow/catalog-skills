@@ -1,0 +1,3 @@
+pass 27 urls
+source: browser (rung 2 after engine discovery returned exit=2 with 0 candidates, G1); 36 sitemap URLs = 27 product (line) pages + 9 category/listing pages (family-urls.txt); sample opened: pse-dead-front, lineator-ausf (both product pages)
+cross-check 2026-12-13 (coordinator): 9 family/listing pages re-opened in the browser (2 s gap, 9/9 200): they state 27 distinct product links + the 3 listing pages, all already in product-urls.txt (0 missing from the sitemap, 0 added; 05/06 unchanged). wp-json /wp/v2/products (stated in the REST index) = 35 = products-sitemap.xml. page/industries/services/news sitemaps: 0 other product pages (only /products/ and 2 tools pages).

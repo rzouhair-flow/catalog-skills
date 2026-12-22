@@ -1,0 +1,325 @@
+{
+  "site": "https://www.paclights.com",
+  "surveyed": "2026-12-11",
+  "sample_size": 30,
+  "fetch_failures": {},
+  "product_url_marker": "/product/",
+  "page_kinds": {
+    "product": 30
+  },
+  "not_product_pages": {},
+  "family_pages": {
+    "count": 22,
+    "of": 30,
+    "examples": {
+      "https://www.paclights.com/product/bw-led-light-bulb/": "listed: BW/2-012..BW/2-120 in wpdtSimpleTable",
+      "https://www.paclights.com/product/fhu-series-led-high-bays/": "listed: FHU100..FHU240 in price-table boxes"
+    }
+  },
+  "page_type": "server_html",
+  "document_sections_seen": [
+    "Spec & Sales Sheets",
+    "Specification & Sales Sheets",
+    "Spec Sheets",
+    "Installation Guide",
+    "Sales Sheets",
+    "IES Files",
+    "DLC QPL",
+    "Warranty & Sales Terms"
+  ],
+  "site_furniture_documents": [
+    "/wp-content/uploads/doc/PacLights-Limited_Warranty_Sheet.pdf",
+    "/wp-content/uploads/doc/PacLights-Warranty_FAQ_Sheet.pdf",
+    "/wp-content/uploads/doc/PacLights-Sales_Terms_and_Conditions.pdf"
+  ],
+  "site_furniture_routes": [],
+  "fields": {
+    "sku": {
+      "routes": [
+        {
+          "type": "css",
+          "how": ".product_meta .sku",
+          "proof": "",
+          "status": "proven",
+          "examples": [],
+          "hand": true
+        }
+      ],
+      "coverage": "30/30",
+      "status": "proven",
+      "browser_instructions": "Under the Request a Quote buttons: product_meta line \"SKU: <code>\" (span.sku), e.g. BW, FESS, FLNT-TASK, SE-PC. It is the series code; model codes are in the Specs & Variations table (children).",
+      "verify": "equals the SKU printed in product_meta and the series code in the title",
+      "pitfalls": [
+        "series code, not an orderable model (BW vs BW/2-012)"
+      ],
+      "not_available_when": "",
+      "sku_kind": "series"
+    },
+    "name": {
+      "routes": [
+        {
+          "type": "css",
+          "how": "h1.product_title",
+          "proof": "",
+          "status": "proven",
+          "examples": [],
+          "hand": true
+        }
+      ],
+      "coverage": "30/30",
+      "status": "proven",
+      "browser_instructions": "Page heading h1.product-title",
+      "verify": "value present and belongs to this product",
+      "pitfalls": [
+        "discontinued pages prefix \"(DISCONTINUED)\""
+      ],
+      "not_available_when": ""
+    },
+    "category": {
+      "routes": [
+        {
+          "type": "css",
+          "how": ".woocommerce-breadcrumb",
+          "proof": "",
+          "status": "proven",
+          "examples": [],
+          "hand": true
+        }
+      ],
+      "coverage": "30/30",
+      "status": "proven",
+      "browser_instructions": "Breadcrumb above the title: Home / <category> / <subcategory>",
+      "verify": "the page breadcrumb, without Home",
+      "pitfalls": [],
+      "not_available_when": ""
+    },
+    "image": {
+      "routes": [
+        {
+          "type": "css",
+          "how": ".woocommerce-product-gallery__image a@href",
+          "proof": "",
+          "status": "proven",
+          "examples": [],
+          "hand": true
+        },
+        {
+          "type": "css",
+          "how": "meta[property=\"og:image\"]@content",
+          "proof": "",
+          "status": "proven",
+          "examples": [],
+          "hand": true
+        }
+      ],
+      "coverage": "30/30",
+      "status": "proven",
+      "browser_instructions": "Main gallery image (first slide link to full-size jpg)",
+      "verify": "a product photo URL, not a logo or placeholder",
+      "pitfalls": [],
+      "not_available_when": ""
+    },
+    "specs": {
+      "routes": [
+        {
+          "type": "css",
+          "how": "table.wpdtSimpleTable tr, .pricing-table",
+          "proof": "",
+          "status": "proven",
+          "examples": [],
+          "hand": true
+        }
+      ],
+      "coverage": "22/30",
+      "status": "partial",
+      "browser_instructions": "About tab, section \"Specs & Variations\": newer pages a table (wpDataTable: Model, LED Wattage, Lumen...); older pages price-table boxes (wattage title, model code, lumen bullets)",
+      "verify": "value present and belongs to this product",
+      "pitfalls": [],
+      "not_available_when": "8/30: no Specs & Variations section"
+    },
+    "spec_sheet": {
+      "routes": [
+        {
+          "type": "css",
+          "how": "a[href*=\"/uploads/spec/\"]@href",
+          "proof": "",
+          "status": "proven",
+          "examples": [],
+          "hand": true
+        }
+      ],
+      "coverage": "30/30",
+      "status": "proven",
+      "browser_instructions": "Documents & Downloads accordion \"Spec & Sales Sheets\" / \"Specification & Sales Sheets\" / \"Spec Sheets\": PDF links under /wp-content/uploads/spec/ (current + \"Previous Generations\")",
+      "verify": "PDF under /uploads/spec/ named for this series",
+      "pitfalls": [
+        "Previous Generations sheets are listed too"
+      ],
+      "not_available_when": ""
+    },
+    "installation": {
+      "routes": [
+        {
+          "type": "css",
+          "how": "a[href*=\"/uploads/install/\"]@href",
+          "proof": "",
+          "status": "proven",
+          "examples": [],
+          "hand": true
+        }
+      ],
+      "coverage": "29/30",
+      "status": "partial",
+      "browser_instructions": "Accordion \"Installation Guide\": PDF links under /wp-content/uploads/install/",
+      "verify": "PDF under /uploads/install/",
+      "pitfalls": [],
+      "not_available_when": "some pages list none"
+    },
+    "manual": {
+      "routes": [],
+      "coverage": "0/0",
+      "status": "not published",
+      "browser_instructions": "",
+      "verify": "value present and belongs to this product",
+      "pitfalls": [],
+      "not_available_when": "installation guides only"
+    },
+    "drawing_cad": {
+      "routes": [],
+      "coverage": "0/0",
+      "status": "not published",
+      "browser_instructions": "",
+      "verify": "value present and belongs to this product",
+      "pitfalls": [],
+      "not_available_when": "no CAD/BIM on site (IES read as photometrics)"
+    },
+    "certificate": {
+      "routes": [],
+      "coverage": "",
+      "status": "not published",
+      "browser_instructions": "Accordion \"DLC QPL\" holds a wpDataTables server-side table filled by the site AJAX after load (QPL Model No., Product ID); static HTML has no rows",
+      "verify": "",
+      "pitfalls": [],
+      "not_available_when": "DLC rows are loaded by JS from an internal endpoint (rules 3.5: not called)"
+    },
+    "sds": {
+      "routes": [],
+      "coverage": "0/0",
+      "status": "not published",
+      "browser_instructions": "",
+      "verify": "value present and belongs to this product",
+      "pitfalls": [],
+      "not_available_when": "none"
+    },
+    "catalog": {
+      "routes": [],
+      "coverage": "0/0",
+      "status": "not published",
+      "browser_instructions": "",
+      "verify": "value present and belongs to this product",
+      "pitfalls": [],
+      "not_available_when": "sales sheets sit inside the spec accordion (read as spec_sheet)"
+    },
+    "lifecycle": {
+      "routes": [
+        {
+          "type": "css",
+          "how": "h1.product_title",
+          "proof": "",
+          "status": "proven",
+          "examples": [],
+          "hand": true
+        }
+      ],
+      "coverage": "3/30 discontinued",
+      "status": "partial",
+      "browser_instructions": "\"(DISCONTINUED)\" prefix on the title",
+      "verify": "title starts with (DISCONTINUED)",
+      "pitfalls": [],
+      "not_available_when": "active products print nothing"
+    },
+    "children": {
+      "routes": [
+        {
+          "type": "css",
+          "how": "table.wpdtSimpleTable tbody tr td:first-child, .pricing-table-header .price",
+          "proof": "",
+          "status": "proven",
+          "examples": [],
+          "hand": true
+        }
+      ],
+      "coverage": "22/30",
+      "status": "partial",
+      "browser_instructions": "Specs & Variations: first column (Model / MODEL) of each table row, or the big code in each price-table box (e.g. FHU100). These are listed model codes (children_kind listed).",
+      "verify": "count equals the table rows / boxes",
+      "pitfalls": [
+        "some tables have a sub-header row (fsta: \"Adjustable Wattage / Lumen\") or a second Family table (se-pc)"
+      ],
+      "not_available_when": "8/30: no Specs & Variations section"
+    },
+    "etim": {
+      "routes": [],
+      "coverage": "0/0",
+      "status": "not published",
+      "browser_instructions": "",
+      "verify": "value present and belongs to this product",
+      "pitfalls": [],
+      "not_available_when": "not on site"
+    },
+    "photometrics": {
+      "routes": [
+        {
+          "type": "css",
+          "how": "a[href*=\"/uploads/ies/\"]@href",
+          "proof": "",
+          "status": "proven",
+          "examples": [],
+          "hand": true
+        }
+      ],
+      "coverage": "9/30",
+      "status": "partial",
+      "browser_instructions": "Accordion \"IES Files\": .ies links under /wp-content/uploads/ies/<SERIES>/; record only; newer pages (e.g. fsta-series-led-roadway-lights) embed an OpenLumen JS widget (app.openlumen.com) instead of links: not read",
+      "verify": "IES link",
+      "pitfalls": [],
+      "not_available_when": "21/30 survey pages: no IES links (OpenLumen widget or none)"
+    }
+  },
+  "rules": [
+    "Never compose or guess a URL: every value comes from a listed route or the browser instructions.",
+    "A route below 90% of the sample is partial: try the next route, then the browser instructions, then record not_available_when."
+  ],
+  "sample_urls": [
+    "https://www.paclights.com/product/ffhs-sports-lights/",
+    "https://www.paclights.com/product/felh-high-output-dual-head-emergency-light/",
+    "https://www.paclights.com/product/ffle-led-flood-light/",
+    "https://www.paclights.com/product/rkln-led-linear-retrofit-kits/",
+    "https://www.paclights.com/product/fhup-series-led-high-bays/",
+    "https://www.paclights.com/product/fjar-led-vaporproof-jar-light/",
+    "https://www.paclights.com/product/fdla-commercial-downlights/",
+    "https://www.paclights.com/product/ffla-led-flood-lights/",
+    "https://www.paclights.com/product/fhus-wattage-color-selectable-led-high-bays/",
+    "https://www.paclights.com/product/fvtb-series-vapor-tight-lights/",
+    "https://www.paclights.com/product/fpan-series-led-flat-panel/",
+    "https://www.paclights.com/product/fswe-series-wrap-lights/",
+    "https://www.paclights.com/product/fwpc-led-wall-mount/",
+    "https://www.paclights.com/product/flha-led-linear-high-bays/",
+    "https://www.paclights.com/product/flnt-task-architectural-task-linear/",
+    "https://www.paclights.com/product/flhb-led-linear-high-bays/",
+    "https://www.paclights.com/product/fhue-led-high-bays/",
+    "https://www.paclights.com/product/ffhl-led-flood-light/",
+    "https://www.paclights.com/product/fcpa-led-canopy-lights/",
+    "https://www.paclights.com/product/ffl-led-flood-lights/",
+    "https://www.paclights.com/product/fhu-series-led-high-bays/",
+    "https://www.paclights.com/product/fcpg-led-parking-garage-lights/",
+    "https://www.paclights.com/product/fsmd-surface-mount-disk-light/",
+    "https://www.paclights.com/product/fhuw-series-led-high-bays/",
+    "https://www.paclights.com/product/fels-dual-head-emergency-light/",
+    "https://www.paclights.com/product/fpnb-flat-panel-light/",
+    "https://www.paclights.com/product/fess-exit-sign/",
+    "https://www.paclights.com/product/fsta-series-led-roadway-lights/",
+    "https://www.paclights.com/product/fsle-strip-lights/",
+    "https://www.paclights.com/product/rksl-led-field-adjustable-retrofit-strip-light/"
+  ]
+}

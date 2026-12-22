@@ -1,0 +1,1 @@
+pass 472/472 lines captured (lead p2 0-239 + 416-471, split-3 p3 240-415), 0 blocks; 427 products, 2886 part codes (2435 unique) in models.csv; lighting-results.csv 427 url keys, dupcheck GATE PASS (repeated 0, shared 0).

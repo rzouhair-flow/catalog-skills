@@ -1,0 +1,19 @@
+{
+ "host": "kalco.com",
+ "gap_urls": 997,
+ "loaded": 990,
+ "filled_urls": {
+  "image": 0,
+  "spec": 0,
+  "desc": 0,
+  "cls": 0,
+  "feat": 990
+ },
+ "filled_products": {
+  "image": 0,
+  "spec": 0,
+  "desc": 0,
+  "cls": 0,
+  "feat": 990
+ }
+}

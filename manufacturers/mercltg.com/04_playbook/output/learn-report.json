@@ -1,0 +1,138 @@
+{
+ "site": "https://mercltg.com",
+ "pages": 7,
+ "unmatched_pages": [],
+ "variants": {
+  "product": {
+   "pages": 6,
+   "fields": {
+    "sku": "6/6",
+    "name": "6/6",
+    "category": "6/6",
+    "image": "6/6",
+    "spec_sheet": "6/6",
+    "installation": "3/6",
+    "photometrics": "5/6",
+    "drawing_cad": "2/6",
+    "catalog": "0/6"
+   }
+  },
+  "collection": {
+   "pages": 1,
+   "fields": {
+    "sku": "1/1",
+    "name": "1/1",
+    "image": "1/1",
+    "spec_sheet": "1/1",
+    "installation": "0/1",
+    "photometrics": "1/1",
+    "drawing_cad": "0/1",
+    "catalog": "0/1"
+   }
+  }
+ },
+ "failing": {
+  "product.installation": [
+   {
+    "page": "https://mercltg.com/product/essentials/surface-module-led/lm15/",
+    "trace": [
+     "read FAIL no matching HTML value"
+    ]
+   },
+   {
+    "page": "https://mercltg.com/product/essentials/wet-location-outdoor-led/l701-gl/",
+    "trace": [
+     "read FAIL no matching HTML value"
+    ]
+   },
+   {
+    "page": "https://mercltg.com/product/mercury-recessed-led/lr4/",
+    "trace": [
+     "read FAIL no matching HTML value"
+    ]
+   }
+  ],
+  "product.photometrics": [
+   {
+    "page": "https://mercltg.com/product/essentials/surface-module-led/lm15/",
+    "trace": [
+     "read FAIL no matching HTML value"
+    ]
+   }
+  ],
+  "product.drawing_cad": [
+   {
+    "page": "https://mercltg.com/product/essentials/surface-module-led/lm15/",
+    "trace": [
+     "read FAIL no matching HTML value"
+    ]
+   },
+   {
+    "page": "https://mercltg.com/product/architectural/contour/contour-mls/",
+    "trace": [
+     "read FAIL no matching HTML value"
+    ]
+   },
+   {
+    "page": "https://mercltg.com/product/essentials/wet-location-outdoor-led/l701-gl/",
+    "trace": [
+     "read FAIL no matching HTML value"
+    ]
+   }
+  ],
+  "product.catalog": [
+   {
+    "page": "https://mercltg.com/product/essentials/surface-module-led/lm15/",
+    "trace": [
+     "read FAIL no matching HTML value"
+    ]
+   },
+   {
+    "page": "https://mercltg.com/product/architectural/contour/contour-mls/",
+    "trace": [
+     "read FAIL no matching HTML value"
+    ]
+   },
+   {
+    "page": "https://mercltg.com/product/architectural/wall-wash/mlw2-recessed/",
+    "trace": [
+     "read FAIL no matching HTML value"
+    ]
+   }
+  ],
+  "collection.installation": [
+   {
+    "page": "https://mercltg.com/product/featured-product/galaxy-collection/",
+    "trace": [
+     "read FAIL no matching HTML value"
+    ]
+   }
+  ],
+  "collection.drawing_cad": [
+   {
+    "page": "https://mercltg.com/product/featured-product/galaxy-collection/",
+    "trace": [
+     "read FAIL no matching HTML value"
+    ]
+   }
+  ],
+  "collection.catalog": [
+   {
+    "page": "https://mercltg.com/product/featured-product/galaxy-collection/",
+    "trace": [
+     "read FAIL no matching HTML value"
+    ]
+   }
+  ]
+ },
+ "missing_instructions": [],
+ "html_only": true,
+ "page_and_robots_requests": 0,
+ "stopped": "",
+ "unattempted": 0,
+ "families": {},
+ "parts_with_parent": 0,
+ "spec_sources": {
+  "linked_spec_sheet_unproven": 7
+ }
+}

@@ -1,0 +1,22 @@
+{
+ "recipe": "manufacturers/linearsolutionsinc.com/03_survey/output/linearsolutionsinc.com.json",
+ "sample": 1,
+ "page_type": "js_app_shell",
+ "fields": {
+  "sku": "0/1 not_found_on_sample",
+  "name": "1/1 proven",
+  "category": "0/1 not_found_on_sample",
+  "image": "1/1 proven",
+  "specs": "1/1 proven",
+  "spec_sheet": "0/1 not_found_on_sample",
+  "installation": "0/1 not_found_on_sample",
+  "manual": "0/1 not_found_on_sample",
+  "drawing_cad": "0/1 not_found_on_sample",
+  "certificate": "0/1 not_found_on_sample",
+  "sds": "0/1 not_found_on_sample",
+  "catalog": "1/1 proven",
+  "lifecycle": "0/1 not_found_on_sample",
+  "children": "1/1 proven",
+  "etim": "0/1 not_found_on_sample"
+ }
+}

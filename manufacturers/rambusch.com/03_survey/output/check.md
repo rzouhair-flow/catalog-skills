@@ -1,0 +1,3 @@
+pass sample 4/4 (probe fetch on fixed proxy): fetch_failures none, server_html (WordPress; fetched HTML carries h1/h2 lines, meta description, og:image and every PDF/IES link; same as the loaded page).
+walk-through: name = h1; lines = h2 (e.g. "Vertical Mount, 4000-9000lm"); description = meta description; image = og:image (Lutron page og:image points at the Bluehost staging host rym.swq.mybluehost.me: keep, flag; fall back to first content img on rambusch.com);
+models = PDF/IES link text "NN MODEL.pdf" (strip NN, × -> x); docs = <a href=rambusch.com/wp-content/uploads/...pdf|.ies>; specs = h4 blocks Lumens / Physical / Trim / Finish / Electrical / Available Dimming.

@@ -1,0 +1,4 @@
+pass 6 urls. Sources: /sitemap.xml index -> sitemap_products_1 (6 products + home), sitemap_collections_1 (6: frontpage, accessories, downlights, vapor-barrier, new-construction-plates, downlights-and-accessories), sitemap_pages_1 (5 marketing pages), sitemap_blogs_1, sitemap_agentic_discovery; /fr/ mirrors = same handles.
+Sitemap vs listing: collections list the same 6 handles (downlights = omnia, solis, manta, manta-multi; accessories = vapor-barrier, new-construction-plates). No product finder; site search = Shopify search over the same 6.
+Variants (Shopify .js): OMNI 2, SOLIS 2, MANTA 4, MANTA MULTI 2 SKUs; Vapor Barrier 4 and New Construction Plates 2 variants with empty sku (models named in spec sheet titles: VAPOR-EX-1/2/3/5, CSP-4020/6020).
+Under 60 pages; split over 5 browsers per user decision 2026-12-13.

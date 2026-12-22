@@ -1,0 +1,71 @@
+{
+ "report": {
+  "site": "https://lumoscielo.com",
+  "pages": 2,
+  "unmatched_pages": [],
+  "variants": {
+   "family": {
+    "pages": 2,
+    "fields": {
+     "name": "2/2",
+     "image": "2/2"
+    }
+   }
+  },
+  "failing": {},
+  "missing_instructions": [],
+  "html_only": true,
+  "page_and_robots_requests": 0,
+  "stopped": "",
+  "unattempted": 0,
+  "families": {},
+  "parts_with_parent": 0,
+  "spec_sources": {
+   "none": 2
+  }
+ },
+ "results": [
+  {
+   "url": "https://lumoscielo.com/LumosCielo/",
+   "variant": "family",
+   "children_kind": null,
+   "fields": {
+    "name": [
+     "LumosBespoke Luminous Ceiling Panels"
+    ],
+    "image": [
+     "https://lumoscielo.com/img/LumosCieloGalleryImg1.webp"
+    ]
+   },
+   "trace": {
+    "name": [
+     "read ok"
+    ],
+    "image": [
+     "read ok"
+    ]
+   }
+  },
+  {
+   "url": "https://lumoscielo.com/LumosPerfo-Light/",
+   "variant": "family",
+   "children_kind": null,
+   "fields": {
+    "name": [
+     "LumosCielo™ LumosPerfo-Light: Modern Faux-Perforated Luminous Ceilings"
+    ],
+    "image": [
+     "https://lumoscielo.com/img/LumosPerfo-Light-Gallery-Img1.webp"
+    ]
+   },
+   "trace": {
+    "name": [
+     "read ok"
+    ],
+    "image": [
+     "read ok"
+    ]
+   }
+  }
+ ]
+}

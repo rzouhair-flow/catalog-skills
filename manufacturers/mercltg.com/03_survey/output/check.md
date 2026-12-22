@@ -1,0 +1,2 @@
+pass flagged: sku series (heading/JSON-LD series code e.g. MLS2 RECESSED, LM15; no orderable part number printed; checked lm15, mls2-suspended-surface, contour-mls)
+sample 30/30 product, 0 fetch failures; sku/name/category/image proven; spec_sheet hand route 30/30 (survey generic 22/30); installation/photometrics/drawing_cad/catalog partial; specs/manual/certificate/sds/lifecycle/etim not published. Blind check + 20-page check left to 05's 12 unseen.

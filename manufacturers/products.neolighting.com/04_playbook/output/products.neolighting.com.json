@@ -1,0 +1,147 @@
+{
+  "site": "https://products.neolighting.com",
+  "learned": "2026-12-11, neo ICM agent (sample gap-fill), rung 2: every page captured in the Playwright MCP browser (JS app: body data-init=familyInit, content from the site's own /ajax/ calls, never called directly) and replayed from cache. Shape after paclights.com playbook (one variant, CSS reads). Brands on one template: F-L Lighting (FCS_), Nuura (NUR_), NEO Poles (NEO_), PHOS (PHS_ configurator). Pages walked: FCS_FOCUS-BOLLARD, NUR_US-3013003, PHS_EY-RA, NEO_RSS, FCS_NYX-190-W, NUR_US-3041006, PHS_EYP-TA-SH-CR-EYP-TFR-CG1, NEO_DRA-5IN-3IN-POLE.",
+  "navigation": {
+    "start": [
+      "https://products.neolighting.com/brand.php?m=2",
+      "https://products.neolighting.com/brand.php?m=4",
+      "https://products.neolighting.com/brand.php?m=3",
+      "https://products.neolighting.com/category.php?c=758"
+    ],
+    "product_links": {
+      "do": "read",
+      "css": "a[href*=\"led-luminaire-details\"]",
+      "attr": "href",
+      "all": true
+    },
+    "instructions": "No sitemap (404). Brand menu pages (F-L m=2, Nuura m=4, NEO Poles m=3) and category pages (c=757/758/759; c=758 lists 360 PHOS pages) render tiles linking /led-luminaire-details?f=<code> after JS: 563 URLs. Needs a browser."
+  },
+  "variants": [
+    {
+      "name": "family",
+      "match": {
+        "url": "led-luminaire-details\\?f=",
+        "css": "#content .name-p"
+      },
+      "children_kind": "configurable",
+      "fields": {
+        "sku": {
+          "steps": [
+            {
+              "do": "read",
+              "css": "#content li.heading-sku span.heading-sku-txt"
+            }
+          ],
+          "instructions": "Configurator box under SPECIFICATIONS: the code on the heading line (li.heading-sku) above 'Select product number' / after 'SKU CONFIGURATOR', e.g. US7021 (F-L), 3041006 (Nuura), DRA-5IN-3IN (NEO Poles), EYP-TA-SH-CR (PHOS series code; full code built from selections).",
+          "verify": "equals the Product no / heading code the page prints",
+          "pitfalls": [
+            "PHOS: series code, not an orderable code",
+            "F-L: several Product no rows can be listed; the heading shows the selected one"
+          ],
+          "not_available_when": "PHOS and Nuura configurator pages with no default selection print no heading code (~20%)"
+        },
+        "name": {
+          "steps": [
+            {
+              "do": "read",
+              "css": "#content .name-p .txt",
+              "extract": "^(?:Poles & Accessories|Cluster Pendant|Ceiling Lamps|Stem Fitting|Floor Lamps|Table Lamps|Spare Parts|Wall Lamps|Downlights|Chandeliers|Post Tops|Pendants|Suspended|Catenary|Bollards|Surface|Wall)\\s+(.+)$"
+            }
+          ],
+          "instructions": "Title block top-left: small category line, then the product name (Nuura adds a finish line, e.g. 'Anoli 1 Medium Nordic Gold / Gold.'). Name = text after the category.",
+          "verify": "matches the title the page shows",
+          "pitfalls": [
+            "the category is inside the same block: strip it (a new category name needs adding to the extract list)"
+          ],
+          "not_available_when": "never seen"
+        },
+        "category": {
+          "steps": [
+            {
+              "do": "read",
+              "css": "#content div.hybrid-sub-group-name"
+            }
+          ],
+          "instructions": "Small line above the product name (Bollards, Pendants, Downlights, Poles & Accessories ...).",
+          "verify": "category word printed above the name",
+          "pitfalls": [],
+          "not_available_when": "never seen"
+        },
+        "image": {
+          "steps": [
+            {
+              "do": "read",
+              "css": "#content #slidermain-track img:not([src*=\"no-image\"]), #content .fam-ims img:not([src*=\"no-image\"])",
+              "attr": "src",
+              "all": true
+            }
+          ],
+          "instructions": "Main image slider (#slidermain-track) on F-L/Nuura pages; image box .fam-ims on PHOS pages. Record src URLs only.",
+          "verify": "image of this product",
+          "pitfalls": [
+            "/assets/no-image.png placeholder",
+            "thumbnails in 'PRODUCTS FROM SAME FAMILY' are other products"
+          ],
+          "not_available_when": "most Nuura and all NEO Poles pages render no main image"
+        },
+        "specs": {
+          "steps": [
+            {
+              "do": "read",
+              "css": "#content .fam-design-props-wrapper .design-props"
+            }
+          ],
+          "instructions": "SPECIFICATIONS block: rows of label (div.fdp-name) and options (div.fdp-opts): Dimensions, Light Source, CCT/Color, CRI, Watt, Lumens, Optics, Dimming, Power/Voltage, Certificates, Environment, Mounting Type.",
+          "verify": "spec rows of this product",
+          "pitfalls": [
+            "empty labels are printed for fields with no value"
+          ],
+          "not_available_when": "never seen"
+        },
+        "spec_sheet": {
+          "steps": [
+            {
+              "do": "read",
+              "css": "#content .fam-buttons-top-c a.prod-spec-url",
+              "attr": "href"
+            }
+          ],
+          "instructions": "Button 'GENERAL SPEC SHEET' under the title (a.prod-spec-url in .fam-buttons-top-c). Ignore 'SPEC SHEET' buttons under 'PRODUCTS FROM SAME FAMILY'. 'DOWNLOAD VARIANT SPEC SHEET' has no href. Record URL only.",
+          "verify": "sheet named for this product/family",
+          "pitfalls": [
+            "F-L sheets generated on product.focus-lighting.dk (specsheet-pdf?id=N)",
+            "Nuura on presscloud.com",
+            "PHOS on /downloads/specsheet/ (family-level sheet)"
+          ],
+          "not_available_when": "NEO Poles and some PHOS/Nuura pages"
+        },
+        "installation": {
+          "steps": [
+            {
+              "do": "read",
+              "css": "#content .fam-downloads-c a[href*=\"installationsheets\"]",
+              "attr": "href"
+            }
+          ],
+          "instructions": "DOWNLOADS box ('DOWNLOAD FILES' scrolls to it): link 'Installation' (PHOS, phos.co.uk installationsheets).",
+          "verify": "installation sheet link",
+          "pitfalls": [],
+          "not_available_when": "only PHOS pages"
+        },
+        "drawing_cad": {
+          "steps": [
+            {
+              "do": "read",
+              "css": "#content .fam-downloads-c a[href$=\".rvt\"]",
+              "attr": "href"
+            }
+          ],
+          "instructions": "DOWNLOADS box: link 'Revit' (.rvt on presscloud.com), Nuura pages.",
+          "verify": "Revit file link",
+          "pitfalls": [],
+          "not_available_when": "only Nuura pages"
+        }
+      }
+    }
+  ]
+}

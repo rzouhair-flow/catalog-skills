@@ -1,0 +1,609 @@
+{
+ "report": {
+  "site": "https://lfillumination.com",
+  "pages": 6,
+  "unmatched_pages": [],
+  "variants": {
+   "product": {
+    "pages": 6,
+    "fields": {
+     "name": "6/6",
+     "sku": "4/6",
+     "description": "6/6",
+     "category": "6/6",
+     "image": "6/6",
+     "specs": "6/6",
+     "spec_sheet": "6/6",
+     "installation": "6/6",
+     "photometry": "4/6",
+     "certificate": "1/6",
+     "catalog": "1/6"
+    }
+   }
+  },
+  "failing": {
+   "product.catalog": [
+    {
+     "page": "https://lfillumination.com/4-round-flat-8011-8021-9011-9021/p70",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    },
+    {
+     "page": "https://lfillumination.com/mf350-large-multiples-recessed/p317",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    },
+    {
+     "page": "https://lfillumination.com/tra20-/-tra32-lanie-3-trackhead/p300",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    }
+   ],
+   "product.certificate": [
+    {
+     "page": "https://lfillumination.com/alurpbm-alison-2-4-tall-pendant-cylinder/p501",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    },
+    {
+     "page": "https://lfillumination.com/mf350-large-multiples-recessed/p317",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    },
+    {
+     "page": "https://lfillumination.com/tra20-/-tra32-lanie-3-trackhead/p300",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    }
+   ],
+   "product.sku": [
+    {
+     "page": "https://lfillumination.com/ef-slot-trimless-drywall-recessed-slot-channel/p280",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    },
+    {
+     "page": "https://lfillumination.com/vav-vf300-trimless-downlight/p448",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    }
+   ],
+   "product.photometry": [
+    {
+     "page": "https://lfillumination.com/ef-slot-trimless-drywall-recessed-slot-channel/p280",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    },
+    {
+     "page": "https://lfillumination.com/vav-vf300-trimless-downlight/p448",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    }
+   ]
+  },
+  "missing_instructions": [],
+  "html_only": true,
+  "page_and_robots_requests": 0,
+  "stopped": "",
+  "unattempted": 0,
+  "families": {},
+  "parts_with_parent": 0,
+  "spec_sources": {
+   "linked_spec_sheet_unproven": 6
+  }
+ },
+ "results": [
+  {
+   "url": "https://lfillumination.com/4-round-flat-8011-8021-9011-9021/p70",
+   "variant": "product",
+   "children_kind": null,
+   "fields": {
+    "name": [
+     "4\" Round Flat"
+    ],
+    "sku": [
+     "8011, 8021, 9011, 9021"
+    ],
+    "description": [
+     "8011, 8021, 9011, 9021"
+    ],
+    "category": [
+     "VF100"
+    ],
+    "image": [
+     "https://lfillumination.com/images/products/vf100_round_flat_trim_fixed.jpg"
+    ],
+    "specs": [
+     "ROUND DOWNLIGHT Recessed adjustable or fixed downlight 4.50” round flat die-cast aluminum trim fixture 4.00” round flat die-cast aluminum trimless fixture Small 1.80” round aperture Accepts up to 2 or more optical accessories, dependent on lamp Ball catch retainer for easy trim insertion and removal Safety cable included Powder coat finish Special finishes available New construction or remodel housings available ADJUSTABLE FIXTURE - HOT AIMING 360º+ lockable horizontal rotation 0º-40º lockable vertical tilt aiming Tilt adjustment can be achieved while in operation WET LOCATION SHOWERLIGHT ALSO AVAILABLE Fixed only (not available with adjustable trims & trimless inserts Wet Location label Clear lens fully gasketed (diffused lens also available) AVAILABLE LAMP SOURCE (LAMPS NOT INCLUDED) Electrical Assembly included in housing CREE VALUDIM - WARM DIMMING TECHNOLOGY 12V MR16 50W max - Derate Labels Available LED Retrofit 15W max - Works with SORAA® WE ALSO CARRY HTTPS://LFILLUMINATION.COM/8012-8022-9012-9022-4-FLAT-SQUARE-DOWNLIGHT/P71 \">4\" FLAT SQUARE LED DOWNLIGHTS, HTTPS://LFILLUMINATION.COM/8411-8421-9411-9421-4-BEVELED-ROUND-DOWNLIGHT/P72 \">4\" BEVELED RECESSED ROUND LED DOWNLIGHTS AND HTTPS://LFILLUMINATION.COM/8412-8422-9412-9422-4-BEVELED-SQUARE-DOWNLIGHT/P73 \">4\" BEVELED RECESSED SQUARE LED DOWNLIGHTS."
+    ],
+    "spec_sheet": [
+     "https://lfillumination.com/files/specsheets/8011_Round-Flat_Fixed_Trim_LED.pdf",
+     "https://lfillumination.com/files/specsheets/8021_Round-Flat_Adjust_Trim_LED.pdf",
+     "https://lfillumination.com/files/specsheets/VFR-Trimmed-LED-Housing-Set.pdf",
+     "https://lfillumination.com/files/specsheets/9011_Round-Flat_Fixed_Trimless_LED.pdf",
+     "https://lfillumination.com/files/specsheets/9021_Round-Flat_Adjust_Trimless_LED.pdf",
+     "https://lfillumination.com/files/specsheets/VFR-Trimless-LED-Housing-Set.pdf",
+     "https://lfillumination.com/files/specsheets/8011_Round-Flat_Fixed_Trim_MR16.pdf",
+     "https://lfillumination.com/files/specsheets/8021_Round-Flat_Adjust_Trim_MR16.pdf",
+     "https://lfillumination.com/files/specsheets/VFR-T-MR16-Hsgs.pdf",
+     "https://lfillumination.com/files/specsheets/9011_Round-Flat_Fixed_Trimless_MR16.pdf",
+     "https://lfillumination.com/files/specsheets/9021_Round-Flat_Adjust_Trimless_MR16.pdf",
+     "https://lfillumination.com/files/specsheets/VFR-S-MR16-Hsgs.pdf",
+     "https://lfillumination.com/files/specsheets/VF100-SF350-Optical-Accessories_.pdf",
+     "https://lfillumination.com/files/specsheets/Emergency-Inverters.pdf"
+    ],
+    "installation": [
+     "https://lfillumination.com/files/installation/VF100_Housing-Trimmed_Install.pdf",
+     "https://lfillumination.com/files/installation/VF100_Housing-Trimless_Install.pdf",
+     "https://lfillumination.com/files/installation/L-Bar-Install.pdf",
+     "https://lfillumination.com/files/installation/VF100-VF150-Collar-Swap-Round.pdf",
+     "https://lfillumination.com/files/installation/VF100_Remodel_Housing-Trimmed_Install.pdf",
+     "https://lfillumination.com/files/installation/VF100_Remodel_Housing-Trimless_Install.pdf",
+     "https://lfillumination.com/files/installation/VF-Series-Power-Supply-Replacement.pdf"
+    ],
+    "photometry": [
+     "https://lfillumination.com/files/ies/8011_9011_IES_Files.zip"
+    ],
+    "certificate": [
+     "https://lfillumination.com/files/reports/LM79-8011-9011-11L-9030-N--835648.pdf"
+    ],
+    "catalog": []
+   },
+   "trace": {
+    "name": [
+     "read ok"
+    ],
+    "sku": [
+     "read ok"
+    ],
+    "description": [
+     "read ok"
+    ],
+    "category": [
+     "read ok"
+    ],
+    "image": [
+     "read ok"
+    ],
+    "specs": [
+     "read ok"
+    ],
+    "spec_sheet": [
+     "read ok"
+    ],
+    "installation": [
+     "read ok"
+    ],
+    "photometry": [
+     "read ok"
+    ],
+    "certificate": [
+     "read ok"
+    ],
+    "catalog": [
+     "read FAIL no matching HTML value"
+    ]
+   },
+   "spec_source": {
+    "source": "linked_spec_sheet_unproven",
+    "url": "https://lfillumination.com/files/specsheets/8011_Round-Flat_Fixed_Trim_LED.pdf"
+   }
+  },
+  {
+   "url": "https://lfillumination.com/alurpbm-alison-2-4-tall-pendant-cylinder/p501",
+   "variant": "product",
+   "children_kind": null,
+   "fields": {
+    "name": [
+     "ALURPBM"
+    ],
+    "sku": [
+     "ALURPBM"
+    ],
+    "description": [
+     "Alison 2.4” Tall Pendant Cylinder"
+    ],
+    "category": [
+     "ALISON Pendant"
+    ],
+    "image": [
+     "https://lfillumination.com/images/products/Alison_Tall_ALURPM_Product-Black.png",
+     "https://lfillumination.com/images/products/Alison_Tall_ALURPM_Product-White-Black.png",
+     "https://lfillumination.com/images/products/Alison_Tall_ALURPM_Product-White.png"
+    ],
+    "specs": [
+     "2.4” diameter direct-indirect cylinder pendant Die cast aluminum housing TIR Optics Fully integral LED driver M-5” Canopy Powder coat finish LED SOURCE CREE (92 CRI) 2700K, 3000K, 3500K, and 4000K 22°, 30°, and 40° beam spreads Field replaceable optics available Will accept 2 media accessories ELECTRICAL Fully integral LED driver Phase dimmable power supply MOUNTING Surface canopy with 6’ adjustable cable and hardware supplied LABELS Suitable for dry and damp locations"
+    ],
+    "spec_sheet": [
+     "https://lfillumination.com/files/specsheets/Alison-ALURPBM-Tall-Pendant-5-Inch-Canopy-LF.pdf"
+    ],
+    "installation": [
+     "https://lfillumination.com/files/installation/Alison_Pendant-Install_monopoint.pdf"
+    ],
+    "photometry": [
+     "https://lfillumination.com/files/ies/LF-Alison-IES-Files.zip"
+    ],
+    "certificate": [],
+    "catalog": [
+     "https://lfillumination.com/files/brochures/LF_Alison_Cylinders_Brochure.pdf"
+    ]
+   },
+   "trace": {
+    "name": [
+     "read ok"
+    ],
+    "sku": [
+     "read ok"
+    ],
+    "description": [
+     "read ok"
+    ],
+    "category": [
+     "read ok"
+    ],
+    "image": [
+     "read ok"
+    ],
+    "specs": [
+     "read ok"
+    ],
+    "spec_sheet": [
+     "read ok"
+    ],
+    "installation": [
+     "read ok"
+    ],
+    "photometry": [
+     "read ok"
+    ],
+    "certificate": [
+     "read FAIL no matching HTML value"
+    ],
+    "catalog": [
+     "read ok"
+    ]
+   },
+   "spec_source": {
+    "source": "linked_spec_sheet_unproven",
+    "url": "https://lfillumination.com/files/specsheets/Alison-ALURPBM-Tall-Pendant-5-Inch-Canopy-LF.pdf"
+   }
+  },
+  {
+   "url": "https://lfillumination.com/mf350-large-multiples-recessed/p317",
+   "variant": "product",
+   "children_kind": null,
+   "fields": {
+    "name": [
+     "MF350"
+    ],
+    "sku": [
+     "MF350"
+    ],
+    "description": [
+     "Large Multiples Recessed"
+    ],
+    "category": [
+     "MULTIFORMS RECESSED"
+    ],
+    "image": [
+     "https://lfillumination.com/images/products/MN350_large_3lt_trim.jpg",
+     "https://lfillumination.com/images/products/MN350_large_3lt_trimless.jpg"
+    ],
+    "specs": [
+     "Recessed Multilamp accent / downlight - large size One, Two, Three, or Four Light Configurations All steel 18GA construction with powder coat finish Vent holes for cooler operating temperature Trim features deep sleeve to conceal inner components LED SOURCE Field-replaceable integral LED module Field-changeable optic CREE Accepts up to 2 or more optical accessories DOUBLE GIMBAL STANDARD WITH OPTIONAL SINGLE GIMBAL FLUSH YOKE, REGRESSED YOKE OR ADJUSTING RETRACTABLE YOKE ELECTRICAL Integral LED driver Electrical wiring compartment integrated into housing construction Thermal protection Easy maintenance access through ceiling opening Rated for through-branch wiring Dimmable MOUNTING Butterfly brackets for commercial installation in drywall, wood, stone, acoustic tile, or other ceiling types Heavy -Duty L-Bars™ hanger bar system ordered separately LF #LBARS4PK Continuously variable plate adjusts for 1/2” through 1.0” ceilings LABELS Suitable for damp location"
+    ],
+    "spec_sheet": [
+     "https://lfillumination.com/files/specsheets/MN31DNS-1-Light-Trimless.pdf",
+     "https://lfillumination.com/files/specsheets/MN32DNS-2-Light-Trimless.pdf",
+     "https://lfillumination.com/files/specsheets/MN33DNS-3-Light-Trimless.pdf",
+     "https://lfillumination.com/files/specsheets/MN34DNS-4-Light-Trimless.pdf",
+     "https://lfillumination.com/files/specsheets/MN31DN-T-CREE-050120.pdf",
+     "https://lfillumination.com/files/specsheets/MN32DNT-2-Light-Trimmed.pdf",
+     "https://lfillumination.com/files/specsheets/MN33DN-T-CREE-050120.pdf",
+     "https://lfillumination.com/files/specsheets/MN34DNT-4-Light-Trimmed.pdf",
+     "https://lfillumination.com/files/specsheets/Large-Optics.pdf",
+     "https://lfillumination.com/files/specsheets/L-Bars.pdf",
+     "https://lfillumination.com/files/specsheets/Emergency-Inverters.pdf"
+    ],
+    "installation": [
+     "https://lfillumination.com/files/installation/MF350-Installation.pdf",
+     "https://lfillumination.com/files/installation/L-Bar-Installation.pdf"
+    ],
+    "photometry": [
+     "https://lfillumination.com/files/ies/MF350-Large-IES-Files.zip"
+    ],
+    "certificate": [],
+    "catalog": []
+   },
+   "trace": {
+    "name": [
+     "read ok"
+    ],
+    "sku": [
+     "read ok"
+    ],
+    "description": [
+     "read ok"
+    ],
+    "category": [
+     "read ok"
+    ],
+    "image": [
+     "read ok"
+    ],
+    "specs": [
+     "read ok"
+    ],
+    "spec_sheet": [
+     "read ok"
+    ],
+    "installation": [
+     "read ok"
+    ],
+    "photometry": [
+     "read ok"
+    ],
+    "certificate": [
+     "read FAIL no matching HTML value"
+    ],
+    "catalog": [
+     "read FAIL no matching HTML value"
+    ]
+   },
+   "spec_source": {
+    "source": "linked_spec_sheet_unproven",
+    "url": "https://lfillumination.com/files/specsheets/MN31DNS-1-Light-Trimless.pdf"
+   }
+  },
+  {
+   "url": "https://lfillumination.com/tra20-/-tra32-lanie-3-trackhead/p300",
+   "variant": "product",
+   "children_kind": null,
+   "fields": {
+    "name": [
+     "TRA20 / TRA32"
+    ],
+    "sku": [
+     "TRA20 / TRA32"
+    ],
+    "description": [
+     "Lanie 3\" Trackhead"
+    ],
+    "category": [
+     "LANIE Track"
+    ],
+    "image": [
+     "https://lfillumination.com/images/products/LANIE_track_white.jpg"
+    ],
+    "specs": [
+     "3.00” diameter cylinder shaped trackhead 0° - 90° vertical tilting / 360º horizontal rotation Constant friction Die cast aluminum housing LED optical grade reflector (TIR for TRA32) Powder coat finish LED SOURCE CREE ValuDIM™ Warm dimming Field replaceable optics available Thru ventilation passively cooled thermal management ELECTRICAL Fully integral LED driver Phase dimmable power supply 1, 2 or 3 circuit track compatible MOUNTING Compatible with Halo®, Juno®, Global®, GES track, Global® XTS track, Global® TEK track, or Global® HTEK track LABELS Suitable for dry location"
+    ],
+    "spec_sheet": [
+     "https://lfillumination.com/files/specsheets/TRA20B-LANIE-QS-Trackhead.pdf",
+     "https://lfillumination.com/files/specsheets/TRA32A-Lanie-Series-TIR.pdf",
+     "https://lfillumination.com/files/specsheets/TRA32B-Lanie-Series-TIR.pdf",
+     "https://lfillumination.com/files/specsheets/TRA20B-LANIE-QS-Optics.pdf"
+    ],
+    "installation": [
+     "https://lfillumination.com/files/installation/Adapter-GES-66.pdf",
+     "https://lfillumination.com/files/installation/GES-Adapter-Install.pdf",
+     "https://lfillumination.com/files/installation/Track-TEK-installation-1.pdf",
+     "https://lfillumination.com/files/installation/Adapter-HTEK-100.pdf",
+     "https://lfillumination.com/files/installation/Adapter-multi-GA-100.pdf",
+     "https://lfillumination.com/files/installation/TEK_XTEK_Adapter_Install.pdf"
+    ],
+    "photometry": [
+     "https://lfillumination.com/files/ies/LF-Illumination-TRA32-Photometry.zip",
+     "https://lfillumination.com/files/ies/TRA20B-IES-Multipliers.zip",
+     "https://lfillumination.com/files/ies/TRA20-IES-Files.zip"
+    ],
+    "certificate": [],
+    "catalog": []
+   },
+   "trace": {
+    "name": [
+     "read ok"
+    ],
+    "sku": [
+     "read ok"
+    ],
+    "description": [
+     "read ok"
+    ],
+    "category": [
+     "read ok"
+    ],
+    "image": [
+     "read ok"
+    ],
+    "specs": [
+     "read ok"
+    ],
+    "spec_sheet": [
+     "read ok"
+    ],
+    "installation": [
+     "read ok"
+    ],
+    "photometry": [
+     "read ok"
+    ],
+    "certificate": [
+     "read FAIL no matching HTML value"
+    ],
+    "catalog": [
+     "read FAIL no matching HTML value"
+    ]
+   },
+   "spec_source": {
+    "source": "linked_spec_sheet_unproven",
+    "url": "https://lfillumination.com/files/specsheets/TRA20B-LANIE-QS-Trackhead.pdf"
+   }
+  },
+  {
+   "url": "https://lfillumination.com/ef-slot-trimless-drywall-recessed-slot-channel/p280",
+   "variant": "product",
+   "children_kind": null,
+   "fields": {
+    "name": [
+     "EF Slot - Trimless Drywall"
+    ],
+    "sku": [],
+    "description": [
+     "Recessed Slot Channel"
+    ],
+    "category": [
+     "EF Slot Housing"
+    ],
+    "image": [
+     "https://lfillumination.com/images/products/en4_knife_trimless.jpg"
+    ],
+    "specs": [
+     "4\", 5\" or 6\" slot opening Extruded aluminum trimless edge Fabricated housing Single section or continuous channel (multiple joined section configurations) Empty channel for EF Accent applications or Multiples version with fixed position adjustable heads Options for ancillary system components (Fire Sprinkler, Security, HVAC, AV, Network, OC Sensor, etc.) 90º \"L\", \"T\", & \"X\" connectors Flat or horseshoe type end caps CHECK OUT OUR HTTPS://LFILLUMINATION.COM/EF-SLOT-INCOGNITO-TRIMLESS-DRYWALL-SLOT-CHANNEL/P446 \">INCOGNITO TRIMLESS DRYWALL SLOT LIGHTS, HTTPS://LFILLUMINATION.COM/EF-SLOT-SOLID-CEILING-RECESSED-SLOT-CHANNEL/P445 \">RECESSED CEILING SLOT LIGHTING FROM THE SLOT LIGHTING COLLECTION AND OUR HTTPS://LFILLUMINATION.COM/EF-STRAIGHT-EDGE-ASYMMETRIC-LED-COVE/P432 \">STRAIGHT-EDGE COVE LIGHTS FROM EF COVE."
+    ],
+    "spec_sheet": [
+     "https://lfillumination.com/files/specsheets/EF4BNS-4-22-Channel.pdf",
+     "https://lfillumination.com/files/specsheets/EF4CNS-5-22-Channel.pdf",
+     "https://lfillumination.com/files/specsheets/EF4DNS-6-Inch-Channel.pdf",
+     "https://lfillumination.com/files/specsheets/EF400-B-SIZE-Multiple-Spec.pdf",
+     "https://lfillumination.com/files/specsheets/EF4BNS-MULTIPLES-OPTICS.pdf",
+     "https://lfillumination.com/files/specsheets/EF400-C-SIZE-Multiples.pdf",
+     "https://lfillumination.com/files/specsheets/EF4CNS-MULTIPLES-OPTICS.pdf"
+    ],
+    "installation": [
+     "https://lfillumination.com/files/installation/EF400-Channel-Installation-Overview.pdf"
+    ],
+    "photometry": [],
+    "certificate": [],
+    "catalog": []
+   },
+   "trace": {
+    "name": [
+     "read ok"
+    ],
+    "sku": [
+     "read FAIL no matching HTML value"
+    ],
+    "description": [
+     "read ok"
+    ],
+    "category": [
+     "read ok"
+    ],
+    "image": [
+     "read ok"
+    ],
+    "specs": [
+     "read ok"
+    ],
+    "spec_sheet": [
+     "read ok"
+    ],
+    "installation": [
+     "read ok"
+    ],
+    "photometry": [
+     "read FAIL no matching HTML value"
+    ],
+    "certificate": [
+     "read FAIL no matching HTML value"
+    ],
+    "catalog": [
+     "read FAIL no matching HTML value"
+    ]
+   },
+   "spec_source": {
+    "source": "linked_spec_sheet_unproven",
+    "url": "https://lfillumination.com/files/specsheets/EF4BNS-4-22-Channel.pdf"
+   }
+  },
+  {
+   "url": "https://lfillumination.com/vav-vf300-trimless-downlight/p448",
+   "variant": "product",
+   "children_kind": null,
+   "fields": {
+    "name": [
+     "VAV VF300 Trimless Downlight"
+    ],
+    "sku": [],
+    "description": [
+     "[short_desc]"
+    ],
+    "category": [
+     "A/V Products"
+    ],
+    "image": [
+     "https://lfillumination.com/images/products/VF300_square.jpg",
+     "https://lfillumination.com/images/products/VF300_square-adjust_installed.png",
+     "https://lfillumination.com/images/products/VF300_round.jpg",
+     "https://lfillumination.com/images/products/VF300_square_installed.png"
+    ],
+    "specs": [
+     "TRIMLESS DOWNLIGHT Housing of all steel construction White powder coat finish 4.00” dia. x 2.25” deep aperture of precast plaster LED SOURCE Field-replaceable integral LED module Field-changeable optic Optional sunset dimming MR16 SOURCE 12V MR16 50W max - Derate Labels Available LED Retrofit 15W max - Works with SORAA® Accepts up to 2 or more optical accessories, dependent on lamp ELECTRICAL Field-replaceable integral power supply Electrical wiring compartment integrated into housing construction Internal thermal protection Easy maintenance access through ceiling opening Rated for through-branch wiring Optional dimming MOUNTING Butterfly brackets for commercial installation in drywall and other mud in ceiling types Perforated plate adjusts for 1/2”, 5/8”, 3/4” & 1.0” ceiling thickness Includes heavy-duty L-Bars™ hanger bar system for residential installation LABELS Suitable for damp location IC rated / Air-Tight / Title 24 Compliant"
+    ],
+    "spec_sheet": [
+     "https://lfillumination.com/files/specsheets/VF300-VAV-VF3R-1BA-S-LumaTUNE-spec.pdf",
+     "https://lfillumination.com/files/specsheets/VF300-VAV-VF3S-1BA-S-LumaTUNE-spec.pdf",
+     "https://lfillumination.com/files/specsheets/Hanger-Bars.pdf",
+     "https://lfillumination.com/files/specsheets/Emergency-Inverters.pdf"
+    ],
+    "installation": [
+     "https://lfillumination.com/files/installation/VF300_Series_Installation_Instruction.pdf",
+     "https://lfillumination.com/files/installation/L-Bar_Install.pdf"
+    ],
+    "photometry": [],
+    "certificate": [],
+    "catalog": []
+   },
+   "trace": {
+    "name": [
+     "read ok"
+    ],
+    "sku": [
+     "read FAIL no matching HTML value"
+    ],
+    "description": [
+     "read ok"
+    ],
+    "category": [
+     "read ok"
+    ],
+    "image": [
+     "read ok"
+    ],
+    "specs": [
+     "read ok"
+    ],
+    "spec_sheet": [
+     "read ok"
+    ],
+    "installation": [
+     "read ok"
+    ],
+    "photometry": [
+     "read FAIL no matching HTML value"
+    ],
+    "certificate": [
+     "read FAIL no matching HTML value"
+    ],
+    "catalog": [
+     "read FAIL no matching HTML value"
+    ]
+   },
+   "spec_source": {
+    "source": "linked_spec_sheet_unproven",
+    "url": "https://lfillumination.com/files/specsheets/VF300-VAV-VF3R-1BA-S-LumaTUNE-spec.pdf"
+   }
+  }
+ ]
+}

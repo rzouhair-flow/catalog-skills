@@ -1,0 +1,19 @@
+{
+ "host": "legrand.us",
+ "gap_urls": 3697,
+ "loaded": 2676,
+ "filled_urls": {
+  "image": 1390,
+  "spec": 1369,
+  "desc": 927,
+  "cls": 0,
+  "feat": 1570
+ },
+ "filled_products": {
+  "image": 1535,
+  "spec": 1407,
+  "desc": 1058,
+  "cls": 0,
+  "feat": 1711
+ }
+}

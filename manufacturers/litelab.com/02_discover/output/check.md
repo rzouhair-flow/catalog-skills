@@ -1,0 +1,1 @@
+pass 163 urls (sitemap_sections_5_0.xml 163 = /products?page=1..11 listing 163, identical sets; 15 per page, page 11 = 13). Category pages /products/{surface-fixtures,recessed-fixtures,power-distribution} and their filter facets are listings, not products. No site search or product finder beyond the listing filters. 65 /projects pages = case studies (not products).

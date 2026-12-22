@@ -1,0 +1,539 @@
+{
+ "site": "https://idealelectricalinc.com",
+ "surveyed": "2026-12-20",
+ "sample_size": 30,
+ "fetch_failures": {},
+ "product_url_marker": "/product/",
+ "page_kinds": {
+  "product": 30
+ },
+ "not_product_pages": {},
+ "family_pages": {
+  "count": 0,
+  "of": 30,
+  "examples": {}
+ },
+ "page_type": "server_html",
+ "document_sections_seen": [
+  "Key Specifications",
+  "Resources",
+  "Sales &amp; Support",
+  "More product specifications"
+ ],
+ "site_furniture_documents": [
+  "https://p1.aprimocdn.net/idealindustries/6e289321-c157-4a3a-98ad-b3f000736e23/ap-web_legal-and-compliance_us_en_corporate-responsibility-report_Original%20file.pdf",
+  "https://p1.aprimocdn.net/idealindustries/f08eab4e-8ad5-445b-a234-b3f000736dd0/ap-web_legal-and-compliance_us_en_Slavery_Human_Trafficking_and_Child_Exploitation__Statement_for_FY_2025_Original%20file.pdf"
+ ],
+ "site_furniture_routes": [],
+ "fields": {
+  "sku": {
+   "routes": [
+    {
+     "type": "css",
+     "how": "span.ps-widget-sku-value",
+     "proof": "30/30",
+     "status": "proven",
+     "examples": [
+      {
+       "page": "https://idealelectricalinc.com/product/adjustable-torque-screwdriver/",
+       "value": "35-937"
+      },
+      {
+       "page": "https://idealelectricalinc.com/product/linearx-3-compression-tool/",
+       "value": "33-632"
+      },
+      {
+       "page": "https://idealelectricalinc.com/product/9-16-carbon-steel-cable-staples/?sku=BCS2-5",
+       "value": "BCS2-5"
+      }
+     ]
+    },
+    {
+     "type": "json_ld",
+     "how": "Product.sku",
+     "proof": "17/30",
+     "status": "partial",
+     "examples": [
+      {
+       "page": "https://idealelectricalinc.com/product/adjustable-torque-screwdriver/",
+       "value": "35-937"
+      },
+      {
+       "page": "https://idealelectricalinc.com/product/linearx-3-compression-tool/",
+       "value": "33-632"
+      }
+     ]
+    }
+   ],
+   "coverage": "30/30",
+   "status": "proven",
+   "browser_instructions": "Read the printed SKU line below the option selector / short description: 'SKU: <CODE>' in span.ps-widget-sku-value. Server-side PHP pre-selects the ?sku= variant.",
+   "verify": "equals the code printed next to 'SKU:' on the page (and matches ?sku= query param when present), never the underscored parent group slug from JSON-LD",
+   "pitfalls": [
+    "JSON-LD Product.sku and dataLayer item_id return the parent group slug (e.g. 9_16_Carbon_Steel_Cable_Staples, Tri_Bore_Carbide_Tipped_Hole_Saw) on variable ?sku= pages instead of the orderable SKU",
+    "Related Products cards also contain span.sku elements; scope strictly to span.ps-widget-sku-value"
+   ],
+   "not_available_when": "never seen on sample"
+  },
+  "name": {
+   "routes": [
+    {
+     "type": "json_ld",
+     "how": "Product.name",
+     "proof": "30/30",
+     "status": "proven",
+     "examples": [
+      {
+       "page": "https://idealelectricalinc.com/product/adjustable-torque-screwdriver/",
+       "value": "Adjustable Torque Screwdriver"
+      },
+      {
+       "page": "https://idealelectricalinc.com/product/linearx-3-compression-tool/",
+       "value": "LinearX® 3 Compression Tool"
+      },
+      {
+       "page": "https://idealelectricalinc.com/product/9-16-carbon-steel-cable-staples/?sku=BCS2-5",
+       "value": "9/16\" Carbon Steel Cable Staples"
+      }
+     ]
+    },
+    {
+     "type": "css",
+     "how": "h1",
+     "proof": "30/30",
+     "status": "proven",
+     "examples": [
+      {
+       "page": "https://idealelectricalinc.com/product/adjustable-torque-screwdriver/",
+       "value": "Adjustable Torque Screwdriver"
+      },
+      {
+       "page": "https://idealelectricalinc.com/product/linearx-3-compression-tool/",
+       "value": "LinearX ®  3 Compression Tool"
+      },
+      {
+       "page": "https://idealelectricalinc.com/product/9-16-carbon-steel-cable-staples/?sku=BCS2-5",
+       "value": "9/16″ Carbon Steel Cable Staples"
+      }
+     ]
+    }
+   ],
+   "coverage": "30/30",
+   "status": "proven",
+   "browser_instructions": "",
+   "verify": "value present and belongs to this product",
+   "pitfalls": [],
+   "not_available_when": ""
+  },
+  "category": {
+   "routes": [
+    {
+     "type": "css",
+     "how": "nav.woocommerce-breadcrumb a[href*=\"/product-category/\"]",
+     "proof": "30/30",
+     "status": "proven",
+     "examples": [
+      {
+       "page": "https://idealelectricalinc.com/product/adjustable-torque-screwdriver/",
+       "value": "Hand Tools > Fastening Tools & Bits > Precision & Specialty Drivers"
+      },
+      {
+       "page": "https://idealelectricalinc.com/product/linearx-3-compression-tool/",
+       "value": "Hand Tools > Datacom & Low-Voltage Tools > Compression Tools"
+      },
+      {
+       "page": "https://idealelectricalinc.com/product/9-16-carbon-steel-cable-staples/?sku=BCS2-5",
+       "value": "Supplies > Staples & Cable Clamps"
+      }
+     ]
+    },
+    {
+     "type": "json_ld",
+     "how": "BreadcrumbList",
+     "proof": "30/30",
+     "status": "proven",
+     "examples": [
+      {
+       "page": "https://idealelectricalinc.com/product/adjustable-torque-screwdriver/",
+       "value": "Shop > Hand Tools > Fastening Tools & Bits > Precision & Specialty Drivers > Adjustable Torque Screwdriver"
+      }
+     ]
+    }
+   ],
+   "coverage": "30/30",
+   "status": "proven",
+   "browser_instructions": "Read category links inside nav.woocommerce-breadcrumb excluding Home and Shop.",
+   "verify": "the page breadcrumb categories, without Home/Shop/product title",
+   "pitfalls": [],
+   "not_available_when": "never seen"
+  },
+  "description": {
+   "routes": [
+    {
+     "type": "css",
+     "how": ".wp-block-accordion-item:has(.wp-block-accordion-heading__toggle-title:-soup-contains(\"Details\")) .wp-block-accordion-panel",
+     "proof": "30/30",
+     "status": "proven",
+     "examples": [
+      {
+       "page": "https://idealelectricalinc.com/product/clamp-meter-400a-ac-trms-w-ncvt-temp/",
+       "value": "The IDEAL® Clamp Meter (model 61-737) is a reliable tool perfect for professionals who need accuracy."
+      },
+      {
+       "page": "https://idealelectricalinc.com/product/line-package-1/?sku=31-480",
+       "value": "IDEAL® Line Packages offer a seamless solution for cable installation with their one-piece pull line"
+      }
+     ]
+    },
+    {
+     "type": "css",
+     "how": "p.wp-block-post-excerpt__excerpt",
+     "proof": "29/30",
+     "status": "proven",
+     "examples": [
+      {
+       "page": "https://idealelectricalinc.com/product/clamp-meter-400a-ac-trms-w-ncvt-temp/",
+       "value": "0–400A AC | 0–600V AC/DC measurement"
+      }
+     ]
+    }
+   ],
+   "coverage": "30/30",
+   "status": "proven",
+   "browser_instructions": "Read the 'Details' accordion panel under 'Detailed information' (open by default; contains full prose paragraph plus feature bullets). Short tagline lives in p.wp-block-post-excerpt__excerpt under h1 (29/30).",
+   "verify": "prose + feature bullets describing this product",
+   "pitfalls": [
+    "short excerpt p.wp-block-post-excerpt__excerpt is absent on 1/30 pages (line-package-1/?sku=31-480); Details accordion is 30/30"
+   ],
+   "not_available_when": "never seen"
+  },
+  "image": {
+   "routes": [
+    {
+     "type": "css",
+     "how": ".woocommerce-product-gallery__image a@href",
+     "proof": "30/30",
+     "status": "proven",
+     "examples": [
+      {
+       "page": "https://idealelectricalinc.com/product/adjustable-torque-screwdriver/",
+       "value": "https://p1.aprimocdn.net/idealindustries/790d18fc-17de-403b-b674-b3f00074e024/ied-web_product-assets_hand-tools_screwdrivers-nut-drivers-bits_product-shots_Screwdriver35-937AdjustableTorque_WordPress%20Large.jpg?width=2048&fit=bounds&height=2048&format=auto&quality=82"
+      },
+      {
+       "page": "https://idealelectricalinc.com/product/clamp-meter-400a-ac-trms-w-ncvt-temp/",
+       "value": "https://p1.aprimocdn.net/idealindustries/76349b9c-6fd7-4efb-9a28-b3f0007522c3/ied-web_product-assets_test-measurement_clamp-fork-meters_product-shots_61-737ProductFront_WordPress%20Large.jpg?width=2048&fit=bounds&height=2048&format=auto&quality=82"
+      }
+     ]
+    },
+    {
+     "type": "json_ld",
+     "how": "Product.image",
+     "proof": "30/30",
+     "status": "proven",
+     "examples": [
+      {
+       "page": "https://idealelectricalinc.com/product/adjustable-torque-screwdriver/",
+       "value": "https://idealelectricalinc.com/image-proxy/48350e18953bd3ba/aHR0cHM6Ly9wMS5hcHJpbW9jZG4ubmV0L2lkZWFsaW5kdXN0cmllcy83OTBkMThmYy0xN2RlLTQwM2ItYjY3NC1iM2YwMDA3NGUw"
+      }
+     ]
+    }
+   ],
+   "coverage": "30/30",
+   "status": "proven",
+   "browser_instructions": "Read href from .woocommerce-product-gallery__image a (direct 2048px p1.aprimocdn.net product photos, all gallery shots). No og:image meta tag on site.",
+   "verify": "a p1.aprimocdn.net/idealindustries/ product photo URL, not a logo or placeholder",
+   "pitfalls": [
+    "No og:image meta tag is published; JSON-LD Product.image wraps the same image behind /image-proxy/..., whereas gallery a@href gives the direct Aprimo CDN URL",
+    "Related Products cards also contain Aprimo 600px images; scope strictly to .woocommerce-product-gallery__image a"
+   ],
+   "not_available_when": "never seen"
+  },
+  "specs": {
+   "routes": [
+    {
+     "type": "css",
+     "how": "dl.wp-block-tenup-dl .wp-block-tenup-dl-item (dt + dd)",
+     "proof": "30/30",
+     "status": "proven",
+     "examples": [
+      {
+       "page": "https://idealelectricalinc.com/product/clamp-meter-400a-ac-trms-w-ncvt-temp/",
+       "value": "21 pairs (Key Specifications + More product specifications)"
+      },
+      {
+       "page": "https://idealelectricalinc.com/product/adjustable-torque-screwdriver/",
+       "value": "5 pairs (Warranty, Insulated, Impact Rated, Color, Screwdriver Tip Type)"
+      },
+      {
+       "page": "https://idealelectricalinc.com/product/yellow-77-wire-pulling-lubricant/?sku=31-355",
+       "value": "1 pair (Warranty: Limited 90 Day)"
+      }
+     ]
+    }
+   ],
+   "coverage": "30/30",
+   "status": "proven",
+   "browser_instructions": "Read every <div class='wp-block-tenup-dl-item'> (dt label, dd value) inside dl.wp-block-tenup-dl under 'Key Specifications' and inside the collapsed <details class='wp-block-details'> ('More product specifications')—all pairs are present in static HTML without clicking.",
+   "verify": "key/value pairs belonging to this product (1 to 21 pairs per page); on ?sku= pages also note the selected option in .ps-widget-title + label[for=<sku>]",
+   "pitfalls": [
+    "site_survey counted only 16/30 because its heuristic requires >=5 pairs; all 30/30 pages have 1-21 pairs in dl.wp-block-tenup-dl",
+    "On multi-variant ?sku= pages, the distinguishing variant attribute (e.g. Hole Diameter, Volume, Qty) lives in #ps-widget-container (.ps-widget-title + checked radio label), not inside dl.wp-block-tenup-dl"
+   ],
+   "not_available_when": "never seen on sample"
+  },
+  "spec_sheet": {
+   "routes": [
+    {
+     "type": "css",
+     "how": "p.ideal-product-downloads__section-title:-soup-contains(\"Sell Sheet\") + ul a@href, p.ideal-product-downloads__section-title:-soup-contains(\"Spec Sheet\") + ul a@href",
+     "proof": "8/30",
+     "status": "partial",
+     "examples": [
+      {
+       "page": "https://idealelectricalinc.com/product/clamp-meter-400a-ac-trms-w-ncvt-temp/",
+       "value": "https://p1.aprimocdn.net/idealindustries/cd5f35a9-8ecb-4ded-9928-b3f0007523e0/ied-web_product-assets_test-measurement_clamp-fork-meters_resources_P-6049%20ClampForkMeter%20SS_Original%20file.pdf"
+      },
+      {
+       "page": "https://idealelectricalinc.com/product/cat6a-6-feed-thru-rj45-connectors-large-diameter/?sku=85-384",
+       "value": "https://p1.aprimocdn.net/idealindustries/4aeaa49c-9342-4d3d-a4f3-b3f00074a1eb/ied-web_product-assets_datacom_connectors_rj45-connectors_resources_P-6025_CAT6A_6_5e_FT_SS_Original%20file.pdf"
+      },
+      {
+       "page": "https://idealelectricalinc.com/product/square-insert-bit-2/",
+       "value": "https://p1.aprimocdn.net/idealindustries/1c75bf48-6f5f-4dd1-8505-b3f00074dd7d/ied-web_product-assets_hand-tools_screwdrivers-nut-drivers-bits_bits_resources_Bits%20Sell%20Sheet_Original%20file.pdf"
+      }
+     ],
+     "label_variants": [
+      "Clamp Meters – Sell Sheet",
+      "Feed-Thru RJ45 Connectors CAT6a/6/5e – Sell Sheet",
+      "Grounding Products – Sell Sheet",
+      "Screwdriver Bits & Accessories – Sell Sheet",
+      "Lighting Installation Kit – Sell Sheet",
+      "Compression Connector Installation Solutions – Sell Sheet",
+      "Professional Electrician's Pliers Brochure"
+     ]
+    }
+   ],
+   "coverage": "8/30",
+   "status": "partial",
+   "browser_instructions": "Under 'Detailed information' -> 'Resources' accordion (all links are already in static HTML), look for subsection heading p.ideal-product-downloads__section-title 'Sell Sheets' (or 'Spec Sheets' if present) and take every <a href> in its immediately following <ul>. Do not take footer Corporate Responsibility / Human Rights PDFs or SDS/Instructions.",
+   "verify": "PDF on p1.aprimocdn.net/idealindustries/ listed under Resources -> Sell Sheets (or Spec Sheets)",
+   "pitfalls": [
+    "IDEAL labels its product sheets 'Sell Sheets' (not 'Spec Sheets'), so site_survey returned 0/30 and misclassified 3 Sell Sheets with 'Installation' in their title under installation",
+    "About 73% of gap sample pages (22/30) publish no Sell Sheet (17/30 have no Resources accordion at all; 5/30 have only Catalogs, Charts, or SDS)",
+    "Some Catalogs entries (e.g. Lockout / Tagout Products – Catalog -> P-2734_LOTO_SellSheet_Original file.pdf) are filed under Catalogs by the site; routed under catalog field"
+   ],
+   "not_available_when": "about 73% of products (22/30 on sample) have no Sell Sheet / Spec Sheet link on the page"
+  },
+  "installation": {
+   "routes": [
+    {
+     "type": "css",
+     "how": ".wp-block-accordion-item:has(.wp-block-accordion-heading__toggle-title:-soup-contains(\"Instructions\")) .wp-block-accordion-panel a@href",
+     "proof": "3/30",
+     "status": "partial",
+     "examples": [
+      {
+       "page": "https://idealelectricalinc.com/product/linearx-3-compression-tool/",
+       "value": "https://p1.aprimocdn.net/idealindustries/143b5f0b-b58e-432e-82e6-b3f00074a7b4/ied-web_product-assets_datacom_tools_compression_instructions_LinearX%20Adjustment%20Instructions_Original%20file.pdf"
+      },
+      {
+       "page": "https://idealelectricalinc.com/product/bi-metal-hole-saw-8-piece-kit/",
+       "value": "https://p1.aprimocdn.net/idealindustries/d8f7cb1e-ee8a-4621-8d90-b3f0007500db/ied-web_product-assets_resources_Bi-Metal-Hole-Saw-Instructions1_Original%20file.pdf"
+      },
+      {
+       "page": "https://idealelectricalinc.com/product/clamp-meter-400a-ac-trms-w-ncvt-temp/",
+       "value": "https://p1.aprimocdn.net/idealindustries/5af4c668-c624-44be-b12f-b3f00075219d/ied-web_product-assets_test-measurement_clamp-fork-meters_instructions_61-737-400A-AC-Clamp-Meter-Instructions_Original%20file.pdf"
+      }
+     ],
+     "label_variants": [
+      "LinearX® 3-Piece Compression Tool – Instructions",
+      "Right Angle Compression Connector Termination and Tool Adjustment – Instructions",
+      "Bi-Metal Hole Saws – Instructions",
+      "Clamp Meter 400A AC w/TRMS – Instructions"
+     ]
+    }
+   ],
+   "coverage": "3/30",
+   "status": "partial",
+   "browser_instructions": "Under 'Detailed information' -> 'Instructions' accordion (separate from 'Resources'), read every <a href> inside its .wp-block-accordion-panel.",
+   "verify": "PDF on p1.aprimocdn.net/idealindustries/ inside the Instructions accordion",
+   "pitfalls": [
+    "Do not match Sell Sheets whose titles happen to contain the word 'Installation' (e.g. 'Lighting Installation Kit – Sell Sheet')"
+   ],
+   "not_available_when": "about 90% of products (27/30 on sample) have no Instructions accordion"
+  },
+  "manual": {
+   "routes": [],
+   "coverage": "0/30",
+   "status": "not_published",
+   "browser_instructions": "Not published as a separate document type; instruction PDFs live under the Instructions accordion (installation field).",
+   "verify": "n/a",
+   "pitfalls": [],
+   "not_available_when": "100% of sample (instruction manuals are under Instructions accordion)"
+  },
+  "drawing_cad": {
+   "routes": [],
+   "coverage": "0/30",
+   "status": "not_published",
+   "browser_instructions": "Not published on product pages (0/30).",
+   "verify": "n/a",
+   "pitfalls": [],
+   "not_available_when": "100% of sample"
+  },
+  "certificate": {
+   "routes": [],
+   "coverage": "0/30",
+   "status": "not_published",
+   "browser_instructions": "Not published as downloadable PDFs on product pages (0/30); certifications like UL/CAT III are mentioned in prose/specs only.",
+   "verify": "n/a",
+   "pitfalls": [],
+   "not_available_when": "100% of sample"
+  },
+  "sds": {
+   "routes": [
+    {
+     "type": "css",
+     "how": "p.ideal-product-downloads__section-title:-soup-contains(\"Safety Data Sheet\") + ul a@href",
+     "proof": "1/30",
+     "status": "partial",
+     "examples": [
+      {
+       "page": "https://idealelectricalinc.com/product/yellow-77-wire-pulling-lubricant/?sku=31-355",
+       "value": "https://p1.aprimocdn.net/idealindustries/b89b2346-41cf-4320-9518-b3f00074c513/ide_yellow-77-lubricant_safety-data-sheet_NA_Original%20file.pdf"
+      }
+     ],
+     "label_variants": [
+      "Yellow 77® Wire Pulling Lubricant – Safety Data Sheet (SDS)"
+     ]
+    }
+   ],
+   "coverage": "1/30",
+   "status": "partial",
+   "browser_instructions": "Under 'Resources' accordion -> subsection 'Safety Data Sheets', read every <a href> in the immediately following <ul>.",
+   "verify": "SDS PDF on p1.aprimocdn.net/idealindustries/",
+   "pitfalls": [],
+   "not_available_when": "non-chemical products (29/30 on sample; SDS applies only to lubricants, duct seal, wipes, anti-oxidant)"
+  },
+  "catalog": {
+   "routes": [
+    {
+     "type": "css",
+     "how": "p.ideal-product-downloads__section-title:-soup-contains(\"Catalog\") + ul a@href, p.ideal-product-downloads__section-title:-soup-contains(\"Chart\") + ul a@href",
+     "proof": "5/30",
+     "status": "partial",
+     "examples": [
+      {
+       "page": "https://idealelectricalinc.com/product/heavy-duty-lockout-tags-do-not-operate-electricians-at-work-5-pk/",
+       "value": "https://p1.aprimocdn.net/idealindustries/f7327548-163f-4495-8810-b3f000750591/ied-web_product-assets_safety_kits-boxes-stations_resources_P-2734_LOTO_SellSheet_Original%20file.pdf"
+      },
+      {
+       "page": "https://idealelectricalinc.com/product/bi-metal-hole-saw-8-piece-kit/",
+       "value": "https://p1.aprimocdn.net/idealindustries/eeac13ee-103a-4135-8e88-b3f00074fb38/ied-web_product-assets_power-tool-accessories_hole-saws_resources_P-5508%20HoleSaw%20SelectionGuide_Original%20file.pdf"
+      },
+      {
+       "page": "https://idealelectricalinc.com/product/safe-t-grip-fuse-puller-large/",
+       "value": "https://p1.aprimocdn.net/idealindustries/3211f573-6d5b-4783-92ad-b3f00074d5fa/ied-web_product-assets_hand-tools_other-hand-tools_fuse-pullers_resources_FusePuller%20CrossReference_Original%20file.pdf"
+      }
+     ],
+     "label_variants": [
+      "Lockout / Tagout Products – Catalog",
+      "Compression Connector Installation Solutions Brochure",
+      "Bi-Metal Hole Saw – Selection Guide",
+      "Test Lead – Selection Guide",
+      "Fuse Puller Cross Reference – Chart"
+     ]
+    }
+   ],
+   "coverage": "5/30",
+   "status": "partial",
+   "browser_instructions": "Under 'Resources' accordion -> subsections 'Catalogs' and 'Charts', read every <a href> in their immediately following <ul>.",
+   "verify": "product-line catalog, brochure, or selection chart PDF on p1.aprimocdn.net/idealindustries/",
+   "pitfalls": [
+    "Some Catalogs entries (e.g. LOTO) are product-line sell sheets filed by IDEAL under Catalogs"
+   ],
+   "not_available_when": "about 83% of products (25/30 on sample) have no Catalogs or Charts link"
+  },
+  "lifecycle": {
+   "routes": [],
+   "coverage": "0/30",
+   "status": "not_published",
+   "browser_instructions": "Not published on product pages (0/30).",
+   "verify": "n/a",
+   "pitfalls": [],
+   "not_available_when": "100% of sample"
+  },
+  "children": {
+   "routes": [
+    {
+     "type": "css",
+     "how": "#ps-widget-quantities input.ps-widget-quantity-input@value",
+     "proof": "13/30",
+     "status": "partial",
+     "examples": [
+      {
+       "page": "https://idealelectricalinc.com/product/tri-bore-carbide-tipped-hole-saws/?sku=36-352",
+       "value": "17 sibling SKUs (36-350..36-366)"
+      },
+      {
+       "page": "https://idealelectricalinc.com/product/9-16-carbon-steel-cable-staples/?sku=BCS2-5",
+       "value": "4 sibling SKUs (BCS2-1, BCS2-5, BCS2-5M, BCS2-JR)"
+      }
+     ]
+    }
+   ],
+   "coverage": "13/30",
+   "status": "partial",
+   "browser_instructions": "Variable products list all sibling variant SKUs as radio inputs in #ps-widget-quantities (input.ps-widget-quantity-input@value) with option labels in label.ps-widget-quantity-label and option axis in .ps-widget-title. Each variant has its own ?sku=<SKU> URL.",
+   "verify": "sibling variant SKUs on variable product pages (children_kind: variants)",
+   "pitfalls": [
+    "Simple products have no #ps-widget-quantities fieldset (17/30 on sample); variable products have 2-17 sibling SKUs (13/30)"
+   ],
+   "not_available_when": "simple single-SKU products (17/30 on sample)"
+  },
+  "etim": {
+   "routes": [],
+   "coverage": "0/30",
+   "status": "not_published",
+   "browser_instructions": "Checked all 30 cached sample pages (regex EC[0-9]{6}, EF[0-9]{6}, ETIM) and 3 browser-rendered pages: 0/30.",
+   "verify": "n/a",
+   "pitfalls": [],
+   "not_available_when": "100% of sample; IDEAL Electrical does not publish ETIM codes on US product pages"
+  }
+ },
+ "rules": [
+  "Never compose or guess a URL: every value comes from a listed route or the browser instructions.",
+  "A route below 90% of the sample is partial: try the next route, then the browser instructions, then record not_available_when."
+ ],
+ "sample_urls": [
+  "https://idealelectricalinc.com/product/adjustable-torque-screwdriver/",
+  "https://idealelectricalinc.com/product/linearx-3-compression-tool/",
+  "https://idealelectricalinc.com/product/9-16-carbon-steel-cable-staples/?sku=BCS2-5",
+  "https://idealelectricalinc.com/product/diagonal-cutting-pliers-w-angled-head-8-dipped-grip/",
+  "https://idealelectricalinc.com/product/tri-bore-carbide-tipped-hole-saws/?sku=36-352",
+  "https://idealelectricalinc.com/product/square-insert-bit-2/",
+  "https://idealelectricalinc.com/product/tri-bore-carbide-tipped-hole-saws/?sku=36-353",
+  "https://idealelectricalinc.com/product/solid-wire-grounding-tail-screw-stripped-12-awg-10/?sku=30-3394",
+  "https://idealelectricalinc.com/product/tri-bore-carbide-tipped-hole-saws/?sku=36-356",
+  "https://idealelectricalinc.com/product/punchmaster-ii-110-66-combo-punchdown-blade/",
+  "https://idealelectricalinc.com/product/bi-metal-hole-saw-8-piece-kit/",
+  "https://idealelectricalinc.com/product/cable-clamp-1-8-x-3-8-100-bg/",
+  "https://idealelectricalinc.com/product/heavy-duty-lockout-tags-do-not-operate-electricians-at-work-5-pk/",
+  "https://idealelectricalinc.com/product/9-16-carbon-steel-cable-staples/?sku=BCS2-1",
+  "https://idealelectricalinc.com/product/clamp-meter-400a-ac-trms-w-ncvt-temp/",
+  "https://idealelectricalinc.com/product/line-package-1/?sku=31-480",
+  "https://idealelectricalinc.com/product/carrying-case-for-clamp-fork-meters/",
+  "https://idealelectricalinc.com/product/yellow-77-wire-pulling-lubricant/?sku=31-355",
+  "https://idealelectricalinc.com/product/slip-joint-pliers-6-dipped-grip/",
+  "https://idealelectricalinc.com/product/11-in-1-screwdriver-nut-driver/",
+  "https://idealelectricalinc.com/product/tri-bore-carbide-tipped-hole-saws/?sku=36-351",
+  "https://idealelectricalinc.com/product/ball-valve-lockout-1-2-to-1-1-4-polypropylene/",
+  "https://idealelectricalinc.com/product/1-2-plastic-insulated-staples/?sku=BPS2-1",
+  "https://idealelectricalinc.com/product/crimpmaster-die-set-mini-uhf-and-bnc-tnc/",
+  "https://idealelectricalinc.com/product/tlc-tool-less-f-compression-connectors-rg-6/?sku=85-168",
+  "https://idealelectricalinc.com/product/thermo-shrink-heavy-wall-heat-shrink-750-expanded-id-9-5-pk/",
+  "https://idealelectricalinc.com/product/slim-electronics-screwdriver-4-piece-set/",
+  "https://idealelectricalinc.com/product/cat6a-6-feed-thru-rj45-connectors-large-diameter/?sku=85-384",
+  "https://idealelectricalinc.com/product/basic-lighting-maintenance-kit/",
+  "https://idealelectricalinc.com/product/safe-t-grip-fuse-puller-large/"
+ ]
+}

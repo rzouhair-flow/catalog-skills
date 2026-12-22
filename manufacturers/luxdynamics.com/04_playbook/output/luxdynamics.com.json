@@ -1,0 +1,26 @@
+{
+  "site": "https://luxdynamics.com",
+  "learned": "2026-12-11 sample-icm luxdynamics agent: recipe + cached browser pages lit, ik10-series, wave-series (survey sample)",
+  "navigation": {
+    "start": ["https://luxdynamics.com/"],
+    "product_links": {"do": "read", "css": "nav a[href]", "attr": "href", "all": true},
+    "instructions": "Home nav Products menu: 10 series pages (IK10+, DATALINE, PK10+, LINE, WAVE+, 360+, LiT, GO2, GRO+, QS=/quickship/). product-sitemap /product/qs-* are 404. Engine client is dropped by the server: capture in the browser."
+  },
+  "not_published": {
+    "image": "og:image is a UL badges strip; product images are Elementor menu thumbnails",
+    "category": "breadcrumb = Home > series"
+  },
+  "variants": [
+    {
+      "name": "series",
+      "match": {"css": "title"},
+      "fields": {
+        "name": {"steps": [{"do": "read", "css": "title", "extract": "^(.*?) - Lux Dynamics"}], "instructions": "No h1: page title '<series> - Lux Dynamics' (IK10+, 360+, Quickship).", "verify": "series name", "pitfalls": [], "not_available_when": "never seen"},
+        "sku": {"sku_kind": "series", "steps": [{"do": "read", "css": "title", "extract": "^(.*?) - Lux Dynamics"}], "instructions": "Series code = series name. Photometry table rows (L-1-xx-850-2-x-CA HO5, 360P-2-D-835-x-CA) are patterns with placeholders: children grammar, never compose.", "verify": "series name", "pitfalls": [], "not_available_when": "never seen"},
+        "spec_sheet": {"steps": [{"do": "read", "css": "a[href*=\"/uploads/\"]", "attr": "href", "text": "(?i)specification", "all": true}], "instructions": "DOCUMENTATION & RESOURCES: '<series> Specification' links (IK10+ L-Series / E-Series Specification). Record URLs only.", "verify": "specification PDF", "pitfalls": [], "not_available_when": "never seen"},
+        "installation": {"steps": [{"do": "read", "css": "a[href*=\"/uploads/\"]", "attr": "href", "text": "(?i)installation", "all": true}], "instructions": "'<series> Installation Instructions' PDF. Record URL only.", "verify": "installation PDF", "pitfalls": [], "not_available_when": "never seen"},
+        "photometry": {"steps": [{"do": "read", "css": "a[href*=\"/uploads/\"]", "attr": "href", "text": "(?i)\\.ies$", "all": true}], "instructions": "Photometry table: '<pattern>.ies' zips per configuration row. Record URLs only.", "verify": "IES zip", "pitfalls": [".pdf rows are photometric reports; .rfa rows often link Missing-Document-WARNING.pdf / Coming-soon.pdf placeholders"], "not_available_when": "series without a photometry table"}
+      }
+    }
+  ]
+}

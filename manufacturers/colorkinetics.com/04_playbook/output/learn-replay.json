@@ -1,0 +1,689 @@
+{
+ "report": {
+  "site": "https://www.colorkinetics.com",
+  "pages": 3,
+  "unmatched_pages": [],
+  "variants": {
+   "luminaire": {
+    "pages": 1,
+    "fields": {
+     "snippet": "1/1",
+     "name": "1/1",
+     "category": "1/1",
+     "image": "1/1",
+     "lifecycle": "1/1",
+     "sku": "0/1",
+     "specs": "1/1",
+     "spec_sheet": "1/1",
+     "installation": "1/1",
+     "manual": "1/1",
+     "drawing_cad": "1/1",
+     "certificate": "1/1",
+     "sds": "0/1",
+     "catalog": "1/1",
+     "children": "1/1"
+    }
+   },
+   "component": {
+    "pages": 2,
+    "fields": {
+     "snippet": "2/2",
+     "name": "2/2",
+     "category": "2/2",
+     "image": "2/2",
+     "lifecycle": "1/2",
+     "sku": "0/2",
+     "specs": "0/2",
+     "spec_sheet": "0/2",
+     "installation": "1/2",
+     "manual": "0/2",
+     "drawing_cad": "0/2",
+     "certificate": "0/2",
+     "sds": "0/2",
+     "catalog": "0/2",
+     "children": "1/2"
+    }
+   }
+  },
+  "failing": {
+   "luminaire.sku": [
+    {
+     "page": "https://www.colorkinetics.com/global/products/rgb/colorblast-powercore-gen4-rgba",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    }
+   ],
+   "luminaire.sds": [
+    {
+     "page": "https://www.colorkinetics.com/global/products/rgb/colorblast-powercore-gen4-rgba",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    }
+   ],
+   "component.lifecycle": [
+    {
+     "page": "https://www.colorkinetics.com/global/products/controllers/antumbra-effect-manager",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    }
+   ],
+   "component.sku": [
+    {
+     "page": "https://www.colorkinetics.com/global/products/controllers/antumbra-effect-manager",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    },
+    {
+     "page": "https://www.colorkinetics.com/global/products/pds/datareceiverintellipower",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    }
+   ],
+   "component.specs": [
+    {
+     "page": "https://www.colorkinetics.com/global/products/controllers/antumbra-effect-manager",
+     "trace": [
+      "goto https://www.docs.colorkinetics.com/snippets/antumbra-icolor-keypad-effect-manage",
+      "read FAIL no matching HTML value"
+     ]
+    },
+    {
+     "page": "https://www.colorkinetics.com/global/products/pds/datareceiverintellipower",
+     "trace": [
+      "goto https://www.docs.colorkinetics.com/snippets/data-receiver-intellipower.html",
+      "read FAIL no matching HTML value"
+     ]
+    }
+   ],
+   "component.spec_sheet": [
+    {
+     "page": "https://www.colorkinetics.com/global/products/controllers/antumbra-effect-manager",
+     "trace": [
+      "goto https://www.docs.colorkinetics.com/snippets/antumbra-icolor-keypad-effect-manage",
+      "read FAIL no matching HTML value"
+     ]
+    },
+    {
+     "page": "https://www.colorkinetics.com/global/products/pds/datareceiverintellipower",
+     "trace": [
+      "goto https://www.docs.colorkinetics.com/snippets/data-receiver-intellipower.html",
+      "read FAIL no matching HTML value"
+     ]
+    }
+   ],
+   "component.installation": [
+    {
+     "page": "https://www.colorkinetics.com/global/products/controllers/antumbra-effect-manager",
+     "trace": [
+      "goto https://www.docs.colorkinetics.com/snippets/antumbra-icolor-keypad-effect-manage",
+      "read FAIL no matching HTML value"
+     ]
+    }
+   ],
+   "component.manual": [
+    {
+     "page": "https://www.colorkinetics.com/global/products/controllers/antumbra-effect-manager",
+     "trace": [
+      "goto https://www.docs.colorkinetics.com/snippets/antumbra-icolor-keypad-effect-manage",
+      "read FAIL no matching HTML value"
+     ]
+    },
+    {
+     "page": "https://www.colorkinetics.com/global/products/pds/datareceiverintellipower",
+     "trace": [
+      "goto https://www.docs.colorkinetics.com/snippets/data-receiver-intellipower.html",
+      "read FAIL no matching HTML value"
+     ]
+    }
+   ],
+   "component.drawing_cad": [
+    {
+     "page": "https://www.colorkinetics.com/global/products/controllers/antumbra-effect-manager",
+     "trace": [
+      "goto https://www.docs.colorkinetics.com/snippets/antumbra-icolor-keypad-effect-manage",
+      "read FAIL no matching HTML value"
+     ]
+    },
+    {
+     "page": "https://www.colorkinetics.com/global/products/pds/datareceiverintellipower",
+     "trace": [
+      "goto https://www.docs.colorkinetics.com/snippets/data-receiver-intellipower.html",
+      "read FAIL no matching HTML value"
+     ]
+    }
+   ],
+   "component.certificate": [
+    {
+     "page": "https://www.colorkinetics.com/global/products/controllers/antumbra-effect-manager",
+     "trace": [
+      "goto https://www.docs.colorkinetics.com/snippets/antumbra-icolor-keypad-effect-manage",
+      "read FAIL no matching HTML value"
+     ]
+    },
+    {
+     "page": "https://www.colorkinetics.com/global/products/pds/datareceiverintellipower",
+     "trace": [
+      "goto https://www.docs.colorkinetics.com/snippets/data-receiver-intellipower.html",
+      "read FAIL no matching HTML value"
+     ]
+    }
+   ],
+   "component.sds": [
+    {
+     "page": "https://www.colorkinetics.com/global/products/controllers/antumbra-effect-manager",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    },
+    {
+     "page": "https://www.colorkinetics.com/global/products/pds/datareceiverintellipower",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    }
+   ],
+   "component.catalog": [
+    {
+     "page": "https://www.colorkinetics.com/global/products/controllers/antumbra-effect-manager",
+     "trace": [
+      "goto https://www.docs.colorkinetics.com/snippets/antumbra-icolor-keypad-effect-manage",
+      "read FAIL no matching HTML value"
+     ]
+    },
+    {
+     "page": "https://www.colorkinetics.com/global/products/pds/datareceiverintellipower",
+     "trace": [
+      "goto https://www.docs.colorkinetics.com/snippets/data-receiver-intellipower.html",
+      "read FAIL no matching HTML value"
+     ]
+    }
+   ],
+   "component.children": [
+    {
+     "page": "https://www.colorkinetics.com/global/products/controllers/antumbra-effect-manager",
+     "trace": [
+      "goto https://www.docs.colorkinetics.com/snippets/antumbra-icolor-keypad-effect-manage",
+      "read FAIL no matching HTML value"
+     ]
+    }
+   ]
+  },
+  "missing_instructions": [],
+  "html_only": true,
+  "page_and_robots_requests": 0,
+  "stopped": "",
+  "unattempted": 0,
+  "families": {
+   "listed": 2
+  },
+  "parts_with_parent": 0,
+  "spec_sources": {
+   "linked_spec_sheet_unproven": 1,
+   "none": 2
+  }
+ },
+ "results": [
+  {
+   "url": "https://www.colorkinetics.com/global/products/rgb/colorblast-powercore-gen4-rgba",
+   "variant": "luminaire",
+   "children_kind": "listed",
+   "fields": {
+    "snippet": [
+     "https://www.docs.colorkinetics.com/snippets/colorblast-powercore-gen4-rgba.html"
+    ],
+    "name": [
+     "ColorBlast Powercore gen4, RGBA"
+    ],
+    "category": [
+     "RGB",
+     "Discontinued ColorBlast Powercore gen4, RGBA"
+    ],
+    "image": [
+     "https://www.colorkinetics.com/b-dam/color-kinetics/products/colorblast-powercore-gen4-rgba/colorblast-rgba-gen4-1lg.jpg"
+    ],
+    "lifecycle": [
+     "DISCONTINUED"
+    ],
+    "sku": [],
+    "specs": [
+     "Beam Angles 10°, 20°, 40°, 60°, 80°, 10° x 40°",
+     "Lumens All Channels Full On* 1,532 to 1,852",
+     "Efficacy (lm/W) All Channels Full On 29.9 to 38.6",
+     "LED Channels Red/Green/Blue/Amber",
+     "Applications Flood Lighting, Spot Lighting, Wall Washing",
+     "Environment Dry/Damp/Wet Location, IP66",
+     "Warranty Limited 5 year warranty",
+     "Input Voltage 100 to 277 VAC, auto-ranging, 50/60 Hz via Data Enabler Pro",
+     "Power Consumption 50 W",
+     "Weight 3.9 kg (8.2 lb)",
+     "Housing Material Die-cast aluminium, powder-coated finish",
+     "Approbations UL/cUL, FCC Class A, CE, PSE, CQC, RCM, BIS",
+     "Technologies Powercore Chromasync Chromacore"
+    ],
+    "spec_sheet": [
+     "http://www.docs.colorkinetics.com/prodsummary/ColorBlast-Powercore-gen4-RGBA.pdf",
+     "http://www.colorkinetics.com/specsheets/Blast_Color/CK_SPEC1_ColorBlastPC_gen4_RGBA_100-277VAC_10deg_Native_WhiteHousing_UL.pdf",
+     "http://www.colorkinetics.com/specsheets/Blast_Color/CK_SPEC6_ColorBlastPC_gen4_RGBA_100-277VAC_10deg_Native_BlackHousing_UL.pdf",
+     "http://www.colorkinetics.com/specsheets/Blast_Color/CK_SPEC3_ColorBlastPC_gen4_RGBA_100-277VAC_10deg_Native_GrayHousing_UL.pdf",
+     "http://www.colorkinetics.com/specsheets/Blast_Color/CK_SPEC1_ColorBlastPC_gen4_RGBA_100-277VAC_10deg_Native_WhiteHousing_BIS.pdf",
+     "http://www.colorkinetics.com/specsheets/Blast_Color/CK_SPEC6_ColorBlastPC_gen4_RGBA_100-277VAC_10deg_Native_BlackHousing_BIS.pdf",
+     "http://www.colorkinetics.com/specsheets/Blast_Color/CK_SPEC3_ColorBlastPC_gen4_RGBA_100-277VAC_10deg_Native_GrayHousing_BIS.pdf",
+     "http://www.colorkinetics.com/specsheets/Blast_Color/CK_SPEC25_ColorBlastPC_gen4_RGBA_100-277VAC_10x40deg_Asymmetric_WhiteHousing_UL.pdf",
+     "http://www.colorkinetics.com/specsheets/Blast_Color/CK_SPEC17_ColorBlastPC_gen4_RGBA_100-277VAC_10x40deg_Asymmetric_BlackHousing_UL.pdf",
+     "http://www.colorkinetics.com/specsheets/Blast_Color/CK_SPEC7_ColorBlastPC_gen4_RGBA_100-277VAC_10x40deg_Asymmetric_GrayHousing_UL.pdf",
+     "http://www.colorkinetics.com/specsheets/Blast_Color/CK_SPEC25_ColorBlastPC_gen4_RGBA_100-277VAC_10x40deg_Asymmetric_WhiteHousing_BIS.pdf",
+     "http://www.colorkinetics.com/specsheets/Blast_Color/CK_SPEC17_ColorBlastPC_gen4_RGBA_100-277VAC_10x40deg_Asymmetric_BlackHousing_BIS.pdf",
+     "http://www.colorkinetics.com/specsheets/Blast_Color/CK_SPEC7_ColorBlastPC_gen4_RGBA_100-277VAC_10x40deg_Asymmetric_GrayHousing_BIS.pdf",
+     "http://www.colorkinetics.com/specsheets/Blast_Color/CK_SPEC9_ColorBlastPC_gen4_RGBA_100-277VAC_20deg_WhiteHousing_UL.pdf",
+     "http://www.colorkinetics.com/specsheets/Blast_Color/CK_SPEC27_ColorBlastPC_gen4_RGBA_100-277VAC_20deg_BlackHousing_UL.pdf",
+     "http://www.colorkinetics.com/specsheets/Blast_Color/CK_SPEC32_ColorBlastPC_gen4_RGBA_100-277VAC_20deg_GrayHousing_UL.pdf",
+     "http://www.colorkinetics.com/specsheets/Blast_Color/CK_SPEC9_ColorBlastPC_gen4_RGBA_100-277VAC_20deg_WhiteHousing_BIS.pdf",
+     "http://www.colorkinetics.com/specsheets/Blast_Color/CK_SPEC27_ColorBlastPC_gen4_RGBA_100-277VAC_20deg_BlackHousing_BIS.pdf",
+     "http://www.colorkinetics.com/specsheets/Blast_Color/CK_SPEC32_ColorBlastPC_gen4_RGBA_100-277VAC_20deg_GrayHousing_BIS.pdf",
+     "http://www.colorkinetics.com/specsheets/Blast_Color/CK_SPEC31_ColorBlastPC_gen4_RGBA_100-277VAC_40deg_WhiteHousing_UL.pdf",
+     "http://www.colorkinetics.com/specsheets/Blast_Color/CK_SPEC26_ColorBlastPC_gen4_RGBA_100-277VAC_40deg_BlackHousing_UL.pdf",
+     "http://www.colorkinetics.com/specsheets/Blast_Color/CK_SPEC22_ColorBlastPC_gen4_RGBA_100-277VAC_40deg_GrayHousing_UL.pdf",
+     "http://www.colorkinetics.com/specsheets/Blast_Color/CK_SPEC31_ColorBlastPC_gen4_RGBA_100-277VAC_40deg_WhiteHousing_BIS.pdf",
+     "http://www.colorkinetics.com/specsheets/Blast_Color/CK_SPEC26_ColorBlastPC_gen4_RGBA_100-277VAC_40deg_BlackHousing_BIS.pdf",
+     "http://www.colorkinetics.com/specsheets/Blast_Color/CK_SPEC22_ColorBlastPC_gen4_RGBA_100-277VAC_40deg_GrayHousing_BIS.pdf",
+     "http://www.colorkinetics.com/specsheets/Blast_Color/CK_SPEC14_ColorBlastPC_gen4_RGBA_100-277VAC_60deg_WhiteHousing_UL.pdf",
+     "http://www.colorkinetics.com/specsheets/Blast_Color/CK_SPEC34_ColorBlastPC_gen4_RGBA_100-277VAC_60deg_BlackHousing_UL.pdf",
+     "http://www.colorkinetics.com/specsheets/Blast_Color/CK_SPEC21_ColorBlastPC_gen4_RGBA_100-277VAC_60deg_GrayHousing_UL.pdf",
+     "http://www.colorkinetics.com/specsheets/Blast_Color/CK_SPEC14_ColorBlastPC_gen4_RGBA_100-277VAC_60deg_WhiteHousing_BIS.pdf",
+     "http://www.colorkinetics.com/specsheets/Blast_Color/CK_SPEC34_ColorBlastPC_gen4_RGBA_100-277VAC_60deg_BlackHousing_BIS.pdf",
+     "http://www.colorkinetics.com/specsheets/Blast_Color/CK_SPEC21_ColorBlastPC_gen4_RGBA_100-277VAC_60deg_GrayHousing_BIS.pdf",
+     "http://www.colorkinetics.com/specsheets/Blast_Color/CK_SPEC30_ColorBlastPC_gen4_RGBA_100-277VAC_80deg_WhiteHousing_UL.pdf",
+     "http://www.colorkinetics.com/specsheets/Blast_Color/CK_SPEC33_ColorBlastPC_gen4_RGBA_100-277VAC_80deg_BlackHousing_UL.pdf",
+     "http://www.colorkinetics.com/specsheets/Blast_Color/CK_SPEC19_ColorBlastPC_gen4_RGBA_100-277VAC_80deg_GrayHousing_UL.pdf",
+     "http://www.colorkinetics.com/specsheets/Blast_Color/CK_SPEC30_ColorBlastPC_gen4_RGBA_100-277VAC_80deg_WhiteHousing_BIS.pdf",
+     "http://www.colorkinetics.com/specsheets/Blast_Color/CK_SPEC33_ColorBlastPC_gen4_RGBA_100-277VAC_80deg_BlackHousing_BIS.pdf",
+     "http://www.colorkinetics.com/specsheets/Blast_Color/CK_SPEC19_ColorBlastPC_gen4_RGBA_100-277VAC_80deg_GrayHousing_BIS.pdf"
+    ],
+    "installation": [
+     "https://www.docs.colorkinetics.com/support/userguides/Blast_Powercore_gen4_gen5_Color_Install.pdf",
+     "https://www.docs.colorkinetics.com/support/userguides/ColorBlast_Powercore_gen4_Accessories_Install.pdf",
+     "http://www.colorkinetics.com/support/userguides/Mounting_Arm_Accessory_Install.pdf"
+    ],
+    "manual": [
+     "https://colorkinetics.helpdocs.io/article/0gwhwy5rrl-qpp2-quickstart"
+    ],
+    "drawing_cad": [
+     "https://www.colorkinetics.com/b-dam/color-kinetics/products/colorblast-powercore-gen4-rgba/downloads/lighting-floodlight-color_kinetics-colorblast_powercore_gen4_rgba.zip",
+     "https://www.colorkinetics.com/b-dam/color-kinetics/products/blast-gen4/downloads/blast_gen4_fixture_only.dxf",
+     "https://www.colorkinetics.com/b-dam/color-kinetics/products/colorblast-powercore-gen4/downloads/pdd-000110-50_rev00-2015-09-11.pdf",
+     "https://www.colorkinetics.com/b-dam/color-kinetics/products/blast-gen4/downloads/blast_gen4_fixture_fullglare.dxf",
+     "https://www.colorkinetics.com/b-dam/color-kinetics/products/blast-gen4/downloads/blast_gen4_fixture_halfglare.dxf",
+     "https://www.colorkinetics.com/b-dam/color-kinetics/products/blast-gen4/downloads/blast_gen4_fixture_louver.dxf",
+     "https://www.colorkinetics.com/b-dam/color-kinetics/products/blast-gen4/downloads/blast_gen4_fixture_louver_fullglare.dxf",
+     "https://www.colorkinetics.com/b-dam/color-kinetics/products/blast-gen4/downloads/blast_gen4_fixture_louver_halfglare.dxf",
+     "https://www.colorkinetics.com/b-dam/color-kinetics/products/blast-gen4/downloads/blast_gen4_fixture_louver_rockguard.dxf",
+     "https://www.colorkinetics.com/b-dam/color-kinetics/products/blast-gen4/downloads/blast_gen4_fixture_louver_rockguard_fullglare.dxf",
+     "https://www.colorkinetics.com/b-dam/color-kinetics/products/blast-gen4/downloads/blast_gen4_fixture_louver_rockguard_halfglare.dxf",
+     "https://www.colorkinetics.com/b-dam/color-kinetics/products/blast-gen4/downloads/blast_gen4_fixture_rockguard.dxf",
+     "https://www.colorkinetics.com/b-dam/color-kinetics/products/blast-gen4/downloads/blast_gen4_fixture_rockguard_fullglare.dxf",
+     "https://www.colorkinetics.com/b-dam/color-kinetics/products/blast-gen4/downloads/blast_gen4_fixture_rockguard_halfglare.dxf",
+     "https://www.colorkinetics.com/b-dam/color-kinetics/products/blast-gen4/downloads/blast_gen4_fixture_lens_trimring.dxf",
+     "https://www.colorkinetics.com/b-dam/color-kinetics/products/blast-gen4/downloads/blast_gen4_fixture_lens_trimring_fullglare.dxf",
+     "https://www.colorkinetics.com/b-dam/color-kinetics/products/blast-gen4/downloads/blast_gen4_fixture_lens_trimring_halfglare.dxf",
+     "https://www.colorkinetics.com/b-dam/color-kinetics/products/blast-gen4/downloads/blast_gen4_fixture_lens_trimring_louver.dxf",
+     "https://www.colorkinetics.com/b-dam/color-kinetics/products/blast-gen4/downloads/blast_gen4_fixture_lens_trimring_rockguard.dxf",
+     "https://www.colorkinetics.com/b-dam/color-kinetics/products/blast-gen4/downloads/blast_gen4_fixture_lens_trimring_louver_fullglare.dxf",
+     "https://www.colorkinetics.com/b-dam/color-kinetics/products/blast-gen4/downloads/blast_gen4_fixture_lens_trimring_louver_halfglare.dxf",
+     "https://www.colorkinetics.com/b-dam/color-kinetics/products/blast-gen4/downloads/blast_gen4_fixture_lens_trimring_louver_rockguard.dxf",
+     "https://www.colorkinetics.com/b-dam/color-kinetics/products/blast-gen4/downloads/blast_gen4_fixture_lens_trimring_louver_rockguard_fullglare.dxf",
+     "https://www.colorkinetics.com/b-dam/color-kinetics/products/blast-gen4/downloads/blast_gen4_fixture_lens_trimring_louver_rockguard_halfglare.dxf",
+     "https://www.colorkinetics.com/b-dam/color-kinetics/products/blast-gen4/downloads/blast_gen4_fixture_lens_trimring_rockguard_fullglare.dxf",
+     "https://www.colorkinetics.com/b-dam/color-kinetics/products/blast-gen4/downloads/blast_gen4_fixture_lens_trimring_rockguard_halfglare.dxf",
+     "https://www.colorkinetics.com/b-dam/color-kinetics/products/ew-blast-powercore-gen4-fta/downloads/blast_gen4_fixture_only_dwg.zip",
+     "http://www.colorkinetics.com/support/drawings/Mounting-Arm-Long.pdf",
+     "http://www.colorkinetics.com/support/drawings/Mounting-Arm-Medium.pdf",
+     "http://www.colorkinetics.com/support/drawings/Mounting-Arm-Short.pdf"
+    ],
+    "certificate": [
+     "Approbations UL/cUL, FCC Class A, CE, PSE, CQC, RCM, BIS"
+    ],
+    "sds": [],
+    "catalog": [
+     "http://www.docs.colorkinetics.com/productguides/blast-gen4-product-guide.pdf"
+    ],
+    "children": [
+     "423-000013-00",
+     "423-000013-01",
+     "423-000013-04",
+     "423-000013-06",
+     "423-000013-07",
+     "423-000013-08",
+     "120-000185-12",
+     "120-000185-08",
+     "120-000185-09",
+     "120-000185-10",
+     "120-000185-11"
+    ]
+   },
+   "trace": {
+    "snippet": [
+     "read ok"
+    ],
+    "name": [
+     "read ok"
+    ],
+    "category": [
+     "read ok"
+    ],
+    "image": [
+     "read ok"
+    ],
+    "lifecycle": [
+     "read ok"
+    ],
+    "sku": [
+     "read FAIL no matching HTML value"
+    ],
+    "specs": [
+     "goto https://www.docs.colorkinetics.com/snippets/colorblast-powercore-gen4-rgba.html",
+     "read ok"
+    ],
+    "spec_sheet": [
+     "goto https://www.docs.colorkinetics.com/snippets/colorblast-powercore-gen4-rgba.html",
+     "read ok"
+    ],
+    "installation": [
+     "goto https://www.docs.colorkinetics.com/snippets/colorblast-powercore-gen4-rgba.html",
+     "read ok"
+    ],
+    "manual": [
+     "goto https://www.docs.colorkinetics.com/snippets/colorblast-powercore-gen4-rgba.html",
+     "read ok"
+    ],
+    "drawing_cad": [
+     "goto https://www.docs.colorkinetics.com/snippets/colorblast-powercore-gen4-rgba.html",
+     "read ok"
+    ],
+    "certificate": [
+     "goto https://www.docs.colorkinetics.com/snippets/colorblast-powercore-gen4-rgba.html",
+     "read ok"
+    ],
+    "sds": [
+     "read FAIL no matching HTML value"
+    ],
+    "catalog": [
+     "goto https://www.docs.colorkinetics.com/snippets/colorblast-powercore-gen4-rgba.html",
+     "read ok"
+    ],
+    "children": [
+     "goto https://www.docs.colorkinetics.com/snippets/colorblast-powercore-gen4-rgba.html",
+     "read ok"
+    ]
+   },
+   "spec_source": {
+    "source": "linked_spec_sheet_unproven",
+    "url": "http://www.docs.colorkinetics.com/prodsummary/ColorBlast-Powercore-gen4-RGBA.pdf"
+   },
+   "family": {
+    "kind": "listed",
+    "children": [
+     {
+      "code": "",
+      "url": "423-000013-00"
+     },
+     {
+      "code": "",
+      "url": "423-000013-01"
+     },
+     {
+      "code": "",
+      "url": "423-000013-04"
+     },
+     {
+      "code": "",
+      "url": "423-000013-06"
+     },
+     {
+      "code": "",
+      "url": "423-000013-07"
+     },
+     {
+      "code": "",
+      "url": "423-000013-08"
+     },
+     {
+      "code": "",
+      "url": "120-000185-12"
+     },
+     {
+      "code": "",
+      "url": "120-000185-08"
+     },
+     {
+      "code": "",
+      "url": "120-000185-09"
+     },
+     {
+      "code": "",
+      "url": "120-000185-10"
+     },
+     {
+      "code": "",
+      "url": "120-000185-11"
+     }
+    ]
+   }
+  },
+  {
+   "url": "https://www.colorkinetics.com/global/products/controllers/antumbra-effect-manager",
+   "variant": "component",
+   "children_kind": "listed",
+   "fields": {
+    "snippet": [
+     "https://www.docs.colorkinetics.com/snippets/antumbra-icolor-keypad-effect-manager.html"
+    ],
+    "name": [
+     "Antumbra iColor Keypad Effect Manager"
+    ],
+    "category": [
+     "Controllers"
+    ],
+    "image": [
+     "https://www.colorkinetics.com/b-dam/color-kinetics/products/antumbra-effect-manager/antumbra-effects-manager-lg2.png"
+    ],
+    "lifecycle": [],
+    "sku": [],
+    "specs": [],
+    "spec_sheet": [],
+    "installation": [],
+    "manual": [],
+    "drawing_cad": [],
+    "certificate": [],
+    "sds": [],
+    "catalog": [],
+    "children": []
+   },
+   "trace": {
+    "snippet": [
+     "read ok"
+    ],
+    "name": [
+     "read ok"
+    ],
+    "category": [
+     "read ok"
+    ],
+    "image": [
+     "read ok"
+    ],
+    "lifecycle": [
+     "read FAIL no matching HTML value"
+    ],
+    "sku": [
+     "read FAIL no matching HTML value"
+    ],
+    "specs": [
+     "goto https://www.docs.colorkinetics.com/snippets/antumbra-icolor-keypad-effect-manage",
+     "read FAIL no matching HTML value"
+    ],
+    "spec_sheet": [
+     "goto https://www.docs.colorkinetics.com/snippets/antumbra-icolor-keypad-effect-manage",
+     "read FAIL no matching HTML value"
+    ],
+    "installation": [
+     "goto https://www.docs.colorkinetics.com/snippets/antumbra-icolor-keypad-effect-manage",
+     "read FAIL no matching HTML value"
+    ],
+    "manual": [
+     "goto https://www.docs.colorkinetics.com/snippets/antumbra-icolor-keypad-effect-manage",
+     "read FAIL no matching HTML value"
+    ],
+    "drawing_cad": [
+     "goto https://www.docs.colorkinetics.com/snippets/antumbra-icolor-keypad-effect-manage",
+     "read FAIL no matching HTML value"
+    ],
+    "certificate": [
+     "goto https://www.docs.colorkinetics.com/snippets/antumbra-icolor-keypad-effect-manage",
+     "read FAIL no matching HTML value"
+    ],
+    "sds": [
+     "read FAIL no matching HTML value"
+    ],
+    "catalog": [
+     "goto https://www.docs.colorkinetics.com/snippets/antumbra-icolor-keypad-effect-manage",
+     "read FAIL no matching HTML value"
+    ],
+    "children": [
+     "goto https://www.docs.colorkinetics.com/snippets/antumbra-icolor-keypad-effect-manage",
+     "read FAIL no matching HTML value"
+    ]
+   }
+  },
+  {
+   "url": "https://www.colorkinetics.com/global/products/pds/datareceiverintellipower",
+   "variant": "component",
+   "children_kind": "listed",
+   "fields": {
+    "snippet": [
+     "https://www.docs.colorkinetics.com/snippets/data-receiver-intellipower.html"
+    ],
+    "name": [
+     "Data Receiver IntelliPower"
+    ],
+    "category": [
+     "PDS",
+     "Discontinued - Data Receiver IntelliPower"
+    ],
+    "image": [
+     "https://www.colorkinetics.com/b-dam/color-kinetics/products/datareceiverintellipower/data_receiver_intellipower_1lg.jpg"
+    ],
+    "lifecycle": [
+     "DISCONTINUED"
+    ],
+    "sku": [],
+    "specs": [],
+    "spec_sheet": [],
+    "installation": [
+     "https://www.docs.colorkinetics.com/support/userguides/Data_Receiver_IntelliPower_InstalInstruct.pdf"
+    ],
+    "manual": [],
+    "drawing_cad": [],
+    "certificate": [],
+    "sds": [],
+    "catalog": [],
+    "children": [
+     "106-000011-13",
+     "106-000011-03",
+     "106-000011-15",
+     "106-000011-05",
+     "106-000011-14",
+     "106-000011-04"
+    ]
+   },
+   "trace": {
+    "snippet": [
+     "read ok"
+    ],
+    "name": [
+     "read ok"
+    ],
+    "category": [
+     "read ok"
+    ],
+    "image": [
+     "read ok"
+    ],
+    "lifecycle": [
+     "read ok"
+    ],
+    "sku": [
+     "read FAIL no matching HTML value"
+    ],
+    "specs": [
+     "goto https://www.docs.colorkinetics.com/snippets/data-receiver-intellipower.html",
+     "read FAIL no matching HTML value"
+    ],
+    "spec_sheet": [
+     "goto https://www.docs.colorkinetics.com/snippets/data-receiver-intellipower.html",
+     "read FAIL no matching HTML value"
+    ],
+    "installation": [
+     "goto https://www.docs.colorkinetics.com/snippets/data-receiver-intellipower.html",
+     "read ok"
+    ],
+    "manual": [
+     "goto https://www.docs.colorkinetics.com/snippets/data-receiver-intellipower.html",
+     "read FAIL no matching HTML value"
+    ],
+    "drawing_cad": [
+     "goto https://www.docs.colorkinetics.com/snippets/data-receiver-intellipower.html",
+     "read FAIL no matching HTML value"
+    ],
+    "certificate": [
+     "goto https://www.docs.colorkinetics.com/snippets/data-receiver-intellipower.html",
+     "read FAIL no matching HTML value"
+    ],
+    "sds": [
+     "read FAIL no matching HTML value"
+    ],
+    "catalog": [
+     "goto https://www.docs.colorkinetics.com/snippets/data-receiver-intellipower.html",
+     "read FAIL no matching HTML value"
+    ],
+    "children": [
+     "goto https://www.docs.colorkinetics.com/snippets/data-receiver-intellipower.html",
+     "read ok"
+    ]
+   },
+   "family": {
+    "kind": "listed",
+    "children": [
+     {
+      "code": "",
+      "url": "106-000011-13"
+     },
+     {
+      "code": "",
+      "url": "106-000011-03"
+     },
+     {
+      "code": "",
+      "url": "106-000011-15"
+     },
+     {
+      "code": "",
+      "url": "106-000011-05"
+     },
+     {
+      "code": "",
+      "url": "106-000011-14"
+     },
+     {
+      "code": "",
+      "url": "106-000011-04"
+     }
+    ]
+   }
+  }
+ ]
+}

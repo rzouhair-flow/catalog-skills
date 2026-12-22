@@ -1,0 +1,1 @@
+pass (Shopify Tailwind theme, server HTML, fetch() = load (agnes-chandelier-10-lights: same Spec Sheet + Installation Instructions links, same dl.tech-specs); h1, JSON-LD ProductGroup hasVariant skus + description, og:image)

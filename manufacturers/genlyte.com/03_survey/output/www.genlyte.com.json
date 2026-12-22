@@ -1,0 +1,820 @@
+{
+  "site": "https://www.genlyte.com",
+  "surveyed": "2026-12-11",
+  "sample_size": 30,
+  "fetch_failures": {},
+  "product_url_marker": "/products/",
+  "page_kinds": {
+    "product": 30
+  },
+  "not_product_pages": {},
+  "family_pages": {
+    "count": 0,
+    "of": 30,
+    "examples": {}
+  },
+  "page_type": "js_app_shell",
+  "document_sections_seen": [
+    "View all downloads",
+    "Downloads",
+    "Literature",
+    "product.download.group.specifications",
+    "Specifications",
+    "Light Technical",
+    "Installation diagrams"
+  ],
+  "site_furniture_documents": [],
+  "site_furniture_routes": [],
+  "fields": {
+    "sku": {
+      "routes": [
+        {
+          "type": "css",
+          "how": "meta[name=order_code] @content (PDP: printed as \"Order code: <n>\" under Product Description)",
+          "proof": "7/7 PDP",
+          "status": "proven",
+          "examples": [
+            {
+              "page": "https://www.genlyte.com/en-us/products/led-lamps-and-tubes/led-pl-lamps/philips/flexfit-hybrid-ul-type-a-b-plc-t/929003807304_NA/product",
+              "value": "589788"
+            },
+            {
+              "page": "https://www.genlyte.com/en-us/products/led-lamps-and-tubes/led-tubes/philips/flexfit-hybrid-ul-type-a-+-b-t8/929004257834_NA/product",
+              "value": "606150"
+            }
+          ]
+        },
+        {
+          "type": "page_state",
+          "how": "family pages: embedded state products[].product_codes[0] (printed under each tile name in #family-products)",
+          "proof": "family pages, 1 page checked by hand",
+          "status": "partial",
+          "examples": [
+            {
+              "page": "https://www.genlyte.com/en-us/products/indoor-luminaires/downlights-cylinders/specification-downlighting/lightolier/calculite-led-2-round-downlights-wall-wash-and-accents/LP_CF_8218390_EU/family",
+              "value": "C2RDL09935SPUPZU"
+            }
+          ]
+        },
+        {
+          "type": "json_ld",
+          "how": "Product.sku",
+          "proof": "7/30",
+          "status": "partial",
+          "examples": [
+            {
+              "page": "https://www.genlyte.com/en-us/products/led-lamps-and-tubes/led-spots/philips/led-br30/929002204163_NA/product",
+              "value": "929002204163"
+            },
+            {
+              "page": "https://www.genlyte.com/en-us/products/conventional-lamps-and-tubes/compact-high-intensity-discharge/mastercolour-cdm/philips/mastercolor-cdm-t-t6/928083705115_NA/product",
+              "value": "928083705115"
+            },
+            {
+              "page": "https://www.genlyte.com/en-us/products/led-lamps-and-tubes/led-hid-replacement/philips/led-highbay/929002496104_NA/product",
+              "value": "929002496104"
+            }
+          ]
+        },
+        {
+          "type": "json_ld",
+          "how": "Product.mpn",
+          "proof": "7/30",
+          "status": "partial",
+          "examples": [
+            {
+              "page": "https://www.genlyte.com/en-us/products/led-lamps-and-tubes/led-spots/philips/led-br30/929002204163_NA/product",
+              "value": "929002204163"
+            },
+            {
+              "page": "https://www.genlyte.com/en-us/products/conventional-lamps-and-tubes/compact-high-intensity-discharge/mastercolour-cdm/philips/mastercolor-cdm-t-t6/928083705115_NA/product",
+              "value": "928083705115"
+            },
+            {
+              "page": "https://www.genlyte.com/en-us/products/led-lamps-and-tubes/led-hid-replacement/philips/led-highbay/929002496104_NA/product",
+              "value": "929002496104"
+            }
+          ]
+        },
+        {
+          "type": "page_state",
+          "how": "embedded JSON key \"sku\"",
+          "proof": "7/30",
+          "status": "partial",
+          "examples": [
+            {
+              "page": "https://www.genlyte.com/en-us/products/led-lamps-and-tubes/led-spots/philips/led-br30/929002204163_NA/product",
+              "value": "929002204163"
+            },
+            {
+              "page": "https://www.genlyte.com/en-us/products/conventional-lamps-and-tubes/compact-high-intensity-discharge/mastercolour-cdm/philips/mastercolor-cdm-t-t6/928083705115_NA/product",
+              "value": "928083705115"
+            },
+            {
+              "page": "https://www.genlyte.com/en-us/products/led-lamps-and-tubes/led-hid-replacement/philips/led-highbay/929002496104_NA/product",
+              "value": "929002496104"
+            }
+          ]
+        },
+        {
+          "type": "page_state",
+          "how": "embedded JSON key \"mpn\"",
+          "proof": "7/30",
+          "status": "partial",
+          "examples": [
+            {
+              "page": "https://www.genlyte.com/en-us/products/led-lamps-and-tubes/led-spots/philips/led-br30/929002204163_NA/product",
+              "value": "929002204163"
+            },
+            {
+              "page": "https://www.genlyte.com/en-us/products/conventional-lamps-and-tubes/compact-high-intensity-discharge/mastercolour-cdm/philips/mastercolor-cdm-t-t6/928083705115_NA/product",
+              "value": "928083705115"
+            },
+            {
+              "page": "https://www.genlyte.com/en-us/products/led-lamps-and-tubes/led-hid-replacement/philips/led-highbay/929002496104_NA/product",
+              "value": "929002496104"
+            }
+          ]
+        }
+      ],
+      "coverage": "23/30",
+      "status": "partial",
+      "browser_instructions": "Two page kinds. PDP (URL ends /<12NC>_NA/product, Philips lamps and controls): sku = the number after \"Order code:\" under \"Product Description\" (same as meta order_code); the 12-digit 12NC in the URL / JSON-LD Product.sku is the factory id, keep it as factory_part_number. Family page (URL ends /LP_CF_..._EU/family, all luminaire brands): no single sku; each tile in section \"Products\" (anchor #family-products) prints a name and below it the code (e.g. C2RDL09935SPUPZU): one child row each.",
+      "verify": "equals the code printed on the page heading or spec table, not a page id",
+      "pitfalls": [
+        "embedded key orderCode on family pages holds the column label \"Order code\", not a code (23/30 in first survey)",
+        "embedded order_code / sku on family pages is the 12NC (912401050766), not the printed catalog code C2RDL09935SPUPZU"
+      ],
+      "not_available_when": "",
+      "sku_kind": "orderable (PDP) / listed children (family)"
+    },
+    "name": {
+      "routes": [
+        {
+          "type": "css",
+          "how": "h1",
+          "proof": "30/30",
+          "status": "proven",
+          "examples": [
+            {
+              "page": "https://www.genlyte.com/en-us/products/led-lamps-and-tubes/led-spots/philips/led-br30/929002204163_NA/product",
+              "value": "Philips CorePro, LEDbulb, BR30, dimmable, 65 W, E26, 5000 K, 650 lm, 15000 hour("
+            },
+            {
+              "page": "https://www.genlyte.com/en-us/products/lighting-controls/standalone-controls/philips/sunrise-dimmer-switch/LP_CF_8487616_EU/family",
+              "value": "Philips Sunrise Dimmer Switch"
+            },
+            {
+              "page": "https://www.genlyte.com/en-us/products/conventional-lamps-and-tubes/compact-high-intensity-discharge/mastercolour-cdm/philips/mastercolor-cdm-t-t6/928083705115_NA/product",
+              "value": "Philips CDM150/T6/830 12PK"
+            }
+          ]
+        },
+        {
+          "type": "json_ld",
+          "how": "Product.name",
+          "proof": "7/30",
+          "status": "partial",
+          "examples": [
+            {
+              "page": "https://www.genlyte.com/en-us/products/led-lamps-and-tubes/led-spots/philips/led-br30/929002204163_NA/product",
+              "value": "Philips CorePro, LEDbulb, BR30, dimmable, 65 W, E26, 5000 K, 650 lm, 15000 hour(s), Plastic"
+            },
+            {
+              "page": "https://www.genlyte.com/en-us/products/conventional-lamps-and-tubes/compact-high-intensity-discharge/mastercolour-cdm/philips/mastercolor-cdm-t-t6/928083705115_NA/product",
+              "value": "Philips CDM150/T6/830 12PK"
+            },
+            {
+              "page": "https://www.genlyte.com/en-us/products/led-lamps-and-tubes/led-hid-replacement/philips/led-highbay/929002496104_NA/product",
+              "value": "Philips MASTER, LED Highbay, Highbay, Mains only, 145 W, HPS 250W, MH 350W, EX39, 4000 K, 20000 lm, 50000 hour(s)"
+            }
+          ]
+        }
+      ],
+      "coverage": "30/30",
+      "status": "proven",
+      "browser_instructions": "",
+      "verify": "value present and belongs to this product",
+      "pitfalls": [],
+      "not_available_when": ""
+    },
+    "category": {
+      "routes": [
+        {
+          "type": "css",
+          "how": "nav[class*=breadcrumb]",
+          "proof": "30/30",
+          "status": "proven",
+          "examples": [
+            {
+              "page": "https://www.genlyte.com/en-us/products/led-lamps-and-tubes/led-spots/philips/led-br30/929002204163_NA/product",
+              "value": "LED lamps and tubes > LED spots > LED BR30 > 7.2BR30/PER/950/P/E26/DIM 6/1FB T20"
+            },
+            {
+              "page": "https://www.genlyte.com/en-us/products/lighting-controls/standalone-controls/philips/sunrise-dimmer-switch/LP_CF_8487616_EU/family",
+              "value": "Lighting controls > Standalone Controls > Sunrise Dimmer Switch"
+            },
+            {
+              "page": "https://www.genlyte.com/en-us/products/conventional-lamps-and-tubes/compact-high-intensity-discharge/mastercolour-cdm/philips/mastercolor-cdm-t-t6/928083705115_NA/product",
+              "value": "Conventional lamps and tubes > Compact high intensity discharge > MASTERColour CDM > MasterColor CDM-T T6 > CDM150/T6/830 12PK"
+            }
+          ]
+        }
+      ],
+      "coverage": "30/30",
+      "status": "proven",
+      "browser_instructions": "",
+      "verify": "the page breadcrumb, without Home/Products",
+      "pitfalls": [],
+      "not_available_when": ""
+    },
+    "image": {
+      "routes": [
+        {
+          "type": "json_ld",
+          "how": "Product.image",
+          "proof": "7/30",
+          "status": "partial",
+          "examples": [
+            {
+              "page": "https://www.genlyte.com/en-us/products/led-lamps-and-tubes/led-spots/philips/led-br30/929002204163_NA/product",
+              "value": "https://www.assets.signify.com/is/image/Signify/7_2BR30%20PER%20950%20P%20E26%20DIM%203%203BB%20T20-SPP"
+            },
+            {
+              "page": "https://www.genlyte.com/en-us/products/conventional-lamps-and-tubes/compact-high-intensity-discharge/mastercolour-cdm/philips/mastercolor-cdm-t-t6/928083705115_NA/product",
+              "value": "https://www.assets.signify.com/is/image/Signify/LPPR1_CDM-T_0005"
+            },
+            {
+              "page": "https://www.genlyte.com/en-us/products/led-lamps-and-tubes/led-hid-replacement/philips/led-highbay/929002496104_NA/product",
+              "value": "https://www.assets.signify.com/is/image/Signify/LEDTForce_Others_EX39-SPP"
+            }
+          ]
+        }
+      ],
+      "coverage": "7/30",
+      "status": "partial",
+      "browser_instructions": "PDP: JSON-LD Product.image. Family: hero image of the family (embedded state imageURL, assets.signify.com/is/image/...). Record URL only.",
+      "verify": "a product photo URL, not a logo or placeholder",
+      "pitfalls": [],
+      "not_available_when": ""
+    },
+    "specs": {
+      "routes": [
+        {
+          "type": "css",
+          "how": "div.product-table-list__grid-item (label, value)",
+          "proof": "17/30",
+          "status": "partial",
+          "examples": [
+            {
+              "page": "https://www.genlyte.com/en-us/products/indoor-luminaires/retrofit/day-brite-cfi/evokit-click-1x4/LP_CF_8733569_EU/family",
+              "value": "39 rows"
+            },
+            {
+              "page": "https://www.genlyte.com/en-us/products/outdoor-luminaires/garage-and-canopy/recessed-canopy/gardco/slenderform-led-recessed-canopy-sfcr-gen2/LP_CF_OGC009_EU/family",
+              "value": "31 rows"
+            },
+            {
+              "page": "https://www.genlyte.com/en-us/products/led-lamps-and-tubes/led-tubes/philips/masterclass-mainsfit-ul-type-b-t8/LP_CF_9435001_EU/family",
+              "value": "39 rows"
+            }
+          ]
+        },
+        {
+          "type": "css",
+          "how": "dl dt/dd pairs",
+          "proof": "7/30",
+          "status": "partial",
+          "examples": [
+            {
+              "page": "https://www.genlyte.com/en-us/products/led-lamps-and-tubes/led-spots/philips/led-br30/929002204163_NA/product",
+              "value": "≥5 spec values"
+            },
+            {
+              "page": "https://www.genlyte.com/en-us/products/conventional-lamps-and-tubes/compact-high-intensity-discharge/mastercolour-cdm/philips/mastercolor-cdm-t-t6/928083705115_NA/product",
+              "value": "≥5 spec values"
+            },
+            {
+              "page": "https://www.genlyte.com/en-us/products/led-lamps-and-tubes/led-hid-replacement/philips/led-highbay/929002496104_NA/product",
+              "value": "≥5 spec values"
+            }
+          ]
+        },
+        {
+          "type": "css",
+          "how": "dl.specification__list-item (label, value)",
+          "proof": "7/30",
+          "status": "partial",
+          "examples": [
+            {
+              "page": "https://www.genlyte.com/en-us/products/led-lamps-and-tubes/led-spots/philips/led-br30/929002204163_NA/product",
+              "value": "39 rows"
+            },
+            {
+              "page": "https://www.genlyte.com/en-us/products/conventional-lamps-and-tubes/compact-high-intensity-discharge/mastercolour-cdm/philips/mastercolor-cdm-t-t6/928083705115_NA/product",
+              "value": "20 rows"
+            },
+            {
+              "page": "https://www.genlyte.com/en-us/products/led-lamps-and-tubes/led-hid-replacement/philips/led-highbay/929002496104_NA/product",
+              "value": "36 rows"
+            }
+          ]
+        },
+        {
+          "type": "css",
+          "how": "div.product-table-list__product-content (label, value)",
+          "proof": "2/30",
+          "status": "partial",
+          "examples": [
+            {
+              "page": "https://www.genlyte.com/en-us/products/indoor-luminaires/exit-emergency/chicago-code-products/chloride/ce-series-edge-lit-led-exit-sign/LP_CF_EECER_EU/family",
+              "value": "8 rows"
+            },
+            {
+              "page": "https://www.genlyte.com/en-us/products/indoor-luminaires/downlights-cylinders/specification-downlighting/lightolier/calculite-led-2-round-downlights-wall-wash-and-accents/LP_CF_8218390_EU/family",
+              "value": "8 rows"
+            }
+          ]
+        }
+      ],
+      "coverage": "17/30",
+      "status": "partial",
+      "browser_instructions": "Family: section \"Product family information\"/spec grid div.product-table-list__grid-item (label, value). PDP: section \"Specifications\" (Expand all) dl.specification__list-item label/value groups (General Information, Light Technical, ...).",
+      "verify": "value present and belongs to this product",
+      "pitfalls": [],
+      "not_available_when": ""
+    },
+    "spec_sheet": {
+      "routes": [
+        {
+          "type": "css",
+          "how": "a[href] under heading \"specification\"",
+          "proof": "17/30",
+          "status": "partial",
+          "examples": [
+            {
+              "page": "https://www.genlyte.com/en-us/products/lighting-controls/standalone-controls/philips/sunrise-dimmer-switch/LP_CF_8487616_EU/family",
+              "value": "https://www.genlyte.com/api/assets/v1/file/Signify/content/DS_Sunrise_Wall_Dimmer/Philips_Sunrise_LED_Dimmer_Switch_0_10V_Spec_Sheet.pdf"
+            },
+            {
+              "page": "https://www.genlyte.com/en-us/products/indoor-luminaires/retrofit/day-brite-cfi/evokit-click-1x4/LP_CF_8733569_EU/family",
+              "value": "https://www.genlyte.com/api/assets/v1/file/Signify/content/DayBrite-EvoKit-Click-Spec-Sheet/EvoKit_Click_Family_Spec_Sheet_En.pdf"
+            },
+            {
+              "page": "https://www.genlyte.com/en-us/products/outdoor-luminaires/garage-and-canopy/recessed-canopy/gardco/slenderform-led-recessed-canopy-sfcr-gen2/LP_CF_OGC009_EU/family",
+              "value": "https://www.genlyte.com/api/assets/v1/file/Signify/content/SlenderForm%20Canopy%20and%20Recessed%20SFC%20and%20SFCR%20specification%20sheet/Gardco_SlenderForm_C"
+            }
+          ],
+          "label_variants": [
+            "View"
+          ]
+        },
+        {
+          "type": "css",
+          "how": "a[href] under heading \"product specification\"",
+          "proof": "7/30",
+          "status": "partial",
+          "examples": [
+            {
+              "page": "https://www.genlyte.com/en-us/products/led-lamps-and-tubes/led-spots/philips/led-br30/929002204163_NA/product",
+              "value": "https://www.docs.signify.com/assets/Leaflet/Philips_PROF/FP/en_US/929002204163_NA.en_US.PROF.FP.pdf"
+            },
+            {
+              "page": "https://www.genlyte.com/en-us/products/conventional-lamps-and-tubes/compact-high-intensity-discharge/mastercolour-cdm/philips/mastercolor-cdm-t-t6/928083705115_NA/product",
+              "value": "https://www.docs.signify.com/assets/Leaflet/Philips_PROF/FP/en_US/928083705115_NA.en_US.PROF.FP.pdf"
+            },
+            {
+              "page": "https://www.genlyte.com/en-us/products/led-lamps-and-tubes/led-hid-replacement/philips/led-highbay/929002496104_NA/product",
+              "value": "https://www.docs.signify.com/assets/Leaflet/Philips_PROF/FP/en_US/929002496104_NA.en_US.PROF.FP.pdf"
+            }
+          ],
+          "label_variants": [
+            "Product Specification pdf 724.6 kB",
+            "Product Specification pdf 667.6 kB",
+            "Product Specification pdf 613.9 kB",
+            "Product Specification pdf 153.3 kB",
+            "Product Specification pdf 621.7 kB"
+          ]
+        },
+        {
+          "type": "css",
+          "how": "a[href*=\"/image/\"]",
+          "proof": "6/30",
+          "status": "partial",
+          "examples": [
+            {
+              "page": "https://www.genlyte.com/en-us/products/led-lamps-and-tubes/led-spots/philips/led-br30/929002204163_NA/product",
+              "value": "https://www.genlyte.com/api/assets/v1/file/Signify/image/LEDbulb_65W_E26_BR30_950_Frosted-POC/Spectral_Power_Distribution_Colour___7_2BR30_COR_950_P_E26_DIM_6_1"
+            },
+            {
+              "page": "https://www.genlyte.com/en-us/products/conventional-lamps-and-tubes/compact-high-intensity-discharge/mastercolour-cdm/philips/mastercolor-cdm-t-t6/928083705115_NA/product",
+              "value": "https://www.genlyte.com/api/assets/v1/file/Signify/image/LDPO1_CDM-T_150W_830/Spectral_Power_Distribution_Colour___CDM150_T6_830_12PK.eps"
+            },
+            {
+              "page": "https://www.genlyte.com/en-us/products/led-lamps-and-tubes/led-hid-replacement/philips/led-highbay/929002496104_NA/product",
+              "value": "https://www.genlyte.com/api/assets/v1/file/Signify/image/LEDTForce_HB_145W_Others_EX39_840-POC/Spectral_Power_Distribution_Colour___145HB_MAS_840_D_WB_UDL_BB_G2"
+            }
+          ],
+          "label_variants": [
+            "download icon download"
+          ]
+        },
+        {
+          "type": "page_state",
+          "how": "PDF in embedded JSON",
+          "proof": "1/30",
+          "status": "partial",
+          "examples": [
+            {
+              "page": "https://www.genlyte.com/en-us/products/led-lamps-and-tubes/led-bulbs/philips/specialty-lamps/LP_CF_10429759_EU/family",
+              "value": "https://www.docs.signify.com/assets/Leaflet/Philips_PROF/FP/en_US/929001937053_NA.en_US.PROF.FP.pdf"
+            }
+          ],
+          "label_variants": [
+            "-bulbs/specialty-lamps/929001937053_NA/product leaflet value",
+            "-bulbs/specialty-lamps/929001937153_NA/product leaflet value",
+            "-bulbs/specialty-lamps/929001937253_NA/product leaflet value",
+            "-bulbs/specialty-lamps/929001937353_NA/product leaflet value",
+            "-bulbs/specialty-lamps/929001937453_NA/product leaflet value"
+          ]
+        }
+      ],
+      "coverage": "17/30",
+      "status": "partial",
+      "browser_instructions": "Section \"Downloads\": rows under group \"Specification\" (family: \"<Brand>-<name> - Spec Sheet pdf\"); PDP: \"Product specification\" / leaflet. Links are /api/assets/v1/file/Signify/content/... (not robots-disallowed). Record only.",
+      "verify": "the PDF prints this product's code on a row with ratings (spec_resolve matcher); a family sheet must list this code",
+      "pitfalls": [],
+      "not_available_when": ""
+    },
+    "installation": {
+      "routes": [
+        {
+          "type": "css",
+          "how": "a[href] under heading \"install instruction\"",
+          "proof": "14/30",
+          "status": "partial",
+          "examples": [
+            {
+              "page": "https://www.genlyte.com/en-us/products/indoor-luminaires/retrofit/day-brite-cfi/evokit-click-1x4/LP_CF_8733569_EU/family",
+              "value": "https://www.genlyte.com/api/assets/v1/file/Signify/content/Installation-Guide-Evokit-Click-1/EvoKit_Click_Installation_Guide_EN_FR.pdf"
+            },
+            {
+              "page": "https://www.genlyte.com/en-us/products/outdoor-luminaires/garage-and-canopy/recessed-canopy/gardco/slenderform-led-recessed-canopy-sfcr-gen2/LP_CF_OGC009_EU/family",
+              "value": "https://www.genlyte.com/api/assets/v1/file/Signify/content/SlenderForm%20Canopy%20Recessed%20SFCR%20installation%20instructions%20sheet_French/SlenderForm_Canop"
+            },
+            {
+              "page": "https://www.genlyte.com/en-us/products/outdoor-luminaires/floodlighting/spot-lighting/color-kinetics/reachelite-high-punch-powercore-gen2-rgbw/LP_CF_9172063_EU/family",
+              "value": "https://www.genlyte.com/api/assets/v1/file/Signify/content/68012f11d6f540c79352af15014329a4/ReachElite_IntelliHue_RGBA_RGBW_Powercore_100_Installation_Instructi"
+            }
+          ],
+          "label_variants": [
+            "View"
+          ]
+        },
+        {
+          "type": "css",
+          "how": "a[href] under heading \"installation diagram\"",
+          "proof": "6/30",
+          "status": "partial",
+          "examples": [
+            {
+              "page": "https://www.genlyte.com/en-us/products/led-lamps-and-tubes/led-spots/philips/led-br30/929002204163_NA/product",
+              "value": "https://www.genlyte.com/api/assets/v1/file/Signify/image/SRDD1_LEDBULB_R20/_Single_Contact_Medium_Screw_BR30_Frosted.eps"
+            },
+            {
+              "page": "https://www.genlyte.com/en-us/products/conventional-lamps-and-tubes/compact-high-intensity-discharge/mastercolour-cdm/philips/mastercolor-cdm-t-t6/928083705115_NA/product",
+              "value": "https://www.genlyte.com/api/assets/v1/file/Signify/image/oppos_any/any.eps"
+            },
+            {
+              "page": "https://www.genlyte.com/en-us/products/led-lamps-and-tubes/led-hid-replacement/philips/led-highbay/929002496104_NA/product",
+              "value": "https://www.genlyte.com/api/assets/v1/file/Signify/image/LEDTForce_Others_EX39-DDT/_Exclusionary_Mogul_Screw_Others_Clear.eps"
+            }
+          ],
+          "label_variants": [
+            "download icon download"
+          ]
+        },
+        {
+          "type": "css",
+          "how": "a[href] document link",
+          "proof": "2/30",
+          "status": "partial",
+          "examples": [
+            {
+              "page": "https://www.genlyte.com/en-us/products/led-lamps-and-tubes/led-tubes/philips/masterclass-mainsfit-ul-type-b-t8/LP_CF_9435001_EU/family",
+              "value": "https://www.genlyte.com/api/assets/v1/file/Signify/content/20220908%20QIG%20Type%20B/20220908_Quick_Installation_Guide__Type_B.pdf"
+            },
+            {
+              "page": "https://www.genlyte.com/en-us/products/outdoor-luminaires/sports/recreational-sports/stonco-keene/gameflood-led-recreational-sports-floodlight-gmfl/LP_CF_9347555_EU/family",
+              "value": "https://www.genlyte.com/api/assets/v1/file/Signify/content/Keene-GameFlood-Installation-en-fr/Stonco_Keene_GameFlood_Installation_Instructions_EN_FR.pdf"
+            }
+          ],
+          "label_variants": [
+            "View"
+          ]
+        }
+      ],
+      "coverage": "14/30",
+      "status": "partial",
+      "browser_instructions": "Section \"Downloads\", group \"Install instructions\".",
+      "verify": "value present and belongs to this product",
+      "pitfalls": [],
+      "not_available_when": ""
+    },
+    "manual": {
+      "routes": [],
+      "coverage": "0/30",
+      "status": "not_published",
+      "browser_instructions": "",
+      "verify": "value present and belongs to this product",
+      "pitfalls": [],
+      "not_available_when": "not seen on 30 sampled pages (7 PDP, 23 family) nor in Downloads groups seen: View all downloads, Literature, Specifications, Install instructions, Revit file, Visuals"
+    },
+    "drawing_cad": {
+      "routes": [
+        {
+          "type": "css",
+          "how": "a[href] under heading \"revit file\"",
+          "proof": "9/30",
+          "status": "partial",
+          "examples": [
+            {
+              "page": "https://www.genlyte.com/en-us/products/outdoor-luminaires/garage-and-canopy/recessed-canopy/gardco/slenderform-led-recessed-canopy-sfcr-gen2/LP_CF_OGC009_EU/family",
+              "value": "https://www.genlyte.com/api/assets/v1/file/Signify/content/SFCR%20BIM%20Revit/SlenderForm_Recessed___BIM_Revit.zip"
+            },
+            {
+              "page": "https://www.genlyte.com/en-us/products/outdoor-luminaires/decorative-outdoor/light-columns/lumec/solecity-mid-pole-light-ulr100/LP_CF_UR1118_EU/family",
+              "value": "https://www.genlyte.com/api/assets/v1/file/Signify/content/58abe3608ade4f728e30abdf007b7ade/SoleCity_Mid_Pole_Light__ULR100____BIM_Revit.zip"
+            },
+            {
+              "page": "https://www.genlyte.com/en-us/products/indoor-luminaires/downlights-cylinders/specification-downlighting/lightolier/calculite-led-2-round-downlights-wall-wash-and-accents/LP_CF_8218390_EU/family",
+              "value": "https://www.genlyte.com/api/assets/v1/file/Signify/content/0e828973a9874df7b6b2ad1d015948f6/Calculite_LED_2__round_recessed___BIM_Revit.zip"
+            }
+          ],
+          "label_variants": [
+            "Download"
+          ]
+        },
+        {
+          "type": "css",
+          "how": "a[href] under heading \"photometric\"",
+          "proof": "4/30",
+          "status": "partial",
+          "examples": [
+            {
+              "page": "https://www.genlyte.com/en-us/products/led-lamps-and-tubes/led-spots/philips/led-br30/929002204163_NA/product",
+              "value": "https://www.genlyte.com/api/assets/v1/file/Signify/content/LEDbulb_65W_E26_BR30_950_Frosted-GUL/General_uniform_lighting___7_2BR30_COR_950_P_E26_DIM_6_1FB_T20.p"
+            },
+            {
+              "page": "https://www.genlyte.com/en-us/products/conventional-lamps-and-tubes/compact-high-intensity-discharge/mastercolour-cdm/philips/mastercolor-cdm-t-t6/928083705115_NA/product",
+              "value": "https://www.genlyte.com/api/assets/v1/file/Signify/image/LDLD1_CDM-T_150W/Light_Distribution_Diagram___CDM150_T6_830_12PK.eps"
+            },
+            {
+              "page": "https://www.genlyte.com/en-us/products/led-lamps-and-tubes/led-hid-replacement/philips/led-highbay/929002496104_NA/product",
+              "value": "https://www.genlyte.com/api/assets/v1/file/Signify/content/LEDTForce_HB_145W_Others_EX39_840_120D-GUL/General_uniform_lighting___145HB_MAS_840_D_WB_UDL_BB_G2_4_"
+            }
+          ],
+          "label_variants": [
+            "download icon download"
+          ]
+        },
+        {
+          "type": "css",
+          "how": "a[href*=\"/assets/\"]",
+          "proof": "3/30",
+          "status": "partial",
+          "examples": [
+            {
+              "page": "https://www.genlyte.com/en-us/products/led-lamps-and-tubes/led-spots/philips/led-br30/929002204163_NA/product",
+              "value": "https://www.docs.signify.com/assets/IES/LEDbulb_65W_E26_BR30_950_Frosted-IES.ies"
+            },
+            {
+              "page": "https://www.genlyte.com/en-us/products/led-lamps-and-tubes/led-hid-replacement/philips/led-highbay/929002496104_NA/product",
+              "value": "https://www.docs.signify.com/assets/IES/LEDTForce_HB_145W_Others_EX39_840_120D-IES.IES"
+            },
+            {
+              "page": "https://www.genlyte.com/en-us/products/led-lamps-and-tubes/led-pl-lamps/philips/pl-c-t/929001886004_NA/product",
+              "value": "https://www.docs.signify.com/assets/IES/LEDtube_PLC_13V_5_5W_G24Q_840_15D_ND-IES.ies"
+            }
+          ],
+          "label_variants": [
+            "IES ies 4.6 kB",
+            "IES IES 15.5 kB",
+            "IES ies 5.2 kB",
+            "download icon download"
+          ]
+        }
+      ],
+      "coverage": "9/30",
+      "status": "partial",
+      "browser_instructions": "Section \"Downloads\", group \"Revit file\" (zip: record link only, never open).",
+      "verify": "value present and belongs to this product",
+      "pitfalls": [],
+      "not_available_when": ""
+    },
+    "certificate": {
+      "routes": [
+        {
+          "type": "css",
+          "how": "a[href] under heading \"environmental product declaration\"",
+          "proof": "3/30",
+          "status": "partial",
+          "examples": [
+            {
+              "page": "https://www.genlyte.com/en-us/products/led-lamps-and-tubes/led-spots/philips/led-br30/929002204163_NA/product",
+              "value": "https://www.genlyte.com/api/assets/v1/file/Signify/content/Philips-LED-BR30-COMF-7403313-Ref-929001870334-EPD/EPD_Philips_LED_BR30_COMF_7403313_Ref_929001870334"
+            },
+            {
+              "page": "https://www.genlyte.com/en-us/products/led-lamps-and-tubes/led-hid-replacement/philips/led-highbay/929002496104_NA/product",
+              "value": "https://www.genlyte.com/api/assets/v1/file/Signify/content/EPD-Philips-LED-Highbay-COMF-7404055-Ref-929002496304/EPD_Philips_LED_Highbay_COMF_7404055_Ref_929002"
+            },
+            {
+              "page": "https://www.genlyte.com/en-us/products/led-lamps-and-tubes/led-pl-lamps/philips/pl-c-t/929001886004_NA/product",
+              "value": "https://www.genlyte.com/api/assets/v1/file/Signify/content/Philips-5-5PL-C-LED-13V-840-IF5-P-4P-20-1-COMF-7403978-Ref-929001886004-EPD/EPD_Philips_5_5PL_C_LED_1"
+            }
+          ],
+          "label_variants": [
+            "View"
+          ]
+        },
+        {
+          "type": "page_state",
+          "how": "PDF in embedded JSON",
+          "proof": "1/30",
+          "status": "partial",
+          "examples": [
+            {
+              "page": "https://www.genlyte.com/en-us/products/led-lamps-and-tubes/led-tubes/philips/masterclass-mainsfit-ul-type-b-t8/LP_CF_9435001_EU/family",
+              "value": "https://www.docs.signify.com/assets/Leaflet/Philips_PROF/FP/en_US/929003525104_NA.en_US.PROF.FP.pdf"
+            }
+          ],
+          "label_variants": [
+            "-mainsfit-ul-type-b-t8/929003525104_NA/product leaflet value",
+            "-mainsfit-ul-type-b-t8/929003525204_NA/product leaflet value",
+            "-mainsfit-ul-type-b-t8/929003525304_NA/product leaflet value",
+            "-mainsfit-ul-type-b-t8/929003525404_NA/product leaflet value",
+            "-mainsfit-ul-type-b-t8/929003525604_NA/product leaflet value"
+          ]
+        },
+        {
+          "type": "css",
+          "how": "a[href] document link",
+          "proof": "1/30",
+          "status": "partial",
+          "examples": [
+            {
+              "page": "https://www.genlyte.com/en-us/products/outdoor-luminaires/tunnel-and-underpass/lumec/tunnelview-led-medium-tulm/LP_CF_ORT028_EU/family",
+              "value": "https://www.genlyte.com/api/assets/v1/file/Signify/content/SGn-2618BN-Zhaga-D4i-luminaire-certification-bulletin/Zhaga_D4i_luminaire_certification_bulletin.pdf"
+            }
+          ],
+          "label_variants": [
+            "View"
+          ]
+        },
+        {
+          "type": "css",
+          "how": "a[href] under heading \"declaration of conformity\"",
+          "proof": "1/30",
+          "status": "partial",
+          "examples": [
+            {
+              "page": "https://www.genlyte.com/en-us/products/conventional-lamps-and-tubes/special-lamps/insect-trap/actinic-bl/philips/actinic-bl-pl-s-pl-l/927901721008_NA/product",
+              "value": "https://www.genlyte.com/api/assets/v1/file/Signify/content/SL-SEFLU-UV-002/Declaration_of_conformity___Actinic_BL_PL_S_9W_10_2P_1CT_6X10BOX.pdf"
+            }
+          ],
+          "label_variants": [
+            "View"
+          ]
+        }
+      ],
+      "coverage": "3/30",
+      "status": "partial",
+      "browser_instructions": "Section \"Downloads\": \"Environmental product declaration\" / certificates when present (lamps mostly).",
+      "verify": "value present and belongs to this product",
+      "pitfalls": [],
+      "not_available_when": ""
+    },
+    "sds": {
+      "routes": [],
+      "coverage": "0/30",
+      "status": "not_published",
+      "browser_instructions": "",
+      "verify": "value present and belongs to this product",
+      "pitfalls": [],
+      "not_available_when": "not seen on 30 sampled pages (7 PDP, 23 family) nor in Downloads groups seen: View all downloads, Literature, Specifications, Install instructions, Revit file, Visuals"
+    },
+    "catalog": {
+      "routes": [
+        {
+          "type": "css",
+          "how": "a[href] document link",
+          "proof": "6/30",
+          "status": "partial",
+          "examples": [
+            {
+              "page": "https://www.genlyte.com/en-us/products/led-lamps-and-tubes/led-tubes/philips/masterclass-mainsfit-ul-type-b-t8/LP_CF_9435001_EU/family",
+              "value": "https://www.genlyte.com/api/assets/v1/file/Signify/content/20210917%20TLED%20Brochure/TLED_Brochure__20210917_.pdf"
+            },
+            {
+              "page": "https://www.genlyte.com/en-us/products/outdoor-luminaires/decorative-outdoor/light-columns/lumec/solecity-mid-pole-light-ulr100/LP_CF_UR1118_EU/family",
+              "value": "https://www.genlyte.com/api/assets/v1/file/Signify/content/d2c6b202808e463c8732ab5301503c2d/PLu_1807BR_SoleCity_brochure.pdf"
+            },
+            {
+              "page": "https://www.genlyte.com/en-us/products/outdoor-luminaires/tunnel-and-underpass/lumec/tunnelview-led-medium-tulm/LP_CF_ORT028_EU/family",
+              "value": "https://www.genlyte.com/api/assets/v1/file/Signify/content/2efa7c9b955148e39a44aa7d009ae742/Tunnel_Brochure.pdf"
+            }
+          ],
+          "label_variants": [
+            "View"
+          ]
+        }
+      ],
+      "coverage": "6/30",
+      "status": "partial",
+      "browser_instructions": "Section \"Downloads\", group \"Literature\" / brochures.",
+      "verify": "value present and belongs to this product",
+      "pitfalls": [],
+      "not_available_when": ""
+    },
+    "lifecycle": {
+      "routes": [],
+      "coverage": "0/30",
+      "status": "not_published",
+      "browser_instructions": "",
+      "verify": "value present and belongs to this product",
+      "pitfalls": [],
+      "not_available_when": "not seen on 30 sampled pages (7 PDP, 23 family) nor in Downloads groups seen: View all downloads, Literature, Specifications, Install instructions, Revit file, Visuals"
+    },
+    "children": {
+      "routes": [
+        {
+          "type": "page_state",
+          "how": "family page embedded state: products[] {name.value, product_codes.value[0], sku.value=12NC}, pageSize 8, totalProducts N",
+          "proof": "hand-checked 1 family (Calculite 2in: totalProducts 10, 8 on page 1)",
+          "status": "partial",
+          "examples": [
+            {
+              "page": "https://www.genlyte.com/en-us/products/indoor-luminaires/downlights-cylinders/specification-downlighting/lightolier/calculite-led-2-round-downlights-wall-wash-and-accents/LP_CF_8218390_EU/family",
+              "value": "C2RDL09935SPUPZU, C2RA09935SPUPZU, C2RLW09935FLUPZU, C2RAWT, C2RLWWT, C2RDL ..."
+            }
+          ]
+        }
+      ],
+      "coverage": "family pages",
+      "status": "partial",
+      "family_kind": "listed",
+      "browser_instructions": "On a /family page scroll to \"Products\" (#family-products). 8 tiles per page; the pager buttons (1, 2, ...) and page-size buttons (8/16/32/64) load more client-side. The sitemap /family/page/N URLs return 404 (dead): never use them. Read each tile: name, then code line.",
+      "verify": "every child code has its own row (family_explode)",
+      "pitfalls": [
+        "/family/page/N links in sitemap and on page are 404",
+        "only 8 of totalProducts in static HTML"
+      ],
+      "not_available_when": "PDPs (lamps) are single products"
+    },
+    "etim": {
+      "routes": [],
+      "coverage": "0/30",
+      "status": "not_published",
+      "browser_instructions": "",
+      "verify": "value present and belongs to this product",
+      "pitfalls": [],
+      "not_available_when": "not seen on 30 sampled pages (7 PDP, 23 family) nor in Downloads groups seen: View all downloads, Literature, Specifications, Install instructions, Revit file, Visuals"
+    }
+  },
+  "rules": [
+    "Never compose or guess a URL: every value comes from a listed route or the browser instructions.",
+    "A route below 90% of the sample is partial: try the next route, then the browser instructions, then record not_available_when."
+  ],
+  "sample_urls": [
+    "https://www.genlyte.com/en-us/products/led-lamps-and-tubes/led-spots/philips/led-br30/929002204163_NA/product",
+    "https://www.genlyte.com/en-us/products/lighting-controls/standalone-controls/philips/sunrise-dimmer-switch/LP_CF_8487616_EU/family",
+    "https://www.genlyte.com/en-us/products/conventional-lamps-and-tubes/compact-high-intensity-discharge/mastercolour-cdm/philips/mastercolor-cdm-t-t6/928083705115_NA/product",
+    "https://www.genlyte.com/en-us/products/indoor-luminaires/retrofit/day-brite-cfi/evokit-click-1x4/LP_CF_8733569_EU/family",
+    "https://www.genlyte.com/en-us/products/outdoor-luminaires/garage-and-canopy/recessed-canopy/gardco/slenderform-led-recessed-canopy-sfcr-gen2/LP_CF_OGC009_EU/family",
+    "https://www.genlyte.com/en-us/products/outdoor-luminaires/floodlighting/spot-lighting/color-kinetics/reachelite-high-punch-powercore-gen2-rgbw/LP_CF_9172063_EU/family",
+    "https://www.genlyte.com/en-us/products/led-lamps-and-tubes/led-tubes/philips/masterclass-mainsfit-ul-type-b-t8/LP_CF_9435001_EU/family",
+    "https://www.genlyte.com/en-us/products/led-lamps-and-tubes/led-bulbs/philips/specialty-lamps/LP_CF_10429759_EU/family",
+    "https://www.genlyte.com/en-us/products/outdoor-luminaires/direct-view/direct-view-point/color-kinetics/flexelite-rgbw/LP_CF_7171766_EU/family",
+    "https://www.genlyte.com/en-us/products/led-lamps-and-tubes/led-hid-replacement/philips/led-highbay/929002496104_NA/product",
+    "https://www.genlyte.com/en-us/products/indoor-luminaires/modular-wiring/wiring-devices/day-brite-cfi/electro-connect-ec-two/LP_CF_ECAC02_EU/family",
+    "https://www.genlyte.com/en-us/products/outdoor-luminaires/special-purpose/stonco-keene/security-light-sl20/LP_CF_8256428_EU/family",
+    "https://www.genlyte.com/en-us/products/conventional-lamps-and-tubes/high-intensity-discharge-lamps/quartz-metal-halide/philips/pulse-start-metal-halide-standard/LP_CF_D_MHPSS_EU/family",
+    "https://www.genlyte.com/en-us/products/indoor-luminaires/exit-emergency/chicago-code-products/chloride/ce-series-edge-lit-led-exit-sign/LP_CF_EECER_EU/family",
+    "https://www.genlyte.com/en-us/products/outdoor-luminaires/decorative-outdoor/light-columns/lumec/solecity-mid-pole-light-ulr100/LP_CF_UR1118_EU/family",
+    "https://www.genlyte.com/en-us/products/outdoor-luminaires/wall-mount/wall-packs/stonco-keene/wall-pack-dualselect/LP_CF_WP0221_EU/family",
+    "https://www.genlyte.com/en-us/products/conventional-lamps-and-tubes/fluorescent-lamps-and-starters/tl-d/philips/t8-plus/927851183502_NA/product",
+    "https://www.genlyte.com/en-us/products/outdoor-luminaires/poles-and-brackets/urban-poles/lumec/traditional-poles-rta500/LP_CF_UPB081_EU/family",
+    "https://www.genlyte.com/en-us/products/indoor-luminaires/downlights-cylinders/specification-downlighting/lightolier/calculite-led-2-round-downlights-wall-wash-and-accents/LP_CF_8218390_EU/family",
+    "https://www.genlyte.com/en-us/products/indoor-luminaires/special-application/food-processing/day-brite-cfi/apx-led-high-bay/LP_CF_ILNAPX_EU/family",
+    "https://www.genlyte.com/en-us/products/outdoor-luminaires/tunnel-and-underpass/lumec/tunnelview-led-medium-tulm/LP_CF_ORT028_EU/family",
+    "https://www.genlyte.com/en-us/products/outdoor-luminaires/architectural-linear/wall-grazing/color-kinetics/ew-graze-mx-powercore/LP_CF_BCS419-T_EU/family",
+    "https://www.genlyte.com/en-us/products/outdoor-luminaires/bollards/landscape-bollards/stonco-keene/commercial-bollard/LP_CF_OLX175_EU/family",
+    "https://www.genlyte.com/en-us/products/outdoor-luminaires/road-and-street/architectural-roadway/lumec/capella-led-medium-cplm-g3/LP_CF_ORT026_EU/family",
+    "https://www.genlyte.com/en-us/products/outdoor-luminaires/sports/recreational-sports/stonco-keene/gameflood-led-recreational-sports-floodlight-gmfl/LP_CF_9347555_EU/family",
+    "https://www.genlyte.com/en-us/products/indoor-luminaires/general-purpose-linear/strip/day-brite-cfi/fluxspace-led-linear/LP_CF_ISLFLP_EU/family",
+    "https://www.genlyte.com/en-us/products/indoor-luminaires/recessed-and-surface/surface-mount/day-brite-cfi/surface-modular/LP_CF_RSML24_EU/family",
+    "https://www.genlyte.com/en-us/products/led-lamps-and-tubes/led-pl-lamps/philips/pl-c-t/929001886004_NA/product",
+    "https://www.genlyte.com/en-us/products/conventional-lamps-and-tubes/compact-fluorescent-non-integrated/pl-c/philips/pl-c-cluster-4-pin-base/927907283530_NA/product",
+    "https://www.genlyte.com/en-us/products/conventional-lamps-and-tubes/special-lamps/insect-trap/actinic-bl/philips/actinic-bl-pl-s-pl-l/927901721008_NA/product"
+  ]
+}

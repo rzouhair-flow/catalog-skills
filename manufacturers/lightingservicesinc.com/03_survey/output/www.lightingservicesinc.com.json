@@ -1,0 +1,331 @@
+{
+  "site": "https://www.lightingservicesinc.com",
+  "surveyed": "2026-12-11 | 2026-12-11 sample B1: hand CSS routes for sku/specs/documents (Drupal accordion ids), checked 30/30 cached + 20 unseen",
+  "sample_size": 30,
+  "fetch_failures": {},
+  "product_url_marker": "/product/",
+  "page_kinds": {
+    "product": 30
+  },
+  "not_product_pages": {},
+  "family_pages": {
+    "count": 21,
+    "of": 30,
+    "examples": {
+      "https://www.lightingservicesinc.com/product/sslgr30-series": {
+        "why": "no single product id; heading names a range",
+        "heading": "SSLGR30 Series"
+      },
+      "https://www.lightingservicesinc.com/product/lx2048-series": {
+        "why": "no single product id; heading names a range",
+        "heading": "LX2048 Series"
+      },
+      "https://www.lightingservicesinc.com/product/5-series-unitrack-housings": {
+        "why": "no single product id; heading names a range",
+        "heading": "5 Series: UniTrack Housings"
+      },
+      "https://www.lightingservicesinc.com/product/lp4-superspot-series": {
+        "why": "no single product id; heading names a range",
+        "heading": "LP4 SuperSPOT Series"
+      },
+      "https://www.lightingservicesinc.com/product/lxs2030-series": {
+        "why": "no single product id; heading names a range",
+        "heading": "LXS2030 Series"
+      }
+    }
+  },
+  "page_type": "server_html",
+  "document_sections_seen": [
+    "Resources",
+    "Downloads",
+    "Product Specifications"
+  ],
+  "site_furniture_documents": [
+    "https://www.lightingservicesinc.com/sites/default/files/2022-05/led-lighting-brochure.pdf",
+    "https://www.lightingservicesinc.com/sites/default/files/_/resources/striking_angle_mounting_position.pdf"
+  ],
+  "site_furniture_routes": [],
+  "fields": {
+    "sku": {
+      "routes": [
+        {
+          "type": "css",
+          "how": ".attributes h1",
+          "proof": "50/50",
+          "status": "proven",
+          "examples": []
+        }
+      ],
+      "coverage": "50/50",
+      "status": "proven",
+      "browser_instructions": "Heading right of the photo gallery (.attributes h1): the series name/code, e.g. 'LP1 SuperSPOT Series', 'LX2048 Series', 'Wireless DMX CONTROLTrack'. No orderable catalog number is printed on the page (built in the Product Builder / spec sheet ordering guide): never build one.",
+      "verify": "equals the code printed on the page heading or spec table, not a page id",
+      "pitfalls": [
+        "IES/LM-79 file names (LP1-IES-ZE411-903004) look like part codes: file names, never proof"
+      ],
+      "not_available_when": "every page: sku = printed series heading (sku_kind series)",
+      "sku_kind": "series"
+    },
+    "name": {
+      "routes": [
+        {
+          "type": "css",
+          "how": "h1",
+          "proof": "30/30",
+          "status": "proven",
+          "examples": [
+            {
+              "page": "https://www.lightingservicesinc.com/product/sslgr30-series",
+              "value": "SSLGR30 Series"
+            },
+            {
+              "page": "https://www.lightingservicesinc.com/product/wireless-dmx-controltrack",
+              "value": "Wireless DMX CONTROLTrack"
+            },
+            {
+              "page": "https://www.lightingservicesinc.com/product/lx2048-series",
+              "value": "LX2048 Series"
+            }
+          ]
+        }
+      ],
+      "coverage": "30/30",
+      "status": "proven",
+      "browser_instructions": "",
+      "verify": "value present and belongs to this product",
+      "pitfalls": [],
+      "not_available_when": ""
+    },
+    "category": {
+      "routes": [],
+      "coverage": "0/50",
+      "status": "not published",
+      "browser_instructions": "",
+      "verify": "the page breadcrumb, without Home/Products",
+      "pitfalls": [],
+      "not_available_when": "no breadcrumb or category label on product pages; categories exist only as /products facet filters (?f[0]=..., robots-disallowed)"
+    },
+    "image": {
+      "routes": [
+        {
+          "type": "css",
+          "how": "meta[property=\"og:image\"]@content",
+          "proof": "30/30",
+          "status": "proven",
+          "examples": [
+            {
+              "page": "https://www.lightingservicesinc.com/product/sslgr30-series",
+              "value": "https://www.lightingservicesinc.com/sites/default/files/styles/extra_large/public/2021-08/sslgr30.jpg.webp"
+            },
+            {
+              "page": "https://www.lightingservicesinc.com/product/wireless-dmx-controltrack",
+              "value": "https://www.lightingservicesinc.com/sites/default/files/styles/extra_large/public/2023-11/wireless-dmx-end-feed_0.jpg.webp"
+            },
+            {
+              "page": "https://www.lightingservicesinc.com/product/lx2048-series",
+              "value": "https://www.lightingservicesinc.com/sites/default/files/styles/extra_large/public/2021-10/lx2048_3.jpg.webp"
+            }
+          ]
+        }
+      ],
+      "coverage": "30/30",
+      "status": "proven",
+      "browser_instructions": "",
+      "verify": "a product photo URL, not a logo or placeholder",
+      "pitfalls": [],
+      "not_available_when": ""
+    },
+    "specs": {
+      "routes": [
+        {
+          "type": "css",
+          "how": ".attributes .field--label-above",
+          "proof": "50/50",
+          "status": "proven",
+          "examples": []
+        }
+      ],
+      "coverage": "50/50",
+      "status": "proven",
+      "browser_instructions": "Label/value list under the h1 (.attributes .field--label-above: Effective Throw, Beam Spread, Delivered Lumens, Size and Weight, Lifetime, Wattage, Warranty). Also 'Product Specifications' bullet list.",
+      "verify": "value present and belongs to this product",
+      "pitfalls": [],
+      "not_available_when": ""
+    },
+    "spec_sheet": {
+      "routes": [
+        {
+          "type": "css",
+          "how": "#spec-sheet .views-field-field-media-document a@href",
+          "proof": "49/50",
+          "status": "proven",
+          "examples": []
+        }
+      ],
+      "coverage": "49/50",
+      "status": "proven",
+      "browser_instructions": "Downloads accordion 'Spec Sheet' (div#spec-sheet, server HTML, collapsed): each row's document link (e.g. 'LP1 Spec Sheet 08-25', 'LP1_CONTROLTrack Spec_Sheet'). Record hrefs; never open.",
+      "verify": "the PDF prints this product's code on a row with ratings (spec_resolve matcher); a family sheet must list this code",
+      "pitfalls": [
+        "the Spec Sheet accordion also lists the accessories sheet and the CONTROLTrack variant sheet: all are this product's sheets",
+        "Fixture Fittings / Control Info / Technical Info are separate accordions"
+      ],
+      "not_available_when": "1/30 sample page has no Spec Sheet accordion"
+    },
+    "installation": {
+      "routes": [
+        {
+          "type": "css",
+          "how": "#installation-instructions .views-field-field-media-document a@href",
+          "proof": "41/50",
+          "status": "partial",
+          "examples": []
+        }
+      ],
+      "coverage": "41/50",
+      "status": "partial",
+      "browser_instructions": "Downloads accordion 'Installation Instructions' (div#installation-instructions).",
+      "verify": "value present and belongs to this product",
+      "pitfalls": [],
+      "not_available_when": "some accessories have none"
+    },
+    "manual": {
+      "routes": [],
+      "coverage": "0/30",
+      "status": "not published",
+      "browser_instructions": "",
+      "verify": "value present and belongs to this product",
+      "pitfalls": [],
+      "not_available_when": "not on any sampled product page (30 + 20 unseen)"
+    },
+    "drawing_cad": {
+      "routes": [
+        {
+          "type": "css",
+          "how": "#cad .views-field-field-media-document a@href",
+          "proof": "43/50",
+          "status": "partial",
+          "examples": []
+        }
+      ],
+      "coverage": "43/50",
+      "status": "partial",
+      "browser_instructions": "Downloads accordion 'CAD' (div#cad): dwg/3D files. URLs only.",
+      "verify": "value present and belongs to this product",
+      "pitfalls": [
+        "never download"
+      ],
+      "not_available_when": "some pages have no CAD accordion"
+    },
+    "certificate": {
+      "routes": [
+        {
+          "type": "css",
+          "how": "#technical-info .views-field-field-media-document a@href",
+          "proof": "41/50",
+          "status": "partial",
+          "examples": []
+        }
+      ],
+      "coverage": "41/50",
+      "status": "partial",
+      "browser_instructions": "Downloads accordion 'Technical Info' (div#technical-info): reliability reports, TM-30 tutorial, application notes. Not certificates strictly: technical documents.",
+      "verify": "value present and belongs to this product",
+      "pitfalls": [
+        "mostly generic IS-#### notes shared by many products"
+      ],
+      "not_available_when": "some pages have none"
+    },
+    "sds": {
+      "routes": [],
+      "coverage": "0/30",
+      "status": "not published",
+      "browser_instructions": "",
+      "verify": "value present and belongs to this product",
+      "pitfalls": [],
+      "not_available_when": "not on any sampled product page (30 + 20 unseen)"
+    },
+    "catalog": {
+      "routes": [
+        {
+          "type": "css",
+          "how": "#brochures .views-field-field-media-document a@href",
+          "proof": "33/50",
+          "status": "partial",
+          "examples": []
+        }
+      ],
+      "coverage": "33/50",
+      "status": "partial",
+      "browser_instructions": "Downloads accordion 'Brochures' (div#brochures).",
+      "verify": "value present and belongs to this product",
+      "pitfalls": [
+        "LED Lighting Brochure and LED Lighting For Museums repeat on many pages"
+      ],
+      "not_available_when": "about a third of pages have none"
+    },
+    "lifecycle": {
+      "routes": [],
+      "coverage": "0/30",
+      "status": "not published",
+      "browser_instructions": "",
+      "verify": "value present and belongs to this product",
+      "pitfalls": [],
+      "not_available_when": "not on any sampled product page (30 + 20 unseen)"
+    },
+    "children": {
+      "routes": [],
+      "coverage": "0/30",
+      "status": "not published",
+      "browser_instructions": "",
+      "verify": "every child code has its own row/page (family_explode)",
+      "pitfalls": [],
+      "not_available_when": "not on any sampled product page (30 + 20 unseen)"
+    },
+    "etim": {
+      "routes": [],
+      "coverage": "0/30",
+      "status": "not published",
+      "browser_instructions": "",
+      "verify": "value present and belongs to this product",
+      "pitfalls": [],
+      "not_available_when": "not on any sampled product page (30 + 20 unseen)"
+    }
+  },
+  "rules": [
+    "Never compose or guess a URL: every value comes from a listed route or the browser instructions.",
+    "A route below 90% of the sample is partial: try the next route, then the browser instructions, then record not_available_when."
+  ],
+  "sample_urls": [
+    "https://www.lightingservicesinc.com/product/sslgr30-series",
+    "https://www.lightingservicesinc.com/product/wireless-dmx-controltrack",
+    "https://www.lightingservicesinc.com/product/lx2048-series",
+    "https://www.lightingservicesinc.com/product/5-series-unitrack-housings",
+    "https://www.lightingservicesinc.com/product/lp4-superspot-series",
+    "https://www.lightingservicesinc.com/product/lxs2030-series",
+    "https://www.lightingservicesinc.com/product/lx2088-series",
+    "https://www.lightingservicesinc.com/product/lx2047-series",
+    "https://www.lightingservicesinc.com/product/lx2030-series",
+    "https://www.lightingservicesinc.com/product/lx2087-series",
+    "https://www.lightingservicesinc.com/product/lx2038-series",
+    "https://www.lightingservicesinc.com/product/mounting-systems",
+    "https://www.lightingservicesinc.com/product/lp2-superspot-series",
+    "https://www.lightingservicesinc.com/product/uv1560-blacklight-series",
+    "https://www.lightingservicesinc.com/product/controltrack-seamless-recessed-flangeless-track-100v-250v",
+    "https://www.lightingservicesinc.com/product/lx2020-series",
+    "https://www.lightingservicesinc.com/product/ssl260-series",
+    "https://www.lightingservicesinc.com/product/bph-series",
+    "https://www.lightingservicesinc.com/product/powertrack-seamless-recessed-flangeless-track-100v-250v",
+    "https://www.lightingservicesinc.com/product/uv8-blacklight-series",
+    "https://www.lightingservicesinc.com/product/lxs2038-series",
+    "https://www.lightingservicesinc.com/product/controltrack-seamless-surface-track-100v-250v277v",
+    "https://www.lightingservicesinc.com/product/sslgr38-series",
+    "https://www.lightingservicesinc.com/product/powertrack-seamless-surface-track-100v-250v277v",
+    "https://www.lightingservicesinc.com/product/8-9-series-recessed-track-120v-flanged-and-flangeless",
+    "https://www.lightingservicesinc.com/product/lx2031-series",
+    "https://www.lightingservicesinc.com/product/wireless-dmx-recessed-flangeless-controltrack",
+    "https://www.lightingservicesinc.com/product/lpw8-wall-wash",
+    "https://www.lightingservicesinc.com/product/6-series-surface-track-277v",
+    "https://www.lightingservicesinc.com/product/inline-linear"
+  ]
+}

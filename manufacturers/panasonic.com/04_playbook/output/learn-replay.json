@@ -1,0 +1,722 @@
+{
+ "report": {
+  "site": "https://iaq.na.panasonic.com",
+  "pages": 6,
+  "unmatched_pages": [],
+  "variants": {
+   "product_detail": {
+    "pages": 6,
+    "fields": {
+     "name": "6/6",
+     "sku": "6/6",
+     "category": "6/6",
+     "image": "6/6",
+     "description": "2/6",
+     "features": "2/6",
+     "spec_sheet": "4/6",
+     "spec_sheet_label": "4/6",
+     "architectural_specs": "3/6",
+     "install_guide": "4/6",
+     "install_guide_label": "4/6",
+     "certificates": "0/6",
+     "resources": "6/6"
+    }
+   }
+  },
+  "failing": {
+   "product_detail.description": [
+    {
+     "page": "https://iaq.na.panasonic.com/ventilation/accessories/intelli-balance-100-merv-13-filter",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    },
+    {
+     "page": "https://iaq.na.panasonic.com/ventilation/accessories/intelli-balance-100-merv-8-filter",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    },
+    {
+     "page": "https://iaq.na.panasonic.com/ventilation/accessories/whisperfresh-select-merv-13-filter",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    }
+   ],
+   "product_detail.features": [
+    {
+     "page": "https://iaq.na.panasonic.com/ventilation/accessories/intelli-balance-100-merv-13-filter",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    },
+    {
+     "page": "https://iaq.na.panasonic.com/ventilation/accessories/intelli-balance-100-merv-8-filter",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    },
+    {
+     "page": "https://iaq.na.panasonic.com/ventilation/accessories/whisperfresh-select-merv-13-filter",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    }
+   ],
+   "product_detail.certificates": [
+    {
+     "page": "https://iaq.na.panasonic.com/ventilation/accessories/intelli-balance-100-merv-13-filter",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    },
+    {
+     "page": "https://iaq.na.panasonic.com/ventilation/accessories/intelli-balance-100-merv-8-filter",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    },
+    {
+     "page": "https://iaq.na.panasonic.com/ventilation/accessories/whisperfresh-select-merv-13-filter",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    }
+   ],
+   "product_detail.spec_sheet": [
+    {
+     "page": "https://iaq.na.panasonic.com/ventilation/accessories/whisperfresh-select-merv-13-filter",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    },
+    {
+     "page": "https://iaq.na.panasonic.com/ventilation/accessories/whisperfresh-select-merv-8-filter",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    }
+   ],
+   "product_detail.spec_sheet_label": [
+    {
+     "page": "https://iaq.na.panasonic.com/ventilation/accessories/whisperfresh-select-merv-13-filter",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    },
+    {
+     "page": "https://iaq.na.panasonic.com/ventilation/accessories/whisperfresh-select-merv-8-filter",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    }
+   ],
+   "product_detail.architectural_specs": [
+    {
+     "page": "https://iaq.na.panasonic.com/ventilation/accessories/whisperfresh-select-merv-13-filter",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    },
+    {
+     "page": "https://iaq.na.panasonic.com/ventilation/accessories/whisperfresh-select-merv-8-filter",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    },
+    {
+     "page": "https://iaq.na.panasonic.com/ventilation/contractor-packs/whispervalue-with-multi-speed-and-pick-a-flow-80-100-cfm",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    }
+   ],
+   "product_detail.install_guide": [
+    {
+     "page": "https://iaq.na.panasonic.com/ventilation/accessories/whisperfresh-select-merv-13-filter",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    },
+    {
+     "page": "https://iaq.na.panasonic.com/ventilation/accessories/whisperfresh-select-merv-8-filter",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    }
+   ],
+   "product_detail.install_guide_label": [
+    {
+     "page": "https://iaq.na.panasonic.com/ventilation/accessories/whisperfresh-select-merv-13-filter",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    },
+    {
+     "page": "https://iaq.na.panasonic.com/ventilation/accessories/whisperfresh-select-merv-8-filter",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    }
+   ]
+  },
+  "missing_instructions": [
+   "navigation"
+  ],
+  "html_only": true,
+  "page_and_robots_requests": 0,
+  "stopped": "",
+  "unattempted": 0,
+  "families": {},
+  "parts_with_parent": 0,
+  "spec_sources": {
+   "linked_spec_sheet_unproven": 4,
+   "none": 2
+  }
+ },
+ "results": [
+  {
+   "url": "https://iaq.na.panasonic.com/ventilation/accessories/intelli-balance-100-merv-13-filter",
+   "variant": "product_detail",
+   "children_kind": null,
+   "fields": {
+    "name": [
+     "Intelli-Balance® 100 – MERV 13 Filter"
+    ],
+    "sku": [
+     "FV-FL1310VE1"
+    ],
+    "category": [
+     "Ventilation",
+     "Accessories"
+    ],
+    "image": [
+     "https://iaq.na.panasonic.com/hs-fs/hubfs/PESNA%20-%20Panasonic%20Eco-Solutions/IAQ/FV-FL1310VE1/FV-FL1310VE1%20main%20image.png?width=701&height=468&name=FV-FL1310VE1%20main%20image.png"
+    ],
+    "description": [],
+    "features": [],
+    "spec_sheet": [
+     "https://ftp.panasonic.com/ventilationfan/fv10ve1/fv-10ve1_submittal.pdf"
+    ],
+    "spec_sheet_label": [
+     "FV-10VE1 Submittal Sheet (PDF)"
+    ],
+    "architectural_specs": [
+     "https://ftp.panasonic.com/ventilationfan/fv10ve1/fv-10ve1_arch.pdf"
+    ],
+    "install_guide": [
+     "https://ftp.panasonic.com/ventilationfan/fv10ve1/intelli_balance_filter_install.pdf",
+     "https://ftp.panasonic.com/ventilationfan/fv10ve1/fv-10ve1_en_installation.pdf",
+     "https://ftp.panasonic.com/ventilationfan/fv10ve1/fv-10ve1_sp_installation.pdf"
+    ],
+    "install_guide_label": [
+     "Intelli-Balance Filter Installation (PDF)",
+     "FV-10VE1 Installation Manual (English) (PDF)",
+     "FV-10VE1 Installation Manual (Spanish) (PDF)"
+    ],
+    "certificates": [],
+    "resources": [
+     "https://ftp.panasonic.com/ventilationfan/catalog/iaq_catalog.pdf",
+     "https://ftp.panasonic.com/ventilationfan/fv10ve1/intelli_balance_filter_install.pdf",
+     "https://ftp.panasonic.com/ventilationfan/fv10ve1/fv-10ve1_en_installation.pdf",
+     "https://ftp.panasonic.com/ventilationfan/fv10ve1/fv-10ve1_sp_installation.pdf",
+     "https://ftp.panasonic.com/ventilationfan/fv10ve1/fv-10ve1_sellsheet.pdf",
+     "https://ftp.panasonic.com/ventilationfan/fv10ve1/fv-10ve1_submittal.pdf",
+     "https://ftp.panasonic.com/ventilationfan/fv10ve1/fv-10ve1_arch.pdf"
+    ]
+   },
+   "trace": {
+    "name": [
+     "read ok"
+    ],
+    "sku": [
+     "read ok"
+    ],
+    "category": [
+     "read ok"
+    ],
+    "image": [
+     "read ok"
+    ],
+    "description": [
+     "read FAIL no matching HTML value"
+    ],
+    "features": [
+     "read FAIL no matching HTML value"
+    ],
+    "spec_sheet": [
+     "read ok"
+    ],
+    "spec_sheet_label": [
+     "read ok"
+    ],
+    "architectural_specs": [
+     "read ok"
+    ],
+    "install_guide": [
+     "read ok"
+    ],
+    "install_guide_label": [
+     "read ok"
+    ],
+    "certificates": [
+     "read FAIL no matching HTML value"
+    ],
+    "resources": [
+     "read ok"
+    ]
+   },
+   "spec_source": {
+    "source": "linked_spec_sheet_unproven",
+    "url": "https://ftp.panasonic.com/ventilationfan/fv10ve1/fv-10ve1_submittal.pdf"
+   }
+  },
+  {
+   "url": "https://iaq.na.panasonic.com/ventilation/accessories/intelli-balance-100-merv-8-filter",
+   "variant": "product_detail",
+   "children_kind": null,
+   "fields": {
+    "name": [
+     "Intelli-Balance® 100 – MERV 8 Filter"
+    ],
+    "sku": [
+     "FV-FL0810VE1"
+    ],
+    "category": [
+     "Ventilation",
+     "Accessories"
+    ],
+    "image": [
+     "https://iaq.na.panasonic.com/hs-fs/hubfs/PESNA%20-%20Panasonic%20Eco-Solutions/IAQ/FV-FL0810VE1/FV-FL0810VE1.png?width=701&height=468&name=FV-FL0810VE1.png"
+    ],
+    "description": [],
+    "features": [],
+    "spec_sheet": [
+     "https://ftp.panasonic.com/ventilationfan/fv10ve1/fv-10ve1_submittal.pdf"
+    ],
+    "spec_sheet_label": [
+     "FV-10VE1 Submittal Sheet (PDF)"
+    ],
+    "architectural_specs": [
+     "https://ftp.panasonic.com/ventilationfan/fv10ve1/fv-10ve1_arch.pdf"
+    ],
+    "install_guide": [
+     "https://ftp.panasonic.com/ventilationfan/fv10ve1/intelli_balance_filter_install.pdf",
+     "https://ftp.panasonic.com/ventilationfan/fv10ve1/fv-10ve1_en_installation.pdf",
+     "https://ftp.panasonic.com/ventilationfan/fv10ve1/fv-10ve1_sp_installation.pdf"
+    ],
+    "install_guide_label": [
+     "Intelli-Balance Filter Installation (PDF)",
+     "FV-10VE1 Installation Manual (English) (PDF)",
+     "FV-10VE1 Installation Manual (Spanish) (PDF)"
+    ],
+    "certificates": [],
+    "resources": [
+     "https://ftp.panasonic.com/ventilationfan/catalog/iaq_catalog.pdf",
+     "https://ftp.panasonic.com/ventilationfan/fv10ve1/intelli_balance_filter_install.pdf",
+     "https://ftp.panasonic.com/ventilationfan/fv10ve1/fv-10ve1_en_installation.pdf",
+     "https://ftp.panasonic.com/ventilationfan/fv10ve1/fv-10ve1_sp_installation.pdf",
+     "https://ftp.panasonic.com/ventilationfan/fv10ve1/fv-10ve1_sellsheet.pdf",
+     "https://ftp.panasonic.com/ventilationfan/fv10ve1/fv-10ve1_submittal.pdf",
+     "https://ftp.panasonic.com/ventilationfan/fv10ve1/fv-10ve1_arch.pdf"
+    ]
+   },
+   "trace": {
+    "name": [
+     "read ok"
+    ],
+    "sku": [
+     "read ok"
+    ],
+    "category": [
+     "read ok"
+    ],
+    "image": [
+     "read ok"
+    ],
+    "description": [
+     "read FAIL no matching HTML value"
+    ],
+    "features": [
+     "read FAIL no matching HTML value"
+    ],
+    "spec_sheet": [
+     "read ok"
+    ],
+    "spec_sheet_label": [
+     "read ok"
+    ],
+    "architectural_specs": [
+     "read ok"
+    ],
+    "install_guide": [
+     "read ok"
+    ],
+    "install_guide_label": [
+     "read ok"
+    ],
+    "certificates": [
+     "read FAIL no matching HTML value"
+    ],
+    "resources": [
+     "read ok"
+    ]
+   },
+   "spec_source": {
+    "source": "linked_spec_sheet_unproven",
+    "url": "https://ftp.panasonic.com/ventilationfan/fv10ve1/fv-10ve1_submittal.pdf"
+   }
+  },
+  {
+   "url": "https://iaq.na.panasonic.com/ventilation/accessories/whisperfresh-select-merv-13-filter",
+   "variant": "product_detail",
+   "children_kind": null,
+   "fields": {
+    "name": [
+     "WhisperFresh® Select - MERV 13 Filter"
+    ],
+    "sku": [
+     "FV-FL1315NL1"
+    ],
+    "category": [
+     "Ventilation",
+     "Accessories"
+    ],
+    "image": [
+     "https://iaq.na.panasonic.com/hs-fs/hubfs/PESNA%20-%20Panasonic%20Eco-Solutions/IAQ/FV-FL1315NL1/FV-FL1315NL1.png?width=701&height=468&name=FV-FL1315NL1.png"
+    ],
+    "description": [],
+    "features": [],
+    "spec_sheet": [],
+    "spec_sheet_label": [],
+    "architectural_specs": [],
+    "install_guide": [],
+    "install_guide_label": [],
+    "certificates": [],
+    "resources": [
+     "https://ftp.panasonic.com/ventilationfan/catalog/iaq_catalog.pdf"
+    ]
+   },
+   "trace": {
+    "name": [
+     "read ok"
+    ],
+    "sku": [
+     "read ok"
+    ],
+    "category": [
+     "read ok"
+    ],
+    "image": [
+     "read ok"
+    ],
+    "description": [
+     "read FAIL no matching HTML value"
+    ],
+    "features": [
+     "read FAIL no matching HTML value"
+    ],
+    "spec_sheet": [
+     "read FAIL no matching HTML value"
+    ],
+    "spec_sheet_label": [
+     "read FAIL no matching HTML value"
+    ],
+    "architectural_specs": [
+     "read FAIL no matching HTML value"
+    ],
+    "install_guide": [
+     "read FAIL no matching HTML value"
+    ],
+    "install_guide_label": [
+     "read FAIL no matching HTML value"
+    ],
+    "certificates": [
+     "read FAIL no matching HTML value"
+    ],
+    "resources": [
+     "read ok"
+    ]
+   }
+  },
+  {
+   "url": "https://iaq.na.panasonic.com/ventilation/accessories/whisperfresh-select-merv-8-filter",
+   "variant": "product_detail",
+   "children_kind": null,
+   "fields": {
+    "name": [
+     "WhisperFresh® Select - MERV 8 Filter"
+    ],
+    "sku": [
+     "FV-FL0815NL1"
+    ],
+    "category": [
+     "Ventilation",
+     "Accessories"
+    ],
+    "image": [
+     "https://iaq.na.panasonic.com/hs-fs/hubfs/PESNA%20-%20Panasonic%20Eco-Solutions/IAQ/FV-FL0815NL1/FV-FL0815NL1.png?width=701&height=468&name=FV-FL0815NL1.png"
+    ],
+    "description": [],
+    "features": [],
+    "spec_sheet": [],
+    "spec_sheet_label": [],
+    "architectural_specs": [],
+    "install_guide": [],
+    "install_guide_label": [],
+    "certificates": [],
+    "resources": [
+     "https://ftp.panasonic.com/ventilationfan/catalog/iaq_catalog.pdf"
+    ]
+   },
+   "trace": {
+    "name": [
+     "read ok"
+    ],
+    "sku": [
+     "read ok"
+    ],
+    "category": [
+     "read ok"
+    ],
+    "image": [
+     "read ok"
+    ],
+    "description": [
+     "read FAIL no matching HTML value"
+    ],
+    "features": [
+     "read FAIL no matching HTML value"
+    ],
+    "spec_sheet": [
+     "read FAIL no matching HTML value"
+    ],
+    "spec_sheet_label": [
+     "read FAIL no matching HTML value"
+    ],
+    "architectural_specs": [
+     "read FAIL no matching HTML value"
+    ],
+    "install_guide": [
+     "read FAIL no matching HTML value"
+    ],
+    "install_guide_label": [
+     "read FAIL no matching HTML value"
+    ],
+    "certificates": [
+     "read FAIL no matching HTML value"
+    ],
+    "resources": [
+     "read ok"
+    ]
+   }
+  },
+  {
+   "url": "https://iaq.na.panasonic.com/smart-controls/swidget/on-off-switch",
+   "variant": "product_detail",
+   "children_kind": null,
+   "fields": {
+    "name": [
+     "Swidget® On/Off Switch"
+    ],
+    "sku": [
+     "S16001WA"
+    ],
+    "category": [
+     "Smart controls",
+     "Swidget"
+    ],
+    "image": [
+     "https://iaq.na.panasonic.com/hs-fs/hubfs/PESNA%20-%20Panasonic%20Eco-Solutions/IAQ/S16001WA/s16001wa_2.webp?width=519&height=389&name=s16001wa_2.webp"
+    ],
+    "description": [
+     "125VAC 5A modular Smart Home enabled single or 3-way switch"
+    ],
+    "features": [
+     "Single and 3-way wiring compatible for lighting and fan applications",
+     "Capability for scene programming (Wi-Fi Inserts only)",
+     "Direct power monitoring",
+     "Wide range of customization and feature options with plug-and-play Swidget Inserts",
+     "Wall Plate Not Included"
+    ],
+    "spec_sheet": [
+     "https://ftp.panasonic.com/ventilationfan/swidget/swidget_onoffswitch_submittal.pdf"
+    ],
+    "spec_sheet_label": [
+     "On/Off Switch Submittal Sheet (PDF)"
+    ],
+    "architectural_specs": [
+     "https://ftp.panasonic.com/ventilationfan/swidget/s16001wa_arch.pdf"
+    ],
+    "install_guide": [
+     "https://ftp.panasonic.com/ventilationfan/swidget/s16001wa_install.pdf"
+    ],
+    "install_guide_label": [
+     "On/Off Switch Installation Manual (PDF)"
+    ],
+    "certificates": [],
+    "resources": [
+     "https://support.swidget.com/hc/en-us/articles/4406159225364-Swidget-App-Release-Notes",
+     "https://ftp.panasonic.com/ventilationfan/swidget/s16001wa_arch.pdf",
+     "https://ftp.panasonic.com/ventilationfan/swidget/swidget_onoffswitch_submittal.pdf",
+     "https://ftp.panasonic.com/ventilationfan/swidget/s16001wa_install.pdf",
+     "https://ftp.panasonic.com/ventilationfan/swidget/swidget_warranty.pdf",
+     "https://ftp.panasonic.com/ventilationfan/swidget/swidget_sellsheet.pdf",
+     "https://ftp.panasonic.com/ventilationfan/swidget/swidget_faq.pdf",
+     "https://ftp.panasonic.com/ventilationfan/swidget/swidget_brochure.pdf"
+    ]
+   },
+   "trace": {
+    "name": [
+     "read ok"
+    ],
+    "sku": [
+     "read ok"
+    ],
+    "category": [
+     "read ok"
+    ],
+    "image": [
+     "read ok"
+    ],
+    "description": [
+     "read ok"
+    ],
+    "features": [
+     "read ok"
+    ],
+    "spec_sheet": [
+     "read ok"
+    ],
+    "spec_sheet_label": [
+     "read ok"
+    ],
+    "architectural_specs": [
+     "read ok"
+    ],
+    "install_guide": [
+     "read ok"
+    ],
+    "install_guide_label": [
+     "read ok"
+    ],
+    "certificates": [
+     "read FAIL no matching HTML value"
+    ],
+    "resources": [
+     "read ok"
+    ]
+   },
+   "spec_source": {
+    "source": "linked_spec_sheet_unproven",
+    "url": "https://ftp.panasonic.com/ventilationfan/swidget/swidget_onoffswitch_submittal.pdf"
+   }
+  },
+  {
+   "url": "https://iaq.na.panasonic.com/ventilation/contractor-packs/whispervalue-with-multi-speed-and-pick-a-flow-80-100-cfm",
+   "variant": "product_detail",
+   "children_kind": null,
+   "fields": {
+    "name": [
+     "WhisperValue® DC Fan with Multi-Speed and Pick-A-Flow®, 80/100 CFM - Contractor Pack"
+    ],
+    "sku": [
+     "FV-0510VSA1 + FV-0810VSSB1"
+    ],
+    "category": [
+     "Ventilation",
+     "Contractor packs"
+    ],
+    "image": [
+     "https://iaq.na.panasonic.com/hs-fs/hubfs/iaq26043web-fv-0510vsa1+fv-0510vsb1-1-all-contents-1080x1080-1.jpg?width=1080&height=1080&name=iaq26043web-fv-0510vsa1+fv-0510vsb1-1-all-contents-1080x1080-1.jpg"
+    ],
+    "description": [
+     "The WhisperValue® DC contractor pack (FV-0510VSA1+FV-0510VSSB1) features a convenient package design that enables contractors and builders to store components separately, reducing the risk of parts being lost or damaged on the job site. The exhaust fan offers ultimate low-profile, spot ventilation solution ideal for residential construction, including single-family homes, multi-family buildings, and manufactured homes. Featuring a revolutionary ECM motor, SmartFlow™ technology, and Multi-Speed Control in an ultra-slim design, it is the lowest-profile ENERGY STAR®-rated fan, perfect for tight spaces and continuous ventilation requirements. The WhisperValue® DC Contractor Packs offers even more convenience and budget savings in separate options of purchasing multiple housings and motor/grille assemblies. The contractor pack includes: 4x Grilles 4x Motors 4x Housings The fan stands out with two key features: Multi-Speed Control for ASHRAE 62.2 Compliance, allowing continuous operation at a lower preset level (0, 30-70 CFM) and boosting to 80 or 100 CFM when activated, and the Pick-A-Flow® Airflow Selector, which lets you customize the airflow to 80, or 100 CFM. Together, these features make it easy to meet diverse ventilation needs, ensure code compliance, and minimize callbacks. Available in both single and contractor packs."
+    ],
+    "features": [
+     "Multi-packs provide convenient and save budget for large project for Builders and Contractors",
+     "Improved CAN Housing with enhanced wirings and connector – backward compatible with old fan motor assembly",
+     "Single universal Housing CAN fits multiple options of fan motor assembly with various sensors",
+     "Customizable Airflow with Pick-A-Flow® Selector: Select the CFM that suits your space—80, or 100 CFM—for precision airflow and optimal performance",
+     "SmartFlow™ Technology: Automatically adjusts the fan’s speed to maintain peak performance, saving energy and ensuring the best CFM output",
+     "Lowest Profile Design: With a housing depth of just 3-3/8\", this is the slimmest ENERGY STAR® certified fan available, making it perfect for tight spaces and easy installation, even in 2\" x 4\" stud walls",
+     "Cost-Effective Wall Installation: Wall-mounted installation eliminates the need for expensive radiation dampers in fire-rated ceilings, making it an ideal choice for multi-family projects",
+     "Warranty: 6 years ECM Motor, 3 years all other parts"
+    ],
+    "spec_sheet": [
+     "https://ftp.panasonic.com/ventilationfan/whispervalue/wv_FV-0510VSA1_FV-0810VSSB1_submittal.pdf"
+    ],
+    "spec_sheet_label": [
+     "FV-0810VSS1: FV-0510VSA1 + FV-0510VSSB1 Submittal Sheet(PDF)"
+    ],
+    "architectural_specs": [],
+    "install_guide": [
+     "https://ftp.panasonic.com/ventilationfan/whispervalue/wvdc_en_install.pdf",
+     "https://ftp.panasonic.com/ventilationfan/whispervalue/wvdc_fr_install.pdf",
+     "https://ftp.panasonic.com/ventilationfan/whispervalue/wvdc_sp_install.pdf"
+    ],
+    "install_guide_label": [
+     "FV-0510VSA1 + FV-0510VSSB1 Installation Manual (English)",
+     "FV-0510VSA1 + FV-0510VSSB1 Installation Manual (French)",
+     "FV-0510VSA1 + FV-0510VSSB1 Installation Manual (Spanish)"
+    ],
+    "certificates": [],
+    "resources": [
+     "https://ftp.panasonic.com/ventilationfan/catalog/iaq_catalog.pdf",
+     "https://ftp.panasonic.com/ventilationfan/whispervalue/whispervalue_dc_sell_sheet.pdf",
+     "https://ftp.panasonic.com/ventilationfan/whispervalue/wv_FV-0510VSA1_FV-0810VSSB1_submittal.pdf",
+     "https://ftp.panasonic.com/ventilationfan/whispervalue/wvdc_en_install.pdf",
+     "https://ftp.panasonic.com/ventilationfan/whispervalue/wvdc_fr_install.pdf",
+     "https://ftp.panasonic.com/ventilationfan/whispervalue/wvdc_sp_install.pdf",
+     "https://ftp.panasonic.com/ventilationfan/whispervalue/FV-0810VSSAB1_sm.pdf"
+    ]
+   },
+   "trace": {
+    "name": [
+     "read ok"
+    ],
+    "sku": [
+     "read ok"
+    ],
+    "category": [
+     "read ok"
+    ],
+    "image": [
+     "read ok"
+    ],
+    "description": [
+     "read ok"
+    ],
+    "features": [
+     "read ok"
+    ],
+    "spec_sheet": [
+     "read ok"
+    ],
+    "spec_sheet_label": [
+     "read ok"
+    ],
+    "architectural_specs": [
+     "read FAIL no matching HTML value"
+    ],
+    "install_guide": [
+     "read ok"
+    ],
+    "install_guide_label": [
+     "read ok"
+    ],
+    "certificates": [
+     "read FAIL no matching HTML value"
+    ],
+    "resources": [
+     "read ok"
+    ]
+   },
+   "spec_source": {
+    "source": "linked_spec_sheet_unproven",
+    "url": "https://ftp.panasonic.com/ventilationfan/whispervalue/wv_FV-0510VSA1_FV-0810VSSB1_submittal.pdf"
+   }
+  }
+ ]
+}

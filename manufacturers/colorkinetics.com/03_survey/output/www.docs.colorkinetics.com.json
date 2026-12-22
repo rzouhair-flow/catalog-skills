@@ -1,0 +1,497 @@
+{
+ "site": "https://www.docs.colorkinetics.com",
+ "surveyed": "2026-12-11",
+ "sample_size": 29,
+ "fetch_failures": {},
+ "product_url_marker": "/snippets/",
+ "page_kinds": {
+  "product": 29
+ },
+ "not_product_pages": {},
+ "family_pages": {
+  "count": 24,
+  "of": 29,
+  "examples": {
+   "https://www.docs.colorkinetics.com/snippets/reachelite-ew-powercore.html": {
+    "why": "children listed on page",
+    "how": "parts table (html_table)"
+   },
+   "https://www.docs.colorkinetics.com/snippets/ew-burst-powercore-gen2-optifield.html": {
+    "why": "children listed on page",
+    "how": "parts table (html_table)"
+   },
+   "https://www.docs.colorkinetics.com/snippets/colorblast-powercore-gen4-rgba.html": {
+    "why": "children listed on page",
+    "how": "parts table (html_table)"
+   },
+   "https://www.docs.colorkinetics.com/snippets/data-receiver-intellipower.html": {
+    "why": "children listed on page",
+    "how": "parts table (html_table)"
+   },
+   "https://www.docs.colorkinetics.com/snippets/icolor-accent-mx-powercore.html": {
+    "why": "children listed on page",
+    "how": "parts table (html_table)"
+   }
+  }
+ },
+ "page_type": "server_html",
+ "document_sections_seen": [
+  "Accessory Specification Sheets",
+  "Luminaire Specification Sheets"
+ ],
+ "site_furniture_documents": [
+  "http://www.colorkinetics.com/support/datasheets/Data_Enabler_Pro_SpecSheet.pdf",
+  "http://www.colorkinetics.com/support/datasheets/Data_Enabler_Pro_SpecSheet_UL.pdf"
+ ],
+ "site_furniture_routes": [],
+ "fields": {
+  "sku": {
+   "routes": [],
+   "coverage": "0/29",
+   "status": "not_found_on_sample",
+   "browser_instructions": "",
+   "verify": "equals the code printed on the page heading or spec table, not a page id",
+   "pitfalls": [],
+   "not_available_when": ""
+  },
+  "name": {
+   "routes": [
+    {
+     "type": "css",
+     "how": "h1",
+     "proof": "29/29",
+     "status": "proven",
+     "examples": [
+      {
+       "page": "https://www.docs.colorkinetics.com/snippets/reachelite-ew-powercore.html",
+       "value": "Luminaire Specification Sheets"
+      },
+      {
+       "page": "https://www.docs.colorkinetics.com/snippets/ew-burst-powercore-gen2-optifield.html",
+       "value": "Specification Sheets"
+      },
+      {
+       "page": "https://www.docs.colorkinetics.com/snippets/colorblast-powercore-gen4-rgba.html",
+       "value": "Luminaire Specification Sheets"
+      }
+     ]
+    }
+   ],
+   "coverage": "29/29",
+   "status": "proven",
+   "browser_instructions": "",
+   "verify": "value present and belongs to this product",
+   "pitfalls": [],
+   "not_available_when": ""
+  },
+  "category": {
+   "routes": [],
+   "coverage": "0/29",
+   "status": "not_found_on_sample",
+   "browser_instructions": "",
+   "verify": "the page breadcrumb, without Home/Products",
+   "pitfalls": [],
+   "not_available_when": ""
+  },
+  "image": {
+   "routes": [],
+   "coverage": "0/29",
+   "status": "not_found_on_sample",
+   "browser_instructions": "",
+   "verify": "a product photo URL, not a logo or placeholder",
+   "pitfalls": [],
+   "not_available_when": ""
+  },
+  "specs": {
+   "routes": [
+    {
+     "type": "css",
+     "how": "div.kn-detail-body (label, value)",
+     "proof": "13/29",
+     "status": "partial",
+     "examples": [
+      {
+       "page": "https://www.docs.colorkinetics.com/snippets/ew-burst-powercore-gen2-optifield.html",
+       "value": "12 rows"
+      },
+      {
+       "page": "https://www.docs.colorkinetics.com/snippets/colorblast-powercore-gen4-rgba.html",
+       "value": "12 rows"
+      },
+      {
+       "page": "https://www.docs.colorkinetics.com/snippets/icolor-accent-mx-powercore-gen2.html",
+       "value": "11 rows"
+      }
+     ]
+    },
+    {
+     "type": "css",
+     "how": "div.kn-detail-label (label, value)",
+     "proof": "2/29",
+     "status": "partial",
+     "examples": [
+      {
+       "page": "https://www.docs.colorkinetics.com/snippets/vaya-tube-white.html",
+       "value": "11 rows"
+      },
+      {
+       "page": "https://www.docs.colorkinetics.com/snippets/light-system-manager-gen6.html",
+       "value": "7 rows"
+      }
+     ]
+    },
+    {
+     "type": "css",
+     "how": "table.kn-table.kn-table-table tr (label, value)",
+     "proof": "2/29",
+     "status": "partial",
+     "examples": [
+      {
+       "page": "https://www.docs.colorkinetics.com/snippets/skyribbon-ecolor-wall-washing.html",
+       "value": "12 rows"
+      },
+      {
+       "page": "https://www.docs.colorkinetics.com/snippets/ew-fuse-powercore-precision-dimming.html",
+       "value": "16 rows"
+      }
+     ]
+    },
+    {
+     "type": "css",
+     "how": "div.kn-table-wrapper (label, value)",
+     "proof": "1/29",
+     "status": "partial",
+     "examples": [
+      {
+       "page": "https://www.docs.colorkinetics.com/snippets/reachelite-ew-powercore.html",
+       "value": "8 rows"
+      }
+     ]
+    }
+   ],
+   "coverage": "13/29",
+   "status": "partial",
+   "browser_instructions": "",
+   "verify": "value present and belongs to this product",
+   "pitfalls": [],
+   "not_available_when": ""
+  },
+  "spec_sheet": {
+   "routes": [
+    {
+     "type": "css",
+     "how": "a[href*=\"/specsheets/\"]",
+     "proof": "20/29",
+     "status": "partial",
+     "examples": [
+      {
+       "page": "https://www.docs.colorkinetics.com/snippets/reachelite-ew-powercore.html",
+       "value": "http://www.colorkinetics.com/support/datasheets/ReachElite_Louver_SpecSheet.pdf"
+      },
+      {
+       "page": "https://www.docs.colorkinetics.com/snippets/ew-burst-powercore-gen2-optifield.html",
+       "value": "http://www.colorkinetics.com/specsheets/Burstgen2_eW/CK_SPEC1_eWBurstPCgen2-OptiField_2700K_Black_Arch.pdf"
+      },
+      {
+       "page": "https://www.docs.colorkinetics.com/snippets/colorblast-powercore-gen4-rgba.html",
+       "value": "http://www.colorkinetics.com/specsheets/Blast_Color/CK_SPEC1_ColorBlastPC_gen4_RGBA_100-277VAC_10deg_Native_WhiteHousing_BIS.pdf"
+      }
+     ],
+     "label_variants": [
+      "Graze Masking Shield, 1219 mm (48 in), Grey",
+      "10° x 60° Beam Angle, 1219 mm (4 ft)",
+      "10° x 60° Beam Angle, 305 mm (1 ft)",
+      "15° x 30° Beam Angle, 1219 mm (4 ft)",
+      "15° x 30° Beam Angle, 305 mm (1 ft)"
+     ]
+    },
+    {
+     "type": "css",
+     "how": "a[href] under heading \"accessory specification sheet\"",
+     "proof": "1/29",
+     "status": "partial",
+     "examples": [
+      {
+       "page": "https://www.docs.colorkinetics.com/snippets/csplash2.html",
+       "value": "https://www.docs.colorkinetics.com/prodsummary/ColorKinetics-Product-Guide.pdf"
+      }
+     ],
+     "label_variants": [
+      "Color Kinetics Product Guide"
+     ]
+    }
+   ],
+   "coverage": "20/29",
+   "status": "partial",
+   "browser_instructions": "",
+   "verify": "the PDF prints this product's code on a row with ratings (spec_resolve matcher); a family sheet must list this code",
+   "pitfalls": [],
+   "not_available_when": ""
+  },
+  "installation": {
+   "routes": [
+    {
+     "type": "css",
+     "how": "a[href*=\"/support/\"]",
+     "proof": "24/29",
+     "status": "partial",
+     "examples": [
+      {
+       "page": "https://www.docs.colorkinetics.com/snippets/ew-burst-powercore-gen2-optifield.html",
+       "value": "http://www.colorkinetics.com/support/datasheets/Mounting_Arm_Long_Black_SpecSheet.pdf"
+      },
+      {
+       "page": "https://www.docs.colorkinetics.com/snippets/colorblast-powercore-gen4-rgba.html",
+       "value": "https://www.docs.colorkinetics.com/support/datasheets/Graze_Compact_Mounting_Arm_Medium_Gray.pdf"
+      },
+      {
+       "page": "https://www.docs.colorkinetics.com/snippets/data-receiver-intellipower.html",
+       "value": "https://www.docs.colorkinetics.com/support/userguides/Data_Receiver_IntelliPower_InstalInstruct.pdf"
+      }
+     ],
+     "label_variants": [
+      "Mounting Arm for use with Blast, Graze, Burst, and Vaya Floo",
+      "PDF",
+      "Product Guide",
+      "DWG",
+      "• Mounting Arm Accessory Installation Instructions"
+     ]
+    }
+   ],
+   "coverage": "24/29",
+   "status": "partial",
+   "browser_instructions": "",
+   "verify": "value present and belongs to this product",
+   "pitfalls": [],
+   "not_available_when": ""
+  },
+  "manual": {
+   "routes": [
+    {
+     "type": "css",
+     "how": "a[href] document link",
+     "proof": "4/29",
+     "status": "partial",
+     "examples": [
+      {
+       "page": "https://www.docs.colorkinetics.com/snippets/vaya-tube-white.html",
+       "value": "https://www.colorkinetics.com/b-dam/color-kinetics/products/tube-rgb/downloads/vaya_tube_control_module_userguide.pdf"
+      },
+      {
+       "page": "https://www.docs.colorkinetics.com/snippets/colorplay-3.html",
+       "value": "https://www.colorkinetics.com/b-dam/color-kinetics/products/colorplay3/downloads/colorplay_3_user_guide.pdf"
+      },
+      {
+       "page": "https://www.docs.colorkinetics.com/snippets/light-system-manager-gen6.html",
+       "value": "http://www.docs.colorkinetics.com/support/userguides/LSM_UserGuide.pdf"
+      }
+     ],
+     "label_variants": [
+      "User Guide",
+      "ColorPlay 3 User Guide",
+      "Light System Manager gen6 User Guide",
+      "Quick Start Guide",
+      "Antumbra iColor Keypad Effect Manager User Guide"
+     ]
+    }
+   ],
+   "coverage": "4/29",
+   "status": "partial",
+   "browser_instructions": "",
+   "verify": "value present and belongs to this product",
+   "pitfalls": [],
+   "not_available_when": ""
+  },
+  "drawing_cad": {
+   "routes": [
+    {
+     "type": "css",
+     "how": "a[href*=\"/downloads/\"]",
+     "proof": "18/29",
+     "status": "partial",
+     "examples": [
+      {
+       "page": "https://www.docs.colorkinetics.com/snippets/reachelite-ew-powercore.html",
+       "value": "https://www.colorkinetics.com/b-dam/color-kinetics/products/reachelite-ew-powercore/downloads/ck_ill_ew_reachelite_powercore_100_3000k_10deg_photometric_ies.ies"
+      },
+      {
+       "page": "https://www.docs.colorkinetics.com/snippets/ew-burst-powercore-gen2-optifield.html",
+       "value": "https://www.colorkinetics.com/b-dam/color-kinetics/products/ew-burst-powercore-gen2-fta/downloads/ewburstpowercore_fta_2700k_ies.ies"
+      },
+      {
+       "page": "https://www.docs.colorkinetics.com/snippets/colorblast-powercore-gen4-rgba.html",
+       "value": "https://www.colorkinetics.com/b-dam/color-kinetics/products/colorblast-powercore-gen4-rgba/downloads/blast_rgba_gen4_no_diffuser_all_leds_on.ies"
+      }
+     ],
+     "label_variants": [
+      "DXF",
+      "DWG",
+      "PDF",
+      "10° x 60° beam angle, 305 mm (1 ft)",
+      "15° x 30° beam angle, 305 mm (1 ft)"
+     ]
+    }
+   ],
+   "coverage": "18/29",
+   "status": "partial",
+   "browser_instructions": "",
+   "verify": "value present and belongs to this product",
+   "pitfalls": [],
+   "not_available_when": ""
+  },
+  "certificate": {
+   "routes": [
+    {
+     "type": "css",
+     "how": "a[href] document link",
+     "proof": "20/29",
+     "status": "partial",
+     "examples": [
+      {
+       "page": "https://www.docs.colorkinetics.com/snippets/reachelite-ew-powercore.html",
+       "value": "https://www.docs.colorkinetics.com/support/datasheets/3_Conductor_Leader_Cable_eW_eColor_Graze_or_Reach_luminaires_10_ft_CE_PSE.pdf"
+      },
+      {
+       "page": "https://www.docs.colorkinetics.com/snippets/ew-burst-powercore-gen2-optifield.html",
+       "value": "https://www.docs.colorkinetics.com/support/datasheets/Intellipower_Wiring_Compartment_4_in_Diameter_Black_Housing_CE.pdf"
+      },
+      {
+       "page": "https://www.docs.colorkinetics.com/snippets/colorblast-powercore-gen4-rgba.html",
+       "value": "http://www.colorkinetics.com/specsheets/Blast_Color/CK_SPEC1_ColorBlastPC_gen4_RGBA_100-277VAC_10deg_Native_WhiteHousing_UL.pdf"
+      }
+     ],
+     "label_variants": [
+      "4 Conductor Leader Cable, For use with iW/ColorGraze Powerco",
+      "4 Conductor Jumper Cable, For use with Graze MX/QLX/EC lumin",
+      "DXF",
+      "3 Conductor Leader Cable, For use with eW/eColor Graze, Reac",
+      "Product Guide"
+     ]
+    }
+   ],
+   "coverage": "20/29",
+   "status": "partial",
+   "browser_instructions": "",
+   "verify": "value present and belongs to this product",
+   "pitfalls": [],
+   "not_available_when": ""
+  },
+  "sds": {
+   "routes": [],
+   "coverage": "0/29",
+   "status": "not_found_on_sample",
+   "browser_instructions": "",
+   "verify": "value present and belongs to this product",
+   "pitfalls": [],
+   "not_available_when": ""
+  },
+  "catalog": {
+   "routes": [
+    {
+     "type": "css",
+     "how": "a[href*=\"/productguides/\"]",
+     "proof": "1/29",
+     "status": "partial",
+     "examples": [
+      {
+       "page": "https://www.docs.colorkinetics.com/snippets/vaya-tube-white.html",
+       "value": "http://www.docs.colorkinetics.com/productguides/vaya-tube-family-brochure.pdf"
+      }
+     ],
+     "label_variants": [
+      "Product Guide"
+     ]
+    }
+   ],
+   "coverage": "1/29",
+   "status": "partial",
+   "browser_instructions": "",
+   "verify": "value present and belongs to this product",
+   "pitfalls": [],
+   "not_available_when": ""
+  },
+  "lifecycle": {
+   "routes": [],
+   "coverage": "0/29",
+   "status": "not_found_on_sample",
+   "browser_instructions": "",
+   "verify": "value present and belongs to this product",
+   "pitfalls": [],
+   "not_available_when": ""
+  },
+  "children": {
+   "routes": [
+    {
+     "type": "css",
+     "how": "parts table (html_table)",
+     "proof": "26/29",
+     "status": "partial",
+     "examples": [
+      {
+       "page": "https://www.docs.colorkinetics.com/snippets/reachelite-ew-powercore.html",
+       "value": "24 parts"
+      },
+      {
+       "page": "https://www.docs.colorkinetics.com/snippets/ew-burst-powercore-gen2-optifield.html",
+       "value": "57 parts"
+      },
+      {
+       "page": "https://www.docs.colorkinetics.com/snippets/colorblast-powercore-gen4-rgba.html",
+       "value": "37 parts"
+      }
+     ]
+    }
+   ],
+   "coverage": "26/29",
+   "status": "partial",
+   "browser_instructions": "",
+   "verify": "every child code has its own row/page (family_explode)",
+   "pitfalls": [],
+   "not_available_when": ""
+  },
+  "etim": {
+   "routes": [],
+   "coverage": "0/29",
+   "status": "not_found_on_sample",
+   "browser_instructions": "",
+   "verify": "value present and belongs to this product",
+   "pitfalls": [],
+   "not_available_when": ""
+  }
+ },
+ "rules": [
+  "Never compose or guess a URL: every value comes from a listed route or the browser instructions.",
+  "A route below 90% of the sample is partial: try the next route, then the browser instructions, then record not_available_when."
+ ],
+ "sample_urls": [
+  "https://www.docs.colorkinetics.com/snippets/reachelite-ew-powercore.html",
+  "https://www.docs.colorkinetics.com/snippets/ew-burst-powercore-gen2-optifield.html",
+  "https://www.docs.colorkinetics.com/snippets/colorblast-powercore-gen4-rgba.html",
+  "https://www.docs.colorkinetics.com/snippets/data-receiver-intellipower.html",
+  "https://www.docs.colorkinetics.com/snippets/icolor-accent-mx-powercore.html",
+  "https://www.docs.colorkinetics.com/snippets/icolor-accent-mx-powercore-gen2.html",
+  "https://www.docs.colorkinetics.com/snippets/ew-accent-mx-powercore.html",
+  "https://www.docs.colorkinetics.com/snippets/ecolor-cove-ec-powercore.html",
+  "https://www.docs.colorkinetics.com/snippets/purestyle-intellihue-powercore.html",
+  "https://www.docs.colorkinetics.com/snippets/ethernet-controller-keypad.html",
+  "https://www.docs.colorkinetics.com/snippets/iw-graze-mx-powercore.html",
+  "https://www.docs.colorkinetics.com/snippets/dali-dimming-module.html",
+  "https://www.docs.colorkinetics.com/snippets/vaya-tube-white.html",
+  "https://www.docs.colorkinetics.com/snippets/colorplay-3.html",
+  "https://www.docs.colorkinetics.com/snippets/iw-graze-qlx-powercore.html",
+  "https://www.docs.colorkinetics.com/snippets/colorburst-powercore-gen2-rgba.html",
+  "https://www.docs.colorkinetics.com/snippets/pds-60ca-24.html",
+  "https://www.docs.colorkinetics.com/snippets/skyribbon-ecolor-wall-washing.html",
+  "https://www.docs.colorkinetics.com/snippets/light-system-manager-gen6.html",
+  "https://www.docs.colorkinetics.com/snippets/ew-fuse-powercore-precision-dimming.html",
+  "https://www.docs.colorkinetics.com/snippets/reachelite-highoutput-intellihue-powercore.html",
+  "https://www.docs.colorkinetics.com/snippets/smartjack-pro.html",
+  "https://www.docs.colorkinetics.com/snippets/data-enabler-intellipower.html",
+  "https://www.docs.colorkinetics.com/snippets/antumbra-icolor-keypad-effect-manager.html",
+  "https://www.docs.colorkinetics.com/snippets/csplash2.html",
+  "https://www.docs.colorkinetics.com/snippets/iw-flex-compact.html",
+  "https://www.docs.colorkinetics.com/snippets/iw-graze-qlx-powercore-5w.html",
+  "https://www.docs.colorkinetics.com/snippets/ecolor-reach-compact-powercore.html",
+  "https://www.docs.colorkinetics.com/snippets/colorgraze-intellihue-powercore.html"
+ ]
+}

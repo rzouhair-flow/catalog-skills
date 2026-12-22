@@ -1,0 +1,419 @@
+{
+  "site": "https://greenfrogsystems.com.au",
+  "surveyed": "2026-12-11",
+  "sample_size": 8,
+  "fetch_failures": {},
+  "product_url_marker": "",
+  "page_kinds": {
+    "other": 3,
+    "product": 8
+  },
+  "not_product_pages": {
+    "https://greenfrogsystems.com.au/hinged-base-plate-easy-install-lighting-pole-adapter/": "other",
+    "https://greenfrogsystems.com.au/pole-mounted-battery-box/": "other",
+    "https://greenfrogsystems.com.au/anti-climbing-spike-collar/": "other"
+  },
+  "family_pages": {
+    "count": 0,
+    "of": 8,
+    "examples": {}
+  },
+  "page_type": "server_html",
+  "document_sections_seen": [
+    "Resources",
+    "Technical",
+    "How is it installed?"
+  ],
+  "site_furniture_documents": [
+    "https://greenfrogsystems.com.au/wp-content/uploads/2026/12/GFS-Product-Warranty-Summary.pdf"
+  ],
+  "site_furniture_routes": [
+    {
+      "field": "image",
+      "how": "meta[property=\"og:image\"]@content",
+      "value": "https://greenfrogsystems.com.au/wp-content/uploads/2025/01/GFS-SEO.jpg"
+    }
+  ],
+  "fields": {
+    "sku": {
+      "routes": [
+        {
+          "type": "css",
+          "how": "h1.product_title",
+          "proof": "hand",
+          "status": "proven",
+          "examples": [
+            {
+              "page": "https://greenfrogsystems.com.au/msl-50/",
+              "value": "MSL-50"
+            },
+            {
+              "page": "https://greenfrogsystems.com.au/nomad-4/",
+              "value": "NOMAD 4"
+            }
+          ]
+        }
+      ],
+      "coverage": "hand",
+      "status": "proven",
+      "sku_kind": "series",
+      "browser_instructions": "model name = series code (MSL-50, GFS-200, NOMAD 4); accessories print a plain name (Anti Climbing Spike Collar): no code",
+      "verify": "model code in the h1",
+      "pitfalls": [],
+      "not_available_when": "accessory pages"
+    },
+    "name": {
+      "routes": [
+        {
+          "type": "json_ld",
+          "how": "Product.name",
+          "proof": "8/8",
+          "status": "proven",
+          "examples": [
+            {
+              "page": "https://greenfrogsystems.com.au/skybase-1000/",
+              "value": "SKYBASE-1000"
+            },
+            {
+              "page": "https://greenfrogsystems.com.au/nomad-4/",
+              "value": "NOMAD 4"
+            },
+            {
+              "page": "https://greenfrogsystems.com.au/msl-50/",
+              "value": "MSL-50"
+            }
+          ]
+        },
+        {
+          "type": "css",
+          "how": "h1",
+          "proof": "8/8",
+          "status": "proven",
+          "examples": [
+            {
+              "page": "https://greenfrogsystems.com.au/skybase-1000/",
+              "value": "SKYBASE-1000"
+            },
+            {
+              "page": "https://greenfrogsystems.com.au/nomad-4/",
+              "value": "NOMAD 4"
+            },
+            {
+              "page": "https://greenfrogsystems.com.au/msl-50/",
+              "value": "MSL-50"
+            }
+          ]
+        }
+      ],
+      "coverage": "8/8",
+      "status": "proven",
+      "browser_instructions": "",
+      "verify": "value present and belongs to this product",
+      "pitfalls": [
+        "accessory pages (spike collar, battery box, hinged base) have Product JSON-LD too; survey called them other"
+      ],
+      "not_available_when": ""
+    },
+    "category": {
+      "routes": [
+        {
+          "type": "json_ld",
+          "how": "BreadcrumbList",
+          "proof": "8/8",
+          "status": "proven",
+          "examples": [
+            {
+              "page": "https://greenfrogsystems.com.au/skybase-1000/",
+              "value": "Road > SKYBASE-1000"
+            },
+            {
+              "page": "https://greenfrogsystems.com.au/nomad-4/",
+              "value": "Temporary > NOMAD 4"
+            },
+            {
+              "page": "https://greenfrogsystems.com.au/msl-50/",
+              "value": "Shelter > MSL-50"
+            }
+          ]
+        }
+      ],
+      "coverage": "8/8",
+      "status": "proven",
+      "browser_instructions": "",
+      "verify": "the page breadcrumb, without Home/Products",
+      "pitfalls": [],
+      "not_available_when": ""
+    },
+    "image": {
+      "routes": [
+        {
+          "type": "json_ld",
+          "how": "Product.image",
+          "proof": "8/8",
+          "status": "proven",
+          "examples": [
+            {
+              "page": "https://greenfrogsystems.com.au/skybase-1000/",
+              "value": "https://greenfrogsystems.sirv.com/Images/SKYBASE-1000/skybase-1000-1.jpg"
+            },
+            {
+              "page": "https://greenfrogsystems.com.au/nomad-4/",
+              "value": "https://greenfrogsystems.sirv.com/Images/NOMAD-4/NOMAD-4_Single.png"
+            },
+            {
+              "page": "https://greenfrogsystems.com.au/msl-50/",
+              "value": "https://greenfrogsystems.sirv.com/Images/PRODUCTS/MSL-50.jpg"
+            }
+          ]
+        },
+        {
+          "type": "css",
+          "how": "meta[property=\"og:image\"]@content",
+          "proof": "8/8",
+          "status": "site_furniture",
+          "examples": [
+            {
+              "page": "https://greenfrogsystems.com.au/skybase-1000/",
+              "value": "https://greenfrogsystems.com.au/wp-content/uploads/2025/01/GFS-SEO.jpg"
+            },
+            {
+              "page": "https://greenfrogsystems.com.au/nomad-4/",
+              "value": "https://greenfrogsystems.sirv.com/Images/NOMAD-4/NOMAD-4_Single.png"
+            },
+            {
+              "page": "https://greenfrogsystems.com.au/msl-50/",
+              "value": "https://greenfrogsystems.com.au/wp-content/uploads/2025/01/GFS-SEO.jpg"
+            }
+          ],
+          "why": "same value on 7/8 products: https://greenfrogsystems.com.au/wp-content/uploads/2025/01/GFS-SEO.jpg"
+        }
+      ],
+      "coverage": "8/8",
+      "status": "proven",
+      "browser_instructions": "",
+      "verify": "a product photo URL, not a logo or placeholder",
+      "pitfalls": [],
+      "not_available_when": ""
+    },
+    "specs": {
+      "routes": [
+        {
+          "type": "css",
+          "how": "<table> th/td pairs",
+          "proof": "7/8",
+          "status": "partial",
+          "examples": [
+            {
+              "page": "https://greenfrogsystems.com.au/skybase-1000/",
+              "value": "≥5 spec values"
+            },
+            {
+              "page": "https://greenfrogsystems.com.au/nomad-4/",
+              "value": "≥5 spec values"
+            },
+            {
+              "page": "https://greenfrogsystems.com.au/msl-50/",
+              "value": "≥5 spec values"
+            }
+          ]
+        },
+        {
+          "type": "css",
+          "how": "table.formatHTML5 tr (label, value)",
+          "proof": "7/8",
+          "status": "partial",
+          "examples": [
+            {
+              "page": "https://greenfrogsystems.com.au/skybase-1000/",
+              "value": "22 rows"
+            },
+            {
+              "page": "https://greenfrogsystems.com.au/nomad-4/",
+              "value": "30 rows"
+            },
+            {
+              "page": "https://greenfrogsystems.com.au/msl-50/",
+              "value": "23 rows"
+            }
+          ]
+        },
+        {
+          "type": "page_state",
+          "how": "embedded JSON {\"name\",\"value\"} list",
+          "proof": "7/8",
+          "status": "partial",
+          "examples": [
+            {
+              "page": "https://greenfrogsystems.com.au/skybase-1000/",
+              "value": "23 pairs"
+            },
+            {
+              "page": "https://greenfrogsystems.com.au/nomad-4/",
+              "value": "37 pairs"
+            },
+            {
+              "page": "https://greenfrogsystems.com.au/msl-50/",
+              "value": "24 pairs"
+            }
+          ]
+        }
+      ],
+      "coverage": "7/8",
+      "status": "partial",
+      "browser_instructions": "",
+      "verify": "value present and belongs to this product",
+      "pitfalls": [],
+      "not_available_when": ""
+    },
+    "spec_sheet": {
+      "routes": [
+        {
+          "type": "css",
+          "how": "a[href*=\"/uploads/\"]",
+          "proof": "8/8",
+          "status": "proven",
+          "examples": [
+            {
+              "page": "https://greenfrogsystems.com.au/skybase-1000/",
+              "value": "https://greenfrogsystems.com.au/wp-content/uploads/2026/06/SKYBASE-1000.pdf"
+            },
+            {
+              "page": "https://greenfrogsystems.com.au/nomad-4/",
+              "value": "https://greenfrogsystems.com.au/wp-content/uploads/2026/09/NOMAD_4-1000-A_Datasheet.pdf"
+            },
+            {
+              "page": "https://greenfrogsystems.com.au/msl-50/",
+              "value": "https://greenfrogsystems.com.au/wp-content/uploads/2026/06/MSL-50.pdf"
+            }
+          ],
+          "label_variants": [
+            "Download SKYBASE-1000 Data Sheet",
+            "Download NOMAD 4 Single LED PDF",
+            "Download NOMAD 4 Twin LED PDF",
+            "Download MSL-50 Data Sheet",
+            "Download GFS-400 Data Sheet"
+          ]
+        },
+        {
+          "type": "css",
+          "how": "a[href] under heading \"download explorer data sheet\"",
+          "proof": "1/8",
+          "status": "partial",
+          "examples": [
+            {
+              "page": "https://greenfrogsystems.com.au/explorer-solar-bollard/",
+              "value": "https://greenfrogsystems.com.au/wp-content/uploads/2026/04/EXPLORER-AU.pdf"
+            }
+          ],
+          "label_variants": [
+            "Download Explorer Brochure"
+          ]
+        }
+      ],
+      "coverage": "8/8",
+      "status": "proven",
+      "browser_instructions": "",
+      "verify": "the PDF prints this product's code on a row with ratings (spec_resolve matcher); a family sheet must list this code",
+      "pitfalls": [],
+      "not_available_when": ""
+    },
+    "installation": {
+      "routes": [],
+      "coverage": "0/8",
+      "status": "not_found_on_sample",
+      "browser_instructions": "",
+      "verify": "value present and belongs to this product",
+      "pitfalls": [],
+      "not_available_when": ""
+    },
+    "manual": {
+      "routes": [],
+      "coverage": "0/8",
+      "status": "not_found_on_sample",
+      "browser_instructions": "",
+      "verify": "value present and belongs to this product",
+      "pitfalls": [],
+      "not_available_when": ""
+    },
+    "drawing_cad": {
+      "routes": [],
+      "coverage": "0/8",
+      "status": "not_found_on_sample",
+      "browser_instructions": "",
+      "verify": "value present and belongs to this product",
+      "pitfalls": [],
+      "not_available_when": ""
+    },
+    "certificate": {
+      "routes": [],
+      "coverage": "0/8",
+      "status": "not_found_on_sample",
+      "browser_instructions": "",
+      "verify": "value present and belongs to this product",
+      "pitfalls": [],
+      "not_available_when": ""
+    },
+    "sds": {
+      "routes": [],
+      "coverage": "0/8",
+      "status": "not_found_on_sample",
+      "browser_instructions": "",
+      "verify": "value present and belongs to this product",
+      "pitfalls": [],
+      "not_available_when": ""
+    },
+    "catalog": {
+      "routes": [],
+      "coverage": "0/8",
+      "status": "not_found_on_sample",
+      "browser_instructions": "",
+      "verify": "value present and belongs to this product",
+      "pitfalls": [],
+      "not_available_when": ""
+    },
+    "lifecycle": {
+      "routes": [],
+      "coverage": "0/8",
+      "status": "not_found_on_sample",
+      "browser_instructions": "",
+      "verify": "value present and belongs to this product",
+      "pitfalls": [],
+      "not_available_when": ""
+    },
+    "children": {
+      "routes": [],
+      "coverage": "0/8",
+      "status": "not_found_on_sample",
+      "browser_instructions": "",
+      "verify": "every child code has its own row/page (family_explode)",
+      "pitfalls": [],
+      "not_available_when": ""
+    },
+    "etim": {
+      "routes": [],
+      "coverage": "0/8",
+      "status": "not_found_on_sample",
+      "browser_instructions": "",
+      "verify": "value present and belongs to this product",
+      "pitfalls": [],
+      "not_available_when": ""
+    }
+  },
+  "rules": [
+    "Never compose or guess a URL: every value comes from a listed route or the browser instructions.",
+    "A route below 90% of the sample is partial: try the next route, then the browser instructions, then record not_available_when."
+  ],
+  "sample_urls": [
+    "https://greenfrogsystems.com.au/hinged-base-plate-easy-install-lighting-pole-adapter/",
+    "https://greenfrogsystems.com.au/skybase-1000/",
+    "https://greenfrogsystems.com.au/nomad-4/",
+    "https://greenfrogsystems.com.au/pole-mounted-battery-box/",
+    "https://greenfrogsystems.com.au/anti-climbing-spike-collar/",
+    "https://greenfrogsystems.com.au/msl-50/",
+    "https://greenfrogsystems.com.au/gfs-400/",
+    "https://greenfrogsystems.com.au/explorer-solar-bollard/",
+    "https://greenfrogsystems.com.au/aspire-500/",
+    "https://greenfrogsystems.com.au/base-hinge-pole/",
+    "https://greenfrogsystems.com.au/aspire-600/"
+  ]
+}

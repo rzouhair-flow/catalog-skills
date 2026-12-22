@@ -1,0 +1,65 @@
+{
+ "site": "https://www.hardwareresources.com",
+ "pages": 1,
+ "unmatched_pages": [],
+ "variants": {
+  "product": {
+   "pages": 1,
+   "fields": {
+    "name": "1/1",
+    "sku": "1/1",
+    "image": "1/1",
+    "description": "0/1",
+    "specs": "1/1",
+    "spec_sheet": "0/1",
+    "install_guide": "0/1",
+    "certificates": "0/1",
+    "resources": "1/1"
+   }
+  }
+ },
+ "failing": {
+  "product.description": [
+   {
+    "page": "https://www.hardwareresources.com/l-10mm-rgb-tttc.html",
+    "trace": [
+     "read FAIL no matching HTML value"
+    ]
+   }
+  ],
+  "product.spec_sheet": [
+   {
+    "page": "https://www.hardwareresources.com/l-10mm-rgb-tttc.html",
+    "trace": [
+     "read FAIL no matching HTML value"
+    ]
+   }
+  ],
+  "product.install_guide": [
+   {
+    "page": "https://www.hardwareresources.com/l-10mm-rgb-tttc.html",
+    "trace": [
+     "read FAIL no matching HTML value"
+    ]
+   }
+  ],
+  "product.certificates": [
+   {
+    "page": "https://www.hardwareresources.com/l-10mm-rgb-tttc.html",
+    "trace": [
+     "read FAIL no matching HTML value"
+    ]
+   }
+  ]
+ },
+ "missing_instructions": [],
+ "html_only": true,
+ "page_and_robots_requests": 0,
+ "stopped": "",
+ "unattempted": 0,
+ "families": {},
+ "parts_with_parent": 0,
+ "spec_sources": {
+  "none": 1
+ }
+}

@@ -1,0 +1,414 @@
+{
+ "report": {
+  "site": "https://www.halcolighting.com",
+  "pages": 4,
+  "unmatched_pages": [],
+  "variants": {
+   "single_part": {
+    "pages": 3,
+    "fields": {
+     "name": "3/3",
+     "category": "3/3",
+     "image": "3/3",
+     "specs": "3/3",
+     "spec_sheet": "3/3",
+     "sku": "3/3"
+    }
+   },
+   "family_page": {
+    "pages": 1,
+    "fields": {
+     "name": "1/1",
+     "category": "1/1",
+     "image": "1/1",
+     "specs": "1/1",
+     "spec_sheet": "0/1",
+     "sku": "1/1",
+     "family_id": "1/1",
+     "family_code": "1/1",
+     "child_sheet_urls": "1/1",
+     "generated_sheet_urls": "1/1",
+     "child_status": "1/1"
+    }
+   }
+  },
+  "failing": {
+   "family_page.spec_sheet": [
+    {
+     "page": "https://www.halcolighting.com/p/halco-led-bulbs-reflectors-led-a19-lamp-9w-2700k-3000k-4000k-5000k-title-20-dimmable-120v-800-lumen-15000-hours-80cri-halco-multiple-skus.html",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    }
+   ]
+  },
+  "missing_instructions": [],
+  "html_only": true,
+  "page_and_robots_requests": 0,
+  "stopped": "",
+  "unattempted": 0,
+  "families": {},
+  "parts_with_parent": 0,
+  "spec_sources": {
+   "linked_spec_sheet_unproven": 3,
+   "none": 1
+  }
+ },
+ "results": [
+  {
+   "url": "https://www.halcolighting.com/p/halco-led-bulbs-reflectors-led-a19-lamp-11w-2700k-gu24-base-non-dimmable-120v-lumen-hours-cri-halco-88059.html",
+   "variant": "single_part",
+   "children_kind": null,
+   "fields": {
+    "name": [
+     "LED A19 Bulb 11W 2700K GU24 Base Non-Dimmable 120V"
+    ],
+    "category": [
+     "A19"
+    ],
+    "image": [
+     "https://www.halcolighting.com/media/catalog/product/a/1/a19-gu24.png?quality=80&bg-color=255,255,255&fit=bounds&height=265&width=265&canvas=265:265&format=jpeg"
+    ],
+    "specs": [
+     "Manufacturer Halco",
+     "Color Temp 2700K",
+     "UPC 807154880591",
+     "Brand Halco",
+     "Technology LED",
+     "Bulb Type A19",
+     "Base Type GU24",
+     "Max Watts 11W",
+     "Equivalent Watts 75W",
+     "Dimmable No",
+     "Wattage Selectable No",
+     "Color Selectable No",
+     "Applications Commercial, Residential, Hospitality Residential, Hospitality, Commercial",
+     "Voltage 120V",
+     "Market Residential, Commercial",
+     "Product Watts 11W",
+     "Lumens 1100",
+     "Average Life 15,000",
+     "Color Rendering Index (CRI) 80",
+     "Beam Type (Spread) Omnidirectional",
+     "Sold in Multiples of 1",
+     "Master Carton Size 48",
+     "Weight per Item 0.14",
+     "Inner Package Size 1",
+     "DLC Qualified No",
+     "Energy Star Certified No",
+     "UL Listed Yes",
+     "Certifications UL Listed"
+    ],
+    "spec_sheet": [
+     "https://www.halcolighting.com/media/resource/halco-lighting-technologies-gu24-a19-omnidirectional-lamp-spec-sheet.pdf"
+    ],
+    "sku": [
+     "88059"
+    ]
+   },
+   "trace": {
+    "name": [
+     "read ok"
+    ],
+    "category": [
+     "read ok"
+    ],
+    "image": [
+     "read ok"
+    ],
+    "specs": [
+     "read ok"
+    ],
+    "spec_sheet": [
+     "read ok"
+    ],
+    "sku": [
+     "read ok"
+    ]
+   },
+   "spec_source": {
+    "source": "linked_spec_sheet_unproven",
+    "url": "https://www.halcolighting.com/media/resource/halco-lighting-technologies-gu24-a19-omnidirectional-lamp-spec-sheet.pdf"
+   }
+  },
+  {
+   "url": "https://www.halcolighting.com/p/halco-led-bulbs-reflectors-led-a19-lamp-15w-4000k-gu24-base-non-dimmable-lumen-hours-cri-halco-88060.html",
+   "variant": "single_part",
+   "children_kind": null,
+   "fields": {
+    "name": [
+     "LED A19 Bulb 15W 4000K GU24 Base Non-Dimmable"
+    ],
+    "category": [
+     "A19"
+    ],
+    "image": [
+     "https://www.halcolighting.com/media/catalog/product/a/1/a19-gu24.png?quality=80&bg-color=255,255,255&fit=bounds&height=265&width=265&canvas=265:265&format=jpeg"
+    ],
+    "specs": [
+     "Manufacturer Halco",
+     "Color Temp 4000K",
+     "UPC 807154880607",
+     "Brand Halco",
+     "Technology LED",
+     "Bulb Type A19",
+     "Base Type GU24",
+     "Max Watts 15W",
+     "Equivalent Watts 100W",
+     "Dimmable No",
+     "Wattage Selectable No",
+     "Color Selectable No",
+     "Applications Commercial, Residential, Hospitality Residential, Hospitality, Commercial",
+     "Voltage 120V",
+     "Market Residential, Commercial",
+     "Product Watts 15W",
+     "Lumens 1600",
+     "Average Life 15,000",
+     "Color Rendering Index (CRI) 80",
+     "Beam Angle 220",
+     "Beam Type (Spread) Omnidirectional",
+     "Min Operating Temp -20C (-4F)",
+     "Max Operating Temp 40C (104F)",
+     "Sold in Multiples of 1",
+     "Master Carton Size 48",
+     "Weight per Item 0.188",
+     "Inner Package Size 1",
+     "DLC Qualified No",
+     "Energy Star Certified No"
+    ],
+    "spec_sheet": [
+     "https://www.halcolighting.com/media/resource/halco-lighting-technologies-gu24-a19-omnidirectional-lamp-spec-sheet.pdf"
+    ],
+    "sku": [
+     "88060"
+    ]
+   },
+   "trace": {
+    "name": [
+     "read ok"
+    ],
+    "category": [
+     "read ok"
+    ],
+    "image": [
+     "read ok"
+    ],
+    "specs": [
+     "read ok"
+    ],
+    "spec_sheet": [
+     "read ok"
+    ],
+    "sku": [
+     "read ok"
+    ]
+   },
+   "spec_source": {
+    "source": "linked_spec_sheet_unproven",
+    "url": "https://www.halcolighting.com/media/resource/halco-lighting-technologies-gu24-a19-omnidirectional-lamp-spec-sheet.pdf"
+   }
+  },
+  {
+   "url": "https://www.halcolighting.com/p/halco-led-bulbs-reflectors-led-a19-lamp-9w-2700k-3000k-4000k-5000k-title-20-dimmable-120v-800-lumen-15000-hours-80cri-halco-multiple-skus.html",
+   "variant": "family_page",
+   "children_kind": null,
+   "fields": {
+    "name": [
+     "LED A19 Bulb 9W 2700K 3000K 4000K or 5000K Title 20 Dimmable 120V - 800 Lumen - 15000 hours - 90CRI"
+    ],
+    "category": [
+     "A19"
+    ],
+    "image": [
+     "https://www.halcolighting.com/media/catalog/product/a/1/a19_std.png?quality=80&bg-color=255,255,255&fit=bounds&height=265&width=265&canvas=265:265&format=jpeg"
+    ],
+    "specs": [
+     "Manufacturer Halco",
+     "Brand Halco",
+     "Technology LED",
+     "Bulb Type A19",
+     "Base Type Medium (E26)",
+     "Max Watts 9W",
+     "Equivalent Watts 60W",
+     "Dimmable Yes (0-10V)",
+     "Wattage Selectable No",
+     "Color Selectable No",
+     "Input Frequency 50/60Hz",
+     "Applications Residential, Light Commercial Commercial, Healthcare, School, Residential",
+     "Voltage 120V",
+     "Product Watts 9W",
+     "Average Life 15000",
+     "Color Rendering Index (CRI) 90",
+     "Beam Angle 220",
+     "Warranty (years) 3",
+     "Power Factor 0.9",
+     "Min Operating Temp -20C (-4F)",
+     "Max Operating Temp 40C (104F)",
+     "Sold in Multiples of 1",
+     "Master Carton Size 48",
+     "Weight per Item 0.115",
+     "Inner Package Size 1",
+     "ETL Listed Yes",
+     "DLC Qualified No",
+     "Energy Star Certified No",
+     "IP Rating IP20",
+     "UL Listed Yes",
+     "Title 20 Yes",
+     "RoHs Yes",
+     "Certifications ETL Listed, IP-20, UL Listed, Rohs. Title 20"
+    ],
+    "spec_sheet": [],
+    "sku": [
+     "{\"1190\":\"88028\",\"1193\":\"88029\",\"1196\":\"88030\",\"1199\":\"88031\",\"1202\":\"88028-88029-88030-88031\"}"
+    ],
+    "family_id": [
+     "1202"
+    ],
+    "family_code": [
+     "HAL16390"
+    ],
+    "child_sheet_urls": [
+     "{\"1190\":\"https:\\/\\/www.halcolighting.com\\/media\\/resource\\/halco-product-spec-sheet-88028.pdf\",\"1193\":\"\",\"1196\":\"\",\"1199\":\"\",\"1202\":\"\"}"
+    ],
+    "generated_sheet_urls": [
+     "{\"1190\":\"https:\\/\\/www.halcolighting.com\\/media\\/generatedspecsheets\\/halco-product-spec-sheet-88028.pdf\",\"1193\":\"https:\\/\\/www.halcolighting.com\\/media\\/generatedspecsheets\\/halco-product-spec-sheet-88029.pdf\",\"1196\":\"https:\\/\\/www.halcolighting.com\\/media\\/generatedspecsheets\\/halco-product-spec-sheet-88030.pdf\",\"1199\":\"https:\\/\\/www.halcolighting.com\\/media\\/generatedspecsheets\\/halco-product-spec-sheet-88031.pdf\",\"1202\":\"https:\\/\\/www.halcolighting.com\\/media\\/generatedspecsheets\\/halco-product-spec-sheet-88028-88029-88030-88031.pdf\"}"
+    ],
+    "child_status": [
+     "{\"1190\":\"Discontinued\",\"1193\":\"Discontinued\",\"1196\":\"Discontinued\",\"1199\":\"Discontinued\"}"
+    ]
+   },
+   "trace": {
+    "name": [
+     "read ok"
+    ],
+    "category": [
+     "read ok"
+    ],
+    "image": [
+     "read ok"
+    ],
+    "specs": [
+     "read ok"
+    ],
+    "spec_sheet": [
+     "read FAIL no matching HTML value"
+    ],
+    "sku": [
+     "read ok"
+    ],
+    "family_id": [
+     "read ok"
+    ],
+    "family_code": [
+     "read ok"
+    ],
+    "child_sheet_urls": [
+     "read ok"
+    ],
+    "generated_sheet_urls": [
+     "read ok"
+    ],
+    "child_status": [
+     "read ok"
+    ]
+   }
+  },
+  {
+   "url": "https://www.halcolighting.com/p/halco-led-a19-lamp-medium-e26-base-color-selectable-2700k-5000k-9w-800-lumens-60w-equiv-dimmable-t20-product-id-83212.html",
+   "variant": "single_part",
+   "children_kind": null,
+   "fields": {
+    "name": [
+     "LED A19 Lamp Medium (E26) Base Color Selectable 2700K-5000K 9W 800 Lumens (60W Equiv) Dimmable T20"
+    ],
+    "category": [
+     "A19"
+    ],
+    "image": [
+     "https://www.halcolighting.com/media/catalog/product/h/a/halco-83212-main-image.png?quality=80&bg-color=255,255,255&fit=bounds&height=265&width=265&canvas=265:265&format=jpeg"
+    ],
+    "specs": [
+     "Manufacturer Halco",
+     "Color Temp Selectable 2700K, 3000K, 3500K, 4000K or 5000K",
+     "UPC 807154832125",
+     "Brand Halco",
+     "Technology LED",
+     "Bulb Type A19",
+     "Base Type Medium (E26)",
+     "Max Watts 9W",
+     "Equivalent Watts 60W",
+     "Dimmable Yes (Triac)",
+     "Wattage Selectable No",
+     "Color Selectable Yes",
+     "Open -Closed Rated Closed",
+     "Amps 0.12",
+     "Input Frequency 60Hz",
+     "Applications Commercial, Residential, Hospitality",
+     "Voltage 120V",
+     "Market Residential, Commercial",
+     "Product Watts 9W",
+     "Lumens 837 - 946",
+     "Average Life 15,000",
+     "Color Rendering Index (CRI) 90",
+     "Beam Angle 220",
+     "Beam Type (Spread) Omnidirectional",
+     "Warranty (years) 2",
+     "Power Factor 0.7",
+     "Min Operating Temp -20C (-4F)",
+     "Max Operating Temp 40C (104F)",
+     "Operating Position Universal",
+     "Sold in Multiples of 1",
+     "Master Carton Size 60",
+     "Weight per Item 0.068",
+     "Box Length 2.36",
+     "Box Width 2.36",
+     "Box Height 4.13",
+     "Inner Package Size 10",
+     "Finish Frosted",
+     "Lens Frosted Plastic Lens",
+     "Housing Material Polybutylene Terephthalate (PBT) plastic",
+     "Base Material Ni plating on Al alloy",
+     "ETL Listed Yes",
+     "Energy Star Certified No",
+     "Environment (wet, damp,etc) Damp",
+     "UL Listed No",
+     "Title 20 Yes",
+     "Title 24 No",
+     "JA-8 No",
+     "RoHs Yes",
+     "Certifications ETL - FCC - RoHS - T20 - Damp Location"
+    ],
+    "spec_sheet": [
+     "https://www.halcolighting.com/media/resource/ProLEDSelect-A19Series-Spec-Family.pdf"
+    ],
+    "sku": [
+     "83212"
+    ]
+   },
+   "trace": {
+    "name": [
+     "read ok"
+    ],
+    "category": [
+     "read ok"
+    ],
+    "image": [
+     "read ok"
+    ],
+    "specs": [
+     "read ok"
+    ],
+    "spec_sheet": [
+     "read ok"
+    ],
+    "sku": [
+     "read ok"
+    ]
+   },
+   "spec_source": {
+    "source": "linked_spec_sheet_unproven",
+    "url": "https://www.halcolighting.com/media/resource/ProLEDSelect-A19Series-Spec-Family.pdf"
+   }
+  }
+ ]
+}

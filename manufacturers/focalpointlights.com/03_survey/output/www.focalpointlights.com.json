@@ -1,0 +1,434 @@
+{
+  "site": "https://www.focalpointlights.com",
+  "surveyed": "2026-12-10",
+  "sample_size": 30,
+  "fetch_failures": {},
+  "product_url_marker": "/products/",
+  "page_kinds": {
+    "product": 30
+  },
+  "not_product_pages": {},
+  "family_pages": {
+    "count": 7,
+    "of": 30,
+    "examples": {
+      "https://www.focalpointlights.com/products/architectural-troffer/aerion-2x2-led-farl-22": {
+        "why": "children listed on page",
+        "how": "parts table (child_links)"
+      },
+      "https://www.focalpointlights.com/products/cylinder-pendant/id-2-cylinder-flcy2": {
+        "why": "children listed on page",
+        "how": "parts table (child_links)"
+      },
+      "https://www.focalpointlights.com/products/cylinder-surface-mount-wet-location/id-2-cylinder-surface-mount-flcy2": {
+        "why": "children listed on page",
+        "how": "parts table (child_links)"
+      },
+      "https://www.focalpointlights.com/products/downlight-wet-location/id-25-adjustable-flcs2": {
+        "why": "children listed on page",
+        "how": "parts table (child_links)"
+      },
+      "https://www.focalpointlights.com/products/wet-location-downlight/id-25-wall-wash-flc2w-lc2": {
+        "why": "children listed on page",
+        "how": "parts table (child_links)"
+      }
+    }
+  },
+  "page_type": "server_html",
+  "document_sections_seen": [
+    "Resources",
+    "Download selected",
+    "Installation instructions",
+    "Inspiration &amp; Resources",
+    "RESOURCES",
+    "Reference files",
+    "IES files",
+    "Design Files"
+  ],
+  "site_furniture_documents": [
+    "https://www.focalpointlights.com/sites/default/files/FocalPoint_HeathcareBrochure__C.pdf",
+    "https://www.focalpointlights.com/sites/default/files/FocalPoint_LimitedWarranty_0.pdf",
+    "https://www.focalpointlights.com/sites/default/files/TheNaturals_Brochure__A.pdf"
+  ],
+  "fields": {
+    "sku": {
+      "routes": [
+        {
+          "type": "css",
+          "how": "article.node--type-lighting-product p.catalog (text, trimmed)",
+          "proof": "30/30",
+          "status": "proven",
+          "examples": [
+            {
+              "page": "https://www.focalpointlights.com/products/architectural-troffer/aerion-2x2-led-farl-22",
+              "value": "FARL-22"
+            },
+            {
+              "page": "https://www.focalpointlights.com/products/wet-location-downlight/id-25-wall-wash-flc2w-lc2",
+              "value": "FLC2W / LC2"
+            },
+            {
+              "page": "https://www.focalpointlights.com/products/acoustic-pendants/lia-cloche-dlia-clo",
+              "value": "DLIA-CLO"
+            }
+          ]
+        }
+      ],
+      "coverage": "30/30",
+      "status": "proven",
+      "browser_instructions": "Under the H1 product name, the line in small caps (class catalog) is the order code / series code, e.g. FARL-22. Some print two codes joined by \" / \" (FLC2W / LC2: trim + housing); keep as printed.",
+      "verify": "equals the code printed under the H1",
+      "pitfalls": [
+        "Code is a series/order prefix, not a full configured part number; full ordering grammar is in the cut sheet PDF",
+        "Same code can appear on two pages (pendant vs surface mount, e.g. FLCY2 on id-2-cylinder-flcy2 and id-2-cylinder-surface-mount-flcy2): key products by URL, not code"
+      ],
+      "not_available_when": ""
+    },
+    "name": {
+      "routes": [
+        {
+          "type": "css",
+          "how": "h1",
+          "proof": "30/30",
+          "status": "proven",
+          "examples": [
+            {
+              "page": "https://www.focalpointlights.com/products/architectural-troffer/aerion-2x2-led-farl-22",
+              "value": "Aerion 2x2 LED"
+            },
+            {
+              "page": "https://www.focalpointlights.com/products/healthcare/saros-duo-fsro2e",
+              "value": "Saros Duo Ambient + Exam"
+            },
+            {
+              "page": "https://www.focalpointlights.com/products/cylinder-pendant/id-2-cylinder-flcy2",
+              "value": "ID+ 2\" Cylinder"
+            }
+          ]
+        }
+      ],
+      "coverage": "30/30",
+      "status": "proven",
+      "browser_instructions": "",
+      "verify": "value present and belongs to this product",
+      "pitfalls": [],
+      "not_available_when": ""
+    },
+    "category": {
+      "routes": [
+        {
+          "type": "css",
+          "how": "article span.eyebrow (first, display:none) text",
+          "proof": "30/30",
+          "status": "proven",
+          "examples": [
+            {
+              "page": "https://www.focalpointlights.com/products/architectural-troffer/aerion-2x2-led-farl-22",
+              "value": "Architectural Lighting"
+            },
+            {
+              "page": "https://www.focalpointlights.com/products/acoustic-pendants/lia-cloche-dlia-clo",
+              "value": "Acoustic Solutions"
+            }
+          ]
+        }
+      ],
+      "coverage": "30/30",
+      "status": "proven",
+      "browser_instructions": "No breadcrumb. Top-level category is a hidden eyebrow span above the family link (Architectural Lighting or Acoustic Solutions). The sub-category (Pendant, Downlight...) is only the first URL path segment after /products/ and the mega-menu; record the eyebrow value.",
+      "verify": "Architectural Lighting | Acoustic Solutions",
+      "pitfalls": [
+        "URL segment is not reliable as sub-category (e.g. acoustic-acoustic-pendants, healthcare)"
+      ],
+      "not_available_when": ""
+    },
+    "image": {
+      "routes": [
+        {
+          "type": "css",
+          "how": "article .field--name-field-main-image img (first, before Related Products) src",
+          "proof": "30/30",
+          "status": "proven",
+          "examples": [
+            {
+              "page": "https://www.focalpointlights.com/products/architectural-troffer/aerion-2x2-led-farl-22",
+              "value": "/sites/default/files/styles/product_image_large/public/FAR22_600x450_2.png"
+            }
+          ]
+        }
+      ],
+      "coverage": "30/30",
+      "status": "proven",
+      "browser_instructions": "Hero image in the product slider (style product_image_large). Ignore Related Products teaser images (style product_teaser), gallery install photos (gallery_item) and cert icons (.svg).",
+      "verify": "a product photo URL, not a logo or icon",
+      "pitfalls": [
+        "Related Products also use field-main-image: take the first one only"
+      ],
+      "not_available_when": ""
+    },
+    "specs": {
+      "routes": [],
+      "coverage": "0/30",
+      "status": "not_published",
+      "browser_instructions": "No spec table on the page. Design / Performance / Application sections hold bullet text only; ratings live in the cut sheet PDF.",
+      "verify": "",
+      "pitfalls": [
+        "Engine route li.menu-item.lr-nav-row-item is the site mega-menu (9 rows on every page), not specs",
+        "dl dt/dd pairs are the agent contact and gallery Architect/Photographer captions"
+      ],
+      "not_available_when": "all pages: specs only in cut sheet PDF"
+    },
+    "spec_sheet": {
+      "routes": [
+        {
+          "type": "css",
+          "how": ".resources.cut-sheets a.download href",
+          "proof": "30/30",
+          "status": "proven",
+          "examples": [
+            {
+              "page": "https://www.focalpointlights.com/products/architectural-troffer/aerion-2x2-led-farl-22",
+              "value": "/sites/default/files/FARL_22__AM.pdf"
+            },
+            {
+              "page": "https://www.focalpointlights.com/products/healthcare/saros-duo-fsro2e",
+              "value": "/sites/default/files/FSRO2E__E.pdf"
+            },
+            {
+              "page": "https://www.focalpointlights.com/products/cylinder-pendant/id-2-cylinder-flcy2",
+              "value": "/sites/default/files/FLCY2__G.pdf"
+            }
+          ]
+        }
+      ],
+      "coverage": "30/30",
+      "status": "proven",
+      "browser_instructions": "Resources > \"Cut sheets\" (expanded by default): one row per sheet with View and Download links (same URL). Take every Download href.",
+      "verify": "the PDF prints this product code on its ordering row",
+      "pitfalls": [],
+      "not_available_when": ""
+    },
+    "installation": {
+      "routes": [
+        {
+          "type": "css",
+          "how": ".resources.installation-instructions a.download href",
+          "proof": "30/30",
+          "status": "proven",
+          "examples": [
+            {
+              "page": "https://www.focalpointlights.com/products/architectural-troffer/aerion-2x2-led-farl-22",
+              "value": "/sites/default/files/FARL_14_22_24_IS0477.pdf"
+            }
+          ]
+        }
+      ],
+      "coverage": "30/30",
+      "status": "proven",
+      "browser_instructions": "Resources > \"Installation instructions\" (collapsed, links are in the HTML; no click needed). Often a family-wide sheet covering several codes.",
+      "verify": "",
+      "pitfalls": [],
+      "not_available_when": ""
+    },
+    "manual": {
+      "routes": [],
+      "coverage": "0/30",
+      "status": "not_published",
+      "browser_instructions": "No manual section; installation instructions cover it.",
+      "verify": "",
+      "pitfalls": [],
+      "not_available_when": "all"
+    },
+    "drawing_cad": {
+      "routes": [
+        {
+          "type": "css",
+          "how": ".resources.design-files a.download href",
+          "proof": "27/30",
+          "status": "partial",
+          "examples": [
+            {
+              "page": "https://www.focalpointlights.com/products/architectural-troffer/aerion-2x2-led-farl-22",
+              "value": "/sites/default/files/FARL_22.zip (Revit Files)"
+            }
+          ]
+        }
+      ],
+      "coverage": "27/30",
+      "status": "partial",
+      "browser_instructions": "Resources > \"Design Files\": Revit/BIM ZIPs (label e.g. \"Revit Files\").",
+      "verify": "",
+      "pitfalls": [
+        "Engine route a[href*=/files/] mixed IES and Revit; use the section"
+      ],
+      "not_available_when": "3/30 have no Design Files section"
+    },
+    "certificate": {
+      "routes": [],
+      "coverage": "0/30",
+      "status": "not_published",
+      "browser_instructions": "No certificate documents; technology/certification icons (.pdp-cert-strip: PoE, Right Light, Buy American Act) link to site pages.",
+      "verify": "",
+      "pitfalls": [],
+      "not_available_when": "all"
+    },
+    "sds": {
+      "routes": [],
+      "coverage": "0/30",
+      "status": "not_published",
+      "browser_instructions": "Luminaires: no SDS.",
+      "verify": "",
+      "pitfalls": [],
+      "not_available_when": "all"
+    },
+    "catalog": {
+      "routes": [
+        {
+          "type": "css",
+          "how": ".resources.brochures a.download href",
+          "proof": "29/30",
+          "status": "proven",
+          "examples": [
+            {
+              "page": "https://www.focalpointlights.com/products/architectural-troffer/aerion-2x2-led-farl-22",
+              "value": "/sites/default/files/TrofferBrochure_June2023.pdf"
+            }
+          ]
+        }
+      ],
+      "coverage": "29/30",
+      "status": "proven",
+      "browser_instructions": "Resources > \"Brochures\": family/line brochures (also technology brochures such as PoE).",
+      "verify": "",
+      "pitfalls": [
+        "Reference files section holds the site-wide Limited Warranty (furniture), not a product document"
+      ],
+      "not_available_when": ""
+    },
+    "lifecycle": {
+      "routes": [],
+      "coverage": "0/30",
+      "status": "not_published",
+      "browser_instructions": "No lifecycle/discontinued marker on pages.",
+      "verify": "",
+      "pitfalls": [],
+      "not_available_when": "all"
+    },
+    "children": {
+      "routes": [],
+      "coverage": "0/30",
+      "status": "not_published",
+      "browser_instructions": "One page = one series/order code (configurable). The engine 12/30 parts table is Related Products (siblings), not children. Ordering grammar is in the cut sheet PDF (families kind: configurable). Family page = eyebrow family link.",
+      "verify": "",
+      "pitfalls": [
+        "Related Products are sibling products, not children"
+      ],
+      "not_available_when": "all"
+    },
+    "etim": {
+      "routes": [],
+      "coverage": "0/30",
+      "status": "not_published",
+      "browser_instructions": "Site states no ETIM.",
+      "verify": "",
+      "pitfalls": [],
+      "not_available_when": "all"
+    },
+    "family": {
+      "routes": [
+        {
+          "type": "css",
+          "how": "article span.eyebrow--family a (text minus trailing FAMILY; href = family page)",
+          "proof": "30/30",
+          "status": "proven",
+          "examples": [
+            {
+              "page": "https://www.focalpointlights.com/products/architectural-troffer/aerion-2x2-led-farl-22",
+              "value": "Aerion FAMILY -> /Aerion"
+            },
+            {
+              "page": "https://www.focalpointlights.com/products/healthcare/saros-duo-fsro2e",
+              "value": "Saros Family"
+            }
+          ]
+        }
+      ],
+      "coverage": "30/30",
+      "status": "proven",
+      "browser_instructions": "Link above the H1 reading \"<Name> FAMILY\" (case varies: FAMILY/Family/family).",
+      "verify": "family name, case-insensitive FAMILY suffix removed",
+      "pitfalls": [],
+      "not_available_when": ""
+    },
+    "ies": {
+      "routes": [
+        {
+          "type": "css",
+          "how": ".resources.ies-files a.download href",
+          "proof": "27/30",
+          "status": "partial",
+          "examples": [
+            {
+              "page": "https://www.focalpointlights.com/products/architectural-troffer/aerion-2x2-led-farl-22",
+              "value": "/sites/default/files/FARL22AC2000L35K.IES (7 files)"
+            },
+            {
+              "page": "https://www.focalpointlights.com/products/healthcare/saros-duo-fsro2e",
+              "value": "/sites/default/files/FSRO2E_alloutputs.zip"
+            }
+          ]
+        }
+      ],
+      "coverage": "27/30",
+      "status": "partial",
+      "browser_instructions": "Resources > \"IES files\": one row per photometry (label = optic, lumens, CCT), or one ZIP of all outputs.",
+      "verify": "",
+      "pitfalls": [],
+      "not_available_when": "3/30 (acoustic unlit / decorative items) have no IES section"
+    }
+  },
+  "rules": [
+    "Never compose or guess a URL: every value comes from a listed route or the browser instructions.",
+    "A route below 90% of the sample is partial: try the next route, then the browser instructions, then record not_available_when."
+  ],
+  "sample_urls": [
+    "https://www.focalpointlights.com/products/architectural-troffer/aerion-2x2-led-farl-22",
+    "https://www.focalpointlights.com/products/healthcare/saros-duo-fsro2e",
+    "https://www.focalpointlights.com/products/cylinder-pendant/id-2-cylinder-flcy2",
+    "https://www.focalpointlights.com/products/cylinder-surface-mount-wet-location/id-2-cylinder-surface-mount-flcy2",
+    "https://www.focalpointlights.com/products/cylinder-surface-mount/id-25-pure-cylinder-surface-mount-flcy2n-sm",
+    "https://www.focalpointlights.com/products/downlight-wet-location/id-25-adjustable-flcs2",
+    "https://www.focalpointlights.com/products/wet-location-downlight/id-25-wall-wash-flc2w-lc2",
+    "https://www.focalpointlights.com/products/free-standing/tazo-dual-ftzd",
+    "https://www.focalpointlights.com/products/pendant/nera-pendant-fnrp",
+    "https://www.focalpointlights.com/products/pendant-surface-mount/seem-1-quartet-pendant-fsm1fp-q",
+    "https://www.focalpointlights.com/products/pendant-surface-mount-suspended-linear/seem-sweep-2-arcs-fss2fs",
+    "https://www.focalpointlights.com/products/pendant-suspended-linear/seem-sweep-2-arcs-directindirect-fss2fbs",
+    "https://www.focalpointlights.com/products/cove-recessed-linear/covert-fcol",
+    "https://www.focalpointlights.com/products/perimeter-recessed-linear/focus-wall-wash-fwsl",
+    "https://www.focalpointlights.com/products/perimeter/seem-4-behavorial-health-perimeter-trsm4pr",
+    "https://www.focalpointlights.com/products/recessed-linear/avenue-6-led-fav6l",
+    "https://www.focalpointlights.com/products/recessed-linear-wet-location/seem-2-led-recessed-fsm2l",
+    "https://www.focalpointlights.com/products/suspended-linear/dart-fdals",
+    "https://www.focalpointlights.com/products/surface-mount-suspended-linear/score-2-suspendedsurface-mount-fsc2s",
+    "https://www.focalpointlights.com/products/surface-mount-suspended-linear-wet-location/seem-2-led-direct-suspended-surface-mount",
+    "https://www.focalpointlights.com/products/surface-mount/skydome-edge-surface-mount-fsdep",
+    "https://www.focalpointlights.com/products/wall-mount-sconce/dart-fdalw",
+    "https://www.focalpointlights.com/products/acoustic-acoustic-pendants/blume-3-decorative-pendant-dbl3",
+    "https://www.focalpointlights.com/products/acoustic-pendants/lia-cloche-dlia-clo",
+    "https://www.focalpointlights.com/products/acoustic-ceiling-tiles/nivo-acoustic-2x2-aunv",
+    "https://www.focalpointlights.com/products/acoustic-acoustic-integrated-ceiling-systems/aircore-bridge-auabg",
+    "https://www.focalpointlights.com/products/acoustic-integrated-ceiling-systems/airia-imprint-capsule-aar-cap",
+    "https://www.focalpointlights.com/products/acoustic-acoustic-linear-baffles/aircore-blade-auabs",
+    "https://www.focalpointlights.com/products/acoustics/seem-1-acoustic-louver-direct-asm1cs",
+    "https://www.focalpointlights.com/products/acoustic-wall-mount-sconce/polina-acoustic-sconce-round-apolc"
+  ],
+  "surveyed_note": "2026-12-10 lighting-icm focal: engine survey ran on 30 browser-captured pages (rung 2, imported to cache); routes below hand-corrected from those 30 cached pages (engine missed p.catalog and the .resources sections, see skill-gaps G2). page_type is server_html: every field is in the Drupal HTML; js_app_shell label is wrong (rendered DOM capture).",
+  "families": {
+    "kind": "configurable",
+    "how": "each product page = one series code (p.catalog); options (lumens, CCT, finish, mounting) in the cut sheet ordering table; family landing page via span.eyebrow--family a",
+    "examples": [
+      "https://www.focalpointlights.com/products/architectural-troffer/aerion-2x2-led-farl-22 -> /Aerion"
+    ]
+  }
+}

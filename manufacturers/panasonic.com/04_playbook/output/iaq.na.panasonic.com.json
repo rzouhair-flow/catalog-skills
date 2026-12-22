@@ -1,0 +1,176 @@
+{
+  "site": "https://iaq.na.panasonic.com",
+  "learned": "2026-12-11, Claude, sample gap run fixed proxy (rung 3 browser captures). Hand-written from all 6 REF pages (HubSpot CMS product-detail template); see learned.txt. 2026-12-12 gap2 (fixed proxy): route widened to /hvac/ and /erv/ (same product-detail template), re-proved on 12 unseen pages in 05 (gap2-*).",
+  "variants": [
+    {
+      "name": "product_detail",
+      "match": {
+        "url": "^https://iaq\\.na\\.panasonic\\.com/(ventilation|smart-controls|accessories|hvac|erv)/",
+        "css": ".product-detail__content h1.product-detail__title"
+      },
+      "fields": {
+        "name": {
+          "instructions": "Read the product title in the detail header.",
+          "steps": [
+            {
+              "do": "read",
+              "css": "h1.product-detail__title"
+            }
+          ]
+        },
+        "sku": {
+          "instructions": "Read the Model line items; a contractor pack prints 'A + B' (keep the whole line).",
+          "steps": [
+            {
+              "do": "read",
+              "css": "li.product-detail__sku-item",
+              "all": true
+            }
+          ]
+        },
+        "category": {
+          "instructions": "Read the breadcrumb links after Home.",
+          "steps": [
+            {
+              "do": "read",
+              "css": "a.interior-hero__breadcrumb-link",
+              "all": true,
+              "optional": true
+            }
+          ]
+        },
+        "image": {
+          "instructions": "Record the first product image in the main image swiper (HubSpot hs-fs URL).",
+          "steps": [
+            {
+              "do": "read",
+              "css": ".product-detail__images .product-detail__media-container img[src]",
+              "attr": "src",
+              "optional": true
+            }
+          ]
+        },
+        "description": {
+          "instructions": "Read the summary block under the model line; accessory filter pages print none (title and model only).",
+          "steps": [
+            {
+              "do": "read",
+              "css": ".product-detail__summary",
+              "optional": true
+            }
+          ]
+        },
+        "features": {
+          "instructions": "Read the Key Features accordion pane when published.",
+          "steps": [
+            {
+              "do": "read",
+              "css": "#features li",
+              "all": true,
+              "optional": true
+            }
+          ]
+        },
+        "spec_sheet": {
+          "instructions": "Record Submittal Sheets links (the publisher's spec sheet). On accessory pages the sheet names the parent unit, not the accessory: check the link text. HVAC pages: Submittal Sheet links under \"Product Sheets\".",
+          "steps": [
+            {
+              "do": "read",
+              "css": "li.product-detail__resource-item[data-category=\"Submittal Sheets\"] a[href], li.product-detail__resource-item[data-category=\"Product Sheets\"] a[href*=\"Submittal\"]",
+              "attr": "href",
+              "all": true,
+              "optional": true
+            }
+          ]
+        },
+        "spec_sheet_label": {
+          "instructions": "Read the Submittal Sheets link text to see which model the sheet covers.",
+          "steps": [
+            {
+              "do": "read",
+              "css": "li.product-detail__resource-item[data-category=\"Submittal Sheets\"] a[href] .product-detail__resource-name",
+              "all": true,
+              "optional": true
+            }
+          ]
+        },
+        "architectural_specs": {
+          "instructions": "Record Architectural Specs links.",
+          "steps": [
+            {
+              "do": "read",
+              "css": "li.product-detail__resource-item[data-category=\"Architectural Specs\"] a[href]",
+              "attr": "href",
+              "all": true,
+              "optional": true
+            }
+          ]
+        },
+        "install_guide": {
+          "instructions": "Record Installation Manuals links; read their names to tell accessory guides from parent-unit manuals. HVAC pages: Installation Manual links under \"Manuals\".",
+          "steps": [
+            {
+              "do": "read",
+              "css": "li.product-detail__resource-item[data-category=\"Installation Manuals\"] a[href], li.product-detail__resource-item[data-category=\"Manuals\"] a[href*=\"Install\"]",
+              "attr": "href",
+              "all": true,
+              "optional": true
+            }
+          ]
+        },
+        "install_guide_label": {
+          "instructions": "Read the Installation Manuals link names.",
+          "steps": [
+            {
+              "do": "read",
+              "css": "li.product-detail__resource-item[data-category=\"Installation Manuals\"] a[href] .product-detail__resource-name",
+              "all": true,
+              "optional": true
+            }
+          ]
+        },
+        "certificates": {
+          "instructions": "Record resource links in certificate groups (Certifications, Compliance, Declarations). None seen on the 6 gap pages; ENERGY STAR shows only as a logo image.",
+          "steps": [
+            {
+              "do": "read",
+              "css": "li.product-detail__resource-item[data-category*=\"ertific\"] a[href], li.product-detail__resource-item[data-category*=\"omplian\"] a[href], li.product-detail__resource-item[data-category*=\"eclaration\"] a[href]",
+              "attr": "href",
+              "all": true,
+              "optional": true
+            }
+          ]
+        },
+        "resources": {
+          "instructions": "Record every resource link with its group (catalogs, sell sheets, warranties, FAQs, brochures).",
+          "steps": [
+            {
+              "do": "read",
+              "css": "li.product-detail__resource-item a[href]",
+              "attr": "href",
+              "all": true,
+              "optional": true
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "navigation": {
+    "start": [
+      "https://iaq.na.panasonic.com/sitemap.xml"
+    ],
+    "product_links": {
+      "do": "read",
+      "css": "loc",
+      "all": true
+    },
+    "instructions": "Read the publisher sitemap.xml; product pages sit under /ventilation/<category>/<slug>, /smart-controls/<line>/<slug> and /accessories/<slug>. For this sample gap scope only the REF stated URLs (and sitemap URLs for REF names with no stored URL) are used.",
+    "not_products": [
+      "/healthy-living/",
+      "/resources/",
+      "/oasys/",
+      "/support"
+    ]
+  }
+}

@@ -1,0 +1,416 @@
+{
+  "site": "https://www.halcolighting.com",
+  "learned": "2026-12-11, Codex, sample rung 3. Learned URLs are in learned.txt. Page content replayed from browser captures. 2026-12-11 sample gap (Claude, fixed proxy): added description, resources, install_guide, certificates routes from the gap pages in gap-learned.txt.",
+  "variants": [
+    {
+      "name": "family_page",
+      "match": {
+        "url": "/p/[^/?]+\\.html$",
+        "css": "main script[type=\"text/x-magento-init\"]",
+        "text": "\"eclipse_sku\"\\s*:\\s*\\{"
+      },
+      "fields": {
+        "name": {
+          "instructions": "Read the main page title.",
+          "steps": [
+            {
+              "do": "read",
+              "css": "main h1.page-title"
+            }
+          ]
+        },
+        "category": {
+          "instructions": "Read Bulb Type in the Specifications list.",
+          "steps": [
+            {
+              "do": "read",
+              "css": "[id=\"specification.tab\"] li:has(> strong:-soup-contains(\"Bulb Type\")) > span"
+            }
+          ]
+        },
+        "image": {
+          "instructions": "Record the primary Open Graph product image URL.",
+          "steps": [
+            {
+              "do": "read",
+              "css": "meta[property=\"og:image\"]",
+              "attr": "content"
+            }
+          ]
+        },
+        "specs": {
+          "instructions": "Read each specification label and value in its list row.",
+          "steps": [
+            {
+              "do": "read",
+              "css": "[id=\"specification.tab\"] li:has(> strong):has(> span)",
+              "all": true
+            }
+          ]
+        },
+        "spec_sheet": {
+          "instructions": "Record the View Spec Sheet link where published. Read the child and generated sheet maps on a family when the page has no direct button.",
+          "steps": [
+            {
+              "do": "read",
+              "css": "main a.spec-sheet-icon[href]",
+              "attr": "href",
+              "all": true,
+              "optional": true
+            }
+          ]
+        },
+        "sku": {
+          "instructions": "Read the publisher ID-to-code map. The parent key contains an aggregate where present. Match orderable codes only on child keys.",
+          "steps": [
+            {
+              "do": "read",
+              "css": "main script[type=\"text/x-magento-init\"]",
+              "extract": "\"eclipse_sku\"\\s*:\\s*(\\{[^{}]*\\})",
+              "optional": true
+            }
+          ]
+        },
+        "family_id": {
+          "instructions": "Read the Magento parent product ID for joining family sheet links.",
+          "steps": [
+            {
+              "do": "read",
+              "css": "main script[type=\"text/x-magento-init\"]",
+              "extract": "\"productId\"\\s*:\\s*\"?([0-9]+)",
+              "optional": true
+            }
+          ]
+        },
+        "family_code": {
+          "instructions": "Read the HAL-prefixed analytics record ID for matching the family only.",
+          "steps": [
+            {
+              "do": "read",
+              "css": "script",
+              "extract": "\"item_id\"\\s*:\\s*\"(HAL[0-9]+)\"",
+              "optional": true
+            }
+          ]
+        },
+        "child_sheet_urls": {
+          "instructions": "Read published sheet links by child ID.",
+          "steps": [
+            {
+              "do": "read",
+              "css": "main script[type=\"text/x-magento-init\"]",
+              "extract": "\"view_spec_sheet\"\\s*:\\s*(\\{[^{}]*\\})",
+              "optional": true
+            }
+          ]
+        },
+        "generated_sheet_urls": {
+          "instructions": "Read the published URL map for generated sheets. Keep the parent URL at the family ID and preserve child URLs at their child IDs.",
+          "steps": [
+            {
+              "do": "read",
+              "css": "main script[type=\"text/x-magento-init\"]",
+              "extract": "\"tcpdf_direct_url\"\\s*:\\s*(\\{[^{}]*\\})",
+              "optional": true
+            }
+          ]
+        },
+        "child_status": {
+          "instructions": "Read the publisher status of each child by its ID.",
+          "steps": [
+            {
+              "do": "read",
+              "css": "main script[type=\"text/x-magento-init\"]",
+              "extract": "\"product_status\"\\s*:\\s*(\\{[^{}]*\\})",
+              "optional": true
+            }
+          ]
+        },
+        "description": {
+          "instructions": "Read the product overview / description block when published. Halco pages print none (title, IDs and specs only); leave empty.",
+          "steps": [
+            {
+              "do": "read",
+              "css": "main .product.attribute.overview .value, main .product.attribute.description .value, main [id=\"description\"] .value",
+              "optional": true
+            }
+          ]
+        },
+        "resources": {
+          "instructions": "Record every document link in the Resources tab (brochures, guides). Server-rendered rows are empty when nothing is published.",
+          "steps": [
+            {
+              "do": "read",
+              "css": "[id=\"resource.tab\"] a[href]",
+              "attr": "href",
+              "all": true,
+              "optional": true
+            }
+          ]
+        },
+        "install_guide": {
+          "instructions": "Record Resources-tab links whose text or URL names install / instruction.",
+          "steps": [
+            {
+              "do": "read",
+              "css": "[id=\"resource.tab\"] a[href*=\"nstall\" i], [id=\"resource.tab\"] a[href*=\"nstruction\" i], [id=\"resource.tab\"] a:-soup-contains(\"Install\"), [id=\"resource.tab\"] a:-soup-contains(\"Instruction\")",
+              "attr": "href",
+              "all": true,
+              "optional": true
+            }
+          ]
+        },
+        "certificates": {
+          "instructions": "Record Resources-tab links for UL / CSA / DLC / Energy Star / compliance / declaration / RoHS documents. The specs list 'Certifications' rows are text only, not links.",
+          "steps": [
+            {
+              "do": "read",
+              "css": "[id=\"resource.tab\"] a[href*=\"cert\" i], [id=\"resource.tab\"] a[href*=\"UL\"], [id=\"resource.tab\"] a[href*=\"DLC\"], [id=\"resource.tab\"] a[href*=\"rohs\" i], [id=\"resource.tab\"] a[href*=\"declaration\" i], [id=\"resource.tab\"] a[href*=\"compliance\" i], [id=\"resource.tab\"] a:-soup-contains(\"Certificate\")",
+              "attr": "href",
+              "all": true,
+              "optional": true
+            }
+          ]
+        }
+      }
+    },
+    {
+      "name": "single_part",
+      "match": {
+        "url": "/p/[^/?]+\\.html$",
+        "css": "main .product-id strong",
+        "text": "^[0-9]+$"
+      },
+      "fields": {
+        "name": {
+          "instructions": "Read the main page title.",
+          "steps": [
+            {
+              "do": "read",
+              "css": "main h1.page-title"
+            }
+          ]
+        },
+        "category": {
+          "instructions": "Read Bulb Type in the Specifications list.",
+          "steps": [
+            {
+              "do": "read",
+              "css": "[id=\"specification.tab\"] li:has(> strong:-soup-contains(\"Bulb Type\")) > span"
+            }
+          ]
+        },
+        "image": {
+          "instructions": "Record the primary Open Graph product image URL.",
+          "steps": [
+            {
+              "do": "read",
+              "css": "meta[property=\"og:image\"]",
+              "attr": "content"
+            }
+          ]
+        },
+        "specs": {
+          "instructions": "Read each specification label and value in its list row.",
+          "steps": [
+            {
+              "do": "read",
+              "css": "[id=\"specification.tab\"] li:has(> strong):has(> span)",
+              "all": true
+            }
+          ]
+        },
+        "spec_sheet": {
+          "instructions": "Record the View Spec Sheet link where published. Read the child and generated sheet maps on a family when the page has no direct button.",
+          "steps": [
+            {
+              "do": "read",
+              "css": "main a.spec-sheet-icon[href]",
+              "attr": "href",
+              "all": true,
+              "optional": true
+            }
+          ]
+        },
+        "sku": {
+          "instructions": "Read the printed Product ID under the title.",
+          "steps": [
+            {
+              "do": "read",
+              "css": "main .product-id strong",
+              "text": "^[0-9]+$"
+            }
+          ]
+        },
+        "description": {
+          "instructions": "Read the product overview / description block when published. Halco pages print none (title, IDs and specs only); leave empty.",
+          "steps": [
+            {
+              "do": "read",
+              "css": "main .product.attribute.overview .value, main .product.attribute.description .value, main [id=\"description\"] .value",
+              "optional": true
+            }
+          ]
+        },
+        "resources": {
+          "instructions": "Record every document link in the Resources tab (brochures, guides). Server-rendered rows are empty when nothing is published.",
+          "steps": [
+            {
+              "do": "read",
+              "css": "[id=\"resource.tab\"] a[href]",
+              "attr": "href",
+              "all": true,
+              "optional": true
+            }
+          ]
+        },
+        "install_guide": {
+          "instructions": "Record Resources-tab links whose text or URL names install / instruction.",
+          "steps": [
+            {
+              "do": "read",
+              "css": "[id=\"resource.tab\"] a[href*=\"nstall\" i], [id=\"resource.tab\"] a[href*=\"nstruction\" i], [id=\"resource.tab\"] a:-soup-contains(\"Install\"), [id=\"resource.tab\"] a:-soup-contains(\"Instruction\")",
+              "attr": "href",
+              "all": true,
+              "optional": true
+            }
+          ]
+        },
+        "certificates": {
+          "instructions": "Record Resources-tab links for UL / CSA / DLC / Energy Star / compliance / declaration / RoHS documents. The specs list 'Certifications' rows are text only, not links.",
+          "steps": [
+            {
+              "do": "read",
+              "css": "[id=\"resource.tab\"] a[href*=\"cert\" i], [id=\"resource.tab\"] a[href*=\"UL\"], [id=\"resource.tab\"] a[href*=\"DLC\"], [id=\"resource.tab\"] a[href*=\"rohs\" i], [id=\"resource.tab\"] a[href*=\"declaration\" i], [id=\"resource.tab\"] a[href*=\"compliance\" i], [id=\"resource.tab\"] a:-soup-contains(\"Certificate\")",
+              "attr": "href",
+              "all": true,
+              "optional": true
+            }
+          ]
+        }
+      }
+    },
+    {
+      "name": "product_without_printed_id",
+      "match": {
+        "url": "/p/[^/?]+\\.html$",
+        "css": "main h1.page-title"
+      },
+      "fields": {
+        "name": {
+          "instructions": "Read the main page title.",
+          "steps": [
+            {
+              "do": "read",
+              "css": "main h1.page-title"
+            }
+          ]
+        },
+        "category": {
+          "instructions": "Read Bulb Type in the Specifications list.",
+          "steps": [
+            {
+              "do": "read",
+              "css": "[id=\"specification.tab\"] li:has(> strong:-soup-contains(\"Bulb Type\")) > span"
+            }
+          ]
+        },
+        "image": {
+          "instructions": "Record the primary Open Graph product image URL.",
+          "steps": [
+            {
+              "do": "read",
+              "css": "meta[property=\"og:image\"]",
+              "attr": "content"
+            }
+          ]
+        },
+        "specs": {
+          "instructions": "Read each specification label and value in its list row.",
+          "steps": [
+            {
+              "do": "read",
+              "css": "[id=\"specification.tab\"] li:has(> strong):has(> span)",
+              "all": true
+            }
+          ]
+        },
+        "spec_sheet": {
+          "instructions": "Record the View Spec Sheet link where published. Read the child and generated sheet maps on a family when the page has no direct button.",
+          "steps": [
+            {
+              "do": "read",
+              "css": "main a.spec-sheet-icon[href]",
+              "attr": "href",
+              "all": true,
+              "optional": true
+            }
+          ]
+        },
+        "description": {
+          "instructions": "Read the product overview / description block when published. Halco pages print none (title, IDs and specs only); leave empty.",
+          "steps": [
+            {
+              "do": "read",
+              "css": "main .product.attribute.overview .value, main .product.attribute.description .value, main [id=\"description\"] .value",
+              "optional": true
+            }
+          ]
+        },
+        "resources": {
+          "instructions": "Record every document link in the Resources tab (brochures, guides). Server-rendered rows are empty when nothing is published.",
+          "steps": [
+            {
+              "do": "read",
+              "css": "[id=\"resource.tab\"] a[href]",
+              "attr": "href",
+              "all": true,
+              "optional": true
+            }
+          ]
+        },
+        "install_guide": {
+          "instructions": "Record Resources-tab links whose text or URL names install / instruction.",
+          "steps": [
+            {
+              "do": "read",
+              "css": "[id=\"resource.tab\"] a[href*=\"nstall\" i], [id=\"resource.tab\"] a[href*=\"nstruction\" i], [id=\"resource.tab\"] a:-soup-contains(\"Install\"), [id=\"resource.tab\"] a:-soup-contains(\"Instruction\")",
+              "attr": "href",
+              "all": true,
+              "optional": true
+            }
+          ]
+        },
+        "certificates": {
+          "instructions": "Record Resources-tab links for UL / CSA / DLC / Energy Star / compliance / declaration / RoHS documents. The specs list 'Certifications' rows are text only, not links.",
+          "steps": [
+            {
+              "do": "read",
+              "css": "[id=\"resource.tab\"] a[href*=\"cert\" i], [id=\"resource.tab\"] a[href*=\"UL\"], [id=\"resource.tab\"] a[href*=\"DLC\"], [id=\"resource.tab\"] a[href*=\"rohs\" i], [id=\"resource.tab\"] a[href*=\"declaration\" i], [id=\"resource.tab\"] a[href*=\"compliance\" i], [id=\"resource.tab\"] a:-soup-contains(\"Certificate\")",
+              "attr": "href",
+              "all": true,
+              "optional": true
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "navigation": {
+    "start": [
+      "https://www.halcolighting.com/sitemap.html"
+    ],
+    "product_links": {
+      "do": "read",
+      "css": "a[href*=\"/p/\"]",
+      "attr": "href",
+      "all": true
+    },
+    "instructions": "Open the publisher Site Map. Follow product links whose labels identify included Halco A19 LED or xLED lamps. Category pagination uses query strings disallowed by the publisher robots file.",
+    "not_products": [
+      "/c/",
+      "/customer/",
+      "/media/"
+    ]
+  }
+}

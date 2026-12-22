@@ -1,0 +1,314 @@
+{
+ "site": "https://lscsusa.com",
+ "surveyed": "2026-12-20",
+ "sample_size": 15,
+ "sample_total_requested": 30,
+ "fetch_failures": {
+  "https://lscsusa.com/resources/datasheets?spec=E9JKM%20%28w%20Cu%20Cdrs%29.pdf": "HTTP 404",
+  "https://lscsusa.com/resources/datasheets?spec=E9JPM%20MB.pdf": "HTTP 404",
+  "https://lscsusa.com/resources/datasheets?spec=E9MK%20%28Rattlesnake%20Creek%29.pdf": "HTTP 404",
+  "https://lscsusa.com/resources/datasheets?spec=E9MK%20%28Crazy%20Mountain%20WF%29.pdf": "HTTP 404",
+  "https://lscsusa.com/resources/datasheets?spec=E9MK%20%28Hale%20WF%29.pdf": "HTTP 404",
+  "https://lscsusa.com/resources/datasheets?spec=E9JKM%20%281-0AWG%29.pdf": "HTTP 404",
+  "https://lscsusa.com/resources/datasheets?spec=E9JKM%20Filled%20Al%20Series.pdf": "HTTP 404",
+  "https://lscsusa.com/resources/datasheets?spec=E8JLE%20Filled%20Al": "HTTP 404",
+  "https://lscsusa.com/resources/datasheets?spec=Spec%20G15BEP-1ACT-1CZ-T5Z-Z%20%28Compact%29": "HTTP 404",
+  "https://lscsusa.com/resources/datasheets?spec=Spec%20U15BEL-50DB-1CZ-R3Z-M%20%28CN%2026w%20x%20%2312%29": "HTTP 404",
+  "https://lscsusa.com/resources/datasheets?spec=E9HPT%20Al%20Series.pdf": "HTTP 404",
+  "https://lscsusa.com/resources/datasheets?spec=Spec%20U15ATX-A2AB-1CZ-R3Z-Z%20%28CN%2027w%20x%20%2312%29": "HTTP 404",
+  "https://lscsusa.com/resources/datasheets?spec=Spec%20U15ATX-35AB-1CZ-R3Z-Z%20%28CN%2013w%20x%20%2314%29": "HTTP 404",
+  "https://lscsusa.com/resources/datasheets?spec=E8JLE%20Compact%20Al": "HTTP 404",
+  "https://lscsusa.com/resources/datasheets?spec=E9LK%20Al-Unfilled%20%283%29.pdf": "HTTP 404"
+ },
+ "product_url_marker": "/datasheets",
+ "page_kinds": {
+  "pdf_directory": 15,
+  "404_moved_resources_datasheets": 15
+ },
+ "not_product_pages": {
+  "https://lscsusa.com/datasheets?spec=E5156-1BAx009900": "pdf_directory (ignores ?spec=; E5156-1BAx009900 is inside an HTML comment in Series E5 Specs)",
+  "https://lscsusa.com/datasheets?spec=E3BEA-A41B04CE02": "pdf_directory (ignores ?spec=)",
+  "https://lscsusa.com/datasheets?spec=E9LK%20Al-Unfilled%20%282%29.pdf": "pdf_directory (ignores ?spec=)",
+  "https://lscsusa.com/datasheets?spec=E2BEB-141B19CB00": "pdf_directory (ignores ?spec=)",
+  "https://lscsusa.com/datasheets?spec=Spec%20U35ATX-75AB-1CZ-R2Z-Z%20%28CN%2025w%20x%20%2312%29": "pdf_directory (ignores ?spec=)",
+  "https://lscsusa.com/datasheets?spec=Spec%20G35BEP-35CT-1CZ-T5Z-Z%20%28Compact%29": "pdf_directory (ignores ?spec=)",
+  "https://lscsusa.com/datasheets?spec=E8FLE-1A1T01CA00": "pdf_directory (ignores ?spec=)",
+  "https://lscsusa.com/datasheets?spec=Spec%20G35BEP-A1DT-1CZ-T5Z-Z%20%28Compact%29": "pdf_directory (ignores ?spec=)",
+  "https://lscsusa.com/datasheets?spec=E2BEA-121B06CB00": "pdf_directory (ignores ?spec=)",
+  "https://lscsusa.com/datasheets?spec=E8LLR-A31B03CB00": "pdf_directory (ignores ?spec=)",
+  "https://lscsusa.com/datasheets?spec=Spec%20U15ATL-35AB-1CZ-R6Z-Z%20%28CN%209w%20x%20%2314%29": "pdf_directory (ignores ?spec=)",
+  "https://lscsusa.com/datasheets?spec=Spec%20U25ATX-50AB-1CZ-R6Z-Z%20%28CN%209w%20x%20%2314%29": "pdf_directory (ignores ?spec=)",
+  "https://lscsusa.com/datasheets?spec=Spec%20G35AEP-1ACT-1CZ-T5Z-Z%20%28Compact%29": "pdf_directory (ignores ?spec=)",
+  "https://lscsusa.com/datasheets?spec=Spec%20U35ATX-50CB-1CZ-R3Z-Z%20%28CN%2028w%20x%20%2314%29": "pdf_directory (ignores ?spec=)",
+  "https://lscsusa.com/datasheets?spec=Spec%20G8KBEP-50EB-1CZ-T5Z-Z%20%288000%20Series%29": "pdf_directory (ignores ?spec=)"
+ },
+ "family_pages": {
+  "count": 1,
+  "of": 1,
+  "examples": {
+   "https://lscsusa.com/datasheets": "pdf_listed directory of 1,261 active PDF spec sheets across 18 sections (Series G, U, C, E1-E3, E6, E8, E9; Series E4=None, E5=None + 10 links in HTML comment, E7=N/A)"
+  }
+ },
+ "page_type": "pdf_first",
+ "literature_page": "https://lscsusa.com/datasheets",
+ "pdf_link_pattern": "https://lscsusa.com/hubfs/.../*.pdf?hsLang=en",
+ "document_sections_seen": [
+  "MV-105 (CTS) - 5kV",
+  "MV-105 (CTS) - 8kV",
+  "MV-105 (CTS) - 15kV",
+  "MV-105 (CTS) - 25kV",
+  "MV-105 (CTS) - 35kV",
+  "MV-UD (MV-90) - 15kV",
+  "MV-UD (MV-90) - 25kV",
+  "MV-UD (MV-90) - 35kV",
+  "MV-UD (MV-105) - 15kV",
+  "MV-UD (MV-105) - 25kV",
+  "MV-UD (MV-105) - 35kV",
+  "LV Power Tray Cable",
+  "Series E1 Specs",
+  "Series E2 Specs",
+  "Series E3 Specs",
+  "Series E6 Specs",
+  "Series E8 Specs",
+  "Series E9 Specs"
+ ],
+ "site_furniture_documents": [],
+ "site_furniture_routes": [
+  "img (menulogo_transbg.png and LSCSUSA_Logo_Full Color_Trans_tag-2.png: header/footer logos on every page)",
+  "meta[name=description] ('Find the series number product data sheet at LS CABLE & SYSTEM USA...': generic directory description identical across all /datasheets?spec=* URLs)"
+ ],
+ "fields": {
+  "sku": {
+   "routes": [
+    {
+     "kind": "css",
+     "selector": ".section .description a[href*='.pdf']",
+     "attr": "text",
+     "note": "Directory lists all 1,261 sheet labels; ?spec= query param is ignored by server/JS so no single SKU is isolated in DOM"
+    }
+   ],
+   "coverage": "0/15 single-SKU pages (15/15 directory pages list all 1,261 sheet labels)",
+   "status": "not published",
+   "sku_kind": "not published",
+   "browser_instructions": "lscsusa.com has no individual product detail pages. /datasheets (and /datasheets?spec=<X>) serves a single static directory of 1,261 PDF spec sheet anchors. Each anchor's text is the spec/part label (e.g. 'E8JUR-A63F03CB00', 'Spec G35BEP-35CT-1CZ-T5Z-Z (Compact)'), which must be matched against the row's SKU or ?spec= value.",
+   "verify": "match anchor text on /datasheets against ?spec= or stored SKU; confirm inside PDF row if proving",
+   "pitfalls": [
+    "?spec= query parameter is completely ignored by HubSpot server and page JS",
+    "/resources/datasheets?spec=* returns HTTP 404 (moved to /datasheets)",
+    "Series E5 links (10 PDFs) are commented out inside <!-- ... --> under 'Series E5 Specs' ('None')"
+   ],
+   "not_available_when": "always on per-URL HTML extraction: page is a multi-product PDF directory, not a single-SKU PDP"
+  },
+  "name": {
+   "routes": [
+    {
+     "kind": "css",
+     "selector": "h1"
+    }
+   ],
+   "coverage": "15/15 on live /datasheets* URLs (page heading 'Product Data Sheets'; per-sheet label is the matched anchor text)",
+   "status": "proven",
+   "browser_instructions": "Page h1 is 'Product Data Sheets'. Per-product sheet title is the anchor text of the matched PDF link in .section .description a[href*='.pdf'].",
+   "verify": "value present and belongs to this directory/sheet",
+   "pitfalls": [
+    "h1 is identical ('Product Data Sheets') on every /datasheets?spec=* URL"
+   ],
+   "not_available_when": "/resources/datasheets?spec=* returns 404"
+  },
+  "category": {
+   "routes": [
+    {
+     "kind": "css",
+     "selector": ".section .categories"
+    }
+   ],
+   "coverage": "15/15 on live /datasheets* URLs (18 active section headings on the directory page)",
+   "status": "partial",
+   "browser_instructions": "Each PDF anchor lives inside a .section container whose .categories heading names the product group (e.g. 'MV-105 (CTS) - 15kV', 'Series E8 Specs').",
+   "verify": "section heading of the matched PDF anchor",
+   "pitfalls": [
+    "All 21 section headings appear on every /datasheets?spec=* URL"
+   ],
+   "not_available_when": "/resources/datasheets?spec=* returns 404"
+  },
+  "image": {
+   "routes": [],
+   "coverage": "0/15",
+   "status": "not published",
+   "browser_instructions": "No product images exist on /datasheets (no og:image; only 2 header/footer company logos). Generic cable cross-section photos exist only on the 7 category marketing pages (/products/mv/105, /products/mv/ud, /products/lv/power, /products/lv/control, /products/lv/groundwire, /products/lv/instrumentation, /products/aia) with no per-SKU mapping.",
+   "verify": "a product photo URL, not a logo or placeholder",
+   "pitfalls": [
+    "Only 2 <img> tags exist on /datasheets and both are LS Cable logos (site furniture)"
+   ],
+   "not_available_when": "always on /datasheets and /datasheets?spec=*"
+  },
+  "description": {
+   "routes": [],
+   "coverage": "0/15",
+   "status": "not published",
+   "browser_instructions": "No per-product description is published on /datasheets (meta[name=description] is generic site copy identical for all rows). Product descriptions live inside the PDF spec sheets.",
+   "verify": "product-specific description text, not page-level directory boilerplate",
+   "pitfalls": [
+    "meta[name=description] ('Find the series number product data sheet at LS CABLE & SYSTEM USA...') is directory boilerplate, not a product description"
+   ],
+   "not_available_when": "always on /datasheets and /datasheets?spec=*"
+  },
+  "specs": {
+   "routes": [],
+   "coverage": "0/15",
+   "status": "not published",
+   "browser_instructions": "No HTML spec tables, definition lists, or key/value attributes exist on /datasheets or /products/*. All technical specifications live inside the linked PDF spec sheets.",
+   "verify": "HTML key/value spec pairs on product page",
+   "pitfalls": [
+    "0 <table> elements on /datasheets and all /products/* pages"
+   ],
+   "not_available_when": "always on lscsusa.com HTML pages (specs are inside PDFs only)"
+  },
+  "spec_sheet": {
+   "routes": [
+    {
+     "kind": "css",
+     "selector": ".section .description a[href*='.pdf']",
+     "attr": "href",
+     "all": true
+    }
+   ],
+   "coverage": "15/15 on live /datasheets* URLs (lists all 1,261 active PDF URLs; 14/15 sample ?spec= params match active links, 1/15 E5156-1BAx009900 is commented out in HTML)",
+   "status": "proven",
+   "browser_instructions": "Fetch https://lscsusa.com/datasheets ONCE (plain HTTP rung 1, 200 OK). Extract all (anchor text, href) pairs from '.section .description a[href*=\".pdf\"]' (1,261 active PDFs across 18 sections). Match each row's ?spec= query value (or SKU) case-insensitively against the anchor text (handling optional 'Spec ' prefix or '.pdf' suffix). Note: a few links have known maker typos where anchor text differs from href filename (e.g. 'Spec G5KBEP-75CT-3CG-T5Z-Z (Compact)' links to '...G5KBEP-4ACT-3CG-T5Z-Z (Compact).pdf'; 'Spec S6X-01CB-XX' links to '...S6X-60CB-XX.pdf'). Series E5 has 10 commented-out PDFs in raw HTML under 'Series E5 Specs' ('None').",
+   "verify": "anchor text matches row SKU / ?spec= value; PDF URL on lscsusa.com/hubfs/",
+   "pitfalls": [
+    "Naive first-match CSS returns the same first PDF for every ?spec= URL because ?spec= is ignored",
+    "10 Series E5 links are inside an HTML comment <!-- ... --> so invisible in DOM",
+    "37 gap URLs use moved /resources/datasheets?spec=... (HTTP 404); their specs are listed on /datasheets"
+   ],
+   "not_available_when": "Series E4 ('None'), Series E5 (commented out / 'None'), Series E7 ('N/A'), or dead /resources/datasheets 404 URLs when fetched directly without mapping to /datasheets"
+  },
+  "installation": {
+   "routes": [],
+   "coverage": "0/15",
+   "status": "not published",
+   "browser_instructions": "Not published on /datasheets.",
+   "verify": "value present and belongs to this product",
+   "pitfalls": [],
+   "not_available_when": "always on /datasheets"
+  },
+  "manual": {
+   "routes": [],
+   "coverage": "0/15",
+   "status": "not published",
+   "browser_instructions": "Not published on /datasheets.",
+   "verify": "value present and belongs to this product",
+   "pitfalls": [],
+   "not_available_when": "always on /datasheets"
+  },
+  "drawing_cad": {
+   "routes": [],
+   "coverage": "0/15",
+   "status": "not published",
+   "browser_instructions": "Not published on /datasheets.",
+   "verify": "value present and belongs to this product",
+   "pitfalls": [],
+   "not_available_when": "always on /datasheets"
+  },
+  "certificate": {
+   "routes": [],
+   "coverage": "0/15",
+   "status": "not published",
+   "browser_instructions": "Not published on /datasheets (EPDs live on /epds).",
+   "verify": "value present and belongs to this product",
+   "pitfalls": [],
+   "not_available_when": "always on /datasheets"
+  },
+  "sds": {
+   "routes": [],
+   "coverage": "0/15",
+   "status": "not published",
+   "browser_instructions": "Not published on /datasheets.",
+   "verify": "value present and belongs to this product",
+   "pitfalls": [],
+   "not_available_when": "always on /datasheets"
+  },
+  "catalog": {
+   "routes": [],
+   "coverage": "0/15",
+   "status": "not published",
+   "browser_instructions": "Header nav 'Catalog' links to external Flipsnack flipbook (https://www.flipsnack.com/lscsusalibrary/cable-product-catalog/full-view.html), not a PDF on /datasheets.",
+   "verify": "value present and belongs to this product",
+   "pitfalls": [],
+   "not_available_when": "always on /datasheets"
+  },
+  "lifecycle": {
+   "routes": [],
+   "coverage": "0/15",
+   "status": "not published",
+   "browser_instructions": "No lifecycle flags on /datasheets (except Series E5 commented out as 'None').",
+   "verify": "value present and belongs to this product",
+   "pitfalls": [],
+   "not_available_when": "always on /datasheets"
+  },
+  "children": {
+   "routes": [
+    {
+     "kind": "css",
+     "selector": ".section .description a[href*='.pdf']",
+     "attr": "text",
+     "all": true
+    }
+   ],
+   "coverage": "15/15 on live /datasheets* URLs (1,261 active PDF sheet labels)",
+   "status": "proven",
+   "browser_instructions": "Every .section .description a[href*='.pdf'] entry on /datasheets is a pdf_listed spec sheet (text = label/code, href = PDF URL).",
+   "verify": "code/spec label printed as anchor text linking to its PDF",
+   "pitfalls": [
+    "All 1,261 children live on the single /datasheets directory page"
+   ],
+   "not_available_when": "/resources/datasheets?spec=* returns 404"
+  },
+  "etim": {
+   "routes": [],
+   "coverage": "0/15",
+   "status": "not published",
+   "browser_instructions": "Searched full HTML of /datasheets and all 7 /products/* category pages for EC[0-9]{6}, EF[0-9]{6}, and 'ETIM': 0 matches.",
+   "verify": "printed ETIM class or feature code",
+   "pitfalls": [],
+   "not_available_when": "always on lscsusa.com"
+  }
+ },
+ "rules": [
+  "Never compose or guess a URL: every value comes from a listed route or the browser instructions.",
+  "A route below 90% of the sample is partial: try the next route, then the browser instructions, then record not_available_when."
+ ],
+ "sample_urls": [
+  "https://lscsusa.com/resources/datasheets?spec=E9JKM%20%28w%20Cu%20Cdrs%29.pdf",
+  "https://lscsusa.com/datasheets?spec=E5156-1BAx009900",
+  "https://lscsusa.com/resources/datasheets?spec=E9JPM%20MB.pdf",
+  "https://lscsusa.com/datasheets?spec=E3BEA-A41B04CE02",
+  "https://lscsusa.com/resources/datasheets?spec=E9MK%20%28Rattlesnake%20Creek%29.pdf",
+  "https://lscsusa.com/datasheets?spec=E9LK%20Al-Unfilled%20%282%29.pdf",
+  "https://lscsusa.com/resources/datasheets?spec=E9MK%20%28Crazy%20Mountain%20WF%29.pdf",
+  "https://lscsusa.com/datasheets?spec=E2BEB-141B19CB00",
+  "https://lscsusa.com/resources/datasheets?spec=E9MK%20%28Hale%20WF%29.pdf",
+  "https://lscsusa.com/datasheets?spec=Spec%20U35ATX-75AB-1CZ-R2Z-Z%20%28CN%2025w%20x%20%2312%29",
+  "https://lscsusa.com/resources/datasheets?spec=E9JKM%20%281-0AWG%29.pdf",
+  "https://lscsusa.com/datasheets?spec=Spec%20G35BEP-35CT-1CZ-T5Z-Z%20%28Compact%29",
+  "https://lscsusa.com/resources/datasheets?spec=E9JKM%20Filled%20Al%20Series.pdf",
+  "https://lscsusa.com/datasheets?spec=E8FLE-1A1T01CA00",
+  "https://lscsusa.com/resources/datasheets?spec=E8JLE%20Filled%20Al",
+  "https://lscsusa.com/datasheets?spec=Spec%20G35BEP-A1DT-1CZ-T5Z-Z%20%28Compact%29",
+  "https://lscsusa.com/resources/datasheets?spec=Spec%20G15BEP-1ACT-1CZ-T5Z-Z%20%28Compact%29",
+  "https://lscsusa.com/datasheets?spec=E2BEA-121B06CB00",
+  "https://lscsusa.com/resources/datasheets?spec=Spec%20U15BEL-50DB-1CZ-R3Z-M%20%28CN%2026w%20x%20%2312%29",
+  "https://lscsusa.com/datasheets?spec=E8LLR-A31B03CB00",
+  "https://lscsusa.com/resources/datasheets?spec=E9HPT%20Al%20Series.pdf",
+  "https://lscsusa.com/datasheets?spec=Spec%20U15ATL-35AB-1CZ-R6Z-Z%20%28CN%209w%20x%20%2314%29",
+  "https://lscsusa.com/resources/datasheets?spec=Spec%20U15ATX-A2AB-1CZ-R3Z-Z%20%28CN%2027w%20x%20%2312%29",
+  "https://lscsusa.com/datasheets?spec=Spec%20U25ATX-50AB-1CZ-R6Z-Z%20%28CN%209w%20x%20%2314%29",
+  "https://lscsusa.com/resources/datasheets?spec=Spec%20U15ATX-35AB-1CZ-R3Z-Z%20%28CN%2013w%20x%20%2314%29",
+  "https://lscsusa.com/datasheets?spec=Spec%20G35AEP-1ACT-1CZ-T5Z-Z%20%28Compact%29",
+  "https://lscsusa.com/resources/datasheets?spec=E8JLE%20Compact%20Al",
+  "https://lscsusa.com/datasheets?spec=Spec%20U35ATX-50CB-1CZ-R3Z-Z%20%28CN%2028w%20x%20%2314%29",
+  "https://lscsusa.com/resources/datasheets?spec=E9LK%20Al-Unfilled%20%283%29.pdf",
+  "https://lscsusa.com/datasheets?spec=Spec%20G8KBEP-50EB-1CZ-T5Z-Z%20%288000%20Series%29"
+ ]
+}

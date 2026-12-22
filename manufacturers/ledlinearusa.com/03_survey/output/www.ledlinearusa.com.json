@@ -1,0 +1,287 @@
+{
+  "site": "https://www.ledlinearusa.com",
+  "surveyed": "2026-12-11 agent sample B1 (hand-written CSS routes; survey sample 30 = 22 product + 8 not-in-US pages)",
+  "sample_size": 22,
+  "fetch_failures": {},
+  "product_url_marker": "/products/<slug> with div.product.product-spec (frame-type-ledlinear_productfinder); survey classified all 30 as other (gap G2). 9 pages-sitemap URLs are frame-type-ledlinear_productnotavailable (not in US), dropped in 02",
+  "page_kinds": {
+    "product": 22,
+    "other": 8
+  },
+  "not_product_pages": [],
+  "family_pages": {
+    "count": 0,
+    "of": 0,
+    "examples": {}
+  },
+  "page_type": "server_html",
+  "document_sections_seen": [],
+  "site_furniture_documents": [],
+  "site_furniture_routes": [],
+  "fields": {
+    "sku": {
+      "routes": [
+        {
+          "type": "css",
+          "how": ".rootline li.current a",
+          "proof": "35/35",
+          "status": "proven",
+          "examples": []
+        }
+      ],
+      "coverage": "35/35",
+      "status": "proven",
+      "browser_instructions": "Read the last breadcrumb item (current page): the series name, e.g. VAULT, XOOLUM IP67, HYDRA - Dynamic RGB.",
+      "verify": "equals the code printed on the page heading or spec table, not a page id",
+      "pitfalls": [
+        "No page prints an orderable article number: the code is the series name; orderable codes are only in the spec sheet ordering table",
+        "h1 is missing on the tape layout (hydra-dynamic-rgb): read the breadcrumb"
+      ],
+      "not_available_when": "every page: sku = series name (sku_kind series)",
+      "sku_kind": "series"
+    },
+    "name": {
+      "routes": [
+        {
+          "type": "css",
+          "how": ".rootline li.current a",
+          "proof": "35/35",
+          "status": "proven",
+          "examples": []
+        },
+        {
+          "type": "css",
+          "how": ".product-spec h1",
+          "proof": "35/35",
+          "status": "proven",
+          "examples": []
+        }
+      ],
+      "coverage": "35/35",
+      "status": "proven",
+      "browser_instructions": "Read the current breadcrumb item (same as the h1 where there is one).",
+      "verify": "value present and belongs to this product",
+      "pitfalls": [
+        "h1 splits words with spans on some pages (XOO LUM IP67)"
+      ],
+      "not_available_when": ""
+    },
+    "category": {
+      "routes": [],
+      "coverage": "0/35",
+      "status": "not published",
+      "browser_instructions": "Category is not on the product page (breadcrumb is LED Linear (US) > Products > <product>). Category = the menu listing that links the page (Indoor Luminaires, LED Tapes, ...), see 02 family-urls.txt.",
+      "verify": "the page breadcrumb, without Home/Products",
+      "pitfalls": [],
+      "not_available_when": "all pages: breadcrumb has no category level"
+    },
+    "image": {
+      "routes": [
+        {
+          "type": "css",
+          "how": ".product-spec img.img-fluid@src",
+          "proof": "32/35",
+          "status": "partial",
+          "examples": []
+        },
+        {
+          "type": "css",
+          "how": ".product-spec img.product-show-banner-bg@src",
+          "proof": "32/35",
+          "status": "partial",
+          "examples": []
+        }
+      ],
+      "coverage": "32/35",
+      "status": "partial",
+      "browser_instructions": "Use the large product intro picture (img.img-fluid, file *-product-intro*); else the header banner (img.product-show-banner-bg, *-overview-header*). Ignore award badges (lazyload imgs) and highlight icons.",
+      "verify": "a product photo URL, not a logo or placeholder",
+      "pitfalls": [
+        "award badges are the first imgs in the product section: never take the first img"
+      ],
+      "not_available_when": "tape layouts (e.g. hydra-dynamic-rgb) have no product image in server HTML"
+    },
+    "specs": {
+      "routes": [
+        {
+          "type": "css",
+          "how": ".product-spec p",
+          "proof": "35/35",
+          "status": "partial",
+          "examples": []
+        }
+      ],
+      "coverage": "35/35",
+      "status": "partial",
+      "browser_instructions": "Product description paragraphs under the name; technical data (lumens, CCT, lengths) is only in the Spec sheet PDF.",
+      "verify": "value present and belongs to this product",
+      "pitfalls": [
+        "no spec table on pages"
+      ],
+      "not_available_when": "no spec table on any page: specs in the Spec sheet PDF"
+    },
+    "spec_sheet": {
+      "routes": [
+        {
+          "type": "css",
+          "how": ".download-groups a[href*=\"spec-sheet\"]@href",
+          "proof": "35/35",
+          "status": "proven",
+          "examples": []
+        }
+      ],
+      "coverage": "35/35",
+      "status": "proven",
+      "browser_instructions": "Downloads section, group Product information: the link titled \"Spec sheet\" (PDF under /downloads/spec-sheets*/).",
+      "verify": "the PDF prints this product's code on a row with ratings (spec_resolve matcher); a family sheet must list this code",
+      "pitfalls": [
+        "Component compatibility, Voltage Drop Chart and Title24 PDFs are in the menu on every page: site furniture",
+        "pages with a light-colour switch (Static White / Tunable White / RGB) can list one sheet per colour"
+      ],
+      "not_available_when": ""
+    },
+    "installation": {
+      "routes": [
+        {
+          "type": "css",
+          "how": ".download-group-instructions a@href",
+          "proof": "35/35",
+          "status": "proven",
+          "examples": []
+        }
+      ],
+      "coverage": "35/35",
+      "status": "proven",
+      "browser_instructions": "Downloads > Instructions: links titled Mounting instruction ...",
+      "verify": "value present and belongs to this product",
+      "pitfalls": [],
+      "not_available_when": ""
+    },
+    "manual": {
+      "routes": [],
+      "coverage": "0/35",
+      "status": "not published",
+      "browser_instructions": "",
+      "verify": "value present and belongs to this product",
+      "pitfalls": [],
+      "not_available_when": "not on any of the 35 product pages (Downloads groups hold only spec sheet, brochure, mounting instruction, IES, drawing, model)"
+    },
+    "drawing_cad": {
+      "routes": [
+        {
+          "type": "css",
+          "how": ".download-group-metrics a[href*=\"/dwg/\"]@href",
+          "proof": "11/35",
+          "status": "partial",
+          "examples": []
+        }
+      ],
+      "coverage": "11/35",
+      "status": "partial",
+      "browser_instructions": "Downloads > Photometrics & drawings: Technical drawing (dwg zip). Record the URL only.",
+      "verify": "value present and belongs to this product",
+      "pitfalls": [
+        "ZIP files: never download"
+      ],
+      "not_available_when": "most tapes and profiles have no drawing link"
+    },
+    "certificate": {
+      "routes": [],
+      "coverage": "0/35",
+      "status": "not published",
+      "browser_instructions": "",
+      "verify": "value present and belongs to this product",
+      "pitfalls": [],
+      "not_available_when": "not on any of the 35 product pages (Downloads groups hold only spec sheet, brochure, mounting instruction, IES, drawing, model)"
+    },
+    "sds": {
+      "routes": [],
+      "coverage": "0/35",
+      "status": "not published",
+      "browser_instructions": "",
+      "verify": "value present and belongs to this product",
+      "pitfalls": [],
+      "not_available_when": "not on any of the 35 product pages (Downloads groups hold only spec sheet, brochure, mounting instruction, IES, drawing, model)"
+    },
+    "catalog": {
+      "routes": [
+        {
+          "type": "css",
+          "how": ".download-group-info a[href*=\"product-brochure\"]@href",
+          "proof": "17/35",
+          "status": "partial",
+          "examples": []
+        }
+      ],
+      "coverage": "17/35",
+      "status": "partial",
+      "browser_instructions": "Downloads > Product information: Product card / Product brochure PDF.",
+      "verify": "value present and belongs to this product",
+      "pitfalls": [],
+      "not_available_when": "about half the pages have no brochure"
+    },
+    "lifecycle": {
+      "routes": [],
+      "coverage": "0/35",
+      "status": "not published",
+      "browser_instructions": "",
+      "verify": "value present and belongs to this product",
+      "pitfalls": [],
+      "not_available_when": "not on any of the 35 product pages (Downloads groups hold only spec sheet, brochure, mounting instruction, IES, drawing, model)"
+    },
+    "children": {
+      "routes": [],
+      "coverage": "0/35",
+      "status": "not published",
+      "browser_instructions": "",
+      "verify": "every child code has its own row/page (family_explode)",
+      "pitfalls": [],
+      "not_available_when": "not on any of the 35 product pages (Downloads groups hold only spec sheet, brochure, mounting instruction, IES, drawing, model)"
+    },
+    "etim": {
+      "routes": [],
+      "coverage": "0/35",
+      "status": "not published",
+      "browser_instructions": "",
+      "verify": "value present and belongs to this product",
+      "pitfalls": [],
+      "not_available_when": "not on any of the 35 product pages (Downloads groups hold only spec sheet, brochure, mounting instruction, IES, drawing, model)"
+    }
+  },
+  "rules": [
+    "Never compose or guess a URL: every value comes from a listed route or the browser instructions.",
+    "A route below 90% of the sample is partial: try the next route, then the browser instructions, then record not_available_when."
+  ],
+  "sample_urls": [
+    "https://www.ledlinearusa.com/products/varioledtm-flex-nike-family-ip67",
+    "https://www.ledlinearusa.com/products/hydra-dynamic-rgb",
+    "https://www.ledlinearusa.com/products/mars-eve-wall-wash",
+    "https://www.ledlinearusa.com/products/xoocove-ip40",
+    "https://www.ledlinearusa.com/products/venus-tv-ip67-1-1",
+    "https://www.ledlinearusa.com/products/varioled-ip67",
+    "https://www.ledlinearusa.com/products/neptune-ip68",
+    "https://www.ledlinearusa.com/products/venus-tc-tv-ip67",
+    "https://www.ledlinearusa.com/products/ultima",
+    "https://www.ledlinearusa.com/products/mars-architectural-pendant",
+    "https://www.ledlinearusa.com/products/xoolumtm-opal-continuous-ip40",
+    "https://www.ledlinearusa.com/products/hydralux-hd-ip67",
+    "https://www.ledlinearusa.com/products/mars-wall-wash-ip20",
+    "https://www.ledlinearusa.com/products/hydra-hd-ip67",
+    "https://www.ledlinearusa.com/products/ultima-t-ip40",
+    "https://www.ledlinearusa.com/products/hydra-eco-static-white",
+    "https://www.ledlinearusa.com/products/xooline-old-generation",
+    "https://www.ledlinearusa.com/products/xoolum",
+    "https://www.ledlinearusa.com/products/xoolight",
+    "https://www.ledlinearusa.com/products/mars-opal-ip40",
+    "https://www.ledlinearusa.com/products/xooline",
+    "https://www.ledlinearusa.com/products/vault",
+    "https://www.ledlinearusa.com/products/xooline-ip67",
+    "https://www.ledlinearusa.com/products/hydralux-ld-ip67",
+    "https://www.ledlinearusa.com/products/venus-sv-ip67-1-1",
+    "https://www.ledlinearusa.com/products/xootoo",
+    "https://www.ledlinearusa.com/products/luna",
+    "https://www.ledlinearusa.com/products/mars-architectural-surface",
+    "https://www.ledlinearusa.com/products/ultima-p-ip40",
+    "https://www.ledlinearusa.com/products/hydra-ld-ip67"
+  ]
+}

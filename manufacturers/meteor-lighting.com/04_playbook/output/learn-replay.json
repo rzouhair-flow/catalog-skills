@@ -1,0 +1,365 @@
+{
+ "report": {
+  "site": "https://www.meteor-lighting.com",
+  "pages": 4,
+  "unmatched_pages": [],
+  "variants": {
+   "product": {
+    "pages": 4,
+    "fields": {
+     "name": "4/4",
+     "description": "4/4",
+     "image": "4/4",
+     "specs": "4/4",
+     "spec_sheet": "4/4",
+     "installation": "4/4",
+     "photometry": "4/4",
+     "drawing_cad": "4/4",
+     "sku": "0/4"
+    }
+   }
+  },
+  "failing": {
+   "product.sku": [
+    {
+     "page": "https://www.meteor-lighting.com/product/rev-6",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    },
+    {
+     "page": "https://www.meteor-lighting.com/product/rev-flex-4",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    },
+    {
+     "page": "https://www.meteor-lighting.com/product/novalink",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    }
+   ]
+  },
+  "missing_instructions": [],
+  "html_only": true,
+  "page_and_robots_requests": 0,
+  "stopped": "",
+  "unattempted": 0,
+  "families": {},
+  "parts_with_parent": 0,
+  "spec_sources": {
+   "linked_spec_sheet_unproven": 4
+  }
+ },
+ "results": [
+  {
+   "url": "https://www.meteor-lighting.com/product/rev-6",
+   "variant": "product",
+   "children_kind": null,
+   "fields": {
+    "name": [
+     "REV 6"
+    ],
+    "description": [
+     "The REV Series is Meteor’s flagship recessed downlight platform, engineered for demanding high-ceiling environments and architectural applications where performance cannot be compromised. Available in 4″, 6″, and 8″ apertures , REV delivers powerful, glare-controlled output capable of supporting mounting heights above 30 ft , making it a proven solution for large-scale commercial and public spaces. As Meteor’s most versatile downlight family, REV supports the full range of proprietary color technologies, including Archi-Color® W+RGB, W+Hue, Tunable White, and Warm Dim. With configurations for new construction and retrofit and lumen packages capable of replacing 400–500 W metal halide fixtures, REV enables substantial reductions in energy use and maintenance."
+    ],
+    "image": [
+     "https://static.asterbytes.com/cdn/Agep4ZHHdjOa4-dL2lXjAw/Mpuse8uJR-6fqEueT2wKTGv6dJMV60g5lRmAc82yG8BtYXhfYnl0ZXM6MjA5NzE1Mi9mb3JtYXQ6d2VicC9xdWFsaXR5Ojk1/rev-6_g_new-construction.webp",
+     "https://static.asterbytes.com/cdn/5uLOXfzrmchZB7zoUQvNGQ/Mpuse8uJR-6fqEueT2wKTD8t13A_jUaktW2PzdCOZ8VtYXhfYnl0ZXM6MjA5NzE1Mi9mb3JtYXQ6d2VicC9xdWFsaXR5Ojk1/rev-6_g_retrofit.webp"
+    ],
+    "specs": [
+     "Power Input 40W, 60W, 80W, 100W | 120V, 277V",
+     "Dimming & Control • Proprietary VX Driver™ for flicker-free dimming\n• 0–10V: Dims to 1%, 10%\n• TRC: Linear line-voltage phase control, dims to 1%\n• LDE1: Hi-Lume 1% EcoSystem\n• DALI: Dims to 10%\n• DMX: High resolution dims to 0.1% (Supports ANSI E1.20 RDM protocol)",
+     "Surge Protection • Built-in 4kV"
+    ],
+    "spec_sheet": [
+     "https://www.meteor-lighting.com/files/ea50c67144e7448da46daa4626a97907/Meteor Lighting-Rev 6-Static White-Specification Sheet.pdf",
+     "https://www.meteor-lighting.com/files/9b21e4853edb4d5f9fbe0bef46c1e34a/Meteor Lighting-Rev 6-Tunable White-Specification Sheet.pdf",
+     "https://www.meteor-lighting.com/files/4c7a8eade24546d08ea2f15e711b98d8/Meteor Lighting-Rev 6-Warm Dim-Specification Sheet.pdf",
+     "https://www.meteor-lighting.com/files/be09d59f82594a4ca5c4e2cf9d7403a7/Meteor Lighting-Rev 6-Archi-Color W+RGB-Specification Sheet.pdf",
+     "https://www.meteor-lighting.com/files/bd78ebb2236b48f2978e70b9f5b924a3/Meteor Lighting-Rev 6-Archi-Color Pro-Specification Sheet.pdf"
+    ],
+    "installation": [
+     "https://www.meteor-lighting.com/files/f9e0f3c8246e4015be7fcab1d7a19d54/Meteor Lighting-Rev 6-Goof Ring-Installation Guide.pdf",
+     "https://www.meteor-lighting.com/files/82d75c2b20e1455c8c8c11c37050aa1e/Meteor Lighting-Rev 6-New Construction-Installation Guide.pdf",
+     "https://www.meteor-lighting.com/files/3ec3e60268b046669a086b00ecd86c85/Meteor Lighting-Rev 6-Remote Emergency Pack-Installation Guide.pdf",
+     "https://www.meteor-lighting.com/files/dfdd28863eb74802a735b89e5bd1f7ec/Meteor Lighting-Rev 6-Retrofit-Installation Guide.pdf",
+     "https://www.meteor-lighting.com/files/b769926ab01c435292c48d10b8c3b130/Meteor Lighting-Rev 6-Sloped Celing-Installation Guide.pdf",
+     "https://www.meteor-lighting.com/files/2115fd3163644058a76f0728981b9482/Meteor Lighting-Wireless Module-Installation Guide.pdf"
+    ],
+    "photometry": [
+     "https://www.meteor-lighting.com/files/c718683d29a842149ebb0e3c1c187697/Meteor Lighting-Rev 6-Static White-IES Data.zip",
+     "https://www.meteor-lighting.com/files/8242e24271794d0f9b01906419bf095b/Meteor Lighting-Rev 6-Tunable White-IES Data.zip",
+     "https://www.meteor-lighting.com/files/c50ffc06cb5047e4a6d038ab75fd11b4/Meteor Lighting-Rev 6-Warm Dim-IES Data.zip",
+     "https://www.meteor-lighting.com/files/c1baea071fa74859b9d5766b02002fe1/Meteor Lighting-Rev 6-W+RGB-IES Data.zip",
+     "https://www.meteor-lighting.com/files/9172b146c39e4bb18c5a734b5f992066/Meteor Lighting-Rev 6-Archi-Color PRO RGBW-IES Data.zip"
+    ],
+    "drawing_cad": [
+     "https://www.meteor-lighting.com/files/0d845e5011dc4f888fe39b0a040986b3/Meteor Lighting-Rev 6-New Construction-Revit Data.zip",
+     "https://www.meteor-lighting.com/files/d93fc0d4254c47e68316826fd041dee3/Meteor Lighting-Rev 6-Retrofit-Revit Data.zip"
+    ],
+    "sku": []
+   },
+   "trace": {
+    "name": [
+     "read ok"
+    ],
+    "description": [
+     "read ok"
+    ],
+    "image": [
+     "read ok"
+    ],
+    "specs": [
+     "read ok"
+    ],
+    "spec_sheet": [
+     "read ok"
+    ],
+    "installation": [
+     "read ok"
+    ],
+    "photometry": [
+     "read ok"
+    ],
+    "drawing_cad": [
+     "read ok"
+    ],
+    "sku": [
+     "read FAIL no matching HTML value"
+    ]
+   },
+   "spec_source": {
+    "source": "linked_spec_sheet_unproven",
+    "url": "https://www.meteor-lighting.com/files/ea50c67144e7448da46daa4626a97907/Meteor Lighting-Rev 6-Static White-Specification Sheet.pdf"
+   }
+  },
+  {
+   "url": "https://www.meteor-lighting.com/product/rev-flex-4",
+   "variant": "product",
+   "children_kind": null,
+   "fields": {
+    "name": [
+     "REV Flex 4"
+    ],
+    "description": [
+     "REV Flex 4 is a compact, adjustable recessed downlight designed to deliver precision lighting from an exceptionally small aperture. Engineered for seamless architectural integration, its 4″ form factor provides a clean ceiling appearance while maintaining strong lumen performance for its size. A 40° cut-off angle minimizes glare and improves visual comfort, making REV Flex 4 well suited for refined residential and commercial interiors where control and discretion are essential. Designed for flexibility in the field, REV Flex 4 features 359° rotation and up to 30° tilt , allowing precise hot aiming after installation. Interchangeable optics ( 20°, 40°, and 50° ) support a wide range of applications, from accent lighting to general illumination. Available with Archi-Color® W+RGB technology, advanced dimming and control options—including DALI and DMX—and contractor-friendly adjustment mechanisms, REV Flex 4 delivers maximum versatility and performance in a minimal architectural footprint."
+    ],
+    "image": [
+     "https://static.asterbytes.com/cdn/U9Sny1eKiPbm4L5FoQSRjg/Mpuse8uJR-6fqEueT2wKTKsHjlJrFkApm-kCEaof5ettYXhfYnl0ZXM6MjA5NzE1Mi9mb3JtYXQ6d2VicC9xdWFsaXR5Ojk1/rev-flex-4_g_new-construction.webp",
+     "https://static.asterbytes.com/cdn/yuiUEet-X6NB1VWY-eBMwA/Mpuse8uJR-6fqEueT2wKTNIF5B9sTEqCmEgbTGXxSnZtYXhfYnl0ZXM6MjA5NzE1Mi9mb3JtYXQ6d2VicC9xdWFsaXR5Ojk1/rev-flex-4_g_retrofit.webp",
+     "https://static.asterbytes.com/cdn/mdlt9UxPzDOFsKsKQeKg-w/Mpuse8uJR-6fqEueT2wKTEnRxeOWvEmVuTpWq__qKP1tYXhfYnl0ZXM6MjA5NzE1Mi9mb3JtYXQ6d2VicC9xdWFsaXR5Ojk1/rev-flex-4_g_square.webp",
+     "https://static.asterbytes.com/cdn/e52SEn3Fzb9woHQ-IXcihA/Mpuse8uJR-6fqEueT2wKTO3XokzvQUm6oFGUJ8yghr9tYXhfYnl0ZXM6MjA5NzE1Mi9mb3JtYXQ6d2VicC9xdWFsaXR5Ojk1/rev-flex-4_g_wallwash.webp"
+    ],
+    "specs": [
+     "Power Input 15W, 20W, 40W | 120V, 277V",
+     "Dimming & Control • Proprietary VX Driver™ for flicker-free dimming\n• 0–10V: Dims to 1%\n• TRC: Linear line-voltage phase control, dims to 1%\n• DALI: Logarithmic dims to 1%\n• DMX: High resolution dims to 0.1% (Supports ANSI E1.20 RDM protocol)"
+    ],
+    "spec_sheet": [
+     "https://www.meteor-lighting.com/files/c7ea90e3abca447fb81dc1663bc00d97/Meteor Lighting-Rev Flex 4-Static White-Specification Sheet.pdf",
+     "https://www.meteor-lighting.com/files/d4883f0d805748f8a82666ea60f07688/Meteor Lighting-Rev Flex 4-Tunable White-Specification Sheet.pdf",
+     "https://www.meteor-lighting.com/files/54e45763067347899d791d3f8c561378/Meteor Lighting-Rev Flex 4-Archi-Color W+RGB-Specification Sheet.pdf"
+    ],
+    "installation": [
+     "https://www.meteor-lighting.com/files/55be981587954c0c95bbe462d34b1995/Meteor Lighting-Rev Flex 4-New Construction-Installation Guide.ai",
+     "https://www.meteor-lighting.com/files/4c5066f6a4d846c19bae831a0f027ecf/Meteor Lighting-Rev Flex 4-Retrofit-Installation Guide.ai"
+    ],
+    "photometry": [
+     "https://www.meteor-lighting.com/files/c5322a9e19e24adbb4dbeed95f1c01ba/Meteor Lighting-Rev Flex 4-Static White-IES Data.zip",
+     "https://www.meteor-lighting.com/files/8a67e3dfca3f4c989d6f5d3095c3bfff/Meteor Lighting-Rev Flex 4-Tunable White-IES Data.zip",
+     "https://www.meteor-lighting.com/files/66964f90bab6437da87504ab47f11ae5/Meteor Lighting-Rev Flex 4-W+RGB-IES Data.zip"
+    ],
+    "drawing_cad": [
+     "https://www.meteor-lighting.com/files/156c10debada4288b72eb1e90e77c505/Meteor Lighting-Rev Flex 4-New Construction-Revit Data.zip",
+     "https://www.meteor-lighting.com/files/dfc09b579614444283b8ee92946c32bc/Meteor Lighting-Rev Flex 4-Retrofit-Revit Data.zip"
+    ],
+    "sku": []
+   },
+   "trace": {
+    "name": [
+     "read ok"
+    ],
+    "description": [
+     "read ok"
+    ],
+    "image": [
+     "read ok"
+    ],
+    "specs": [
+     "read ok"
+    ],
+    "spec_sheet": [
+     "read ok"
+    ],
+    "installation": [
+     "read ok"
+    ],
+    "photometry": [
+     "read ok"
+    ],
+    "drawing_cad": [
+     "read ok"
+    ],
+    "sku": [
+     "read FAIL no matching HTML value"
+    ]
+   },
+   "spec_source": {
+    "source": "linked_spec_sheet_unproven",
+    "url": "https://www.meteor-lighting.com/files/c7ea90e3abca447fb81dc1663bc00d97/Meteor Lighting-Rev Flex 4-Static White-Specification Sheet.pdf"
+   }
+  },
+  {
+   "url": "https://www.meteor-lighting.com/product/novalink",
+   "variant": "product",
+   "children_kind": null,
+   "fields": {
+    "name": [
+     "NovaLink System"
+    ],
+    "description": [
+     "NovaLink System is a modular suspended lighting infrastructure that integrates performance and simplicity into one clean solution. Offered in 2 ft and 4 ft segments, its sleek linear rails feature concealed wiring for a streamlined appearance and quick installation. The system supports a variety of configurations, including non-illuminated or integrated LED channels for upward or downward ambient lighting. When paired with the Bolt Nova fixture, the NovaLink System delivers powerful asymmetric indirect lighting, ideal for large-scale spaces like natatoriums or arenas. The integrated linear lighting provides flexible fill illumination for spectator areas, circulation zones and general lighting all within a unified framework."
+    ],
+    "image": [
+     "https://static.asterbytes.com/cdn/FBV9alTxlti5y8n2Wl066g/Mpuse8uJR-6fqEueT2wKTDCnGdu7B07ck1BRmQ787bNtYXhfYnl0ZXM6MjA5NzE1Mi9mb3JtYXQ6d2VicC9xdWFsaXR5Ojk1/2ft-downlight.webp",
+     "https://static.asterbytes.com/cdn/KbxEJBP-L9B_aduM2IE_uQ/Mpuse8uJR-6fqEueT2wKTM52sWU_pUxzgz1sc59qU3RtYXhfYnl0ZXM6MjA5NzE1Mi9mb3JtYXQ6d2VicC9xdWFsaXR5Ojk1/4ft-downlight.webp",
+     "https://static.asterbytes.com/cdn/NxSx61K5RelNjd26c5uMQA/Mpuse8uJR-6fqEueT2wKTEgnfMOp6kdUjUJZ4W17o_VtYXhfYnl0ZXM6MjA5NzE1Mi9mb3JtYXQ6d2VicC9xdWFsaXR5Ojk1/bolt-nova-corner.webp"
+    ],
+    "specs": [
+     "Power Input 120W, 240W | 120–277",
+     "Dimming & Control • Proprietary VX Driver™ for flicker-free dimming\n• 0–10V: Dims to 10%",
+     "Surge Protection • Built-in 4kV"
+    ],
+    "spec_sheet": [
+     "https://www.meteor-lighting.com/files/0df72fc83169424192c3d9952f18b46c/Meteor Lighting-NovaLink System-Specification Sheet(1).pdf",
+     "https://www.meteor-lighting.com/files/a76cab8f1af146e1bb6ec7245cbd9872/Meteor Lighting-Bolt Nova-Static White Outdoor-NovaLink Edition-Specification Sheet.pdf",
+     "https://www.meteor-lighting.com/files/9dbdfba4e76d4f22915e89b91eb79943/Meteor Lighting-Bolt Nova-RGBW Outdoor-NovaLink Edition-Specification Sheet.pdf"
+    ],
+    "installation": [
+     "https://www.meteor-lighting.com/files/627493284a8744a08819f695327e2d46/Meteor_Lighting-NovaLink-Stem_Mount-Installation_Guide.pdf",
+     "https://www.meteor-lighting.com/files/e61fd2387ec247dba635b87da6502849/Meteor_Lighting-NovaLink-Adjustable_Cable-Installation_Guide.pdf",
+     "https://www.meteor-lighting.com/files/c635efc0c2104fc68511b9bb9dbcf02d/Meteor_Lighting-NovaLink-Downlight_Blade-Installation_Guide.pdf",
+     "https://www.meteor-lighting.com/files/153276749e6647deb1e4829e0f5f8ec4/Meteor_Lighting-NovaLink-System_Assembly-Installation_Guide.pdf",
+     "https://www.meteor-lighting.com/files/25503cbee17a439abd90d3f2a992ec98/Meteor_Lighting-NovaLink-Bolt_Nova-Stem_Mount-Installation_Guide.pdf"
+    ],
+    "photometry": [
+     "https://www.meteor-lighting.com/files/99562c58aad14847916ed4eb8caa0533/Meteor Lighting-Nova Link-IES Files.zip",
+     "https://www.meteor-lighting.com/files/96118d01268749ba806b189d23e809de/Meteor_Lighting-Bolt_Nova-Novalink_Edition-IES_Files.zip",
+     "https://www.meteor-lighting.com/files/b8c7f93e58604e59b4827d0de52194b8/Meteor_Lighting-Bolt_Nova-NovaLink_Edition_RGBW-IES_Files.zip"
+    ],
+    "drawing_cad": [
+     "https://www.meteor-lighting.com/files/d4298b09a23d4d41b79241c736cd097e/Meteor_Lighting_NovaLink_System_Revit_Files.zip"
+    ],
+    "sku": []
+   },
+   "trace": {
+    "name": [
+     "read ok"
+    ],
+    "description": [
+     "read ok"
+    ],
+    "image": [
+     "read ok"
+    ],
+    "specs": [
+     "read ok"
+    ],
+    "spec_sheet": [
+     "read ok"
+    ],
+    "installation": [
+     "read ok"
+    ],
+    "photometry": [
+     "read ok"
+    ],
+    "drawing_cad": [
+     "read ok"
+    ],
+    "sku": [
+     "read FAIL no matching HTML value"
+    ]
+   },
+   "spec_source": {
+    "source": "linked_spec_sheet_unproven",
+    "url": "https://www.meteor-lighting.com/files/0df72fc83169424192c3d9952f18b46c/Meteor Lighting-NovaLink System-Specification Sheet(1).pdf"
+   }
+  },
+  {
+   "url": "https://www.meteor-lighting.com/product/bolt-mini-dmx-work-light",
+   "variant": "product",
+   "children_kind": null,
+   "fields": {
+    "name": [
+     "Bolt Mini DMX Work Light"
+    ],
+    "description": [
+     "Bolt Mini DMX Worklight is a compact, high-output work light designed for theatrical, studio, and stage-building environments where portability and control matters the most. With output up to 26,295 lumens, it delivers strong, reliable illumination from a small form factor that is easy to deploy, reposition, and integrate into temporary or permanent setups. Equipped with DMX dimming and available PowerCON True1 connections and C-Clamp mounting, Bolt Mini is built for fast installation and clean power management. Static White and Royal Blue options support backstage and performance use cases, while an optional tunable white to Royal Blue configuration allows quick transitions between working light and low-visibility conditions. A full range of glare-control accessories further adapts the fixture to theatrical environments."
+    ],
+    "image": [
+     "https://static.asterbytes.com/cdn/dlAj4lRH_zQbn4ySwFQa0A/Mpuse8uJR-6fqEueT2wKTJvcgj_j605Uuj9p1GrsD_htYXhfYnl0ZXM6MjA5NzE1Mi9mb3JtYXQ6d2VicC9xdWFsaXR5Ojk1/bolt-mini-dmx-work-light_g_60-100.webp",
+     "https://static.asterbytes.com/cdn/6fStAfkmdMtmoSI5Co5o8w/Mpuse8uJR-6fqEueT2wKTOkMAiWY10HAm_Ce06PIBJ5tYXhfYnl0ZXM6MjA5NzE1Mi9mb3JtYXQ6d2VicC9xdWFsaXR5Ojk1/bolt-mini-dmx-work-light_g_150-200.webp"
+    ],
+    "specs": [
+     "Power Input 60W, 100W, 150W, 200W | 120V, 120-277V",
+     "Dimming & Control • Proprietary VX Driver™ for flicker-free dimming\n• 0–10V: Dims to 10%\n• TRC: Linear line-voltage phase control, dims to 1%\n• DMX: High resolution dims to 10% (Supports ANSI E1.20 RDM protocol)",
+     "Surge Protection • Built-in 4kV"
+    ],
+    "spec_sheet": [
+     "https://www.meteor-lighting.com/files/430f6b52d9bc46249e2050d841d57352/Meteor Lighting-Bolt Mini-DMX Work Light-Static White-Specification Sheet.pdf",
+     "https://www.meteor-lighting.com/files/af6a1c5d4e564bebbb41b02792f6ed2d/Meteor Lighting-Bolt Mini-DMX Work Light-White+Royal Blue-Specification Sheet.pdf"
+    ],
+    "installation": [
+     "https://www.meteor-lighting.com/files/5b314d6a75eb4f3db6609c8a0d246e82/Meteor Lighting-Bolt Mini-60W&100W DMX Work Light-Installation Guide.pdf",
+     "https://www.meteor-lighting.com/files/756a66d95f1f4421bdeeed7e3ff030d8/Meteor Lighting-Bolt Mini-150W&200W DMX Work Light-Installation Guide.pdf",
+     "https://www.meteor-lighting.com/files/70fe5f9454e74eebb56ec8a7215f9116/Meteor Lighting-Bolt Mini-Glare Shield Baffle-Installation Guide.pdf",
+     "https://www.meteor-lighting.com/files/3d98b604f4354d87ba9d6dd94470cebc/Meteor Lighting-Bolt Mini-60W&100W Glare Shield Visor-Installation Guide.pdf",
+     "https://www.meteor-lighting.com/files/5cdab7e843854ca4b7912dce8ffb8659/Meteor Lighting-Bolt Mini-150W&200W Glare Shield Visor-Installation Guide.pdf"
+    ],
+    "photometry": [
+     "https://www.meteor-lighting.com/files/b73d1e9c250c4bb6a531a7e86471ef67/Meteor Lighting-Bolt Mini-Static White-IES Data.zip",
+     "https://www.meteor-lighting.com/files/b0a4feebe7bd4f8489e30b5b458a5efb/Meteor Lighting_Bolt Mini_Blue_IES Files.zip"
+    ],
+    "drawing_cad": [
+     "https://www.meteor-lighting.com/files/5ea181281d63478caa2ddcd763490f28/Meteor Lighting-Bolt Mini-Revit Data.zip"
+    ],
+    "sku": []
+   },
+   "trace": {
+    "name": [
+     "read ok"
+    ],
+    "description": [
+     "read ok"
+    ],
+    "image": [
+     "read ok"
+    ],
+    "specs": [
+     "read ok"
+    ],
+    "spec_sheet": [
+     "read ok"
+    ],
+    "installation": [
+     "read ok"
+    ],
+    "photometry": [
+     "read ok"
+    ],
+    "drawing_cad": [
+     "read ok"
+    ],
+    "sku": [
+     "read FAIL no matching HTML value"
+    ]
+   },
+   "spec_source": {
+    "source": "linked_spec_sheet_unproven",
+    "url": "https://www.meteor-lighting.com/files/430f6b52d9bc46249e2050d841d57352/Meteor Lighting-Bolt Mini-DMX Work Light-Static White-Specification Sheet.pdf"
+   }
+  }
+ ]
+}

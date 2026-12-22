@@ -1,0 +1,22 @@
+{
+ "recipe": "manufacturers/lfillumination.com/03_survey/output/lfillumination.com.json",
+ "sample": 12,
+ "page_type": "server_html",
+ "fields": {
+  "sku": "0/12 not_found_on_sample",
+  "name": "0/12 not_found_on_sample",
+  "category": "0/12 not_found_on_sample",
+  "image": "0/12 not_found_on_sample",
+  "specs": "12/12 proven",
+  "spec_sheet": "12/12 proven",
+  "installation": "11/12 proven",
+  "manual": "0/12 not_found_on_sample",
+  "drawing_cad": "2/12 partial",
+  "certificate": "0/12 not_found_on_sample",
+  "sds": "0/12 not_found_on_sample",
+  "catalog": "1/12 partial",
+  "lifecycle": "0/12 not_found_on_sample",
+  "children": "0/12 not_found_on_sample",
+  "etim": "0/12 not_found_on_sample"
+ }
+}

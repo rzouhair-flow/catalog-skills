@@ -1,0 +1,2 @@
+pass (12 pages batches 000-002, 0 blocks, 12/12 200): name 12/12, description 12/12, image 12/12, spec sheet (Cutsheet or Stucchi component PDFs) 12/12, install 8/12 (Field Cutting / Cable Installation / Installation; R8W none), cert (compliance letters) 11/12 (Stucchi none), IES 6/12 (bus/track pages none, expected), specs lists 12/12.
+not published: per-SKU pages (one page per product/variant), product finder. Catalog: guide documents on some pages (Wallwashing Guide, Catalog Code Conversion Guide).

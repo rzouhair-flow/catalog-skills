@@ -1,0 +1,1 @@
+pass 18,620/18,622 pages captured (split-3 p3 8800-14799, split-4 p4, split-5 p5 12-8099, lead res-000 check-12 over plain HTTP); 2 unavailable (1221-20I, 3032-2WS: 404/soft 404); 0 blocks; 65 timeouts retried ok; proxies 1, 2 unreachable (ERR_TIMED_OUT, no block page); dupcheck GATE PASS (18,622 URL keys, 0 repeated, 0 shared)

@@ -1,0 +1,347 @@
+{
+ "site": "https://www.inter-lux.com",
+ "surveyed": "2026-12-11",
+ "sample_size": 30,
+ "fetch_failures": {},
+ "product_url_marker": "/products/",
+ "page_kinds": {
+  "product": 30
+ },
+ "not_product_pages": {},
+ "family_pages": {
+  "count": 1,
+  "of": 30,
+  "examples": {
+   "https://www.inter-lux.com/products/general-downlight-round-regressed-cone/": {
+    "why": "no single product id; heading names a range",
+    "heading": "General Downlight Round Recessed (GDL)"
+   }
+  }
+ },
+ "page_type": "server_html",
+ "document_sections_seen": [
+  "Specify",
+  "Installation",
+  "Download All"
+ ],
+ "site_furniture_documents": [],
+ "site_furniture_routes": [
+  {
+   "field": "category",
+   "how": "BreadcrumbList",
+   "value": ""
+  }
+ ],
+ "fields": {
+  "sku": {
+   "routes": [],
+   "coverage": "0/30",
+   "status": "not published",
+   "browser_instructions": "No orderable code on any page: JSON-LD Product has no sku/mpn; H1 is the series name (e.g. 'Anello', 'ZTA.70 Bay', '20 Linear Direct \u2013 Indirect Suspended'); text says e.g. 'add QS in front of part number' but prints none. Ordering codes live only in the spec sheet PDF (configurable). IES file labels ('20LDI IES') are file names, never proof. Proof pages: /products/anello/, /products/zta-70-bay/, /products/20-linear-direct-indirect-suspended/.",
+   "verify": "equals the code printed on the page heading or spec table, not a page id",
+   "pitfalls": [],
+   "not_available_when": "all products (460/460 cached pages)",
+   "sku_kind": "not published"
+  },
+  "name": {
+   "routes": [
+    {
+     "type": "json_ld",
+     "how": "Product.name",
+     "proof": "30/30",
+     "status": "proven",
+     "examples": [
+      {
+       "page": "https://www.inter-lux.com/products/suelo-fixed-frosted-vandal-resistant/",
+       "value": "SUELO Fixed Frosted Vandal Resistant"
+      },
+      {
+       "page": "https://www.inter-lux.com/products/zta-70-bay/",
+       "value": "ZTA.70 Bay"
+      },
+      {
+       "page": "https://www.inter-lux.com/products/general-downlight-round-regressed-cone/",
+       "value": "General Downlight Round Recessed (GDL)"
+      }
+     ]
+    },
+    {
+     "type": "css",
+     "how": "h1",
+     "proof": "30/30",
+     "status": "proven",
+     "examples": [
+      {
+       "page": "https://www.inter-lux.com/products/suelo-fixed-frosted-vandal-resistant/",
+       "value": "SUELO Fixed Frosted Vandal Resistant"
+      },
+      {
+       "page": "https://www.inter-lux.com/products/zta-70-bay/",
+       "value": "ZTA.70 Bay"
+      },
+      {
+       "page": "https://www.inter-lux.com/products/general-downlight-round-regressed-cone/",
+       "value": "General Downlight Round Recessed (GDL)"
+      }
+     ]
+    },
+    {
+     "type": "css",
+     "how": "h1",
+     "proof": "460/460 (cache)",
+     "status": "proven",
+     "examples": []
+    }
+   ],
+   "coverage": "30/30",
+   "status": "proven",
+   "browser_instructions": "H1 in the main column (= JSON-LD Product.name).",
+   "verify": "value present and belongs to this product",
+   "pitfalls": [],
+   "not_available_when": ""
+  },
+  "category": {
+   "routes": [],
+   "coverage": "0/30",
+   "status": "not published",
+   "browser_instructions": "No product category on the page: BreadcrumbList is Home > Products > <name> on 459/460 (site furniture). Categories exist only as listing pages (/downlights/, /cove/, ...) and /product-filter facets, not on the product page.",
+   "verify": "the page breadcrumb, without Home/Products",
+   "pitfalls": [],
+   "not_available_when": "all products"
+  },
+  "image": {
+   "routes": [
+    {
+     "type": "json_ld",
+     "how": "Product.image",
+     "proof": "30/30",
+     "status": "proven",
+     "examples": [
+      {
+       "page": "https://www.inter-lux.com/products/suelo-fixed-frosted-vandal-resistant/",
+       "value": "https://www.inter-lux.com/wp-content/uploads/2022/12/SUELO-Fixed-Frosted-Vandal-Resistant.jpg"
+      },
+      {
+       "page": "https://www.inter-lux.com/products/zta-70-bay/",
+       "value": "https://www.inter-lux.com/wp-content/uploads/2022/10/ZTA-70-Bay.jpg"
+      },
+      {
+       "page": "https://www.inter-lux.com/products/general-downlight-round-regressed-cone/",
+       "value": "https://www.inter-lux.com/wp-content/uploads/2019/04/60GDL-Cone.jpg"
+      }
+     ]
+    },
+    {
+     "type": "css",
+     "how": "meta[property=\"og:image\"]@content",
+     "proof": "30/30",
+     "status": "proven",
+     "examples": [
+      {
+       "page": "https://www.inter-lux.com/products/suelo-fixed-frosted-vandal-resistant/",
+       "value": "https://www.inter-lux.com/wp-content/uploads/2022/12/SUELO-Fixed-Frosted-Vandal-Resistant.jpg"
+      },
+      {
+       "page": "https://www.inter-lux.com/products/zta-70-bay/",
+       "value": "https://www.inter-lux.com/wp-content/uploads/2022/10/ZTA-70-Bay.jpg"
+      },
+      {
+       "page": "https://www.inter-lux.com/products/general-downlight-round-regressed-cone/",
+       "value": "https://www.inter-lux.com/wp-content/uploads/2019/04/60GDL-Cone.jpg"
+      }
+     ]
+    }
+   ],
+   "coverage": "30/30",
+   "status": "proven",
+   "browser_instructions": "Main slider #product_main_image img (= JSON-LD Product.image).",
+   "verify": "a product photo URL, not a logo or placeholder",
+   "pitfalls": [],
+   "not_available_when": ""
+  },
+  "specs": {
+   "routes": [
+    {
+     "type": "css",
+     "how": "#product_main_content ul li",
+     "proof": "10/20 (site_survey check, cache)",
+     "status": "partial",
+     "examples": []
+    }
+   ],
+   "coverage": "partial",
+   "status": "partial",
+   "browser_instructions": "No label/value spec table. Feature bullets under the description in #product_main_content (efficacy, CRI, L70, listings, warranty). Full data in the 'Spec Page' PDF.",
+   "verify": "value present and belongs to this product",
+   "pitfalls": [
+    "div.product_related_product_image (survey's first guess) is the Related Products strip, never specs"
+   ],
+   "not_available_when": "pages with a paragraph-only description (some decorative/distributed brands)"
+  },
+  "spec_sheet": {
+   "routes": [
+    {
+     "type": "css",
+     "how": ".specify-inner > ul:first-of-type a[href]",
+     "proof": "458/460 (cache)",
+     "status": "proven",
+     "examples": []
+    }
+   ],
+   "coverage": "458/460",
+   "status": "proven",
+   "browser_instructions": "'Specify' tab: first row of .specify-inner, label 'Spec Page' (434/460), 'Static White Spec Page' (5), or the product/model name on distributed-brand pages (Ellipse, Soft Square, Galassia...). PDF under /wp-content/uploads/. Links only.",
+   "verify": "the PDF prints this product's code on a row with ratings (spec_resolve matcher); a family sheet must list this code",
+   "pitfalls": [
+    "later Specify rows ('LED Specifications', 'Emergency Constant Current', 'Driver Information') are shared generic PDFs, not this product's sheet",
+    "triedro-table-wall lists 'Instructions' first"
+   ],
+   "not_available_when": "2/460 have no Specify documents (circolo-selection, xenia-recessed-blade-2)"
+  },
+  "installation": {
+   "routes": [
+    {
+     "type": "css",
+     "how": ".installation-inner a[href]",
+     "proof": "405/460 (cache)",
+     "status": "partial",
+     "examples": []
+    }
+   ],
+   "coverage": "14/30",
+   "status": "partial",
+   "browser_instructions": "'Installation' tab: .installation-inner rows ('Instructions', 'Installation Instructions', 'Plaster Trim Instructions', ...).",
+   "verify": "value present and belongs to this product",
+   "pitfalls": [
+    "'LED Specifications' and 'Drivers / Wiring Diagrams' rows repeat here: generic"
+   ],
+   "not_available_when": "~12% of products"
+  },
+  "manual": {
+   "routes": [],
+   "coverage": "0/30",
+   "status": "not published",
+   "browser_instructions": "Not on product pages (tabs are Specify, Catalogs, Installation, IES / 3D Drawings).",
+   "verify": "value present and belongs to this product",
+   "pitfalls": [],
+   "not_available_when": "all sampled pages"
+  },
+  "drawing_cad": {
+   "routes": [
+    {
+     "type": "css",
+     "how": ".iesfiles-inner a[href]",
+     "proof": "354/460 (cache)",
+     "status": "partial",
+     "examples": []
+    }
+   ],
+   "coverage": "14/30",
+   "status": "partial",
+   "browser_instructions": "'IES / 3D Drawings' tab: .iesfiles-inner links (IES zip, REVIT zip). Photometry PDFs sit in the Specify tab under label 'Photometry'.",
+   "verify": "value present and belongs to this product",
+   "pitfalls": [],
+   "not_available_when": "~23% of products"
+  },
+  "certificate": {
+   "routes": [],
+   "coverage": "0/30",
+   "status": "not published",
+   "browser_instructions": "Not on product pages (tabs are Specify, Catalogs, Installation, IES / 3D Drawings).",
+   "verify": "value present and belongs to this product",
+   "pitfalls": [],
+   "not_available_when": "all sampled pages"
+  },
+  "sds": {
+   "routes": [],
+   "coverage": "0/30",
+   "status": "not published",
+   "browser_instructions": "Not on product pages (tabs are Specify, Catalogs, Installation, IES / 3D Drawings).",
+   "verify": "value present and belongs to this product",
+   "pitfalls": [],
+   "not_available_when": "all sampled pages"
+  },
+  "catalog": {
+   "routes": [
+    {
+     "type": "css",
+     "how": ".learnmore-inner a[href]",
+     "proof": "155/460 (cache)",
+     "status": "partial",
+     "examples": []
+    }
+   ],
+   "coverage": "8/30",
+   "status": "partial",
+   "browser_instructions": "'Catalogs' tab: .learnmore-inner rows ('Catalog', 'ORMA Brochure').",
+   "verify": "value present and belongs to this product",
+   "pitfalls": [],
+   "not_available_when": "~66% of products"
+  },
+  "lifecycle": {
+   "routes": [],
+   "coverage": "0/30",
+   "status": "not published",
+   "browser_instructions": "Not on product pages (tabs are Specify, Catalogs, Installation, IES / 3D Drawings).",
+   "verify": "value present and belongs to this product",
+   "pitfalls": [],
+   "not_available_when": "all sampled pages"
+  },
+  "children": {
+   "routes": [],
+   "coverage": "0/30",
+   "status": "not published",
+   "browser_instructions": "No part list on pages; codes only in the spec sheet.",
+   "verify": "every child code has its own row/page (family_explode)",
+   "pitfalls": [],
+   "not_available_when": "",
+   "children_kind": "configurable (spec sheet ordering grammar)"
+  },
+  "etim": {
+   "routes": [],
+   "coverage": "0/30",
+   "status": "not published",
+   "browser_instructions": "Not on product pages (tabs are Specify, Catalogs, Installation, IES / 3D Drawings).",
+   "verify": "value present and belongs to this product",
+   "pitfalls": [],
+   "not_available_when": "all sampled pages"
+  }
+ },
+ "rules": [
+  "Never compose or guess a URL: every value comes from a listed route or the browser instructions.",
+  "A route below 90% of the sample is partial: try the next route, then the browser instructions, then record not_available_when."
+ ],
+ "sample_urls": [
+  "https://www.inter-lux.com/products/suelo-fixed-frosted-vandal-resistant/",
+  "https://www.inter-lux.com/products/zta-70-bay/",
+  "https://www.inter-lux.com/products/general-downlight-round-regressed-cone/",
+  "https://www.inter-lux.com/products/20-linear-perimeter-flush-4/",
+  "https://www.inter-lux.com/products/city-linear-frame-vertical-suspended/",
+  "https://www.inter-lux.com/products/minibox-table/",
+  "https://www.inter-lux.com/products/megafono-wall/",
+  "https://www.inter-lux.com/products/flex-6x12-horizontal/",
+  "https://www.inter-lux.com/products/suleopro-rx/",
+  "https://www.inter-lux.com/products/vos-fixed-optics-square/",
+  "https://www.inter-lux.com/products/elin-rgw/",
+  "https://www.inter-lux.com/products/luce-verde-slim-2/",
+  "https://www.inter-lux.com/products/flex-12x25-horizontal-domed/",
+  "https://www.inter-lux.com/products/orma-square-trimless-flush-frosted/",
+  "https://www.inter-lux.com/products/bond-pro/",
+  "https://www.inter-lux.com/products/mini-edgeless-cove/",
+  "https://www.inter-lux.com/products/60-linear-surface-led/",
+  "https://www.inter-lux.com/products/doppio-direct/",
+  "https://www.inter-lux.com/products/zta-35-lv-stucchi-track-zoom/",
+  "https://www.inter-lux.com/products/spilla/",
+  "https://www.inter-lux.com/products/3-protools-plus-adjustable-square-recessed/",
+  "https://www.inter-lux.com/products/periskop-3-0-optics/",
+  "https://www.inter-lux.com/products/tour-pendant-round-direct-indirect/",
+  "https://www.inter-lux.com/products/circolo-light-acoustic/",
+  "https://www.inter-lux.com/products/oh-floor-lamp-29-ip65/",
+  "https://www.inter-lux.com/products/rubber-3d-pixel/",
+  "https://www.inter-lux.com/products/trepiu/",
+  "https://www.inter-lux.com/products/paseo-dark/",
+  "https://www.inter-lux.com/products/60-linear-wall-mount-direct-or-indirect/",
+  "https://www.inter-lux.com/products/envelope-ip66-mini-round-2/"
+ ],
+ "notes": "2026-12-11 interlux ICM agent: rung 2 (engine httpx gets Cloudflare 403), 460 pages captured in browser and replayed from cache. Routes hand-written from cache inspection."
+}

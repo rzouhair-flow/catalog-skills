@@ -1,0 +1,1 @@
+pass (products sitemap 569 = products.json 580 minus 11 -imperfect outlet handles; 39 non-catalog dropped (36 Sample, 2 tee, order-fee); collections (232) link into the same /products/ handles; 530 lines in lighting-ref-urls.txt)

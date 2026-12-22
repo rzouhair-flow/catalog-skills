@@ -1,0 +1,115 @@
+{
+  "site": "https://www.jlc-tech.com",
+  "learned": "2026-12-11, jlc ICM agent (sample gap-fill), plain HTTP rung 1 (no robots (404), DELAY 2). WordPress + WPBakery. Shape after paclights.com playbook (one variant, CSS reads). Product = root page from the 'Lighting Solutions' mega menu; Downloads block of a.product-download-button + instruction PDFs. Learned pages: /sorella/, /t-bar-up/, /gemini-1/ (+ /t-bar-led/, /drivers/, /battery-backup-driver-kit-low-voltage/ read during design). Note: selector coverage was measured with a bs4 pass over all 22 pages while designing, so the 12 check pages are unseen by the playbook learn list but not by the designer.",
+  "navigation": {
+    "start": [
+      "https://www.jlc-tech.com/"
+    ],
+    "product_links": {
+      "do": "read",
+      "css": "li.mega-menu-item a[href^=\"https://www.jlc-tech.com/\"]",
+      "attr": "href",
+      "all": true
+    },
+    "instructions": "Home 'Lighting Solutions' mega menu: product leaves under T-Grid / Slot / Perimeter / Gypsum / Specialty / Data Center Integration, Drivers and Controls, Battery Backup Kits. Skip group pages, Technologies, application pages (specialty-ceilings, partially-concealed-grid). Sitemap /products/ pages are orphan lens options."
+  },
+  "variants": [
+    {
+      "name": "product",
+      "match": {
+        "url": "^https://www\\.jlc-tech\\.com/[^/]+/$"
+      },
+      "fields": {
+        "sku": {
+          "steps": [
+            {
+              "do": "read",
+              "css": "meta[property=\"og:title\"]",
+              "attr": "content",
+              "extract": "^(.+?)\\s+-\\s+JLC-Tech$"
+            }
+          ],
+          "instructions": "No orderable code on the page: the series name in the title (T-BAR LED, GEMINI 4\") is the code; ordering grammar is in the Spec Sheet (Product-Order-Spec PDF).",
+          "verify": "series name printed in the breadcrumb",
+          "pitfalls": [
+            "series code, not an orderable part"
+          ],
+          "not_available_when": "never seen"
+        },
+        "name": {
+          "steps": [
+            {
+              "do": "read",
+              "css": "meta[property=\"og:title\"]",
+              "attr": "content",
+              "extract": "^(.+?)\\s+-\\s+JLC-Tech$"
+            }
+          ],
+          "instructions": "Page title before ' - JLC-Tech' (also the last breadcrumb item 'JLC-Tech > <name>'). h2.page-title often shows the theme placeholder 'default-page-title-block'.",
+          "verify": "breadcrumb last item",
+          "pitfalls": [
+            "h2.page-title placeholder"
+          ],
+          "not_available_when": "never seen"
+        },
+        "image": {
+          "steps": [
+            {
+              "do": "read",
+              "css": "meta[property=\"og:image\"]",
+              "attr": "content"
+            }
+          ],
+          "instructions": "og:image of the page. Record URL only.",
+          "verify": "image of this product",
+          "pitfalls": [],
+          "not_available_when": "never seen"
+        },
+        "spec_sheet": {
+          "steps": [
+            {
+              "do": "read",
+              "css": "a.product-download-button",
+              "attr": "href",
+              "text": "^\\s*Spec Sheet\\s*$"
+            }
+          ],
+          "instructions": "Downloads block: button 'Spec Sheet' (Product-Order-Spec PDF). Not the 'Health Product Declaration' (same T-BAR LED HPD on every page). Record URL only.",
+          "verify": "PDF named for this product",
+          "pitfalls": [
+            "HPD PDF is site furniture"
+          ],
+          "not_available_when": "never seen"
+        },
+        "installation": {
+          "steps": [
+            {
+              "do": "read",
+              "css": "a[href$=\".pdf\"][href*=\"nstruction\"], a[href$=\".pdf\"][href*=\"nstallation\"]",
+              "attr": "href",
+              "all": true
+            }
+          ],
+          "instructions": "Downloads block, 'Installation Instructions': Armstrong / Universal / Grid Ceiling / Flange Trim / wattage buttons (instruction PDFs).",
+          "verify": "instruction PDFs of this product",
+          "pitfalls": [],
+          "not_available_when": "rare"
+        },
+        "drawing_cad": {
+          "steps": [
+            {
+              "do": "read",
+              "css": "a.product-download-button",
+              "attr": "href",
+              "text": "Revit"
+            }
+          ],
+          "instructions": "Downloads block: button 'Revit Files' (…REVIT-FAMILY.zip). Record URL only.",
+          "verify": "Revit zip of this product",
+          "pitfalls": [],
+          "not_available_when": "drivers, kits, some T-BAR / TERALyte pages"
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,3 @@
+pass sample 6/6 (probe fetch on fixed proxy): fetch_failures none, server_html (Shopify; fetch = loaded /products/omnia page: same h1, PDFs, og:image).
+walk-through: name = h1; description = meta description (320 chars, truncated by Shopify; full text in page body); image = og:image (http -> https); sku = /products/<handle>.js variants[].sku; docs = <a href=cdn.shopify.com/...pdf> labelled "Specification Sheet" / "Installation Instructions".
+Docs seen: 12 spec sheets (OMNI4, SOLIS4, MANTA4-O, MANTA6-O, MANTA4-M, MANTA6-M, VAPOR-EX-1/2/3/5, CSP-4020/6020), 5 install guides (OMNI4, SOLIS4, MANTAx-O, MANTA4-M, MANTA6-M).

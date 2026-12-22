@@ -1,0 +1,1 @@
+pass (lighting 18/18 pages 200 via fetch, 2 batches, 2 tabs, 2 s; products 18, models 86 (47 LED family rows + 39 legacy PDF series); spec 18, install 17 (LW: none published), IES 18 (95 zips), cert 0 (not published); 0 blocks; dupcheck GATE PASS)

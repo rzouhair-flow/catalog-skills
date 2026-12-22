@@ -1,0 +1,1 @@
+pass (sitemap.xml 249 /products/<CODE> pages vs 47 listing/category pages: 248 shared; listing-only = 9 listing pages, not products; sitemap-only = em-kit (kept); 249 lines in lighting-ref-urls.txt, sitemap order; models: none stated on listing or product pages (Product Builder tool not crawled))

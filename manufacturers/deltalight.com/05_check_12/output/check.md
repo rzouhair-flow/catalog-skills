@@ -1,0 +1,5 @@
+pass (24 check pages on fixed proxy, 0 blocks, 24 x 200, fetch, 2 tabs, 2 s gap): res-000 = lines 0-11 (BAND-OH! line + 4 articles, CUPPA C line + 6 articles); res-001 = 12 spread picks (KIX S line, OUTLINER line, MONO II DOWN-UP, BACKSPACE II 22, MULTINOVA 30 PIVOT, STIEVIE 75, STIP W S, MULTINOVA 30 RECESSED KIT, SPY II 39 M52, NEBBIA BOLLARD 60, SPY II 39 PURE BRASS CLIP CABLE, FTL25 T PROFILE).
+fields on 20 articles: name 20/20, image 20/20, specs 20/20, spec sheet 20/20, install manual 20/20, IES 19/20 (recessed kit: none), EPD 1/20, brochure 1/20, tagline 11/20, sku div 9/10 on res-001 (res-000 ran before the sku-div fix: sku comes from the line JSON by slug at merge).
+lines 4/4: article JSON 4/4 (16 articles, all match sitemap slugs).
+not published on EN (rule 3.10): marketing description (description = tagline + spec table text), certificate other than EPD.
+fixes during check: sku-div regex (references contain spaces), docs restricted to links before #finish-specifications (FTL25 T profile listed 53 links of compatible products; build cuts res-001 at the first repeated label).

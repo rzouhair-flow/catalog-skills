@@ -1,0 +1,803 @@
+{
+ "report": {
+  "site": "https://idealelectricalinc.com",
+  "pages": 6,
+  "unmatched_pages": [],
+  "variants": {
+   "product": {
+    "pages": 6,
+    "fields": {
+     "sku": "6/6",
+     "name": "6/6",
+     "description": "6/6",
+     "category": "6/6",
+     "image": "6/6",
+     "specs": "6/6",
+     "spec_sheet": "2/6",
+     "installation": "1/6",
+     "catalog": "1/6",
+     "sds": "1/6",
+     "children": "4/6"
+    }
+   }
+  },
+  "failing": {
+   "product.sds": [
+    {
+     "page": "https://idealelectricalinc.com/product/clamp-meter-400a-ac-trms-w-ncvt-temp/",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    },
+    {
+     "page": "https://idealelectricalinc.com/product/adjustable-torque-screwdriver/",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    },
+    {
+     "page": "https://idealelectricalinc.com/product/cat6a-6-feed-thru-rj45-connectors-large-diameter/?sku=85-384",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    }
+   ],
+   "product.children": [
+    {
+     "page": "https://idealelectricalinc.com/product/clamp-meter-400a-ac-trms-w-ncvt-temp/",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    },
+    {
+     "page": "https://idealelectricalinc.com/product/adjustable-torque-screwdriver/",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    }
+   ],
+   "product.spec_sheet": [
+    {
+     "page": "https://idealelectricalinc.com/product/adjustable-torque-screwdriver/",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    },
+    {
+     "page": "https://idealelectricalinc.com/product/tri-bore-carbide-tipped-hole-saws/?sku=36-352",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    },
+    {
+     "page": "https://idealelectricalinc.com/product/yellow-77-wire-pulling-lubricant/?sku=31-355",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    }
+   ],
+   "product.installation": [
+    {
+     "page": "https://idealelectricalinc.com/product/adjustable-torque-screwdriver/",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    },
+    {
+     "page": "https://idealelectricalinc.com/product/cat6a-6-feed-thru-rj45-connectors-large-diameter/?sku=85-384",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    },
+    {
+     "page": "https://idealelectricalinc.com/product/tri-bore-carbide-tipped-hole-saws/?sku=36-352",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    }
+   ],
+   "product.catalog": [
+    {
+     "page": "https://idealelectricalinc.com/product/adjustable-torque-screwdriver/",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    },
+    {
+     "page": "https://idealelectricalinc.com/product/cat6a-6-feed-thru-rj45-connectors-large-diameter/?sku=85-384",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    },
+    {
+     "page": "https://idealelectricalinc.com/product/tri-bore-carbide-tipped-hole-saws/?sku=36-352",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    }
+   ]
+  },
+  "missing_instructions": [],
+  "html_only": true,
+  "page_and_robots_requests": 0,
+  "stopped": "",
+  "unattempted": 0,
+  "families": {
+   "listed": 4
+  },
+  "parts_with_parent": 0,
+  "spec_sources": {
+   "linked_spec_sheet_unproven": 2,
+   "none": 4
+  }
+ },
+ "results": [
+  {
+   "url": "https://idealelectricalinc.com/product/clamp-meter-400a-ac-trms-w-ncvt-temp/",
+   "variant": "product",
+   "children_kind": "listed",
+   "fields": {
+    "sku": [
+     "61-737"
+    ],
+    "name": [
+     "Clamp Meter 400A AC w/TRMS"
+    ],
+    "description": [
+     "The IDEAL® Clamp Meter (model 61-737) is a reliable tool perfect for professionals who need accuracy. Rated CAT III, this auto-ranging, TRMS digital clamp meter can measure up to 400 Amps AC via its clamp head, and up to 600V AC/DC, plus frequency, resistance, continuity, capacitance, and diodes using the included test leads. Additionally, it can measure temperature in both Fahrenheit and Celsius using the included K-Type thermocouple. Equipped with a non-contact voltage sensor in the clamp tip, it can detect the presence of voltage between 40V and 600V. Its large display is backlit, ensuring visibility in low-light conditions. An illuminated red LED and audible tones provide alerts for voltage above 30 volts, continuity detection, and NCV sensing within its range. For convenience, the clamp head features a built-in probe tip holder, allowing for one-handed operation. The meter also includes a hanging strap mount, compatible with our Universal Magnetic Hanging Strap (model UMHS-757), enabling it to be suspended using a nail/screw or from magnetic surfaces. Key functions such as HOLD, MIN/MAX, Relative, Range, and selectable Auto Power Off enhance its usability. The meter comes with three 1.5V AAA batteries and a storage pouch with a belt loop, providing easy access and organization for the meter, probes, and thermocouple.",
+     "UL Certified CAT III 600V, measures 0-400 Amps AC and 0-600 Volts AC/DC",
+     "Provides True RMS AC voltage and current for accurate measurements on non-linear signals",
+     "Measures AC Current, AC/DC Voltage, frequency, resistance, continuity, capacitance, diodes, temperature and senses AC voltage",
+     "Built-in probe tip holder and hanging strap clip allows safer, easier measurement",
+     "Large, easy to read backlit display, allow for safer/faster work in poorly lit environments",
+     "Includes soft case, test leads, batteries and K-Type Thermocouple",
+     "Compatible with IDEAL® Universal Magnetic Hanging Strap (model UMHS-757)"
+    ],
+    "category": [
+     "Test & Measurement",
+     "Clamp & Fork Meters"
+    ],
+    "image": [
+     "https://p1.aprimocdn.net/idealindustries/76349b9c-6fd7-4efb-9a28-b3f0007522c3/ied-web_product-assets_test-measurement_clamp-fork-meters_product-shots_61-737ProductFront_WordPress%20Large.jpg?width=2048&fit=bounds&height=2048&format=auto&quality=82",
+     "https://p1.aprimocdn.net/idealindustries/19e3c1ec-880b-4f62-9581-b3f000752491/ied-web_product-assets_test-measurement_clamp-meters_application-shots_61-737NCVT_WordPress%20Large.jpg?width=2048&fit=bounds&height=2048&format=auto&quality=82",
+     "https://p1.aprimocdn.net/idealindustries/1e438481-da4b-4c4f-9b52-b3f000752453/ied-web_product-assets_test-measurement_clamp-meters_application-shots_61-737AtPanel_WordPress%20Large.jpg?width=2048&fit=bounds&height=2048&format=auto&quality=82",
+     "https://p1.aprimocdn.net/idealindustries/223e55a6-021f-4d46-88c9-b3f0007522ab/ied-web_product-assets_test-measurement_clamp-fork-meters_product-shots_61-737Battery1_WordPress%20Large.jpg?width=2048&fit=bounds&height=2048&format=auto&quality=82",
+     "https://p1.aprimocdn.net/idealindustries/1065bb6c-2bb3-4088-9d43-b3f0007522a3/ied-web_product-assets_test-measurement_clamp-fork-meters_product-shots_61-737Back1_WordPress%20Large.jpg?width=2048&fit=bounds&height=2048&format=auto&quality=82",
+     "https://p1.aprimocdn.net/idealindustries/83afe64d-ad5d-4b26-bf8a-b3f0007522c1/ied-web_product-assets_test-measurement_clamp-fork-meters_product-shots_61-737LowerHalf1_WordPress%20Large.jpg?width=2048&fit=bounds&height=2048&format=auto&quality=82",
+     "https://p1.aprimocdn.net/idealindustries/572c35ad-9547-4baa-a670-b3f0007522b6/ied-web_product-assets_test-measurement_clamp-fork-meters_product-shots_61-737Profile1_WordPress%20Large.jpg?width=2048&fit=bounds&height=2048&format=auto&quality=82",
+     "https://p1.aprimocdn.net/idealindustries/18aefd56-db2b-4671-af8e-b3f00075230a/ied-web_product-assets_test-measurement_clamp-fork-meters_product-shots_61-737wPouch1_WordPress%20Large.jpg?width=2048&fit=bounds&height=2048&format=auto&quality=82",
+     "https://p1.aprimocdn.net/idealindustries/a8fe39dd-8ef2-42ca-98ff-b3f0007522c3/ied-web_product-assets_test-measurement_clamp-fork-meters_product-shots_61-737UpperHalf1_WordPress%20Large.jpg?width=2048&fit=bounds&height=2048&format=auto&quality=82",
+     "https://p1.aprimocdn.net/idealindustries/5a58a92e-15bb-45f7-b848-b3f0007522af/ied-web_product-assets_test-measurement_clamp-fork-meters_product-shots_61-737PackageFront1_WordPress%20Large.jpg?width=2048&fit=bounds&height=2048&format=auto&quality=82",
+     "https://p1.aprimocdn.net/idealindustries/ee02407d-a2c9-4905-8590-b3f0007522ae/ied-web_product-assets_test-measurement_clamp-fork-meters_product-shots_61-737PackageBack_WordPress%20Large.jpg?width=2048&fit=bounds&height=2048&format=auto&quality=82"
+    ],
+    "specs": [
+     "Jaw Size 1.4″",
+     "Warranty Limited 2 Year",
+     "Data Hold Yes",
+     "GFCI Test No",
+     "Diode Test Yes",
+     "Auto Ranging Yes",
+     "Battery Size 3 x AAA",
+     "Auto Power Off Yes",
+     "Backlit Display Yes",
+     "Drop Protection 3.3 ft",
+     "Dual LCD Display No",
+     "CAT Safety Rating CAT III 600 V",
+     "Audible Continuity Yes",
+     "Built-in Flashlight No",
+     "IP Rating N/A",
+     "Test Leads Included Yes",
+     "DC Polarity Indicator No",
+     "Low battery Indication Yes",
+     "Minimum/Maximum Memory Yes",
+     "Non-Contact Voltage Test Yes",
+     "Color Black, Yellow"
+    ],
+    "spec_sheet": [
+     "https://p1.aprimocdn.net/idealindustries/cd5f35a9-8ecb-4ded-9928-b3f0007523e0/ied-web_product-assets_test-measurement_clamp-fork-meters_resources_P-6049%20ClampForkMeter%20SS_Original%20file.pdf"
+    ],
+    "installation": [
+     "https://p1.aprimocdn.net/idealindustries/5af4c668-c624-44be-b12f-b3f00075219d/ied-web_product-assets_test-measurement_clamp-fork-meters_instructions_61-737-400A-AC-Clamp-Meter-Instructions_Original%20file.pdf"
+    ],
+    "catalog": [
+     "https://p1.aprimocdn.net/idealindustries/746a5024-430e-4bed-840f-b3f00075351d/ied-web_product-assets_test-measurement_voltage-continuity-testers_resources_TestLead_SelectionChart_Original%20file.pdf"
+    ],
+    "sds": [],
+    "children": []
+   },
+   "trace": {
+    "sku": [
+     "read ok"
+    ],
+    "name": [
+     "read ok"
+    ],
+    "description": [
+     "read ok"
+    ],
+    "category": [
+     "read ok"
+    ],
+    "image": [
+     "read ok"
+    ],
+    "specs": [
+     "read ok"
+    ],
+    "spec_sheet": [
+     "read ok"
+    ],
+    "installation": [
+     "read ok"
+    ],
+    "catalog": [
+     "read ok"
+    ],
+    "sds": [
+     "read FAIL no matching HTML value"
+    ],
+    "children": [
+     "read FAIL no matching HTML value"
+    ]
+   },
+   "spec_source": {
+    "source": "linked_spec_sheet_unproven",
+    "url": "https://p1.aprimocdn.net/idealindustries/cd5f35a9-8ecb-4ded-9928-b3f0007523e0/ied-web_product-assets_test-measurement_clamp-fork-meters_resources_P-6049%20ClampForkMeter%20SS_Original%20file.pdf"
+   }
+  },
+  {
+   "url": "https://idealelectricalinc.com/product/adjustable-torque-screwdriver/",
+   "variant": "product",
+   "children_kind": "listed",
+   "fields": {
+    "sku": [
+     "35-937"
+    ],
+    "name": [
+     "Adjustable Torque Screwdriver"
+    ],
+    "description": [
+     "The IDEAL® Adjustable Torque Screwdriver is a reliable tool designed for high precision and accuracy, making it perfect for quality control in assembly or maintenance applications. It features a user-settable torque with a variable range of up to 36 in-lb, ensuring consistent performance. The unique torque limiting clutch disengages once the preset torque is reached, preventing over-tightening and potential damage to components and final products. With dual metric and imperial torque scales, it offers versatile and precise settings. The torque key allows for accurate adjustments, and the 1/4″ bit holder accepts a variety of bits, sockets, and adapters.",
+     "High precision and accuracy",
+     "Consistent user-settable torque",
+     "Variable torque range up to 36 in-lb",
+     "Unique torque limiting clutch prevents over-tightening",
+     "Dual metric and imperial torque scales for versatility",
+     "Bi-directional accuracy (+/- 6%)",
+     "Torque key for accurate torque adjustment",
+     "1/4″ bit holder accepts various bits, sockets, and adapters"
+    ],
+    "category": [
+     "Hand Tools",
+     "Fastening Tools & Bits",
+     "Precision & Specialty Drivers"
+    ],
+    "image": [
+     "https://p1.aprimocdn.net/idealindustries/790d18fc-17de-403b-b674-b3f00074e024/ied-web_product-assets_hand-tools_screwdrivers-nut-drivers-bits_product-shots_Screwdriver35-937AdjustableTorque_WordPress%20Large.jpg?width=2048&fit=bounds&height=2048&format=auto&quality=82"
+    ],
+    "specs": [
+     "Warranty Limited Lifetime",
+     "Insulated No",
+     "Impact Rated No",
+     "Color Gray",
+     "Screwdriver Tip Type Multiple"
+    ],
+    "spec_sheet": [],
+    "installation": [],
+    "catalog": [],
+    "sds": [],
+    "children": []
+   },
+   "trace": {
+    "sku": [
+     "read ok"
+    ],
+    "name": [
+     "read ok"
+    ],
+    "description": [
+     "read ok"
+    ],
+    "category": [
+     "read ok"
+    ],
+    "image": [
+     "read ok"
+    ],
+    "specs": [
+     "read ok"
+    ],
+    "spec_sheet": [
+     "read FAIL no matching HTML value"
+    ],
+    "installation": [
+     "read FAIL no matching HTML value"
+    ],
+    "catalog": [
+     "read FAIL no matching HTML value"
+    ],
+    "sds": [
+     "read FAIL no matching HTML value"
+    ],
+    "children": [
+     "read FAIL no matching HTML value"
+    ]
+   }
+  },
+  {
+   "url": "https://idealelectricalinc.com/product/cat6a-6-feed-thru-rj45-connectors-large-diameter/?sku=85-384",
+   "variant": "product",
+   "children_kind": "listed",
+   "fields": {
+    "sku": [
+     "85-384"
+    ],
+    "name": [
+     "CAT6a/6 Feed-Thru RJ45 Connectors Large Diameter"
+    ],
+    "description": [
+     "IDEAL® Large Diameter Feed-Thru RJ45 connectors for CAT6 and CAT6A cables simplify cable assembly by enabling the user to quickly verify the conductors are in the correct order before crimping the connector. Compatible with twisted pair cables with an insulated conductor range of 0.040” – 0.048” diameter. When used with the IDEAL® FT-45® tool (30-495), the wire is precision cut flush with the modular plug’s face, thanks to its patented design that prevents accidental contact between adjacent conductors or with the mating jack. A staggered wire and pin configuration reduce crosstalk and simplify assembly. Trust IDEAL® Feed-Thru RJ45 connectors for accurate and reliable performance in all PoE and data applications.",
+     "Staggered conductor and pin design to accommodate large diameter cables",
+     "For twisted pair cables with insulated conductors 0.040” to 0.048 ” in diameter",
+     "Feed-Thru, single-piece RJ45 connectors enable fast, simple installation and conductor order verification with less wasted materials",
+     "Designed for best performance when used with the IDEAL® FT-45® Crimp Tool (30-495)",
+     "50 micro-inch gold plating on contact mating area for long term reliability in connectivity, even after hundreds of mating cycles",
+     "Feed-Thru design minimizes untwisting of pairs inside the connector body to 1/4″",
+     "Max cable jacket outer diameter of .320″",
+     "UL Listed",
+     "PoE, PoE+ and PoE++ compatible. IEEE 802.3af/at/bt"
+    ],
+    "category": [
+     "Wire Connectors",
+     "Datacom & Low-Voltage",
+     "Twisted Pair",
+     "Feed-Thru RJ45"
+    ],
+    "image": [
+     "https://p1.aprimocdn.net/idealindustries/0f0f41e1-2ca9-471c-b962-b4ac015ac688/ied-cat6a-feed-thru-rj45-connector-01_WordPressLarge.jpg?width=2048&fit=bounds&height=2048&format=auto&quality=82",
+     "https://p1.aprimocdn.net/idealindustries/65cd7181-9977-4629-9811-b43400fa449f/ied-web_landing-pages_datacomm_Modular%20Plugs_FeedThru_cat6_CAT6AFT_group_WordPress%20Large.jpg?width=2048&fit=bounds&height=2048&format=auto&quality=82",
+     "https://p1.aprimocdn.net/idealindustries/efac134c-b3ff-4034-a412-b43400fa42cb/ied-web_landing-pages_datacomm_Modular%20Plugs_FeedThru_cat6_CAT6AFT_WordPress%20Large.jpg?width=2048&fit=bounds&height=2048&format=auto&quality=82",
+     "https://p1.aprimocdn.net/idealindustries/c3d699a2-c299-477a-b95d-b3f0007471bf/ied-web_landing-pages_datacomm_Modular%20Plugs_FeedThru_cat6_CAT6AFT_trim_WordPress%20Large.jpg?width=2048&fit=bounds&height=2048&format=auto&quality=82"
+    ],
+    "specs": [
+     "Feed-Thru Yes",
+     "Shielded No",
+     "Warranty Limited 1 Year",
+     "Impedance 100",
+     "Frequency – Range 100 MHz to 500 MHz",
+     "Connector Gender Male",
+     "Positions/Contacts 8P8C",
+     "Jacket Diameter –  Range 0.250″ to 0.320″",
+     "Dielectric Diameter – Range N/A",
+     "Insulated Conductor Range 0.040″ to 0.048″",
+     "Connector Installation Method Crimp",
+     "Color Clear",
+     "For Wire Type Solid, Stranded",
+     "Data Cable Grade CAT6, CAT6A"
+    ],
+    "spec_sheet": [
+     "https://p1.aprimocdn.net/idealindustries/4aeaa49c-9342-4d3d-a4f3-b3f00074a1eb/ied-web_product-assets_datacom_connectors_rj45-connectors_resources_P-6025_CAT6A_6_5e_FT_SS_Original%20file.pdf"
+    ],
+    "installation": [],
+    "catalog": [],
+    "sds": [],
+    "children": [
+     "85-384",
+     "85-385"
+    ]
+   },
+   "trace": {
+    "sku": [
+     "read ok"
+    ],
+    "name": [
+     "read ok"
+    ],
+    "description": [
+     "read ok"
+    ],
+    "category": [
+     "read ok"
+    ],
+    "image": [
+     "read ok"
+    ],
+    "specs": [
+     "read ok"
+    ],
+    "spec_sheet": [
+     "read ok"
+    ],
+    "installation": [
+     "read FAIL no matching HTML value"
+    ],
+    "catalog": [
+     "read FAIL no matching HTML value"
+    ],
+    "sds": [
+     "read FAIL no matching HTML value"
+    ],
+    "children": [
+     "read ok"
+    ]
+   },
+   "spec_source": {
+    "source": "linked_spec_sheet_unproven",
+    "url": "https://p1.aprimocdn.net/idealindustries/4aeaa49c-9342-4d3d-a4f3-b3f00074a1eb/ied-web_product-assets_datacom_connectors_rj45-connectors_resources_P-6025_CAT6A_6_5e_FT_SS_Original%20file.pdf"
+   },
+   "family": {
+    "kind": "listed",
+    "children": [
+     {
+      "code": "",
+      "url": "85-384"
+     },
+     {
+      "code": "",
+      "url": "85-385"
+     }
+    ]
+   }
+  },
+  {
+   "url": "https://idealelectricalinc.com/product/tri-bore-carbide-tipped-hole-saws/?sku=36-352",
+   "variant": "product",
+   "children_kind": "listed",
+   "fields": {
+    "sku": [
+     "36-352"
+    ],
+    "name": [
+     "Tri-Bore ™ Carbide-Tipped Hole Saws"
+    ],
+    "description": [
+     "Tri-Bore™ Multi-Purpose Hole Saws are engineered for versatility and durability, featuring massive carbide tips that effortlessly cut through wood with nails, cement board, composite enclosures, ceiling tiles, and more. These saws are faster than self-feeding bits in wood, with deep gullets for easy plug removal and rugged construction for extended life. The carbide teeth are perfect for tackling abrasive materials, making them ideal for adding holes to pre-cast polymer concrete underground utility vaults. Whether you’re working with wood, cement board, or composite materials, Tri-Bore™ Hole Saws deliver reliable performance every time.",
+     "Massive carbide tips designed to cut wood with nails, cement board, composite enclosures, ceiling tile and more",
+     "Faster than self-feeding bits in wood",
+     "Deep gullets for easy plug removal",
+     "Rugged construction gives extra life",
+     "Carbide teeth for wood with nails, cement board, composite enclosures and other abrasive materials",
+     "Great for adding holes to most pre-cast polymer concrete underground utility vaults"
+    ],
+    "category": [
+     "Power Tool Accessories",
+     "Hole Saws",
+     "Tri-Bore"
+    ],
+    "image": [
+     "https://p1.aprimocdn.net/idealindustries/0d8a4d31-2862-4b2b-a47f-b3f00074fe3b/ied-web_product-assets_power-tool-accessories_hole-saws_tri-bore_product-shots_TriBore-MultiPurposeHoleSaw1_WordPress%20Large.jpg?width=2048&fit=bounds&height=2048&format=auto&quality=82"
+    ],
+    "specs": [
+     "Warranty Limited 1 Year",
+     "Impact Rated No",
+     "Tooth Edge Material Carbide",
+     "Color White",
+     "Material Application Cement Board, Composite, Wood"
+    ],
+    "spec_sheet": [],
+    "installation": [],
+    "catalog": [],
+    "sds": [],
+    "children": [
+     "36-350",
+     "36-351",
+     "36-352",
+     "36-353",
+     "36-354",
+     "36-355",
+     "36-356",
+     "36-357",
+     "36-358",
+     "36-359",
+     "36-360",
+     "36-361",
+     "36-362",
+     "36-363",
+     "36-364",
+     "36-365",
+     "36-366"
+    ]
+   },
+   "trace": {
+    "sku": [
+     "read ok"
+    ],
+    "name": [
+     "read ok"
+    ],
+    "description": [
+     "read ok"
+    ],
+    "category": [
+     "read ok"
+    ],
+    "image": [
+     "read ok"
+    ],
+    "specs": [
+     "read ok"
+    ],
+    "spec_sheet": [
+     "read FAIL no matching HTML value"
+    ],
+    "installation": [
+     "read FAIL no matching HTML value"
+    ],
+    "catalog": [
+     "read FAIL no matching HTML value"
+    ],
+    "sds": [
+     "read FAIL no matching HTML value"
+    ],
+    "children": [
+     "read ok"
+    ]
+   },
+   "family": {
+    "kind": "listed",
+    "children": [
+     {
+      "code": "",
+      "url": "36-350"
+     },
+     {
+      "code": "",
+      "url": "36-351"
+     },
+     {
+      "code": "",
+      "url": "36-352"
+     },
+     {
+      "code": "",
+      "url": "36-353"
+     },
+     {
+      "code": "",
+      "url": "36-354"
+     },
+     {
+      "code": "",
+      "url": "36-355"
+     },
+     {
+      "code": "",
+      "url": "36-356"
+     },
+     {
+      "code": "",
+      "url": "36-357"
+     },
+     {
+      "code": "",
+      "url": "36-358"
+     },
+     {
+      "code": "",
+      "url": "36-359"
+     },
+     {
+      "code": "",
+      "url": "36-360"
+     },
+     {
+      "code": "",
+      "url": "36-361"
+     },
+     {
+      "code": "",
+      "url": "36-362"
+     },
+     {
+      "code": "",
+      "url": "36-363"
+     },
+     {
+      "code": "",
+      "url": "36-364"
+     },
+     {
+      "code": "",
+      "url": "36-365"
+     },
+     {
+      "code": "",
+      "url": "36-366"
+     }
+    ]
+   }
+  },
+  {
+   "url": "https://idealelectricalinc.com/product/yellow-77-wire-pulling-lubricant/?sku=31-355",
+   "variant": "product",
+   "children_kind": "listed",
+   "fields": {
+    "sku": [
+     "31-355"
+    ],
+    "name": [
+     "Yellow 77 ® Wire Pulling Lubricant"
+    ],
+    "description": [
+     "IDEAL® Yellow 77® Wire Pulling Lubricant is your go-to solution for all general-purpose lubrication needs. Its wax-based formula is safe for most cable types, excluding low-density polyethylene and semi-conducting jackets. It stands up to freezing temperatures without breaking down or separating, and dries to a thin, non-conductive film that won’t clog your conduit. With its smooth texture, Yellow 77® clings to cables throughout long pulls, and can be easily applied by hand or brush. This homogeneous blend requires no mixing and forms a surface coat to control evaporation, so it won’t dry out. Plus, it’s environmentally safe, non-toxic, non-flammable, and non-corrosive, making it a user-friendly choice. Yellow 77® remains stable in temperatures ranging from 32°F to 130°F (0°C to 54°C). This UL-listed lubricant is ready to meet your needs.",
+     "Wax-based formula safe for most cable types (excluding low-density polyethylene and semi-conducting jackets)",
+     "Withstands freezing temperatures without breaking down or separating",
+     "Dries to a thin, non-conductive film that won’t clog conduits",
+     "Smooth texture clings to cables throughout long pulls",
+     "Easily applied by hand or brush",
+     "Homogeneous blend requires no mixing and controls evaporation",
+     "Environmentally safe, non-toxic, non-flammable, and non-corrosive",
+     "Stable in temperatures ranging from 32°F to 130°F (0°C to 54°C)",
+     "UL-listed"
+    ],
+    "category": [
+     "Fishing, Bending & Lubricant",
+     "Lubricant"
+    ],
+    "image": [
+     "https://p1.aprimocdn.net/idealindustries/50f7441f-6182-484c-ac28-b3f00074c45e/ied-web_product-assets_fishing-bending-lubricant_lubricant_product-shots_Yellow77-GroupShot_WordPress%20Large.jpg?width=2048&fit=bounds&height=2048&format=auto&quality=82"
+    ],
+    "specs": [
+     "Warranty Limited 90 Day"
+    ],
+    "spec_sheet": [],
+    "installation": [],
+    "catalog": [],
+    "sds": [
+     "https://p1.aprimocdn.net/idealindustries/b89b2346-41cf-4320-9518-b3f00074c513/ide_yellow-77-lubricant_safety-data-sheet_NA_Original%20file.pdf"
+    ],
+    "children": [
+     "31-351",
+     "31-355",
+     "31-358",
+     "31-365"
+    ]
+   },
+   "trace": {
+    "sku": [
+     "read ok"
+    ],
+    "name": [
+     "read ok"
+    ],
+    "description": [
+     "read ok"
+    ],
+    "category": [
+     "read ok"
+    ],
+    "image": [
+     "read ok"
+    ],
+    "specs": [
+     "read ok"
+    ],
+    "spec_sheet": [
+     "read FAIL no matching HTML value"
+    ],
+    "installation": [
+     "read FAIL no matching HTML value"
+    ],
+    "catalog": [
+     "read FAIL no matching HTML value"
+    ],
+    "sds": [
+     "read ok"
+    ],
+    "children": [
+     "read ok"
+    ]
+   },
+   "family": {
+    "kind": "listed",
+    "children": [
+     {
+      "code": "",
+      "url": "31-351"
+     },
+     {
+      "code": "",
+      "url": "31-355"
+     },
+     {
+      "code": "",
+      "url": "31-358"
+     },
+     {
+      "code": "",
+      "url": "31-365"
+     }
+    ]
+   }
+  },
+  {
+   "url": "https://idealelectricalinc.com/product/line-package-1/?sku=31-480",
+   "variant": "product",
+   "children_kind": "listed",
+   "fields": {
+    "sku": [
+     "31-480"
+    ],
+    "name": [
+     "Line Package 1″"
+    ],
+    "description": [
+     "IDEAL® Line Packages offer a seamless solution for cable installation with their one-piece pull line and foam tip that effortlessly unwind as they move through the conduit. This innovative design eliminates knots or having to retrieve foam carriers, making the process fast and easy. With a tensile strength of 17 lb, the line is compatible with any type of blower or vacuum system, ensuring convenience for all your cable installation needs. Simply tie it to your pull rope, and you’re ready to go. Additionally, they are color-coded to clearly indicate their corresponding pipe size – red for 1/2″, yellow for 2/4″ and white for 1″ conduit.",
+     "One-piece pull line and foam tip unwind as they move through conduit",
+     "Line packages provide both the line and a foam tip.",
+     "Eliminates knots and the need to retrieve foam carriers",
+     "17 lb tensile strength for reliable performance",
+     "Compatible with any blower or vacuum system",
+     "White line package compatible with 1″ conduit, pack of 5"
+    ],
+    "category": [
+     "Fishing, Bending & Lubricant",
+     "Pulling Accessories"
+    ],
+    "image": [
+     "https://p1.aprimocdn.net/idealindustries/d247c932-2a08-44e3-926a-b3f00074c8b9/ied-web_product-assets_fishing-bending-lubricant_pulling-supplies_product-shots_LinePackages_White_WordPress%20Large.jpg?width=2048&fit=bounds&height=2048&format=auto&quality=82"
+    ],
+    "specs": [
+     "Warranty Limited 90 Day",
+     "Tensile Strength 17 lb"
+    ],
+    "spec_sheet": [],
+    "installation": [],
+    "catalog": [],
+    "sds": [],
+    "children": [
+     "31-479",
+     "31-480"
+    ]
+   },
+   "trace": {
+    "sku": [
+     "read ok"
+    ],
+    "name": [
+     "read ok"
+    ],
+    "description": [
+     "read ok"
+    ],
+    "category": [
+     "read ok"
+    ],
+    "image": [
+     "read ok"
+    ],
+    "specs": [
+     "read ok"
+    ],
+    "spec_sheet": [
+     "read FAIL no matching HTML value"
+    ],
+    "installation": [
+     "read FAIL no matching HTML value"
+    ],
+    "catalog": [
+     "read FAIL no matching HTML value"
+    ],
+    "sds": [
+     "read FAIL no matching HTML value"
+    ],
+    "children": [
+     "read ok"
+    ]
+   },
+   "family": {
+    "kind": "listed",
+    "children": [
+     {
+      "code": "",
+      "url": "31-479"
+     },
+     {
+      "code": "",
+      "url": "31-480"
+     }
+    ]
+   }
+  }
+ ]
+}

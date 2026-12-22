@@ -1,0 +1,1 @@
+pass 10224/10224 lines (lighting capture, 5 browsers p1-p5, same-origin fetch, 0 blocks): 10175 x 200 (149 family + 10026 article pages), 49 x 404 (retired article groups PopPack_LED 41, Thames 4, Danube 2, Loire 2: outcome unavailable); 46 repeat loads (5897-5942, hand-off in flight) merged on URL key; dupcheck GATE PASS (10224 keys, repeated 0, shared 0)

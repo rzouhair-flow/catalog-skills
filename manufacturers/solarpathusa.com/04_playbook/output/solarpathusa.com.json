@@ -1,0 +1,24 @@
+{
+  "site": "https://solarpathusa.com",
+  "learned": "2026-12-11 sample-icm solarpath agent: curl reads of all 17 /products/ pages; learned on bollards, solar-street-light, all-in-one-solar-light",
+  "navigation": {
+    "start": ["https://solarpathusa.com/page-sitemap1.xml"],
+    "product_links": {"do": "read", "css": "loc", "text": "/products/[^/]+/$", "all": true},
+    "instructions": "page-sitemap1.xml lists /products/<category>/ pages; light-deco is linked only from bollards; bus-station-lights 301s to an applications page."
+  },
+  "not_published": {
+    "sku": "category pages; model codes only in an inline JS array on bollards and all-in-one-solar-light",
+    "image": "og:image is the site logo"
+  },
+  "variants": [
+    {
+      "name": "category",
+      "match": {"url": "/products/", "css": "h1"},
+      "fields": {
+        "name": {"steps": [{"do": "read", "css": "h1"}], "instructions": "Elementor h1: category name + tagline, e.g. 'Solar Bollards: Pathway & Perimeter Illumination'.", "verify": "matches URL slug", "pitfalls": [], "not_available_when": "never seen"},
+        "children": {"steps": [{"do": "read", "within": "Models|Products", "css": ".sp-product-card-title", "all": true}], "instructions": "Browser: model cards (2SPBL11, SP-SLSP...) rendered by JS from an inline array on bollards and all-in-one-solar-light; read each card title. Never join the ${U}/ template paths by hand.", "verify": "model codes", "pitfalls": ["14 pages have no model array"], "not_available_when": "14 of 16 category pages"},
+        "spec_sheet": {"steps": [{"do": "read", "within": "Models|Products", "css": "a[href*=\"data-sheet\"]", "attr": "href", "all": true}], "instructions": "Browser: each model card's downloads list a data-sheet PDF (…/wp-content/uploads/…_data-sheet.pdf); record the URLs the rendered page shows.", "verify": "<model>_data-sheet.pdf", "pitfalls": [], "not_available_when": "14 of 16 category pages"}
+      }
+    }
+  ]
+}

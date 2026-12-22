@@ -1,0 +1,1325 @@
+{
+  "site": "https://www.cooperlighting.com",
+  "surveyed": "2026-12-10",
+  "sample_size": 33,
+  "fetch_failures": {},
+  "product_url_marker": "/global/brands/",
+  "page_kinds": {
+    "product": 33,
+    "redirect": 1
+  },
+  "not_product_pages": {
+    "https://www.cooperlighting.com/global/brands/io-led/125541/ledge": "http_302"
+  },
+  "family_pages": {
+    "https://www.cooperlighting.com/global/brands/ametrix/868327/asyx-2-led-asymmetric-floodlight-single-pendant": {
+      "kind": "configurable",
+      "named_configurators": [
+        "https://www.config.cooperlighting.com/Gateway/ConfigGateway.aspx?BusinessUnitCode=ES.LT&BrandName=Ametrix&CatalogNumber=ASYXSP",
+        "https://www.config.cooperlighting.com/Gateway/ConfigGateway.aspx?BusinessUnitCode=ES.LT&BrandName=Ametrix&CatalogNumber=ASYXSP"
+      ]
+    },
+    "https://www.cooperlighting.com/global/brands/corelite/929795/hugo-led": {
+      "kind": "configurable",
+      "named_configurators": [
+        "https://www.config.cooperlighting.com/Gateway/ConfigGateway.aspx?BusinessUnitCode=ES.LT&BrandName=Corelite&CatalogNumber=HGL",
+        "https://www.config.cooperlighting.com/Gateway/ConfigGateway.aspx?BusinessUnitCode=ES.LT&BrandName=Corelite&CatalogNumber=HGL"
+      ]
+    },
+    "https://www.cooperlighting.com/global/brands/ephesus/10920408/lumasport-16-prism-remote-power-system": {
+      "kind": "configurable",
+      "named_configurators": [
+        "https://www.config.cooperlighting.com/Gateway/ConfigGateway.aspx?BusinessUnitCode=ES.LT&BrandName=Ephesus&CatalogNumber=EPH-LS-16-720PR%",
+        "https://www.config.cooperlighting.com/Gateway/ConfigGateway.aspx?BusinessUnitCode=ES.LT&BrandName=Ephesus&CatalogNumber=EPH-PAC-1000R%",
+        "https://www.config.cooperlighting.com/Gateway/ConfigGateway.aspx?BusinessUnitCode=ES.LT&BrandName=Ephesus&CatalogNumber=EPH-DST-6PC%",
+        "https://www.config.cooperlighting.com/Gateway/ConfigGateway.aspx?BusinessUnitCode=ES.LT&BrandName=Ephesus&CatalogNumber=EPH-RPB%"
+      ]
+    },
+    "https://www.cooperlighting.com/global/brands/fail-safe/10134184/flr-flr2-arcmed-fully-luminous-wet-location-high-abuse-medical-cleanroom": {
+      "kind": "configurable",
+      "named_configurators": [
+        "https://www.config.cooperlighting.com/Gateway/ConfigGateway.aspx?BusinessUnitCode=ES.LT&BrandName=Fail-Safe&CatalogNumber=FLR"
+      ]
+    },
+    "https://www.cooperlighting.com/global/brands/greengate/896604/oac-p-pir-ceiling-sensor-120-347v": {
+      "kind": "stock_table_needs_safe_render",
+      "named_configurators": []
+    },
+    "https://www.cooperlighting.com/global/brands/halo-commercial/305797493/hcd-pro-direct-mount-kits": {
+      "kind": "stock_table_needs_safe_render",
+      "named_configurators": []
+    },
+    "https://www.cooperlighting.com/global/brands/invue/154439316/luxescape-collection-wall-sconce": {
+      "kind": "configurable",
+      "named_configurators": [
+        "https://www.portal.cooperlighting.com/anon#/ucd/productconfigurator&/ucdProductConfigurator/7f4c2013-765a-41f0-8f3b-46ddd405ebb5"
+      ]
+    },
+    "https://www.cooperlighting.com/global/brands/io-lighting/125544/line-1-5": {
+      "kind": "configurable",
+      "named_configurators": [
+        "https://www.config.cooperlighting.com/Gateway/ConfigGateway.aspx?BusinessUnitCode=ES.LT&BrandName=iO%20LED&CatalogNumber=0.10",
+        "https://www.config.cooperlighting.com/Gateway/ConfigGateway.aspx?BusinessUnitCode=ES.LT&BrandName=iO LED&CatalogNumber=0.10"
+      ]
+    },
+    "https://www.cooperlighting.com/global/brands/lumark/1026073/axcent-floodlight-series": {
+      "kind": "configurable",
+      "named_configurators": [
+        "https://www.config.cooperlighting.com/Gateway/ConfigGateway.aspx?BusinessUnitCode=ES.LT&BrandName=Lumark%20Outdoor&CatalogNumber=AXCL",
+        "https://www.config.cooperlighting.com/Gateway/ConfigGateway.aspx?BusinessUnitCode=ES.LT&BrandName=Lumark%20Outdoor&CatalogNumber=AXCL"
+      ]
+    },
+    "https://www.cooperlighting.com/global/brands/lumark-ap/11002634/las-area-site-luminaire": {
+      "kind": "configurable",
+      "named_configurators": [
+        "https://www.config.cooperlighting.com/Gateway/ConfigGateway.aspx?BusinessUnitCode=ES.LT&BrandName=Lumark%20Outdoor&CatalogNumber=LAS",
+        "https://www.config.cooperlighting.com/Gateway/ConfigGateway.aspx?BusinessUnitCode=ES.LT&BrandName=Lumark%20Outdoor&CatalogNumber=LAS"
+      ]
+    },
+    "https://www.cooperlighting.com/global/brands/lumiere/135170/boca-613": {
+      "kind": "configurable",
+      "named_configurators": [
+        "https://www.config.cooperlighting.com/Gateway/ConfigGateway.aspx?BusinessUnitCode=ES.LT&BrandName=Lumiere&CatalogNumber=613",
+        "https://www.config.cooperlighting.com/Gateway/ConfigGateway.aspx?BusinessUnitCode=ES.LT&BrandName=Lumiere&CatalogNumber=613"
+      ]
+    },
+    "https://www.cooperlighting.com/global/brands/mcgraw-edison/51735594/gekko-series": {
+      "kind": "configurable",
+      "named_configurators": [
+        "http://www.config.cooperlighting.com/Gateway/ConfigGateway.aspx?BusinessUnitCode=ES.LT&BrandName=McGraw-Edison&CatalogNumber=GKO",
+        "http://www.config.cooperlighting.com/Gateway/ConfigGateway.aspx?BusinessUnitCode=ES.LT&BrandName=McGraw-Edison&CatalogNumber=GKO"
+      ]
+    },
+    "https://www.cooperlighting.com/global/brands/metalux/9961434/czs-cruze-selectable-troffer": {
+      "kind": "stock_table_needs_safe_render",
+      "named_configurators": [
+        "https://www.config.cooperlighting.com/Gateway/ConfigGateway.aspx?BusinessUnitCode=ES.LT&BrandName=Metalux&CatalogNumber=24CZSCT3"
+      ]
+    },
+    "https://www.cooperlighting.com/global/brands/neoray/10374272/define-patient": {
+      "kind": "configurable",
+      "named_configurators": [
+        "https://www.config.cooperlighting.com/Gateway/ConfigGateway.aspx?BusinessUnitCode=ES.LT&BrandName=Neoray&CatalogNumber=DPT5",
+        "https://www.config.cooperlighting.com/Gateway/ConfigGateway.aspx?BusinessUnitCode=ES.LT&BrandName=Neoray&CatalogNumber=DPT5"
+      ]
+    },
+    "https://www.cooperlighting.com/global/brands/portfolio/165917/trm4-trm6-trm7": {
+      "kind": "stock_table_needs_safe_render",
+      "named_configurators": []
+    },
+    "https://www.cooperlighting.com/global/brands/prentalux/10075393/215-series-performance-decorative-pendant": {
+      "kind": "configurable",
+      "named_configurators": [
+        "https://www.3dconfigurator.mycreation.signify.com/prentalux/VC_PRL_200?configCode=VC_PRL_200%20BLANK%20215%20N%20N%20N%20N%20N%20N%20N%20N%20N%20N%20N"
+      ]
+    },
+    "https://www.cooperlighting.com/global/brands/rsa/911017/mrz-3-multi-head-recessed-integral-led": {
+      "kind": "configurable",
+      "named_configurators": [
+        "https://www.config.cooperlighting.com/Gateway/ConfigGateway.aspx?BusinessUnitCode=ES.LT&BrandName=RSA&CatalogNumber=MRZ-3",
+        "https://www.config.cooperlighting.com/Gateway/ConfigGateway.aspx?BusinessUnitCode=ES.LT&BrandName=RSA&CatalogNumber=MRZ-3"
+      ]
+    },
+    "https://www.cooperlighting.com/global/brands/shaper/135604/673-wp-luminous-half-cylinder-outdoor-wall-mount": {
+      "kind": "configurable",
+      "named_configurators": [
+        "https://www.config.cooperlighting.com/Gateway/ConfigGateway.aspx?BusinessUnitCode=ES.LT&BrandName=Shaper&CatalogNumber=673-WP",
+        "https://www.config.cooperlighting.com/Gateway/ConfigGateway.aspx?BusinessUnitCode=ES.LT&BrandName=Shaper&CatalogNumber=673-WP"
+      ]
+    },
+    "https://www.cooperlighting.com/global/brands/sure-lites/889113/lpxw-series": {
+      "kind": "stock_table_needs_safe_render",
+      "named_configurators": []
+    },
+    "https://www.cooperlighting.com/global/brands/corelite/10537178/d3x-luminousplus": {
+      "kind": "configurable",
+      "named_configurators": [
+        "https://www.config.cooperlighting.com/Gateway/ConfigGateway.aspx?BusinessUnitCode=ES.LT&BrandName=Corelite&CatalogNumber=D3X-LP",
+        "https://www.config.cooperlighting.com/Gateway/ConfigGateway.aspx?BusinessUnitCode=ES.LT&BrandName=Corelite&CatalogNumber=D3X-LP"
+      ]
+    }
+  },
+  "page_type": "aem_server_html_with_rendered_stock_table",
+  "document_sections_seen": [],
+  "site_furniture_documents": [],
+  "fields": {
+    "bim": {
+      "coverage": "5/40",
+      "status": "partial",
+      "routes": [
+        {
+          "type": "playbook",
+          "how": "bim",
+          "proof": "18/33",
+          "status": "partial",
+          "examples": [
+            {
+              "page": "https://www.cooperlighting.com/global/brands/ametrix/868327/asyx-2-led-asymmetric-floodlight-single-pendant",
+              "value": "https://www.assets.cooperlighting.com/is/content/CLS/83ef5bdba5794e08a0a5ad40015d7d35"
+            },
+            {
+              "page": "https://www.cooperlighting.com/global/brands/corelite/929795/hugo-led",
+              "value": "https://www.assets.cooperlighting.com/is/content/CLS/06c68892d5ad40d2a625ad40015f709f"
+            },
+            {
+              "page": "https://www.cooperlighting.com/global/brands/fail-safe/10134184/flr-flr2-arcmed-fully-luminous-wet-location-high-abuse-medical-cleanroom",
+              "value": "https://www.assets.cooperlighting.com/is/content/CLS/Lighting-Recessed-Cooper-Fail-Safe-FLR-LED"
+            }
+          ]
+        },
+        {
+          "type": "css",
+          "how": "resources[\\:info*=\"Revit\"]@:info",
+          "proof": "hand-added 2026-12-11, see survey-check.json",
+          "status": "partial",
+          "examples": []
+        }
+      ],
+      "browser_instructions": "Read the BIM or Revit group URLs. Keep CAD files separate.",
+      "verify": "Confirm the value belongs to this product.",
+      "pitfalls": [],
+      "not_available_when": "Family pages only (Revit Files group, 5/20 families, 0/20 variant/standalone).",
+      "coverage_seeded": "18/33",
+      "coverage_2026_12_11": "5/40"
+    },
+    "brand": {
+      "coverage": "40/40",
+      "status": "proven",
+      "routes": [
+        {
+          "type": "playbook",
+          "how": "brand",
+          "proof": "33/33",
+          "status": "proven",
+          "examples": [
+            {
+              "page": "https://www.cooperlighting.com/global/brands/ametrix/868327/asyx-2-led-asymmetric-floodlight-single-pendant",
+              "value": "Ametrix"
+            },
+            {
+              "page": "https://www.cooperlighting.com/global/brands/atlite/125468/rcs-steel-combo",
+              "value": "AtLite"
+            },
+            {
+              "page": "https://www.cooperlighting.com/global/brands/cls/1080548/uv-c-magnetic-access-sensor",
+              "value": "CLS"
+            }
+          ]
+        },
+        {
+          "type": "css",
+          "how": ".product-detail__brand img[alt]@alt",
+          "proof": "hand-added 2026-12-11, see survey-check.json",
+          "status": "partial",
+          "examples": []
+        }
+      ],
+      "browser_instructions": "Use the brand logo alt text beside the product heading.",
+      "verify": "Confirm the value belongs to this product.",
+      "pitfalls": [],
+      "not_available_when": "Some product templates may omit this field or use rendered resources.",
+      "coverage_seeded": "33/33",
+      "coverage_2026_12_11": "40/40"
+    },
+    "brand_url": {
+      "coverage": "40/40",
+      "status": "proven",
+      "routes": [
+        {
+          "type": "playbook",
+          "how": "brand_url",
+          "proof": "33/33",
+          "status": "proven",
+          "examples": [
+            {
+              "page": "https://www.cooperlighting.com/global/brands/ametrix/868327/asyx-2-led-asymmetric-floodlight-single-pendant",
+              "value": "https://www.cooperlighting.com/global/brands/ametrix"
+            },
+            {
+              "page": "https://www.cooperlighting.com/global/brands/atlite/125468/rcs-steel-combo",
+              "value": "https://www.cooperlighting.com/global/brands/atlite"
+            },
+            {
+              "page": "https://www.cooperlighting.com/global/brands/cls/1080548/uv-c-magnetic-access-sensor",
+              "value": "https://www.cooperlighting.com/global/brands/cls"
+            }
+          ]
+        },
+        {
+          "type": "css",
+          "how": ".product-detail__brand-link[href]@href",
+          "proof": "hand-added 2026-12-11, see survey-check.json",
+          "status": "partial",
+          "examples": []
+        }
+      ],
+      "browser_instructions": "Read the publisher’s brand link below the heading.",
+      "verify": "Confirm the value belongs to this product.",
+      "pitfalls": [],
+      "not_available_when": "Some product templates may omit this field or use rendered resources.",
+      "coverage_seeded": "33/33",
+      "coverage_2026_12_11": "40/40"
+    },
+    "breadcrumb_links": {
+      "coverage": "40/40",
+      "status": "proven",
+      "routes": [
+        {
+          "type": "playbook",
+          "how": "breadcrumb_links",
+          "proof": "33/33",
+          "status": "proven",
+          "examples": [
+            {
+              "page": "https://www.cooperlighting.com/global/brands/ametrix/868327/asyx-2-led-asymmetric-floodlight-single-pendant",
+              "value": "https://www.cooperlighting.com/global/brands"
+            },
+            {
+              "page": "https://www.cooperlighting.com/global/brands/atlite/125468/rcs-steel-combo",
+              "value": "https://www.cooperlighting.com/global/brands"
+            },
+            {
+              "page": "https://www.cooperlighting.com/global/brands/cls/1080548/uv-c-magnetic-access-sensor",
+              "value": "https://www.cooperlighting.com/global/brands"
+            }
+          ]
+        },
+        {
+          "type": "css",
+          "how": ".product-breadcrumbs-component a[href]@href",
+          "proof": "hand-added 2026-12-11, see survey-check.json",
+          "status": "partial",
+          "examples": []
+        }
+      ],
+      "browser_instructions": "Record the clickable breadcrumb URLs. A named family breadcrumb can identify the child’s family when distinct from the brand.",
+      "verify": "Confirm the value belongs to this product.",
+      "pitfalls": [],
+      "not_available_when": "Some product templates may omit this field or use rendered resources.",
+      "coverage_seeded": "33/33",
+      "coverage_2026_12_11": "40/40"
+    },
+    "cad": {
+      "coverage": "0/40",
+      "status": "partial",
+      "routes": [
+        {
+          "type": "playbook",
+          "how": "cad",
+          "proof": "0/33",
+          "status": "partial",
+          "examples": []
+        }
+      ],
+      "browser_instructions": "Use the CAD or drawing section within Resources. Check the publisher’s asset type before assigning a drawing.",
+      "verify": "Confirm the value belongs to this product.",
+      "pitfalls": [],
+      "not_available_when": "Some product templates may omit this field or use rendered resources.",
+      "coverage_seeded": "0/33",
+      "coverage_2026_12_11": "0/40"
+    },
+    "canonical_url": {
+      "coverage": "40/40",
+      "status": "proven",
+      "routes": [
+        {
+          "type": "playbook",
+          "how": "canonical_url",
+          "proof": "33/33",
+          "status": "proven",
+          "examples": [
+            {
+              "page": "https://www.cooperlighting.com/global/brands/ametrix/868327/asyx-2-led-asymmetric-floodlight-single-pendant",
+              "value": "https://www.cooperlighting.com/global/brands/ametrix/868327/asyx-2-led-asymmetric-floodlight-single-pendant"
+            },
+            {
+              "page": "https://www.cooperlighting.com/global/brands/atlite/125468/rcs-steel-combo",
+              "value": "https://www.cooperlighting.com/global/brands/atlite/125468/rcs-steel-combo"
+            },
+            {
+              "page": "https://www.cooperlighting.com/global/brands/cls/1080548/uv-c-magnetic-access-sensor",
+              "value": "https://www.cooperlighting.com/global/brands/cls/1080548/uv-c-magnetic-access-sensor"
+            }
+          ]
+        },
+        {
+          "type": "css",
+          "how": "link[rel=canonical]@href",
+          "proof": "hand-added 2026-12-11, see survey-check.json",
+          "status": "partial",
+          "examples": []
+        }
+      ],
+      "browser_instructions": "Compare the canonical URL with the observed product URL and its article identity.",
+      "verify": "Confirm the value belongs to this product.",
+      "pitfalls": [],
+      "not_available_when": "Some product templates may omit this field or use rendered resources.",
+      "coverage_seeded": "33/33",
+      "coverage_2026_12_11": "40/40"
+    },
+    "catalog": {
+      "coverage": "0/33",
+      "status": "partial",
+      "routes": [
+        {
+          "type": "css",
+          "how": ".product-resources-component resources@:info json groups title ^(Brochures|Product Selection Guides|Sell Sheets)$ -> list.url",
+          "proof": "lighting 2026-12-13: groups present on 06 cache BRO 1472 / PSG 812 / SSW 652 of 3091",
+          "status": "partial"
+        }
+      ],
+      "browser_instructions": "Look in the named publisher Resources groups for catalog links. Leave files unopened.",
+      "verify": "value present and belongs to this product",
+      "pitfalls": [],
+      "not_available_when": "Page has no Brochures / Product Selection Guides / Sell Sheets group (not published).",
+      "coverage_seeded": "0/33",
+      "coverage_2026_12_11": null,
+      "coverage_2026_12_13": "see 05 lighting proof"
+    },
+    "category": {
+      "coverage": "0/40",
+      "status": "partial",
+      "routes": [
+        {
+          "type": "playbook",
+          "how": "category",
+          "proof": "0/33",
+          "status": "partial",
+          "examples": []
+        }
+      ],
+      "browser_instructions": "Read the product breadcrumb. A trail with only brands provides a brand, not an ETIM class.",
+      "verify": "the page breadcrumb, without Home/Products",
+      "pitfalls": [
+        "Ignore Brands and the same brand label already captured separately."
+      ],
+      "not_available_when": "Observed breadcrumbs give the publisher brand, not a named product category.",
+      "coverage_seeded": "0/33",
+      "coverage_2026_12_11": "0/40"
+    },
+    "category_terms": {
+      "coverage": "0/40",
+      "status": "partial",
+      "routes": [
+        {
+          "type": "playbook",
+          "how": "category_terms",
+          "proof": "0/33",
+          "status": "partial",
+          "examples": []
+        }
+      ],
+      "browser_instructions": "Read publisher category metadata only when it is present.",
+      "verify": "Confirm the value belongs to this product.",
+      "pitfalls": [],
+      "not_available_when": "Some product templates may omit this field or use rendered resources.",
+      "coverage_seeded": "0/33",
+      "coverage_2026_12_11": "0/40"
+    },
+    "certificate": {
+      "coverage": "0/33",
+      "status": "not_found_on_sample",
+      "routes": [],
+      "browser_instructions": "Look in the named publisher Resources groups for certificate links. Leave files unopened.",
+      "verify": "value present and belongs to this product",
+      "pitfalls": [],
+      "not_available_when": "Some product templates may omit this field or use rendered resources.",
+      "coverage_seeded": "0/33",
+      "coverage_2026_12_11": null
+    },
+    "children": {
+      "coverage": "20/40",
+      "status": "partial",
+      "routes": [
+        {
+          "type": "playbook",
+          "how": "children",
+          "proof": "0/33",
+          "status": "partial",
+          "examples": []
+        },
+        {
+          "type": "css",
+          "how": "[data-cmp-name=\"product-table-component\"]@data-cmp-config",
+          "proof": "hand-added 2026-12-11, see survey-check.json",
+          "status": "partial",
+          "examples": []
+        }
+      ],
+      "browser_instructions": "For each rendered stock row, record the full Catalog Number and linked child URL with its specs. Record a configurator route as configurable and use only codes printed by Cooper. The replay emits any directly linked stock child URL. The row is still required to verify its order code.",
+      "verify": "every child code has its own row/page (family_explode)",
+      "pitfalls": [
+        "Keep product recommendations out of a stock table child list."
+      ],
+      "not_available_when": "Family pages only (stock catalog list). 02 moves families to family-urls.txt; variant pages carry no children.",
+      "coverage_seeded": "0/33",
+      "coverage_2026_12_11": "20/40"
+    },
+    "configurator_url": {
+      "coverage": "0/40",
+      "status": "partial",
+      "routes": [
+        {
+          "type": "playbook",
+          "how": "configurator_url",
+          "proof": "11/33",
+          "status": "partial",
+          "examples": [
+            {
+              "page": "https://www.cooperlighting.com/global/brands/ametrix/868327/asyx-2-led-asymmetric-floodlight-single-pendant",
+              "value": "https://www.config.cooperlighting.com/Gateway/ConfigGateway.aspx?BusinessUnitCode=ES.LT&BrandName=Ametrix&CatalogNumber=ASYXSP"
+            },
+            {
+              "page": "https://www.cooperlighting.com/global/brands/corelite/929795/hugo-led",
+              "value": "https://www.config.cooperlighting.com/Gateway/ConfigGateway.aspx?BusinessUnitCode=ES.LT&BrandName=Corelite&CatalogNumber=HGL"
+            },
+            {
+              "page": "https://www.cooperlighting.com/global/brands/io-lighting/125544/line-1-5",
+              "value": "https://www.config.cooperlighting.com/Gateway/ConfigGateway.aspx?BusinessUnitCode=ES.LT&BrandName=iO%20LED&CatalogNumber=0.10"
+            }
+          ]
+        },
+        {
+          "type": "css",
+          "how": "a[href*=\"config.cooperlighting.com\"]@href",
+          "proof": "hand-added 2026-12-11, see survey-check-40.json",
+          "status": "partial",
+          "examples": []
+        }
+      ],
+      "browser_instructions": "Read the published Use Our Configurator Tool URL under Find product variations. Leave the controls unopened during the link-only pass.",
+      "verify": "Confirm the value belongs to this product.",
+      "pitfalls": [],
+      "not_available_when": "Some product templates may omit this field or use rendered resources.",
+      "coverage_seeded": "11/33",
+      "coverage_2026_12_11": "0/40"
+    },
+    "drawing_cad": {
+      "coverage": "0/40",
+      "status": "partial",
+      "routes": [
+        {
+          "type": "playbook",
+          "how": "drawing_cad",
+          "proof": "0/33",
+          "status": "partial",
+          "examples": []
+        }
+      ],
+      "browser_instructions": "Use the CAD or drawing section within Resources. Check the publisher’s asset type before assigning a drawing.",
+      "verify": "value present and belongs to this product",
+      "pitfalls": [],
+      "not_available_when": "Some product templates may omit this field or use rendered resources.",
+      "coverage_seeded": "0/33",
+      "coverage_2026_12_11": "0/40"
+    },
+    "etim": {
+      "coverage": "0/40",
+      "status": "partial",
+      "routes": [
+        {
+          "type": "playbook",
+          "how": "etim",
+          "proof": "0/33",
+          "status": "partial",
+          "examples": []
+        }
+      ],
+      "browser_instructions": "Record an explicitly printed ETIM code with its label. Check visible technical text and the item’s accessible stored sheet extract. Leave blank when no publisher declaration is evidenced.",
+      "verify": "value present and belongs to this product",
+      "pitfalls": [],
+      "not_available_when": "No explicit publisher ETIM declaration was found on sampled pages.",
+      "coverage_seeded": "0/33",
+      "coverage_2026_12_11": "0/40"
+    },
+    "family_parent": {
+      "coverage": "0/40",
+      "status": "partial",
+      "routes": [
+        {
+          "type": "playbook",
+          "how": "family_parent",
+          "proof": "0/33",
+          "status": "partial",
+          "examples": []
+        }
+      ],
+      "browser_instructions": "On a child detail use the distinct product-family breadcrumb or a published Series row. Compare the named family link with the current location. The raw links are evidence candidates pending verification.",
+      "verify": "Confirm the value belongs to this product.",
+      "pitfalls": [],
+      "not_available_when": "Brand-only links do not establish parentage. Check a distinct printed family breadcrumb on configured pages.",
+      "coverage_seeded": "0/33",
+      "coverage_2026_12_11": "0/40"
+    },
+    "gallery": {
+      "coverage": "40/40",
+      "status": "proven",
+      "routes": [
+        {
+          "type": "playbook",
+          "how": "gallery",
+          "proof": "33/33",
+          "status": "proven",
+          "examples": [
+            {
+              "page": "https://www.cooperlighting.com/global/brands/ametrix/868327/asyx-2-led-asymmetric-floodlight-single-pendant",
+              "value": "https://www.assets.cooperlighting.com/is/image/CLS/5df8787be5884cb0ba7dad3c015b7e6e"
+            },
+            {
+              "page": "https://www.cooperlighting.com/global/brands/atlite/125468/rcs-steel-combo",
+              "value": "https://www.assets.cooperlighting.com/is/image/CLS/890d5b9fdf6745efb00aad3c015b9c52"
+            },
+            {
+              "page": "https://www.cooperlighting.com/global/brands/cls/1080548/uv-c-magnetic-access-sensor",
+              "value": "https://www.assets.cooperlighting.com/is/image/CLS/e5cf7c096af24deeb757ad3c015cf9d0"
+            }
+          ]
+        },
+        {
+          "type": "css",
+          "how": ".product-detail product-carousel@:assets",
+          "proof": "hand-added 2026-12-11, see survey-check.json",
+          "status": "partial",
+          "examples": []
+        }
+      ],
+      "browser_instructions": "Read the publisher gallery asset URLs from the product-carousel data. Leave images unopened.",
+      "verify": "Confirm the value belongs to this product.",
+      "pitfalls": [],
+      "not_available_when": "Some product templates may omit this field or use rendered resources.",
+      "coverage_seeded": "33/33",
+      "coverage_2026_12_11": "40/40"
+    },
+    "highlights": {
+      "coverage": "40/40",
+      "status": "proven",
+      "routes": [
+        {
+          "type": "playbook",
+          "how": "highlights",
+          "proof": "33/33",
+          "status": "proven",
+          "examples": [
+            {
+              "page": "https://www.cooperlighting.com/global/brands/ametrix/868327/asyx-2-led-asymmetric-floodlight-single-pendant",
+              "value": "Nine lumen packages ranging from 3,000 - 34,000 lumens"
+            },
+            {
+              "page": "https://www.cooperlighting.com/global/brands/atlite/125468/rcs-steel-combo",
+              "value": "Heavy-duty, 20-gauge steel housing"
+            },
+            {
+              "page": "https://www.cooperlighting.com/global/brands/cls/1080548/uv-c-magnetic-access-sensor",
+              "value": "UL 8802 Safety Rated"
+            }
+          ]
+        },
+        {
+          "type": "css",
+          "how": ".product-detail__content .rich-text-content li",
+          "proof": "hand-added 2026-12-11, see survey-check.json",
+          "status": "partial",
+          "examples": []
+        }
+      ],
+      "browser_instructions": "Read the feature bullets beside the heading and retain their exact text as descriptive highlights.",
+      "verify": "Confirm the value belongs to this product.",
+      "pitfalls": [],
+      "not_available_when": "Some product templates may omit this field or use rendered resources.",
+      "coverage_seeded": "33/33",
+      "coverage_2026_12_11": "40/40"
+    },
+    "ies": {
+      "coverage": "10/40",
+      "status": "partial",
+      "routes": [
+        {
+          "type": "playbook",
+          "how": "ies",
+          "proof": "20/33",
+          "status": "partial",
+          "examples": [
+            {
+              "page": "https://www.cooperlighting.com/global/brands/ametrix/868327/asyx-2-led-asymmetric-floodlight-single-pendant",
+              "value": "https://www.webtools.cooperlighting.com/Public/Sites?request=IESFiles&brand=AMETRIX&dir=/CEILING/ASYX-2/2700K/Forward"
+            },
+            {
+              "page": "https://www.cooperlighting.com/global/brands/corelite/929795/hugo-led",
+              "value": "https://www.webtools.cooperlighting.com/Public/Sites?request=IESFiles&brand=CORELITE&dir=SUSPENDED/HUGO/3000K%20-%2080CRI"
+            },
+            {
+              "page": "https://www.cooperlighting.com/global/brands/ephesus/10920408/lumasport-16-prism-remote-power-system",
+              "value": "https://www.webtools.cooperlighting.com/Public/Sites?request=IESFiles&loc=EPHESUS/LUMASPORT%2016%20PRISM"
+            }
+          ]
+        },
+        {
+          "type": "css",
+          "how": "resources[\\:info*=\"IES\"]@:info",
+          "proof": "hand-added 2026-12-11, see survey-check.json",
+          "status": "partial",
+          "examples": []
+        }
+      ],
+      "browser_instructions": "Record Photometrics or IES URLs. A ZIP can contain multiple files.",
+      "verify": "Confirm the value belongs to this product.",
+      "pitfalls": [
+        "Cooper can publish an HTML index combining IES and LM79 links. Keep the index separate from direct IES files."
+      ],
+      "not_available_when": "Family pages only in the 2026-12-11 checks (10/20 families, 0/20 variant/standalone).",
+      "coverage_seeded": "20/33",
+      "coverage_2026_12_11": "10/40"
+    },
+    "image": {
+      "coverage": "40/40",
+      "status": "proven",
+      "routes": [
+        {
+          "type": "playbook",
+          "how": "image",
+          "proof": "33/33",
+          "status": "proven",
+          "examples": [
+            {
+              "page": "https://www.cooperlighting.com/global/brands/ametrix/868327/asyx-2-led-asymmetric-floodlight-single-pendant",
+              "value": "https://www.assets.cooperlighting.com/is/image/CLS/5df8787be5884cb0ba7dad3c015b7e6e"
+            },
+            {
+              "page": "https://www.cooperlighting.com/global/brands/atlite/125468/rcs-steel-combo",
+              "value": "https://www.assets.cooperlighting.com/is/image/CLS/890d5b9fdf6745efb00aad3c015b9c52"
+            },
+            {
+              "page": "https://www.cooperlighting.com/global/brands/cls/1080548/uv-c-magnetic-access-sensor",
+              "value": "https://www.assets.cooperlighting.com/is/image/CLS/e5cf7c096af24deeb757ad3c015cf9d0"
+            }
+          ]
+        },
+        {
+          "type": "css",
+          "how": "meta[property=\"og:image\"]@content",
+          "proof": "hand-added 2026-12-11, see survey-check.json",
+          "status": "partial",
+          "examples": []
+        }
+      ],
+      "browser_instructions": "Record the Open Graph image URL. Check it against the product carousel and exclude a site logo or placeholder.",
+      "verify": "a product photo URL, not a logo or placeholder",
+      "pitfalls": [
+        "Keep product photos from the gallery. Ignore video assets, header logos and generic image placeholders."
+      ],
+      "not_available_when": "Some product templates may omit this field or use rendered resources.",
+      "coverage_seeded": "33/33",
+      "coverage_2026_12_11": "40/40"
+    },
+    "installation": {
+      "coverage": "32/40",
+      "status": "partial",
+      "routes": [
+        {
+          "type": "playbook",
+          "how": "installation",
+          "proof": "23/33",
+          "status": "partial",
+          "examples": [
+            {
+              "page": "https://www.cooperlighting.com/global/brands/ametrix/868327/asyx-2-led-asymmetric-floodlight-single-pendant",
+              "value": "https://www.assets.cooperlighting.com/is/content/CLS/77b2b28fd71f4c4ea3cead4000641b3d"
+            },
+            {
+              "page": "https://www.cooperlighting.com/global/brands/cls/1080548/uv-c-magnetic-access-sensor",
+              "value": "https://www.assets.cooperlighting.com/is/content/CLS/a5945c474ba046f685afad400071fd4f"
+            },
+            {
+              "page": "https://www.cooperlighting.com/global/brands/corelite/929795/hugo-led",
+              "value": "https://www.assets.cooperlighting.com/is/content/CLS/95d9a696dc484a48aedcad40006551e0"
+            }
+          ]
+        },
+        {
+          "type": "css",
+          "how": "resources[\\:info*=\"nstall\"]@:info",
+          "proof": "hand-added 2026-12-11, see survey-check.json",
+          "status": "partial",
+          "examples": []
+        }
+      ],
+      "browser_instructions": "Record URLs of the Installation and Instruction groups under Resources and Documents.",
+      "verify": "value present and belongs to this product",
+      "pitfalls": [],
+      "not_available_when": "Some product templates may omit this field or use rendered resources.",
+      "coverage_seeded": "23/33",
+      "coverage_2026_12_11": "32/40"
+    },
+    "lifecycle": {
+      "coverage": "0/40",
+      "status": "partial",
+      "routes": [
+        {
+          "type": "playbook",
+          "how": "lifecycle",
+          "proof": "7/33",
+          "status": "partial",
+          "examples": [
+            {
+              "page": "https://www.cooperlighting.com/global/brands/atlite/125468/rcs-steel-combo",
+              "value": "Discontinued on Feb 26, 2025"
+            },
+            {
+              "page": "https://www.cooperlighting.com/global/brands/cls/1080548/uv-c-magnetic-access-sensor",
+              "value": "Discontinued on Jan 19, 2024"
+            },
+            {
+              "page": "https://www.cooperlighting.com/global/brands/fifth-light/823781/fifth-light-sensor-powerpack",
+              "value": "Discontinued on Aug 31, 2026"
+            }
+          ]
+        }
+      ],
+      "browser_instructions": "Record product notices such as Discontinued on with the date if printed. Ignore the general browser support notice.",
+      "verify": "value present and belongs to this product",
+      "pitfalls": [],
+      "not_available_when": "Only discontinued products show a .page-notification__title starting Discontinued; the element exists on every page, so no CSS route (furniture), playbook text filter only.",
+      "coverage_seeded": "7/33",
+      "coverage_2026_12_11": "0/40"
+    },
+    "manual": {
+      "coverage": "0/40",
+      "status": "partial",
+      "routes": [
+        {
+          "type": "playbook",
+          "how": "manual",
+          "proof": "0/33",
+          "status": "partial",
+          "examples": []
+        }
+      ],
+      "browser_instructions": "Record URLs of the Installation and Instruction groups under Resources and Documents.",
+      "verify": "value present and belongs to this product",
+      "pitfalls": [],
+      "not_available_when": "Some product templates may omit this field or use rendered resources.",
+      "coverage_seeded": "0/33",
+      "coverage_2026_12_11": "0/40"
+    },
+    "name": {
+      "coverage": "40/40",
+      "status": "proven",
+      "routes": [
+        {
+          "type": "playbook",
+          "how": "name",
+          "proof": "33/33",
+          "status": "proven",
+          "examples": [
+            {
+              "page": "https://www.cooperlighting.com/global/brands/ametrix/868327/asyx-2-led-asymmetric-floodlight-single-pendant",
+              "value": "ASYX 2 LED Asymmetric Floodlight - Single Pendant"
+            },
+            {
+              "page": "https://www.cooperlighting.com/global/brands/atlite/125468/rcs-steel-combo",
+              "value": "RCS - Steel Combo"
+            },
+            {
+              "page": "https://www.cooperlighting.com/global/brands/cls/1080548/uv-c-magnetic-access-sensor",
+              "value": "UV-C Magnetic Access Sensor"
+            }
+          ]
+        },
+        {
+          "type": "css",
+          "how": ".product-detail h1.product-detail__title",
+          "proof": "hand-added 2026-12-11, see survey-check.json",
+          "status": "partial",
+          "examples": []
+        }
+      ],
+      "browser_instructions": "Read the H1 beside the main product gallery.",
+      "verify": "value present and belongs to this product",
+      "pitfalls": [],
+      "not_available_when": "Some product templates may omit this field or use rendered resources.",
+      "coverage_seeded": "33/33",
+      "coverage_2026_12_11": "40/40"
+    },
+    "other_documents": {
+      "coverage": "40/40",
+      "status": "partial",
+      "routes": [
+        {
+          "type": "playbook",
+          "how": "other_documents",
+          "proof": "32/33",
+          "status": "proven",
+          "examples": [
+            {
+              "page": "https://www.cooperlighting.com/global/brands/ametrix/868327/asyx-2-led-asymmetric-floodlight-single-pendant",
+              "value": "https://www.webtools.cooperlighting.com/Public/Sites?request=IESFiles&brand=AMETRIX&dir=/CEILING/ASYX-2/2700K/Forward"
+            },
+            {
+              "page": "https://www.cooperlighting.com/global/brands/atlite/125468/rcs-steel-combo",
+              "value": "https://www.assets.cooperlighting.com/is/content/CLS/76d617a3d120402dba4aad3f014a83c0"
+            },
+            {
+              "page": "https://www.cooperlighting.com/global/brands/cls/1080548/uv-c-magnetic-access-sensor",
+              "value": "https://www.assets.cooperlighting.com/is/content/CLS/7bc30d98b7ff43d39185ad3f014a7194"
+            }
+          ]
+        },
+        {
+          "type": "css",
+          "how": ".product-resources-component resources@:info",
+          "proof": "hand-added 2026-12-11, see survey-check-40.json",
+          "status": "partial",
+          "examples": []
+        }
+      ],
+      "browser_instructions": "Record auxiliary document URLs from the product's resource groups. The installation, photometrics and BIM fields supply more specific labels.",
+      "verify": "Confirm the value belongs to this product.",
+      "pitfalls": [],
+      "not_available_when": "Pages whose Resources show only Spec Sheets (3/6 variant pages in 05 check: wn232r, uc1-48, rmb22): no auxiliary documents published.",
+      "coverage_seeded": "32/33",
+      "coverage_2026_12_11": "40/40"
+    },
+    "other_pdf_documents": {
+      "coverage": "40/40",
+      "status": "partial",
+      "routes": [
+        {
+          "type": "playbook",
+          "how": "other_pdf_documents",
+          "proof": "30/33",
+          "status": "proven",
+          "examples": [
+            {
+              "page": "https://www.cooperlighting.com/global/brands/ametrix/868327/asyx-2-led-asymmetric-floodlight-single-pendant",
+              "value": "https://www.assets.cooperlighting.com/is/content/CLS/e024a1e9a7e642e1913aad3f014a6b24"
+            },
+            {
+              "page": "https://www.cooperlighting.com/global/brands/atlite/125468/rcs-steel-combo",
+              "value": "https://www.assets.cooperlighting.com/is/content/CLS/76d617a3d120402dba4aad3f014a83c0"
+            },
+            {
+              "page": "https://www.cooperlighting.com/global/brands/cls/1080548/uv-c-magnetic-access-sensor",
+              "value": "https://www.assets.cooperlighting.com/is/content/CLS/7bc30d98b7ff43d39185ad3f014a7194"
+            }
+          ]
+        },
+        {
+          "type": "css",
+          "how": ".product-resources-component resources@:info",
+          "proof": "hand-added 2026-12-11, see survey-check-40.json",
+          "status": "partial",
+          "examples": []
+        }
+      ],
+      "browser_instructions": "Use publisher asset records with a PDF filename in the non-spec-sheet groups. Copy the observed URL even when opaque. Do not count images, videos, Revit or an HTML locator as an auxiliary PDF.",
+      "verify": "Confirm the value belongs to this product.",
+      "pitfalls": [],
+      "not_available_when": "Pages whose Resources show only Spec Sheets (3/6 variant pages in 05 check: wn232r, uc1-48, rmb22): no auxiliary documents published.",
+      "coverage_seeded": "30/33",
+      "coverage_2026_12_11": "40/40"
+    },
+    "overview": {
+      "coverage": "16/40",
+      "status": "partial",
+      "routes": [
+        {
+          "type": "playbook",
+          "how": "overview",
+          "proof": "33/33",
+          "status": "proven",
+          "examples": [
+            {
+              "page": "https://www.cooperlighting.com/global/brands/ametrix/868327/asyx-2-led-asymmetric-floodlight-single-pendant",
+              "value": "The ASYX 2.0 is a complete product family of high-performance asymmetric LED lighting solutions, covering a wide range of lumen outputs needed for architectural indoor and outdoor spaces. Thanks to proprietary AccuLED optics, it offers not "
+            },
+            {
+              "page": "https://www.cooperlighting.com/global/brands/atlite/125468/rcs-steel-combo",
+              "value": "The Rival RCS Series Steel Exit/Emergency Combo Light is encased in a heavy duty 20 gauge steel housing with a white powder coat finish. It features dual voltage input and long life, energy efficient LEDs. The three powerful 12W incandescen"
+            },
+            {
+              "page": "https://www.cooperlighting.com/global/brands/cls/1080548/uv-c-magnetic-access-sensor",
+              "value": "The UV-C Magnetic Access Sensors are to be installed on all doors, windows and other openings where someone could enter a space being sanitized by UV-C Luminaires. When the sensors are separated, the UV-C Control System will turn the UV-C L"
+            }
+          ]
+        },
+        {
+          "type": "css",
+          "how": ".product-specifications__table tr",
+          "proof": "hand-added 2026-12-11, see survey-check.json",
+          "status": "partial",
+          "examples": []
+        }
+      ],
+      "browser_instructions": "Read the product-specific Overview description.",
+      "verify": "Confirm the value belongs to this product.",
+      "pitfalls": [],
+      "not_available_when": "Product Details table only on variant/standalone pages with specs (16/20); family pages have none (0/20).",
+      "coverage_seeded": "33/33",
+      "coverage_2026_12_11": "16/40"
+    },
+    "pack_size": {
+      "coverage": "0/40",
+      "status": "partial",
+      "routes": [
+        {
+          "type": "playbook",
+          "how": "pack_size",
+          "proof": "0/33",
+          "status": "partial",
+          "examples": []
+        }
+      ],
+      "browser_instructions": "Read Standard Pack or the equivalent published quantity on the orderable row. Preserve the stated unit.",
+      "verify": "Confirm the value belongs to this product.",
+      "pitfalls": [],
+      "not_available_when": "Some product templates may omit this field or use rendered resources.",
+      "coverage_seeded": "0/33",
+      "coverage_2026_12_11": "0/40"
+    },
+    "publisher_resources": {
+      "coverage": "40/40",
+      "status": "proven",
+      "routes": [
+        {
+          "type": "playbook",
+          "how": "publisher_resources",
+          "proof": "33/33",
+          "status": "proven",
+          "examples": [
+            {
+              "page": "https://www.cooperlighting.com/global/brands/ametrix/868327/asyx-2-led-asymmetric-floodlight-single-pendant",
+              "value": "resource groups and asset URLs present"
+            },
+            {
+              "page": "https://www.cooperlighting.com/global/brands/atlite/125468/rcs-steel-combo",
+              "value": "resource groups and asset URLs present"
+            },
+            {
+              "page": "https://www.cooperlighting.com/global/brands/cls/1080548/uv-c-magnetic-access-sensor",
+              "value": "resource groups and asset URLs present"
+            }
+          ]
+        },
+        {
+          "type": "css",
+          "how": ".product-resources-component resources@:info",
+          "proof": "hand-added 2026-12-11, see survey-check.json",
+          "status": "partial",
+          "examples": []
+        }
+      ],
+      "browser_instructions": "Read the named groups in Resources and preserve the group and asset label alongside each observed URL. Leave files unopened.",
+      "verify": "Confirm the value belongs to this product.",
+      "pitfalls": [],
+      "not_available_when": "Some product templates may omit this field or use rendered resources.",
+      "coverage_seeded": "33/33",
+      "coverage_2026_12_11": "40/40"
+    },
+    "resource_groups": {
+      "coverage": "40/40",
+      "status": "proven",
+      "routes": [
+        {
+          "type": "playbook",
+          "how": "resource_groups",
+          "proof": "33/33",
+          "status": "proven",
+          "examples": [
+            {
+              "page": "https://www.cooperlighting.com/global/brands/ametrix/868327/asyx-2-led-asymmetric-floodlight-single-pendant",
+              "value": "Spec Sheets"
+            },
+            {
+              "page": "https://www.cooperlighting.com/global/brands/atlite/125468/rcs-steel-combo",
+              "value": "Spec Sheets"
+            },
+            {
+              "page": "https://www.cooperlighting.com/global/brands/cls/1080548/uv-c-magnetic-access-sensor",
+              "value": "Spec Sheets"
+            }
+          ]
+        },
+        {
+          "type": "css",
+          "how": ".product-resources-component resources@:info",
+          "proof": "hand-added 2026-12-11, see survey-check.json",
+          "status": "partial",
+          "examples": []
+        }
+      ],
+      "browser_instructions": "Read the publisher's named groups under Resources and Documents from the embedded resources data.",
+      "verify": "Confirm the value belongs to this product.",
+      "pitfalls": [],
+      "not_available_when": "Some product templates may omit this field or use rendered resources.",
+      "coverage_seeded": "33/33",
+      "coverage_2026_12_11": "40/40"
+    },
+    "sds": {
+      "coverage": "0/33",
+      "status": "not_found_on_sample",
+      "routes": [],
+      "browser_instructions": "Look in the named publisher Resources groups for sds links. Leave files unopened.",
+      "verify": "value present and belongs to this product",
+      "pitfalls": [],
+      "not_available_when": "Some product templates may omit this field or use rendered resources.",
+      "coverage_seeded": "0/33",
+      "coverage_2026_12_11": null
+    },
+    "sheet_generator": {
+      "coverage": "2/40",
+      "status": "partial",
+      "routes": [
+        {
+          "type": "playbook",
+          "how": "sheet_generator",
+          "proof": "16/33",
+          "status": "partial",
+          "examples": [
+            {
+              "page": "https://www.cooperlighting.com/global/brands/ametrix/868327/asyx-2-led-asymmetric-floodlight-single-pendant",
+              "value": "https://www.config.cooperlighting.com/Gateway/ConfigGateway.aspx?BusinessUnitCode=ES.LT&BrandName=Ametrix&CatalogNumber=ASYXSP"
+            },
+            {
+              "page": "https://www.cooperlighting.com/global/brands/corelite/929795/hugo-led",
+              "value": "https://www.config.cooperlighting.com/Gateway/ConfigGateway.aspx?BusinessUnitCode=ES.LT&BrandName=Corelite&CatalogNumber=HGL"
+            },
+            {
+              "page": "https://www.cooperlighting.com/global/brands/ephesus/10920408/lumasport-16-prism-remote-power-system",
+              "value": "https://www.config.cooperlighting.com/Gateway/ConfigGateway.aspx?BusinessUnitCode=ES.LT&BrandName=Ephesus&CatalogNumber=EPH-LS-16-720PR%"
+            }
+          ]
+        },
+        {
+          "type": "css",
+          "how": "resources[\\:info*=\"config.cooperlighting.com\"]@:info",
+          "proof": "hand-added 2026-12-11, see survey-check-40.json",
+          "status": "partial",
+          "examples": []
+        }
+      ],
+      "browser_instructions": "Record the publisher’s configurable sheet tool link in Resources when present.",
+      "verify": "Confirm the value belongs to this product.",
+      "pitfalls": [],
+      "not_available_when": "Some product templates may omit this field or use rendered resources.",
+      "coverage_seeded": "16/33",
+      "coverage_2026_12_11": "2/40"
+    },
+    "sku": {
+      "coverage": "40/40",
+      "status": "partial",
+      "routes": [
+        {
+          "type": "playbook",
+          "how": "sku",
+          "proof": "0/33",
+          "status": "partial",
+          "examples": []
+        },
+        {
+          "type": "css",
+          "how": ".product-detail h1.product-detail__title",
+          "proof": "hand-added 2026-12-11, see survey-check.json",
+          "status": "partial",
+          "examples": []
+        }
+      ],
+      "browser_instructions": "Variant pages (/brands/<b>/<id>/<family>/<code>): the H1 .product-detail__title is the stock catalog number (e.g. 24MMS-L3C3-UNV), with UPC on the Product Details row. The same code + UPC appear on one row of the parent family rendered Stock catalog numbers list (.product-table-list__product-main h3; 8 per page, paginated; 84/84 = sitemap children on hcd468). Standalone pages (no family): H1 is a series or product name (PWT250 Series, 996 4\" Adjustable Eyeball): no orderable code printed.",
+      "verify": "equals the code printed on the page heading or spec table, not a page id",
+      "pitfalls": [
+        "Do not use the numeric page ID as an order code."
+      ],
+      "not_available_when": "Stock catalog numbers require a rendered row or an exact matching stored technical row.",
+      "coverage_seeded": "0/33",
+      "coverage_2026_12_11": "40/40",
+      "sku_kind": "heading"
+    },
+    "spec_sheet": {
+      "coverage": "39/40",
+      "status": "proven",
+      "routes": [
+        {
+          "type": "playbook",
+          "how": "spec_sheet",
+          "proof": "33/33",
+          "status": "proven",
+          "examples": [
+            {
+              "page": "https://www.cooperlighting.com/global/brands/ametrix/868327/asyx-2-led-asymmetric-floodlight-single-pendant",
+              "value": "https://www.assets.cooperlighting.com/is/content/CLS/baf677a605dd44dc8924ad41006dc014"
+            },
+            {
+              "page": "https://www.cooperlighting.com/global/brands/atlite/125468/rcs-steel-combo",
+              "value": "https://www.assets.cooperlighting.com/is/content/CLS/cd5fd25591674cbab385ad41006e50f2"
+            },
+            {
+              "page": "https://www.cooperlighting.com/global/brands/cls/1080548/uv-c-magnetic-access-sensor",
+              "value": "https://www.assets.cooperlighting.com/is/content/CLS/c2bb4c5d74324e9c8256ad41007a6664"
+            }
+          ]
+        },
+        {
+          "type": "css",
+          "how": "resources[\\:info*=\"\\\"title\\\":\\\"Spec Sheet\"]@:info",
+          "proof": "hand-added 2026-12-11, see survey-check.json",
+          "status": "partial",
+          "examples": []
+        }
+      ],
+      "browser_instructions": "Read PDF entries in the Spec Sheets group in Resources. Leave configurable sheet generators unopened. Preserve opaque URLs exactly and verify exact part identity separately.",
+      "verify": "the PDF prints this product's code on a row with ratings (spec_resolve matcher); a family sheet must list this code",
+      "pitfalls": [
+        "The Spec Sheets group includes configurator links. A returned file link does not prove the exact SKU."
+      ],
+      "not_available_when": "Some product templates may omit this field or use rendered resources.",
+      "coverage_seeded": "33/33",
+      "coverage_2026_12_11": "39/40"
+    },
+    "specs": {
+      "coverage": "16/40",
+      "status": "partial",
+      "routes": [
+        {
+          "type": "playbook",
+          "how": "specs",
+          "proof": "0/33",
+          "status": "partial",
+          "examples": []
+        },
+        {
+          "type": "css",
+          "how": ".product-specifications__table tr",
+          "proof": "hand-added 2026-12-11, see survey-check.json",
+          "status": "partial",
+          "examples": []
+        }
+      ],
+      "browser_instructions": "Use the matching stock or technical row for label, value and the printed unit. Overview bullet points are descriptive highlights. Check the configured product view for its own values.",
+      "verify": "value present and belongs to this product",
+      "pitfalls": [],
+      "not_available_when": "Page highlights are prose. Technical stock and configured values are held for row proof.",
+      "coverage_seeded": "0/33",
+      "coverage_2026_12_11": "16/40"
+    },
+    "stock_table_schema": {
+      "coverage": "20/40",
+      "status": "partial",
+      "routes": [
+        {
+          "type": "playbook",
+          "how": "stock_table_schema",
+          "proof": "5/33",
+          "status": "partial",
+          "examples": [
+            {
+              "page": "https://www.cooperlighting.com/global/brands/greengate/896604/oac-p-pir-ceiling-sensor-120-347v",
+              "value": "FG_CLS_CN_LAMP_TYPE"
+            },
+            {
+              "page": "https://www.cooperlighting.com/global/brands/halo-commercial/305797493/hcd-pro-direct-mount-kits",
+              "value": "FG_CLS_CN_LAMP_TYPE"
+            },
+            {
+              "page": "https://www.cooperlighting.com/global/brands/metalux/9961434/czs-cruze-selectable-troffer",
+              "value": "FG_CLS_CN_LAMP_TYPE"
+            }
+          ]
+        },
+        {
+          "type": "css",
+          "how": "[data-cmp-name=\"product-table-component\"]@data-cmp-config",
+          "proof": "hand-added 2026-12-11, see survey-check.json",
+          "status": "partial",
+          "examples": []
+        }
+      ],
+      "browser_instructions": "Use the stock table after the page renders. The initial HTML supplies column labels and table configuration. Follow only the published rendered page.",
+      "verify": "Confirm the value belongs to this product.",
+      "pitfalls": [],
+      "not_available_when": "Family pages only.",
+      "coverage_seeded": "5/33",
+      "coverage_2026_12_11": "20/40"
+    },
+    "subcategory": {
+      "coverage": "0/40",
+      "status": "partial",
+      "routes": [
+        {
+          "type": "playbook",
+          "how": "subcategory",
+          "proof": "0/33",
+          "status": "partial",
+          "examples": []
+        }
+      ],
+      "browser_instructions": "Record an explicitly named product subcategory if published. The brand in the breadcrumb is not a product subcategory.",
+      "verify": "Confirm the value belongs to this product.",
+      "pitfalls": [],
+      "not_available_when": "No explicit product subcategory was found on this sample.",
+      "coverage_seeded": "0/33",
+      "coverage_2026_12_11": "0/40"
+    },
+    "upc": {
+      "coverage": "0/40",
+      "status": "partial",
+      "routes": [
+        {
+          "type": "playbook",
+          "how": "upc",
+          "proof": "0/33",
+          "status": "partial",
+          "examples": []
+        }
+      ],
+      "browser_instructions": "Read the exact UPC from the matching orderable item or stock row, retaining leading zeroes.",
+      "verify": "Confirm the value belongs to this product.",
+      "pitfalls": [],
+      "not_available_when": "Some product templates may omit this field or use rendered resources.",
+      "coverage_seeded": "0/33",
+      "coverage_2026_12_11": "0/40"
+    }
+  },
+  "rules": [
+    "Never compose or guess a URL: every value comes from a listed route or the browser instructions.",
+    "A route below 90% of the sample is partial: try the next route, then the browser instructions, then record not_available_when."
+  ],
+  "sample_urls": [
+    "https://www.cooperlighting.com/global/brands/ametrix/868327/asyx-2-led-asymmetric-floodlight-single-pendant",
+    "https://www.cooperlighting.com/global/brands/atlite/125468/rcs-steel-combo",
+    "https://www.cooperlighting.com/global/brands/cls/1080548/uv-c-magnetic-access-sensor",
+    "https://www.cooperlighting.com/global/brands/corelite/929795/hugo-led",
+    "https://www.cooperlighting.com/global/brands/ephesus/10920408/lumasport-16-prism-remote-power-system",
+    "https://www.cooperlighting.com/global/brands/fail-safe/10134184/flr-flr2-arcmed-fully-luminous-wet-location-high-abuse-medical-cleanroom",
+    "https://www.cooperlighting.com/global/brands/fifth-light/823781/fifth-light-sensor-powerpack",
+    "https://www.cooperlighting.com/global/brands/greengate/896604/oac-p-pir-ceiling-sensor-120-347v",
+    "https://www.cooperlighting.com/global/brands/halo/269486/l3751-lv-alto-high-intensity-display-lampholder",
+    "https://www.cooperlighting.com/global/brands/halo-commercial/305797493/hcd-pro-direct-mount-kits",
+    "https://www.cooperlighting.com/global/brands/halo-home/1053911/halo-home-smart-surface-mount-downlight-bld6",
+    "https://www.cooperlighting.com/global/brands/ilc/196768531/lightleeder-pci-greengate-retrofit-insert-llpciri",
+    "https://www.cooperlighting.com/global/brands/invue/154439316/luxescape-collection-wall-sconce",
+    "https://www.cooperlighting.com/global/brands/io-led/125541/ledge",
+    "https://www.cooperlighting.com/global/brands/io-lighting/125544/line-1-5",
+    "https://www.cooperlighting.com/global/brands/iris/180234/e5aa20",
+    "https://www.cooperlighting.com/global/brands/lumark/1026073/axcent-floodlight-series",
+    "https://www.cooperlighting.com/global/brands/lumark-ap/11002634/las-area-site-luminaire",
+    "https://www.cooperlighting.com/global/brands/lumiere/135170/boca-613",
+    "https://www.cooperlighting.com/global/brands/mcgraw-edison/51735594/gekko-series",
+    "https://www.cooperlighting.com/global/brands/metalux/9961434/czs-cruze-selectable-troffer",
+    "https://www.cooperlighting.com/global/brands/mws/125674/sd-switch-drop",
+    "https://www.cooperlighting.com/global/brands/nemalux/184591473/mr-series-versatile-hazardous-location",
+    "https://www.cooperlighting.com/global/brands/neoray/10374272/define-patient",
+    "https://www.cooperlighting.com/global/brands/portfolio/165917/trm4-trm6-trm7",
+    "https://www.cooperlighting.com/global/brands/prentalux/10075393/215-series-performance-decorative-pendant",
+    "https://www.cooperlighting.com/global/brands/rsa/911017/mrz-3-multi-head-recessed-integral-led",
+    "https://www.cooperlighting.com/global/brands/shaper/135604/673-wp-luminous-half-cylinder-outdoor-wall-mount",
+    "https://www.cooperlighting.com/global/brands/streetworks/182905/hmx-high-mast-area-luminaire",
+    "https://www.cooperlighting.com/global/brands/sure-lites/889113/lpxw-series",
+    "https://www.cooperlighting.com/global/brands/trellix/935887/ultra-narrow-band-unb-network-lighting-control-base-station-powered-by-telensa",
+    "https://www.cooperlighting.com/global/brands/wavelinx/10049092/core-admin-app",
+    "https://www.cooperlighting.com/global/brands/corelite/10537178/d3x-luminousplus",
+    "https://www.cooperlighting.com/global/brands/sure-lites/1091289/ebpledc1lv-hv"
+  ],
+  "proof_source": "Cooper declarative playbook, HTML-only. Generic survey classified 0/33 product detail pages.",
+  "check_tool": "catalog_skills.site_playbook check --html-only",
+  "seeded": "seeded from ref-cooper (runs/lighting-icm-2026-12-10/ref-cooper/site-recipes, sample_size 33, no fetch_failures) 2026-12-11; css routes hand-added by cooper agent so site_survey check can run them (playbook routes are not executed by check)",
+  "coverage_rebaseline": "2026-12-11 cooper agent: seeded coverage (n/33) came from a family-heavy sample; 02 now splits family pages (family-urls.txt) from variant/standalone pages (product-urls.txt). coverage_2026_12_11 = site_survey check on 20 product + 20 family unseen pages (survey-check-40.json). Fields that live on family pages only (ies, bim, children, stock_table_schema, configurator_url, sheet_generator) drop on product pages by page kind, not by site change."
+}

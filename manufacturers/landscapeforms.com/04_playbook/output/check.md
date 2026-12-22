@@ -1,0 +1,1 @@
+pass (playbook = capture.js: name h1, description JSON-LD, image og:image, category link, documents by title type: spec = Specification Sheet|Product Data Sheet, install = Installation Guide, catalog = Brochure, ies = IES Files; sku and certificate not published)

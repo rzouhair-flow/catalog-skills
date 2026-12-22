@@ -1,0 +1,85 @@
+{
+  "site": "https://www.tpicorp.com",
+  "learned": "2026-12-11 sample gap run, fixed proxy. From the publisher REF galleries listed in gap-learned.txt.",
+  "navigation": {
+    "instructions": "Open the exact publisher URL stated by the REF."
+  },
+  "variants": [
+    {
+      "name": "TPI publisher gallery",
+      "match": {
+        "css": "title",
+        "text": " - TPI Corporation"
+      },
+      "fields": {
+        "name": {
+          "instructions": "Read the gallery name from the title.",
+          "steps": [
+            {
+              "do": "read",
+              "css": "title",
+              "attr": "text",
+              "all": false,
+              "extract": "^(.*?)\\s+-\\s+TPI Corporation"
+            }
+          ]
+        },
+        "description": {
+          "instructions": "Read captions and product-specific copy in the gallery body. The footer links and menus are outside this section.",
+          "steps": [
+            {
+              "do": "read",
+              "css": "#wsite-content .paragraph, #wsite-content .wsite-content-title",
+              "attr": "text",
+              "all": true
+            }
+          ]
+        },
+        "image": {
+          "instructions": "Read the first product image from gallery body images or the rendered Sirv gallery. Exclude the publisher logo.",
+          "steps": [
+            {
+              "do": "read",
+              "css": "#wsite-content .Sirv img[src], #wsite-content .wsite-image img[src]:not([src*=\"logo\" i])",
+              "attr": "src",
+              "all": false
+            }
+          ]
+        },
+        "spec_sheet": {
+          "instructions": "Read direct specification document links from the gallery body.",
+          "steps": [
+            {
+              "do": "read",
+              "css": "#wsite-content a[href*=\".pdf\" i]:-soup-contains(\"Specification\",\"Spec Sheet\",\"Data Sheet\",\"Submittal\")",
+              "attr": "href",
+              "all": true
+            }
+          ]
+        },
+        "install_guide": {
+          "instructions": "Read links labeled installation, instructions or operation and maintenance in the gallery body.",
+          "steps": [
+            {
+              "do": "read",
+              "css": "#wsite-content a[href*=\".pdf\" i]:-soup-contains(\"Installation\",\"Instructions\",\"Operation & Maintenance\")",
+              "attr": "href",
+              "all": true
+            }
+          ]
+        },
+        "certificates": {
+          "instructions": "Read links explicitly labeled certification or compliance in the gallery body.",
+          "steps": [
+            {
+              "do": "read",
+              "css": "#wsite-content a[href*=\".pdf\" i]:-soup-contains(\"Certificate\",\"Declaration of Conformity\",\"RoHS\",\"UL Listing\",\"CSA Listing\")",
+              "attr": "href",
+              "all": true
+            }
+          ]
+        }
+      }
+    }
+  ]
+}

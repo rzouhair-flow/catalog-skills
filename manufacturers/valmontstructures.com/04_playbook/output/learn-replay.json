@@ -1,0 +1,264 @@
+{
+ "report": {
+  "site": "https://www.valmontstructures.com",
+  "pages": 5,
+  "unmatched_pages": [],
+  "variants": {
+   "product": {
+    "pages": 5,
+    "fields": {
+     "name": "5/5",
+     "children": "4/5",
+     "spec_sheet": "4/5",
+     "image": "5/5"
+    }
+   }
+  },
+  "failing": {
+   "product.children": [
+    {
+     "page": "https://www.valmontstructures.com/product-catalog/us/accessories/cast-base-with-nut-cover",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    }
+   ],
+   "product.spec_sheet": [
+    {
+     "page": "https://www.valmontstructures.com/product-catalog/us/accessories/cast-base-with-nut-cover",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    }
+   ]
+  },
+  "missing_instructions": [],
+  "html_only": true,
+  "page_and_robots_requests": 0,
+  "stopped": "",
+  "unattempted": 0,
+  "families": {
+   "listed": 4
+  },
+  "parts_with_parent": 0,
+  "spec_sources": {
+   "linked_spec_sheet_unproven": 4,
+   "none": 1
+  }
+ },
+ "results": [
+  {
+   "url": "https://www.valmontstructures.com/product-catalog/us/poles-and-posts/wood/lempea",
+   "variant": "product",
+   "children_kind": "listed",
+   "fields": {
+    "name": [
+     "Lempea Round Tapered (Diva) Wooden Pole"
+    ],
+    "children": [
+     "SPC7909"
+    ],
+    "spec_sheet": [
+     "https://valmont.showpad.com/share/oK3fPSE4Z6GRaPoqUu1m9"
+    ],
+    "image": [
+     "http://az276019.vo.msecnd.net/valmontstaging/images/librariesprovider75/products-and-solutions/product-catalog/content/poles-and-posts/val-con-cat-lempea-590x600-2020-01-15.jpg?sfvrsn=4b34e339_2"
+    ]
+   },
+   "trace": {
+    "name": [
+     "read ok"
+    ],
+    "children": [
+     "read ok"
+    ],
+    "spec_sheet": [
+     "read ok"
+    ],
+    "image": [
+     "read ok"
+    ]
+   },
+   "spec_source": {
+    "source": "linked_spec_sheet_unproven",
+    "url": "https://valmont.showpad.com/share/oK3fPSE4Z6GRaPoqUu1m9"
+   },
+   "family": {
+    "kind": "listed",
+    "children": [
+     {
+      "code": "",
+      "url": "SPC7909"
+     }
+    ]
+   }
+  },
+  {
+   "url": "https://www.valmontstructures.com/product-catalog/us/poles-and-posts/steel/dsf20-dsf35-internal-hinged-pole",
+   "variant": "product",
+   "children_kind": "listed",
+   "fields": {
+    "name": [
+     "DSF20/DSF35 Internal Hinged Pole"
+    ],
+    "children": [
+     "SPC7363 S525A200 S600A250 S641A300 S713E350 S788E389"
+    ],
+    "spec_sheet": [
+     "https://valmont.showpad.com/share/8V1fWumaLFZOBQXIUfQjG"
+    ],
+    "image": [
+     "https://webassets.valmont.com/valmontstaging/images/librariesprovider75/products-and-solutions/product-catalog/content/poles-and-posts/sts-20_39-dsf20_dsf35-intrnl-hngd-pole_590x600_0718.jpg?sfvrsn=2"
+    ]
+   },
+   "trace": {
+    "name": [
+     "read ok"
+    ],
+    "children": [
+     "read ok"
+    ],
+    "spec_sheet": [
+     "read ok"
+    ],
+    "image": [
+     "read ok"
+    ]
+   },
+   "spec_source": {
+    "source": "linked_spec_sheet_unproven",
+    "url": "https://valmont.showpad.com/share/8V1fWumaLFZOBQXIUfQjG"
+   },
+   "family": {
+    "kind": "listed",
+    "children": [
+     {
+      "code": "",
+      "url": "SPC7363 S525A200 S600A250 S641A300 S713E350 S788E389"
+     }
+    ]
+   }
+  },
+  {
+   "url": "https://www.valmontstructures.com/product-catalog/us/arms/steel/merganser",
+   "variant": "product",
+   "children_kind": "listed",
+   "fields": {
+    "name": [
+     "Merganser Steel Arms for Wooden Poles"
+    ],
+    "children": [
+     "SPC7913 ME02 ME04"
+    ],
+    "spec_sheet": [
+     "https://valmont.showpad.com/share/YHjDYY9RZT6969WphjKcn"
+    ],
+    "image": [
+     "http://az276019.vo.msecnd.net/valmontstaging/images/librariesprovider75/products-and-solutions/product-catalog/content/arms/val-con-cat-merganser-590x600-2020-01-15.jpg?sfvrsn=d531e339_2"
+    ]
+   },
+   "trace": {
+    "name": [
+     "read ok"
+    ],
+    "children": [
+     "read ok"
+    ],
+    "spec_sheet": [
+     "read ok"
+    ],
+    "image": [
+     "read ok"
+    ]
+   },
+   "spec_source": {
+    "source": "linked_spec_sheet_unproven",
+    "url": "https://valmont.showpad.com/share/YHjDYY9RZT6969WphjKcn"
+   },
+   "family": {
+    "kind": "listed",
+    "children": [
+     {
+      "code": "",
+      "url": "SPC7913 ME02 ME04"
+     }
+    ]
+   }
+  },
+  {
+   "url": "https://www.valmontstructures.com/product-catalog/us/base-covers/composite/classic-low-4b-composite-base-cover",
+   "variant": "product",
+   "children_kind": "listed",
+   "fields": {
+    "name": [
+     "Classic Low 4B Composite Base Cover"
+    ],
+    "children": [
+     "SPC7298 4B03EC 4B04EC"
+    ],
+    "spec_sheet": [
+     "https://valmont.showpad.com/share/e6XGi0bvx7lTfjAQVMVtk"
+    ],
+    "image": [
+     "https://webassets.valmont.com/valmontstaging/images/librariesprovider75/products-and-solutions/product-catalog/content/base-covers/classic-low-4b-composite-base-cover_590x600_0521.png?sfvrsn=ec6bd139_4"
+    ]
+   },
+   "trace": {
+    "name": [
+     "read ok"
+    ],
+    "children": [
+     "read ok"
+    ],
+    "spec_sheet": [
+     "read ok"
+    ],
+    "image": [
+     "read ok"
+    ]
+   },
+   "spec_source": {
+    "source": "linked_spec_sheet_unproven",
+    "url": "https://valmont.showpad.com/share/e6XGi0bvx7lTfjAQVMVtk"
+   },
+   "family": {
+    "kind": "listed",
+    "children": [
+     {
+      "code": "",
+      "url": "SPC7298 4B03EC 4B04EC"
+     }
+    ]
+   }
+  },
+  {
+   "url": "https://www.valmontstructures.com/product-catalog/us/accessories/cast-base-with-nut-cover",
+   "variant": "product",
+   "children_kind": "listed",
+   "fields": {
+    "name": [
+     "Cast Base with Nut Cover"
+    ],
+    "children": [],
+    "spec_sheet": [],
+    "image": [
+     "http://az276019.vo.msecnd.net/valmontstaging/images/librariesprovider75/products-and-solutions/product-catalog/content/accessories/cast-base-with-nut-cover_590x600_0718.jpg?sfvrsn=2"
+    ]
+   },
+   "trace": {
+    "name": [
+     "read ok"
+    ],
+    "children": [
+     "read FAIL no matching HTML value"
+    ],
+    "spec_sheet": [
+     "read FAIL no matching HTML value"
+    ],
+    "image": [
+     "read ok"
+    ]
+   }
+  }
+ ]
+}

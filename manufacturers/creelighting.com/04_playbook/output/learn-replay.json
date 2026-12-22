@@ -1,0 +1,1129 @@
+{
+ "report": {
+  "site": "https://www.creelighting.com",
+  "pages": 10,
+  "unmatched_pages": [],
+  "variants": {
+   "family": {
+    "pages": 3,
+    "fields": {
+     "sku": "3/3",
+     "name": "3/3",
+     "description": "3/3",
+     "category": "3/3",
+     "image": "3/3",
+     "ordering_matrix": "3/3",
+     "spec_sheet": "3/3",
+     "installation": "0/3",
+     "ies_design": "0/3",
+     "technical": "0/3",
+     "warranty": "0/3",
+     "literature": "0/3",
+     "certifications": "0/3"
+    }
+   },
+   "single_part": {
+    "pages": 6,
+    "fields": {
+     "sku": "6/6",
+     "name": "6/6",
+     "description": "6/6",
+     "category": "6/6",
+     "image": "4/6",
+     "spec_sheet": "3/6",
+     "installation": "4/6",
+     "ies_design": "0/6",
+     "technical": "0/6",
+     "warranty": "0/6",
+     "literature": "0/6"
+    }
+   },
+   "luminaire_no_matrix": {
+    "pages": 1,
+    "fields": {
+     "name": "1/1",
+     "description": "1/1",
+     "category": "1/1",
+     "image": "1/1",
+     "spec_sheet": "1/1",
+     "installation": "0/1",
+     "ies_design": "0/1",
+     "technical": "0/1",
+     "warranty": "0/1",
+     "literature": "0/1"
+    }
+   }
+  },
+  "failing": {
+   "family.installation": [
+    {
+     "page": "https://www.creelighting.com/products/indoor/high-bay-low-bay/kbl-series/",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    },
+    {
+     "page": "https://www.creelighting.com/products/outdoor/bollards-and-pathway/osq-series-3/",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    },
+    {
+     "page": "https://www.creelighting.com/products/indoor/retrofit-downlights/crt-series/",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    }
+   ],
+   "family.ies_design": [
+    {
+     "page": "https://www.creelighting.com/products/indoor/high-bay-low-bay/kbl-series/",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    },
+    {
+     "page": "https://www.creelighting.com/products/outdoor/bollards-and-pathway/osq-series-3/",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    },
+    {
+     "page": "https://www.creelighting.com/products/indoor/retrofit-downlights/crt-series/",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    }
+   ],
+   "family.technical": [
+    {
+     "page": "https://www.creelighting.com/products/indoor/high-bay-low-bay/kbl-series/",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    },
+    {
+     "page": "https://www.creelighting.com/products/outdoor/bollards-and-pathway/osq-series-3/",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    },
+    {
+     "page": "https://www.creelighting.com/products/indoor/retrofit-downlights/crt-series/",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    }
+   ],
+   "family.warranty": [
+    {
+     "page": "https://www.creelighting.com/products/indoor/high-bay-low-bay/kbl-series/",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    },
+    {
+     "page": "https://www.creelighting.com/products/outdoor/bollards-and-pathway/osq-series-3/",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    },
+    {
+     "page": "https://www.creelighting.com/products/indoor/retrofit-downlights/crt-series/",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    }
+   ],
+   "family.literature": [
+    {
+     "page": "https://www.creelighting.com/products/indoor/high-bay-low-bay/kbl-series/",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    },
+    {
+     "page": "https://www.creelighting.com/products/outdoor/bollards-and-pathway/osq-series-3/",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    },
+    {
+     "page": "https://www.creelighting.com/products/indoor/retrofit-downlights/crt-series/",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    }
+   ],
+   "family.certifications": [
+    {
+     "page": "https://www.creelighting.com/products/indoor/high-bay-low-bay/kbl-series/",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    },
+    {
+     "page": "https://www.creelighting.com/products/outdoor/bollards-and-pathway/osq-series-3/",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    },
+    {
+     "page": "https://www.creelighting.com/products/indoor/retrofit-downlights/crt-series/",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    }
+   ],
+   "single_part.installation": [
+    {
+     "page": "https://www.creelighting.com/products/outdoor/accessories-outdoor/pt-2h-180/",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    },
+    {
+     "page": "https://www.creelighting.com/products/indoor/accessories/wg-ap/",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    }
+   ],
+   "single_part.ies_design": [
+    {
+     "page": "https://www.creelighting.com/products/outdoor/accessories-outdoor/pt-2h-180/",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    },
+    {
+     "page": "https://www.creelighting.com/products/indoor/accessories/wg-ap/",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    },
+    {
+     "page": "https://www.creelighting.com/products/indoor/accessories/kr6ts/",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    }
+   ],
+   "single_part.technical": [
+    {
+     "page": "https://www.creelighting.com/products/outdoor/accessories-outdoor/pt-2h-180/",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    },
+    {
+     "page": "https://www.creelighting.com/products/indoor/accessories/wg-ap/",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    },
+    {
+     "page": "https://www.creelighting.com/products/indoor/accessories/kr6ts/",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    }
+   ],
+   "single_part.warranty": [
+    {
+     "page": "https://www.creelighting.com/products/outdoor/accessories-outdoor/pt-2h-180/",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    },
+    {
+     "page": "https://www.creelighting.com/products/indoor/accessories/wg-ap/",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    },
+    {
+     "page": "https://www.creelighting.com/products/indoor/accessories/kr6ts/",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    }
+   ],
+   "single_part.literature": [
+    {
+     "page": "https://www.creelighting.com/products/outdoor/accessories-outdoor/pt-2h-180/",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    },
+    {
+     "page": "https://www.creelighting.com/products/indoor/accessories/wg-ap/",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    },
+    {
+     "page": "https://www.creelighting.com/products/indoor/accessories/kr6ts/",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    }
+   ],
+   "single_part.spec_sheet": [
+    {
+     "page": "https://www.creelighting.com/products/indoor/accessories/wg-ap/",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    },
+    {
+     "page": "https://www.creelighting.com/products/indoor/accessories/kr6ts/",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    },
+    {
+     "page": "https://www.creelighting.com/products/outdoor/accessories-outdoor/xa-ps22kit/",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    }
+   ],
+   "single_part.image": [
+    {
+     "page": "https://www.creelighting.com/products/indoor/accessories/kr6ts/",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    },
+    {
+     "page": "https://www.creelighting.com/products/indoor/accessories/s-ct-cb-12a-bk/",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    }
+   ],
+   "luminaire_no_matrix.installation": [
+    {
+     "page": "https://www.creelighting.com/products/indoor/troffers/c-lite-selectable-basket-troffer/",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    }
+   ],
+   "luminaire_no_matrix.ies_design": [
+    {
+     "page": "https://www.creelighting.com/products/indoor/troffers/c-lite-selectable-basket-troffer/",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    }
+   ],
+   "luminaire_no_matrix.technical": [
+    {
+     "page": "https://www.creelighting.com/products/indoor/troffers/c-lite-selectable-basket-troffer/",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    }
+   ],
+   "luminaire_no_matrix.warranty": [
+    {
+     "page": "https://www.creelighting.com/products/indoor/troffers/c-lite-selectable-basket-troffer/",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    }
+   ],
+   "luminaire_no_matrix.literature": [
+    {
+     "page": "https://www.creelighting.com/products/indoor/troffers/c-lite-selectable-basket-troffer/",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    }
+   ]
+  },
+  "missing_instructions": [],
+  "html_only": true,
+  "page_and_robots_requests": 0,
+  "stopped": "",
+  "unattempted": 0,
+  "families": {},
+  "parts_with_parent": 0,
+  "spec_sources": {
+   "linked_spec_sheet_unproven": 7,
+   "none": 3
+  }
+ },
+ "results": [
+  {
+   "url": "https://www.creelighting.com/products/indoor/high-bay-low-bay/kbl-series/",
+   "variant": "family",
+   "children_kind": null,
+   "fields": {
+    "sku": [
+     "KBL"
+    ],
+    "name": [
+     "KBL Series"
+    ],
+    "description": [
+     "Light Output: 8,550 – 44,500 Lumens Wattage: 55 – 255 Watts Replaces: 150W to 750W PSMH, up to eight lamp 54W T5HO fixtures Efficacy: Up to 178 LPW Limited Warranty: 5-year or 10-year CRI Options: 80 CRI CCT Options: 3000K, 3500K, 4000K, 5000K Range of lumen packages/mounting heights Optional code-compliant wireless controls Variety of reflectors and lenses Versatile mounting options cULus Listed LED optics meet IP65 requirements Some configurations meet requirements of BAA and/or BABA DLC Standard and DLC Premium"
+    ],
+    "category": [
+     "Indoor Lighting",
+     "High-Bay/Low-Bay"
+    ],
+    "image": [
+     "https://www.creelighting.com/static/28fa67ed98d18e4648005148aa4e9eee/cf6fc/LTG-KBL-C_HighBay-ClearRefelectorMounted-001.png",
+     "https://www.creelighting.com/static/4a9b067dc214e9b45d7b10fdc1fd097d/cf6fc/LTG-KBL-C_HighBay-AWR_Refelector_103123-030R.png",
+     "https://www.creelighting.com/static/08112fd19427f407d7bea8bf1e10202f/cf6fc/LTG-KBL-HighBay-CL16_Lens_103123-034.png",
+     "https://www.creelighting.com/static/8c6c251103fd90ed3a845855e2874cc4/cf6fc/LTG-KBL-C_HighBay-ClearRefelectorMounted_WireGuard-001.png",
+     "https://www.creelighting.com/static/f30cbc6c2428b447a9e52f5303679960/cf6fc/LTG-KBL-C_HighBay_Synapse-003.png",
+     "https://www.creelighting.com/static/55ba49235989eb90ec0ece80f3aee403/cf6fc/LTG-KBL-C_HighBay_AllOptions-001.png",
+     "https://www.creelighting.com/static/afa0af06fed624c72d6f9eb0f5308336/cf6fc/LTG-KBL-C_HighBay_Synapse-001.png"
+    ],
+    "ordering_matrix": [
+     "KBL C 9L 9,000 Lumens 12L 12,000 Lumens 18L 18,000 Lumens 24L 24,000 Lumens 30L 30,000 Lumens 35L 35,000 lumens 45L 45,000 Lumens 830 80CRI, 3000K 835 80CRI, 3500K 840 80CRI, 4000K 850 80CRI, 5000K MC Medium w/Clear Glass Lens Cord Only UL Universal 120-277V UH Universal 347-480V - Available with all lumen packages except 45L UE Universal 277-480V - Available only with 45L lumen package Cord w/Plug Only 12 120V 25 208-240V 27 277V 34 347V 48 480V UV Universal Hook & Cord Mount w/Adaptor Plate for Pendant Mount PD Pendant Dedicated Pendant Mount 10V 0-10V Dimming Wireless BML Bluetooth® Technology Enabled Multi-Level Sensor (Standard Reflector) BMLS Bluetooth® Technology Enabled Multi-Level Sensor (Low-Profile Reflector) Refer to BML spec sheet for details - 20-40' sensor lens installed on luminaire - 8-20' sensor lens and aisle shrouds included Synapse Wireless® Control Offerings - SimplySNAP On-Site Controller is required - 9L/12L available only with UL, 12, 25 & 27 voltages - 18L-45L available with all voltages - SWR, SWS and SWSS utilize a multi-function sensor SWC Synapse Wireless® Controls SWR Synapse Wireless® Controls w/Remote Sensor w/10' Cord SWS Synapse Wireless® Controls w/Network Sensor (Standard Reflector) SWSS Synapse Wireless® Controls (Low-Profile Reflector) UL/UH/UE Voltages NC No cord - Required with PD. Not available with UV 3-Conductor Cords - Not available with PD or EB C6 6' 16/3 Cord, No Plug C12 12' 16/3 Cord, No Plug C15 15' 16/3 Cord, No Plug 5-Conductor Cords - Required when EB option is selected.  EB option includes 4-conductor cord (non-dimming) - Not available with BML/BMLS or SWC/SWS/SWSS unless EB option is also selected 5C6 6' 16/5 Cord, No Plug 5C12 12' 16/5 Cord, No Plug 5C15 15' 16/5 Cord, No Plug 12/25/27/34/48 Voltage Required 3-Conductor Cords w/Plug - Must specify voltage (12, 25, 27, 34, 48) - 15A for 120-277V; 20A for 347-480V - Not available with PD or EB C6P 6' 16/3 Cord w/Twist Lock-Plug C12P 12' 16/3 Cord w/Twist Lock-Plug C15P 15' 16/3 Cord w/Twist Lock-Plug C6S 6' 16/3 Cord w/Straight Blade Plug - Available only in 120V EB - Provides 20W and 90 minutes of power in emergency mode - Available only with UL voltage - Not available with plug options per NEC requirements - Not available with 3-conductor cords - Requires 5-conductor cord option,  but provided with 4-conductor cord (non-dimming) PG Previous Generation Compatibility - Reflector mount compatible with KBL-A & CXB reflectors - Not available with BMLS or SWSS controls - Not available with select reflectors (see spec sheet for details) PP Pallet Pack (Qty. 45) - Not available with EB option W10 10-Year Limited Luminaire Warranty"
+    ],
+    "spec_sheet": [
+     "https://cms.creelighting.com/download/68111"
+    ],
+    "installation": [],
+    "ies_design": [],
+    "technical": [],
+    "warranty": [],
+    "literature": [],
+    "certifications": []
+   },
+   "trace": {
+    "sku": [
+     "read ok"
+    ],
+    "name": [
+     "read ok"
+    ],
+    "description": [
+     "read ok"
+    ],
+    "category": [
+     "read ok"
+    ],
+    "image": [
+     "read ok",
+     "read ok"
+    ],
+    "ordering_matrix": [
+     "read ok"
+    ],
+    "spec_sheet": [
+     "read ok"
+    ],
+    "installation": [
+     "read FAIL no matching HTML value"
+    ],
+    "ies_design": [
+     "read FAIL no matching HTML value"
+    ],
+    "technical": [
+     "read FAIL no matching HTML value"
+    ],
+    "warranty": [
+     "read FAIL no matching HTML value"
+    ],
+    "literature": [
+     "read FAIL no matching HTML value"
+    ],
+    "certifications": [
+     "read FAIL no matching HTML value"
+    ]
+   },
+   "spec_source": {
+    "source": "linked_spec_sheet_unproven",
+    "url": "https://cms.creelighting.com/download/68111"
+   }
+  },
+  {
+   "url": "https://www.creelighting.com/products/outdoor/accessories-outdoor/pt-2h-180/",
+   "variant": "single_part",
+   "children_kind": null,
+   "fields": {
+    "sku": [
+     "PT-2H(180)"
+    ],
+    "name": [
+     "PT Series Horizontal Tenons"
+    ],
+    "description": [
+     "180-degree Twin – Round External Mount Horizontal Tenons (for use with Horizontal Tenon Mount). NOTE: Not for use with the OSQX Area/Flood luminaires."
+    ],
+    "category": [
+     "Outdoor LED Lighting Fixtures",
+     "Accessories & Options",
+     "PT-2H(180)"
+    ],
+    "image": [
+     "https://www.creelighting.com/static/c6ce32d08a4bf2c19ec2b97390f9f550/70352/ledway_tenon_180-degree_twin_mount_1-scaled.jpg",
+     "https://www.creelighting.com/static/fa6caff4fb4265903460ae49267085ef/0e173/ltg-traveyo-series-off_1.jpg",
+     "https://www.creelighting.com/static/44eb48113d2b72b5ee1e26bc5996f411/9aea9/nema.png",
+     "https://www.creelighting.com/static/fa6caff4fb4265903460ae49267085ef/0e173/ltg-traveyo-series-off.jpg",
+     "https://www.creelighting.com/static/7c156a35f125efad983794bfbbc286de/0e173/Guideway01.jpg",
+     "https://www.creelighting.com/static/a0ca3f34a4262f37edec99f3cb57fae7/b2631/LTG-RUL-C_AreaLight_FrontRightAngleView_On-001.png",
+     "https://www.creelighting.com/static/147c2302c8cec86324d80153d6890532/9aea9/NEMA3.png"
+    ],
+    "spec_sheet": [
+     "https://cms.creelighting.com/download/29841"
+    ],
+    "installation": [],
+    "ies_design": [],
+    "technical": [],
+    "warranty": [],
+    "literature": []
+   },
+   "trace": {
+    "sku": [
+     "read ok"
+    ],
+    "name": [
+     "read ok"
+    ],
+    "description": [
+     "read ok"
+    ],
+    "category": [
+     "read ok"
+    ],
+    "image": [
+     "read ok",
+     "read ok"
+    ],
+    "spec_sheet": [
+     "read ok"
+    ],
+    "installation": [
+     "read FAIL no matching HTML value"
+    ],
+    "ies_design": [
+     "read FAIL no matching HTML value"
+    ],
+    "technical": [
+     "read FAIL no matching HTML value"
+    ],
+    "warranty": [
+     "read FAIL no matching HTML value"
+    ],
+    "literature": [
+     "read FAIL no matching HTML value"
+    ]
+   },
+   "spec_source": {
+    "source": "linked_spec_sheet_unproven",
+    "url": "https://cms.creelighting.com/download/29841"
+   }
+  },
+  {
+   "url": "https://www.creelighting.com/products/outdoor/bollards-and-pathway/osq-series-3/",
+   "variant": "family",
+   "children_kind": null,
+   "fields": {
+    "sku": [
+     "OSQP"
+    ],
+    "name": [
+     "OSQP TM Pathway/Bollard"
+    ],
+    "description": [
+     "Light Output: 1,300 – 2,830 lumens Wattage: 11 – 22 watts Replaces: Up to 100W PSMH Efficacy: Up to 142 LPW Limited Warranty: 10-Year Assembled in the USA by Cree Lighting of U.S. and imported parts CRI Options: 50 CRI, 70 CRI CCT Options: 1900K, 2700K, 3000K, 4000K, 5000K, 5700K Finish Colors: Black, Bronze, Silver, White IP66 rated enclosure Durable Colorfast DeltaGuard ® finish 0-10V dimming, High/Low Option, Occupancy Sensor, Button Photocell Patented NanoComfort ® Technology for visual comfort and better control DLC Premium Qualified DarkSky Approved"
+    ],
+    "category": [
+     "Outdoor LED Lighting Fixtures",
+     "Pathway & Bollard"
+    ],
+    "image": [
+     "https://www.creelighting.com/static/77141440740712f5ceb8bcafd821f651/f2346/LTG-OSQP-C_Bollard_Bronze_090523-006.png",
+     "https://www.creelighting.com/static/40a47c4b7a2717093add37da1ed54e17/4c373/LTG-OSQP-C_Bollard_Bronze_090523-003.png",
+     "https://www.creelighting.com/static/595e02b19c428332082e0c6f62833e6e/dec9f/LTG-OSQP-C_Bollard_090523-006.png",
+     "https://www.creelighting.com/static/1d8fc3dc8b05902c5a536a792a79344f/3f996/LTG-OSQP-C_Bollard_White_090523-003.png"
+    ],
+    "ordering_matrix": [
+     "OSQP C 2L 2,000 lumens 3L 3,000 lumens 19K5 1900K, 50 CRI 27K7 2700K, 70 CRI 30K7 3000K, 70 CRI 40K7 4000K, 70 CRI 50K7 5000K, 70 CRI 57K7 5700K, 70 CRI 2R Type II Mid Rotatable 3R Type III Mid Rotatable 5M Type V Mid UL Universal 120-277V 12 120V - Available only when OCC1 or OCC2 controls or GFI option is selected 27 277V - Available only when OCC1 or OCC2 controls are selected 34 347V 48 480V HD Head only (no pole) - For use only with Cree Lighting bollard poles P3 36.5\" (927mm) pathway P4 42.5\" (1080mm) pathway P8 96.5\" (2451mm) pathway BK Black BZ Bronze SV Silver WH White HL High/Low (Dual Circuit Input) - Sensor not included - Provides 40% or 60% low dimming - Available with UL, 34 (347V) or 48 (480V) voltages - Not available with other controls - Refer to HL spec sheet for details OCC1 Microwave Sensor (40% Dim/Full Power) - Utilizes a multifunction sensor - Available only with 12 (120V) or 27 (277V) voltages - Not available with other controls - Refer to OCC/TL spec sheet for details OCC2 Microwave Sensor (Off/Full Power) - Utilizes a multifunction sensor - Available only with 12 (120V) or 27 (277V) voltages - Not available with other controls - Refer to OCC/TL spec sheet for details P Button Photocell - Not available with other controls - Not available with HD mount EB Emergency Battery Back-Up - Provides 90 minutes and 7W of power in emergency mode - Available only with UL, 34 and 48 voltages - Not available with HL, OCC1, OCC2, or P controls F Fuse - Compatible only with 120V or 277V (phase to neutral) - Consult factory if fusing is required for 208V or 240V (phase to phase) - When code dictates fusing, use time delay fuse - Not available with EB option GFI Standard GFI Festoon - Located 7.7\" (195mm) above the base of the pole - Available only with 12 (120V) voltage - Not available with HD mount - Requires OSQP-GFI GFI Receptacle Outlet accessory WB Welded Base Plate - Not available with HD mount - Available for P3 and P4 mount - WB suffix not required for P8 mount, ships standard - Includes welded base cover"
+    ],
+    "spec_sheet": [
+     "https://cms.creelighting.com/download/70349"
+    ],
+    "installation": [],
+    "ies_design": [],
+    "technical": [],
+    "warranty": [],
+    "literature": [],
+    "certifications": []
+   },
+   "trace": {
+    "sku": [
+     "read ok"
+    ],
+    "name": [
+     "read ok"
+    ],
+    "description": [
+     "read ok"
+    ],
+    "category": [
+     "read ok"
+    ],
+    "image": [
+     "read ok",
+     "read ok"
+    ],
+    "ordering_matrix": [
+     "read ok"
+    ],
+    "spec_sheet": [
+     "read ok"
+    ],
+    "installation": [
+     "read FAIL no matching HTML value"
+    ],
+    "ies_design": [
+     "read FAIL no matching HTML value"
+    ],
+    "technical": [
+     "read FAIL no matching HTML value"
+    ],
+    "warranty": [
+     "read FAIL no matching HTML value"
+    ],
+    "literature": [
+     "read FAIL no matching HTML value"
+    ],
+    "certifications": [
+     "read FAIL no matching HTML value"
+    ]
+   },
+   "spec_source": {
+    "source": "linked_spec_sheet_unproven",
+    "url": "https://cms.creelighting.com/download/70349"
+   }
+  },
+  {
+   "url": "https://www.creelighting.com/products/indoor/retrofit-downlights/crt-series/",
+   "variant": "family",
+   "children_kind": null,
+   "fields": {
+    "sku": [
+     "CR4T"
+    ],
+    "name": [
+     "CR-T Series"
+    ],
+    "description": [
+     "Light Output: 790 – 1,600 Lumens Wattage: 9 – 18.8 Watts Replaces: 75W, 100W, 150W incandescent Efficacy: Up to 91 LPW Limited Warranty: 5-year CRI Options: 90 CRI CCT: 2700K, 3000K, 3500K, 4000K Dimmable with TRIAC at 120V 4″, 5″ and 6″ applications Universal and Gimbal options Deep recess for reduced glare Wet rated Damp rated cULus"
+    ],
+    "category": [
+     "Indoor Lighting",
+     "Retrofit Downlights"
+    ],
+    "image": [
+     "https://www.creelighting.com/static/a61d6087de96eef479caff6fa9386fa2/57b70/ltg-crt-slide-1.jpg",
+     "https://www.creelighting.com/static/203b026dce0d4a8dccea857cf0a13dd9/57b70/ltg-crt-slide-2.jpg"
+    ],
+    "ordering_matrix": [
+     "CR4T 4″ 790L 10.5W, 790 Lumens - 75 LPW 35K 3500K 12 120 Volts E26GU24 Includes E26 (Title 20 Compliant) and GU24 Base Pigtail (Title 24 Compliant)",
+     "CR4T 4″ 790L 10.5W, 790 Lumens - 75 LPW 40K 4000K 12 120 Volts E26GU24 Includes E26 (Title 20 Compliant) and GU24 Base Pigtail (Title 24 Compliant)",
+     "CR6T-G 6″ Gimbal 825L 9W, 825 Lumens - 91 LPW 30K 3000K 1227 Universal 120-277 Volts Blank Includes E26 (Title 20 Compliant), GU24 Base (Title 24 Compliant), and 277V Connector Pigtails",
+     "CR6T-G 6″ Gimbal 825L 9W, 825 Lumens - 91 LPW 35K 3500K 1227 Universal 120-277 Volts Blank Includes E26 (Title 20 Compliant), GU24 Base (Title 24 Compliant), and 277V Connector Pigtails",
+     "CR6T-G 6″ Gimbal 825L 9W, 825 Lumens - 91 LPW 40K 4000K 1227 Universal 120-277 Volts Blank Includes E26 (Title 20 Compliant), GU24 Base (Title 24 Compliant), and 277V Connector Pigtails",
+     "CR6T-G 6″ Gimbal 1100L 12.8W, 1,100 Lumens - 85LPW 35K 3500K 1227 Universal 120-277 Volts Blank Includes E26 (Title 20 Compliant), GU24 Base (Title 24 Compliant), and 277V Connector Pigtails",
+     "CR6T-G 6″ Gimbal 1600L 18.8W, 1600 Lumens - 85 LPW 27K 2700K 1227 Universal 120-277 Volts Blank Includes E26 (Title 20 Compliant), GU24 Base (Title 24 Compliant), and 277V Connector Pigtails",
+     "CR6T-G 6″ Gimbal 1600L 18.8W, 1600 Lumens - 85 LPW 30K 3000K 1227 Universal 120-277 Volts Blank Includes E26 (Title 20 Compliant), GU24 Base (Title 24 Compliant), and 277V Connector Pigtails",
+     "CR6T-G 6″ Gimbal 1600L 18.8W, 1600 Lumens - 85 LPW 35K 3500K 1227 Universal 120-277 Volts Blank Includes E26 (Title 20 Compliant), GU24 Base (Title 24 Compliant), and 277V Connector Pigtails",
+     "CR6T-G 6″ Gimbal 1600L 18.8W, 1600 Lumens - 85 LPW 40K 4000K 1227 Universal 120-277 Volts Blank Includes E26 (Title 20 Compliant), GU24 Base (Title 24 Compliant), and 277V Connector Pigtails"
+    ],
+    "spec_sheet": [
+     "https://cms.creelighting.com/download/11848",
+     "https://cms.creelighting.com/download/96871",
+     "https://cms.creelighting.com/download/20673"
+    ],
+    "installation": [],
+    "ies_design": [],
+    "technical": [],
+    "warranty": [],
+    "literature": [],
+    "certifications": []
+   },
+   "trace": {
+    "sku": [
+     "read ok"
+    ],
+    "name": [
+     "read ok"
+    ],
+    "description": [
+     "read ok"
+    ],
+    "category": [
+     "read ok"
+    ],
+    "image": [
+     "read ok",
+     "read ok"
+    ],
+    "ordering_matrix": [
+     "read ok"
+    ],
+    "spec_sheet": [
+     "read ok"
+    ],
+    "installation": [
+     "read FAIL no matching HTML value"
+    ],
+    "ies_design": [
+     "read FAIL no matching HTML value"
+    ],
+    "technical": [
+     "read FAIL no matching HTML value"
+    ],
+    "warranty": [
+     "read FAIL no matching HTML value"
+    ],
+    "literature": [
+     "read FAIL no matching HTML value"
+    ],
+    "certifications": [
+     "read FAIL no matching HTML value"
+    ]
+   },
+   "spec_source": {
+    "source": "linked_spec_sheet_unproven",
+    "url": "https://cms.creelighting.com/download/11848"
+   }
+  },
+  {
+   "url": "https://www.creelighting.com/products/indoor/accessories/wg-ap/",
+   "variant": "single_part",
+   "children_kind": null,
+   "fields": {
+    "sku": [
+     "WG-AP"
+    ],
+    "name": [
+     "Reflector Accessory"
+    ],
+    "description": [
+     "16 Wire Guard for Prismatic & Acrylic Reflectors"
+    ],
+    "category": [
+     "Indoor Lighting",
+     "Accessories & Options",
+     "WG-AP"
+    ],
+    "image": [
+     "https://www.creelighting.com/static/032b4be46b380eb296cfb4b40d7e851b/4b1e9/cree_accessories_cxb_wg-ap.jpg",
+     "https://www.creelighting.com/static/28fa67ed98d18e4648005148aa4e9eee/b2631/LTG-KBL-C_HighBay-ClearRefelectorMounted-001.png",
+     "https://www.creelighting.com/static/ceb3da77a6d5683eb926afecce7687ec/d8dba/Bluetooth-Technology-Enabled-Multi-Level-Sensor-Icon.png"
+    ],
+    "spec_sheet": [],
+    "installation": [],
+    "ies_design": [],
+    "technical": [],
+    "warranty": [],
+    "literature": []
+   },
+   "trace": {
+    "sku": [
+     "read ok"
+    ],
+    "name": [
+     "read ok"
+    ],
+    "description": [
+     "read ok"
+    ],
+    "category": [
+     "read ok"
+    ],
+    "image": [
+     "read ok",
+     "read ok"
+    ],
+    "spec_sheet": [
+     "read FAIL no matching HTML value"
+    ],
+    "installation": [
+     "read FAIL no matching HTML value"
+    ],
+    "ies_design": [
+     "read FAIL no matching HTML value"
+    ],
+    "technical": [
+     "read FAIL no matching HTML value"
+    ],
+    "warranty": [
+     "read FAIL no matching HTML value"
+    ],
+    "literature": [
+     "read FAIL no matching HTML value"
+    ]
+   }
+  },
+  {
+   "url": "https://www.creelighting.com/products/indoor/accessories/kr6ts/",
+   "variant": "single_part",
+   "children_kind": null,
+   "fields": {
+    "sku": [
+     "KR6TS"
+    ],
+    "name": [
+     "6″ Square Trim"
+    ],
+    "description": [
+     "Reflector trim for use only with 6″ square KR Series downlights. Reflector features soft satin glow, clear finish. Flange available in painted white, painted black, or soft satin glow, clear finish."
+    ],
+    "category": [
+     "Indoor Lighting",
+     "Accessories & Options",
+     "KR6TS"
+    ],
+    "image": [],
+    "spec_sheet": [],
+    "installation": [
+     "https://cms.creelighting.com/download/93628"
+    ],
+    "ies_design": [],
+    "technical": [],
+    "warranty": [],
+    "literature": []
+   },
+   "trace": {
+    "sku": [
+     "read ok"
+    ],
+    "name": [
+     "read ok"
+    ],
+    "description": [
+     "read ok"
+    ],
+    "category": [
+     "read ok"
+    ],
+    "image": [
+     "read FAIL no matching HTML value"
+    ],
+    "spec_sheet": [
+     "read FAIL no matching HTML value"
+    ],
+    "installation": [
+     "read ok"
+    ],
+    "ies_design": [
+     "read FAIL no matching HTML value"
+    ],
+    "technical": [
+     "read FAIL no matching HTML value"
+    ],
+    "warranty": [
+     "read FAIL no matching HTML value"
+    ],
+    "literature": [
+     "read FAIL no matching HTML value"
+    ]
+   }
+  },
+  {
+   "url": "https://www.creelighting.com/products/outdoor/accessories-outdoor/xa-ps22kit/",
+   "variant": "single_part",
+   "children_kind": null,
+   "fields": {
+    "sku": [
+     "XA-PS22KIT"
+    ],
+    "name": [
+     "Pendant Mounting Kits"
+    ],
+    "description": [
+     "15″ (381mm) Pendant height. Includes two conduit fittings and 3/4-14 NPT pipe threaded on two ends. Height from ceiling surface to bottom of fixture depends on the product; additional accessories or surface boxes will add to overall height."
+    ],
+    "category": [
+     "Outdoor LED Lighting Fixtures",
+     "Accessories & Options",
+     "XA-PS22KIT"
+    ],
+    "image": [
+     "https://www.creelighting.com/static/152cc790820adb33d1afc773ac8d1e11/7ef39/XA-PSxxKIT.png",
+     "https://www.creelighting.com/static/bf389cb4fb7521a52e75becc948a5166/0e173/cpy-canopy-composite_off.jpg",
+     "https://www.creelighting.com/static/577071e3171b58a395a7505ae55be420/0e173/ig-sapphireawards-2.jpg",
+     "https://www.creelighting.com/static/ceb3da77a6d5683eb926afecce7687ec/d8dba/Bluetooth-Technology-Enabled-Multi-Level-Sensor-Icon.png",
+     "https://www.creelighting.com/static/d0aefccf40cda610767a588a25db3f4a/b2631/LTG-CPY500-Diffused-002.png"
+    ],
+    "spec_sheet": [],
+    "installation": [
+     "https://cms.creelighting.com/download/49853"
+    ],
+    "ies_design": [],
+    "technical": [],
+    "warranty": [],
+    "literature": []
+   },
+   "trace": {
+    "sku": [
+     "read ok"
+    ],
+    "name": [
+     "read ok"
+    ],
+    "description": [
+     "read ok"
+    ],
+    "category": [
+     "read ok"
+    ],
+    "image": [
+     "read ok",
+     "read ok"
+    ],
+    "spec_sheet": [
+     "read FAIL no matching HTML value"
+    ],
+    "installation": [
+     "read ok"
+    ],
+    "ies_design": [
+     "read FAIL no matching HTML value"
+    ],
+    "technical": [
+     "read FAIL no matching HTML value"
+    ],
+    "warranty": [
+     "read FAIL no matching HTML value"
+    ],
+    "literature": [
+     "read FAIL no matching HTML value"
+    ]
+   }
+  },
+  {
+   "url": "https://www.creelighting.com/products/indoor/troffers/c-lite-selectable-basket-troffer/",
+   "variant": "luminaire_no_matrix",
+   "children_kind": null,
+   "fields": {
+    "name": [
+     "C-Lite ® LED Selectable Basket Troffers"
+    ],
+    "description": [
+     "Light Output: 2,500 – 5,700 lumens Wattage: 20 – 45 watts CCT: 3000K, 4000K, 5000K, Color Selectable CRI Options: 80 CRI Limited Warranty: 5-year Selectable color temperature and lumen package Suitable for damp locations DLC Premium Optional emergency back-up"
+    ],
+    "category": [
+     "Indoor Lighting",
+     "Troffers"
+    ],
+    "image": [
+     "https://www.creelighting.com/static/2695515498647dae6b6c3687b97bb73a/a4a28/LTG-C-TR-B-BT-series_switch_Line_Drawing.png",
+     "https://www.creelighting.com/static/8c02b958918200bd0f4d4b37237b5d5d/71b17/LTG-C-TR-B-BT-series_Switch-11.jpg",
+     "https://www.creelighting.com/static/325fe243ae58dd17d80b87323ec4bd81/c32d0/LTG-C-TR-B-BT14-SxxL-SCCT-UL-WH_front-angle-rotated.jpg",
+     "https://www.creelighting.com/static/5a33dfcbee3db8515303746ff20fb7ef/4e590/LTG-C-TR-B-BT22-SxxL-SCCT-UL-WH_back-angle.jpg",
+     "https://www.creelighting.com/static/6db775b3b46ea60d925391f90ce8ea00/53af9/LTG-C-TR-B-BT22-SxxL-SCCT-UL-WH_front-angle.png",
+     "https://www.creelighting.com/static/f95057505e42beb99520637d807e4fd9/b4fe2/LTG-C-TR-B-BT22-SxxL-SCCT-UL-WH_side-angle.png",
+     "https://www.creelighting.com/static/02c3fc9a8fdd6c19118470cb292fbe1c/5ad10/LTG-C-TR-B-BT24-SxxL-SCCT-UL-WH_front-angle-1.jpg",
+     "https://www.creelighting.com/static/fdd53883e84cca34202f3dd7c62ee7e8/b4fe2/LTG-C-TR-B-BT24-SxxL-SCCT-UL-WH_side-view.png"
+    ],
+    "spec_sheet": [
+     "https://cms.creelighting.com/download/36244",
+     "https://cms.creelighting.com/download/36250",
+     "https://cms.creelighting.com/download/36254"
+    ],
+    "installation": [],
+    "ies_design": [],
+    "technical": [],
+    "warranty": [],
+    "literature": []
+   },
+   "trace": {
+    "name": [
+     "read ok"
+    ],
+    "description": [
+     "read ok"
+    ],
+    "category": [
+     "read ok"
+    ],
+    "image": [
+     "read ok",
+     "read ok"
+    ],
+    "spec_sheet": [
+     "read ok"
+    ],
+    "installation": [
+     "read FAIL no matching HTML value"
+    ],
+    "ies_design": [
+     "read FAIL no matching HTML value"
+    ],
+    "technical": [
+     "read FAIL no matching HTML value"
+    ],
+    "warranty": [
+     "read FAIL no matching HTML value"
+    ],
+    "literature": [
+     "read FAIL no matching HTML value"
+    ]
+   },
+   "spec_source": {
+    "source": "linked_spec_sheet_unproven",
+    "url": "https://cms.creelighting.com/download/36244"
+   }
+  },
+  {
+   "url": "https://www.creelighting.com/products/indoor/accessories/s-ct-cb-12a-bk/",
+   "variant": "single_part",
+   "children_kind": null,
+   "fields": {
+    "sku": [
+     "S-CT-CB-12A-BK"
+    ],
+    "name": [
+     "Essentia® Series Circuit Breakers"
+    ],
+    "description": [
+     "Essentia® Series circuit breaker for use with current limiter power feed accessories when required by California Title 24 or ASHRAE 90.1 regulations. The circuit breaker will trip if the track is overloaded preventing the track heads from lighting. Note: When sizing a circuit for a track lighting system, the circuit should not be loaded above 75% of full load to account for inrush current. This version is rated for 12A, 1440W, 120V, 60Hz and features a black finish."
+    ],
+    "category": [
+     "Indoor Lighting",
+     "Accessories & Options",
+     "S-CT-CB-12A-BK"
+    ],
+    "image": [],
+    "spec_sheet": [
+     "https://cms.creelighting.com/download/56782"
+    ],
+    "installation": [
+     "https://cms.creelighting.com/download/56844"
+    ],
+    "ies_design": [],
+    "technical": [],
+    "warranty": [],
+    "literature": []
+   },
+   "trace": {
+    "sku": [
+     "read ok"
+    ],
+    "name": [
+     "read ok"
+    ],
+    "description": [
+     "read ok"
+    ],
+    "category": [
+     "read ok"
+    ],
+    "image": [
+     "read FAIL no matching HTML value"
+    ],
+    "spec_sheet": [
+     "read ok"
+    ],
+    "installation": [
+     "read ok"
+    ],
+    "ies_design": [
+     "read FAIL no matching HTML value"
+    ],
+    "technical": [
+     "read FAIL no matching HTML value"
+    ],
+    "warranty": [
+     "read FAIL no matching HTML value"
+    ],
+    "literature": [
+     "read FAIL no matching HTML value"
+    ]
+   },
+   "spec_source": {
+    "source": "linked_spec_sheet_unproven",
+    "url": "https://cms.creelighting.com/download/56782"
+   }
+  },
+  {
+   "url": "https://www.creelighting.com/products/indoor/accessories/rc4-uni/",
+   "variant": "single_part",
+   "children_kind": null,
+   "fields": {
+    "sku": [
+     "RC4-UNI"
+    ],
+    "name": [
+     "4″ New Construction Housing"
+    ],
+    "description": [
+     "The RC4-UNI recessed housing is designed to accommodate 120-277V Cree Lighting four-inch CR-T and LRX downlights with an orange connector in new construction applications. It is rated for use with luminaires that consume low energy optimizing energy density calculations for easier energy code compliance and LEED certification. The RC4-UNI housing is IC rated, airtight, inherently protected, and suitable for California Title-24 compliance."
+    ],
+    "category": [
+     "Indoor Lighting",
+     "Accessories & Options",
+     "RC4-UNI"
+    ],
+    "image": [
+     "https://www.creelighting.com/static/083ebe823dcda543a8cb84d98ec4b2bd/5efdb/RC-UNI.png",
+     "https://www.creelighting.com/static/2e728a8e9b319499bd37928aaec32062/0e173/ltg-crt-on.jpg",
+     "https://www.creelighting.com/static/618009c31ffb9a241c11072fc4c098d4/0e173/014_1_1.jpg"
+    ],
+    "spec_sheet": [
+     "https://cms.creelighting.com/download/81848"
+    ],
+    "installation": [
+     "https://cms.creelighting.com/download/81855"
+    ],
+    "ies_design": [],
+    "technical": [],
+    "warranty": [],
+    "literature": []
+   },
+   "trace": {
+    "sku": [
+     "read ok"
+    ],
+    "name": [
+     "read ok"
+    ],
+    "description": [
+     "read ok"
+    ],
+    "category": [
+     "read ok"
+    ],
+    "image": [
+     "read ok",
+     "read ok"
+    ],
+    "spec_sheet": [
+     "read ok"
+    ],
+    "installation": [
+     "read ok"
+    ],
+    "ies_design": [
+     "read FAIL no matching HTML value"
+    ],
+    "technical": [
+     "read FAIL no matching HTML value"
+    ],
+    "warranty": [
+     "read FAIL no matching HTML value"
+    ],
+    "literature": [
+     "read FAIL no matching HTML value"
+    ]
+   },
+   "spec_source": {
+    "source": "linked_spec_sheet_unproven",
+    "url": "https://cms.creelighting.com/download/81848"
+   }
+  }
+ ]
+}

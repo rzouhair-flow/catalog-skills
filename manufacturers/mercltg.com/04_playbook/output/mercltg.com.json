@@ -1,0 +1,292 @@
+{
+  "site": "https://mercltg.com",
+  "learned": "2026-12-11, mercltg ICM agent (sample gap-fill), plain HTTP rung 1 (Crawl-delay 10), shape after kalco.com playbook. WordPress + WooCommerce + Enfold (avia) builder; no product gallery, data in avia buttons/tables. Pages: 30-page survey sample (cached) incl. mls2-recessed, lm15, contour-mls, mlw2-recessed, galaxy-collection.",
+  "navigation": {
+    "start": [
+      "https://mercltg.com/product-sitemap.xml"
+    ],
+    "product_links": {
+      "do": "read",
+      "css": "loc",
+      "attr": "text",
+      "all": true
+    },
+    "instructions": "Yoast /sitemap_index.xml -> product-sitemap.xml = 99 /product/ pages (+ /shop/). Same 100 URLs as the paginated category listings (/product-category/.../page/N/). Old variant slugs (e.g. /linear/mls2-n5f/) 301 to consolidated pages.",
+    "not_products": [
+      "/product-category/",
+      "/shop/",
+      "/wp-content/uploads/",
+      "/docs/"
+    ]
+  },
+  "variants": [
+    {
+      "name": "product",
+      "match": {
+        "url": "/product/(architectural|essentials|mercury-recessed-led)/([^/]+/)?[^/]+/?$",
+        "css": ".breadcrumb-trail"
+      },
+      "fields": {
+        "sku": {
+          "steps": [
+            {
+              "do": "read",
+              "css": "main .av-special-heading-tag",
+              "extract": "^\\s*(.+?)(?:\\s+SERIES)?\\s*(?:\\|.*)?$"
+            }
+          ],
+          "instructions": "First large heading of the product area: the series code (e.g. 'MLS2 RECESSED', 'LM15 SERIES', 'CONTOUR-MLS', 'MLP3 | LIGHTPERIMETER'). Take the code before ' |' and drop a trailing ' SERIES'. Series code, not an orderable part number (sku_kind series).",
+          "verify": "equals JSON-LD Product.sku where present (LM15 = 'LM15 SERIES' heading)",
+          "pitfalls": [
+            "JSON-LD Product is missing on MLW2 pages: do not rely on it",
+            "tested catalog numbers (#LLIA... MLS2-G-48-625-35K-HTA-1%-U) in the photometry table are configurations, not the page sku"
+          ],
+          "not_available_when": "never seen"
+        },
+        "name": {
+          "steps": [
+            {
+              "do": "read",
+              "css": "title",
+              "extract": "^(.*?)\\s*-\\s*Mercury Lighting\\s*$"
+            }
+          ],
+          "instructions": "Browser tab title before ' - Mercury Lighting' = breadcrumb last item: series + short description (e.g. 'MLS2 RECESSED Direct Recessed / Wall mount 2” – Up to 960 lm', 'LM15 Series').",
+          "verify": "series code + description",
+          "pitfalls": [],
+          "not_available_when": "never seen"
+        },
+        "category": {
+          "steps": [
+            {
+              "do": "read",
+              "css": ".breadcrumb-trail a[href*=\"/product-category/\"]",
+              "all": true
+            }
+          ],
+          "instructions": "Breadcrumb under the header: 'Home > Shop > <line> > <category> > <product>'; take the line and category links (/product-category/...).",
+          "verify": "e.g. Architectural, Architectural Linear",
+          "pitfalls": [],
+          "not_available_when": "never seen"
+        },
+        "image": {
+          "steps": [
+            {
+              "do": "read",
+              "css": "meta[property=\"og:image\"]",
+              "attr": "content"
+            }
+          ],
+          "instructions": "Main product image = page og:image (/wp-content/uploads/...). Record URL only.",
+          "verify": "URL under /wp-content/uploads/ named after the series",
+          "pitfalls": [],
+          "not_available_when": "never seen"
+        },
+        "spec_sheet": {
+          "steps": [
+            {
+              "do": "read",
+              "css": "a[aria-label*=\"SPEC SHEET\"][href*=\"/docs/\"], a[aria-label*=\"SPEC SHEET\"][href*=\"wpdmdl\"], a[aria-label*=\"SEPC SHEET\"][href*=\"/docs/\"], a[href*=\"/specs/\"]",
+              "attr": "href",
+              "all": true
+            }
+          ],
+          "instructions": "Button row under the product heading: 'SPEC SHEET' (also 'DOWNLOAD SPEC SHEET', 'DOWNLOAD 2X2 / 2X4 / 1X4 SPEC SHEET', '<NAME> SPEC SHEET' on the Galaxy page, typo SEPC SHEET / DOWNLOAD SEPC SHEET (MLW2 SUSPENDED/SURFACE, MLS2 SUSPENDED/SURFACE SQUARE)). Links are /docs/.../specs/*.pdf or WordPress Download Manager links https://mercltg.com?wpdmdl=<id>&ind=<n> (Essentials / Mercury Recessed modules). Contour: table 'IMAGE | TYPE | SPEC SHEET', each row's 'DOWNLOAD' links /specs/. Record URLs only.",
+          "verify": "PDF under /docs/<line>/.../specs/ named after the series, or a ?wpdmdl= download link",
+          "pitfalls": [
+            "'POE SPEC SHEET' and 'SPEC SHEET' buttons whose href is '#spec-sheets' / '#poe-sheets' are in-page anchors, not files",
+            "'DOWNLOAD SHEET' under 'PoE Sheets' is the PoE variant sheet (/poe/), not the main spec sheet"
+          ],
+          "not_available_when": "never seen"
+        },
+        "installation": {
+          "steps": [
+            {
+              "do": "read",
+              "css": "a[aria-label*=\"INSTALLATION GUIDE\"][href*=\"/docs/\"], a[href*=\"/installation-guides/\"]",
+              "attr": "href",
+              "all": true
+            }
+          ],
+          "instructions": "Section 'Installation Guides' (button 'INSTALLATION GUIDES' jumps to it): rows with 'DOWNLOAD INSTALLATION GUIDE' (or a button 'INSTALLATION GUIDE') linking /docs/... PDFs. Architectural lines only.",
+          "verify": "PDF under /docs/ named after the mounting / ceiling type",
+          "pitfalls": [],
+          "not_available_when": "Essentials and Mercury Recessed pages list none (7/30 in the survey sample)"
+        },
+        "photometrics": {
+          "steps": [
+            {
+              "do": "read",
+              "css": "a[aria-label=\"DOWNLOAD PHOTOMETRICS\"][href*=\"/docs/\"], a[aria-label=\"DOWNLOAD IES\"][href*=\"/docs/\"]",
+              "attr": "href",
+              "all": true
+            }
+          ],
+          "instructions": "Table 'CATALOG NUMBER | PHOTOMETRICS | IES': per tested catalog number a 'DOWNLOAD PHOTOMETRICS' (pdf/zip) and 'DOWNLOAD IES' (.ies/zip) link. Record URLs only.",
+          "verify": ".ies / .pdf / .zip under /docs/, named after a catalog number",
+          "pitfalls": [],
+          "not_available_when": "a few Essentials pages (LM15, LM4, LUC5, LS-T) list none"
+        },
+        "drawing_cad": {
+          "steps": [
+            {
+              "do": "read",
+              "css": "a[aria-label^=\"DOWNLOAD REVIT\"][href*=\"/docs/\"], a[aria-label*=\"CEILING DETAIL\"][href*=\"/docs/\"], a[href$=\".rfa\"]",
+              "attr": "href",
+              "all": true
+            }
+          ],
+          "instructions": "Sections 'REVIT Files' ('DOWNLOAD REVIT FILES' / 'DOWNLOAD REVIT', .rfa or .zip) and 'Ceiling Details' ('DOWNLOAD CEILING DETAIL(S)', pdf). Record URLs only.",
+          "verify": ".rfa/.zip/.pdf under /docs/",
+          "pitfalls": [],
+          "not_available_when": "most pages list none"
+        },
+        "catalog": {
+          "steps": [
+            {
+              "do": "read",
+              "css": "a[href*=\"/brochure/\"]",
+              "attr": "href",
+              "all": true
+            }
+          ],
+          "instructions": "Button 'BROCHURE' (Constellation pages): /docs/.../brochure/*.pdf.",
+          "verify": "",
+          "pitfalls": [],
+          "not_available_when": "only a few downlight pages"
+        }
+      }
+    },
+    {
+      "name": "collection",
+      "match": {
+        "url": "/product/featured-product/[^/]+/?$",
+        "css": "script[type=\"application/ld+json\"]"
+      },
+      "fields": {
+        "sku": {
+          "steps": [
+            {
+              "do": "read",
+              "css": "script[type=\"application/ld+json\"]",
+              "extract": "\"@type\":\"Product\".*?\"sku\":\"([^\"]+)\""
+            }
+          ],
+          "instructions": "Collection page (Galaxy): no product heading; the series code is JSON-LD Product.sku ('GALAXY'). Members Mars/Orion/Saturn/Saturn-DI have their own spec sheets on this page.",
+          "verify": "GALAXY",
+          "pitfalls": [],
+          "not_available_when": "never seen"
+        },
+        "name": {
+          "steps": [
+            {
+              "do": "read",
+              "css": "title",
+              "extract": "^(.*?)\\s*-\\s*Mercury Lighting\\s*$"
+            }
+          ],
+          "instructions": "Browser tab title before ' - Mercury Lighting' = breadcrumb last item: series + short description (e.g. 'MLS2 RECESSED Direct Recessed / Wall mount 2” – Up to 960 lm', 'LM15 Series').",
+          "verify": "series code + description",
+          "pitfalls": [],
+          "not_available_when": "never seen"
+        },
+        "image": {
+          "steps": [
+            {
+              "do": "read",
+              "css": "meta[property=\"og:image\"]",
+              "attr": "content"
+            }
+          ],
+          "instructions": "Main product image = page og:image (/wp-content/uploads/...). Record URL only.",
+          "verify": "URL under /wp-content/uploads/ named after the series",
+          "pitfalls": [],
+          "not_available_when": "never seen"
+        },
+        "spec_sheet": {
+          "steps": [
+            {
+              "do": "read",
+              "css": "a[aria-label*=\"SPEC SHEET\"][href*=\"/docs/\"], a[aria-label*=\"SPEC SHEET\"][href*=\"wpdmdl\"], a[aria-label*=\"SEPC SHEET\"][href*=\"/docs/\"], a[href*=\"/specs/\"]",
+              "attr": "href",
+              "all": true
+            }
+          ],
+          "instructions": "Button row under the product heading: 'SPEC SHEET' (also 'DOWNLOAD SPEC SHEET', 'DOWNLOAD 2X2 / 2X4 / 1X4 SPEC SHEET', '<NAME> SPEC SHEET' on the Galaxy page, typo SEPC SHEET / DOWNLOAD SEPC SHEET (MLW2 SUSPENDED/SURFACE, MLS2 SUSPENDED/SURFACE SQUARE)). Links are /docs/.../specs/*.pdf or WordPress Download Manager links https://mercltg.com?wpdmdl=<id>&ind=<n> (Essentials / Mercury Recessed modules). Contour: table 'IMAGE | TYPE | SPEC SHEET', each row's 'DOWNLOAD' links /specs/. Record URLs only.",
+          "verify": "PDF under /docs/<line>/.../specs/ named after the series, or a ?wpdmdl= download link",
+          "pitfalls": [
+            "'POE SPEC SHEET' and 'SPEC SHEET' buttons whose href is '#spec-sheets' / '#poe-sheets' are in-page anchors, not files",
+            "'DOWNLOAD SHEET' under 'PoE Sheets' is the PoE variant sheet (/poe/), not the main spec sheet"
+          ],
+          "not_available_when": "never seen"
+        },
+        "installation": {
+          "steps": [
+            {
+              "do": "read",
+              "css": "a[aria-label*=\"INSTALLATION GUIDE\"][href*=\"/docs/\"], a[href*=\"/installation-guides/\"]",
+              "attr": "href",
+              "all": true
+            }
+          ],
+          "instructions": "Section 'Installation Guides' (button 'INSTALLATION GUIDES' jumps to it): rows with 'DOWNLOAD INSTALLATION GUIDE' (or a button 'INSTALLATION GUIDE') linking /docs/... PDFs. Architectural lines only.",
+          "verify": "PDF under /docs/ named after the mounting / ceiling type",
+          "pitfalls": [],
+          "not_available_when": "Essentials and Mercury Recessed pages list none (7/30 in the survey sample)"
+        },
+        "photometrics": {
+          "steps": [
+            {
+              "do": "read",
+              "css": "a[aria-label=\"DOWNLOAD PHOTOMETRICS\"][href*=\"/docs/\"], a[aria-label=\"DOWNLOAD IES\"][href*=\"/docs/\"]",
+              "attr": "href",
+              "all": true
+            }
+          ],
+          "instructions": "Table 'CATALOG NUMBER | PHOTOMETRICS | IES': per tested catalog number a 'DOWNLOAD PHOTOMETRICS' (pdf/zip) and 'DOWNLOAD IES' (.ies/zip) link. Record URLs only.",
+          "verify": ".ies / .pdf / .zip under /docs/, named after a catalog number",
+          "pitfalls": [],
+          "not_available_when": "a few Essentials pages (LM15, LM4, LUC5, LS-T) list none"
+        },
+        "drawing_cad": {
+          "steps": [
+            {
+              "do": "read",
+              "css": "a[aria-label^=\"DOWNLOAD REVIT\"][href*=\"/docs/\"], a[aria-label*=\"CEILING DETAIL\"][href*=\"/docs/\"], a[href$=\".rfa\"]",
+              "attr": "href",
+              "all": true
+            }
+          ],
+          "instructions": "Sections 'REVIT Files' ('DOWNLOAD REVIT FILES' / 'DOWNLOAD REVIT', .rfa or .zip) and 'Ceiling Details' ('DOWNLOAD CEILING DETAIL(S)', pdf). Record URLs only.",
+          "verify": ".rfa/.zip/.pdf under /docs/",
+          "pitfalls": [],
+          "not_available_when": "most pages list none"
+        },
+        "catalog": {
+          "steps": [
+            {
+              "do": "read",
+              "css": "a[href*=\"/brochure/\"]",
+              "attr": "href",
+              "all": true
+            }
+          ],
+          "instructions": "Button 'BROCHURE' (Constellation pages): /docs/.../brochure/*.pdf.",
+          "verify": "",
+          "pitfalls": [],
+          "not_available_when": "only a few downlight pages"
+        }
+      }
+    }
+  ],
+  "not_published": {
+    "specs": "no spec table; features are a bullet list in the description area",
+    "manual": "none beyond installation guides",
+    "certificate": "none",
+    "sds": "none",
+    "lifecycle": "not stated",
+    "children": "photometry table lists tested catalog numbers only (not an ordering list); configurations are in the spec sheet ordering grid",
+    "etim": "not on site",
+    "description": "not mapped (Product JSON-LD description is builder shortcode text)"
+  }
+}

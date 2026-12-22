@@ -1,0 +1,445 @@
+{
+ "report": {
+  "site": "https://www.brkelectronics.com",
+  "pages": 4,
+  "unmatched_pages": [],
+  "variants": {
+   "product": {
+    "pages": 4,
+    "fields": {
+     "sku": "4/4",
+     "name": "4/4",
+     "image": "4/4",
+     "specs": "4/4",
+     "spec_sheet": "4/4",
+     "installation": "1/4",
+     "manual": "2/4",
+     "sds": "1/4",
+     "certificate": "0/4",
+     "category": "0/4"
+    }
+   }
+  },
+  "failing": {
+   "product.installation": [
+    {
+     "page": "https://www.brkelectronics.com/products/smco210v-10-year-battery-2-in-1-smoke-carbon-monoxide-alarm-with-voice-alerts",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    },
+    {
+     "page": "https://www.brkelectronics.com/products/pc1210-brk-low-profile-10-year-tamperproof-sealed-lithium-photoelectric-smoke-co-combo-alarm",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    },
+    {
+     "page": "https://www.brkelectronics.com/products/fe10gr-rechargeable-garage-fire-extinguisher-ul-rated-10-b-c",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    }
+   ],
+   "product.sds": [
+    {
+     "page": "https://www.brkelectronics.com/products/smco210v-10-year-battery-2-in-1-smoke-carbon-monoxide-alarm-with-voice-alerts",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    },
+    {
+     "page": "https://www.brkelectronics.com/products/pc1210-brk-low-profile-10-year-tamperproof-sealed-lithium-photoelectric-smoke-co-combo-alarm",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    },
+    {
+     "page": "https://www.brkelectronics.com/products/sc6w01a-hardwire-smoke-co-alarm-with-aa-battery-backup",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    }
+   ],
+   "product.certificate": [
+    {
+     "page": "https://www.brkelectronics.com/products/smco210v-10-year-battery-2-in-1-smoke-carbon-monoxide-alarm-with-voice-alerts",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    },
+    {
+     "page": "https://www.brkelectronics.com/products/pc1210-brk-low-profile-10-year-tamperproof-sealed-lithium-photoelectric-smoke-co-combo-alarm",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    },
+    {
+     "page": "https://www.brkelectronics.com/products/fe10gr-rechargeable-garage-fire-extinguisher-ul-rated-10-b-c",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    }
+   ],
+   "product.category": [
+    {
+     "page": "https://www.brkelectronics.com/products/smco210v-10-year-battery-2-in-1-smoke-carbon-monoxide-alarm-with-voice-alerts",
+     "trace": []
+    },
+    {
+     "page": "https://www.brkelectronics.com/products/pc1210-brk-low-profile-10-year-tamperproof-sealed-lithium-photoelectric-smoke-co-combo-alarm",
+     "trace": []
+    },
+    {
+     "page": "https://www.brkelectronics.com/products/fe10gr-rechargeable-garage-fire-extinguisher-ul-rated-10-b-c",
+     "trace": []
+    }
+   ],
+   "product.manual": [
+    {
+     "page": "https://www.brkelectronics.com/products/pc1210-brk-low-profile-10-year-tamperproof-sealed-lithium-photoelectric-smoke-co-combo-alarm",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    },
+    {
+     "page": "https://www.brkelectronics.com/products/sc6w01a-hardwire-smoke-co-alarm-with-aa-battery-backup",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    }
+   ]
+  },
+  "missing_instructions": [],
+  "html_only": true,
+  "page_and_robots_requests": 0,
+  "stopped": "",
+  "unattempted": 0,
+  "families": {},
+  "parts_with_parent": 0,
+  "spec_sources": {
+   "linked_spec_sheet_unproven": 4
+  }
+ },
+ "results": [
+  {
+   "url": "https://www.brkelectronics.com/products/smco210v-10-year-battery-2-in-1-smoke-carbon-monoxide-alarm-with-voice-alerts",
+   "variant": "product",
+   "children_kind": null,
+   "fields": {
+    "sku": [
+     "1046808"
+    ],
+    "name": [
+     "SMCO210V 10-Year Battery 2-in-1-Smoke & Carbon Monoxide Alarm with Voice Alerts"
+    ],
+    "image": [
+     "https://www.brkelectronics.com/cdn/shop/files/SMCO210V_c1-6_960b618a-6435-4f03-9cd4-b3b65ccd38ac.jpg?crop=center&height=1200&v=1796096568&width=1200"
+    ],
+    "specs": [
+     "BRK Model SMCO210V",
+     "Type Combination Smoke & Carbon Monoxide Alarm",
+     "Sensor Type Electrochemical; Photoelectric",
+     "Sensor Information Smoke particles of varying number and size are produced in all fires. For maximum protection, use both ionization and photoelectric sensing technologies. Ionization alarms are generally more sensitive to fast flaming fires and photoelectric alarms are generally more sensitive to smoldering fires.",
+     "Power Source 10-Year Battery",
+     "Battery Type 10 year battery, Lithium Metal",
+     "Battery Life 10 Years",
+     "Battery Replaceable No",
+     "Alert Type Voice",
+     "Sound Level 85dB at 10 feet",
+     "Slim Profile Design Yes",
+     "Product Height 1 in",
+     "Product Length 5.67 in",
+     "Product Width 5.67 in",
+     "Product Weight 0.73 lb",
+     "Warranty 10 Years Limited",
+     "Features End-of-Life Warning; Slim Profile Design; Voice Alerts; Precision Detection",
+     "Approvals and Standards Conforms to UL 217 10th Edition Standard; Conforms to STD UL2034",
+     "UPC Case 10029054022285",
+     "Replaces Model PC1210V",
+     "UPC Number 029054022288"
+    ],
+    "spec_sheet": [
+     "https://digitalassets.resideo.com/damroot/Original\\10006\\SMCO210V_SpecSheet.pdf"
+    ],
+    "installation": [],
+    "manual": [
+     "https://digitalassets.resideo.com/damroot/Original\\10002\\M08-170692.pdf"
+    ],
+    "sds": [],
+    "certificate": [],
+    "category": []
+   },
+   "trace": {
+    "sku": [
+     "read ok"
+    ],
+    "name": [
+     "read ok"
+    ],
+    "image": [
+     "read ok"
+    ],
+    "specs": [
+     "read ok"
+    ],
+    "spec_sheet": [
+     "read ok"
+    ],
+    "installation": [
+     "read FAIL no matching HTML value"
+    ],
+    "manual": [
+     "read ok"
+    ],
+    "sds": [
+     "read FAIL no matching HTML value"
+    ],
+    "certificate": [
+     "read FAIL no matching HTML value"
+    ],
+    "category": []
+   },
+   "spec_source": {
+    "source": "linked_spec_sheet_unproven",
+    "url": "https://digitalassets.resideo.com/damroot/Original\\10006\\SMCO210V_SpecSheet.pdf"
+   }
+  },
+  {
+   "url": "https://www.brkelectronics.com/products/pc1210-brk-low-profile-10-year-tamperproof-sealed-lithium-photoelectric-smoke-co-combo-alarm",
+   "variant": "product",
+   "children_kind": null,
+   "fields": {
+    "sku": [
+     "PRC710B"
+    ],
+    "name": [
+     "PC1210 BRK Low Profile 10 Year Tamperproof Sealed Lithium Photoelectric Smoke & CO Combo Alarm"
+    ],
+    "image": [
+     "https://www.brkelectronics.com/cdn/shop/files/PRC710B_Front-Combination-Smoke-CO-Alarm_07ff7c1c-add4-4110-b007-50515cfa0845.jpg?crop=center&height=1200&v=1787629044&width=1200"
+    ],
+    "specs": [
+     "BRK Model PC1210",
+     "Replacement Model SMCO210",
+     "Type Combination Smoke & Carbon Monoxide Alarm",
+     "Sensor Type Electrochemical; Photoelectric",
+     "Sensor Information Smoke particles of varying number and size are produced in all fires. For maximum protection, use both ionization and photoelectric sensing technologies. Ionization alarms are generally more sensitive to fast flaming fires and photoelectric alarms are generally more sensitive to smoldering fires.",
+     "Power Source 10-Year Battery",
+     "Current Type DC",
+     "Battery Type Lithium",
+     "Battery Life 10 Yr",
+     "Sound Level 85dB at 10 feet",
+     "Slim Profile Design Yes",
+     "Product Height 5.75 in",
+     "Product Length 1.38 in",
+     "Product Width 5.75 in",
+     "Product Weight 0.5 lb",
+     "Warranty 10 Years Limited",
+     "Features End-of-Life Warning; Slim Profile Design",
+     "Ambient Operating Temperature (Min) 40 °F; 4 °C",
+     "Ambient Operating Temperature (Max) 100 ° F; 38 °C",
+     "Ambient Relative Humidity (Min) 10% (RH)",
+     "Ambient Relative Humidity (Max) 95% (RH)",
+     "Approvals and Standards Listed to UL 217 Standard; Listed to UL2034 Standard",
+     "UPC Case 60029054015008",
+     "UPC Number 029054015006"
+    ],
+    "spec_sheet": [
+     "https://digitalassets.resideo.com/damroot/Original\\10012\\PRC710B_Spec_Sheet.pdf"
+    ],
+    "installation": [],
+    "manual": [],
+    "sds": [],
+    "certificate": [],
+    "category": []
+   },
+   "trace": {
+    "sku": [
+     "read ok"
+    ],
+    "name": [
+     "read ok"
+    ],
+    "image": [
+     "read ok"
+    ],
+    "specs": [
+     "read ok"
+    ],
+    "spec_sheet": [
+     "read ok"
+    ],
+    "installation": [
+     "read FAIL no matching HTML value"
+    ],
+    "manual": [
+     "read FAIL no matching HTML value"
+    ],
+    "sds": [
+     "read FAIL no matching HTML value"
+    ],
+    "certificate": [
+     "read FAIL no matching HTML value"
+    ],
+    "category": []
+   },
+   "spec_source": {
+    "source": "linked_spec_sheet_unproven",
+    "url": "https://digitalassets.resideo.com/damroot/Original\\10012\\PRC710B_Spec_Sheet.pdf"
+   }
+  },
+  {
+   "url": "https://www.brkelectronics.com/products/fe10gr-rechargeable-garage-fire-extinguisher-ul-rated-10-b-c",
+   "variant": "product",
+   "children_kind": null,
+   "fields": {
+    "sku": [
+     "GARAGE10"
+    ],
+    "name": [
+     "FE10GR Rechargeable Garage Fire Extinguisher UL Rated 10-B:C"
+    ],
+    "image": [
+     "https://www.brkelectronics.com/cdn/shop/files/GARAGE10-BC-c1-6_c9694014-6411-46e4-a936-0daf1793fcd8.jpg?crop=center&height=1200&v=1785814673&width=1200"
+    ],
+    "specs": [
+     "BRK Model FE10GR",
+     "Type Garage Fire Extinguisher",
+     "Fire Extinguisher Class 10-B:C",
+     "Extinguisher Head Material Durable Metal",
+     "Color Red",
+     "Includes Mounting Bracket",
+     "Product Height 14.1 in",
+     "Product Length 4.5 in",
+     "Product Width 3.2 in",
+     "Product Weight 5.2 lb",
+     "Warranty 10 Years Limited",
+     "UPC Case 50029054000304"
+    ],
+    "spec_sheet": [
+     "https://digitalassets.resideo.com/damroot/Original\\10012\\GARAGE10_Spec_Sheet.pdf"
+    ],
+    "installation": [],
+    "manual": [
+     "https://digitalassets.resideo.com/damroot/Original\\10001\\m08-0137-008.pdf"
+    ],
+    "sds": [
+     "https://digitalassets.resideo.com/damroot/Original\\1\\FIRST-ALERT-FX-SDS-BC-171023.pdf"
+    ],
+    "certificate": [],
+    "category": []
+   },
+   "trace": {
+    "sku": [
+     "read ok"
+    ],
+    "name": [
+     "read ok"
+    ],
+    "image": [
+     "read ok"
+    ],
+    "specs": [
+     "read ok"
+    ],
+    "spec_sheet": [
+     "read ok"
+    ],
+    "installation": [
+     "read FAIL no matching HTML value"
+    ],
+    "manual": [
+     "read ok"
+    ],
+    "sds": [
+     "read ok"
+    ],
+    "certificate": [
+     "read FAIL no matching HTML value"
+    ],
+    "category": []
+   },
+   "spec_source": {
+    "source": "linked_spec_sheet_unproven",
+    "url": "https://digitalassets.resideo.com/damroot/Original\\10012\\GARAGE10_Spec_Sheet.pdf"
+   }
+  },
+  {
+   "url": "https://www.brkelectronics.com/products/sc6w01a-hardwire-smoke-co-alarm-with-aa-battery-backup",
+   "variant": "product",
+   "children_kind": null,
+   "fields": {
+    "sku": [
+     "SC6W01A"
+    ],
+    "name": [
+     "SC6W01A Hardwire Smoke & CO Alarm with AA Battery Backup"
+    ],
+    "image": [
+     "https://www.brkelectronics.com/cdn/shop/files/SC6W01A_c1-6_6e20a6e2-b7e7-4f02-8762-aca6556584a5.jpg?crop=center&height=1200&v=1796442330&width=1200"
+    ],
+    "specs": [
+     "BRK Model SC6W01A",
+     "Type Combination Smoke & Carbon Monoxide Alarm",
+     "Sensor Type Electrochemical",
+     "Sensor Information Smoke particles of varying number and size are produced in all fires. For maximum protection, use both ionization and photoelectric sensing technologies. Ionization alarms are generally more sensitive to fast flaming fires and photoelectric alarms are generally more sensitive to smoldering fires.",
+     "Power Source Hardwired",
+     "Sound Level 85dB at 10 feet",
+     "Product Height 1.76 in; 44 mm",
+     "Product Length 5.2 in; 132.08 mm",
+     "Product Width 5.2 in; 132.08 mm",
+     "Product Weight 0.56 lb; 254.01 g",
+     "Features Next Generation of Precision Detection; Precision Detection; Battery Backup; End-of-Life Warning; Hardwire Interconnectivity; Combination Photoelectric",
+     "Approvals and Standards Conforms to CAN/ULC STD S531; CSA STD 6.19-17",
+     "UPC Number 194160016879",
+     "UPC Number 194160019047"
+    ],
+    "spec_sheet": [
+     "https://digitalassets.resideo.com/damroot/Original\\10013\\SC6W01A_SpecSheet.pdf"
+    ],
+    "installation": [
+     "https://digitalassets.resideo.com/damroot/Original\\10012\\900-00646-001-00.pdf"
+    ],
+    "manual": [],
+    "sds": [],
+    "certificate": [],
+    "category": []
+   },
+   "trace": {
+    "sku": [
+     "read ok"
+    ],
+    "name": [
+     "read ok"
+    ],
+    "image": [
+     "read ok"
+    ],
+    "specs": [
+     "read ok"
+    ],
+    "spec_sheet": [
+     "read ok"
+    ],
+    "installation": [
+     "read ok"
+    ],
+    "manual": [
+     "read FAIL no matching HTML value"
+    ],
+    "sds": [
+     "read FAIL no matching HTML value"
+    ],
+    "certificate": [
+     "read FAIL no matching HTML value"
+    ],
+    "category": []
+   },
+   "spec_source": {
+    "source": "linked_spec_sheet_unproven",
+    "url": "https://digitalassets.resideo.com/damroot/Original\\10013\\SC6W01A_SpecSheet.pdf"
+   }
+  }
+ ]
+}

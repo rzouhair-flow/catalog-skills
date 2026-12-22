@@ -1,0 +1,174 @@
+{
+ "site": "https://www.harger.com",
+ "learned": "2026-12-11 sample gap run, fixed proxy (playwright_proxy). Walk-through: bent, copper, conductor-perpendicular-rail, 3rd-rail-lug, fbs, theft-deterrent-wire. Drupal Commerce server HTML: one family page per product with a Product Variations table (Product No. + attributes + Documents icons per row), optional Technical Notes and Installation Instructions sections.",
+ "navigation": {
+  "start": [
+   "https://www.harger.com/sitemap.xml"
+  ],
+  "instructions": "Product pages are /product/<slug> in sitemap.xml. Follow stated links only; never compose a slug. Never press 'Add to Project List' (cart form).",
+  "not_products": [
+   "/product-category/",
+   "/download-product-file/",
+   "/locator"
+  ]
+ },
+ "variants": [
+  {
+   "name": "family",
+   "match": {
+    "css": "table.ProductVariations-Table"
+   },
+   "fields": {
+    "name": {
+     "steps": [
+      {
+       "do": "read",
+       "css": "h1.ProductFull-Title"
+      }
+     ],
+     "instructions": "Family title in h1.ProductFull-Title (e.g. 'Bent'); REF names add the code and category."
+    },
+    "sku": {
+     "steps": [
+      {
+       "do": "read",
+       "css": "table.ProductVariations-Table tbody tr td:nth-of-type(2)",
+       "all": true
+      }
+     ],
+     "instructions": "Family page: every 'Product No.' cell (2nd column; 1st column is the Add to Project List form) of the Product Variations table is one orderable code. The H1 is the family name, not a code.",
+     "pitfalls": [
+      "Column 1 holds the 'Add to Project List' form, not a code",
+      "Codes contain dots and slashes (BXL141.5, UBC63211/410KIT5): keep them as printed"
+     ]
+    },
+    "children": {
+     "steps": [
+      {
+       "do": "read",
+       "css": "table.ProductVariations-Table tbody tr",
+       "all": true
+      }
+     ],
+     "instructions": "Each Product Variations row = one child code with its own attributes and Documents cell."
+    },
+    "category": {
+     "steps": [
+      {
+       "do": "read",
+       "css": ".Breadcrumbs a.Breadcrumbs-Item",
+       "all": true,
+       "optional": true
+      }
+     ],
+     "instructions": "Breadcrumb links above the product (e.g. EXOTHERMIC WELDING > EXOTHERMIC ACCESSORIES > EXOTHERMIC LUGS)."
+    },
+    "image": {
+     "steps": [
+      {
+       "do": "read",
+       "css": ".ProductFull-Image img",
+       "attr": "src"
+      }
+     ],
+     "instructions": "Main photo in .ProductFull-Image (/sites/default/files/styles/mobile_friendly/public/product/...). Related Products teaser images are other products."
+    },
+    "description": {
+     "steps": [
+      {
+       "do": "read",
+       "css": ".ProductFull-Info .field--name-body",
+       "optional": true
+      }
+     ],
+     "instructions": "Short marketing text under the H1 (.ProductFull-Info .field--name-body). Some families print no body text: description not published there. The Related Products teasers carry other products' bodies: never read those."
+    },
+    "specs": {
+     "steps": [
+      {
+       "do": "read",
+       "css": "#technical-notes .field__item, table.ProductVariations-Table thead th",
+       "all": true,
+       "optional": true
+      }
+     ],
+     "instructions": "Per-code attributes are the Product Variations columns (Lug Size, Conductor Size...); 'Technical Notes' section (some families) holds listing text such as 'cULus Listed 467'. One read (comma selector): later steps in a field replace earlier ones in --html-only replay."
+    },
+    "spec_sheet": {
+     "steps": [
+      {
+       "do": "read",
+       "css": "table.ProductVariations-Table a:has(img[alt=\"Technical Data Sheet\"])",
+       "attr": "href",
+       "all": true,
+       "optional": true
+      }
+     ],
+     "instructions": "Documents cell of each variation row: link whose icon alt/title is 'Technical Data Sheet' (/download-product-file/<code>.pdf). Per code: the sheet belongs to the row's Product No. Rows without that icon publish no sheet."
+    },
+    "drawing_cad": {
+     "steps": [
+      {
+       "do": "read",
+       "css": "table.ProductVariations-Table a:has(img[alt=\"Customer Drawing\"])",
+       "attr": "href",
+       "all": true,
+       "optional": true
+      }
+     ],
+     "instructions": "Documents cell: link with icon alt 'Customer Drawing' (dimension drawing PDF per code)."
+    },
+    "installation": {
+     "steps": [
+      {
+       "do": "read",
+       "css": "#installation-instructions a",
+       "attr": "href",
+       "all": true,
+       "optional": true
+      }
+     ],
+     "instructions": "'Installation Instructions' section (id installation-instructions): the 'Download Installation Instructions' PDF link. Most families have no such section."
+    },
+    "certificate": {
+     "steps": [
+      {
+       "do": "read",
+       "css": "main a[href$=\".pdf\"]",
+       "attr": "href",
+       "all": true,
+       "optional": true,
+       "text": "(?i)certif|declaration|conformity|RoHS|\\bUL\\b|\\bCSA\\b"
+      }
+     ],
+     "instructions": "not published: no certificate/declaration/RoHS link on the 44 REF pages; listings appear only as text in Technical Notes (e.g. \"cULus Listed 467\")"
+    },
+    "manual": {
+     "steps": [
+      {
+       "do": "read",
+       "css": "main a",
+       "attr": "href",
+       "all": true,
+       "optional": true,
+       "text": "(?i)manual"
+      }
+     ],
+     "instructions": "not published: no manual link or label on the 44 REF pages"
+    },
+    "installation_image": {
+     "steps": [
+      {
+       "do": "read",
+       "css": "#installation-instructions .field__item img",
+       "attr": "src",
+       "all": true,
+       "optional": true
+      }
+     ],
+     "instructions": "Same section, when it embeds the instructions as an image (e.g. 3rd Rail Lug: THIRD RAIL POWER FEED image) instead of a PDF link: record the image URL as the install guide."
+    }
+   }
+  }
+ ]
+}

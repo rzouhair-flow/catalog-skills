@@ -1,0 +1,1 @@
+pass (lighting lead p3 + split-4 p4 2026-12-13: 717/717 lines captured (691 product pages 200, 26 listings), 0 blocks; merged by URL key -> lighting-results.csv 691 lines, products.csv 691, models.csv 918; dupcheck.py modernforms.com GATE PASS (0 repeated, 0 shared))

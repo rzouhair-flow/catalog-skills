@@ -1,0 +1,1 @@
+pass (WordPress product template: title = name before ' » Engineered Lighting Products', h1, intro p text, #table-product-family rows = models with ul.product-downloads li.download-pdf/install/ies/rfa; fetch HTML = goto HTML on cp-led-series)

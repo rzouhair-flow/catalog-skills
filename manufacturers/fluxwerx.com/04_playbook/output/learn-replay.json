@@ -1,0 +1,570 @@
+{
+ "report": {
+  "site": "https://www.fluxwerx.com",
+  "pages": 5,
+  "unmatched_pages": [],
+  "variants": {
+   "product": {
+    "pages": 5,
+    "fields": {
+     "sku": "0/5",
+     "name": "5/5",
+     "description": "5/5",
+     "category": "0/5",
+     "image": "5/5",
+     "specs": "5/5",
+     "spec_sheet": "5/5",
+     "installation": "5/5",
+     "photometry": "5/5",
+     "drawing_cad": "5/5",
+     "other_docs": "5/5"
+    }
+   }
+  },
+  "failing": {
+   "product.sku": [
+    {
+     "page": "https://www.fluxwerx.com/products/6/inbox",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    },
+    {
+     "page": "https://www.fluxwerx.com/products/22/view",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    },
+    {
+     "page": "https://www.fluxwerx.com/products/37/splice",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    }
+   ],
+   "product.category": [
+    {
+     "page": "https://www.fluxwerx.com/products/6/inbox",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    },
+    {
+     "page": "https://www.fluxwerx.com/products/22/view",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    },
+    {
+     "page": "https://www.fluxwerx.com/products/37/splice",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    }
+   ]
+  },
+  "missing_instructions": [],
+  "html_only": true,
+  "page_and_robots_requests": 0,
+  "stopped": "",
+  "unattempted": 0,
+  "families": {},
+  "parts_with_parent": 0,
+  "spec_sources": {
+   "linked_spec_sheet_unproven": 5
+  }
+ },
+ "results": [
+  {
+   "url": "https://www.fluxwerx.com/products/6/inbox",
+   "variant": "product",
+   "children_kind": null,
+   "fields": {
+    "sku": [],
+    "name": [
+     "Inbox"
+    ],
+    "description": [
+     "Featuring vertical Anidolic optics, Inbox creates a recessed punctuation of the ceiling plane with low glare and great batwing distribution. Its precision-en..."
+    ],
+    "category": [],
+    "image": [
+     "https://www.fluxwerx.com/files/formats/large/b8/7/eff76_inbox-landing-page-normal-web-852x1052.jpg"
+    ],
+    "specs": [
+     "CCT",
+     "Colour Accuracy",
+     "3000K, 3500K, 4000K 2700K–6500K (Dynamic White)",
+     "< 2 SDCM",
+     "Chromaticity",
+     "Longevity",
+     "CRI ≥ 80 | R9 ≥ 0 CRI ≥ 90 | R9 ≥ 50",
+     "L90 @ 60,000h L70 @ 200,000h",
+     "Efficacy",
+     "Outputs",
+     "Up to 128 lm/W",
+     "4 options, up to 5100 lm"
+    ],
+    "spec_sheet": [
+     "https://www.fluxwerx.com/files/view-file/supportfiles/64628a08b1362b8610bdd5cd312fa87c/521/locale_file/spec-fluxwerx-inbox-na-en"
+    ],
+    "installation": [
+     "https://www.fluxwerx.com/files/view-file/supportfiles/594991d020feac0a8338c3002633df4f/190/locale_file/install-inbox-inboxmini",
+     "https://www.fluxwerx.com/files/view-file/supportfiles/ac31d8d17d1589c960f31a83b17bf8b7/193/locale_file/install-inbox-bp",
+     "https://www.fluxwerx.com/files/view-file/supportfiles/32d48b1650a03f9c8bcc99ce529113e9/192/locale_file/install-inbox-1x1-bp",
+     "https://www.fluxwerx.com/files/view-file/supportfiles/3d300fcce954a100d1a99e006b0b014b/191/locale_file/install-inbox-1x1-1",
+     "https://www.fluxwerx.com/files/view-file/supportfiles/a22aa493aa2f53a04b6a5280b699b924/35/locale_file/install-drywall-flange-kit",
+     "https://www.fluxwerx.com/files/view-file/supportfiles/fa93d0fbd365799ce1baecc9f0febbf0/34/locale_file/install-controls-recessed"
+    ],
+    "photometry": [
+     "https://www.fluxwerx.com/files/download-file/supportfiles/6035d65b8b5a680e3718c1a0957a24da/142/locale_file/ies-fluxwerx-inbox-1x1",
+     "https://www.fluxwerx.com/files/download-file/supportfiles/2e10b3f6cf5bdf4f2763e128d08e0cca/144/locale_file/ies-fluxwerx-inbox-1x2",
+     "https://www.fluxwerx.com/files/download-file/supportfiles/c060e28d70888f5c755353c0e23fa7f2/145/locale_file/ies-fluxwerx-inbox-1x4",
+     "https://www.fluxwerx.com/files/download-file/supportfiles/d18564f07f901a5fefb8d4793471c8fd/146/locale_file/ies-fluxwerx-inbox-2x2-2side",
+     "https://www.fluxwerx.com/files/download-file/supportfiles/488fef391b6cf86a248250410284fe0f/143/locale_file/ies-fluxwerx-inbox-2x2-4side",
+     "https://www.fluxwerx.com/files/download-file/supportfiles/ca1ed910d43a09c938787ada5fb6b755/452/locale_file/ies-fluxwerx-inbox-2x2-4side-dynwh",
+     "https://www.fluxwerx.com/files/download-file/supportfiles/781b36f9c15f512519929fe52523fb9f/147/locale_file/ies-fluxwerx-inbox-2x4"
+    ],
+    "drawing_cad": [
+     "https://www.fluxwerx.com/files/download-file/supportfiles/103e875b18d5a40198e291e002f775f1/237/locale_file/lighting-recessed-fluxwerx-inbox",
+     "https://www.fluxwerx.com/files/view-file/supportfiles/565df718489dec06bf308a598799683b/33/locale_file/revit-instructions"
+    ],
+    "other_docs": [
+     "https://www.fluxwerx.com/files/view-file/supportfiles/47d3e20189fab6e786e9f518ddf10acb/261/locale_file/light-building-product-compliance-guide-fluxwerx",
+     "https://www.fluxwerx.com/files/view-file/supportfiles/0775b956cb5a69b3e7e10c8fd9368e8e/313/locale_file/fluxwerx-luminaire-controls-integration",
+     "https://www.fluxwerx.com/files/view-file/supportfiles/77be6fb1d0002f6c84b2fe6bd0c987d6/315/locale_file/inbox-recycling-summary-na-en",
+     "https://www.fluxwerx.com/files/view-file/supportfiles/af1271d1cf93f3e7b573e2e0a61e151c/528/locale_file/inbox-look-book-fluxwerx"
+    ]
+   },
+   "trace": {
+    "sku": [
+     "read FAIL no matching HTML value"
+    ],
+    "name": [
+     "read ok"
+    ],
+    "description": [
+     "read ok"
+    ],
+    "category": [
+     "read FAIL no matching HTML value"
+    ],
+    "image": [
+     "read ok"
+    ],
+    "specs": [
+     "read ok"
+    ],
+    "spec_sheet": [
+     "read ok"
+    ],
+    "installation": [
+     "read ok"
+    ],
+    "photometry": [
+     "read ok"
+    ],
+    "drawing_cad": [
+     "read ok"
+    ],
+    "other_docs": [
+     "read ok"
+    ]
+   },
+   "spec_source": {
+    "source": "linked_spec_sheet_unproven",
+    "url": "https://www.fluxwerx.com/files/view-file/supportfiles/64628a08b1362b8610bdd5cd312fa87c/521/locale_file/spec-fluxwerx-inbox-na-en"
+   }
+  },
+  {
+   "url": "https://www.fluxwerx.com/products/22/view",
+   "variant": "product",
+   "children_kind": null,
+   "fields": {
+    "sku": [],
+    "name": [
+     "View"
+    ],
+    "description": [
+     "View is a linear LED pendant luminaire that integrates minimalist design and architectural materials with superior optical and energy performance. View's tra..."
+    ],
+    "category": [],
+    "image": [
+     "https://www.fluxwerx.com/files/formats/large/6d/9/f7398_view-landing-page-normal-web-852x1052.jpg"
+    ],
+    "specs": [
+     "CCT",
+     "Colour Accuracy",
+     "3000K, 3500K, 4000K",
+     "< 2 SDCM",
+     "Chromaticity",
+     "Longevity",
+     "CRI ≥ 80 | R9 ≥ 0 CRI ≥ 90 | R9 ≥ 50",
+     "L90 @ 60,000h L70 @ 200,000h",
+     "Efficacy",
+     "Outputs",
+     "Up to 129 lm/W",
+     "4 Options, up to 4600 lm / 1.2 m",
+     "TM65 | Embodied Carbon",
+     "TM66 | Circular Economy Assessment",
+     "120 kgCO2e",
+     "1.6"
+    ],
+    "spec_sheet": [
+     "https://www.fluxwerx.com/files/view-file/supportfiles/b2dbe1647d646759c047a8a55af6eb1b/117/locale_file/spec-fluxwerx-view-na-en",
+     "https://www.fluxwerx.com/files/view-file/supportfiles/d9933a50d5e2aea4226f89912942f528/24/locale_file/spec-fluxwerx-idc-drywall-na-en",
+     "https://www.fluxwerx.com/files/view-file/supportfiles/9a185ddc2d50a5c70aceeb6073ba9504/25/locale_file/spec-fluxwerx-idc-grid-na-en",
+     "https://www.fluxwerx.com/files/view-file/supportfiles/98d95ea7e861957e33c1ba5f279dd3c0/27/locale_file/spec-fluxwerx-idc-structure-na-en",
+     "https://www.fluxwerx.com/files/view-file/supportfiles/471e31ca9aa5bcd57cc398f6dc07ffba/26/locale_file/spec-fluxwerx-idc-remote-na-en"
+    ],
+    "installation": [
+     "https://www.fluxwerx.com/files/view-file/supportfiles/6bb14e32a3f233987f4f43c85a65515c/234/locale_file/install-view-vu-vm",
+     "https://www.fluxwerx.com/files/view-file/supportfiles/460186a20bf003eed79bd57436639f72/29/locale_file/install-idc-drywall",
+     "https://www.fluxwerx.com/files/download-file/supportfiles/ffb85bd0a88a1a3ffd5cbc0139ce3601/30/locale_file/install-idc-grid",
+     "https://www.fluxwerx.com/files/download-file/supportfiles/682b04e8a1d996e9f23841111d1f9958/32/locale_file/install-idc-structure",
+     "https://www.fluxwerx.com/files/download-file/supportfiles/8619d5b6e606ab35e74151839b66ecda/31/locale_file/install-idc-remote",
+     "https://www.fluxwerx.com/files/download-file/supportfiles/af6fc1745709fd281f5a6448bb626f7b/28/locale_file/install-idc-controls"
+    ],
+    "photometry": [
+     "https://www.fluxwerx.com/files/download-file/supportfiles/7444f7591a85eb2fe5d6ababef153106/389/locale_file/ies-fluxwerx-view-70up30dn",
+     "https://www.fluxwerx.com/files/download-file/supportfiles/72bdded430fd85377827e50637c850e2/390/locale_file/ies-fluxwerx-view-20up80dn",
+     "https://www.fluxwerx.com/files/download-file/supportfiles/f0e19f7f5978c7a691e829ad2a862f6d/391/locale_file/ies-fluxwerx-view-indep70up30dn"
+    ],
+    "drawing_cad": [
+     "https://www.fluxwerx.com/files/download-file/supportfiles/674240c0ed053cfb200b22517eae48c8/244/locale_file/lighting-suspended-fluxwerx-view",
+     "https://www.fluxwerx.com/files/view-file/supportfiles/565df718489dec06bf308a598799683b/33/locale_file/revit-instructions"
+    ],
+    "other_docs": [
+     "https://www.fluxwerx.com/files/view-file/supportfiles/22780264337027bc2301e106df567832/22/locale_file/row-configuration-summary",
+     "https://www.fluxwerx.com/files/view-file/supportfiles/47d3e20189fab6e786e9f518ddf10acb/261/locale_file/light-building-product-compliance-guide-fluxwerx",
+     "https://www.fluxwerx.com/files/view-file/supportfiles/ccfb1af45a83dcf8538acfe85f889f4e/310/locale_file/tm-6566-fluxwerx-compliance-report-na",
+     "https://www.fluxwerx.com/files/view-file/supportfiles/0775b956cb5a69b3e7e10c8fd9368e8e/313/locale_file/fluxwerx-luminaire-controls-integration",
+     "https://www.fluxwerx.com/files/view-file/supportfiles/4fa859c75ec036f298bda0364fa06133/324/locale_file/view-view-mini-recycling-summary-na-en-1",
+     "https://www.fluxwerx.com/files/view-file/supportfiles/38ec2f8b41acb65428e61d629ff82e29/547/locale_file/view-look-book-fluxwerx"
+    ]
+   },
+   "trace": {
+    "sku": [
+     "read FAIL no matching HTML value"
+    ],
+    "name": [
+     "read ok"
+    ],
+    "description": [
+     "read ok"
+    ],
+    "category": [
+     "read FAIL no matching HTML value"
+    ],
+    "image": [
+     "read ok"
+    ],
+    "specs": [
+     "read ok"
+    ],
+    "spec_sheet": [
+     "read ok"
+    ],
+    "installation": [
+     "read ok"
+    ],
+    "photometry": [
+     "read ok"
+    ],
+    "drawing_cad": [
+     "read ok"
+    ],
+    "other_docs": [
+     "read ok"
+    ]
+   },
+   "spec_source": {
+    "source": "linked_spec_sheet_unproven",
+    "url": "https://www.fluxwerx.com/files/view-file/supportfiles/b2dbe1647d646759c047a8a55af6eb1b/117/locale_file/spec-fluxwerx-view-na-en"
+   }
+  },
+  {
+   "url": "https://www.fluxwerx.com/products/37/splice",
+   "variant": "product",
+   "children_kind": null,
+   "fields": {
+    "sku": [],
+    "name": [
+     "Splice"
+    ],
+    "description": [
+     "We synthesize industrial design, optical engineering and LED technology to deliver the optimal balance between energy, atmosphere and occupant."
+    ],
+    "category": [],
+    "image": [
+     "https://www.fluxwerx.com/files/formats/large/7f/7/20e2f_splice-related.png"
+    ],
+    "specs": [
+     "CCT",
+     "Colour Accuracy",
+     "3000K, 3500K, 4000K",
+     "< 2 SDCM",
+     "Chromaticity",
+     "Longevity",
+     "CRI ≥ 80 | R9 ≥ 0 CRI ≥ 90 | R9 ≥ 50",
+     "L90 @ 52,000h L80 @ 102,000h",
+     "Efficacy",
+     "Outputs",
+     "Exceeding 150 lm/W",
+     "5 Options, up to 4200 lm / 1.2 m",
+     "UGR",
+     "100 Dn: 18-22 25 Up | 75 Dn: 15-19 50 Up | 50 Dn: 12-15"
+    ],
+    "spec_sheet": [
+     "https://www.fluxwerx.com/files/view-file/supportfiles/255bbab5172bb20f954473d765fa401d/607/locale_file/spec-fluxwerx-splice-na-en"
+    ],
+    "installation": [
+     "https://www.fluxwerx.com/files/view-file/supportfiles/27e5cccb25ea5659ebc1e6e011c1c103/614/locale_file/install-splice-fixture"
+    ],
+    "photometry": [
+     "https://www.fluxwerx.com/files/download-file/supportfiles/e1e52012384b78b33380ac21ca913b09/608/locale_file/ies-fluxwerx-splice-25up75dn",
+     "https://www.fluxwerx.com/files/download-file/supportfiles/fd0a9381162d1a9c44dd1c2718cab749/609/locale_file/ies-fluxwerx-splice-50up50dn",
+     "https://www.fluxwerx.com/files/download-file/supportfiles/73342d2a415cb33ea0cab8aa06d3a953/610/locale_file/ies-fluxwerx-splice-100dn"
+    ],
+    "drawing_cad": [
+     "https://www.fluxwerx.com/files/download-file/supportfiles/a660ae2c6eac5e27e6e9c6b9ed4eda7a/612/locale_file/lighting-suspended-fluxwerx-splice"
+    ],
+    "other_docs": [
+     "https://www.fluxwerx.com/files/view-file/supportfiles/5e0d11ccfcdd34fc60a6ee28bc7008aa/611/locale_file/splice-lookbook-small",
+     "https://www.fluxwerx.com/files/view-file/supportfiles/888254a45a427b734572375bbb6e4e31/613/locale_file/splice-by-fluxwerx-digital-catalogue"
+    ]
+   },
+   "trace": {
+    "sku": [
+     "read FAIL no matching HTML value"
+    ],
+    "name": [
+     "read ok"
+    ],
+    "description": [
+     "read ok"
+    ],
+    "category": [
+     "read FAIL no matching HTML value"
+    ],
+    "image": [
+     "read ok"
+    ],
+    "specs": [
+     "read ok"
+    ],
+    "spec_sheet": [
+     "read ok"
+    ],
+    "installation": [
+     "read ok"
+    ],
+    "photometry": [
+     "read ok"
+    ],
+    "drawing_cad": [
+     "read ok"
+    ],
+    "other_docs": [
+     "read ok"
+    ]
+   },
+   "spec_source": {
+    "source": "linked_spec_sheet_unproven",
+    "url": "https://www.fluxwerx.com/files/view-file/supportfiles/255bbab5172bb20f954473d765fa401d/607/locale_file/spec-fluxwerx-splice-na-en"
+   }
+  },
+  {
+   "url": "https://www.fluxwerx.com/products/23/lines-cantilever",
+   "variant": "product",
+   "children_kind": null,
+   "fields": {
+    "sku": [],
+    "name": [
+     "Lines Cantilever"
+    ],
+    "description": [
+     "Lines Cantilever is a series of discrete luminaires that uses the same optical and physical dimensions of the Lines Suspended and Lines Onwall luminaires. In..."
+    ],
+    "category": [],
+    "image": [
+     "https://www.fluxwerx.com/files/formats/large/bd/5/5c0c4_lines-cantilever-related-product-852x1052.jpg"
+    ],
+    "specs": [
+     "CCT",
+     "Colour Accuracy",
+     "2700K, 3000K, 3500K, 4000K",
+     "< 2 SDCM",
+     "Chromaticity",
+     "Longevity",
+     "CRI ≥ 80 | R9 ≥ 0 CRI ≥ 90 | R9 ≥ 50",
+     "L80 @ 54,000h L70 @ 200,000h",
+     "Efficacy",
+     "Outputs",
+     "Up to 137 lm/W",
+     "7 Options, up to 4100 lm"
+    ],
+    "spec_sheet": [
+     "https://www.fluxwerx.com/files/view-file/supportfiles/b617c7a4cb618220e4476f661d3775a1/60/locale_file/spec-fluxwerx-linescantilever-na-en"
+    ],
+    "installation": [
+     "https://www.fluxwerx.com/files/view-file/supportfiles/92774be16cb25761b943a10841447b01/194/locale_file/install-lines-cantilever",
+     "https://www.fluxwerx.com/files/view-file/supportfiles/ba9f2499c18dd12266e6337d3d0a9fcc/195/locale_file/install-lines-cantilever-remote"
+    ],
+    "photometry": [
+     "https://www.fluxwerx.com/files/download-file/supportfiles/c99e2e26feb1597fe267f7990ae69848/139/locale_file/ies-fluxwerx-linescantilever-1ft-100dn",
+     "https://www.fluxwerx.com/files/download-file/supportfiles/d63633d1837e2661b6438d9ba0a21a47/456/locale_file/ies-fluxwerx-linescantilever-1ft-35up65dn",
+     "https://www.fluxwerx.com/files/download-file/supportfiles/531b5301960ff4b7017f82791e033d00/455/locale_file/ies-fluxwerx-linescantilever-1ft-65up35dn",
+     "https://www.fluxwerx.com/files/download-file/supportfiles/f21ddbac2c0d4d837fa0c5867d2d442c/434/locale_file/ies-fluxwerx-linescantilever-2ft-100dn",
+     "https://www.fluxwerx.com/files/download-file/supportfiles/1ac34702cb43c06e438caa41bb43abd1/454/locale_file/ies-fluxwerx-linescantilever-2ft-35up65dn",
+     "https://www.fluxwerx.com/files/download-file/supportfiles/65dff3fd9f3e439a8fd266cc65ea8a83/453/locale_file/ies-fluxwerx-linescantilever-2ft-65up35dn"
+    ],
+    "drawing_cad": [
+     "https://www.fluxwerx.com/files/download-file/supportfiles/556ba581ef4ca7e361c6b89a82c56e8b/258/locale_file/lighting-wall-fluxwerx-lines-cantilever",
+     "https://www.fluxwerx.com/files/view-file/supportfiles/565df718489dec06bf308a598799683b/33/locale_file/revit-instructions"
+    ],
+    "other_docs": [
+     "https://www.fluxwerx.com/files/view-file/supportfiles/47d3e20189fab6e786e9f518ddf10acb/261/locale_file/light-building-product-compliance-guide-fluxwerx",
+     "https://www.fluxwerx.com/files/view-file/supportfiles/0775b956cb5a69b3e7e10c8fd9368e8e/313/locale_file/fluxwerx-luminaire-controls-integration",
+     "https://www.fluxwerx.com/files/view-file/supportfiles/6652e703e76cd64a32d5315b7b3f245b/503/locale_file/lines-suspendedonwallcantilever-digital-brochure-spreads-compressed",
+     "https://www.fluxwerx.com/files/view-file/supportfiles/0970d78813bd89997e72e0c885be3407/530/locale_file/lines-cantilever-look-book-fluxwerx"
+    ]
+   },
+   "trace": {
+    "sku": [
+     "read FAIL no matching HTML value"
+    ],
+    "name": [
+     "read ok"
+    ],
+    "description": [
+     "read ok"
+    ],
+    "category": [
+     "read FAIL no matching HTML value"
+    ],
+    "image": [
+     "read ok"
+    ],
+    "specs": [
+     "read ok"
+    ],
+    "spec_sheet": [
+     "read ok"
+    ],
+    "installation": [
+     "read ok"
+    ],
+    "photometry": [
+     "read ok"
+    ],
+    "drawing_cad": [
+     "read ok"
+    ],
+    "other_docs": [
+     "read ok"
+    ]
+   },
+   "spec_source": {
+    "source": "linked_spec_sheet_unproven",
+    "url": "https://www.fluxwerx.com/files/view-file/supportfiles/b617c7a4cb618220e4476f661d3775a1/60/locale_file/spec-fluxwerx-linescantilever-na-en"
+   }
+  },
+  {
+   "url": "https://www.fluxwerx.com/products/20/rails",
+   "variant": "product",
+   "children_kind": null,
+   "fields": {
+    "sku": [],
+    "name": [
+     "Rails"
+    ],
+    "description": [
+     "Rails is a recessed luminaire that is designed for integration with architectural intention. The luminaire's dual optical rails, balanced with the luminous f..."
+    ],
+    "category": [],
+    "image": [
+     "https://www.fluxwerx.com/files/formats/large/a7/4/1acc4_rails-landing-page-normal-web-852x1052.jpg"
+    ],
+    "specs": [
+     "CCT",
+     "Colour Accuracy",
+     "3000K, 3500K, 4000K",
+     "< 2 SDCM",
+     "Chromaticity",
+     "Longevity",
+     "CRI ≥ 80 | R9 ≥ 0 CRI ≥ 90 | R9 ≥ 50",
+     "L90 @ 54,000h L70 @ 200,000h",
+     "Efficacy",
+     "Outputs",
+     "Up to 125 lm/W",
+     "4 Options, up to 5250 lm"
+    ],
+    "spec_sheet": [
+     "https://www.fluxwerx.com/files/view-file/supportfiles/40ff9f577b01d96b7ce0d16ffdf31da4/101/locale_file/spec-fluxwerx-rails-na-en"
+    ],
+    "installation": [
+     "https://www.fluxwerx.com/files/download-file/supportfiles/9b115627ebf709d37f5d1a0e50df1271/232/locale_file/install-rails",
+     "https://www.fluxwerx.com/files/view-file/supportfiles/a22aa493aa2f53a04b6a5280b699b924/35/locale_file/install-drywall-flange-kit",
+     "https://www.fluxwerx.com/files/view-file/supportfiles/fa93d0fbd365799ce1baecc9f0febbf0/34/locale_file/install-controls-recessed",
+     "https://www.fluxwerx.com/files/view-file/supportfiles/cbc365e757504edf4552edcd2542e4d2/517/locale_file/install-recess-structure-mount-encl"
+    ],
+    "photometry": [
+     "https://www.fluxwerx.com/files/download-file/supportfiles/94ee59ab120133823192006613575ae0/171/locale_file/ies-fluxwerx-rails-1x4",
+     "https://www.fluxwerx.com/files/download-file/supportfiles/5f904c507d8fc2eed15cb56cf9d48fa1/172/locale_file/ies-fluxwerx-rails-2x2",
+     "https://www.fluxwerx.com/files/download-file/supportfiles/6cf0a0d39b7361c5b55ecba0ff82df6a/173/locale_file/ies-fluxwerx-rails-2x4"
+    ],
+    "drawing_cad": [
+     "https://www.fluxwerx.com/files/download-file/supportfiles/f9475f79d5f9d442bd5905d7da1648d9/255/locale_file/lighting-recessed-fluxwerx-rails",
+     "https://www.fluxwerx.com/files/download-file/supportfiles/d14aff1b3a3f051af9877a9d63313cb2/442/locale_file/lighting-surface-fluxwerx-surface-enclosure",
+     "https://www.fluxwerx.com/files/view-file/supportfiles/565df718489dec06bf308a598799683b/33/locale_file/revit-instructions"
+    ],
+    "other_docs": [
+     "https://www.fluxwerx.com/files/view-file/supportfiles/47d3e20189fab6e786e9f518ddf10acb/261/locale_file/light-building-product-compliance-guide-fluxwerx",
+     "https://www.fluxwerx.com/files/view-file/supportfiles/0775b956cb5a69b3e7e10c8fd9368e8e/313/locale_file/fluxwerx-luminaire-controls-integration",
+     "https://www.fluxwerx.com/files/view-file/supportfiles/f8fdc0ea3e3d690dc75320e5ae0a55a7/504/locale_file/rails-catalog-compressed-digital",
+     "https://www.fluxwerx.com/files/view-file/supportfiles/1faa5d951e441a3c996386049e7a6152/543/locale_file/rails-look-book-fluxwerx"
+    ]
+   },
+   "trace": {
+    "sku": [
+     "read FAIL no matching HTML value"
+    ],
+    "name": [
+     "read ok"
+    ],
+    "description": [
+     "read ok"
+    ],
+    "category": [
+     "read FAIL no matching HTML value"
+    ],
+    "image": [
+     "read ok"
+    ],
+    "specs": [
+     "read ok"
+    ],
+    "spec_sheet": [
+     "read ok"
+    ],
+    "installation": [
+     "read ok"
+    ],
+    "photometry": [
+     "read ok"
+    ],
+    "drawing_cad": [
+     "read ok"
+    ],
+    "other_docs": [
+     "read ok"
+    ]
+   },
+   "spec_source": {
+    "source": "linked_spec_sheet_unproven",
+    "url": "https://www.fluxwerx.com/files/view-file/supportfiles/40ff9f577b01d96b7ce0d16ffdf31da4/101/locale_file/spec-fluxwerx-rails-na-en"
+   }
+  }
+ ]
+}

@@ -1,0 +1,23 @@
+{
+ "product_url_shape": "NONE on the website. Milbank has no per-product HTML pages. /products/<category>/<family> pages are marketing/family pages (3-4 sentences, a couple of catalog numbers like U7040 in free text). Per-product documents are PDFs under /getmedia/<guid>/<name>.pdf named by catalog number (U6585-X-2-200-K3L-Spec-Sheet.pdf, U5101.pdf, Flyer_U5168.pdf).",
+ "listing_pages": [
+  "/products",
+  "/products/metering",
+  "/products/enclosures",
+  "/products/rv-mobile-home-pedestals",
+  "/products/enclosed-controls-commercial-meter-pedestals",
+  "/resources/catalogs (the real index: 150+ PDFs: catalogs, utility-approved lists, per-catalog-number flyers)"
+ ],
+ "product_link_selector": "a[href*='/getmedia/'][href$='.pdf'] on /resources/catalogs; filter names containing U<4 digits>. Not a product-page selector.",
+ "paging": "None. /resources/catalogs lists everything on one page.",
+ "sitemap": "https://www.milbankworks.com/sitemap.xml (182 urls): products only 39 category/family pages, 102 newsroom, 11 leadership. No product detail pages.",
+ "instructions": "No product pages: per-product data lives only in PDFs. Route: the literature page /resources/catalogs lists /getmedia/<guid>/<name>.pdf links (153); big catalogs (PDC-Catalog, NEMA, rec, utility catalogs) hold ordering tables. Index those linked PDFs (spec_resolve discover/resolve) and count a product ONLY when its code is printed on a technical row of a PDF page. A catalog number in the FILE NAME is not proof: at most a flagged title-block match when the code is also printed inside the PDF. Catalog-Number-Logic.pdf / PDC-Logic-Combined are part-code grammars (families.py configurable): use them to link real SKUs to a parent, never to make codes. milbankmarketplace.com (ordering site) did not connect.",
+ "pitfalls": [
+  "Only PDFs on /products/* family pages are terms and privacy (site furniture).",
+  "survey --urls wants HTML pages; PDFs give 0 product pages.",
+  "getmedia GUID in URL changes when a file is replaced; key by filename/catalog number.",
+  "Catalog-number families (U6585-X-2-200-K3L) encode options: need Catalog-Number-Logic.pdf, PDC-Logic-Combined PDF.",
+  "filename = code is not evidence (title-block rule)"
+ ],
+ "page_type": "pdf_first"
+}

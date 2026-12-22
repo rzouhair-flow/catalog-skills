@@ -1,0 +1,313 @@
+{
+  "site": "https://www.modalight.com",
+  "surveyed": "2026-12-11",
+  "sample_size": 30,
+  "fetch_failures": {},
+  "product_url_marker": "",
+  "page_kinds": {
+    "other": 30
+  },
+  "not_product_pages": {
+    "https://www.modalight.com/minicovecolorchanging": "other",
+    "https://www.modalight.com/aquaedgeexterior": "other",
+    "https://www.modalight.com/graze-ext-white": "other",
+    "https://www.modalight.com/modacovewhitelight": "other",
+    "https://www.modalight.com/modacovecolorchanging": "other",
+    "https://www.modalight.com/miniaquaflexwhitelight": "other",
+    "https://www.modalight.com/grazeexteriordynamicwhite": "other",
+    "https://www.modalight.com/ministarflex": "other",
+    "https://www.modalight.com/mfnano-tfamber-vertical": "other",
+    "https://www.modalight.com/starflex": "other",
+    "https://www.modalight.com/ecoflex": "other",
+    "https://www.modalight.com/modacovestaticcolor": "other",
+    "https://www.modalight.com/copy-of-asymmetricint-colorchanging": "other",
+    "https://www.modalight.com/grazedynamicwhite": "other",
+    "https://www.modalight.com/superneonxdomestaticcolor": "other",
+    "https://www.modalight.com/asymmetric-wash-ext-colorchanging": "other",
+    "https://www.modalight.com/superfusionflex": "other",
+    "https://www.modalight.com/flatflexrgb": "other",
+    "https://www.modalight.com/narrow-asymmetric-int-white": "other",
+    "https://www.modalight.com/starflexrgb": "other",
+    "https://www.modalight.com/copy-of-new-powerflex-color-changing": "other",
+    "https://www.modalight.com/grazeexteriorstaticcolor": "other",
+    "https://www.modalight.com/superneonedgecolorchanging": "other",
+    "https://www.modalight.com/aquaflexextstaticcolor": "other",
+    "https://www.modalight.com/grazewhitelight": "other",
+    "https://www.modalight.com/minigrazewhitelight": "other",
+    "https://www.modalight.com/superneonxflatstaticcolor": "other",
+    "https://www.modalight.com/superneonxflatwhitelight": "other",
+    "https://www.modalight.com/minicoveglowdim": "other",
+    "https://www.modalight.com/grazeexteriorwhitelight": "other"
+  },
+  "family_pages": {
+    "count": 0,
+    "of": 0,
+    "examples": {}
+  },
+  "page_type": "wix_js_documents",
+  "document_sections_seen": [],
+  "site_furniture_documents": [],
+  "site_furniture_routes": [],
+  "fields": {
+    "sku": {
+      "routes": [],
+      "coverage": "0/30",
+      "status": "not published",
+      "browser_instructions": "No orderable code printed on any page: pages are series/variant pages (MINI COVE WHITE LIGHT); ordering codes live only in the Product Guide / Specs PDFs (configurable). Never compose.",
+      "verify": "equals the code printed on the page heading or spec table, not a page id",
+      "pitfalls": [],
+      "not_available_when": "all products",
+      "sku_kind": "not published"
+    },
+    "name": {
+      "routes": [
+        {
+          "type": "css",
+          "how": "title",
+          "proof": "30/30 sample + 20/20 unseen (site_survey check --cache-only)",
+          "status": "proven",
+          "examples": []
+        }
+      ],
+      "coverage": "30/30",
+      "status": "proven",
+      "browser_instructions": "Page <title> before ' | ' (e.g. 'MINI COVE WHITE LIGHT | MODA Light ...'); same text as the large heading at top of page.",
+      "verify": "value present and belongs to this product",
+      "pitfalls": [
+        "og:image/og:description are Wix template junk ('<NAME> <url> MODA Light ...')",
+        "title of copy-* pages can read 'Copy of ...' (Wix duplicate pages)"
+      ],
+      "not_available_when": ""
+    },
+    "category": {
+      "routes": [],
+      "coverage": "0/30",
+      "status": "not published",
+      "browser_instructions": "No breadcrumb or category on the page. Category = the listing page that links it (Cove, Graze, Wash, Asymmetric, Flex, 3D Flex, Super Neon, Moda Flex) - listing data, not on the product page.",
+      "verify": "the page breadcrumb, without Home/Products",
+      "pitfalls": [],
+      "not_available_when": "all products"
+    },
+    "image": {
+      "routes": [
+        {
+          "type": "css",
+          "how": "#PAGES_CONTAINER img[src*=\"static.wixstatic.com/media\"]@src",
+          "proof": "30/30 + 20/20 (site_survey check --cache-only)",
+          "status": "proven",
+          "examples": []
+        }
+      ],
+      "coverage": "30/30",
+      "status": "proven",
+      "browser_instructions": "First image in the page content (hero product render), src on static.wixstatic.com/media. Record URL only.",
+      "verify": "a product photo URL, not a logo or placeholder",
+      "pitfalls": [
+        "header logo moda_logo_white.png sits outside #PAGES_CONTAINER",
+        "later images are feature icons, accessories, projects"
+      ],
+      "not_available_when": ""
+    },
+    "specs": {
+      "routes": [
+        {
+          "type": "css",
+          "how": "#PAGES_CONTAINER [data-testid=\"richTextElement\"]:-soup-contains(\"\u2022\")",
+          "proof": "24/30 + 7/20 (site_survey check --cache-only)",
+          "status": "partial",
+          "examples": []
+        }
+      ],
+      "coverage": "31/50",
+      "status": "partial",
+      "browser_instructions": "FEATURES bullet list ('\u2022 5W/ft up to 502 lm/ft \u2022 CRI 95 ...').",
+      "verify": "value present and belongs to this product",
+      "pitfalls": [],
+      "not_available_when": "~40%: newer templates (3D Flex, Wash, Asymmetric, Graze INT/EXT) show features as images/sections without bullets"
+    },
+    "spec_sheet": {
+      "routes": [
+        {
+          "type": "css",
+          "how": "div[data-moda-doc=\"Specs\"] a@href",
+          "proof": "30/30 + 20/20 (site_survey check --cache-only)",
+          "status": "proven",
+          "examples": [],
+          "label_variants": [
+            "Specs"
+          ]
+        }
+      ],
+      "coverage": "96/97",
+      "status": "proven",
+      "browser_instructions": "Document bar under the intro: icon links labelled \"Product Guide\", \"Specs\", \"Installs\", \"LED Data\", \"IES\", \"Revit\", \"CAD\", \"Video\", \"Compatibility\". Layout is absolute (Wix): the label sits under its icon, DOM order does not pair them; pair by position. An icon with href = the document; an icon without href opens a Wix lightbox listing several PDFs (e.g. ELV / 0-10V, or 2700K..4000K): click it, read every link in [role=dialog], press Escape. Capture writes each into a hidden <div data-moda-doc=\"<label>\" data-moda-source=\"link|lightbox\"> (browser capture annotation, G6 stopgap). spec_sheet = all links of \"Specs\".",
+      "verify": "the PDF prints this product's code on a row with ratings (spec_resolve matcher); a family sheet must list this code",
+      "pitfalls": [
+        "IES/Compatibility icons often link /findarep, not a file",
+        "a Specs lightbox can list several sheets (per voltage or CCT): keep all"
+      ],
+      "not_available_when": "new-color-changing-powerflex: no document bar (placeholder page)"
+    },
+    "installation": {
+      "routes": [
+        {
+          "type": "css",
+          "how": "div[data-moda-doc=\"Installs\"] a@href",
+          "proof": "30/30 + 20/20 (site_survey check --cache-only)",
+          "status": "proven",
+          "examples": [],
+          "label_variants": [
+            "Installs"
+          ]
+        }
+      ],
+      "coverage": "96/97",
+      "status": "proven",
+      "browser_instructions": "Document bar under the intro: icon links labelled \"Product Guide\", \"Specs\", \"Installs\", \"LED Data\", \"IES\", \"Revit\", \"CAD\", \"Video\", \"Compatibility\". Layout is absolute (Wix): the label sits under its icon, DOM order does not pair them; pair by position. An icon with href = the document; an icon without href opens a Wix lightbox listing several PDFs (e.g. ELV / 0-10V, or 2700K..4000K): click it, read every link in [role=dialog], press Escape. Capture writes each into a hidden <div data-moda-doc=\"<label>\" data-moda-source=\"link|lightbox\"> (browser capture annotation, G6 stopgap). installation = links of \"Installs\".",
+      "verify": "value present and belongs to this product",
+      "pitfalls": [],
+      "not_available_when": ""
+    },
+    "manual": {
+      "routes": [],
+      "coverage": "0/30",
+      "status": "not published",
+      "browser_instructions": "Not on the site's product pages.",
+      "verify": "value present and belongs to this product",
+      "pitfalls": [],
+      "not_available_when": "all products"
+    },
+    "drawing_cad": {
+      "routes": [
+        {
+          "type": "css",
+          "how": "div[data-moda-doc=\"Revit\"] a@href",
+          "proof": "9/20 unseen (site_survey check --cache-only); 44/97 all pages",
+          "status": "partial",
+          "examples": [],
+          "label_variants": [
+            "Revit"
+          ]
+        },
+        {
+          "type": "css",
+          "how": "div[data-moda-doc=\"CAD\"] a@href",
+          "proof": "9/20 unseen (site_survey check --cache-only); 44/97 all pages",
+          "status": "partial",
+          "examples": [],
+          "label_variants": [
+            "CAD"
+          ]
+        }
+      ],
+      "coverage": "44/97",
+      "status": "partial",
+      "browser_instructions": "Document bar under the intro: icon links labelled \"Product Guide\", \"Specs\", \"Installs\", \"LED Data\", \"IES\", \"Revit\", \"CAD\", \"Video\", \"Compatibility\". Layout is absolute (Wix): the label sits under its icon, DOM order does not pair them; pair by position. An icon with href = the document; an icon without href opens a Wix lightbox listing several PDFs (e.g. ELV / 0-10V, or 2700K..4000K): click it, read every link in [role=dialog], press Escape. Capture writes each into a hidden <div data-moda-doc=\"<label>\" data-moda-source=\"link|lightbox\"> (browser capture annotation, G6 stopgap). drawing_cad = links of \"Revit\" (zip) and \"CAD\" (dwg on <id>.filesusr.com).",
+      "verify": "value present and belongs to this product",
+      "pitfalls": [],
+      "not_available_when": "flex/superneon pages have IES only"
+    },
+    "certificate": {
+      "routes": [],
+      "coverage": "0/30",
+      "status": "not published",
+      "browser_instructions": "Not on the site's product pages.",
+      "verify": "value present and belongs to this product",
+      "pitfalls": [],
+      "not_available_when": "all products"
+    },
+    "sds": {
+      "routes": [],
+      "coverage": "0/30",
+      "status": "not published",
+      "browser_instructions": "Not on the site's product pages.",
+      "verify": "value present and belongs to this product",
+      "pitfalls": [],
+      "not_available_when": "all products"
+    },
+    "catalog": {
+      "routes": [
+        {
+          "type": "css",
+          "how": "div[data-moda-doc=\"Product Guide\"] a@href",
+          "proof": "11/30 + 4/20 (site_survey check --cache-only)",
+          "status": "partial",
+          "examples": [],
+          "label_variants": [
+            "Product Guide"
+          ]
+        }
+      ],
+      "coverage": "15/50",
+      "status": "partial",
+      "browser_instructions": "Document bar under the intro: icon links labelled \"Product Guide\", \"Specs\", \"Installs\", \"LED Data\", \"IES\", \"Revit\", \"CAD\", \"Video\", \"Compatibility\". Layout is absolute (Wix): the label sits under its icon, DOM order does not pair them; pair by position. An icon with href = the document; an icon without href opens a Wix lightbox listing several PDFs (e.g. ELV / 0-10V, or 2700K..4000K): click it, read every link in [role=dialog], press Escape. Capture writes each into a hidden <div data-moda-doc=\"<label>\" data-moda-source=\"link|lightbox\"> (browser capture annotation, G6 stopgap). catalog = links of \"Product Guide\" (only Cove/Graze/Mini templates have it).",
+      "verify": "value present and belongs to this product",
+      "pitfalls": [],
+      "not_available_when": "flex, superneon, modaflex, 3D flex pages have no Product Guide icon"
+    },
+    "lifecycle": {
+      "routes": [],
+      "coverage": "0/30",
+      "status": "not published",
+      "browser_instructions": "Not on the site's product pages.",
+      "verify": "value present and belongs to this product",
+      "pitfalls": [],
+      "not_available_when": "all products"
+    },
+    "children": {
+      "routes": [],
+      "coverage": "0/30",
+      "status": "not published",
+      "browser_instructions": "Not on the site's product pages.",
+      "verify": "every child code has its own row/page (family_explode)",
+      "pitfalls": [],
+      "not_available_when": "all products"
+    },
+    "etim": {
+      "routes": [],
+      "coverage": "0/30",
+      "status": "not published",
+      "browser_instructions": "Not on the site's product pages.",
+      "verify": "value present and belongs to this product",
+      "pitfalls": [],
+      "not_available_when": "all products"
+    }
+  },
+  "rules": [
+    "Never compose or guess a URL: every value comes from a listed route or the browser instructions.",
+    "A route below 90% of the sample is partial: try the next route, then the browser instructions, then record not_available_when."
+  ],
+  "sample_urls": [
+    "https://www.modalight.com/minicovecolorchanging",
+    "https://www.modalight.com/aquaedgeexterior",
+    "https://www.modalight.com/graze-ext-white",
+    "https://www.modalight.com/modacovewhitelight",
+    "https://www.modalight.com/modacovecolorchanging",
+    "https://www.modalight.com/miniaquaflexwhitelight",
+    "https://www.modalight.com/grazeexteriordynamicwhite",
+    "https://www.modalight.com/ministarflex",
+    "https://www.modalight.com/mfnano-tfamber-vertical",
+    "https://www.modalight.com/starflex",
+    "https://www.modalight.com/ecoflex",
+    "https://www.modalight.com/modacovestaticcolor",
+    "https://www.modalight.com/copy-of-asymmetricint-colorchanging",
+    "https://www.modalight.com/grazedynamicwhite",
+    "https://www.modalight.com/superneonxdomestaticcolor",
+    "https://www.modalight.com/asymmetric-wash-ext-colorchanging",
+    "https://www.modalight.com/superfusionflex",
+    "https://www.modalight.com/flatflexrgb",
+    "https://www.modalight.com/narrow-asymmetric-int-white",
+    "https://www.modalight.com/starflexrgb",
+    "https://www.modalight.com/copy-of-new-powerflex-color-changing",
+    "https://www.modalight.com/grazeexteriorstaticcolor",
+    "https://www.modalight.com/superneonedgecolorchanging",
+    "https://www.modalight.com/aquaflexextstaticcolor",
+    "https://www.modalight.com/grazewhitelight",
+    "https://www.modalight.com/minigrazewhitelight",
+    "https://www.modalight.com/superneonxflatstaticcolor",
+    "https://www.modalight.com/superneonxflatwhitelight",
+    "https://www.modalight.com/minicoveglowdim",
+    "https://www.modalight.com/grazeexteriorwhitelight"
+  ],
+  "survey_note": "2026-12-11 modalight agent: engine survey labelled all 30 pages 'other' (Wix, no JSON-LD/h1); routes hand-written on browser captures (rung 2 for documents built by JS lightboxes). Pages: 97 captured with doc annotations."
+}

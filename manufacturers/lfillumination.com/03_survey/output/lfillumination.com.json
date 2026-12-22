@@ -1,0 +1,320 @@
+{
+ "site": "https://lfillumination.com",
+ "surveyed": "2026-12-11",
+ "sample_size": 30,
+ "fetch_failures": {},
+ "product_url_marker": "",
+ "page_kinds": {
+  "other": 18,
+  "product": 12
+ },
+ "not_product_pages": {
+  "https://lfillumination.com/pnhc-medium-multiples-suspended/p334": "other",
+  "https://lfillumination.com/snhb-small-multiples-surface/p330": "other",
+  "https://lfillumination.com/4-square-plaster-vf3s/p265": "other",
+  "https://lfillumination.com/julrpb-julie-3-pendant/p310": "other",
+  "https://lfillumination.com/tra22d-emma-5-trackhead/p296": "other",
+  "https://lfillumination.com/pnhd-large-multiples-suspended/p335": "other",
+  "https://lfillumination.com/magrpc-maggie-6-long-cylinder/p303": "other",
+  "https://lfillumination.com/tra20-/-tra32-lanie-3-trackhead/p300": "other",
+  "https://lfillumination.com/en-incognito-slot-trimless-drywall-recessed-slot-channel/p446": "other",
+  "https://lfillumination.com/ef-slot-solid-ceiling-recessed-slot-channel/p445": "other",
+  "https://lfillumination.com/lanrpb-lanie-3-pendant/p309": "other",
+  "https://lfillumination.com/ef-slot-trimless-drywall-recessed-slot-channel/p280": "other",
+  "https://lfillumination.com/pnhb-small-multiples-suspended/p333": "other",
+  "https://lfillumination.com/unit-2/p544": "other",
+  "https://lfillumination.com/snhc-medium-multiples-surface/p331": "other",
+  "https://lfillumination.com/msgrpc-maggie-6-short-cylinder/p302": "other",
+  "https://lfillumination.com/ef-straight-edge-asymmetric-led-cove/p432": "other",
+  "https://lfillumination.com/katrpb-kate-3-pendant/p311": "other"
+ },
+ "family_pages": {
+  "count": 0,
+  "of": 12,
+  "examples": {}
+ },
+ "page_type": "server_html (custom PHP, jQuery). Header/name/codes/images in static HTML; the DOWNLOADS column (#resource-links) is rendered by JS from an inline `let attachedFiles = {...}` script, so documents exist only after rendering: captured in the Playwright MCP browser (rung 2) and imported to the cache.",
+ "document_sections_seen": [
+  "DOWNLOADS"
+ ],
+ "site_furniture_documents": [
+  "https://lfillumination.com/files/brochures/LF_Alison_Cylinders_Brochure.pdf",
+  "https://lfillumination.com/files/ies/LF-Alison-IES-Files.zip",
+  "https://lfillumination.com/files/lf-terms-11-26.pdf",
+  "https://lfillumination.com/files/lf_care_and_maintenance.pdf"
+ ],
+ "site_furniture_routes": [
+  {
+   "field": "name",
+   "how": "h1",
+   "value": "PRODUCTS"
+  }
+ ],
+ "fields": {
+  "sku": {
+   "routes": [
+    {
+     "type": "css",
+     "how": ".product-bullets h1, .product-bullets > h2",
+     "proof": "sample 30/30 sel; code 26/30; unseen 20/20 (site_survey check --cache-only, rendered captures)",
+     "status": "partial",
+     "examples": []
+    }
+   ],
+   "coverage": "30/30 sel; code 26/30",
+   "status": "partial",
+   "browser_instructions": "Series/base catalog codes printed in the center column: h1 (CATALOG NUMBER, e.g. \"ALURPBM\", \"MF350\", \"TRA20 / TRA32\") or, when h1 is a size name (VF/SF downlights: \"4\\\" Round Flat\"), the h2 under it (\"8011, 8021, 9011, 9021\", \"VF3S\"). Take the first of the two that is a code (contains a digit, no spaces except comma/slash separators). Orderable full codes only in spec-sheet ordering tables (configurable).",
+   "verify": "equals the code printed on the page heading or spec table, not a page id",
+   "pitfalls": [
+    "h2 on code-h1 pages is a short description (\"Large Multiples Recessed\")",
+    "EF slot/cove pages print no code (\"EF Slot - Trimless Drywall\")"
+   ],
+   "not_available_when": "EF slot/cove and some A/V pages: no code printed",
+   "sku_kind": "series"
+  },
+  "name": {
+   "routes": [
+    {
+     "type": "css",
+     "how": ".product-bullets h1",
+     "proof": "sample 30/30; unseen 20/20 (site_survey check --cache-only, rendered captures)",
+     "status": "proven",
+     "examples": []
+    }
+   ],
+   "coverage": "30/30",
+   "status": "proven",
+   "browser_instructions": "Center column h1 (same text as red header #catalog-no-head). On multiforms/track pages it is the catalog code; the h2 below is the descriptive name.",
+   "verify": "value present and belongs to this product",
+   "pitfalls": [
+    "h1 \"PRODUCTS\" in the page header is site furniture"
+   ],
+   "not_available_when": ""
+  },
+  "category": {
+   "routes": [
+    {
+     "type": "css",
+     "how": "#family-title",
+     "proof": "sample 29/30; unseen 20/20 (site_survey check --cache-only, rendered captures)",
+     "status": "proven",
+     "examples": []
+    }
+   ],
+   "coverage": "29/30",
+   "status": "proven",
+   "browser_instructions": "Red header right-hand bold text: family/series (e.g. \"VF100\", \"ALISON Pendant\", \"MULTIFORMS RECESSED\"). No breadcrumb on the site.",
+   "verify": "the page breadcrumb, without Home/Products",
+   "pitfalls": [],
+   "not_available_when": ""
+  },
+  "image": {
+   "routes": [
+    {
+     "type": "css",
+     "how": "#image-container img@src",
+     "proof": "sample 30/30; unseen 20/20 (site_survey check --cache-only, rendered captures)",
+     "status": "proven",
+     "examples": []
+    }
+   ],
+   "coverage": "30/30",
+   "status": "proven",
+   "browser_instructions": "Left column #image-container img (first = primary); /images/products/*.jpg. Record URL only.",
+   "verify": "a product photo URL, not a logo or placeholder",
+   "pitfalls": [
+    "companion product thumbnails (*.[160x120].jpg) below are other products",
+    "logos lf-logo.svg/deltalight.png"
+   ],
+   "not_available_when": ""
+  },
+  "specs": {
+   "routes": [
+    {
+     "type": "css",
+     "how": ".product-bullets > div",
+     "proof": "sample 30/30; unseen 20/20 (site_survey check --cache-only, rendered captures)",
+     "status": "proven",
+     "examples": []
+    }
+   ],
+   "coverage": "30/30",
+   "status": "proven",
+   "browser_instructions": "Long description under the h2: h3 headings with ul bullets (features, lamp source).",
+   "verify": "value present and belongs to this product",
+   "pitfalls": [
+    "div.figcaptions are COMPANION PRODUCTS tiles, not specs"
+   ],
+   "not_available_when": ""
+  },
+  "spec_sheet": {
+   "routes": [
+    {
+     "type": "css",
+     "how": "#spec-bullets a.resource-link@href",
+     "proof": "sample 30/30; unseen 20/20 (site_survey check --cache-only, rendered captures)",
+     "status": "proven",
+     "examples": []
+    }
+   ],
+   "coverage": "30/30",
+   "status": "proven",
+   "browser_instructions": "DOWNLOADS column > SPECSHEETS list (rendered by JS); /files/specsheets/*.pdf. First = primary; a family page lists several (trim/trimless, LED/MR16).",
+   "verify": "the PDF prints this product's code on a row with ratings (spec_resolve matcher); a family sheet must list this code",
+   "pitfalls": [
+    "the inline attachedFiles JSON holds the same links escaped; never read it"
+   ],
+   "not_available_when": "1/107 (rendered page with no SPEC list)"
+  },
+  "installation": {
+   "routes": [
+    {
+     "type": "css",
+     "how": "#instruction-bullets a.resource-link@href",
+     "proof": "sample 29/30; unseen 18/20 (site_survey check --cache-only, rendered captures)",
+     "status": "proven",
+     "examples": []
+    }
+   ],
+   "coverage": "29/30",
+   "status": "proven",
+   "browser_instructions": "DOWNLOADS > INSTALLATION list; /files/installation/*.pdf.",
+   "verify": "value present and belongs to this product",
+   "pitfalls": [],
+   "not_available_when": "~4% of pages"
+  },
+  "manual": {
+   "routes": [],
+   "coverage": "0/12",
+   "status": "not published",
+   "browser_instructions": "no manual section; installation instructions only",
+   "verify": "value present and belongs to this product",
+   "pitfalls": [],
+   "not_available_when": "all"
+  },
+  "drawing_cad": {
+   "routes": [
+    {
+     "type": "css",
+     "how": "#ies-bullets a.resource-link@href",
+     "proof": "sample 23/30; unseen 19/20 (site_survey check --cache-only, rendered captures)",
+     "status": "partial",
+     "examples": []
+    }
+   ],
+   "coverage": "23/30",
+   "status": "partial",
+   "browser_instructions": "DOWNLOADS > PHOTOMETRY list: IES zip (/files/ies/*.zip). Photometry, not CAD; record as photometry.",
+   "verify": "value present and belongs to this product",
+   "pitfalls": [],
+   "not_available_when": "~18% of pages"
+  },
+  "certificate": {
+   "routes": [
+    {
+     "type": "css",
+     "how": "#report-bullets a.resource-link@href",
+     "proof": "sample 0/30 (1/20 unseen); unseen 1/20 (site_survey check --cache-only, rendered captures)",
+     "status": "partial",
+     "examples": []
+    }
+   ],
+   "coverage": "0/30 (1/20 unseen)",
+   "status": "partial",
+   "browser_instructions": "DOWNLOADS > REPORTS list: LM-79 test reports.",
+   "verify": "value present and belongs to this product",
+   "pitfalls": [],
+   "not_available_when": "~88% of pages"
+  },
+  "sds": {
+   "routes": [],
+   "coverage": "0/12",
+   "status": "not published",
+   "browser_instructions": "not published",
+   "verify": "value present and belongs to this product",
+   "pitfalls": [],
+   "not_available_when": "all"
+  },
+  "catalog": {
+   "routes": [
+    {
+     "type": "css",
+     "how": "#brochure-bullets a.resource-link@href",
+     "proof": "sample 9/30; unseen 2/20 (site_survey check --cache-only, rendered captures)",
+     "status": "partial",
+     "examples": []
+    }
+   ],
+   "coverage": "9/30",
+   "status": "partial",
+   "browser_instructions": "DOWNLOADS > BROCHURES list.",
+   "verify": "value present and belongs to this product",
+   "pitfalls": [],
+   "not_available_when": "~82% of pages"
+  },
+  "lifecycle": {
+   "routes": [],
+   "coverage": "0/12",
+   "status": "not published",
+   "browser_instructions": "no status badge; retired products 302 to home (02 dead-urls.txt)",
+   "verify": "value present and belongs to this product",
+   "pitfalls": [],
+   "not_available_when": "all"
+  },
+  "children": {
+   "routes": [],
+   "coverage": "0/12",
+   "status": "not published",
+   "browser_instructions": "configurable families: codes only in spec-sheet ordering tables",
+   "verify": "every child code has its own row/page (family_explode)",
+   "pitfalls": [],
+   "not_available_when": "all"
+  },
+  "etim": {
+   "routes": [],
+   "coverage": "0/12",
+   "status": "not published",
+   "browser_instructions": "no ETIM code on pages",
+   "verify": "value present and belongs to this product",
+   "pitfalls": [],
+   "not_available_when": "all"
+  }
+ },
+ "rules": [
+  "Never compose or guess a URL: every value comes from a listed route or the browser instructions.",
+  "A route below 90% of the sample is partial: try the next route, then the browser instructions, then record not_available_when."
+ ],
+ "sample_urls": [
+  "https://lfillumination.com/pnhc-medium-multiples-suspended/p334",
+  "https://lfillumination.com/track-20-amp-1-or-2-circuit/p301",
+  "https://lfillumination.com/snhb-small-multiples-surface/p330",
+  "https://lfillumination.com/4-square-plaster-vf3s/p265",
+  "https://lfillumination.com/julrpb-julie-3-pendant/p310",
+  "https://lfillumination.com/tra22d-emma-5-trackhead/p296",
+  "https://lfillumination.com/tra21b-kate-3-cylinder/p305",
+  "https://lfillumination.com/pnhd-large-multiples-suspended/p335",
+  "https://lfillumination.com/magrpc-maggie-6-long-cylinder/p303",
+  "https://lfillumination.com/tra20-/-tra32-lanie-3-trackhead/p300",
+  "https://lfillumination.com/patient-exam-fixture/p551",
+  "https://lfillumination.com/tra33ar-alison-1-5-mini-surface-cylinder/p489",
+  "https://lfillumination.com/en-incognito-slot-trimless-drywall-recessed-slot-channel/p446",
+  "https://lfillumination.com/tra34bs-alison-2-4-small-pendant-trimless-cylinder/p512",
+  "https://lfillumination.com/ef-slot-solid-ceiling-recessed-slot-channel/p445",
+  "https://lfillumination.com/lanrpb-lanie-3-pendant/p309",
+  "https://lfillumination.com/tra33bm-alison-2-4-small-surface-cylinder/p498",
+  "https://lfillumination.com/ef-knife-edge-knife-edge-cove/p442",
+  "https://lfillumination.com/tra34by-alison-2-4-small-track-mount-pendant/p502",
+  "https://lfillumination.com/ef-slot-trimless-drywall-recessed-slot-channel/p280",
+  "https://lfillumination.com/tra33by-alison-2-4-small-trackhead/p491",
+  "https://lfillumination.com/alurpbm-alison-2-4-tall-pendant-cylinder/p501",
+  "https://lfillumination.com/pnhb-small-multiples-suspended/p333",
+  "https://lfillumination.com/unit-2/p544",
+  "https://lfillumination.com/snhc-medium-multiples-surface/p331",
+  "https://lfillumination.com/msgrpc-maggie-6-short-cylinder/p302",
+  "https://lfillumination.com/ef-straight-edge-asymmetric-led-cove/p432",
+  "https://lfillumination.com/julie-tra19b-julie-3-led-track-lighting-fixture/p291",
+  "https://lfillumination.com/katrpb-kate-3-pendant/p311",
+  "https://lfillumination.com/tra33bs-alison-2-4-small-surface-cylinder/p500"
+ ],
+ "page_kinds_note": "Engine classed 18/30 as \"other\" (no JSON-LD/sku markers); all 30 are /<slug>/p<id> product pages with .product-bullets h1 + #spec-bullets (hand check below)."
+}

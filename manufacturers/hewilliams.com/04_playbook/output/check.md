@@ -1,0 +1,1 @@
+pass (playbook = 06_run/output/lighting-capture/capture.js: fetch-based; spec = #spec-sheets, install = #instruction-sheets (/instruction/*.pdf), catalog = #literature (/brochure/), IES = #ies zips, certificate = not published (logo badges only, recorded as badges))

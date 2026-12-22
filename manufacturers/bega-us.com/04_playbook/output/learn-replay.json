@@ -1,0 +1,888 @@
+{
+ "report": {
+  "site": "https://www.bega-us.com",
+  "pages": 10,
+  "unmatched_pages": [],
+  "variants": {
+   "article": {
+    "pages": 10,
+    "fields": {
+     "sku": "10/10",
+     "name": "10/10",
+     "category": "10/10",
+     "description": "10/10",
+     "image": "10/10",
+     "specs": "7/10",
+     "spec_sheet": "8/10",
+     "installation": "8/10",
+     "drawing_cad": "6/10",
+     "certificate": "1/10"
+    }
+   }
+  },
+  "failing": {
+   "article.specs": [
+    {
+     "page": "https://www.bega-us.com/categories/controls/connectors/805001-air-connector/71262",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    },
+    {
+     "page": "https://www.bega-us.com/categories/exterior/accessories/175053--base-cover/19602",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    },
+    {
+     "page": "https://www.bega-us.com/categories/exterior/accessories/300w-for-use-with-12v-ac-luminaires-175003/536",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    }
+   ],
+   "article.drawing_cad": [
+    {
+     "page": "https://www.bega-us.com/categories/controls/connectors/805001-air-connector/71262",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    },
+    {
+     "page": "https://www.bega-us.com/categories/controls/connectors/805004-dali-2-connector/71209-ee",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    },
+    {
+     "page": "https://www.bega-us.com/categories/exterior/accessories/180-175040/71118",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    }
+   ],
+   "article.certificate": [
+    {
+     "page": "https://www.bega-us.com/categories/controls/connectors/805001-air-connector/71262",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    },
+    {
+     "page": "https://www.bega-us.com/categories/controls/connectors/805004-dali-2-connector/71209-ee",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    },
+    {
+     "page": "https://www.bega-us.com/categories/exterior/accessories/175053--base-cover/19602",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    }
+   ],
+   "article.installation": [
+    {
+     "page": "https://www.bega-us.com/categories/exterior/accessories/175053--base-cover/19602",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    },
+    {
+     "page": "https://www.bega-us.com/categories/exterior/accessories/180-175040/71118",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    }
+   ],
+   "article.spec_sheet": [
+    {
+     "page": "https://www.bega-us.com/categories/exterior/accessories/180-175040/71118",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    },
+    {
+     "page": "https://www.bega-us.com/categories/exterior/accessories/360-175039/79831",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    }
+   ]
+  },
+  "missing_instructions": [],
+  "html_only": true,
+  "page_and_robots_requests": 0,
+  "stopped": "",
+  "unattempted": 0,
+  "families": {},
+  "parts_with_parent": 0,
+  "spec_sources": {
+   "linked_spec_sheet_unproven": 8,
+   "none": 2
+  }
+ },
+ "results": [
+  {
+   "url": "https://www.bega-us.com/categories/controls/connectors/805001-air-connector/71262",
+   "variant": "article",
+   "children_kind": null,
+   "fields": {
+    "sku": [
+     "71 262"
+    ],
+    "name": [
+     "Air Connector"
+    ],
+    "category": [
+     "BEGA",
+     "Controls",
+     "Connectors"
+    ],
+    "description": [
+     "This Air Connector comes in an exterior rated housing for wall mounted applications. Control up to 20 DALI-2 operating devices including luminaires or sensors. The Air Connector requires line voltage power input and receives a wired DALI-2 group connection. All configuration and control of this device communicates with the BEGA Connect Cloud via a Narrow Band IoT wireless connection.",
+     "All BEGA standard finishes are matte, textured powder coat with minimum 3 mil thickness. BEGA Unidure® finish provides superior fade protection in Black, Bronze, and Silver. BEGA standard White is a super durable polyester powder. Optionally available RAL, custom, and premium colors provided in polyester powder and/or liquid paint.",
+     "NRTL listed to North American Standards, suitable for wet locations",
+     "IP 66"
+    ],
+    "image": [
+     "https://bega-cencloud.s3.us-east-2.amazonaws.com/userfiles/images/PR_71262_S_01.jpg"
+    ],
+    "specs": [],
+    "spec_sheet": [
+     "https://bega-cencloud.s3.us-east-2.amazonaws.com/userfiles/files/71262_BEGA_Spec.pdf"
+    ],
+    "installation": [
+     "https://bega-cencloud.s3.us-east-2.amazonaws.com/userfiles/files/71262_BEGA_Install.pdf"
+    ],
+    "drawing_cad": [],
+    "certificate": []
+   },
+   "trace": {
+    "sku": [
+     "read ok"
+    ],
+    "name": [
+     "read ok"
+    ],
+    "category": [
+     "read ok"
+    ],
+    "description": [
+     "read ok"
+    ],
+    "image": [
+     "read ok"
+    ],
+    "specs": [
+     "read FAIL no matching HTML value"
+    ],
+    "spec_sheet": [
+     "read ok"
+    ],
+    "installation": [
+     "read ok"
+    ],
+    "drawing_cad": [
+     "read FAIL no matching HTML value"
+    ],
+    "certificate": [
+     "read FAIL no matching HTML value"
+    ]
+   },
+   "spec_source": {
+    "source": "linked_spec_sheet_unproven",
+    "url": "https://bega-cencloud.s3.us-east-2.amazonaws.com/userfiles/files/71262_BEGA_Spec.pdf"
+   }
+  },
+  {
+   "url": "https://www.bega-us.com/categories/controls/connectors/805004-dali-2-connector/71209-ee",
+   "variant": "article",
+   "children_kind": null,
+   "fields": {
+    "sku": [
+     "71 209-EE"
+    ],
+    "name": [
+     "DALI-2 Connector"
+    ],
+    "category": [
+     "BEGA",
+     "Controls",
+     "Connectors"
+    ],
+    "description": [
+     "This electrical enclosure includes up to four DALI-2 Connectors pre-installed on DIN rails, compatible with BEGA Connect. Provided with one connector unless more are specified as an option at time of order. Control up to 64 DALI-2 operating devices per connector, including luminaires or sensors."
+    ],
+    "image": [
+     "https://bega-cencloud.s3.us-east-2.amazonaws.com/userfiles/images/PR_71209-EE_S_01.jpg"
+    ],
+    "specs": [
+     "/1 - Electrical enclosure with (1) DALI-2 Connector",
+     "/2 - Electrical enclosure with (2) DALI-2 Connectors",
+     "/3 - Electrical enclosure with (3) DALI-2 Connectors",
+     "/4 - Electrical enclosure with (4) DALI-2 Connectors"
+    ],
+    "spec_sheet": [
+     "https://bega-cencloud.s3.us-east-2.amazonaws.com/userfiles/files/71209-EE_BEGA_Spec.pdf"
+    ],
+    "installation": [
+     "https://bega-cencloud.s3.us-east-2.amazonaws.com/userfiles/files/71209-EE_BEGA_Install.pdf"
+    ],
+    "drawing_cad": [],
+    "certificate": []
+   },
+   "trace": {
+    "sku": [
+     "read ok"
+    ],
+    "name": [
+     "read ok"
+    ],
+    "category": [
+     "read ok"
+    ],
+    "description": [
+     "read ok"
+    ],
+    "image": [
+     "read ok"
+    ],
+    "specs": [
+     "read ok"
+    ],
+    "spec_sheet": [
+     "read ok"
+    ],
+    "installation": [
+     "read ok"
+    ],
+    "drawing_cad": [
+     "read FAIL no matching HTML value"
+    ],
+    "certificate": [
+     "read FAIL no matching HTML value"
+    ]
+   },
+   "spec_source": {
+    "source": "linked_spec_sheet_unproven",
+    "url": "https://bega-cencloud.s3.us-east-2.amazonaws.com/userfiles/files/71209-EE_BEGA_Spec.pdf"
+   }
+  },
+  {
+   "url": "https://www.bega-us.com/categories/exterior/accessories/175053--base-cover/19602",
+   "variant": "article",
+   "children_kind": null,
+   "fields": {
+    "sku": [
+     "19 602"
+    ],
+    "name": [
+     "Base cover"
+    ],
+    "category": [
+     "BEGA",
+     "Exterior",
+     "Accessories"
+    ],
+    "description": [
+     "Two-piece round pole base cover for use with poles with 4\" bottom diameter.",
+     "All BEGA standard finishes are matte, textured powder coat with minimum 3 mil thickness. BEGA Unidure® finish provides superior fade protection in Black, Bronze, and Silver. BEGA standard White is a super durable polyester powder. Optionally available RAL, custom, and premium colors provided in polyester powder and/or liquid paint."
+    ],
+    "image": [
+     "https://bega-cencloud.s3.us-east-2.amazonaws.com/userfiles/images/PR_19602_S_01.jpg"
+    ],
+    "specs": [],
+    "spec_sheet": [
+     "https://bega-cencloud.s3.us-east-2.amazonaws.com/userfiles/files/19602_BEGA_Spec.pdf"
+    ],
+    "installation": [],
+    "drawing_cad": [
+     "https://bega-cencloud.s3.us-east-2.amazonaws.com/userfiles/files/19602_BEGA_Submittal.DXF"
+    ],
+    "certificate": []
+   },
+   "trace": {
+    "sku": [
+     "read ok"
+    ],
+    "name": [
+     "read ok"
+    ],
+    "category": [
+     "read ok"
+    ],
+    "description": [
+     "read ok"
+    ],
+    "image": [
+     "read ok"
+    ],
+    "specs": [
+     "read FAIL no matching HTML value"
+    ],
+    "spec_sheet": [
+     "read ok"
+    ],
+    "installation": [
+     "read FAIL no matching HTML value"
+    ],
+    "drawing_cad": [
+     "read ok"
+    ],
+    "certificate": [
+     "read FAIL no matching HTML value"
+    ]
+   },
+   "spec_source": {
+    "source": "linked_spec_sheet_unproven",
+    "url": "https://bega-cencloud.s3.us-east-2.amazonaws.com/userfiles/files/19602_BEGA_Spec.pdf"
+   }
+  },
+  {
+   "url": "https://www.bega-us.com/categories/exterior/accessories/180-175040/71118",
+   "variant": "article",
+   "children_kind": null,
+   "fields": {
+    "sku": [
+     "71 118"
+    ],
+    "name": [
+     "Glare shield"
+    ],
+    "category": [
+     "BEGA",
+     "Exterior",
+     "Accessories"
+    ],
+    "description": [
+     "180° glare shield designed for attachment to floodlights to reduce glare and limit spill light.",
+     "All BEGA standard finishes are matte, textured powder coat with minimum 3 mil thickness. BEGA Unidure® finish provides superior fade protection in Black, Bronze, and Silver. BEGA standard White is a super durable polyester powder. Optionally available RAL, custom, and premium colors provided in polyester powder and/or liquid paint."
+    ],
+    "image": [
+     "https://bega-cencloud.s3.us-east-2.amazonaws.com/userfiles/images/PR_175040_S_01.jpg"
+    ],
+    "specs": [
+     "CUS - Custom finish",
+     "MGU - Marine grade undercoat",
+     "NTB - Natural bronze (premium finish)",
+     "RAL - RAL Classic, matte finish"
+    ],
+    "spec_sheet": [],
+    "installation": [],
+    "drawing_cad": [],
+    "certificate": []
+   },
+   "trace": {
+    "sku": [
+     "read ok"
+    ],
+    "name": [
+     "read ok"
+    ],
+    "category": [
+     "read ok"
+    ],
+    "description": [
+     "read ok"
+    ],
+    "image": [
+     "read ok"
+    ],
+    "specs": [
+     "read ok"
+    ],
+    "spec_sheet": [
+     "read FAIL no matching HTML value"
+    ],
+    "installation": [
+     "read FAIL no matching HTML value"
+    ],
+    "drawing_cad": [
+     "read FAIL no matching HTML value"
+    ],
+    "certificate": [
+     "read FAIL no matching HTML value"
+    ]
+   }
+  },
+  {
+   "url": "https://www.bega-us.com/categories/exterior/accessories/300w-for-use-with-12v-ac-luminaires-175003/536",
+   "variant": "article",
+   "children_kind": null,
+   "fields": {
+    "sku": [
+     "53 6"
+    ],
+    "name": [
+     "Low voltage magnetic transformer"
+    ],
+    "category": [
+     "BEGA",
+     "Exterior",
+     "Accessories"
+    ],
+    "description": [
+     "Remote low voltage transformer for use with BEGA home and garden 12V AC luminaires.\n18 ga. stainless steel NEMA 3R case, timer and photocell ready (by others). Provided with six foot primary cord and comes with mandatory secondary protection.\nPrimary voltage 120V AC only, 3A maximum.\nProvided with 12,13, 14 and 15V AC output taps."
+    ],
+    "image": [
+     "https://bega-cencloud.s3.us-east-2.amazonaws.com/userfiles/images/PR_536_S_01.jpg"
+    ],
+    "specs": [],
+    "spec_sheet": [
+     "https://bega-cencloud.s3.us-east-2.amazonaws.com/userfiles/files/536_BEGA_Spec.pdf"
+    ],
+    "installation": [
+     "https://bega-cencloud.s3.us-east-2.amazonaws.com/userfiles/files/536_BEGA_Install.pdf"
+    ],
+    "drawing_cad": [
+     "https://bega-cencloud.s3.us-east-2.amazonaws.com/userfiles/files/536_BEGA_Submittal.dxf"
+    ],
+    "certificate": [
+     "https://bega-cencloud.s3.us-east-2.amazonaws.com/userfiles/files/EPD Magnetic Transformer,pdf"
+    ]
+   },
+   "trace": {
+    "sku": [
+     "read ok"
+    ],
+    "name": [
+     "read ok"
+    ],
+    "category": [
+     "read ok"
+    ],
+    "description": [
+     "read ok"
+    ],
+    "image": [
+     "read ok"
+    ],
+    "specs": [
+     "read FAIL no matching HTML value"
+    ],
+    "spec_sheet": [
+     "read ok"
+    ],
+    "installation": [
+     "read ok"
+    ],
+    "drawing_cad": [
+     "read ok"
+    ],
+    "certificate": [
+     "read ok"
+    ]
+   },
+   "spec_source": {
+    "source": "linked_spec_sheet_unproven",
+    "url": "https://bega-cencloud.s3.us-east-2.amazonaws.com/userfiles/files/536_BEGA_Spec.pdf"
+   }
+  },
+  {
+   "url": "https://www.bega-us.com/categories/exterior/accessories/360-175039/79831",
+   "variant": "article",
+   "children_kind": null,
+   "fields": {
+    "sku": [
+     "79 831"
+    ],
+    "name": [
+     "Glare shield"
+    ],
+    "category": [
+     "BEGA",
+     "Exterior",
+     "Accessories"
+    ],
+    "description": [
+     "360° glare shield designed for attachment to floodlights to reduce glare and limit spill light.",
+     "All BEGA standard finishes are matte, textured powder coat with minimum 3 mil thickness. BEGA Unidure® finish provides superior fade protection in Black, Bronze, and Silver. BEGA standard White is a super durable polyester powder. Optionally available RAL, custom, and premium colors provided in polyester powder and/or liquid paint."
+    ],
+    "image": [
+     "https://bega-cencloud.s3.us-east-2.amazonaws.com/userfiles/images/PR_79831_S_01.jpg"
+    ],
+    "specs": [
+     "CUS - Custom finish",
+     "MGU - Marine grade undercoat",
+     "NTB - Natural bronze (premium finish)",
+     "RAL - RAL Classic, matte finish"
+    ],
+    "spec_sheet": [],
+    "installation": [
+     "https://bega-cencloud.s3.us-east-2.amazonaws.com/userfiles/files/79831_BEGA_Install.pdf"
+    ],
+    "drawing_cad": [],
+    "certificate": []
+   },
+   "trace": {
+    "sku": [
+     "read ok"
+    ],
+    "name": [
+     "read ok"
+    ],
+    "category": [
+     "read ok"
+    ],
+    "description": [
+     "read ok"
+    ],
+    "image": [
+     "read ok"
+    ],
+    "specs": [
+     "read ok"
+    ],
+    "spec_sheet": [
+     "read FAIL no matching HTML value"
+    ],
+    "installation": [
+     "read ok"
+    ],
+    "drawing_cad": [
+     "read FAIL no matching HTML value"
+    ],
+    "certificate": [
+     "read FAIL no matching HTML value"
+    ]
+   }
+  },
+  {
+   "url": "https://www.bega-us.com/categories/exterior/wall/110102-wall-luminaire/24515",
+   "variant": "article",
+   "children_kind": null,
+   "fields": {
+    "sku": [
+     "24 515"
+    ],
+    "name": [
+     "Wall luminaire"
+    ],
+    "category": [
+     "BEGA",
+     "Exterior",
+     "Wall"
+    ],
+    "description": [
+     "Designed for accent lighting of columns, walls, and facades. The unique distributions in each direction produce an interesting pattern of light on the installation surface. The symmetric very wide beam distribution is ideal for general illumination of pathways and corridors, while the narrow beam distribution highlights architectural features.",
+     "2700K (K27), 3000K (K3), 3500K (K35), 4000K (K4)",
+     "All BEGA standard finishes are matte, textured powder coat with minimum 3 mil thickness. BEGA Unidure® finish provides superior fade protection in Black, Bronze, and Silver. BEGA standard White is a super durable polyester powder. Optionally available RAL, custom, and premium colors provided in polyester powder and/or liquid paint.",
+     "NRTL listed to North American Standards, suitable for wet locations.      BABA/BAA compliant (US projects only).",
+     "IP 65"
+    ],
+    "image": [
+     "https://bega-cencloud.s3.us-east-2.amazonaws.com/userfiles/images/PR_24515_S_01.jpg"
+    ],
+    "specs": [
+     "CUS - Custom finish",
+     "DALI-2 - Enabled for DALI control system",
+     "FSC - Fusing",
+     "MGU - Marine grade undercoat",
+     "NTB - Natural bronze (premium finish)",
+     "RAL - RAL Classic, matte finish"
+    ],
+    "spec_sheet": [
+     "https://bega-cencloud.s3.us-east-2.amazonaws.com/userfiles/files/24515_BEGA_Spec.pdf"
+    ],
+    "installation": [
+     "https://bega-cencloud.s3.us-east-2.amazonaws.com/userfiles/files/24515_BEGA_Install.pdf"
+    ],
+    "drawing_cad": [
+     "https://bega-cencloud.s3.us-east-2.amazonaws.com/userfiles/files/24515_BEGA_IES.zip",
+     "https://bega-cencloud.s3.us-east-2.amazonaws.com/userfiles/files/24515_BEGA_Submittal.DXF",
+     "https://bega-cencloud.s3.us-east-2.amazonaws.com/userfiles/files/24515_BEGA_Revit.rfa"
+    ],
+    "certificate": []
+   },
+   "trace": {
+    "sku": [
+     "read ok"
+    ],
+    "name": [
+     "read ok"
+    ],
+    "category": [
+     "read ok"
+    ],
+    "description": [
+     "read ok"
+    ],
+    "image": [
+     "read ok"
+    ],
+    "specs": [
+     "read ok"
+    ],
+    "spec_sheet": [
+     "read ok"
+    ],
+    "installation": [
+     "read ok"
+    ],
+    "drawing_cad": [
+     "read ok"
+    ],
+    "certificate": [
+     "read FAIL no matching HTML value"
+    ]
+   },
+   "spec_source": {
+    "source": "linked_spec_sheet_unproven",
+    "url": "https://bega-cencloud.s3.us-east-2.amazonaws.com/userfiles/files/24515_BEGA_Spec.pdf"
+   }
+  },
+  {
+   "url": "https://www.bega-us.com/categories/exterior/wall/110108-wall-luminaire/24640",
+   "variant": "article",
+   "children_kind": null,
+   "fields": {
+    "sku": [
+     "24 640"
+    ],
+    "name": [
+     "Wall luminaire"
+    ],
+    "category": [
+     "BEGA",
+     "Exterior",
+     "Wall"
+    ],
+    "description": [
+     "Wall mounted luminaire with light emission from one side and an asymmetrical distribution. Can be arranged individually or in groups to serve a broad range of lighting applications.",
+     "2700K (K27), 3000K (K3), 3500K (K35), 4000K (K4)",
+     "All BEGA standard finishes are matte, textured powder coat with minimum 3 mil thickness. BEGA Unidure® finish provides superior fade protection in Black, Bronze, and Silver. BEGA standard White is a super durable polyester powder. Optionally available RAL, custom, and premium colors provided in polyester powder and/or liquid paint.",
+     "NRTL listed to North American Standards, suitable for wet locations.      BABA/BAA compliant (US projects only).",
+     "IP 65"
+    ],
+    "image": [
+     "https://bega-cencloud.s3.us-east-2.amazonaws.com/userfiles/images/PR_24640_S_01.jpg"
+    ],
+    "specs": [
+     "CUS - Custom finish",
+     "DALI-2 - Enabled for DALI control system",
+     "ELV/TRIAC - Electronic low voltage/TRIAC dimming",
+     "FSC - Fusing",
+     "MGU - Marine grade undercoat",
+     "NTB - Natural bronze (premium finish)",
+     "RAL - RAL Classic, matte finish"
+    ],
+    "spec_sheet": [
+     "https://bega-cencloud.s3.us-east-2.amazonaws.com/userfiles/files/24640_BEGA_Spec.pdf"
+    ],
+    "installation": [
+     "https://bega-cencloud.s3.us-east-2.amazonaws.com/userfiles/files/24640_BEGA_Install.pdf"
+    ],
+    "drawing_cad": [
+     "https://bega-cencloud.s3.us-east-2.amazonaws.com/userfiles/files/24640_BEGA_IES.zip",
+     "https://bega-cencloud.s3.us-east-2.amazonaws.com/userfiles/files/24640_BEGA_Submittal.DXF",
+     "https://bega-cencloud.s3.us-east-2.amazonaws.com/userfiles/files/24640_BEGA_Revit.rfa"
+    ],
+    "certificate": []
+   },
+   "trace": {
+    "sku": [
+     "read ok"
+    ],
+    "name": [
+     "read ok"
+    ],
+    "category": [
+     "read ok"
+    ],
+    "description": [
+     "read ok"
+    ],
+    "image": [
+     "read ok"
+    ],
+    "specs": [
+     "read ok"
+    ],
+    "spec_sheet": [
+     "read ok"
+    ],
+    "installation": [
+     "read ok"
+    ],
+    "drawing_cad": [
+     "read ok"
+    ],
+    "certificate": [
+     "read FAIL no matching HTML value"
+    ]
+   },
+   "spec_source": {
+    "source": "linked_spec_sheet_unproven",
+    "url": "https://bega-cencloud.s3.us-east-2.amazonaws.com/userfiles/files/24640_BEGA_Spec.pdf"
+   }
+  },
+  {
+   "url": "https://www.bega-us.com/categories/exterior/wall/110113-wall-washer/24434",
+   "variant": "article",
+   "children_kind": null,
+   "fields": {
+    "sku": [
+     "24 434"
+    ],
+    "name": [
+     "Wall washer"
+    ],
+    "category": [
+     "BEGA",
+     "Exterior",
+     "Wall"
+    ],
+    "description": [
+     "Luminaire designed with an asymmetrical light distribution for illuminating surfaces adjacent to the installation. Suitable for interior and exterior applications, it directs light precisely onto ceilings, vaults, canopies, or ground surfaces to create indirect lighting effects that accentuate architectural geometry.",
+     "2700K (K27), 3000K (K3), 3500K (K35), 4000K (K4)",
+     "All BEGA standard finishes are matte, textured powder coat with minimum 3 mil thickness. BEGA Unidure® finish provides superior fade protection in Black, Bronze, and Silver. BEGA standard White is a super durable polyester powder. Optionally available RAL, custom, and premium colors provided in polyester powder and/or liquid paint.",
+     "NRTL listed to North American Standards, suitable for wet locations.      BABA/BAA compliant (US projects only).",
+     "IP 65"
+    ],
+    "image": [
+     "https://bega-cencloud.s3.us-east-2.amazonaws.com/userfiles/images/PR_24434_S_01.jpg"
+    ],
+    "specs": [
+     "CUS - Custom finish",
+     "DALI-2 - Enabled for DALI control system",
+     "FSC - Fusing",
+     "MGU - Marine grade undercoat",
+     "NTB - Natural bronze (premium finish)",
+     "RAL - RAL Classic, matte finish"
+    ],
+    "spec_sheet": [
+     "https://bega-cencloud.s3.us-east-2.amazonaws.com/userfiles/files/24434_BEGA_Spec.pdf"
+    ],
+    "installation": [
+     "https://bega-cencloud.s3.us-east-2.amazonaws.com/userfiles/files/24434_BEGA_Install.pdf"
+    ],
+    "drawing_cad": [
+     "https://bega-cencloud.s3.us-east-2.amazonaws.com/userfiles/files/24434_BEGA_IES.zip",
+     "https://bega-cencloud.s3.us-east-2.amazonaws.com/userfiles/files/24434_BEGA_Submittal.DXF",
+     "https://bega-cencloud.s3.us-east-2.amazonaws.com/userfiles/files/24434_BEGA_Revit.rfa"
+    ],
+    "certificate": []
+   },
+   "trace": {
+    "sku": [
+     "read ok"
+    ],
+    "name": [
+     "read ok"
+    ],
+    "category": [
+     "read ok"
+    ],
+    "description": [
+     "read ok"
+    ],
+    "image": [
+     "read ok"
+    ],
+    "specs": [
+     "read ok"
+    ],
+    "spec_sheet": [
+     "read ok"
+    ],
+    "installation": [
+     "read ok"
+    ],
+    "drawing_cad": [
+     "read ok"
+    ],
+    "certificate": [
+     "read FAIL no matching HTML value"
+    ]
+   },
+   "spec_source": {
+    "source": "linked_spec_sheet_unproven",
+    "url": "https://bega-cencloud.s3.us-east-2.amazonaws.com/userfiles/files/24434_BEGA_Spec.pdf"
+   }
+  },
+  {
+   "url": "https://www.bega-us.com/categories/exterior/wall/110114-wall-luminaire/24733",
+   "variant": "article",
+   "children_kind": null,
+   "fields": {
+    "sku": [
+     "24 733"
+    ],
+    "name": [
+     "Wall luminaire"
+    ],
+    "category": [
+     "BEGA",
+     "Exterior",
+     "Wall"
+    ],
+    "description": [
+     "Designed for accent lighting of columns, walls, and façades. The symmetric narrow beam distribution is ideal for highlighting various architectural features and producing patterns of light on the installation surface. Able to be installed with light output upward or downward.",
+     "2700K (K27), 3000K (K3), 3500K (K35), 4000K (K4)",
+     "All BEGA standard finishes are matte, textured powder coat with minimum 3 mil thickness. BEGA Unidure® finish provides superior fade protection in Black, Bronze, and Silver. BEGA standard White is a super durable polyester powder. Optionally available RAL, custom, and premium colors provided in polyester powder and/or liquid paint.",
+     "NRTL listed to North American Standards, suitable for wet locations.      BABA/BAA compliant (US projects only).",
+     "IP 65"
+    ],
+    "image": [
+     "https://bega-cencloud.s3.us-east-2.amazonaws.com/userfiles/images/PR_24733_S_01.jpg"
+    ],
+    "specs": [
+     "CUS - Custom finish",
+     "DALI-2 - Enabled for DALI control system",
+     "MGU - Marine grade undercoat",
+     "NTB - Natural bronze (premium finish)",
+     "RAL - RAL Classic, matte finish"
+    ],
+    "spec_sheet": [
+     "https://bega-cencloud.s3.us-east-2.amazonaws.com/userfiles/files/24733_BEGA_Spec.pdf"
+    ],
+    "installation": [
+     "https://bega-cencloud.s3.us-east-2.amazonaws.com/userfiles/files/24733_BEGA_Install.pdf"
+    ],
+    "drawing_cad": [
+     "https://bega-cencloud.s3.us-east-2.amazonaws.com/userfiles/files/24733_BEGA_IES.zip",
+     "https://bega-cencloud.s3.us-east-2.amazonaws.com/userfiles/files/24733_BEGA_Submittal.DXF",
+     "https://bega-cencloud.s3.us-east-2.amazonaws.com/userfiles/files/24733_BEGA_Revit.rfa"
+    ],
+    "certificate": []
+   },
+   "trace": {
+    "sku": [
+     "read ok"
+    ],
+    "name": [
+     "read ok"
+    ],
+    "category": [
+     "read ok"
+    ],
+    "description": [
+     "read ok"
+    ],
+    "image": [
+     "read ok"
+    ],
+    "specs": [
+     "read ok"
+    ],
+    "spec_sheet": [
+     "read ok"
+    ],
+    "installation": [
+     "read ok"
+    ],
+    "drawing_cad": [
+     "read ok"
+    ],
+    "certificate": [
+     "read FAIL no matching HTML value"
+    ]
+   },
+   "spec_source": {
+    "source": "linked_spec_sheet_unproven",
+    "url": "https://bega-cencloud.s3.us-east-2.amazonaws.com/userfiles/files/24733_BEGA_Spec.pdf"
+   }
+  }
+ ]
+}

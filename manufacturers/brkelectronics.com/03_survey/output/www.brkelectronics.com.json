@@ -1,0 +1,434 @@
+{
+  "site": "https://www.brkelectronics.com",
+  "surveyed": "2026-12-11",
+  "sample_size": 30,
+  "fetch_failures": {},
+  "product_url_marker": "/products/",
+  "page_kinds": {
+    "product": 30
+  },
+  "not_product_pages": {},
+  "family_pages": {
+    "count": 0,
+    "of": 30,
+    "examples": {}
+  },
+  "page_type": "server_html",
+  "document_sections_seen": [
+    "SUPPORT",
+    "RESOURCES",
+    "Specifications",
+    "Resources",
+    "Slim Profile Design",
+    "Hassle-Free Installation",
+    "Easy To Install Hardwire Alarm",
+    "Easy Installation"
+  ],
+  "site_furniture_documents": [],
+  "site_furniture_routes": [],
+  "fields": {
+    "sku": {
+      "routes": [
+        {
+          "type": "json_ld",
+          "how": "Product.sku",
+          "proof": "30/30",
+          "status": "proven",
+          "examples": [
+            {
+              "page": "https://www.brkelectronics.com/products/smi100-ac-brk-hardwire-interconnect-smoke-alarm-with-battery-backup",
+              "value": "1046835"
+            },
+            {
+              "page": "https://www.brkelectronics.com/products/smco200-brk-battery-operated-combination-smoke-carbon-monoxide-alarm",
+              "value": "1046794"
+            },
+            {
+              "page": "https://www.brkelectronics.com/products/sc610-10-year-sealed-battery-smoke-co-alarm",
+              "value": "SC610"
+            }
+          ]
+        },
+        {
+          "type": "page_state",
+          "how": "embedded JSON key \"sku\"",
+          "proof": "30/30",
+          "status": "proven",
+          "examples": [
+            {
+              "page": "https://www.brkelectronics.com/products/smi100-ac-brk-hardwire-interconnect-smoke-alarm-with-battery-backup",
+              "value": "1046835"
+            },
+            {
+              "page": "https://www.brkelectronics.com/products/smco200-brk-battery-operated-combination-smoke-carbon-monoxide-alarm",
+              "value": "1046794"
+            },
+            {
+              "page": "https://www.brkelectronics.com/products/sc610-10-year-sealed-battery-smoke-co-alarm",
+              "value": "SC610"
+            }
+          ]
+        },
+        {
+          "type": "page_state",
+          "how": "embedded JSON key \"mpn\"",
+          "proof": "30/30",
+          "status": "proven",
+          "examples": [
+            {
+              "page": "https://www.brkelectronics.com/products/smi100-ac-brk-hardwire-interconnect-smoke-alarm-with-battery-backup",
+              "value": "1046835"
+            },
+            {
+              "page": "https://www.brkelectronics.com/products/smco200-brk-battery-operated-combination-smoke-carbon-monoxide-alarm",
+              "value": "1046794"
+            },
+            {
+              "page": "https://www.brkelectronics.com/products/sc610-10-year-sealed-battery-smoke-co-alarm",
+              "value": "SC610"
+            }
+          ]
+        }
+      ],
+      "coverage": "30/30",
+      "status": "proven",
+      "browser_instructions": "Read the value labeled SKU and compare it to Product.sku in JSON-LD. Some product pages list more than one SKU variant.",
+      "verify": "equals the code printed on the page heading or spec table, not a page id",
+      "pitfalls": [],
+      "not_available_when": ""
+    },
+    "name": {
+      "routes": [
+        {
+          "type": "json_ld",
+          "how": "Product.name",
+          "proof": "30/30",
+          "status": "proven",
+          "examples": [
+            {
+              "page": "https://www.brkelectronics.com/products/smi100-ac-brk-hardwire-interconnect-smoke-alarm-with-battery-backup",
+              "value": "1046845  Interconnectable Ion Smoke Alarm w/Battery Backup BLK | BRK"
+            },
+            {
+              "page": "https://www.brkelectronics.com/products/smco200-brk-battery-operated-combination-smoke-carbon-monoxide-alarm",
+              "value": "1046794 Battery-Operated 2-in-1 Smoke & CO Alarm with Slim Profile Design | BRK"
+            },
+            {
+              "page": "https://www.brkelectronics.com/products/sc610-10-year-sealed-battery-smoke-co-alarm",
+              "value": "BRK 10-Year Smoke & CO Combo Alarm | Sealed Battery"
+            }
+          ]
+        },
+        {
+          "type": "css",
+          "how": "h1",
+          "proof": "30/30",
+          "status": "proven",
+          "examples": [
+            {
+              "page": "https://www.brkelectronics.com/products/smi100-ac-brk-hardwire-interconnect-smoke-alarm-with-battery-backup",
+              "value": "SMI100-AC BRK Hardwire Interconnect Smoke Alarm with Battery Backup"
+            },
+            {
+              "page": "https://www.brkelectronics.com/products/smco200-brk-battery-operated-combination-smoke-carbon-monoxide-alarm",
+              "value": "SMCO200 BRK Battery-Operated Combination Smoke & Carbon Monoxide Alarm"
+            },
+            {
+              "page": "https://www.brkelectronics.com/products/sc610-10-year-sealed-battery-smoke-co-alarm",
+              "value": "SC610 10-year Sealed Battery Smoke & CO Alarm"
+            }
+          ]
+        }
+      ],
+      "coverage": "30/30",
+      "status": "proven",
+      "browser_instructions": "Use the product title in the main product content and Product.name in JSON-LD.",
+      "verify": "value present and belongs to this product",
+      "pitfalls": [],
+      "not_available_when": ""
+    },
+    "category": {
+      "routes": [],
+      "coverage": "0/30",
+      "status": "not published",
+      "browser_instructions": "",
+      "verify": "the page breadcrumb, without Home/Products",
+      "pitfalls": [],
+      "not_available_when": "No usable product-level route was found in the 30 surveyed HTML pages."
+    },
+    "image": {
+      "routes": [
+        {
+          "type": "json_ld",
+          "how": "Product.image",
+          "proof": "30/30",
+          "status": "proven",
+          "examples": [
+            {
+              "page": "https://www.brkelectronics.com/products/smi100-ac-brk-hardwire-interconnect-smoke-alarm-with-battery-backup",
+              "value": "//www.brkelectronics.com/cdn/shop/files/SMI100-AC_c1-6_297d9789-5aae-4ede-8f96-8a0946d1b5ab_1024x1024.jpg?v=1796096534"
+            },
+            {
+              "page": "https://www.brkelectronics.com/products/smco200-brk-battery-operated-combination-smoke-carbon-monoxide-alarm",
+              "value": "//www.brkelectronics.com/cdn/shop/files/SMCO200_c1-6_9fdac7c8-8bc0-4b03-a566-3bd43f63ee9b_1024x1024.jpg?v=1796096484"
+            },
+            {
+              "page": "https://www.brkelectronics.com/products/sc610-10-year-sealed-battery-smoke-co-alarm",
+              "value": "//www.brkelectronics.com/cdn/shop/files/SC610_c1-6_17f67956-23eb-4de2-8ff3-e77d6e737425_1024x1024.jpg?v=1796442254"
+            }
+          ]
+        },
+        {
+          "type": "css",
+          "how": "meta[property=\"og:image\"]@content",
+          "proof": "30/30",
+          "status": "proven",
+          "examples": [
+            {
+              "page": "https://www.brkelectronics.com/products/smi100-ac-brk-hardwire-interconnect-smoke-alarm-with-battery-backup",
+              "value": "http://www.brkelectronics.com/cdn/shop/files/SMI100-AC_c1-6_fd07e2b4-5905-4ea9-b039-458726671f7c.jpg?crop=center&height=1200&v=1796096534&width=1200"
+            },
+            {
+              "page": "https://www.brkelectronics.com/products/smco200-brk-battery-operated-combination-smoke-carbon-monoxide-alarm",
+              "value": "http://www.brkelectronics.com/cdn/shop/files/SMCO200_c1-6_098b18a2-2174-413c-a617-12834fcd0c4b.jpg?crop=center&height=1200&v=1796096484&width=1200"
+            },
+            {
+              "page": "https://www.brkelectronics.com/products/sc610-10-year-sealed-battery-smoke-co-alarm",
+              "value": "http://www.brkelectronics.com/cdn/shop/files/SC610_c1-6.jpg?crop=center&height=1200&v=1796442254&width=1200"
+            }
+          ]
+        }
+      ],
+      "coverage": "30/30",
+      "status": "proven",
+      "browser_instructions": "Use Product.image in JSON-LD and verify that it is the main product gallery image.",
+      "verify": "a product photo URL, not a logo or placeholder",
+      "pitfalls": [],
+      "not_available_when": ""
+    },
+    "specs": {
+      "routes": [
+        {
+          "type": "css",
+          "how": "div.spec-item (label, value)",
+          "proof": "30/30",
+          "status": "proven",
+          "examples": [
+            {
+              "page": "https://www.brkelectronics.com/products/smi100-ac-brk-hardwire-interconnect-smoke-alarm-with-battery-backup",
+              "value": "98 rows"
+            },
+            {
+              "page": "https://www.brkelectronics.com/products/smco200-brk-battery-operated-combination-smoke-carbon-monoxide-alarm",
+              "value": "18 rows"
+            },
+            {
+              "page": "https://www.brkelectronics.com/products/sc610-10-year-sealed-battery-smoke-co-alarm",
+              "value": "11 rows"
+            }
+          ]
+        }
+      ],
+      "coverage": "30/30",
+      "status": "proven",
+      "browser_instructions": "Read each label and value in the product Specifications rows.",
+      "verify": "value present and belongs to this product",
+      "pitfalls": [],
+      "not_available_when": ""
+    },
+    "spec_sheet": {
+      "coverage": "28/30",
+      "status": "partial",
+      "routes": [
+        {
+          "type": "css",
+          "how": ".brk-row.item[data-name*=\"spec sheet\"] .file a[href], .brk-row.item[data-name*=\"specification sheet\"] .file a[href]",
+          "proof": "28/30",
+          "status": "partial"
+        }
+      ],
+      "browser_instructions": "Read the product Downloads row labeled Spec Sheet or Specification Sheet, selecting the English row. Keep the linked URL. A shared sheet needs exact-code proof.",
+      "not_available_when": "No document row with the requested label is published on this product page.",
+      "blind_check": "7/11 live unseen products; nine additional tested URLs returned 404."
+    },
+    "installation": {
+      "coverage": "8/30",
+      "status": "partial",
+      "routes": [
+        {
+          "type": "css",
+          "how": ".brk-row.item[data-name*=\"install instructions\"] .file a[href], .brk-row.item[data-name*=\"installation instructions\"] .file a[href]",
+          "proof": "8/30",
+          "status": "partial"
+        }
+      ],
+      "browser_instructions": "Select a document row whose title says Install Instructions. Some products publish instructions only in a manual.",
+      "not_available_when": "No document row with the requested label is published on this product page."
+    },
+    "manual": {
+      "coverage": "21/30",
+      "status": "partial",
+      "routes": [
+        {
+          "type": "css",
+          "how": ".brk-row.item[data-name*=\"manual\"] .file a[href]",
+          "proof": "21/30",
+          "status": "partial"
+        }
+      ],
+      "browser_instructions": "Use the product Downloads row named User Manual or Owner Manual. Read its link.",
+      "not_available_when": "No document row with the requested label is published on this product page."
+    },
+    "drawing_cad": {
+      "routes": [],
+      "coverage": "0/30",
+      "status": "not published",
+      "browser_instructions": "",
+      "verify": "value present and belongs to this product",
+      "pitfalls": [],
+      "not_available_when": "No usable product-level route was found in the 30 surveyed HTML pages."
+    },
+    "certificate": {
+      "routes": [
+        {
+          "type": "css",
+          "how": "a[href] document link",
+          "proof": "4/30",
+          "status": "partial",
+          "examples": [
+            {
+              "page": "https://www.brkelectronics.com/products/sc7010lblv-brk-120v-ac-dc-smoke-co-combo-alarm-with-10-year-sealed-lithium-battery-backup-voice",
+              "value": "https://digitalassets.resideo.com/damroot/Original\\10014\\SC7010LBLV_ETL-Listing_Card.pdf"
+            },
+            {
+              "page": "https://www.brkelectronics.com/products/pc1210-brk-low-profile-10-year-tamperproof-sealed-lithium-photoelectric-smoke-co-combo-alarm",
+              "value": "https://digitalassets.resideo.com/damroot/Original\\10011\\PC1210_ETL_Listing_Card.pdf"
+            },
+            {
+              "page": "https://www.brkelectronics.com/products/fg205-brk-9v-battery-smoke-alarm",
+              "value": "https://digitalassets.resideo.com/damroot/Original\\10011\\FG250B_ETL_Listing_Card.pdf"
+            }
+          ],
+          "label_variants": [
+            "SC7010LBLV ETL Listing Card",
+            "PC1210 ETL Listing Card",
+            "FG250 ETL Listing Card",
+            "FG250RV ETL Listing Card"
+          ]
+        }
+      ],
+      "coverage": "4/30",
+      "status": "partial",
+      "browser_instructions": "Select certificate or compliance document rows specific to the product.",
+      "verify": "value present and belongs to this product",
+      "pitfalls": [],
+      "not_available_when": ""
+    },
+    "sds": {
+      "routes": [
+        {
+          "type": "css",
+          "how": "a[href] document link",
+          "proof": "3/30",
+          "status": "partial",
+          "examples": [
+            {
+              "page": "https://www.brkelectronics.com/products/fesa5-5-b-c-auto-fire-extinguisher",
+              "value": "https://digitalassets.resideo.com/damroot/Original\\1\\FIRST-ALERT-FX-SDS-BC-171023.pdf"
+            },
+            {
+              "page": "https://www.brkelectronics.com/products/fe10gr-rechargeable-garage-fire-extinguisher-ul-rated-10-b-c",
+              "value": "https://digitalassets.resideo.com/damroot/Original\\1\\FIRST-ALERT-FX-SDS-BC-171023.pdf"
+            },
+            {
+              "page": "https://www.brkelectronics.com/products/fe1a10gr-rechargeable-home-fire-extinguisher-ul-rated-1-a-10-b-c-1",
+              "value": "https://digitalassets.resideo.com/damroot/Original\\1\\FIRST-ALERT-FX-SDS-ABC-171023.pdf"
+            }
+          ],
+          "label_variants": [
+            "Safety Data Sheet for BC Class Fire Extinguisher (English)",
+            "Safety Data Sheet for Class ABC Fire Extinguisher (English)"
+          ]
+        }
+      ],
+      "coverage": "3/30",
+      "status": "partial",
+      "browser_instructions": "Select a Downloads row labeled Safety Data Sheet or SDS and record its link.",
+      "verify": "value present and belongs to this product",
+      "pitfalls": [],
+      "not_available_when": ""
+    },
+    "catalog": {
+      "routes": [],
+      "coverage": "0/30",
+      "status": "not published",
+      "browser_instructions": "",
+      "verify": "value present and belongs to this product",
+      "pitfalls": [],
+      "not_available_when": "No usable product-level route was found in the 30 surveyed HTML pages."
+    },
+    "lifecycle": {
+      "routes": [],
+      "coverage": "0/30",
+      "status": "not published",
+      "browser_instructions": "",
+      "verify": "value present and belongs to this product",
+      "pitfalls": [],
+      "not_available_when": "No usable product-level route was found in the 30 surveyed HTML pages."
+    },
+    "children": {
+      "routes": [],
+      "coverage": "0/30",
+      "status": "partial",
+      "browser_instructions": "Treat multiple Shopify variant SKUs on a product page as variants. Check the product option and compare table for the exact codes.",
+      "verify": "every child code has its own row/page (family_explode)",
+      "pitfalls": [],
+      "not_available_when": "The page publishes a single variant SKU."
+    },
+    "etim": {
+      "routes": [],
+      "coverage": "0/30",
+      "status": "not published",
+      "browser_instructions": "",
+      "verify": "value present and belongs to this product",
+      "pitfalls": [],
+      "not_available_when": "No usable product-level route was found in the 30 surveyed HTML pages."
+    }
+  },
+  "rules": [
+    "Never compose or guess a URL: every value comes from a listed route or the browser instructions.",
+    "A route below 90% of the sample is partial: try the next route, then the browser instructions, then record not_available_when."
+  ],
+  "sample_urls": [
+    "https://www.brkelectronics.com/products/smi100-ac-brk-hardwire-interconnect-smoke-alarm-with-battery-backup",
+    "https://www.brkelectronics.com/products/smco200-brk-battery-operated-combination-smoke-carbon-monoxide-alarm",
+    "https://www.brkelectronics.com/products/sc610-10-year-sealed-battery-smoke-co-alarm",
+    "https://www.brkelectronics.com/products/smco210v-10-year-battery-2-in-1-smoke-carbon-monoxide-alarm-with-voice-alerts",
+    "https://www.brkelectronics.com/products/fesa5-5-b-c-auto-fire-extinguisher",
+    "https://www.brkelectronics.com/products/sc610a-10-year-sealed-battery-smoke-co-alarm",
+    "https://www.brkelectronics.com/products/sc6w10a-hardwire-smoke-co-alarm-with-10-year-battery-backup",
+    "https://www.brkelectronics.com/products/sc6w01-hardwire-smoke-co-alarm-with-aa-battery-backup",
+    "https://www.brkelectronics.com/products/sc7010lblv-brk-120v-ac-dc-smoke-co-combo-alarm-with-10-year-sealed-lithium-battery-backup-voice",
+    "https://www.brkelectronics.com/products/smi105-ac-brk-hardwire-smoke-alarm-with-10-year-battery-backup",
+    "https://www.brkelectronics.com/products/pc1210-brk-low-profile-10-year-tamperproof-sealed-lithium-photoelectric-smoke-co-combo-alarm",
+    "https://www.brkelectronics.com/products/sc6w10-hardwire-smoke-co-alarm-with-10-year-battery-backup",
+    "https://www.brkelectronics.com/products/sa303-9v-battery-smoke-alarm",
+    "https://www.brkelectronics.com/products/smco100v-ac-brk-interconnect-hardwire-combination-smoke-carbon-monoxide-alarm-with-voice-alerts",
+    "https://www.brkelectronics.com/products/fg205-brk-9v-battery-smoke-alarm",
+    "https://www.brkelectronics.com/products/smico105-ac-interconnect-hardwire-combination-smoke-carbon-monoxide-alarm-w-10-year-battery-backup",
+    "https://www.brkelectronics.com/products/smico100-brk-battery-operated-combination-smoke-carbon-monoxide-alarm",
+    "https://www.brkelectronics.com/products/smi110-brk-10-year-battery-smoke-alarm",
+    "https://www.brkelectronics.com/products/smco210-brk-10-year-sealed-battery-combination-smoke-carbon-monoxide-alarm",
+    "https://www.brkelectronics.com/products/smico100-ac-brk-interconnect-hardwire-combination-smoke-carbon-monoxide-alarm",
+    "https://www.brkelectronics.com/products/sc601-battery-powered-smoke-co-alarm",
+    "https://www.brkelectronics.com/products/smi100-brk-battery-operated-smoke-alarm",
+    "https://www.brkelectronics.com/products/smco200v-combo-smoke-co-alarm-w-voice-warning-location",
+    "https://www.brkelectronics.com/products/fg250rv-brk-rv-approved-battery-powered-smoke-alarm",
+    "https://www.brkelectronics.com/products/fe10gr-rechargeable-garage-fire-extinguisher-ul-rated-10-b-c",
+    "https://www.brkelectronics.com/products/fe1a10gr-rechargeable-home-fire-extinguisher-ul-rated-1-a-10-b-c-1",
+    "https://www.brkelectronics.com/products/sc601a-battery-operated-combination-smoke-carbon-monoxide-alarm",
+    "https://www.brkelectronics.com/products/smico110-10-year-batter-2-in-1-smoke-carbon-monoxide-alarm",
+    "https://www.brkelectronics.com/products/sc6w01a-hardwire-smoke-co-alarm-with-aa-battery-backup",
+    "https://www.brkelectronics.com/products/smco500v-interconnect-battery-operated-smoke-carbon-monoxide-alarm"
+  ]
+}

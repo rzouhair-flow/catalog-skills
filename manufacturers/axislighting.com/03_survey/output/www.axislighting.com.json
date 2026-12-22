@@ -1,0 +1,546 @@
+{
+ "site": "https://www.axislighting.com",
+ "surveyed": "2026-12-13",
+ "sample_size": 30,
+ "fetch_failures": {},
+ "product_url_marker": "/products/",
+ "page_kinds": {
+  "product": 30
+ },
+ "not_product_pages": {},
+ "family_pages": {
+  "count": 17,
+  "of": 30,
+  "examples": {
+   "https://www.axislighting.com/products/edge-2-pendant": {
+    "why": "children listed on page",
+    "how": "parts table (child_links)"
+   },
+   "https://www.axislighting.com/products/beam-4-recessed": {
+    "why": "children listed on page",
+    "how": "parts table (child_links)"
+   },
+   "https://www.axislighting.com/products/beam-4-surface": {
+    "why": "children listed on page",
+    "how": "parts table (child_links)"
+   },
+   "https://www.axislighting.com/products/extend-4-surface": {
+    "why": "children listed on page",
+    "how": "parts table (child_links)"
+   },
+   "https://www.axislighting.com/products/beam-6-wall": {
+    "why": "children listed on page",
+    "how": "parts table (child_links)"
+   }
+  }
+ },
+ "page_type": "server_html",
+ "document_sections_seen": [
+  "Get support",
+  "Download All",
+  "Download",
+  "‎ Documents",
+  "Documents",
+  "Edge 2 Pendant — Documentation",
+  "Beam 4 Recessed — Documentation",
+  "Beam 4 Surface — Documentation"
+ ],
+ "site_furniture_documents": [
+  "https://cdn2.axislighting.com/Documentation/Control-Specification/BIOS-SkyBlue-Guide-with-BC-GEN-2-v11-06.12.2021-optimized.pdf",
+  "https://cdn2.axislighting.com/Documentation/Control-Specification/Integrated_Controls_Guide.pdf",
+  "https://cdn2.axislighting.com/Documentation/Related-Documents/BSL10LST_Instruction_Sheet_442294606602_yellow.pdf",
+  "https://cdn2.axislighting.com/Documentation/Related-Documents/Bodine-CSL10T3-installation-instruction.pdf"
+ ],
+ "site_furniture_routes": [
+  {
+   "field": "category",
+   "how": "BreadcrumbList",
+   "value": "Homepage"
+  }
+ ],
+ "fields": {
+  "sku": {
+   "routes": [
+    {
+     "type": "json_ld",
+     "how": "Product.sku",
+     "proof": "30/30",
+     "status": "proven",
+     "examples": [
+      {
+       "page": "https://www.axislighting.com/products/edge-2-pendant",
+       "value": "ED2"
+      },
+      {
+       "page": "https://www.axislighting.com/products/beam-4-recessed",
+       "value": "BBRLED"
+      },
+      {
+       "page": "https://www.axislighting.com/products/beam-4-surface",
+       "value": "TB4SLED"
+      }
+     ]
+    },
+    {
+     "type": "page_state",
+     "how": "embedded JSON key \"sku\"",
+     "proof": "30/30",
+     "status": "proven",
+     "examples": [
+      {
+       "page": "https://www.axislighting.com/products/edge-2-pendant",
+       "value": "ED2"
+      },
+      {
+       "page": "https://www.axislighting.com/products/beam-4-recessed",
+       "value": "BBRLED"
+      },
+      {
+       "page": "https://www.axislighting.com/products/beam-4-surface",
+       "value": "TB4SLED"
+      }
+     ]
+    }
+   ],
+   "coverage": "30/30",
+   "status": "proven",
+   "browser_instructions": "",
+   "verify": "equals the code printed on the page heading or spec table, not a page id",
+   "pitfalls": [],
+   "not_available_when": ""
+  },
+  "name": {
+   "routes": [
+    {
+     "type": "json_ld",
+     "how": "Product.name",
+     "proof": "30/30",
+     "status": "proven",
+     "examples": [
+      {
+       "page": "https://www.axislighting.com/products/edge-2-pendant",
+       "value": "Edge 2 Pendant"
+      },
+      {
+       "page": "https://www.axislighting.com/products/beam-4-recessed",
+       "value": "Beam 4 Recessed"
+      },
+      {
+       "page": "https://www.axislighting.com/products/beam-4-surface",
+       "value": "Beam 4 Surface"
+      }
+     ]
+    }
+   ],
+   "coverage": "30/30",
+   "status": "proven",
+   "browser_instructions": "",
+   "verify": "value present and belongs to this product",
+   "pitfalls": [],
+   "not_available_when": ""
+  },
+  "category": {
+   "routes": [
+    {
+     "type": "json_ld",
+     "how": "BreadcrumbList",
+     "proof": "30/30",
+     "status": "site_furniture",
+     "examples": [
+      {
+       "page": "https://www.axislighting.com/products/edge-2-pendant",
+       "value": "Homepage > Edge 2 Pendant"
+      },
+      {
+       "page": "https://www.axislighting.com/products/beam-4-recessed",
+       "value": "Homepage > Beam 4 Recessed"
+      },
+      {
+       "page": "https://www.axislighting.com/products/beam-4-surface",
+       "value": "Homepage > Beam 4 Surface"
+      }
+     ],
+     "why": "same value on 30/30 products: Homepage"
+    }
+   ],
+   "coverage": "0/30",
+   "status": "not_found_on_sample",
+   "browser_instructions": "",
+   "verify": "the page breadcrumb, without Home/Products",
+   "pitfalls": [],
+   "not_available_when": ""
+  },
+  "image": {
+   "routes": [
+    {
+     "type": "json_ld",
+     "how": "Product.image",
+     "proof": "30/30",
+     "status": "proven",
+     "examples": [
+      {
+       "page": "https://www.axislighting.com/products/edge-2-pendant",
+       "value": "https://cdn2.axislighting.com/image/Products/Product-images/Edge2/Thumbnails/_1200x630_crop_center-center_82_none/THUMB_edge2_pendant_blk.jpg?mtime=1710247673"
+      },
+      {
+       "page": "https://www.axislighting.com/products/beam-4-recessed",
+       "value": "https://cdn2.axislighting.com/image/Products/Product-images/Beam-4/Thumbnails/_1200x630_crop_center-center_82_none/THUMB_beam4_recessed_w.jpg?mtime=1709926701"
+      },
+      {
+       "page": "https://www.axislighting.com/products/beam-4-surface",
+       "value": "https://cdn2.axislighting.com/image/Products/Product-images/Beam-4/Thumbnails/_1200x630_crop_center-center_82_none/THUMB_beam4_surface_blk.jpg?mtime=1709927317"
+      }
+     ]
+    },
+    {
+     "type": "css",
+     "how": "meta[property=\"og:image\"]@content",
+     "proof": "30/30",
+     "status": "proven",
+     "examples": [
+      {
+       "page": "https://www.axislighting.com/products/edge-2-pendant",
+       "value": "https://cdn2.axislighting.com/image/Products/Product-images/Edge2/Thumbnails/_1200x630_crop_center-center_82_none/THUMB_edge2_pendant_blk.jpg?mtime=1710247673"
+      },
+      {
+       "page": "https://www.axislighting.com/products/beam-4-recessed",
+       "value": "https://cdn2.axislighting.com/image/Products/Product-images/Beam-4/Thumbnails/_1200x630_crop_center-center_82_none/THUMB_beam4_recessed_w.jpg?mtime=1709926701"
+      },
+      {
+       "page": "https://www.axislighting.com/products/beam-4-surface",
+       "value": "https://cdn2.axislighting.com/image/Products/Product-images/Beam-4/Thumbnails/_1200x630_crop_center-center_82_none/THUMB_beam4_surface_blk.jpg?mtime=1709927317"
+      }
+     ]
+    }
+   ],
+   "coverage": "30/30",
+   "status": "proven",
+   "browser_instructions": "",
+   "verify": "a product photo URL, not a logo or placeholder",
+   "pitfalls": [],
+   "not_available_when": ""
+  },
+  "specs": {
+   "routes": [],
+   "coverage": "0/30",
+   "status": "not_found_on_sample",
+   "browser_instructions": "",
+   "verify": "value present and belongs to this product",
+   "pitfalls": [],
+   "not_available_when": ""
+  },
+  "spec_sheet": {
+   "routes": [
+    {
+     "type": "css",
+     "how": "a[href] under heading \"specification sheet\"",
+     "proof": "30/30",
+     "status": "proven",
+     "examples": [
+      {
+       "page": "https://www.axislighting.com/products/edge-2-pendant",
+       "value": "https://cdn2.axislighting.com/Documentation/Spec-Sheets/Edge-2/EDGE2.SPEC.pdf"
+      },
+      {
+       "page": "https://www.axislighting.com/products/beam-4-recessed",
+       "value": "https://cdn2.axislighting.com/Documentation/Spec-Sheets/Beam-4/BBR_LED.SPEC.pdf"
+      },
+      {
+       "page": "https://www.axislighting.com/products/beam-4-surface",
+       "value": "https://cdn2.axislighting.com/Documentation/Spec-Sheets/Beam-4/TB4S-LED.SPEC.pdf"
+      }
+     ],
+     "label_variants": [
+      "Open"
+     ]
+    },
+    {
+     "type": "css",
+     "how": "a[href] under heading \"control specification\"",
+     "proof": "8/30",
+     "status": "partial",
+     "examples": [
+      {
+       "page": "https://www.axislighting.com/products/beam-4-recessed",
+       "value": "https://cdn2.axislighting.com/Documentation/Related-Documents/RGBWWS1.SPEC.pdf"
+      },
+      {
+       "page": "https://www.axislighting.com/products/beam-4-surface",
+       "value": "https://cdn2.axislighting.com/Documentation/Related-Documents/RGBWWS1.SPEC.pdf"
+      },
+      {
+       "page": "https://www.axislighting.com/products/extend-4-surface",
+       "value": "https://cdn2.axislighting.com/Documentation/Related-Documents/RGBWWS1.SPEC.pdf"
+      }
+     ],
+     "label_variants": [
+      "Open"
+     ]
+    },
+    {
+     "type": "css",
+     "how": "a[href] under heading \"quickship spec sheet\"",
+     "proof": "6/30",
+     "status": "partial",
+     "examples": [
+      {
+       "page": "https://www.axislighting.com/products/beam-4-recessed",
+       "value": "https://cdn2.axislighting.com/Documentation/Quickship/BBR-LED_QS.SPEC.pdf"
+      },
+      {
+       "page": "https://www.axislighting.com/products/beam-4-surface",
+       "value": "https://cdn2.axislighting.com/Documentation/Quickship/TB4S-LED_QS.SPEC.pdf"
+      },
+      {
+       "page": "https://www.axislighting.com/products/beam-6-wall",
+       "value": "https://cdn2.axislighting.com/Documentation/Quickship/B6W.LED-QS.SPEC.pdf"
+      }
+     ],
+     "label_variants": [
+      "Open"
+     ]
+    },
+    {
+     "type": "css",
+     "how": "a[href*=\"/Brochures/\"]",
+     "proof": "6/30",
+     "status": "partial",
+     "examples": [
+      {
+       "page": "https://www.axislighting.com/products/beam-4-recessed",
+       "value": "https://cdn2.axislighting.com/Documentation/Brochures/Perspectives_1_Architectural_Lighting_Innovations_Brochure.pdf"
+      },
+      {
+       "page": "https://www.axislighting.com/products/beam-4-surface",
+       "value": "https://cdn2.axislighting.com/Documentation/Brochures/Perspectives_1_Architectural_Lighting_Innovations_Brochure.pdf"
+      },
+      {
+       "page": "https://www.axislighting.com/products/sculpt-creative-collection",
+       "value": "https://cdn2.axislighting.com/Documentation/Brochures/Perspectives_2_Architectural_Lighting_Innovations_Brochure.pdf"
+      }
+     ],
+     "label_variants": [
+      "Open"
+     ]
+    }
+   ],
+   "coverage": "30/30",
+   "status": "proven",
+   "browser_instructions": "",
+   "verify": "the PDF prints this product's code on a row with ratings (spec_resolve matcher); a family sheet must list this code",
+   "pitfalls": [],
+   "not_available_when": ""
+  },
+  "installation": {
+   "routes": [
+    {
+     "type": "css",
+     "how": "a[href] under heading \"installation sheet\"",
+     "proof": "29/30",
+     "status": "proven",
+     "examples": [
+      {
+       "page": "https://www.axislighting.com/products/edge-2-pendant",
+       "value": "https://cdn2.axislighting.com/Documentation/Installation-Sheets/Edge-2/EDGE2.PENDANT.INST.pdf"
+      },
+      {
+       "page": "https://www.axislighting.com/products/beam-4-recessed",
+       "value": "https://cdn2.axislighting.com/Documentation/Installation-Sheets/Beam/LED.BEAM.DRIVER.INST.pdf"
+      },
+      {
+       "page": "https://www.axislighting.com/products/beam-4-surface",
+       "value": "https://cdn2.axislighting.com/Documentation/Installation-Sheets/Beam/LED.BEAM.DRIVER.INST.pdf"
+      }
+     ],
+     "label_variants": [
+      "Open"
+     ]
+    }
+   ],
+   "coverage": "29/30",
+   "status": "proven",
+   "browser_instructions": "",
+   "verify": "value present and belongs to this product",
+   "pitfalls": [],
+   "not_available_when": ""
+  },
+  "manual": {
+   "routes": [],
+   "coverage": "0/30",
+   "status": "not_found_on_sample",
+   "browser_instructions": "",
+   "verify": "value present and belongs to this product",
+   "pitfalls": [],
+   "not_available_when": ""
+  },
+  "drawing_cad": {
+   "routes": [
+    {
+     "type": "css",
+     "how": "a[href] under heading \"bim file\"",
+     "proof": "25/30",
+     "status": "partial",
+     "examples": [
+      {
+       "page": "https://www.axislighting.com/products/edge-2-pendant",
+       "value": "https://cdn2.axislighting.com/Documentation/BIM-Files/Edge2/Edge2_Pendant_Axis_Revit.zip"
+      },
+      {
+       "page": "https://www.axislighting.com/products/beam-4-recessed",
+       "value": "https://cdn2.axislighting.com/Documentation/BIM-Files/Beam4/Beam4_Recessed_Vertical_Regressed_Axis_Revit.zip"
+      },
+      {
+       "page": "https://www.axislighting.com/products/beam-4-surface",
+       "value": "https://cdn2.axislighting.com/Documentation/BIM-Files/Beam4/Beam4_Surface_Acrylic_Axis_Revit.zip"
+      }
+     ],
+     "label_variants": [
+      "Open"
+     ]
+    }
+   ],
+   "coverage": "25/30",
+   "status": "partial",
+   "browser_instructions": "",
+   "verify": "value present and belongs to this product",
+   "pitfalls": [],
+   "not_available_when": ""
+  },
+  "certificate": {
+   "routes": [],
+   "coverage": "0/30",
+   "status": "not_found_on_sample",
+   "browser_instructions": "",
+   "verify": "value present and belongs to this product",
+   "pitfalls": [],
+   "not_available_when": ""
+  },
+  "sds": {
+   "routes": [],
+   "coverage": "0/30",
+   "status": "not_found_on_sample",
+   "browser_instructions": "",
+   "verify": "value present and belongs to this product",
+   "pitfalls": [],
+   "not_available_when": ""
+  },
+  "catalog": {
+   "routes": [
+    {
+     "type": "css",
+     "how": "a[href] under heading \"brochure\"",
+     "proof": "22/30",
+     "status": "partial",
+     "examples": [
+      {
+       "page": "https://www.axislighting.com/products/edge-2-pendant",
+       "value": "https://cdn2.axislighting.com/Documentation/Brochures/Edge-2.pdf"
+      },
+      {
+       "page": "https://www.axislighting.com/products/beam-4-recessed",
+       "value": "https://cdn2.axislighting.com/Documentation/Brochures/Axis_QuickShipV10_03_Sep07optimized.pdf"
+      },
+      {
+       "page": "https://www.axislighting.com/products/beam-4-surface",
+       "value": "https://cdn2.axislighting.com/Documentation/Brochures/Axis_QuickShipV10_03_Sep07optimized.pdf"
+      }
+     ],
+     "label_variants": [
+      "Open",
+      "QuickShip+ Catagolue"
+     ]
+    }
+   ],
+   "coverage": "22/30",
+   "status": "partial",
+   "browser_instructions": "",
+   "verify": "value present and belongs to this product",
+   "pitfalls": [],
+   "not_available_when": ""
+  },
+  "lifecycle": {
+   "routes": [],
+   "coverage": "0/30",
+   "status": "not_found_on_sample",
+   "browser_instructions": "",
+   "verify": "value present and belongs to this product",
+   "pitfalls": [],
+   "not_available_when": ""
+  },
+  "children": {
+   "routes": [
+    {
+     "type": "css",
+     "how": "parts table (child_links)",
+     "proof": "17/30",
+     "status": "partial",
+     "examples": [
+      {
+       "page": "https://www.axislighting.com/products/edge-2-pendant",
+       "value": "4 parts"
+      },
+      {
+       "page": "https://www.axislighting.com/products/beam-4-recessed",
+       "value": "8 parts"
+      },
+      {
+       "page": "https://www.axislighting.com/products/beam-4-surface",
+       "value": "8 parts"
+      }
+     ]
+    }
+   ],
+   "coverage": "17/30",
+   "status": "partial",
+   "browser_instructions": "",
+   "verify": "every child code has its own row/page (family_explode)",
+   "pitfalls": [],
+   "not_available_when": ""
+  },
+  "etim": {
+   "routes": [],
+   "coverage": "0/30",
+   "status": "not_found_on_sample",
+   "browser_instructions": "",
+   "verify": "value present and belongs to this product",
+   "pitfalls": [],
+   "not_available_when": ""
+  }
+ },
+ "rules": [
+  "Never compose or guess a URL: every value comes from a listed route or the browser instructions.",
+  "A route below 90% of the sample is partial: try the next route, then the browser instructions, then record not_available_when."
+ ],
+ "sample_urls": [
+  "https://www.axislighting.com/products/edge-2-pendant",
+  "https://www.axislighting.com/products/beam-4-recessed",
+  "https://www.axislighting.com/products/beam-4-surface",
+  "https://www.axislighting.com/products/extend-4-surface",
+  "https://www.axislighting.com/products/elle-surface-balancedcare",
+  "https://www.axislighting.com/products/beam-6-wall",
+  "https://www.axislighting.com/products/glass-orb-monopoint",
+  "https://www.axislighting.com/products/sketch-3-rings",
+  "https://www.axislighting.com/products/beam-2-wall",
+  "https://www.axislighting.com/products/mri-tranquility-droplens-2x2",
+  "https://www.axislighting.com/products/zen-pendant",
+  "https://www.axislighting.com/products/zen-surface",
+  "https://www.axislighting.com/products/sculpt-creative-collection",
+  "https://www.axislighting.com/products/beam-3-recessed",
+  "https://www.axislighting.com/products/beam-3-surface",
+  "https://www.axislighting.com/products/pose-surface",
+  "https://www.axislighting.com/products/day-1x2",
+  "https://www.axislighting.com/products/sketch-2-surface",
+  "https://www.axislighting.com/products/sketch-overbed-surface",
+  "https://www.axislighting.com/products/mini-box-surface",
+  "https://www.axislighting.com/products/extend-4-mullion",
+  "https://www.axislighting.com/products/wet-beam-4-wall",
+  "https://www.axislighting.com/products/mini-box-pendant",
+  "https://www.axislighting.com/products/air-pendant",
+  "https://www.axislighting.com/products/aura-2x2",
+  "https://www.axislighting.com/products/stella-spotlight",
+  "https://www.axislighting.com/products/thread-recessed-framework",
+  "https://www.axislighting.com/products/sculpt-mikrolite-recessed",
+  "https://www.axislighting.com/products/sculpt-perimeter",
+  "https://www.axislighting.com/products/extend-2-patterns-and-forms"
+ ]
+}

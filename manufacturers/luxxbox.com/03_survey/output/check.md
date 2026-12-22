@@ -1,0 +1,2 @@
+pass flagged: sku not published
+rung 1. 3 pages (blade, linea-mesh, kurtain): no code printed. Docs in Downloadable Files checkbox list (input value = URL, label = type), static HTML. Survey image route og:image 14/30 -> hand route img.no-lazy-load; category route was BreadcrumbList = product name (not published). optional site_survey check on 20 (optional-check-20.txt, engine survey routes only, not the playbook): name 20/20, spec_sheet 18/20, installation 13/20, image 5/20 (og route; hand route proved in 04/05).

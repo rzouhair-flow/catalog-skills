@@ -1,0 +1,188 @@
+{
+ "site": "https://www.envisionledlighting.com",
+ "learned": "2026-12-11, envisionledlighting.com sample gap lead agent (fixed proxy, rung 3 browser). Seeded from the lumenpulse playbook (embedded JSON shape). Next.js + DatoCMS: every product record is server-rendered in <script id=\"__NEXT_DATA__\"> (props.pageProps.product.products[0]); the 'Product Attachment' block is client-rendered, so documents are read from that JSON. Walk-through on cached HTML: 2-up-light, 2-uplight-ledrrr, 20d-optic-led-sqm, 24v-electronic-transformer, 2x4-surface-mount-kit-3-height-for-all-panels-and-troffers, 3-gimbal-downlight-snaptrim-line-duplicate1212112 + 25-page survey sample.",
+ "navigation": {
+  "start": [
+   "https://www.envisionledlighting.com/products"
+  ],
+  "product_links": {
+   "do": "read",
+   "css": "a[href*='/products/']",
+   "attr": "href",
+   "all": true
+  },
+  "instructions": "No robots.txt and no sitemap (both 307 -> /404). sample gap scope = the 59 REF product_url values (/products/<slug>). A missing slug answers 307 -> /404 ('Under Construction').",
+  "not_products": [
+   "/products?",
+   "/404"
+  ]
+ },
+ "variants": [
+  {
+   "name": "product",
+   "match": {
+    "css": "script#__NEXT_DATA__",
+    "text": "\"products\":\\[\\{"
+   },
+   "children_kind": null,
+   "fields": {
+    "sku": {
+     "steps": [
+      {
+       "do": "read",
+       "css": "p.mt-3 strong + span"
+      }
+     ],
+     "instructions": "Printed after 'SKU#' under the H1 (p.mt-3: strong 'SKU#' + span). Equals __NEXT_DATA__ products[0].number.",
+     "verify": "equals the code after SKU#",
+     "pitfalls": [
+      "slug is not the SKU (e.g. 3-gimbal-downlight-snaptrim-line-duplicate1212112 = LED-DLJBX-ADJ-3-8W-40K-WH)"
+     ],
+     "not_available_when": "never seen"
+    },
+    "name": {
+     "steps": [
+      {
+       "do": "read",
+       "css": "h1"
+      }
+     ],
+     "instructions": "H1 (h1.heading-3).",
+     "verify": "equals og:title",
+     "pitfalls": [],
+     "not_available_when": "never seen"
+    },
+    "category": {
+     "steps": [
+      {
+       "do": "read",
+       "css": "script#__NEXT_DATA__",
+       "json_select": {
+        "groups": "props.pageProps.product.products",
+        "values": "category.name"
+       }
+      }
+     ],
+     "instructions": "__NEXT_DATA__ products[0].category.name (trailing space in source; trim).",
+     "verify": "a catalog category",
+     "pitfalls": [],
+     "not_available_when": "never seen"
+    },
+    "description": {
+     "steps": [
+      {
+       "do": "read",
+       "css": "script#__NEXT_DATA__",
+       "json_select": {
+        "groups": "props.pageProps.product.products",
+        "values": "description"
+       }
+      }
+     ],
+     "instructions": "__NEXT_DATA__ products[0].description (HTML/markdown text; the Overview tab shows it). Empty string on every sample page = not published. Never use meta/og description: it is the site-wide globalSeo fallback ('Established in 2010, Envision LED LIghting...').",
+     "verify": "text about this product, not the company blurb",
+     "pitfalls": [
+      "meta description = site-wide company blurb"
+     ],
+     "not_available_when": "description '' (all 25 survey pages)"
+    },
+    "image": {
+     "steps": [
+      {
+       "do": "read",
+       "css": "meta[property='og:image']",
+       "attr": "content"
+      }
+     ],
+     "instructions": "og:image = first product photo on www.datocms-assets.com (drop the ?auto=... query when comparing). Record URL only.",
+     "verify": "a product photo, not the logo",
+     "pitfalls": [
+      "datocms favicon in globalSeo"
+     ],
+     "not_available_when": "never seen"
+    },
+    "specs": {
+     "steps": [
+      {
+       "do": "read",
+       "css": "div.text-\\[13px\\] div.flex",
+       "all": true
+      }
+     ],
+     "instructions": "Specifications tab (server-rendered): rows 'Watts: 10W/7.5W/5W', 'Lumens:', 'Voltage:', 'Dimming:', 'IP Rating:', 'Beam:', 'CRI:', 'CCT:', 'Warranty:', 'Size:'. Values 'N/A' mean not applicable.",
+     "verify": "label: value rows",
+     "pitfalls": [
+      "many 'N/A' on accessories"
+     ],
+     "not_available_when": "never seen"
+    },
+    "spec_sheet": {
+     "steps": [
+      {
+       "do": "read",
+       "css": "script#__NEXT_DATA__",
+       "json_select": {
+        "groups": "props.pageProps.product.products",
+        "values": "specSheet.url"
+       }
+      }
+     ],
+     "instructions": "__NEXT_DATA__ products[0].specSheet[].url (www.datocms-assets.com/65469/<id>-<name>.pdf). Shown client-side under 'Product Attachment'. Record the URL, never download.",
+     "verify": "a PDF on datocms-assets for this product line",
+     "pitfalls": [],
+     "not_available_when": "specSheet [] (accessories: optics, trims, joiners, many components)"
+    },
+    "installation": {
+     "steps": [
+      {
+       "do": "read",
+       "css": "script#__NEXT_DATA__",
+       "json_select": {
+        "groups": "props.pageProps.product.products",
+        "values": "installationGuide.url"
+       }
+      }
+     ],
+     "instructions": "__NEXT_DATA__ products[0].installationGuide[].url (PDF).",
+     "verify": "a PDF named *instruction*/*installation*",
+     "pitfalls": [],
+     "not_available_when": "installationGuide []"
+    },
+    "certificate": {
+     "steps": [
+      {
+       "do": "read",
+       "css": "script#__NEXT_DATA__",
+       "json_select": {
+        "groups": "props.pageProps.product.products",
+        "values": "certifications.url"
+       }
+      }
+     ],
+     "instructions": "__NEXT_DATA__ products[0].certifications[] (file objects with url when present). The ETL / feature icons next to the SKU (span[title]) are listing marks, not certificate documents.",
+     "verify": "a certificate/compliance PDF",
+     "pitfalls": [
+      "listing-mark icons are not certificates"
+     ],
+     "not_available_when": "certifications [] (all 25 survey pages)"
+    },
+    "photometry": {
+     "steps": [
+      {
+       "do": "read",
+       "css": "script#__NEXT_DATA__",
+       "json_select": {
+        "groups": "props.pageProps.product.products",
+        "values": "ies.url"
+       }
+      }
+     ],
+     "instructions": "__NEXT_DATA__ products[0].ies.url and iesList[].url (IES files; record only).",
+     "verify": "an .ies link",
+     "pitfalls": [],
+     "not_available_when": "ies null and iesList []"
+    }
+   }
+  }
+ ]
+}

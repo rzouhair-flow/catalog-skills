@@ -1,0 +1,1 @@
+pass (playbook = 06_run/output/lighting-capture/capture.js: goto-based (fetch challenged); spec = Specification Sheets/datasheet; install = Manuals/Mounting/Setup/User Guide; catalog = Marketing/flyer; IES = IES Files; cert = Declaration of Conformity/cert docs + cert logos; site-wide warranty PDF ignored)

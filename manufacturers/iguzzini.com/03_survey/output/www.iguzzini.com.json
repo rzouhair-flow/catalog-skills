@@ -1,0 +1,402 @@
+{
+ "site": "https://www.iguzzini.com",
+ "surveyed": "2026-12-11",
+ "sample_size": 30,
+ "fetch_failures": {},
+ "product_url_marker": "",
+ "page_kinds": {
+  "product": 29,
+  "product_cache_stale": 1
+ },
+ "not_product_pages": {
+  "https://www.iguzzini.com/us/linealuce-47-recessed-integral-rgbw/": "other",
+  "https://www.iguzzini.com/us/allure-small-6/": "other",
+  "https://www.iguzzini.com/us/laser-blade-xs-low-voltage-pendant-for-filorail-dali-0-10v-1x/": "other",
+  "https://www.iguzzini.com/us/palco-inout-framer-4-integral/": "other",
+  "https://www.iguzzini.com/us/newfo-track-filorail-dali-0-10v-4_5-8/": "other",
+  "https://www.iguzzini.com/us/light-up-orbit-body-in-stainless-steel-flush-mounted-50mm/": "other",
+  "https://www.iguzzini.com/us/laser-evo-downlight-200-dome-space/": "other",
+  "https://www.iguzzini.com/us/newfo-pendant-for-filorail-dali-0-10v-3_1-2/": "other",
+  "https://www.iguzzini.com/us/laser-ww-round-downlight-96mm/": "other",
+  "https://www.iguzzini.com/us/palco-spotlight-large/": "other",
+  "https://www.iguzzini.com/us/laser-blade-recessed-downlight-2-cells/": "other",
+  "https://www.iguzzini.com/us/palco-inout-5-integral/": "other",
+  "https://www.iguzzini.com/us/iway-square-bollard-6xh9/": "other",
+  "https://www.iguzzini.com/us/laser-blade-xs-low-voltage-ww-for-filorail-dali-0-10v-5x/": "other",
+  "https://www.iguzzini.com/us/underscore-inout-side-bend-10-rgb/": "other",
+  "https://www.iguzzini.com/us/ipro-3-ceiling-mounted/": "other",
+  "https://www.iguzzini.com/us/robin-low-voltage-spotlight-62-for-superrail/": "other",
+  "https://www.iguzzini.com/us/laser-blade-xs-low-voltage-module-ww-10x/": "other",
+  "https://www.iguzzini.com/us/palco-low-voltage-for-filorail-dali-0-10v-3_3-8/": "other",
+  "https://www.iguzzini.com/us/palco-wall-washer-small/": "other",
+  "https://www.iguzzini.com/us/laser-adjustable-round-downlight-38mm/": "other",
+  "https://www.iguzzini.com/us/laser-evo-downlight-200-soft/": "other",
+  "https://www.iguzzini.com/us/ipro-3-wall-mounted/": "other",
+  "https://www.iguzzini.com/us/filorail-recessed-trimless-dali-0-10v/": "other",
+  "https://www.iguzzini.com/us/laser-evo-downlight-400-dome-space/": "other",
+  "https://www.iguzzini.com/us/newfo-low-voltage-for-filorail-dali-0-10v-3_1-2/": "other",
+  "https://www.iguzzini.com/us/palco-low-voltage-spotlight-51/": "other",
+  "https://www.iguzzini.com/us/ipro-5-ceiling-mounted/": "other",
+  "https://www.iguzzini.com/us/laser-ww-round-downlight-38mm/": "other",
+  "https://www.iguzzini.com/us/linealuce-47-surface-integral-side-box-static-white/": "other"
+ },
+ "family_pages": {
+  "count": 0,
+  "of": 0,
+  "examples": {}
+ },
+ "page_type": "server_html",
+ "document_sections_seen": [],
+ "site_furniture_documents": [],
+ "site_furniture_routes": [],
+ "fields": {
+  "sku": {
+   "routes": [],
+   "coverage": "0/30",
+   "status": "not published",
+   "browser_instructions": "No order code is printed. US product-group pages are configurable families: the 'Configure' button opens configure-sistemalux.iguzzini.com with model parameters (e.g. MODEL=ILE300-F). The internal group code (iMaxiCode, e.g. G.0562) sits only in the downloads JSON, not printed: kept as field group_code, not as sku.",
+   "verify": "equals the code printed on the page heading or spec table, not a page id",
+   "pitfalls": [
+    "iMaxiCode G.0562 (laser-evo-downlight-300-cone) is a group id in page data, never printed: not a sku",
+    "configurator MODEL param (ILE300-F, IALL-S) is a configurator input, missing on some pages (2-circuit-track): not a sku"
+   ],
+   "not_available_when": "all product-group pages (configurable; codes only inside the Sistemalux configurator)"
+  },
+  "name": {
+   "routes": [
+    {
+     "type": "css",
+     "how": "h1",
+     "proof": "29/30",
+     "status": "proven",
+     "examples": [
+      {
+       "page": "https://www.iguzzini.com/us/laser-evo-downlight-300-cone/",
+       "value": "Laser Evo 3 Downlight Cone ø3\" (75mm)"
+      },
+      {
+       "page": "https://www.iguzzini.com/us/allure-small-6/",
+       "value": "Allure - 6\" (Small)"
+      }
+     ]
+    }
+   ],
+   "coverage": "29/30",
+   "status": "proven",
+   "browser_instructions": "Page heading h1 in the hero (product-group-hero).",
+   "verify": "value present and belongs to this product",
+   "pitfalls": [],
+   "not_available_when": ""
+  },
+  "category": {
+   "routes": [
+    {
+     "type": "css",
+     "how": ".product-group-hero__breadcrumb a",
+     "proof": "29/30",
+     "status": "proven",
+     "examples": [
+      {
+       "page": "https://www.iguzzini.com/us/laser-evo-downlight-300-cone/",
+       "value": "Indoor / Downlights & Recessed luminaires / Laser Evo"
+      }
+     ]
+    }
+   ],
+   "coverage": "29/30",
+   "status": "proven",
+   "browser_instructions": "Breadcrumb above the h1 (div.product-group-hero__breadcrumb): Indoor|Outdoor / type / product line / this product. Drop the last item (the product itself). The third item is the product line (family page).",
+   "verify": "the page breadcrumb, without Home/Products",
+   "pitfalls": [
+    "JSON-LD BreadcrumbList is invalid JSON when the name holds an inch mark (ø3\" unescaped): use the HTML breadcrumb"
+   ],
+   "not_available_when": ""
+  },
+  "image": {
+   "routes": [
+    {
+     "type": "css",
+     "how": ".product-group-hero__media img@src",
+     "proof": "29/30",
+     "status": "proven",
+     "examples": [
+      {
+       "page": "https://www.iguzzini.com/us/allure-small-6/",
+       "value": "https://www.iguzzini.com/globalassets/products/indoor/allure/na-media/allure---6-(small)/allure_img-variante_small.jpg"
+      }
+     ]
+    }
+   ],
+   "coverage": "29/30",
+   "status": "proven",
+   "browser_instructions": "First img in the hero gallery (div.product-group-hero__media .swiper-slide img), relative /globalassets/products/... path; take src as stated, never download.",
+   "verify": "a product photo URL, not a logo or placeholder",
+   "pitfalls": [
+    "no og:image on these pages"
+   ],
+   "not_available_when": ""
+  },
+  "specs": {
+   "routes": [
+    {
+     "type": "css",
+     "how": ".product-group-tech-overview__text li",
+     "proof": "29/30",
+     "status": "proven",
+     "examples": [
+      {
+       "page": "https://www.iguzzini.com/us/allure-small-6/",
+       "value": "W system: 8.7W, 11.6W"
+      }
+     ]
+    }
+   ],
+   "coverage": "29/30",
+   "status": "proven",
+   "browser_instructions": "Section 'Overview' (#overview): bullet list 'Label: value' (W system, lm system, Luminous efficiency, CRI, Optic and beam angle, Designer), then feature blocks (Optic Types, Colours, Colour Temperatures, Ratings, Certifications & Approvals) as h3.prose-label + list.",
+   "verify": "value present and belongs to this product",
+   "pitfalls": [],
+   "not_available_when": ""
+  },
+  "spec_sheet": {
+   "routes": [
+    {
+     "type": "css",
+     "how": "[data-dc-product-code-downloads]@data-dc-product-code-downloads",
+     "proof": "29/30",
+     "status": "proven",
+     "examples": [
+      {
+       "page": "https://www.iguzzini.com/us/laser-evo-downlight-300-cone/",
+       "value": "https://dam.iguzzini.com/adaptivemedia/rendition?id=bbda687c2fb567dd0eff111680e1e6fb6b3a3750 (Specification Sheet - Integral)"
+      },
+      {
+       "page": "https://www.iguzzini.com/us/allure-small-6/",
+       "value": "Specification Sheet"
+      }
+     ]
+    }
+   ],
+   "coverage": "29/30 pages",
+   "status": "proven",
+   "browser_instructions": "Section 'Downloads' (anchor #downloads). The list is in the static HTML as JSON in the data-dc-product-code-downloads attribute of section#downloads: pageData[] groups (downloadTypeText 'Documentation', 'Photometric data ', '3D BIM Revit', '2D/3D drawings (.dwg / .max)', 'Certifications', 'Software & documentation'), each with downloads[] {assetUrl, downloadTypeText}. assetUrl = https://dam.iguzzini.com/adaptivemedia/rendition?id=<sha1>. Record links only. Spec sheet: group 'Documentation', items whose downloadTypeText starts 'Specification Sheet' (variants '- Integral', '- Remote').",
+   "verify": "the PDF prints this product group's name",
+   "pitfalls": [
+    "two sheets on integral/remote pages: take all",
+    "'Specification Sheet - Pole (USA Only)' (same pole sheet on several pole-mounted products) is the pole's sheet, not the luminaire's"
+   ],
+   "not_available_when": ""
+  },
+  "installation": {
+   "routes": [
+    {
+     "type": "css",
+     "how": "[data-dc-product-code-downloads]@data-dc-product-code-downloads",
+     "proof": "29/30",
+     "status": "partial",
+     "examples": [
+      {
+       "page": "https://www.iguzzini.com/us/allure-small-6/",
+       "value": "Installation Sheet"
+      }
+     ]
+    }
+   ],
+   "coverage": "29/30",
+   "status": "partial",
+   "browser_instructions": "Section 'Downloads' (anchor #downloads). The list is in the static HTML as JSON in the data-dc-product-code-downloads attribute of section#downloads: pageData[] groups (downloadTypeText 'Documentation', 'Photometric data ', '3D BIM Revit', '2D/3D drawings (.dwg / .max)', 'Certifications', 'Software & documentation'), each with downloads[] {assetUrl, downloadTypeText}. assetUrl = https://dam.iguzzini.com/adaptivemedia/rendition?id=<sha1>. Record links only. Group 'Documentation', item 'Installation Sheet' (also 'Installation  Sheet' with two spaces).",
+   "verify": "value present and belongs to this product",
+   "pitfalls": [
+    "label has a double-space variant 'Installation  Sheet'"
+   ],
+   "not_available_when": "pendants/track modules with no installation sheet (2/12 check pages: le-perroquet-low-voltage-pendant-for-filorail..., laser-blade-xs-low-voltage-fr-broadcast...)"
+  },
+  "manual": {
+   "routes": [],
+   "coverage": "0/30",
+   "status": "not published",
+   "browser_instructions": "",
+   "verify": "value present and belongs to this product",
+   "pitfalls": [],
+   "not_available_when": "no manual type in the downloads JSON (installation sheet only)"
+  },
+  "drawing_cad": {
+   "routes": [
+    {
+     "type": "css",
+     "how": "[data-dc-product-code-downloads]@data-dc-product-code-downloads",
+     "proof": "20/30",
+     "status": "proven",
+     "examples": [
+      {
+       "page": "https://www.iguzzini.com/us/ipro-3-floodlight/",
+       "value": "2D/3D drawings (.dwg / .max)"
+      }
+     ]
+    }
+   ],
+   "coverage": "20/30",
+   "status": "partial",
+   "browser_instructions": "Section 'Downloads' (anchor #downloads). The list is in the static HTML as JSON in the data-dc-product-code-downloads attribute of section#downloads: pageData[] groups (downloadTypeText 'Documentation', 'Photometric data ', '3D BIM Revit', '2D/3D drawings (.dwg / .max)', 'Certifications', 'Software & documentation'), each with downloads[] {assetUrl, downloadTypeText}. assetUrl = https://dam.iguzzini.com/adaptivemedia/rendition?id=<sha1>. Record links only. Groups '2D/3D drawings (.dwg / .max)' and '3D BIM Revit'.",
+   "verify": "value present and belongs to this product",
+   "pitfalls": [],
+   "not_available_when": "about a third of pages list no drawing"
+  },
+  "certificate": {
+   "routes": [],
+   "coverage": "0/30",
+   "status": "not published",
+   "browser_instructions": "Group 'Certifications' exists in the downloads JSON but was empty on 30/30 sample pages; certifications are text badges in Overview (UL, Title 24 JA8).",
+   "verify": "value present and belongs to this product",
+   "pitfalls": [],
+   "not_available_when": "all sample pages"
+  },
+  "sds": {
+   "routes": [],
+   "coverage": "0/30",
+   "status": "not published",
+   "browser_instructions": "",
+   "verify": "value present and belongs to this product",
+   "pitfalls": [],
+   "not_available_when": "lighting fixtures: no SDS published"
+  },
+  "catalog": {
+   "routes": [
+    {
+     "type": "css",
+     "how": "[data-dc-product-code-downloads]@data-dc-product-code-downloads",
+     "proof": "4/30",
+     "status": "proven",
+     "examples": [
+      {
+       "page": "https://www.iguzzini.com/us/laser-evo-downlight-300-cone/",
+       "value": "Brochure"
+      }
+     ]
+    }
+   ],
+   "coverage": "4/30",
+   "status": "partial",
+   "browser_instructions": "Section 'Downloads' (anchor #downloads). The list is in the static HTML as JSON in the data-dc-product-code-downloads attribute of section#downloads: pageData[] groups (downloadTypeText 'Documentation', 'Photometric data ', '3D BIM Revit', '2D/3D drawings (.dwg / .max)', 'Certifications', 'Software & documentation'), each with downloads[] {assetUrl, downloadTypeText}. assetUrl = https://dam.iguzzini.com/adaptivemedia/rendition?id=<sha1>. Record links only. Group 'Documentation', item 'Brochure'.",
+   "verify": "value present and belongs to this product",
+   "pitfalls": [],
+   "not_available_when": "most pages (4/30 have a brochure)"
+  },
+  "lifecycle": {
+   "routes": [],
+   "coverage": "0/30",
+   "status": "not published",
+   "browser_instructions": "",
+   "verify": "value present and belongs to this product",
+   "pitfalls": [],
+   "not_available_when": "no discontinued/new flag on product-group pages"
+  },
+  "children": {
+   "routes": [],
+   "coverage": "0/30",
+   "status": "not published",
+   "browser_instructions": "",
+   "verify": "value present and belongs to this product",
+   "pitfalls": [],
+   "not_available_when": "configurable: codes only inside the Sistemalux configurator (external host), not listed on the page"
+  },
+  "etim": {
+   "routes": [],
+   "coverage": "0/30",
+   "status": "not published",
+   "browser_instructions": "",
+   "verify": "value present and belongs to this product",
+   "pitfalls": [],
+   "not_available_when": "no ETIM class or feature printed on pages"
+  },
+  "group_code": {
+   "routes": [
+    {
+     "type": "css",
+     "how": "[data-dc-product-code-downloads]@data-dc-product-code-downloads",
+     "proof": "29/30",
+     "status": "proven",
+     "examples": [
+      {
+       "page": "https://www.iguzzini.com/us/laser-evo-downlight-300-cone/",
+       "value": "G.0562"
+      },
+      {
+       "page": "https://www.iguzzini.com/us/allure-small-6/",
+       "value": "G.0421"
+      },
+      {
+       "page": "https://www.iguzzini.com/us/ipro-3-floodlight/",
+       "value": "G.0128"
+      }
+     ]
+    }
+   ],
+   "coverage": "29/30",
+   "status": "proven",
+   "browser_instructions": "iMaxiCode in the data-dc-product-code-downloads JSON (section#downloads). Internal product-group id, not printed.",
+   "verify": "value present and belongs to this product",
+   "pitfalls": [],
+   "not_available_when": ""
+  },
+  "ies": {
+   "routes": [
+    {
+     "type": "css",
+     "how": "[data-dc-product-code-downloads]@data-dc-product-code-downloads",
+     "proof": "27/30",
+     "status": "proven",
+     "examples": [
+      {
+       "page": "https://www.iguzzini.com/us/laser-evo-downlight-300-cone/",
+       "value": "IES"
+      }
+     ]
+    }
+   ],
+   "coverage": "27/30",
+   "status": "partial",
+   "browser_instructions": "Section 'Downloads' (anchor #downloads). The list is in the static HTML as JSON in the data-dc-product-code-downloads attribute of section#downloads: pageData[] groups (downloadTypeText 'Documentation', 'Photometric data ', '3D BIM Revit', '2D/3D drawings (.dwg / .max)', 'Certifications', 'Software & documentation'), each with downloads[] {assetUrl, downloadTypeText}. assetUrl = https://dam.iguzzini.com/adaptivemedia/rendition?id=<sha1>. Record links only. Group 'Photometric data ' (trailing space), item 'IES'.",
+   "verify": "value present and belongs to this product",
+   "pitfalls": [],
+   "not_available_when": "tracks, accessories and some systems (3/30 pages)"
+  }
+ },
+ "rules": [
+  "Never compose or guess a URL: every value comes from a listed route or the browser instructions.",
+  "A route below 90% of the sample is partial: try the next route, then the browser instructions, then record not_available_when."
+ ],
+ "sample_urls": [
+  "https://www.iguzzini.com/us/linealuce-47-recessed-integral-rgbw/",
+  "https://www.iguzzini.com/us/allure-small-6/",
+  "https://www.iguzzini.com/us/laser-blade-xs-low-voltage-pendant-for-filorail-dali-0-10v-1x/",
+  "https://www.iguzzini.com/us/palco-inout-framer-4-integral/",
+  "https://www.iguzzini.com/us/newfo-track-filorail-dali-0-10v-4_5-8/",
+  "https://www.iguzzini.com/us/light-up-orbit-body-in-stainless-steel-flush-mounted-50mm/",
+  "https://www.iguzzini.com/us/laser-evo-downlight-200-dome-space/",
+  "https://www.iguzzini.com/us/newfo-pendant-for-filorail-dali-0-10v-3_1-2/",
+  "https://www.iguzzini.com/us/laser-ww-round-downlight-96mm/",
+  "https://www.iguzzini.com/us/palco-spotlight-large/",
+  "https://www.iguzzini.com/us/laser-blade-recessed-downlight-2-cells/",
+  "https://www.iguzzini.com/us/palco-inout-5-integral/",
+  "https://www.iguzzini.com/us/iway-square-bollard-6xh9/",
+  "https://www.iguzzini.com/us/laser-blade-xs-low-voltage-ww-for-filorail-dali-0-10v-5x/",
+  "https://www.iguzzini.com/us/underscore-inout-side-bend-10-rgb/",
+  "https://www.iguzzini.com/us/ipro-3-ceiling-mounted/",
+  "https://www.iguzzini.com/us/robin-low-voltage-spotlight-62-for-superrail/",
+  "https://www.iguzzini.com/us/laser-blade-xs-low-voltage-module-ww-10x/",
+  "https://www.iguzzini.com/us/palco-low-voltage-for-filorail-dali-0-10v-3_3-8/",
+  "https://www.iguzzini.com/us/palco-wall-washer-small/",
+  "https://www.iguzzini.com/us/laser-adjustable-round-downlight-38mm/",
+  "https://www.iguzzini.com/us/laser-evo-downlight-200-soft/",
+  "https://www.iguzzini.com/us/ipro-3-wall-mounted/",
+  "https://www.iguzzini.com/us/filorail-recessed-trimless-dali-0-10v/",
+  "https://www.iguzzini.com/us/laser-evo-downlight-400-dome-space/",
+  "https://www.iguzzini.com/us/newfo-low-voltage-for-filorail-dali-0-10v-3_1-2/",
+  "https://www.iguzzini.com/us/palco-low-voltage-spotlight-51/",
+  "https://www.iguzzini.com/us/ipro-5-ceiling-mounted/",
+  "https://www.iguzzini.com/us/laser-ww-round-downlight-38mm/",
+  "https://www.iguzzini.com/us/linealuce-47-surface-integral-side-box-static-white/"
+ ],
+ "hand_edit": "2026-12-11: survey classed all 30 product-group pages 'other' (sample 0); routes hand-written and proven on the 30 cached sample pages (29/30; linealuce-47-recessed-integral-rgbw cached copy was the home page, live page is a product)."
+}

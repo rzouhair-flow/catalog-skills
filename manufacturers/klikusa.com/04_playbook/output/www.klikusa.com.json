@@ -1,0 +1,31 @@
+{
+  "site": "https://www.klikusa.com",
+  "learned": "2026-12-11 sample-icm klik agent: from recipe + cached browser pages ledpod-50, mistik, akwa-v-flex-60, ledpod-xl50-r50 (rung 2, all pages captured in browser and replayed from cache)",
+  "navigation": {
+    "start": ["https://www.klikusa.com/wp-sitemap-posts-klikusa_products-1.xml"],
+    "product_links": {"do": "read", "css": "loc", "attr": "text", "all": true},
+    "instructions": "WP core sitemap of the klikusa_products post type = 33 /products/model/<slug>/ pages. Product lines (/productlines/ledpod-products/, ledpod-xl-products/, akwa-flex-led/) are family listings. Host answers 403 to plain HTTP clients: capture in the browser."
+  },
+  "not_published": {
+    "sku": "no orderable code on pages; the h1 span model name (LEDpod 50, AKWA V Flex 60) is the series code; ordering grammar is in the spec sheet PDF",
+    "children": "one model per page; colours/CCT/drivers listed in the specs dl only"
+  },
+  "variants": [
+    {
+      "name": "product",
+      "match": {"url": "/products/model/", "css": "h1.entry-title"},
+      "fields": {
+        "name": {"steps": [{"do": "read", "css": "h1.entry-title span"}], "instructions": "Model name in the h1 span, e.g. 'LEDpod 50', 'Mistik Cylinder'. The h1 text before the span is the category.", "verify": "model name, no category words", "pitfalls": ["bare h1 reads 'Handrail lightingLEDpod 50'"], "not_available_when": "never seen"},
+        "sku": {"sku_kind": "series", "steps": [{"do": "read", "css": "h1.entry-title span"}], "instructions": "Series code = model name in the h1 span (no orderable code printed; configurable via spec sheet ordering grammar).", "verify": "equals the h1 span", "pitfalls": [], "not_available_when": "never seen"},
+        "category": {"steps": [{"do": "read", "css": "h1.entry-title", "extract": "^(.*?lighting)"}], "instructions": "h1 text node before the span: 'Handrail lighting', 'Led downlighting', 'Linear lighting'. Akwa Flex / some pages print none (h1 = span only).", "verify": "category words ending in 'lighting'", "pitfalls": [], "not_available_when": "h1 has no text before the span (13/33)"},
+        "image": {"steps": [{"do": "read", "css": "div.half:not(.product-illustration) img", "attr": "src"}], "instructions": "Product photo in the first div.half beside the dimension drawing. Record URL only.", "verify": "product photo under /wp-content/uploads/, not the logo", "pitfalls": ["logo-klik*.svg and social-bar pngs are site furniture"], "not_available_when": "never seen"},
+        "drawing_cad": {"steps": [{"do": "read", "css": "div.product-illustration img", "attr": "src", "all": true}], "instructions": "Dimension drawing SVG (div.half.product-illustration). Record URL only.", "verify": "*-dimensions.svg", "pitfalls": [], "not_available_when": "never seen"},
+        "specs": {"steps": [{"do": "read", "css": "dl"}], "instructions": "'Details + specs' dl: dt label (Color, CRI, Binning, Driver, Control, Distribution, Mounting, Weight) / dd ul values.", "verify": "spec labels and values", "pitfalls": [], "not_available_when": "never seen"},
+        "spec_sheet": {"steps": [{"do": "read", "css": "a.filedownload[href]", "attr": "href", "text": "(?i)spec ?sheet", "all": true}], "instructions": "Downloads list a.filedownload: '<Model> Spec Sheet (PDF, ...)' under /wp-content/uploads/. Record URL only.", "verify": "PDF named after the model", "pitfalls": ["'KLIK USA Driver Info' ZIP and control-gear datasheets appear on many pages: site furniture", "a.btn 'download all' = ZIP archive"], "not_available_when": "never seen"},
+        "installation": {"steps": [{"do": "read", "css": "a.filedownload[href]", "attr": "href", "text": "(?i)install", "all": true}], "instructions": "Downloads list: '... Installation Instructions (PDF)'. Record URL only.", "verify": "installation PDF", "pitfalls": [], "not_available_when": "LEDpod XL / Mistik pages without an installation link"},
+        "manual": {"steps": [{"do": "read", "css": "a.filedownload[href]", "attr": "href", "text": "(?i)manual", "all": true}], "instructions": "Downloads list: 'WG01 User Manual (PDF)' on Akwa wall grazer pages only.", "verify": "user manual PDF", "pitfalls": [], "not_available_when": "all but Akwa WG pages"},
+        "photometry": {"steps": [{"do": "read", "css": "a.filedownload[href]", "attr": "href", "text": "(?i)\\bIES\\b", "all": true}], "instructions": "Downloads list: '<Model> IES Files (ZIP)'. Record URL only.", "verify": "IES zip", "pitfalls": ["Mistik pages link the LEDpod XL28 Flat IES zip (site's own listing)"], "not_available_when": "pages without IES"}
+      }
+    }
+  ]
+}

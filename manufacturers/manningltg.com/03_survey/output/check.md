@@ -1,0 +1,2 @@
+pass
+sample: 30 pages fetched; engine classify_pages called 28 "other" (no JSON-LD, no URL marker on /fixture_show.php) -> sample_size 2. Fixed here: hand CSS routes; site_survey check 30/30 sample + 20/20 unseen for sku, name, category, image, specs, spec_sheet, children; drawing_cad partial 36/50. sku = model code per card (DS-850, LP-550/552/554), differs per page (checked 30). category = tags only (partial). installation/manual/certificate/sds/catalog/lifecycle/etim: not published. G3.

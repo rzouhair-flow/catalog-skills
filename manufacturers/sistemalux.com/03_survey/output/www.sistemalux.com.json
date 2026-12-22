@@ -1,0 +1,517 @@
+{
+ "site": "https://www.sistemalux.com",
+ "surveyed": "2026-12-11",
+ "sample_size": 11,
+ "fetch_failures": {},
+ "product_url_marker": "",
+ "page_kinds": {
+  "other": 19,
+  "product": 11
+ },
+ "not_product_pages": {
+  "https://www.sistemalux.com/basik": "other",
+  "https://www.sistemalux.com/slot-pole": "other",
+  "https://www.sistemalux.com/ghost-cladding": "other",
+  "https://www.sistemalux.com/titan": "other",
+  "https://www.sistemalux.com/movit-pole": "other",
+  "https://www.sistemalux.com/cool-square-bollard": "other",
+  "https://www.sistemalux.com/overall": "other",
+  "https://www.sistemalux.com/linear-small-laser-blade-xs-recessed": "other",
+  "https://www.sistemalux.com/zip-comfort-walkover": "other",
+  "https://www.sistemalux.com/linear-small-laser-blade-xs-pendant": "other",
+  "https://www.sistemalux.com/cool-wall-rectangular": "other",
+  "https://www.sistemalux.com/loft-wall": "other",
+  "https://www.sistemalux.com/linear-recessed": "other",
+  "https://www.sistemalux.com/canale-suspension": "other",
+  "https://www.sistemalux.com/cool-wall-square": "other",
+  "https://www.sistemalux.com/pocket": "other",
+  "https://www.sistemalux.com/look-wood-wall": "other",
+  "https://www.sistemalux.com/linear-suspension": "other",
+  "https://www.sistemalux.com/continuous-line": "other"
+ },
+ "family_pages": {
+  "count": 0,
+  "of": 11,
+  "examples": {}
+ },
+ "page_type": "server_html",
+ "document_sections_seen": [],
+ "site_furniture_documents": [],
+ "site_furniture_routes": [
+  {
+   "field": "name",
+   "how": "h1",
+   "value": "OVERVIEW"
+  }
+ ],
+ "fields": {
+  "sku": {
+   "routes": [
+    {
+     "type": "css",
+     "how": "div.image-caption p:-soup-contains(\"Model:\")",
+     "proof": "hand-added 2026-12-11; see 03 survey-check.json",
+     "status": "partial",
+     "examples": [
+      {
+       "page": "https://www.sistemalux.com/appeal",
+       "value": "APPEAL wall Model: S6400"
+      },
+      {
+       "page": "https://www.sistemalux.com/titan",
+       "value": "TITAN Small Model: 1174S"
+      },
+      {
+       "page": "https://www.sistemalux.com/faretto",
+       "value": "FARETTO Small Model: 1590"
+      }
+     ]
+    }
+   ],
+   "coverage": "0/11",
+   "status": "partial",
+   "browser_instructions": "Under \"MODELS / DOWNLOADS\" (or \"MODEL & DOWNLOAD\") each image card caption reads \"<variant name> Model: <code>\"; take the code after \"Model:\" (e.g. S6400, 1590, 1174S, \"3650 & 3660\"). It is a model/series code; orderable codes live only in the iGuzzini-run configurator (Configure Product -> configure-sistemalux.iguzzini.com), never composed.",
+   "verify": "equals the code printed on the page heading or spec table, not a page id",
+   "pitfalls": [
+    "Some pages repeat accessory cards of another product (studio and faretto list \"1 or 2 Circuit Track Recessed ... Model: 3702/3705\"): those are track accessories, not this product.",
+    "Newer pages (basik) print no Model: line, only Configure Product."
+   ],
+   "not_available_when": "pages with only the Configure Product button and an accordion DOWNLOADS block (e.g. /basik): sku not published",
+   "sku_kind": "series"
+  },
+  "name": {
+   "routes": [
+    {
+     "type": "css",
+     "how": "meta[property=\"og:title\"]@content",
+     "proof": "hand-added 2026-12-11; see 03 survey-check.json",
+     "status": "proven",
+     "examples": [
+      {
+       "page": "https://www.sistemalux.com/appeal",
+       "value": "Appeal — Sistemalux"
+      }
+     ]
+    },
+    {
+     "type": "css",
+     "how": "h1",
+     "proof": "11/11",
+     "status": "site_furniture",
+     "examples": [
+      {
+       "page": "https://www.sistemalux.com/surf",
+       "value": "OVERVIEW"
+      },
+      {
+       "page": "https://www.sistemalux.com/walker",
+       "value": "OVERVIEW"
+      },
+      {
+       "page": "https://www.sistemalux.com/moai",
+       "value": "OVERVIEW"
+      }
+     ],
+     "why": "same value on 11/11 products: OVERVIEW"
+    }
+   ],
+   "coverage": "0/11",
+   "status": "proven",
+   "browser_instructions": "og:title / <title> minus the \" — Sistemalux\" suffix. The h1 is a section label (OVERVIEW), never the name.",
+   "verify": "value present and belongs to this product",
+   "pitfalls": [],
+   "not_available_when": ""
+  },
+  "category": {
+   "routes": [],
+   "coverage": "0/11",
+   "status": "not published",
+   "browser_instructions": "",
+   "verify": "the page breadcrumb, without Home/Products",
+   "pitfalls": [],
+   "not_available_when": "no breadcrumb or category on product pages; category = the listing page that links the product (/downlights, /wall-mounted, /bollards ...), read in 04 if needed"
+  },
+  "image": {
+   "routes": [
+    {
+     "type": "css",
+     "how": ".sqs-block img[data-src*=\"images.squarespace-cdn.com\"]@data-src",
+     "proof": "hand-added 2026-12-11; see 03 survey-check.json",
+     "status": "proven",
+     "examples": [
+      {
+       "page": "https://www.sistemalux.com/appeal",
+       "value": "https://images.squarespace-cdn.com/content/v1/56c1ff86356fb03af9c82b31/1566479122602-SXPAUK9BQHBQKV6ZJU65/29_APPEAL.jpg"
+      }
+     ]
+    },
+    {
+     "type": "css",
+     "how": "meta[property=\"og:image\"]@content",
+     "proof": "7/11",
+     "status": "partial",
+     "examples": [
+      {
+       "page": "https://www.sistemalux.com/surf",
+       "value": "http://static1.squarespace.com/static/56c1ff86356fb03af9c82b31/t/64d13a899fe9e26c8132c168/1691433612327/surf.jpg?format=1500w"
+      },
+      {
+       "page": "https://www.sistemalux.com/walker",
+       "value": "http://static1.squarespace.com/static/56c1ff86356fb03af9c82b31/t/64dceba1946da334bb22019f/1692199841833/verniciatura.jpg?format=1500w"
+      },
+      {
+       "page": "https://www.sistemalux.com/shape",
+       "value": "http://static1.squarespace.com/static/56c1ff86356fb03af9c82b31/t/64e372b0fe7dd77ccadc942f/1692627632813/?format=1500w"
+      }
+     ]
+    }
+   ],
+   "coverage": "7/11",
+   "status": "proven",
+   "browser_instructions": "first gallery image in the page body (images.squarespace-cdn.com data-src); og:image is missing on ~half the pages; header logo Sistemalux.png is furniture.",
+   "verify": "a product photo URL, not a logo or placeholder",
+   "pitfalls": [],
+   "not_available_when": ""
+  },
+  "specs": {
+   "routes": [
+    {
+     "type": "css",
+     "how": "div.sqs-html-content:-soup-contains(\"SPECIFICATIONS\") (label, value)",
+     "proof": "hand-added 2026-12-11; see 03 survey-check.json",
+     "status": "proven",
+     "examples": [
+      {
+       "page": "https://www.sistemalux.com/appeal",
+       "value": "Power 15 watts; Output 479 lumens; Color 2700K / 3000K / 4000 K; Cri 80"
+      }
+     ]
+    }
+   ],
+   "coverage": "0/11",
+   "status": "proven",
+   "browser_instructions": "SPECIFICATIONS block: label/value lines Power, Output, Distribution, Color, Cri, Controls, Lumen maintenance; FEATURES bullets above it.",
+   "verify": "value present and belongs to this product",
+   "pitfalls": [],
+   "not_available_when": ""
+  },
+  "spec_sheet": {
+   "routes": [
+    {
+     "type": "css",
+     "how": "div.image-caption a:-soup-contains(\"Spec\")@href",
+     "proof": "hand-added 2026-12-11; see 03 survey-check.json",
+     "status": "proven",
+     "examples": []
+    },
+    {
+     "type": "css",
+     "how": "li.accordion-item:-soup-contains(\"SPEC SHEETS\") a[href]@href",
+     "proof": "hand-added 2026-12-11; see 03 survey-check.json",
+     "status": "proven",
+     "examples": []
+    },
+    {
+     "type": "css",
+     "how": "a[href] document link",
+     "proof": "4/11",
+     "status": "partial",
+     "examples": [
+      {
+       "page": "https://www.sistemalux.com/shape",
+       "value": "https://www.sistemalux.com/s/S6420_SHAPE_LED.pdf"
+      },
+      {
+       "page": "https://www.sistemalux.com/sliver",
+       "value": "https://www.sistemalux.com/s/7050_Sliver-jsrj.pdf"
+      },
+      {
+       "page": "https://www.sistemalux.com/linear-small-pendant",
+       "value": "https://www.sistemalux.com/s/LINEAR-SMALL-PENDANT-x869.pdf"
+      }
+     ],
+     "label_variants": [
+      "Spec"
+     ]
+    }
+   ],
+   "coverage": "4/11",
+   "status": "proven",
+   "browser_instructions": "Model card links labelled \"Spec\", \"Spec (Trim)\", \"<code>-Spec Sheet\", \"... Spec sheet ...\" (caption under each model image), or the DOWNLOADS accordion item \"SPEC SHEETS\". Hosts: www.sistemalux.com/s/*.pdf, dam.iguzzini.com/adaptivemedia/rendition?id=..., static1.squarespace.com.",
+   "verify": "the PDF prints this product's code on a row with ratings (spec_resolve matcher); a family sheet must list this code",
+   "pitfalls": [
+    "\"Full Spectrum\" menu link contains \"Spec\": match only inside div.image-caption or the SPEC SHEETS accordion.",
+    "Track accessory cards (Model 3702/3705) on studio/faretto carry their own Spec links: belong to the accessory."
+   ],
+   "not_available_when": ""
+  },
+  "installation": {
+   "routes": [
+    {
+     "type": "css",
+     "how": "div.image-caption a:-soup-contains(\"Instruction\")@href",
+     "proof": "hand-added 2026-12-11; see 03 survey-check.json",
+     "status": "proven",
+     "examples": []
+    },
+    {
+     "type": "css",
+     "how": "li.accordion-item:-soup-contains(\"INSTALLATION SHEETS\") a[href]@href",
+     "proof": "hand-added 2026-12-11; see 03 survey-check.json",
+     "status": "proven",
+     "examples": []
+    },
+    {
+     "type": "css",
+     "how": "a[href] document link",
+     "proof": "9/11",
+     "status": "partial",
+     "examples": [
+      {
+       "page": "https://www.sistemalux.com/surf",
+       "value": "https://www.sistemalux.com/s/INS-467-SMALL.pdf"
+      },
+      {
+       "page": "https://www.sistemalux.com/walker",
+       "value": "https://www.sistemalux.com/s/INS-482-kml7.pdf"
+      },
+      {
+       "page": "https://www.sistemalux.com/moai",
+       "value": "https://www.sistemalux.com/s/INS-819.pdf"
+      }
+     ],
+     "label_variants": [
+      "Instructions"
+     ]
+    }
+   ],
+   "coverage": "9/11",
+   "status": "partial",
+   "browser_instructions": "",
+   "verify": "value present and belongs to this product",
+   "pitfalls": [],
+   "not_available_when": ""
+  },
+  "manual": {
+   "routes": [],
+   "coverage": "0/11",
+   "status": "not_found_on_sample",
+   "browser_instructions": "",
+   "verify": "value present and belongs to this product",
+   "pitfalls": [],
+   "not_available_when": ""
+  },
+  "drawing_cad": {
+   "routes": [
+    {
+     "type": "css",
+     "how": "div.image-caption a:-soup-contains(\"CAD\")@href",
+     "proof": "hand-added 2026-12-11; see 03 survey-check.json",
+     "status": "proven",
+     "examples": []
+    },
+    {
+     "type": "css",
+     "how": "li.accordion-item:-soup-contains(\"2D-3D\") a[href]@href",
+     "proof": "hand-added 2026-12-11; see 03 survey-check.json",
+     "status": "proven",
+     "examples": []
+    },
+    {
+     "type": "css",
+     "how": "a[href] document link",
+     "proof": "10/11",
+     "status": "proven",
+     "examples": [
+      {
+       "page": "https://www.sistemalux.com/surf",
+       "value": "https://www.sistemalux.com/s/SMALL-jg9d.zip"
+      },
+      {
+       "page": "https://www.sistemalux.com/walker",
+       "value": "https://www.sistemalux.com/s/S6320W.ies"
+      },
+      {
+       "page": "https://www.sistemalux.com/moai",
+       "value": "https://www.sistemalux.com/s/Bollards-MOAI-CAD.zip"
+      }
+     ],
+     "label_variants": [
+      "CAD",
+      "IES",
+      "IES/CAD"
+     ]
+    }
+   ],
+   "coverage": "10/11",
+   "status": "partial",
+   "browser_instructions": "",
+   "verify": "value present and belongs to this product",
+   "pitfalls": [],
+   "not_available_when": "accordion pages with no or an empty \"2D-3D\" item (/fly: no item; /echo: empty item; CAD sometimes only inside an IES/CAD zip). 05 check-12: 10/12, both misses verified absent on the page."
+  },
+  "certificate": {
+   "routes": [],
+   "coverage": "0/11",
+   "status": "not_found_on_sample",
+   "browser_instructions": "",
+   "verify": "value present and belongs to this product",
+   "pitfalls": [],
+   "not_available_when": ""
+  },
+  "sds": {
+   "routes": [],
+   "coverage": "0/11",
+   "status": "not_found_on_sample",
+   "browser_instructions": "",
+   "verify": "value present and belongs to this product",
+   "pitfalls": [],
+   "not_available_when": ""
+  },
+  "catalog": {
+   "routes": [
+    {
+     "type": "css",
+     "how": "a[href] under heading \"brochure\"",
+     "proof": "3/11",
+     "status": "partial",
+     "examples": [
+      {
+       "page": "https://www.sistemalux.com/surf",
+       "value": "https://www.sistemalux.com/s/SURF_Brochure.pdf"
+      },
+      {
+       "page": "https://www.sistemalux.com/shape",
+       "value": "https://www.sistemalux.com/s/SHAPE2016-LR.PDF"
+      },
+      {
+       "page": "https://www.sistemalux.com/mint",
+       "value": "https://www.sistemalux.com/s/Mint_2021.pdf"
+      }
+     ],
+     "label_variants": [
+      "Surf Brochure",
+      "Brochure",
+      "Mint_Brochure"
+     ]
+    },
+    {
+     "type": "css",
+     "how": "a[href] document link",
+     "proof": "3/11",
+     "status": "partial",
+     "examples": [
+      {
+       "page": "https://www.sistemalux.com/walker",
+       "value": "https://www.sistemalux.com/s/WALKER2016-LR.PDF"
+      },
+      {
+       "page": "https://www.sistemalux.com/skill-bollard",
+       "value": "https://www.sistemalux.com/s/SKILL2016-LR-8crz.PDF"
+      },
+      {
+       "page": "https://www.sistemalux.com/sliver",
+       "value": "https://www.sistemalux.com/s/Sliver_Brochure-632g.pdf"
+      }
+     ],
+     "label_variants": [
+      "Brochure",
+      "BROCHURE"
+     ]
+    }
+   ],
+   "coverage": "3/11",
+   "status": "partial",
+   "browser_instructions": "",
+   "verify": "value present and belongs to this product",
+   "pitfalls": [],
+   "not_available_when": ""
+  },
+  "lifecycle": {
+   "routes": [],
+   "coverage": "0/11",
+   "status": "not_found_on_sample",
+   "browser_instructions": "",
+   "verify": "value present and belongs to this product",
+   "pitfalls": [],
+   "not_available_when": ""
+  },
+  "children": {
+   "routes": [],
+   "coverage": "0/11",
+   "status": "not_found_on_sample",
+   "browser_instructions": "",
+   "verify": "every child code has its own row/page (family_explode)",
+   "pitfalls": [],
+   "not_available_when": ""
+  },
+  "etim": {
+   "routes": [],
+   "coverage": "0/11",
+   "status": "not_found_on_sample",
+   "browser_instructions": "",
+   "verify": "value present and belongs to this product",
+   "pitfalls": [],
+   "not_available_when": ""
+  },
+  "configurator": {
+   "routes": [
+    {
+     "type": "css",
+     "how": "a[href*=\"configure-sistemalux.iguzzini.com\"]@href",
+     "proof": "hand-added 2026-12-11; see 03 survey-check.json",
+     "status": "partial",
+     "examples": [
+      {
+       "page": "https://www.sistemalux.com/appeal",
+       "value": "https://configure-sistemalux.iguzzini.com/configure?json=%7Busertype%3A%22anonymous%22%2Cproductid%3A45%2C%7D"
+      }
+     ]
+    }
+   ],
+   "coverage": "",
+   "status": "partial",
+   "browser_instructions": "Configure Product link: external iGuzzini configurator (productid in query). Record the link; never open/drive it.",
+   "verify": "link only",
+   "pitfalls": [],
+   "not_available_when": "older pages without the button"
+  }
+ },
+ "rules": [
+  "Never compose or guess a URL: every value comes from a listed route or the browser instructions.",
+  "A route below 90% of the sample is partial: try the next route, then the browser instructions, then record not_available_when."
+ ],
+ "sample_urls": [
+  "https://www.sistemalux.com/basik",
+  "https://www.sistemalux.com/slot-pole",
+  "https://www.sistemalux.com/surf",
+  "https://www.sistemalux.com/ghost-cladding",
+  "https://www.sistemalux.com/titan",
+  "https://www.sistemalux.com/movit-pole",
+  "https://www.sistemalux.com/cool-square-bollard",
+  "https://www.sistemalux.com/overall",
+  "https://www.sistemalux.com/walker",
+  "https://www.sistemalux.com/linear-small-laser-blade-xs-recessed",
+  "https://www.sistemalux.com/moai",
+  "https://www.sistemalux.com/zip-comfort-walkover",
+  "https://www.sistemalux.com/shape",
+  "https://www.sistemalux.com/skill-bollard",
+  "https://www.sistemalux.com/linear-small-laser-blade-xs-pendant",
+  "https://www.sistemalux.com/cool-wall-rectangular",
+  "https://www.sistemalux.com/sliver",
+  "https://www.sistemalux.com/linear-small-pendant",
+  "https://www.sistemalux.com/loft-wall",
+  "https://www.sistemalux.com/kube",
+  "https://www.sistemalux.com/linear-recessed",
+  "https://www.sistemalux.com/canale-suspension",
+  "https://www.sistemalux.com/lift",
+  "https://www.sistemalux.com/mint",
+  "https://www.sistemalux.com/linear-small-surface",
+  "https://www.sistemalux.com/cool-wall-square",
+  "https://www.sistemalux.com/pocket",
+  "https://www.sistemalux.com/look-wood-wall",
+  "https://www.sistemalux.com/linear-suspension",
+  "https://www.sistemalux.com/continuous-line"
+ ],
+ "notes": "Squarespace 7.0 site. Survey classified 19/30 product pages as \"other\" (no JSON-LD/Product markers); routes hand-written and proven with site_survey check on unseen pages (survey-check.json)."
+}

@@ -1,0 +1,1 @@
+pass 270 urls (browser BFS of 87 category pages, no sitemap/robots on host; 12/12 sample product pages 200 with h1 + Model; product finder: none; site search = osCommerce advanced_search over the same products)

@@ -1,0 +1,1 @@
+pass (playbook = 06_run/output/lighting-capture/capture.js: fetch-based; spec = list-datasheet; install = list-assembly_instructions_file; IES = list-photometric_data_file (zip); cad = bim/2d/3d; catalog + cert not on product pages)

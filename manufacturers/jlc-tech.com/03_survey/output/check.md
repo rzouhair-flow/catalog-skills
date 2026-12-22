@@ -1,0 +1,2 @@
+pass flagged: sku series (product series name, e.g. T-BAR LED, GEMINI 4"; no orderable code on pages)
+Small site (22): sample 10 = n-12, so 12 stay unseen for 05 (sample < 25 by design). Engine: image og:image 10/10; hand: name og:title 10/10, spec_sheet Spec Sheet button 10/10, installation 9/10, drawing_cad Revit 7/10 (partial); category not published (menu group only). Values opened t-bar-led, drivers: sheet/name match.

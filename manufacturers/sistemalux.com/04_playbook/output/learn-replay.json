@@ -1,0 +1,1388 @@
+{
+ "report": {
+  "site": "https://www.sistemalux.com",
+  "pages": 12,
+  "unmatched_pages": [],
+  "variants": {
+   "product_page": {
+    "pages": 12,
+    "fields": {
+     "name": "12/12",
+     "sku": "11/12",
+     "category": "0/12",
+     "image": "12/12",
+     "specs": "11/12",
+     "spec_sheet": "12/12",
+     "installation": "12/12",
+     "ies": "12/12",
+     "drawing_cad": "12/12",
+     "bim": "10/12",
+     "catalog": "4/12",
+     "configurator": "12/12"
+    }
+   }
+  },
+  "failing": {
+   "product_page.category": [
+    {
+     "page": "https://www.sistemalux.com/appeal",
+     "trace": []
+    },
+    {
+     "page": "https://www.sistemalux.com/basik",
+     "trace": []
+    },
+    {
+     "page": "https://www.sistemalux.com/faretto",
+     "trace": []
+    }
+   ],
+   "product_page.sku": [
+    {
+     "page": "https://www.sistemalux.com/basik",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    }
+   ],
+   "product_page.catalog": [
+    {
+     "page": "https://www.sistemalux.com/basik",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    },
+    {
+     "page": "https://www.sistemalux.com/titan",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    },
+    {
+     "page": "https://www.sistemalux.com/linear-recessed",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    }
+   ],
+   "product_page.bim": [
+    {
+     "page": "https://www.sistemalux.com/linear-laserblade-pendant",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    },
+    {
+     "page": "https://www.sistemalux.com/linear-small-laser-blade-xs-pendant",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    }
+   ],
+   "product_page.specs": [
+    {
+     "page": "https://www.sistemalux.com/v-series",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    }
+   ]
+  },
+  "missing_instructions": [],
+  "html_only": true,
+  "page_and_robots_requests": 0,
+  "stopped": "",
+  "unattempted": 0,
+  "families": {},
+  "parts_with_parent": 0,
+  "spec_sources": {
+   "linked_spec_sheet_unproven": 12
+  }
+ },
+ "results": [
+  {
+   "url": "https://www.sistemalux.com/appeal",
+   "variant": "product_page",
+   "children_kind": null,
+   "fields": {
+    "name": [
+     "Appeal"
+    ],
+    "sku": [
+     "S6400"
+    ],
+    "category": [],
+    "image": [
+     "https://images.squarespace-cdn.com/content/v1/56c1ff86356fb03af9c82b31/1566479122602-SXPAUK9BQHBQKV6ZJU65/29_APPEAL.jpg"
+    ],
+    "specs": [
+     "Power 15 watts",
+     "Output 479 lumens",
+     "Distribution Symmetrical, Asymmetrical up, Asymmetrical down",
+     "Color 2700K / 3000K / 4000 K",
+     "Cri 80",
+     "Controls See spec sheet",
+     "Lumen maintenance : L80  70,000 Hours",
+     "*Some mounting options and or dimming options require remote LED driver"
+    ],
+    "spec_sheet": [
+     "https://dam.iguzzini.com/adaptivemedia/rendition?id=b15983b135d8bb1dc4c00619721d78d23af990ea",
+     "https://www.sistemalux.com/s/S6400_Appeal-a86h.pdf"
+    ],
+    "installation": [
+     "https://dam.iguzzini.com/adaptivemedia/rendition?id=0cde6c814fe5b0825de703b2df6cbef5e36b1282",
+     "https://www.sistemalux.com/s/INS-475-APPEAL-ah57.pdf"
+    ],
+    "ies": [
+     "https://dam.iguzzini.com/adaptivemedia/rendition?id=1c54bce0f0ee5528ee99809333470635a874ccfd",
+     "https://www.sistemalux.com/s/S6400W.ies"
+    ],
+    "drawing_cad": [
+     "https://dam.iguzzini.com/adaptivemedia/rendition?id=22ace8d115fffca5964d6e755fd86596ceaf3d09",
+     "https://www.sistemalux.com/s/CAD-l578.zip"
+    ],
+    "bim": [
+     "https://dam.iguzzini.com/adaptivemedia/rendition?id=1f34393a78dac2d62db2d7d34a795c58a3eca12c"
+    ],
+    "catalog": [
+     "https://www.sistemalux.com/s/APPEAL2016-LR.PDF"
+    ],
+    "configurator": [
+     "https://configure-sistemalux.iguzzini.com/configure?json=%7Busertype%3A%22anonymous%22%2Cproductid%3A45%2C%7D"
+    ]
+   },
+   "trace": {
+    "name": [
+     "read ok"
+    ],
+    "sku": [
+     "read ok"
+    ],
+    "category": [],
+    "image": [
+     "read ok"
+    ],
+    "specs": [
+     "read ok"
+    ],
+    "spec_sheet": [
+     "read ok"
+    ],
+    "installation": [
+     "read ok"
+    ],
+    "ies": [
+     "read ok"
+    ],
+    "drawing_cad": [
+     "read ok"
+    ],
+    "bim": [
+     "read ok"
+    ],
+    "catalog": [
+     "read ok"
+    ],
+    "configurator": [
+     "read ok"
+    ]
+   },
+   "spec_source": {
+    "source": "linked_spec_sheet_unproven",
+    "url": "https://dam.iguzzini.com/adaptivemedia/rendition?id=b15983b135d8bb1dc4c00619721d78d23af990ea"
+   }
+  },
+  {
+   "url": "https://www.sistemalux.com/basik",
+   "variant": "product_page",
+   "children_kind": null,
+   "fields": {
+    "name": [
+     "Basik Recessed downlight LED"
+    ],
+    "sku": [],
+    "category": [],
+    "image": [
+     "https://images.squarespace-cdn.com/content/v1/56c1ff86356fb03af9c82b31/1565614491284-HFE07H449GP04LB31DAE/05_BASIK.jpg"
+    ],
+    "specs": [
+     "Power 14,5 watts",
+     "Output 1105 to 1110 lumens",
+     "Distribution 24º / 36º",
+     "Color 2700 / 3000  / 3500 K",
+     "Cri 90",
+     "Controls Triac-ELV / 0-10 / Lutron",
+     "Lumen maintenance L80 115,000 Hours"
+    ],
+    "spec_sheet": [
+     "https://dam.iguzzini.com/adaptivemedia/rendition?id=39691e5d6471f78b43ad5cec866026a986671e72"
+    ],
+    "installation": [
+     "https://dam.iguzzini.com/adaptivemedia/rendition?id=de9bb1ef858ef1b33a806b1265073a0c127c703e",
+     "https://dam.iguzzini.com/adaptivemedia/rendition?id=a40b4e74b3c98cae787985c2401b457e3a913ac4"
+    ],
+    "ies": [
+     "https://dam.iguzzini.com/adaptivemedia/rendition?id=4a601d3601119b8295d1c53c57966ea8d5877f07"
+    ],
+    "drawing_cad": [
+     "https://dam.iguzzini.com/adaptivemedia/rendition?id=4a601d3601119b8295d1c53c57966ea8d5877f07"
+    ],
+    "bim": [
+     "https://dam.iguzzini.com/adaptivemedia/rendition?id=866beb4f16f69599d6998e7fbee402c7e87f3de6"
+    ],
+    "catalog": [],
+    "configurator": [
+     "https://configure-sistemalux.iguzzini.com/configure?json=%7Busertype%3A%22anonymous%22%2Cproductid%3A107%2C%7D"
+    ]
+   },
+   "trace": {
+    "name": [
+     "read ok"
+    ],
+    "sku": [
+     "read FAIL no matching HTML value"
+    ],
+    "category": [],
+    "image": [
+     "read ok"
+    ],
+    "specs": [
+     "read ok"
+    ],
+    "spec_sheet": [
+     "read ok"
+    ],
+    "installation": [
+     "read ok"
+    ],
+    "ies": [
+     "read ok"
+    ],
+    "drawing_cad": [
+     "read ok"
+    ],
+    "bim": [
+     "read ok"
+    ],
+    "catalog": [
+     "read FAIL no matching HTML value"
+    ],
+    "configurator": [
+     "read ok"
+    ]
+   },
+   "spec_source": {
+    "source": "linked_spec_sheet_unproven",
+    "url": "https://dam.iguzzini.com/adaptivemedia/rendition?id=39691e5d6471f78b43ad5cec866026a986671e72"
+   }
+  },
+  {
+   "url": "https://www.sistemalux.com/faretto",
+   "variant": "product_page",
+   "children_kind": null,
+   "fields": {
+    "name": [
+     "Faretto projector, LED track light"
+    ],
+    "sku": [
+     "1590",
+     "1690"
+    ],
+    "category": [],
+    "image": [
+     "https://images.squarespace-cdn.com/content/v1/56c1ff86356fb03af9c82b31/1565618579761-LDH05GR3UQOTF5ESW0DU/16_FARETTO.jpg"
+    ],
+    "specs": [
+     "Power 17.5 to 34.5 watts",
+     "Output 1100 to 2865 lumens",
+     "Distributions Spot / Narrow Flood / Flood / Wide Flood",
+     "Color 2700 / 3000 / 3500 / 4000 K",
+     "Cri 80 / 90 / Full spectrum",
+     "Controls TRIAC-ELV, 0-10V",
+     "Lumen maintenance L80 50,000 hours"
+    ],
+    "spec_sheet": [
+     "https://dam.iguzzini.com/adaptivemedia/rendition?id=8c99327da1e2b8bff38f8d9b7bd9b26eb0e82544",
+     "https://dam.iguzzini.com/adaptivemedia/rendition?id=2ff7f257a1df5b0a2277b393a4d4fb1bd180aaac",
+     "https://dam.iguzzini.com/adaptivemedia/rendition?id=427510d05a321a9cba5c4cb94e77f672d88bbc04",
+     "https://dam.iguzzini.com/adaptivemedia/rendition?id=43ce3831e4e12be7e58ef9ad2e5f14df10d5b21a"
+    ],
+    "installation": [
+     "https://dam.iguzzini.com/adaptivemedia/rendition?id=0fb68ed0e9fc4c842193e91c7a8bf8fb58b52904",
+     "https://dam.iguzzini.com/adaptivemedia/rendition?id=d54ccd2edc57381d033517393b959d36debc20c4",
+     "https://dam.iguzzini.com/adaptivemedia/rendition?id=a6ba2536317f2a0ea8b1b391eb4a5c96790d3697",
+     "https://dam.iguzzini.com/adaptivemedia/rendition?id=9847010fa07925625446959b119c68d4703567cb",
+     "https://dam.iguzzini.com/adaptivemedia/rendition?id=848867c93c4101988ef59cfa26d0f4a71495ba36",
+     "https://dam.iguzzini.com/adaptivemedia/rendition?id=80e340ebc3f80025363cb4bd3a9de27e33993678",
+     "https://dam.iguzzini.com/adaptivemedia/rendition?id=f0b6bac3239db0b5b4f9910ab29faf661b2e20cd",
+     "https://dam.iguzzini.com/adaptivemedia/rendition?id=e88e8033fe409400f2a43a4f9d84e27ec87c682e",
+     "https://dam.iguzzini.com/adaptivemedia/rendition?id=17c2849ab02654ba2feac8cbeb0363cfc57435ef",
+     "https://dam.iguzzini.com/adaptivemedia/rendition?id=b26820ff10a959fee0aa46fd67d07082b9553be0",
+     "https://dam.iguzzini.com/adaptivemedia/rendition?id=64a51d9de24b5f381cedcb4ba1a6247e1ca6d5bd",
+     "https://dam.iguzzini.com/adaptivemedia/rendition?id=1e5bbe39b15a138f730fe0486a10e20f97903a87",
+     "https://www.sistemalux.com/s/FARETTO_SMALL_INS.zip",
+     "https://www.sistemalux.com/s/INS-zzsg.zip",
+     "https://www.sistemalux.com/s/FARETTO_LARGE_INS.zip",
+     "https://www.sistemalux.com/s/INS-e57k.zip"
+    ],
+    "ies": [
+     "https://www.sistemalux.com/s/IES-CAD-LARGE.zip",
+     "https://www.sistemalux.com/s/IES-CAD-SMALL.zip",
+     "https://www.sistemalux.com/s/FARETTOSMALL_IES_CAD.zip",
+     "https://www.sistemalux.com/s/FARETTOLARGE_IES_CAD-2.zip",
+     "https://www.sistemalux.com/s/FARETTO-SMALL_IES_CAD.zip",
+     "https://www.sistemalux.com/s/IES-CAD-cmxg.zip",
+     "https://www.sistemalux.com/s/FARETTO-LARGE_IES_CAD.zip",
+     "https://www.sistemalux.com/s/IES-CAD-n2tx.zip"
+    ],
+    "drawing_cad": [
+     "https://www.sistemalux.com/s/IES-CAD-LARGE.zip",
+     "https://www.sistemalux.com/s/IES-CAD-SMALL.zip",
+     "https://www.sistemalux.com/s/FARETTOSMALL_IES_CAD.zip",
+     "https://www.sistemalux.com/s/FARETTOLARGE_IES_CAD-2.zip",
+     "https://www.sistemalux.com/s/FARETTO-SMALL_IES_CAD.zip",
+     "https://www.sistemalux.com/s/IES-CAD-cmxg.zip",
+     "https://www.sistemalux.com/s/FARETTO-LARGE_IES_CAD.zip",
+     "https://www.sistemalux.com/s/IES-CAD-n2tx.zip"
+    ],
+    "bim": [
+     "https://dam.iguzzini.com/adaptivemedia/rendition?id=213e22a7de11e7de3f6e6b1a80e6be6a442d7746",
+     "https://dam.iguzzini.com/adaptivemedia/rendition?id=c685b0787b3101fc3aa55d5f6aee1ca931d821a8",
+     "https://dam.iguzzini.com/adaptivemedia/rendition?id=49569129fae4c9b7e9c33bffb249ee89070d7955",
+     "https://dam.iguzzini.com/adaptivemedia/rendition?id=19066c5de4ae0fc5568e147e0c8519333b4e3402",
+     "https://dam.iguzzini.com/adaptivemedia/rendition?id=f0bc0cf5d7be84b4e82c5cc631be2ab5d377bf30",
+     "https://dam.iguzzini.com/adaptivemedia/rendition?id=248a15f83549e2e60ab55c62060a7df9dc98a37f",
+     "https://dam.iguzzini.com/adaptivemedia/rendition?id=04394f00ac873061bfe1811b7c99cccfbb2340d7",
+     "https://dam.iguzzini.com/adaptivemedia/rendition?id=a9dd929984f37e5064713175ab94b4dfbbffe43f"
+    ],
+    "catalog": [
+     "https://www.sistemalux.com/s/Brochure_Faretto.pdf"
+    ],
+    "configurator": [
+     "https://configure-sistemalux.iguzzini.com/configure?json=%7Busertype%3A%22anonymous%22%2Cproductid%3A80%2C%7D"
+    ]
+   },
+   "trace": {
+    "name": [
+     "read ok"
+    ],
+    "sku": [
+     "read ok"
+    ],
+    "category": [],
+    "image": [
+     "read ok"
+    ],
+    "specs": [
+     "read ok"
+    ],
+    "spec_sheet": [
+     "read ok"
+    ],
+    "installation": [
+     "read ok"
+    ],
+    "ies": [
+     "read ok"
+    ],
+    "drawing_cad": [
+     "read ok"
+    ],
+    "bim": [
+     "read ok"
+    ],
+    "catalog": [
+     "read ok"
+    ],
+    "configurator": [
+     "read ok"
+    ]
+   },
+   "spec_source": {
+    "source": "linked_spec_sheet_unproven",
+    "url": "https://dam.iguzzini.com/adaptivemedia/rendition?id=8c99327da1e2b8bff38f8d9b7bd9b26eb0e82544"
+   }
+  },
+  {
+   "url": "https://www.sistemalux.com/studio",
+   "variant": "product_page",
+   "children_kind": null,
+   "fields": {
+    "name": [
+     "Studio projector, LED track light"
+    ],
+    "sku": [
+     "1760",
+     "1770",
+     "1780",
+     "1790"
+    ],
+    "category": [],
+    "image": [
+     "https://images.squarespace-cdn.com/content/v1/56c1ff86356fb03af9c82b31/1565618453430-8P3JTPTA7OMXNBU2QSV6/15_STUDIO.jpg"
+    ],
+    "specs": [
+     "Power 12.5 to 49 watts",
+     "Output 810 to 5340 lumens",
+     "Distributions Spot / Narrow Flood / Flood / Wide flood / Wall Washer",
+     "Color 2700K / 3000K / 3500K / 4000K",
+     "Cri 80 / 90 / Full spectrum",
+     "Controls Triac / ELV / 0-10",
+     "Lumen maintenance L90 132 000 hours"
+    ],
+    "spec_sheet": [
+     "https://dam.iguzzini.com/adaptivemedia/rendition?&id=d85a665a62dbed6c3975a47d7d31bcfb60754558",
+     "https://dam.iguzzini.com/adaptivemedia/rendition?&id=8f77d21c0ece258843f0af31bd20e6a31a720399",
+     "https://dam.iguzzini.com/adaptivemedia/rendition?&id=e10f623cc6b567678771dd9210d57f177aba626c",
+     "https://dam.iguzzini.com/adaptivemedia/rendition?id=ca1afc222ec84fb242f015ed4d0c51cb005a100f",
+     "https://dam.iguzzini.com/adaptivemedia/rendition?id=2054cc01a985fcf5b94d18582d07a4a62dfe2931",
+     "https://dam.iguzzini.com/adaptivemedia/rendition?id=829237fb4eddb364f03284a3ad3897ec3c219147",
+     "https://dam.iguzzini.com/adaptivemedia/rendition?id=2c3144e1358f10a82505d740fd1af43433fb93b0",
+     "https://dam.iguzzini.com/adaptivemedia/rendition?id=e6a6057428f78f8b79d5911120ec8d93ec876252",
+     "https://dam.iguzzini.com/adaptivemedia/rendition?id=947699322c2a07ad123320cba2c31113c714fbe0"
+    ],
+    "installation": [
+     "https://dam.iguzzini.com/adaptivemedia/rendition?id=f8388ce4e853ba6cf1d727d00a4c7d67b8bdaac5",
+     "https://dam.iguzzini.com/adaptivemedia/rendition?id=c4adb362ec7f033b4be5e0ce99fe71c2adcf833e",
+     "https://dam.iguzzini.com/adaptivemedia/rendition?id=ba500ac6b1430a2802f636dd0dc0365e02731f5f",
+     "https://dam.iguzzini.com/adaptivemedia/rendition?id=dbcd8a493607697553d013fd7d002a8a6772bfea",
+     "https://dam.iguzzini.com/adaptivemedia/rendition?id=fda8a0c80905bbd836bcf8100fcfbba630b33604",
+     "https://dam.iguzzini.com/adaptivemedia/rendition?id=978d4591e8607cdcc2937b0ef94399f7860070b7",
+     "https://dam.iguzzini.com/adaptivemedia/rendition?id=1ec16b1d05c34b51635fdeca0e7e72dc0dc9aca3",
+     "https://dam.iguzzini.com/adaptivemedia/rendition?id=85ce32ce7d5912b967c8b2c81f7637e338ee7617",
+     "https://dam.iguzzini.com/adaptivemedia/rendition?id=35cac720964cc857be977c4bf1f24229a0cd0420",
+     "https://dam.iguzzini.com/adaptivemedia/rendition?id=6cd889da17cc67b664a7e6916bfccee135d95296",
+     "https://dam.iguzzini.com/adaptivemedia/rendition?id=17899bda9f6a31b7cf1d7f4c148572a2827a8acf",
+     "https://dam.iguzzini.com/adaptivemedia/rendition?id=db3f8e5cb17b72dc88e6ab63612af1edfbcdc625",
+     "https://dam.iguzzini.com/adaptivemedia/rendition?id=ad4e896c0f571922241e33acdc74a8fe582a2990",
+     "https://dam.iguzzini.com/adaptivemedia/rendition?id=0e3c413db5761fb90310486f6d6ed336cc626d86",
+     "https://dam.iguzzini.com/adaptivemedia/rendition?id=e5e31235c680252013a05c6558594cfe07a3c7a0",
+     "https://dam.iguzzini.com/adaptivemedia/rendition?id=ad2c18ad5287405e923349992baa126ee24421a5",
+     "https://dam.iguzzini.com/adaptivemedia/rendition?id=ac47cc2950ec9113fc5296eac813b66892628a1c",
+     "https://dam.iguzzini.com/adaptivemedia/rendition?id=24c69ac86b1659a9e68c26f16de268907ab62fb4",
+     "https://dam.iguzzini.com/adaptivemedia/rendition?id=029c8c71e22a3c558ce666183a991f56ab74bc2a",
+     "https://dam.iguzzini.com/adaptivemedia/rendition?id=7029cd1c4ed04f23bc1a50d8518f95991ee830cd",
+     "https://dam.iguzzini.com/adaptivemedia/rendition?id=20fd446b008d511f7a513505a036626f27ba7a15",
+     "https://dam.iguzzini.com/adaptivemedia/rendition?id=3d5506b73671cfd7d2f1748a9b02763c978fce64",
+     "https://dam.iguzzini.com/adaptivemedia/rendition?id=1defcf4fbcf8c7a61c0a8c2aaf0a5f6a70692fa8",
+     "https://dam.iguzzini.com/adaptivemedia/rendition?id=c4aa135294a9d923e07b583bdaf0c4cd4b637759",
+     "https://dam.iguzzini.com/adaptivemedia/rendition?id=f1d497a0824cba4f8895ae84d51faf613e96f6d0",
+     "https://dam.iguzzini.com/adaptivemedia/rendition?id=5ab3f83e80dad55c8e6eccb8597340e28714aa13",
+     "https://dam.iguzzini.com/adaptivemedia/rendition?id=0bcdf1a23a886aba8be506b9bc3a2a27b56c3019",
+     "https://dam.iguzzini.com/adaptivemedia/rendition?id=ce50480f3769e1bc2b19466162e418ac31d28ba2",
+     "https://dam.iguzzini.com/adaptivemedia/rendition?id=a27f616edd3ba7bf04b540cd8d2503efa4831c7b",
+     "https://dam.iguzzini.com/adaptivemedia/rendition?id=04cbb8c0875dfcb4725d2754f95538e7376823d1",
+     "https://dam.iguzzini.com/adaptivemedia/rendition?id=deb9a6e2875874facb20412bd607929640f60583",
+     "https://dam.iguzzini.com/adaptivemedia/rendition?id=f121e36ce18b57eaf94d69d91b9f737328d2ca19",
+     "https://dam.iguzzini.com/adaptivemedia/rendition?id=2ca292ce95f5e6fc6c3735b417f73d48bcb69835",
+     "https://dam.iguzzini.com/adaptivemedia/rendition?id=71d0c996902e007b87b19f514a050a46126da76f",
+     "https://dam.iguzzini.com/adaptivemedia/rendition?id=44f8889e098ad9169e6d2ad072f9c6eae77cad35",
+     "https://dam.iguzzini.com/adaptivemedia/rendition?id=6163913ebdbef3caf756791002759683d7185a24",
+     "https://dam.iguzzini.com/adaptivemedia/rendition?id=a36d9ca8125e5612d2af9e0ee246673719724a08",
+     "https://dam.iguzzini.com/adaptivemedia/rendition?id=164a6cff2271f2bf9cb6b96cc4d4e647f6be2ea9",
+     "https://dam.iguzzini.com/adaptivemedia/rendition?id=d9b9c858acaf3e331de28bf3baaf02d552a13e16",
+     "https://dam.iguzzini.com/adaptivemedia/rendition?id=e4c27671d656c3bf833891bbf97a0b891a74b251",
+     "https://dam.iguzzini.com/adaptivemedia/rendition?id=6ef09c8919146c6451e396c2bc38280455819a04",
+     "https://dam.iguzzini.com/adaptivemedia/rendition?id=fa3b1e0ff67f6bb098672ec2294afb55f2e84623",
+     "https://dam.iguzzini.com/adaptivemedia/rendition?id=ccea3e785c54e0b5dd15cc0cc54999788dfab130",
+     "https://dam.iguzzini.com/adaptivemedia/rendition?id=b3157751ce397573047138ae710d2f6783069fd5",
+     "https://dam.iguzzini.com/adaptivemedia/rendition?id=091a8127b686a5d2cec2697a82738fb9adb1cf6e",
+     "https://dam.iguzzini.com/adaptivemedia/rendition?id=7d94d1a07fa7cfd23c0d48aa4371dc65d0ef26d0",
+     "https://dam.iguzzini.com/adaptivemedia/rendition?id=0d4bf851954f60602e42d10d74e546f1f7cb62b2",
+     "https://dam.iguzzini.com/adaptivemedia/rendition?id=19a5060f72fab6072352613fd65c99bc032d46c5",
+     "https://dam.iguzzini.com/adaptivemedia/rendition?id=867bb9dacf3660f375ce8bece99cd1182263c7cd",
+     "https://dam.iguzzini.com/adaptivemedia/rendition?id=b629367cb299466cc42a6628cd3116b9a1eb00d9",
+     "https://dam.iguzzini.com/adaptivemedia/rendition?id=0c44866a5da460dc781fd69bc5ecc01774faed47",
+     "https://dam.iguzzini.com/adaptivemedia/rendition?id=6447ca20b694cc426000ac049af68100ea33a37f",
+     "https://www.sistemalux.com/s/STUDIO_MINI_INS.zip",
+     "https://www.sistemalux.com/s/STUDIO_MINI_INS-pwmj.zip",
+     "https://www.sistemalux.com/s/INS-ellk.zip",
+     "https://www.sistemalux.com/s/INS-Studio-Small-White.zip",
+     "https://www.sistemalux.com/s/INS-Studio-Small-Full.zip",
+     "https://www.sistemalux.com/s/INS-Studio-Small-WW.zip",
+     "https://www.sistemalux.com/s/INS-Studio-Small-WW-full.zip",
+     "https://www.sistemalux.com/s/INS-Studio-Small-DTW.zip",
+     "https://www.sistemalux.com/s/INS-Studio-Medium-white.zip",
+     "https://www.sistemalux.com/s/INS-Studio-Medium-full.zip",
+     "https://www.sistemalux.com/s/INS-StudiomediumWW.zip",
+     "https://www.sistemalux.com/s/INS-StudiomediumWW-full.zip",
+     "https://www.sistemalux.com/s/INS-Studio-Medium-DTW.zip",
+     "https://www.sistemalux.com/s/INS-studio-Large-White.zip",
+     "https://www.sistemalux.com/s/INS-studio-Large-full.zip",
+     "https://www.sistemalux.com/s/INS-StudiolargeWW.zip",
+     "https://www.sistemalux.com/s/INS-studio-Large-DTW.zip",
+     "https://dam.iguzzini.com/adaptivemedia/rendition?id=61cdd6c3aabadc79dc032cd68bddfa2ba1265c19"
+    ],
+    "ies": [
+     "https://dam.iguzzini.com/adaptivemedia/rendition?id=30849b15f9f8351fede2ecee43daffab2195ffdf",
+     "https://dam.iguzzini.com/adaptivemedia/rendition?id=6c3c2af11dd1cf0aa59009f970b1606adddb60fd",
+     "https://dam.iguzzini.com/adaptivemedia/rendition?id=883cc67cab9f0235df91c2a972f8a8fa677ab507",
+     "https://dam.iguzzini.com/adaptivemedia/rendition?id=8d8a66d8cca5c0224c5fd2d5efc9dbf9b5bdfc3b",
+     "https://www.sistemalux.com/s/Studio-Mini_Static-white_IES-CAD.zip",
+     "https://www.sistemalux.com/s/Studio-Mini_Full-Spectrum_IES-CAD.zip",
+     "https://www.sistemalux.com/s/Studio-Mini_Dim-to-Warm_IES-CAD.zip",
+     "https://www.sistemalux.com/s/SMALL-ktze.zip",
+     "https://www.sistemalux.com/s/SMALL-m4pd.zip",
+     "https://www.sistemalux.com/s/1770-SMALL.zip",
+     "https://www.sistemalux.com/s/1770-SMALL-hh8m.zip",
+     "https://www.sistemalux.com/s/studio-small.zip",
+     "https://www.sistemalux.com/s/MEDIUM-7s3c.zip",
+     "https://www.sistemalux.com/s/MEDIUM-c8fn.zip",
+     "https://www.sistemalux.com/s/1780-MEDIUM.zip",
+     "https://www.sistemalux.com/s/1780-MEDIUM-lyje.zip",
+     "https://www.sistemalux.com/s/studio-medium.zip",
+     "https://www.sistemalux.com/s/LARGE-fa67.zip",
+     "https://www.sistemalux.com/s/LARGE-gyax.zip",
+     "https://www.sistemalux.com/s/1790-LARGE.zip",
+     "https://www.sistemalux.com/s/studio-large.zip"
+    ],
+    "drawing_cad": [
+     "https://dam.iguzzini.com/adaptivemedia/rendition?id=b9423f9aaab5d1cec491505df58ebfd40f42206b",
+     "https://dam.iguzzini.com/adaptivemedia/rendition?id=c01bb4202c06d34017ef0ce479b3aac566d8f583",
+     "https://dam.iguzzini.com/adaptivemedia/rendition?id=3de8e7bf146953f0f515171c39afc5e71ac6b8ba",
+     "https://dam.iguzzini.com/adaptivemedia/rendition?id=c7bcb55d49eab584d19ccc631b0685c4ae84719f",
+     "https://www.sistemalux.com/s/Studio-Mini_Static-white_IES-CAD.zip",
+     "https://www.sistemalux.com/s/Studio-Mini_Full-Spectrum_IES-CAD.zip",
+     "https://www.sistemalux.com/s/Studio-Mini_Dim-to-Warm_IES-CAD.zip",
+     "https://www.sistemalux.com/s/SMALL-ktze.zip",
+     "https://www.sistemalux.com/s/SMALL-m4pd.zip",
+     "https://www.sistemalux.com/s/1770-SMALL.zip",
+     "https://www.sistemalux.com/s/1770-SMALL-hh8m.zip",
+     "https://www.sistemalux.com/s/studio-small.zip",
+     "https://www.sistemalux.com/s/MEDIUM-7s3c.zip",
+     "https://www.sistemalux.com/s/MEDIUM-c8fn.zip",
+     "https://www.sistemalux.com/s/1780-MEDIUM.zip",
+     "https://www.sistemalux.com/s/1780-MEDIUM-lyje.zip",
+     "https://www.sistemalux.com/s/studio-medium.zip",
+     "https://www.sistemalux.com/s/LARGE-fa67.zip",
+     "https://www.sistemalux.com/s/LARGE-gyax.zip",
+     "https://www.sistemalux.com/s/1790-LARGE.zip",
+     "https://www.sistemalux.com/s/studio-large.zip"
+    ],
+    "bim": [
+     "https://dam.iguzzini.com/adaptivemedia/rendition?id=f43b5317709f836513e27ea4e3f4d5d57349cdc9",
+     "https://dam.iguzzini.com/adaptivemedia/rendition?id=775190fd5383d2f7e3d5e44552eee5f0b1a3ff6f",
+     "https://dam.iguzzini.com/adaptivemedia/rendition?id=791179b7795ebaee6c846bb7ccc9a01e4b159b90",
+     "https://dam.iguzzini.com/adaptivemedia/rendition?id=facb4948ae10b4668c1275db98fd33b1691415e9",
+     "https://dam.iguzzini.com/adaptivemedia/rendition?id=79e48bc18c6682d50b9a1b7667243ffc62fedbfa",
+     "https://dam.iguzzini.com/adaptivemedia/rendition?id=ea29725f8f860a9d5db1116cad21791833d9dc86",
+     "https://dam.iguzzini.com/adaptivemedia/rendition?id=2a7cfd69cc5b48c66c919675b1e79455d98b8345",
+     "https://dam.iguzzini.com/adaptivemedia/rendition?id=aa5b20bc8e52162ad4d7bacfb5e79e44a4849a05",
+     "https://dam.iguzzini.com/adaptivemedia/rendition?id=4a0352e9d571e64a4abf989e8866bcbe4809e210",
+     "https://dam.iguzzini.com/adaptivemedia/rendition?id=118a8f51d3b25e60ec10b7c299e796635cb873b9",
+     "https://dam.iguzzini.com/adaptivemedia/rendition?id=1f0da87338629ce0294c51b605bbe4c16af30bbb",
+     "https://dam.iguzzini.com/adaptivemedia/rendition?id=5c06044154376a6c9e47d6b0f5af844a457d0620",
+     "https://dam.iguzzini.com/adaptivemedia/rendition?id=d46c1d7241041ab9cd8bc944565ef5c44f7751b9",
+     "https://dam.iguzzini.com/adaptivemedia/rendition?id=423c999e1831ac83e0276f12709486d98b343775",
+     "https://dam.iguzzini.com/adaptivemedia/rendition?id=836b6e26766b619803f63be2ef090a830f27221b",
+     "https://dam.iguzzini.com/adaptivemedia/rendition?id=9dfa86e00b44640508436d19086f2cddbc71a5d4",
+     "https://dam.iguzzini.com/adaptivemedia/rendition?id=e10996320a80bf01c30b32eb5dd3b285c335461a"
+    ],
+    "catalog": [
+     "https://www.sistemalux.com/s/STUDIO_brochure-bnrs.pdf"
+    ],
+    "configurator": [
+     "https://configure-sistemalux.iguzzini.com/configure?json=%7Busertype%3A%22anonymous%22%2Cproductid%3A22%2C%7D"
+    ]
+   },
+   "trace": {
+    "name": [
+     "read ok"
+    ],
+    "sku": [
+     "read ok"
+    ],
+    "category": [],
+    "image": [
+     "read ok"
+    ],
+    "specs": [
+     "read ok"
+    ],
+    "spec_sheet": [
+     "read ok"
+    ],
+    "installation": [
+     "read ok"
+    ],
+    "ies": [
+     "read ok"
+    ],
+    "drawing_cad": [
+     "read ok"
+    ],
+    "bim": [
+     "read ok"
+    ],
+    "catalog": [
+     "read ok"
+    ],
+    "configurator": [
+     "read ok"
+    ]
+   },
+   "spec_source": {
+    "source": "linked_spec_sheet_unproven",
+    "url": "https://dam.iguzzini.com/adaptivemedia/rendition?&id=d85a665a62dbed6c3975a47d7d31bcfb60754558"
+   }
+  },
+  {
+   "url": "https://www.sistemalux.com/surf",
+   "variant": "product_page",
+   "children_kind": null,
+   "fields": {
+    "name": [
+     "Surf"
+    ],
+    "sku": [
+     "0610",
+     "0620",
+     "0614",
+     "0624"
+    ],
+    "category": [],
+    "image": [
+     "https://images.squarespace-cdn.com/content/v1/56c1ff86356fb03af9c82b31/1565617674732-DHPTG5TNBK658O2W5MUN/12_SURF.jpg"
+    ],
+    "specs": [
+     "Power 9.5 / 13.5 / 19.5 or 19.5 / 27 Watts",
+     "Output 1000 / 2100 or 1900 / 2800 lumens",
+     "Distribution Spot / Narrow flood / Flood",
+     "Color 2700 / 3000  / 3500 / 4000 K",
+     "Cri 80 / 90",
+     "Controls 0-10V / Triac / ELV",
+     "Lumen maintenance L90 132,000 Hours"
+    ],
+    "spec_sheet": [
+     "https://dam.iguzzini.com/adaptivemedia/rendition?id=615809d0df4cfe41b6a0459842866ad4a67c6dc5",
+     "https://dam.iguzzini.com/adaptivemedia/rendition?id=263575178f71bcea44ec6d74b5bc1a5f82dfe473"
+    ],
+    "installation": [
+     "https://dam.iguzzini.com/adaptivemedia/rendition?id=ee6e5c5241a183ab2427a7cdcd2ad44557f79f6d",
+     "https://dam.iguzzini.com/adaptivemedia/rendition?id=7e931adb688a89ca5f8a48c33c422e73c58ae739",
+     "https://www.sistemalux.com/s/INS-467-SMALL.pdf",
+     "https://www.sistemalux.com/s/INS-468-LARGE.pdf"
+    ],
+    "ies": [
+     "https://dam.iguzzini.com/adaptivemedia/rendition?id=2eed49e338dd154cf2263c6d02083e331596e81c",
+     "https://dam.iguzzini.com/adaptivemedia/rendition?id=f6dec3f0a4473aa10d6f5273568fd7cb4ed833a7",
+     "https://dam.iguzzini.com/adaptivemedia/rendition?id=1b0acbe864e50d3bc2f001569aff6a2bc7706e0a",
+     "https://dam.iguzzini.com/adaptivemedia/rendition?id=82272c8e131f5fa4b768f6cec32c6dfb291a093f",
+     "https://dam.iguzzini.com/adaptivemedia/rendition?id=b115915733b324e255eb48db92259fe1a8b1d6f7",
+     "https://dam.iguzzini.com/adaptivemedia/rendition?id=c6a91603bb7a530b580383643732d927acc373f9",
+     "https://dam.iguzzini.com/adaptivemedia/rendition?id=5c81bd10a0ffed2de2ad33904017333f3cda25e7",
+     "https://dam.iguzzini.com/adaptivemedia/rendition?id=16ee48539188b8f443991d16163a283b3e0ad7b2",
+     "https://dam.iguzzini.com/adaptivemedia/rendition?id=e0fb04a56abd0f5b2bcde10709e183b04f8d8841",
+     "https://dam.iguzzini.com/adaptivemedia/rendition?id=1b8f35dd062e2fdf50e15628c1a23fe4340f2e82",
+     "https://dam.iguzzini.com/adaptivemedia/rendition?id=0bedc7c55336a600cb51c352934f7ee30f8b8e18",
+     "https://dam.iguzzini.com/adaptivemedia/rendition?id=7e6f9d1cdfb3c443773594c8be27b93bd8f9919c",
+     "https://dam.iguzzini.com/adaptivemedia/rendition?id=b86f51049f7b307f6efaaaa71534bba458e6ccfa",
+     "https://dam.iguzzini.com/adaptivemedia/rendition?id=0a2dc666f7fb313a2ea7a97a308cc873a173c6b5",
+     "https://dam.iguzzini.com/adaptivemedia/rendition?id=b129367747a634da89008c4e0c5447a147c31db0",
+     "https://dam.iguzzini.com/adaptivemedia/rendition?id=50e2e90b2575f23e4e37767f0f958257ff206e5f",
+     "https://dam.iguzzini.com/adaptivemedia/rendition?id=502355a5cea06803906d47007fada5f40e07b01c",
+     "https://dam.iguzzini.com/adaptivemedia/rendition?id=4cfe1a75f78ddd8d868eceb10e630f302b82df1c",
+     "https://dam.iguzzini.com/adaptivemedia/rendition?id=3ca6b4f5e4eefc045ace5204126394b6b46cea72",
+     "https://dam.iguzzini.com/adaptivemedia/rendition?id=cbf3bf5a7c62c1c122039150a7937c7b8c545f9e",
+     "https://www.sistemalux.com/s/SMALL-jg9d.zip",
+     "https://www.sistemalux.com/s/LARGE-kyp4.zip",
+     "https://www.sistemalux.com/s/0620_SURFLARGEIES.zip"
+    ],
+    "drawing_cad": [
+     "https://dam.iguzzini.com/adaptivemedia/rendition?id=ca5060364773c64078ebf6d9e4d8f0d4622697fb",
+     "https://dam.iguzzini.com/adaptivemedia/rendition?id=22c54c7e8e4c176882018779bfa4321282ba75ef",
+     "https://dam.iguzzini.com/adaptivemedia/rendition?id=781c2b778a12bf412bbe78ed8bc4ba5837612947",
+     "https://dam.iguzzini.com/adaptivemedia/rendition?id=af4db55b96d405efd247e53bb17fe064c32320bb",
+     "https://dam.iguzzini.com/adaptivemedia/rendition?id=fb065a22917b7370283656f1434e2b7e664e4eae",
+     "https://dam.iguzzini.com/adaptivemedia/rendition?id=dafd0518bb79e49bdb58a683a2e145eeeadf8fc8",
+     "https://dam.iguzzini.com/adaptivemedia/rendition?id=d1d904d33f979805b5424fbd06908beaed4f3771",
+     "https://dam.iguzzini.com/adaptivemedia/rendition?id=ca4b0f140311e504b2effacd7cec1b28fc702354",
+     "https://www.sistemalux.com/s/SMALL-jg9d.zip",
+     "https://www.sistemalux.com/s/LARGE-kyp4.zip",
+     "https://www.sistemalux.com/s/0620_SURFLARGEIES.zip"
+    ],
+    "bim": [
+     "https://dam.iguzzini.com/adaptivemedia/rendition?id=7b18f4f0d34136d4807b3d82b18afa6e665a51af",
+     "https://dam.iguzzini.com/adaptivemedia/rendition?id=cb5d5291d72bbd28dcaf73f9f343db02334b4a0b",
+     "https://dam.iguzzini.com/adaptivemedia/rendition?id=f6595471b6092c4954f3f41ac219b7d013c6d95e",
+     "https://dam.iguzzini.com/adaptivemedia/rendition?id=9cc1b149535f06960824ef88c6e75f152a1ff9d5"
+    ],
+    "catalog": [
+     "https://www.sistemalux.com/s/SURF_Brochure.pdf"
+    ],
+    "configurator": [
+     "https://configure-sistemalux.iguzzini.com/configure?json=%7Busertype%3A%22anonymous%22%2Cproductid%3A34%2C%7D"
+    ]
+   },
+   "trace": {
+    "name": [
+     "read ok"
+    ],
+    "sku": [
+     "read ok"
+    ],
+    "category": [],
+    "image": [
+     "read ok"
+    ],
+    "specs": [
+     "read ok"
+    ],
+    "spec_sheet": [
+     "read ok"
+    ],
+    "installation": [
+     "read ok"
+    ],
+    "ies": [
+     "read ok"
+    ],
+    "drawing_cad": [
+     "read ok"
+    ],
+    "bim": [
+     "read ok"
+    ],
+    "catalog": [
+     "read ok"
+    ],
+    "configurator": [
+     "read ok"
+    ]
+   },
+   "spec_source": {
+    "source": "linked_spec_sheet_unproven",
+    "url": "https://dam.iguzzini.com/adaptivemedia/rendition?id=615809d0df4cfe41b6a0459842866ad4a67c6dc5"
+   }
+  },
+  {
+   "url": "https://www.sistemalux.com/titan",
+   "variant": "product_page",
+   "children_kind": null,
+   "fields": {
+    "name": [
+     "Titan"
+    ],
+    "sku": [
+     "1174S",
+     "1174M",
+     "1174L"
+    ],
+    "category": [],
+    "image": [
+     "https://images.squarespace-cdn.com/content/v1/56c1ff86356fb03af9c82b31/1566592548595-A3KSVJO1V0IFWJ2IO79A/47_TITAN.jpg"
+    ],
+    "specs": [
+     "Power 7.5W to 20.5W",
+     "Output 410Im to 1845lm",
+     "Distributions Narrow spot, Spot, Narrow flood, Flood and Wide flood",
+     "Color 2700 / 3000 / 3500K",
+     "Cri 90",
+     "Controls 0-10V / TRIAC / Lutron Hi-Lume® / Lutron Hi®",
+     "Lumen maintenance L80  50,000 hours"
+    ],
+    "spec_sheet": [
+     "https://dam.iguzzini.com/adaptivemedia/rendition?id=1a94272c38b5e27df4ab94e596226c470e866556",
+     "https://dam.iguzzini.com/adaptivemedia/rendition?id=c851c16a2b4f319946af5fca9905d103ccd029a2",
+     "https://dam.iguzzini.com/adaptivemedia/rendition?id=0a4fac2eb8b7f220302927a13e09d673c0bf6231"
+    ],
+    "installation": [
+     "https://dam.iguzzini.com/adaptivemedia/rendition?id=b2f1e095ebd72e7690bb9fed23e9beebb43f2b7f"
+    ],
+    "ies": [
+     "https://dam.iguzzini.com/adaptivemedia/rendition?id=0efa48408952be34e7122606d4decb12184f06c2",
+     "https://dam.iguzzini.com/adaptivemedia/rendition?id=2fd98491be14934dc5a9091fc494aad737ab30c3",
+     "https://dam.iguzzini.com/adaptivemedia/rendition?id=21435e1ebf1a9630e112273256aee7b20995d822",
+     "https://dam.iguzzini.com/adaptivemedia/rendition?id=9bccc8357089f4f4a3add9dddcab1d06068a11bc"
+    ],
+    "drawing_cad": [
+     "https://dam.iguzzini.com/adaptivemedia/rendition?id=836a73b60511952d6060780733aafda79368665f",
+     "https://dam.iguzzini.com/adaptivemedia/rendition?id=cb3fc313d8e6b644ae483280a95a55a9ca068011",
+     "https://dam.iguzzini.com/adaptivemedia/rendition?id=97f444844ba9d42212f40525ce1d06f4c95b324e"
+    ],
+    "bim": [
+     "https://dam.iguzzini.com/adaptivemedia/rendition?id=92519806ad4df9a4e7a48c276ebf261d7e54393f",
+     "https://dam.iguzzini.com/adaptivemedia/rendition?id=161e5a5a59753e6b94037a50564153bf6c50c41b",
+     "https://dam.iguzzini.com/adaptivemedia/rendition?id=f371d4d8bb5669f093e208b140deee2ab231eb84"
+    ],
+    "catalog": [],
+    "configurator": [
+     "https://configure-sistemalux.iguzzini.com/configure?json=%7Busertype%3A%22anonymous%22%2Cproductid%3A24%2C%7D"
+    ]
+   },
+   "trace": {
+    "name": [
+     "read ok"
+    ],
+    "sku": [
+     "read ok"
+    ],
+    "category": [],
+    "image": [
+     "read ok"
+    ],
+    "specs": [
+     "read ok"
+    ],
+    "spec_sheet": [
+     "read ok"
+    ],
+    "installation": [
+     "read ok"
+    ],
+    "ies": [
+     "read ok"
+    ],
+    "drawing_cad": [
+     "read ok"
+    ],
+    "bim": [
+     "read ok"
+    ],
+    "catalog": [
+     "read FAIL no matching HTML value"
+    ],
+    "configurator": [
+     "read ok"
+    ]
+   },
+   "spec_source": {
+    "source": "linked_spec_sheet_unproven",
+    "url": "https://dam.iguzzini.com/adaptivemedia/rendition?id=1a94272c38b5e27df4ab94e596226c470e866556"
+   }
+  },
+  {
+   "url": "https://www.sistemalux.com/linear-recessed",
+   "variant": "product_page",
+   "children_kind": null,
+   "fields": {
+    "name": [
+     "Linear EVO Recessed (2022)"
+    ],
+    "sku": [
+     "3702 & 3705",
+     "3702",
+     "3705"
+    ],
+    "category": [],
+    "image": [
+     "https://images.squarespace-cdn.com/content/v1/56c1ff86356fb03af9c82b31/1650909508178-9GK7UHA5WMCW9O7P1R41/LINEAR+EVO.jpg"
+    ],
+    "specs": [
+     "Retrofit / new construction or lay-in installation for grid ceilings",
+     "UL listed",
+     "5 year limited warranty",
+     "White, Black or Gray",
+     "MADE IN CANADA",
+     "One circuit track 120V with line voltage dimming capability. Two circuit track 120V or 277V with line voltage dimming capability.",
+     "Power 4.7 to 10.5 watts per foot",
+     "Output 335 to 805 lumens per foot",
+     "Distributions General lighting",
+     "Color 3000 / 3500 / 4000 K",
+     "Cri 85, (80 min)",
+     "Controls Leading and trailing edge, 0-10V down to 1%, Lutron Hi-lume 1% EcoSytem, Lutron Hi—lume 1% 2-wire leading edge, EldoLED SOLOdrive, EldoLED ECOdrive",
+     "Lumen maintenance L80 55 000 hours"
+    ],
+    "spec_sheet": [
+     "https://dam.iguzzini.com/adaptivemedia/rendition?id=99855645b4757e886b019ec980a6150a2142a867",
+     "https://dam.iguzzini.com/adaptivemedia/rendition?id=4c609d001c98e705952ff002a73a491e10b853ee",
+     "https://dam.iguzzini.com/adaptivemedia/rendition?id=012b94843e3d1791013b8ace89fa2b329ca0777f",
+     "https://dam.iguzzini.com/adaptivemedia/rendition?id=f9c4862da6ebf43694af19f2b52ab1dea1982ee1"
+    ],
+    "installation": [
+     "https://dam.iguzzini.com/adaptivemedia/rendition?id=3281767c58e8ea0ae055fbadb94f8bed1f5f1599",
+     "https://dam.iguzzini.com/adaptivemedia/rendition?id=e1cb34f9783e6f6235184b65004f2765235a929e",
+     "https://dam.iguzzini.com/adaptivemedia/rendition?id=f8be06ae000eb7f483311c8df6ff1a08f43171d7",
+     "https://dam.iguzzini.com/adaptivemedia/rendition?id=c90bf483edefcdf62b7098b00e1cb209a127805b"
+    ],
+    "ies": [
+     "https://dam.iguzzini.com/adaptivemedia/rendition?id=a2ab7ebe04cf737bfff95481cd22ae6d1a619c57",
+     "https://www.sistemalux.com/s/IES-y4aw.zip"
+    ],
+    "drawing_cad": [
+     "https://dam.iguzzini.com/adaptivemedia/rendition?id=03426098051212ff40f0eb77fa875b00f272839b",
+     "https://www.sistemalux.com/s/2D-3D.zip",
+     "https://www.sistemalux.com/s/2D-3D-wzhw.zip"
+    ],
+    "bim": [
+     "https://dam.iguzzini.com/adaptivemedia/rendition?id=62548585970cd0332cb1e9155091f4a0e8018948"
+    ],
+    "catalog": [],
+    "configurator": [
+     "https://configure-sistemalux.iguzzini.com/configure?json=%7Busertype%3A%22anonymous%22%2Cproductid%3A32%2C%7D"
+    ]
+   },
+   "trace": {
+    "name": [
+     "read ok"
+    ],
+    "sku": [
+     "read ok"
+    ],
+    "category": [],
+    "image": [
+     "read ok"
+    ],
+    "specs": [
+     "read ok"
+    ],
+    "spec_sheet": [
+     "read ok"
+    ],
+    "installation": [
+     "read ok"
+    ],
+    "ies": [
+     "read ok"
+    ],
+    "drawing_cad": [
+     "read ok"
+    ],
+    "bim": [
+     "read ok"
+    ],
+    "catalog": [
+     "read FAIL no matching HTML value"
+    ],
+    "configurator": [
+     "read ok"
+    ]
+   },
+   "spec_source": {
+    "source": "linked_spec_sheet_unproven",
+    "url": "https://dam.iguzzini.com/adaptivemedia/rendition?id=99855645b4757e886b019ec980a6150a2142a867"
+   }
+  },
+  {
+   "url": "https://www.sistemalux.com/5cento",
+   "variant": "product_page",
+   "children_kind": null,
+   "fields": {
+    "name": [
+     "5CENTO"
+    ],
+    "sku": [
+     "S2200",
+     "S2210",
+     "S2220"
+    ],
+    "category": [],
+    "image": [
+     "https://images.squarespace-cdn.com/content/v1/56c1ff86356fb03af9c82b31/1679411200355-Y8LHEFGG80WZB7THGG5Z/5CENTO-title-banner-500x500.jpg"
+    ],
+    "specs": [
+     "Power 2W to 5.7W",
+     "Output 81lm to 217lm",
+     "Distribution Accent light",
+     "Color 2700 / 3000 / 4000 K",
+     "Cri 80 , 90",
+     "Controls 0-10V down to 10%",
+     "Lumen maintenance : 70,000 Hours"
+    ],
+    "spec_sheet": [
+     "https://dam.iguzzini.com/adaptivemedia/rendition?id=15d607e5bcd1485abd93ed537f6fb606557876e7"
+    ],
+    "installation": [
+     "https://dam.iguzzini.com/adaptivemedia/rendition?id=87ca9c0c50dfd023ec493b1931ce00347e5538de",
+     "https://www.sistemalux.com/s/5CENTO-INS-828.pdf"
+    ],
+    "ies": [
+     "https://dam.iguzzini.com/adaptivemedia/rendition?id=d86a8ffb13d9c9e48f7d23b7c584ee592556041a",
+     "https://www.sistemalux.com/s/5CENTO-IES.zip"
+    ],
+    "drawing_cad": [
+     "https://dam.iguzzini.com/adaptivemedia/rendition?id=a43fdab2bae6ad4b088d21b8c3abb3e4191dcac11",
+     "https://www.sistemalux.com/s/5CENTO-2D-3D.zip"
+    ],
+    "bim": [
+     "https://dam.iguzzini.com/adaptivemedia/rendition?id=8833814b441b9030a95e73e0d9fd175e758f7481",
+     "https://dam.iguzzini.com/adaptivemedia/rendition?id=96a7517d508386a77e3fbed9b96954eb905eddaa",
+     "https://dam.iguzzini.com/adaptivemedia/rendition?id=a0e4efeedce085192bde934d1d9c56d585a2e4b7"
+    ],
+    "catalog": [],
+    "configurator": [
+     "https://configure-sistemalux.iguzzini.com/configure?json=%7Busertype%3A%22anonymous%22%2Cproductid%3A68%2C%7D"
+    ]
+   },
+   "trace": {
+    "name": [
+     "read ok"
+    ],
+    "sku": [
+     "read ok"
+    ],
+    "category": [],
+    "image": [
+     "read ok"
+    ],
+    "specs": [
+     "read ok"
+    ],
+    "spec_sheet": [
+     "read ok"
+    ],
+    "installation": [
+     "read ok"
+    ],
+    "ies": [
+     "read ok"
+    ],
+    "drawing_cad": [
+     "read ok"
+    ],
+    "bim": [
+     "read ok"
+    ],
+    "catalog": [
+     "read FAIL no matching HTML value"
+    ],
+    "configurator": [
+     "read ok"
+    ]
+   },
+   "spec_source": {
+    "source": "linked_spec_sheet_unproven",
+    "url": "https://dam.iguzzini.com/adaptivemedia/rendition?id=15d607e5bcd1485abd93ed537f6fb606557876e7"
+   }
+  },
+  {
+   "url": "https://www.sistemalux.com/linear-laserblade-pendant",
+   "variant": "product_page",
+   "children_kind": null,
+   "fields": {
+    "name": [
+     "Linear Laser Blade Pendant"
+    ],
+    "sku": [
+     "3650 & 3660"
+    ],
+    "category": [],
+    "image": [
+     "https://images.squarespace-cdn.com/content/v1/56c1ff86356fb03af9c82b31/1565614104754-KOUPUSHOV4Z57PYL8S7Z/01_LINEAR_LASER_BLADE.jpg"
+    ],
+    "specs": [
+     "Power 13 to 37W per module",
+     "Output 336 to 2583lm per module",
+     "Distribution Spot / Flood / Wide Flood / Wall Washer / Wall Washer LGC General Light / General Light Pro / Medium Oval Transversal or Longitudinal / Wide Flood Transversal or Longitudinal",
+     "Color 2700 / 3000 / 3500 / 4000 K",
+     "Cri 90 / 95",
+     "Controls 0-10V (down to 1%) / Lutron Hi-lume / Leading and trailing edge",
+     "Lumen maintenance L80 50,000 hours"
+    ],
+    "spec_sheet": [
+     "https://www.sistemalux.com/s/LINEAR-LASER-BLADE_PENDANT-solo-unit-C-tzy2.PDF",
+     "https://dam.iguzzini.com/adaptivemedia/rendition?id=484956792d564dd9b53bc1ec8f31e1c93f9060ca",
+     "https://www.sistemalux.com/s/LINEAR-LASER-BLADE_PENDANT-single-module-integral-1.PDF",
+     "https://dam.iguzzini.com/adaptivemedia/rendition?id=bdd718997074f1b8877636752f5e350f817ec289"
+    ],
+    "installation": [
+     "https://www.sistemalux.com/s/PENDANT_SoloUnit_INS.zip",
+     "https://www.sistemalux.com/s/PENDANT_Inline_INS-8k9r.zip",
+     "https://www.sistemalux.com/s/PENDANT_single_integral-rwhk.zip",
+     "https://www.sistemalux.com/s/INS-573_LLBSINGLEREMOTEPENDANT.pdf"
+    ],
+    "ies": [
+     "https://www.sistemalux.com/s/IES-xam2.zip"
+    ],
+    "drawing_cad": [
+     "https://www.sistemalux.com/s/2D-3D-cphl.zip"
+    ],
+    "bim": [],
+    "catalog": [],
+    "configurator": [
+     "https://configure-sistemalux.iguzzini.com/configure?json=%7Busertype%3A%22anonymous%22%2Cproductid%3A55%2C%7D"
+    ]
+   },
+   "trace": {
+    "name": [
+     "read ok"
+    ],
+    "sku": [
+     "read ok"
+    ],
+    "category": [],
+    "image": [
+     "read ok"
+    ],
+    "specs": [
+     "read ok"
+    ],
+    "spec_sheet": [
+     "read ok"
+    ],
+    "installation": [
+     "read ok"
+    ],
+    "ies": [
+     "read ok"
+    ],
+    "drawing_cad": [
+     "read ok"
+    ],
+    "bim": [
+     "read FAIL no matching HTML value"
+    ],
+    "catalog": [
+     "read FAIL no matching HTML value"
+    ],
+    "configurator": [
+     "read ok"
+    ]
+   },
+   "spec_source": {
+    "source": "linked_spec_sheet_unproven",
+    "url": "https://www.sistemalux.com/s/LINEAR-LASER-BLADE_PENDANT-solo-unit-C-tzy2.PDF"
+   }
+  },
+  {
+   "url": "https://www.sistemalux.com/linear-small-laser-blade-xs-pendant",
+   "variant": "product_page",
+   "children_kind": null,
+   "fields": {
+    "name": [
+     "Linear Small Laser Blade XS Pendant"
+    ],
+    "sku": [
+     "3450 & 3460"
+    ],
+    "category": [],
+    "image": [
+     "https://images.squarespace-cdn.com/content/v1/56c1ff86356fb03af9c82b31/1652120676368-VPI4QDMD7NGCYM9TJIPN/LINER+SMALL+LASER+BLADE+XS+2.png"
+    ],
+    "specs": [
+     "UPLIGHT Power 5.6 / 8.3/ 11.2  watts per foot Output 418 to 1004 lumens per foot",
+     "DOWNLIGHT Power 13.5 to 34.5 watts per module Output 291 to 2241 lumens per foot",
+     "Color 2700K/ 3000K / 3500K / 4000K",
+     "Cri 90",
+     "Controls 0-10V down to 1% / Leading and Trailing Edge",
+     "Lumen maintenance L80 (LM-79), 50 000 hours"
+    ],
+    "spec_sheet": [
+     "https://www.sistemalux.com/s/LINEAR-SMALL-LASER-BLADE-XS_PENDANT-inline-system-yxzf.pdf",
+     "https://www.sistemalux.com/s/LINEAR-SMALL-LASER-BLADE-XS_PENDANT-solo-unit-2dpf.PDF"
+    ],
+    "installation": [
+     "https://www.sistemalux.com/s/INS-PENDANT-INLINE.zip",
+     "https://www.sistemalux.com/s/INS-PENDANT-SOLO-UNIT.zip"
+    ],
+    "ies": [
+     "https://dam.iguzzini.com/adaptivemedia/rendition?id=0ea153893da945b8080e9591dc705d1d8443b6b2",
+     "https://dam.iguzzini.com/adaptivemedia/rendition?id=b21ba777a434ad9a494b76af28abc9158e52da0d",
+     "https://dam.iguzzini.com/adaptivemedia/rendition?id=4a970fb709c381631d1f0a0014c3dfc516d32a63",
+     "https://dam.iguzzini.com/adaptivemedia/rendition?id=2dcf72f27297fd61a1f3d0ccd5b650b1bcade8e3"
+    ],
+    "drawing_cad": [
+     "https://dam.iguzzini.com/adaptivemedia/rendition?id=dea6bbaf3a84c9bfbeb4c6ae0e1ed76ffd8918f7"
+    ],
+    "bim": [],
+    "catalog": [],
+    "configurator": [
+     "https://configure-sistemalux.iguzzini.com/configure?json=%7Busertype%3A%22anonymous%22%2Cproductid%3A66%2C%7D"
+    ]
+   },
+   "trace": {
+    "name": [
+     "read ok"
+    ],
+    "sku": [
+     "read ok"
+    ],
+    "category": [],
+    "image": [
+     "read ok"
+    ],
+    "specs": [
+     "read ok"
+    ],
+    "spec_sheet": [
+     "read ok"
+    ],
+    "installation": [
+     "read ok"
+    ],
+    "ies": [
+     "read ok"
+    ],
+    "drawing_cad": [
+     "read ok"
+    ],
+    "bim": [
+     "read FAIL no matching HTML value"
+    ],
+    "catalog": [
+     "read FAIL no matching HTML value"
+    ],
+    "configurator": [
+     "read ok"
+    ]
+   },
+   "spec_source": {
+    "source": "linked_spec_sheet_unproven",
+    "url": "https://www.sistemalux.com/s/LINEAR-SMALL-LASER-BLADE-XS_PENDANT-inline-system-yxzf.pdf"
+   }
+  },
+  {
+   "url": "https://www.sistemalux.com/v-series",
+   "variant": "product_page",
+   "children_kind": null,
+   "fields": {
+    "name": [
+     "V Series Recessed downlight LED"
+    ],
+    "sku": [
+     "V68"
+    ],
+    "category": [],
+    "image": [
+     "https://images.squarespace-cdn.com/content/v1/56c1ff86356fb03af9c82b31/1565614375517-KO3R8CMB3GASV2ZT3QJV/03_V_SERIES.jpg"
+    ],
+    "specs": [],
+    "spec_sheet": [
+     "https://dam.iguzzini.com/adaptivemedia/rendition?id=13397fbdf3834a4bcef9960b29d6fdc8a552d23e"
+    ],
+    "installation": [
+     "https://www.sistemalux.com/s/INS-srfy.zip"
+    ],
+    "ies": [
+     "https://www.sistemalux.com/s/IES-2D-3D-emjw.zip"
+    ],
+    "drawing_cad": [
+     "https://www.sistemalux.com/s/IES-2D-3D-emjw.zip"
+    ],
+    "bim": [
+     "https://dam.iguzzini.com/adaptivemedia/rendition?id=13cc2650a0950ae65d6bfd4ab83e9ec2cb4571e4"
+    ],
+    "catalog": [],
+    "configurator": [
+     "https://configure-sistemalux.iguzzini.com/configure?json=%7Busertype%3A%22anonymous%22%2Cproductid%3A46%2C%7D"
+    ]
+   },
+   "trace": {
+    "name": [
+     "read ok"
+    ],
+    "sku": [
+     "read ok"
+    ],
+    "category": [],
+    "image": [
+     "read ok"
+    ],
+    "specs": [
+     "read FAIL no matching HTML value"
+    ],
+    "spec_sheet": [
+     "read ok"
+    ],
+    "installation": [
+     "read ok"
+    ],
+    "ies": [
+     "read ok"
+    ],
+    "drawing_cad": [
+     "read ok"
+    ],
+    "bim": [
+     "read ok"
+    ],
+    "catalog": [
+     "read FAIL no matching HTML value"
+    ],
+    "configurator": [
+     "read ok"
+    ]
+   },
+   "spec_source": {
+    "source": "linked_spec_sheet_unproven",
+    "url": "https://dam.iguzzini.com/adaptivemedia/rendition?id=13397fbdf3834a4bcef9960b29d6fdc8a552d23e"
+   }
+  },
+  {
+   "url": "https://www.sistemalux.com/poster",
+   "variant": "product_page",
+   "children_kind": null,
+   "fields": {
+    "name": [
+     "Poster"
+    ],
+    "sku": [
+     "S7050"
+    ],
+    "category": [],
+    "image": [
+     "https://images.squarespace-cdn.com/content/v1/56c1ff86356fb03af9c82b31/1566478412714-CQ6SC2UJX6DJ99299YG8/22_POSTER.jpg"
+    ],
+    "specs": [
+     "Power 63W",
+     "Output Up to 3900 lm",
+     "Distribution 360º light distribution / Type V",
+     "Color 2700K / 3000K / 4000K",
+     "Cri 80",
+     "Controls Down to 15%, 0-10V (120-277V)",
+     "Lumen maintenance 80% of initial lumens at 70 000 hours (L80), (LM79 tested)."
+    ],
+    "spec_sheet": [
+     "https://dam.iguzzini.com/adaptivemedia/rendition?id=6660d3cec833e39e22b43104487146341b6f9610",
+     "https://dam.iguzzini.com/adaptivemedia/rendition?id=a309f603dc7d175f576d1f7b0d464166fa210964"
+    ],
+    "installation": [
+     "https://dam.iguzzini.com/adaptivemedia/rendition?id=b8663989fb40fbfaeab224c811e69794f792f565"
+    ],
+    "ies": [
+     "https://dam.iguzzini.com/adaptivemedia/rendition?id=6b764e1a77804788182ceb1dd6bac229e0358724"
+    ],
+    "drawing_cad": [
+     "https://dam.iguzzini.com/adaptivemedia/rendition?id=b4cae0ee0d9918ccb0c41f86ca9cba327b81c054"
+    ],
+    "bim": [
+     "https://dam.iguzzini.com/adaptivemedia/rendition?id=53a6af62cc03292e6a000dfa60e5afa3186b378e"
+    ],
+    "catalog": [],
+    "configurator": [
+     "https://configure-sistemalux.iguzzini.com/configure?json=%7Busertype%3A%22anonymous%22%2Cproductid%3A96%2C%7D"
+    ]
+   },
+   "trace": {
+    "name": [
+     "read ok"
+    ],
+    "sku": [
+     "read ok"
+    ],
+    "category": [],
+    "image": [
+     "read ok"
+    ],
+    "specs": [
+     "read ok"
+    ],
+    "spec_sheet": [
+     "read ok"
+    ],
+    "installation": [
+     "read ok"
+    ],
+    "ies": [
+     "read ok"
+    ],
+    "drawing_cad": [
+     "read ok"
+    ],
+    "bim": [
+     "read ok"
+    ],
+    "catalog": [
+     "read FAIL no matching HTML value"
+    ],
+    "configurator": [
+     "read ok"
+    ]
+   },
+   "spec_source": {
+    "source": "linked_spec_sheet_unproven",
+    "url": "https://dam.iguzzini.com/adaptivemedia/rendition?id=6660d3cec833e39e22b43104487146341b6f9610"
+   }
+  }
+ ]
+}

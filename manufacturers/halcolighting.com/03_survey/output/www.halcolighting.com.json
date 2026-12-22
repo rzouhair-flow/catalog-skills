@@ -1,0 +1,231 @@
+{
+  "site": "https://www.halcolighting.com",
+  "surveyed": "2026-12-11",
+  "sample_size": 25,
+  "fetch_failures": {},
+  "product_url_marker": "/p/",
+  "page_kinds": {
+    "product": 25
+  },
+  "not_product_pages": {},
+  "family_pages": {
+    "count": 0,
+    "of": 25,
+    "examples": {}
+  },
+  "page_type": "server_html",
+  "document_sections_seen": [],
+  "site_furniture_documents": [
+    "https://www.halcolighting.com/media/resource/Halco-ProLEDDimmerCompatibilityGuide-A19Gen5-Lamp.pdf"
+  ],
+  "site_furniture_routes": [],
+  "fields": {
+    "sku": {
+      "status": "partial",
+      "routes": [
+        {
+          "type": "css",
+          "how": ".product-id strong.active-value",
+          "status": "partial"
+        }
+      ],
+      "browser_instructions": "Read Product ID on individual products. On configurable families, read orderable eclipse_sku values from the public Magento swatch configuration, keyed by child product ID in index. Exclude the parent aggregate. Analytics item_id is a page identifier and does not prove an orderable SKU."
+    },
+    "name": {
+      "routes": [
+        {
+          "type": "css",
+          "how": "h1",
+          "proof": "25/25",
+          "status": "proven",
+          "examples": [
+            {
+              "page": "https://www.halcolighting.com/p/halco-led-a19-bulb-9w-60w-equiv-800lum-e26-base-non-dimmable-product-id-85098-85099-85100-85101.html",
+              "value": "LED A19 Bulb 9W 60W-Equiv 800L E26 Base Non-Dimmable Gen-5"
+            },
+            {
+              "page": "https://www.halcolighting.com/p/halco-led-bulbs-reflectors-led-a19-lamp-6w-2700k-3000k-4000k-5000k-title-20-dimmable-120v-450-lumen-15000-hours-90cri-halco-multiple-skus.html",
+              "value": "LED A19 Bulb 6W 2700K 3000K 4000K or 5000K Title 20 Dimmable 120V - 450 Lumen - "
+            },
+            {
+              "page": "https://www.halcolighting.com/p/halco-led-bulbs-reflectors-led-a19-lamp-11w-2700k-gu24-base-non-dimmable-120v-lumen-hours-cri-halco-88059.html",
+              "value": "LED A19 Bulb 11W 2700K GU24 Base Non-Dimmable 120V"
+            }
+          ]
+        }
+      ],
+      "coverage": "25/25",
+      "status": "proven",
+      "browser_instructions": "",
+      "verify": "value present and belongs to this product",
+      "pitfalls": [],
+      "not_available_when": ""
+    },
+    "category": {
+      "status": "partial",
+      "routes": [],
+      "browser_instructions": "Read Bulb Type from Specifications. Confirm the category from the linked A-Shape listing or sitemap when needed."
+    },
+    "image": {
+      "routes": [
+        {
+          "type": "css",
+          "how": "meta[property=\"og:image\"]@content",
+          "proof": "25/25",
+          "status": "proven",
+          "examples": [
+            {
+              "page": "https://www.halcolighting.com/p/halco-led-a19-bulb-9w-60w-equiv-800lum-e26-base-non-dimmable-product-id-85098-85099-85100-85101.html",
+              "value": "https://www.halcolighting.com/media/catalog/product/h/a/halco-led-a19-40w-60w-equiv-gen5-web-image_1.png?quality=80&bg-color=255,255,255&fit=bounds&height=265&w"
+            },
+            {
+              "page": "https://www.halcolighting.com/p/halco-led-bulbs-reflectors-led-a19-lamp-6w-2700k-3000k-4000k-5000k-title-20-dimmable-120v-450-lumen-15000-hours-90cri-halco-multiple-skus.html",
+              "value": "https://www.halcolighting.com/media/catalog/product/a/1/a19_std.png?quality=80&bg-color=255,255,255&fit=bounds&height=265&width=265&canvas=265:265&format=jpeg"
+            },
+            {
+              "page": "https://www.halcolighting.com/p/halco-led-bulbs-reflectors-led-a19-lamp-11w-2700k-gu24-base-non-dimmable-120v-lumen-hours-cri-halco-88059.html",
+              "value": "https://www.halcolighting.com/media/catalog/product/a/1/a19-gu24.png?quality=80&bg-color=255,255,255&fit=bounds&height=265&width=265&canvas=265:265&format=jpeg"
+            }
+          ]
+        }
+      ],
+      "coverage": "25/25",
+      "status": "proven",
+      "browser_instructions": "",
+      "verify": "a product photo URL, not a logo or placeholder",
+      "pitfalls": [],
+      "not_available_when": ""
+    },
+    "specs": {
+      "status": "partial",
+      "routes": [
+        {
+          "type": "css",
+          "how": "[id=\"specification.tab\"] li:has(> strong):has(> span) (label, value)",
+          "status": "partial"
+        }
+      ],
+      "browser_instructions": "Read label and value rows under Specifications. Family child values are in the public swatch configuration."
+    },
+    "spec_sheet": {
+      "status": "partial",
+      "routes": [
+        {
+          "type": "css",
+          "how": "a.spec-sheet-icon[href]@href",
+          "status": "partial"
+        },
+        {
+          "type": "css",
+          "how": "[id=\"resource.tab\"] a[href$=\".pdf\"]@href",
+          "status": "partial"
+        }
+      ],
+      "browser_instructions": "Read the View Spec Sheet button or the Spec Sheet link in Resources. For families, keep publication links keyed to the same child ID as eclipse_sku. The parent ID in tcpdf_direct_url identifies the family sheet. Preserve only links."
+    },
+    "installation": {
+      "routes": [],
+      "coverage": "0/25",
+      "status": "not published",
+      "browser_instructions": "",
+      "verify": "value present and belongs to this product",
+      "pitfalls": [],
+      "not_available_when": "No product-specific value was observed during the links-only survey."
+    },
+    "manual": {
+      "routes": [],
+      "coverage": "0/25",
+      "status": "not published",
+      "browser_instructions": "",
+      "verify": "value present and belongs to this product",
+      "pitfalls": [],
+      "not_available_when": "No product-specific value was observed during the links-only survey."
+    },
+    "drawing_cad": {
+      "routes": [],
+      "coverage": "0/25",
+      "status": "not published",
+      "browser_instructions": "",
+      "verify": "value present and belongs to this product",
+      "pitfalls": [],
+      "not_available_when": "No product-specific value was observed during the links-only survey."
+    },
+    "certificate": {
+      "routes": [],
+      "coverage": "0/25",
+      "status": "not published",
+      "browser_instructions": "",
+      "verify": "value present and belongs to this product",
+      "pitfalls": [],
+      "not_available_when": "No product-specific value was observed during the links-only survey."
+    },
+    "sds": {
+      "routes": [],
+      "coverage": "0/25",
+      "status": "not published",
+      "browser_instructions": "",
+      "verify": "value present and belongs to this product",
+      "pitfalls": [],
+      "not_available_when": "No product-specific value was observed during the links-only survey."
+    },
+    "catalog": {
+      "routes": [],
+      "coverage": "0/25",
+      "status": "not published",
+      "browser_instructions": "",
+      "verify": "value present and belongs to this product",
+      "pitfalls": [],
+      "not_available_when": "No product-specific value was observed during the links-only survey."
+    },
+    "lifecycle": {
+      "status": "partial",
+      "routes": [],
+      "browser_instructions": "Read declared child product_status in the public Magento swatch widget. Preserve the publisher value."
+    },
+    "children": {
+      "status": "partial",
+      "routes": [],
+      "browser_instructions": "Use Magento_Swatches/js/swatch-renderer jsonConfig.index to enumerate published children. Read the same keys under eclipse_sku, product_status and view_spec_sheet or tcpdf_direct_url. HAL-prefixed analytics IDs identify family records."
+    },
+    "etim": {
+      "routes": [],
+      "coverage": "0/25",
+      "status": "not published",
+      "browser_instructions": "",
+      "verify": "value present and belongs to this product",
+      "pitfalls": [],
+      "not_available_when": "No product-specific value was observed during the links-only survey."
+    }
+  },
+  "rules": [
+    "Never compose or guess a URL: every value comes from a listed route or the browser instructions.",
+    "A route below 90% of the sample is partial: try the next route, then the browser instructions, then record not_available_when."
+  ],
+  "sample_urls": [
+    "https://www.halcolighting.com/p/halco-led-a19-bulb-9w-60w-equiv-800lum-e26-base-non-dimmable-product-id-85098-85099-85100-85101.html",
+    "https://www.halcolighting.com/p/halco-led-bulbs-reflectors-led-a19-lamp-6w-2700k-3000k-4000k-5000k-title-20-dimmable-120v-450-lumen-15000-hours-90cri-halco-multiple-skus.html",
+    "https://www.halcolighting.com/p/halco-led-bulbs-reflectors-led-a19-lamp-11w-2700k-gu24-base-non-dimmable-120v-lumen-hours-cri-halco-88059.html",
+    "https://www.halcolighting.com/p/halco-led-a19-15w-100w-equiv-1600lum-e26-base-non-dimmable-product-id-85111-85112-85113-85114.html",
+    "https://www.halcolighting.com/p/halco-led-bulbs-reflectors-led-a19-lamp-9w-2700k-3000k-4000k-5000k-6-pack-non-dimmable-120v-720-lumen-15000-hours-80cri-halco-multiple-skus.html",
+    "https://www.halcolighting.com/p/halco-led-bulbs-reflectors-led-a19-lamp-9w-2700k-3000k-4000k-5000k-6-pack-dimmable-120v-800-lumen-15000-hours-80cri-halco-multiple-skus.html",
+    "https://www.halcolighting.com/p/halco-led-bulbs-reflectors-led-a19-lamp-6w-2700k-3000k-4000k-5000k-non-dimmable-120v-450-lumen-15000-hours-80cri-halco-multiple-skus.html",
+    "https://www.halcolighting.com/p/halco-led-bulbs-reflectors-led-a19-lamp-15w-4000k-gu24-base-non-dimmable-lumen-hours-cri-halco-88060.html",
+    "https://www.halcolighting.com/p/halco-led-a19-9w-3000k-60w-equiv-800lum-e26-base-dimmable-t20-t24-ja8-6-pack-product-id-85123.html",
+    "https://www.halcolighting.com/p/halco-led-bulbs-reflectors-led-a19-lamp-6w-2700k-3000k-4000k-5000k-dimmable-120v-450-lumen-15000-hours-80cri-halco-multiple-skus.html",
+    "https://www.halcolighting.com/p/halco-led-bulbs-reflectors-led-a19-lamp-9w-2700k-3000k-4000k-5000k-gu24-base-non-dimmable-halco-multiple-skus.html",
+    "https://www.halcolighting.com/p/halco-led-a19-11w-75w-equiv-1100lum-e26-base-dimmable-product-id-85103-85104-85105-85106.html",
+    "https://www.halcolighting.com/p/halco-led-a19-9w-60w-equiv-720lum-gu24-base-dimmable-product-id-85149-85150-85151-85152.html",
+    "https://www.halcolighting.com/p/halco-led-bulbs-reflectors-led-a19-lamp-11w-2700k-gu24-non-dimmable-omnidirectional-120v-1100-lumen-15000-hours-80cri-halco-83084.html",
+    "https://www.halcolighting.com/p/halco-led-a19-11w-75w-equiv-1100lum-e26-base-dimmable-t20-t24-ja8-product-id-85124-85125-85126-85127.html",
+    "https://www.halcolighting.com/p/halco-led-a19-bulb-9w-3000k-60w-equiv-800lum-e26-base-non-dimmable-6-pack-product-id-85102.html",
+    "https://www.halcolighting.com/p/halco-led-a19-bulb-9w-60w-equiv-800lum-e26-base-dimmable-product-id-85094-85095-85096-85097.html",
+    "https://www.halcolighting.com/p/halco-led-a19-5-5w-40w-equiv-450lum-e26-base-dimmable-t20-t24-ja8-product-id-85115-85116-85117-85118.html",
+    "https://www.halcolighting.com/p/halco-led-a19-15w-100w-equiv-1600lum-e26-base-dimmable-t20-t24-ja8-product-id-85128-85129-85130-85131.html",
+    "https://www.halcolighting.com/p/halco-led-bulbs-reflectors-led-a19-lamp-12w-2700k-3000k-4000k-5000k-title-20-dimmable-120v-1100-lumen-15000-hours-90cri-halco-multiple-skus.html",
+    "https://www.halcolighting.com/p/halco-led-a19-15w-100w-equiv-1600lum-e26-base-dimmable-product-id-85107-85108-85109-85110.html",
+    "https://www.halcolighting.com/p/halco-led-bulbs-reflectors-led-a19-lamp-9w-2700k-3000k-4000k-5000k-title-20-dimmable-120v-800-lumen-15000-hours-80cri-halco-multiple-skus.html",
+    "https://www.halcolighting.com/p/halco-led-a19-9w-60w-equiv-800lum-e26-base-dimmable-t20-t24-ja8-product-id-85119-85120-85121-85122.html",
+    "https://www.halcolighting.com/p/halco-led-bulbs-reflectors-led-a19-lamp-11w-2700k-3000k-4000k-5000k-dimmable-120v-1100-lumen-15000-hours-80cri-halco-multiple-skus.html",
+    "https://www.halcolighting.com/p/halco-led-a19-bulb-6w-40w-equiv-420lum-e26-base-dimmable-product-id-85090-85091-85092-85093.html"
+  ]
+}

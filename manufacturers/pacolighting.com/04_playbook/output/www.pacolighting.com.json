@@ -1,0 +1,241 @@
+{
+ "site": "https://www.pacolighting.com",
+ "learned": "2026-12-11, pacolighting ICM agent (sample gap-fill). Shape copied from manufacturers/lumenpulse.com (same LMPG platform). robots * Crawl-delay 300 -> rung 2: 100 product pages captured in the Playwright MCP browser (5 s gap) and replayed --html-only from cache. Walk-through on cached HTML: 325/mdi4, 143/wsp, 174/mtla, 186/csla, 369/vt4a + 30-page survey sample.",
+ "navigation": {
+  "start": [
+   "https://www.pacolighting.com/sitemap-paco.xml",
+   "https://www.pacolighting.com/products"
+  ],
+  "product_links": {
+   "do": "read",
+   "css": "a[href*='/products/']",
+   "attr": "href",
+   "all": true
+  },
+  "instructions": "sitemap.xml -> sitemap-paco.xml lists 100 /products/<id> (no slug); /products listing pages 1-4 (?page=2..4, 30 per page; page 5 wraps to 1) link the same 100 ids as /products/<id>/<slug>. Old ids (e.g. /products/39/prcd) 302 to new ids. Skip /fr/ (French). robots Crawl-delay 300: plain HTTP is not usable, use the browser at 5 s.",
+  "not_products": [
+   "/products?",
+   "/applications",
+   "/projects",
+   "/knowledge",
+   "/library",
+   "/support",
+   "/fr/"
+  ]
+ },
+ "variants": [
+  {
+   "name": "product",
+   "match": {
+    "css": "#spectypes_web"
+   },
+   "children_kind": "configurable",
+   "fields": {
+    "sku": {
+     "steps": [
+      {
+       "do": "read",
+       "css": "h1 .u-mr-1"
+      }
+     ],
+     "instructions": "Series code = H1 text (e.g. MDI4, PRCD). Not orderable: the Product Configurator shows 'Your Product Code MDI4-__-__-...' (grammar with blanks). sku_kind series; never compose a part.",
+     "verify": "equals the H1 code",
+     "pitfalls": [
+      "H1 holds a 'NEW' tag span too: read .u-mr-1 only",
+      "embedded 'catalog_number' is the label 'Catalog Number'"
+     ],
+     "not_available_when": "never seen"
+    },
+    "name": {
+     "steps": [
+      {
+       "do": "read",
+       "css": "h1 .u-mr-1"
+      }
+     ],
+     "instructions": "H1 at top of the product page (series code, e.g. MDI4).",
+     "verify": "equals <title> first part",
+     "pitfalls": [
+      "'NEW' tag inside H1 (8/100)"
+     ],
+     "not_available_when": "never seen"
+    },
+    "description": {
+     "steps": [
+      {
+       "do": "read",
+       "css": ".md-2-3 .content-wysiwyg"
+      }
+     ],
+     "instructions": "Text under the H2 tagline next to 'Features & Benefits' (first .content-wysiwyg).",
+     "verify": "value present and belongs to this product",
+     "pitfalls": [
+      "meta description/og:description are cut at the first inch quote (4\")"
+     ],
+     "not_available_when": "never seen"
+    },
+    "image": {
+     "steps": [
+      {
+       "do": "read",
+       "css": "meta[property='og:image']",
+       "attr": "content"
+      }
+     ],
+     "instructions": "og:image = product listing photo (www.pacolighting.com/files/formats/large/...). Record URL only.",
+     "verify": "a product photo, not the logo",
+     "pitfalls": [],
+     "not_available_when": "never seen"
+    },
+    "category": {
+     "steps": [
+      {
+       "do": "read",
+       "css": "#spectypes_web .sm-1-2:has(> h2:-soup-contains(\"Types\")) p.products-details-spec",
+       "all": true
+      }
+     ],
+     "instructions": "Box #spectypes_web, block 'Types' (e.g. 'Downlight', 'Recessed'). No breadcrumb on the site. Selector uses soupsieve :-soup-contains (html-only replay); in a browser read the p.products-details-spec under the H2 'Types'.",
+     "verify": "value present and belongs to this product",
+     "pitfalls": [],
+     "not_available_when": "5/100 pages have no Types block"
+    },
+    "specs": {
+     "steps": [
+      {
+       "do": "read",
+       "css": "#spectypes_web .sm-1-2",
+       "all": true
+      }
+     ],
+     "instructions": "Box #spectypes_web: each block = H2 (Series, Certifications, Types, Finishes, Reflector Options) + values. Configurator options and 'Features & Benefits' hold the rest.",
+     "verify": "value present and belongs to this product",
+     "pitfalls": [
+      "block text = heading + values in one string"
+     ],
+     "not_available_when": "never seen"
+    },
+    "spec_sheet": {
+     "steps": [
+      {
+       "do": "read",
+       "css": ".js-files-support",
+       "attr": "data-initial-data",
+       "json_select": {
+        "groups": "list",
+        "label_key": "category",
+        "label": "^Specification Sheets$",
+        "items": "files",
+        "values": "file.url"
+       }
+      }
+     ],
+     "instructions": "Section 'Downloads' (#downloads). The list is JSON in the data-initial-data attribute of .js-files-support (list[].category, files[].title, files[].file.url). Category 'Specification Sheets': 'Complete Specsheet - Imperial' (storage.googleapis.com/paco-medias/prod/document/products-<id>-specsheet-fullspecsheet-na-en-imperial.pdf?t=...). Record only.",
+     "verify": "file name carries products-<this page id>-specsheet",
+     "pitfalls": [
+      "extra sheets on MRI pages: MRI Filter / Driver Cabinet"
+     ],
+     "not_available_when": "1/100 (pspe)"
+    },
+    "installation": {
+     "steps": [
+      {
+       "do": "read",
+       "css": ".js-files-support",
+       "attr": "data-initial-data",
+       "json_select": {
+        "groups": "list",
+        "label_key": "category",
+        "label": "^Installation Instructions$",
+        "items": "files",
+        "values": "file.url"
+       }
+      }
+     ],
+     "instructions": "Section 'Downloads' (#downloads). The list is JSON in the data-initial-data attribute of .js-files-support (list[].category, files[].title, files[].file.url). Category 'Installation Instructions' (/files/view-file/supportfiles/...).",
+     "verify": "value present and belongs to this product",
+     "pitfalls": [],
+     "not_available_when": "10/100 pages"
+    },
+    "photometry": {
+     "steps": [
+      {
+       "do": "read",
+       "css": ".js-files-support",
+       "attr": "data-initial-data",
+       "json_select": {
+        "groups": "list",
+        "label_key": "category",
+        "label": "^Technical Files$",
+        "items": "files",
+        "values": "file.url",
+        "item_key": "title",
+        "item_label": "IES"
+       }
+      }
+     ],
+     "instructions": "Section 'Downloads' (#downloads). The list is JSON in the data-initial-data attribute of .js-files-support (list[].category, files[].title, files[].file.url). Category 'Technical Files': IES ZIPs titled IES-Files-<code>-<option>.",
+     "verify": "value present and belongs to this product",
+     "pitfalls": [
+      "a page may list a sibling series' IES (MDI4 lists MDA4)"
+     ],
+     "not_available_when": "1/100"
+    },
+    "drawing_cad": {
+     "steps": [
+      {
+       "do": "read",
+       "css": ".js-files-support",
+       "attr": "data-initial-data",
+       "json_select": {
+        "groups": "list",
+        "label_key": "category",
+        "label": "^Revit Files$",
+        "items": "files",
+        "values": "file.url"
+       }
+      }
+     ],
+     "instructions": "Section 'Downloads' (#downloads). The list is JSON in the data-initial-data attribute of .js-files-support (list[].category, files[].title, files[].file.url). Category 'Revit Files' (.rfa/.zip).",
+     "verify": "value present and belongs to this product",
+     "pitfalls": [],
+     "not_available_when": "61/100 pages"
+    },
+    "catalog": {
+     "steps": [
+      {
+       "do": "read",
+       "css": ".js-files-support",
+       "attr": "data-initial-data",
+       "json_select": {
+        "groups": "list",
+        "label_key": "category",
+        "label": "^Brochures$",
+        "items": "files",
+        "values": "file.url"
+       }
+      }
+     ],
+     "instructions": "Section 'Downloads' (#downloads). The list is JSON in the data-initial-data attribute of .js-files-support (list[].category, files[].title, files[].file.url). Category 'Brochures'.",
+     "verify": "value present and belongs to this product",
+     "pitfalls": [
+      "lighting 2026-12-13: product pages carry no 'Brochures' group on 93/100; family brochures sit on https://www.pacolighting.com/library/catalogs (issuu View + /files/permanent-file/en/<n>/<hash> Download). Map a brochure only when its slug names the series: rapp-brochure -> rapp-* pages, lgl_brochure -> lgl, paco-pucsw-brochure -> pucsw. Do not map segment guides or 'vektor_medical' / 'downlight' / 'architectural_troffers' / 'prizz' (series not stated). Applied by 06_run/output/lighting-replay/build.py; the engine has no cross-page route (G7)."
+     ],
+     "not_available_when": "93/100 pages"
+    },
+    "lifecycle": {
+     "steps": [
+      {
+       "do": "read",
+       "css": "h1 .tag--title"
+      }
+     ],
+     "instructions": "Only a 'NEW' tag next to the H1. No discontinued marking seen.",
+     "verify": "value present and belongs to this product",
+     "pitfalls": [],
+     "not_available_when": "92/100 pages"
+    }
+   }
+  }
+ ]
+}

@@ -1,0 +1,19 @@
+{
+ "host": "hilitemfg.com",
+ "gap_urls": 1122,
+ "loaded": 529,
+ "filled_urls": {
+  "image": 0,
+  "spec": 67,
+  "desc": 48,
+  "cls": 0,
+  "feat": 165
+ },
+ "filled_products": {
+  "image": 0,
+  "spec": 169,
+  "desc": 136,
+  "cls": 0,
+  "feat": 353
+ }
+}

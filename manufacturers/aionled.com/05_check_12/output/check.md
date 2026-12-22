@@ -1,0 +1,3 @@
+pass (12 probe pages on fixed proxy, 0 blocks: 9 x 200 + 3 x 404): housing listing, AT401, AT402, AT801, AT802, AT845, Grazer, MT101, SkyTrack, Asteri S1-1506, S1-1612; WT402/WT801/WT802 = 404 (sitemap-only, stale: unavailable).
+fields (product pages 10): name 10/10 (h1), description 8/8 Aion pages (first <p> after h1; Asteri pages have none: listing application line), image 7/8 Aion (MT101 none) + Asteri from listing thumbnail (data-thumbnail), spec sheet 10/10, catalog (System Package / System Specification) 8/8 Aion, IES only on letype.html (zip per light engine), specs 10/10 (h3 blocks / Asteri <li><span>).
+not published (absent on all pages and the document library, rule 3.10): install guide, certificate.

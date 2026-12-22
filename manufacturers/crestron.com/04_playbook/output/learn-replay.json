@@ -1,0 +1,4975 @@
+{
+ "report": {
+  "site": "https://www.crestron.com",
+  "pages": 40,
+  "unmatched_pages": [],
+  "variants": {
+   "single_part": {
+    "pages": 40,
+    "fields": {
+     "sku": "40/40",
+     "factory_part_number": "36/40",
+     "name": "40/40",
+     "description": "39/40",
+     "category": "40/40",
+     "image": "34/40",
+     "spec_sheet": "40/40",
+     "specs": "34/40",
+     "installation": "24/40",
+     "manual": "27/40",
+     "drawing_cad": "19/40",
+     "certificate": "11/40",
+     "catalog": "5/40",
+     "lifecycle": "2/40",
+     "etim": "0/40"
+    }
+   }
+  },
+  "failing": {
+   "single_part.certificate": [
+    {
+     "page": "https://www.crestron.com/Products/Catalog/Lighting-and-Environmental/Shades/Power-Supplies/CSA-PWS40",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    },
+    {
+     "page": "https://www.crestron.com/Products/Catalog/Lighting-and-Environmental/Cameo-International/Keypad-Buttons/CLWI-BTN-SM-ANTH_ENGRAVED",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    },
+    {
+     "page": "https://www.crestron.com/Products/Catalog/Control-and-Management/Software/Programming-Commissioning/D3PRO",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    }
+   ],
+   "single_part.catalog": [
+    {
+     "page": "https://www.crestron.com/Products/Catalog/Lighting-and-Environmental/Shades/Power-Supplies/CSA-PWS40",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    },
+    {
+     "page": "https://www.crestron.com/Products/Catalog/Lighting-and-Environmental/Cameo-International/Keypad-Buttons/CLWI-BTN-SM-ANTH_ENGRAVED",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    },
+    {
+     "page": "https://www.crestron.com/Products/Catalog/Lighting-and-Environmental/Horizon/Keystone-and-Receptacles/HZ2A-KEY4-W",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    }
+   ],
+   "single_part.lifecycle": [
+    {
+     "page": "https://www.crestron.com/Products/Catalog/Lighting-and-Environmental/Shades/Power-Supplies/CSA-PWS40",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    },
+    {
+     "page": "https://www.crestron.com/Products/Catalog/Lighting-and-Environmental/Cameo-International/Keypad-Buttons/CLWI-BTN-SM-ANTH_ENGRAVED",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    },
+    {
+     "page": "https://www.crestron.com/Products/Catalog/Control-and-Management/Software/Programming-Commissioning/D3PRO",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    }
+   ],
+   "single_part.etim": [
+    {
+     "page": "https://www.crestron.com/Products/Catalog/Lighting-and-Environmental/Shades/Power-Supplies/CSA-PWS40",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    },
+    {
+     "page": "https://www.crestron.com/Products/Catalog/Lighting-and-Environmental/Cameo-International/Keypad-Buttons/CLWI-BTN-SM-ANTH_ENGRAVED",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    },
+    {
+     "page": "https://www.crestron.com/Products/Catalog/Control-and-Management/Software/Programming-Commissioning/D3PRO",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    }
+   ],
+   "single_part.image": [
+    {
+     "page": "https://www.crestron.com/Products/Catalog/Lighting-and-Environmental/Cameo-International/Keypad-Buttons/CLWI-BTN-SM-ANTH_ENGRAVED",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    },
+    {
+     "page": "https://www.crestron.com/Products/Catalog/Control-and-Management/Software/Programming-Commissioning/D3PRO",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    },
+    {
+     "page": "https://www.crestron.com/Products/Catalog/Lighting-and-Environmental/Integrated-Lighting-Systems/Cabinets-Enclosures/GLEX-FT-56-HC",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    }
+   ],
+   "single_part.specs": [
+    {
+     "page": "https://www.crestron.com/Products/Catalog/Lighting-and-Environmental/Cameo-International/Keypad-Buttons/CLWI-BTN-SM-ANTH_ENGRAVED",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    },
+    {
+     "page": "https://www.crestron.com/Products/Catalog/Lighting-and-Environmental/Shades/Power-Supply-Accessories/CSA-PWS-TBLOCK-3",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    },
+    {
+     "page": "https://www.crestron.com/Products/Catalog/Lighting-and-Environmental/Shades/Samples/CSF-FABRIC-COLLECTION-HSHEER-2",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    }
+   ],
+   "single_part.installation": [
+    {
+     "page": "https://www.crestron.com/Products/Catalog/Lighting-and-Environmental/Cameo-International/Keypad-Buttons/CLWI-BTN-SM-ANTH_ENGRAVED",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    },
+    {
+     "page": "https://www.crestron.com/Products/Catalog/Control-and-Management/Software/Programming-Commissioning/D3PRO",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    },
+    {
+     "page": "https://www.crestron.com/Products/Catalog/Lighting-and-Environmental/Integrated-Lighting-Systems/Cabinets-Enclosures/GLEX-FT-56-HC",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    }
+   ],
+   "single_part.manual": [
+    {
+     "page": "https://www.crestron.com/Products/Catalog/Lighting-and-Environmental/Cameo-International/Keypad-Buttons/CLWI-BTN-SM-ANTH_ENGRAVED",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    },
+    {
+     "page": "https://www.crestron.com/Products/Catalog/Control-and-Management/Software/Programming-Commissioning/D3PRO",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    },
+    {
+     "page": "https://www.crestron.com/Products/Catalog/Lighting-and-Environmental/Integrated-Lighting-Systems/Cabinets-Enclosures/GLEX-FT-56-HC",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    }
+   ],
+   "single_part.drawing_cad": [
+    {
+     "page": "https://www.crestron.com/Products/Catalog/Lighting-and-Environmental/Cameo-International/Keypad-Buttons/CLWI-BTN-SM-ANTH_ENGRAVED",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    },
+    {
+     "page": "https://www.crestron.com/Products/Catalog/Control-and-Management/Software/Programming-Commissioning/D3PRO",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    },
+    {
+     "page": "https://www.crestron.com/Products/Catalog/Lighting-and-Environmental/Horizon/Keypad-Buttons/HZ2-BTNS-1-BR-BLK-ENGRAVED",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    }
+   ],
+   "single_part.factory_part_number": [
+    {
+     "page": "https://www.crestron.com/Products/Catalog/Control-and-Management/Software/Programming-Commissioning/D3PRO",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    },
+    {
+     "page": "https://www.crestron.com/Products/Catalog/Accessories/Power-Supplies/Power-Packs/PW-2420RUL",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    },
+    {
+     "page": "https://www.crestron.com/Products/Catalog/Lighting-and-Environmental/Shades/Hardware/CSS-ARCH3",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    }
+   ],
+   "single_part.description": [
+    {
+     "page": "https://www.crestron.com/Products/Catalog/Lighting-and-Environmental/Integrated-Lighting-Systems/Accessories/GLA-ISP-4R-DC-RJ45A",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    }
+   ]
+  },
+  "missing_instructions": [],
+  "html_only": true,
+  "page_and_robots_requests": 0,
+  "stopped": "",
+  "unattempted": 0,
+  "families": {},
+  "parts_with_parent": 0,
+  "spec_sources": {
+   "linked_spec_sheet_unproven": 40
+  }
+ },
+ "results": [
+  {
+   "url": "https://www.crestron.com/Products/Catalog/Lighting-and-Environmental/Shades/Power-Supplies/CSA-PWS40",
+   "variant": "single_part",
+   "children_kind": null,
+   "fields": {
+    "sku": [
+     "CSA-PWS40"
+    ],
+    "factory_part_number": [
+     "6505878"
+    ],
+    "name": [
+     "Power Pack for CSM-QMTDC Series Motors, 24 VDC, 40 W"
+    ],
+    "description": [
+     "The CSA-PWS40 is a wall-mounted power pack that provides power for a Crestron® CSM-QMTDC series roller shade or drapery track motor."
+    ],
+    "category": [
+     "Catalog",
+     "Lighting and Environmental",
+     "Shades",
+     "Power Supplies"
+    ],
+    "image": [
+     "https://embed.widencdn.net/img/crestron/bcehkniwju/600x400px/master_photo_a-CSA-PWS40.png?c=0"
+    ],
+    "spec_sheet": [
+     "https://www.crestron.com/getmedia/d74b8b34-3a53-40cd-bb24-a0ff9acc0496/ss_csa-pws40"
+    ],
+    "specs": [
+     "Power Requirements",
+     "Input 1 A @ 100–240 VAC, 50/60 Hz",
+     "Output 24 VDC, 40 W (1.66 A), regulated",
+     "Connections",
+     "Line (1) NEMA 1-15P ungrounded AC power plug, line power input",
+     "Load (1) 8 ft (2.43 m) attached cable with inline ferrite core and flying leads; Connect only one CSM‑QMTDC series roller shade or drapery track motor",
+     "Construction",
+     "94V-0 polycarbonate, white, outlet-mountable",
+     "Environmental",
+     "Temperature 32° to 104° F (0° to 40° C)",
+     "Humidity 15% to 95% RH (noncondensing)",
+     "For indoor use only",
+     "Dimensions",
+     "Height 2.91 in (74 mm)",
+     "Width 1.71 in (43 mm)",
+     "Depth 2.21 in. (53 mm); Projects 1.54 in. (39 mm) from the AC outlet",
+     "Weight",
+     "6.4 oz (182 g)",
+     "Compliance",
+     "cETLus 60950, cETLus UL1310, UL, SELV, EAC, LPS, 2MOPP, CE, Ukraine UKRSepro, VCCI, RoHS Level VI, FCC, CAN ICES-3, IP52, Double Insulation, WEEE"
+    ],
+    "installation": [
+     "https://www.crestron.com/getmedia/f4c2864c-c016-43c0-b07b-091c3cd6f6d6/mg_qs_csa_csai-pws40"
+    ],
+    "manual": [
+     "https://www.crestron.com/getmedia/f4c2864c-c016-43c0-b07b-091c3cd6f6d6/mg_qs_csa_csai-pws40"
+    ],
+    "drawing_cad": [
+     "https://www.crestron.com/getmedia/37e81e18-7760-487e-8a70-263fb640608f/cf_cad_CSA-PWS40",
+     "https://www.crestron.com/getmedia/0e5f4fd0-aaeb-46d0-86b2-258b6421e8f0/es_es_12_24_13_Roller_Window_Shades_MOTSHD",
+     "https://www.crestron.com/getmedia/7bae4d34-5433-4a99-b250-6992342979fd/es_es_12_24_13_roller_window_shades_motshd"
+    ],
+    "certificate": [],
+    "catalog": [],
+    "lifecycle": [],
+    "etim": []
+   },
+   "trace": {
+    "sku": [
+     "read ok"
+    ],
+    "factory_part_number": [
+     "read ok"
+    ],
+    "name": [
+     "read ok"
+    ],
+    "description": [
+     "read ok"
+    ],
+    "category": [
+     "read ok"
+    ],
+    "image": [
+     "read ok"
+    ],
+    "spec_sheet": [
+     "read ok"
+    ],
+    "specs": [
+     "read ok"
+    ],
+    "installation": [
+     "read ok"
+    ],
+    "manual": [
+     "read ok"
+    ],
+    "drawing_cad": [
+     "read ok"
+    ],
+    "certificate": [
+     "read FAIL no matching HTML value"
+    ],
+    "catalog": [
+     "read FAIL no matching HTML value"
+    ],
+    "lifecycle": [
+     "read FAIL no matching HTML value"
+    ],
+    "etim": [
+     "read FAIL no matching HTML value"
+    ]
+   },
+   "spec_source": {
+    "source": "linked_spec_sheet_unproven",
+    "url": "https://www.crestron.com/getmedia/d74b8b34-3a53-40cd-bb24-a0ff9acc0496/ss_csa-pws40"
+   }
+  },
+  {
+   "url": "https://www.crestron.com/Products/Catalog/Lighting-and-Environmental/Cameo-International/Keypad-Buttons/CLWI-BTN-SM-ANTH_ENGRAVED",
+   "variant": "single_part",
+   "children_kind": null,
+   "fields": {
+    "sku": [
+     "CLWI-BTN-SM-ANTH_ENGRAVED"
+    ],
+    "factory_part_number": [
+     "6505008"
+    ],
+    "name": [
+     "Small Engravable Button Cap for CLWI Series In-Wall Dimmers & Switches, Anthracite, Includes Custom Engraving"
+    ],
+    "description": [
+     "CLWI-BTN button caps provide custom engraved labeling for Crestron CLWI Series in-wall dimmers, switches, and dimmer/switch combos.  Custom engraving is easily configured and ordered using Crestron Engraver software."
+    ],
+    "category": [
+     "Catalog",
+     "Lighting and Environmental",
+     "Cameo International",
+     "Keypad Buttons"
+    ],
+    "image": [],
+    "spec_sheet": [
+     "https://www.crestron.com/specsheets/pdfhandler.ashx?action=generatedownload&modelnumbers=CLWI-BTN-SM-ANTH_ENGRAVED"
+    ],
+    "specs": [],
+    "installation": [],
+    "manual": [],
+    "drawing_cad": [],
+    "certificate": [],
+    "catalog": [],
+    "lifecycle": [],
+    "etim": []
+   },
+   "trace": {
+    "sku": [
+     "read ok"
+    ],
+    "factory_part_number": [
+     "read ok"
+    ],
+    "name": [
+     "read ok"
+    ],
+    "description": [
+     "read ok"
+    ],
+    "category": [
+     "read ok"
+    ],
+    "image": [
+     "read FAIL no matching HTML value"
+    ],
+    "spec_sheet": [
+     "read ok"
+    ],
+    "specs": [
+     "read FAIL no matching HTML value"
+    ],
+    "installation": [
+     "read FAIL no matching HTML value"
+    ],
+    "manual": [
+     "read FAIL no matching HTML value"
+    ],
+    "drawing_cad": [
+     "read FAIL no matching HTML value"
+    ],
+    "certificate": [
+     "read FAIL no matching HTML value"
+    ],
+    "catalog": [
+     "read FAIL no matching HTML value"
+    ],
+    "lifecycle": [
+     "read FAIL no matching HTML value"
+    ],
+    "etim": [
+     "read FAIL no matching HTML value"
+    ]
+   },
+   "spec_source": {
+    "source": "linked_spec_sheet_unproven",
+    "url": "https://www.crestron.com/specsheets/pdfhandler.ashx?action=generatedownload&modelnumbers=CLWI-BTN-SM-ANTH_ENGRAVED"
+   }
+  },
+  {
+   "url": "https://www.crestron.com/Products/Catalog/Control-and-Management/Software/Programming-Commissioning/D3PRO",
+   "variant": "single_part",
+   "children_kind": null,
+   "fields": {
+    "sku": [
+     "D3PRO"
+    ],
+    "factory_part_number": [],
+    "name": [
+     "Lighting and Automation System Software"
+    ],
+    "description": [
+     "Crestron D3 Pro software offers design, development, and documentation for a complete residential lighting system, with additional support for auxiliary devices such as security systems, motion detectors and shades. Effective March 31, 2025, Crestron D3 Pro software will be transitioned into maintenance mode. For more information, refer to community.crestron.com/s/article/3094 ."
+    ],
+    "category": [
+     "Catalog",
+     "Control and Management",
+     "Software",
+     "Programming & Commissioning"
+    ],
+    "image": [],
+    "spec_sheet": [
+     "https://www.crestron.com/getmedia/c3f0d70b-ef2c-44a5-9d9b-942329d8e002/ss_d3pro_1"
+    ],
+    "specs": [
+     "System Requirements",
+     "Supported Operating Systems Windows 7®, Windows 8, Windows 8.1",
+     "Minimum required PC configuration Windows 7 1 gigahertz (GHz) or faster with support for PAE, NX, and SSE2 1 gigabyte (GB) (32-bit) Graphics Card: Microsoft® DirectX® 9 graphics device with WDDM driver",
+     "Recommended PC configuration Windows 7 SP1 2.6 gigahertz (GHz) or faster with support for PAE, NX, and SSE2 8 gigabyte (GB) (32-bit) Graphics Card: Microsoft DirectX 9 graphics device with WDDM driver"
+    ],
+    "installation": [],
+    "manual": [],
+    "drawing_cad": [],
+    "certificate": [],
+    "catalog": [
+     "https://www.crestron.com/getmedia/5ec9cdc8-9a34-4267-b71b-68c469179fde/cs_University_of_Arizona_College_",
+     "https://www.crestron.com/getmedia/6889871e-552e-445c-b6ec-d82434ac28a2/cs_Kalahari_Resorts",
+     "https://www.crestron.com/getmedia/60d9c74d-fe8c-4279-9fc9-0a9c4e2c4343/cs_Massachusetts_Bay_Transit_Auth",
+     "https://www.crestron.com/getmedia/30e05ce0-cdfc-419a-b55a-759dbb0d2234/cs_William_Carey_University"
+    ],
+    "lifecycle": [],
+    "etim": []
+   },
+   "trace": {
+    "sku": [
+     "read ok"
+    ],
+    "factory_part_number": [
+     "read FAIL no matching HTML value"
+    ],
+    "name": [
+     "read ok"
+    ],
+    "description": [
+     "read ok"
+    ],
+    "category": [
+     "read ok"
+    ],
+    "image": [
+     "read FAIL no matching HTML value"
+    ],
+    "spec_sheet": [
+     "read ok"
+    ],
+    "specs": [
+     "read ok"
+    ],
+    "installation": [
+     "read FAIL no matching HTML value"
+    ],
+    "manual": [
+     "read FAIL no matching HTML value"
+    ],
+    "drawing_cad": [
+     "read FAIL no matching HTML value"
+    ],
+    "certificate": [
+     "read FAIL no matching HTML value"
+    ],
+    "catalog": [
+     "read ok"
+    ],
+    "lifecycle": [
+     "read FAIL no matching HTML value"
+    ],
+    "etim": [
+     "read FAIL no matching HTML value"
+    ]
+   },
+   "spec_source": {
+    "source": "linked_spec_sheet_unproven",
+    "url": "https://www.crestron.com/getmedia/c3f0d70b-ef2c-44a5-9d9b-942329d8e002/ss_d3pro_1"
+   }
+  },
+  {
+   "url": "https://www.crestron.com/Products/Catalog/Lighting-and-Environmental/Horizon/Keystone-and-Receptacles/HZ2A-KEY4-W",
+   "variant": "single_part",
+   "children_kind": null,
+   "fields": {
+    "sku": [
+     "HZ2A-KEY4-W"
+    ],
+    "factory_part_number": [
+     "6512544"
+    ],
+    "name": [
+     "Horizon® 2 Keystone Plate, 4 position, White"
+    ],
+    "description": [
+     "The HZ2A-KEY is a Horizon® 2 keystone plate that accepts 1, 2, or 4 keystone modules. The keystone plate is used in conjunction with keystone modules (sold separately) to fulfill the most complicated installation requirements. The HZ2A-KEY4-W accepts 4 keystone modules."
+    ],
+    "category": [
+     "Catalog",
+     "Lighting and Environmental",
+     "Horizon",
+     "Keystone and Receptacles"
+    ],
+    "image": [
+     "https://embed.widencdn.net/img/crestron/aiyfhhane4/600x400px/master_photo_a-HZ2A-KEY4-W_Front_Faceplate.png?c=0"
+    ],
+    "spec_sheet": [
+     "https://www.crestron.com/getmedia/b017f274-be1e-44ad-9b0a-034a63cc9c1a/ss_HZ2A-KEY"
+    ],
+    "specs": [
+     "Connectors",
+     "HZ2A-KEY1: (1) Keystone module position; Accepts flush-mount keystone connectors; Keystone connector not included",
+     "HZ2A-KEY2: (2) Keystone module position; Accepts flush-mount keystone connectors; Keystone connector not included",
+     "HZ2A-KEY4: (4) Keystone module position; Accepts flush-mount keystone connectors; Keystone connector not included",
+     "Mounting Mounts in a 1‑ to 4-gang U.S. electrical box (not included); Metal mounting ring included; 3.5 in. (26 mm) electrical box depth recommended; Derating required in multigang applications",
+     "Construction",
+     "Keystone Plate Plastic; White, almond, or black",
+     "Mounting Mounts in a 1- to 4-gang U.S. electrical box or plaster ring (not included), gangable up to four units",
+     "Faceplate Requires an HZ2‑FP‑G series faceplate (sold separately)",
+     "Dimensions",
+     "Height 4.13 in. (105 mm)",
+     "Width 1.80 in. (46 mm)",
+     "Depth 0.56 in. (15 mm)",
+     "To search for product certificates, refer to support.crestron.com/app/certificates ."
+    ],
+    "installation": [
+     "https://www.crestron.com/getmedia/de879199-eaf2-4306-82ad-bdd8d11bba3d/mg_pi_hz2a-key"
+    ],
+    "manual": [
+     "https://www.crestron.com/getmedia/de879199-eaf2-4306-82ad-bdd8d11bba3d/mg_pi_hz2a-key"
+    ],
+    "drawing_cad": [
+     "https://www.crestron.com/getmedia/0fa69780-4a4b-48b8-a907-42430975d409/cf_cad-HZ2AKEY4"
+    ],
+    "certificate": [],
+    "catalog": [],
+    "lifecycle": [],
+    "etim": []
+   },
+   "trace": {
+    "sku": [
+     "read ok"
+    ],
+    "factory_part_number": [
+     "read ok"
+    ],
+    "name": [
+     "read ok"
+    ],
+    "description": [
+     "read ok"
+    ],
+    "category": [
+     "read ok"
+    ],
+    "image": [
+     "read ok"
+    ],
+    "spec_sheet": [
+     "read ok"
+    ],
+    "specs": [
+     "read ok"
+    ],
+    "installation": [
+     "read ok"
+    ],
+    "manual": [
+     "read ok"
+    ],
+    "drawing_cad": [
+     "read ok"
+    ],
+    "certificate": [
+     "read FAIL no matching HTML value"
+    ],
+    "catalog": [
+     "read FAIL no matching HTML value"
+    ],
+    "lifecycle": [
+     "read FAIL no matching HTML value"
+    ],
+    "etim": [
+     "read FAIL no matching HTML value"
+    ]
+   },
+   "spec_source": {
+    "source": "linked_spec_sheet_unproven",
+    "url": "https://www.crestron.com/getmedia/b017f274-be1e-44ad-9b0a-034a63cc9c1a/ss_HZ2A-KEY"
+   }
+  },
+  {
+   "url": "https://www.crestron.com/Products/Catalog/Lighting-and-Environmental/Horizon/Keypad-Buttons/HZ2-BTNS-1-BR-BLK-ENGRAVED",
+   "variant": "single_part",
+   "children_kind": null,
+   "fields": {
+    "sku": [
+     "HZ2-BTNS-1-BR-BLK-ENGRAVED"
+    ],
+    "factory_part_number": [
+     "6513500"
+    ],
+    "name": [
+     "Horizon® 2 Button Assembly, Style 1, Custom Engraved, Brushed Black"
+    ],
+    "description": [
+     "The HZ2-BTNS is a replacement button assembly for Horizon® 2 dimmers, switches, and keypads. Button assemblies are available in six styles to provide a variety of button configurations."
+    ],
+    "category": [
+     "Catalog",
+     "Lighting and Environmental",
+     "Horizon",
+     "Keypad Buttons"
+    ],
+    "image": [
+     "https://embed.widencdn.net/img/crestron/mkypvw51is/600x400px/master_photo_a-HZ2-BTNS-1-BR-BLK_ENGRAVED.png?c=0"
+    ],
+    "spec_sheet": [
+     "https://www.crestron.com/getmedia/61d61e36-e668-4559-8782-f2fa6e3d4086/ss_HZ2-BTNS"
+    ],
+    "specs": [
+     "Button Assemblies",
+     "Button Assembly Replacement button assemblies are available in six styles. Each style includes one or more button types, five color options, and custom engraving or blank. Horizon® 2 keypads, dimmers, and switches include a button assembly with the order. Refer to the Horizon 2 device product page to see the button assembly that is included with the device and the button assemblies that are compatible with the device.",
+     "Styles Button assemblies are available with the following style options: Style 1: 5 single buttons Style 2: 4 single buttons and 1 split rocker button; Split rocker button is located in the lowest button position Style 3: 4 single buttons and 1 split rocker button; Split rocker button is located in the second lowest button position Style 4: 3 single buttons and 2 split rocker buttons; Split rocker buttons are located in the two lowest button positions Style 5: 1 medium rocker button and 2 single buttons; Single buttons are located in the two lowest button positions Style 6: 1 large rocker button",
+     "Button Types The following button types are available: Single button: One press location provides center press functionality. The button can be engraved in the center. One backlight is used for the engraving. Split rocker button: Two press locations provide left and right press functionality. The button can be engraved in the center, left, and right. One backlight is shared for all engravings. Medium rocker button: Two press locations provide top and bottom press functionality. The button can be engraved in the center, top, and bottom. A separate backlight is used for each engraving position. Large rocker button: Two press locations provide top and bottom press functionality. The button can be engraved in the center, top, and bottom. A separate backlight is used for each engraving position. NOTE: The center position of the split rocker, medium rocker, and large rocker buttons cannot be used to actuate a button.",
+     "Colors Button assemblies are available in the following finishes to match other Horizon 2 devices: Textured: White (W) Black (B) Almond (A) Glass: White Glass (-GLASS-W) Black Glass (-GLASS-B) Metal: Brushed Black (-BR-BLK) Brushed Brass (-BR-BRASS) Dark Bronze (-DR-BRZ) Dark Nickel (-DR-NKL)",
+     "Engraving Options Button assemblies are available engraved or blank: Engraved: Button assemblies ordered with the ENGRAVED option are custom engraved prior to shipment. Blank: Textured finish button assemblies can be ordered with the BLANK option and do not include custom engraving. Textured finish BLANK buttons can be used as is or can be custom engraved by a third-party engraver. Glass and metal finish buttons can only be engraved by Crestron and are not sold blank."
+    ],
+    "installation": [
+     "https://www.crestron.com/getmedia/dddc8ea8-9568-41bf-a799-2785f4c195b0/mg_pi_hz2-btns"
+    ],
+    "manual": [
+     "https://www.crestron.com/getmedia/dddc8ea8-9568-41bf-a799-2785f4c195b0/mg_pi_hz2-btns",
+     "https://www.crestron.com/getmedia/7a31360d-4a66-4696-b0b5-3b364d82f399/mg_pm_horizon-2"
+    ],
+    "drawing_cad": [],
+    "certificate": [],
+    "catalog": [],
+    "lifecycle": [],
+    "etim": []
+   },
+   "trace": {
+    "sku": [
+     "read ok"
+    ],
+    "factory_part_number": [
+     "read ok"
+    ],
+    "name": [
+     "read ok"
+    ],
+    "description": [
+     "read ok"
+    ],
+    "category": [
+     "read ok"
+    ],
+    "image": [
+     "read ok"
+    ],
+    "spec_sheet": [
+     "read ok"
+    ],
+    "specs": [
+     "read ok"
+    ],
+    "installation": [
+     "read ok"
+    ],
+    "manual": [
+     "read ok"
+    ],
+    "drawing_cad": [
+     "read FAIL no matching HTML value"
+    ],
+    "certificate": [
+     "read FAIL no matching HTML value"
+    ],
+    "catalog": [
+     "read FAIL no matching HTML value"
+    ],
+    "lifecycle": [
+     "read FAIL no matching HTML value"
+    ],
+    "etim": [
+     "read FAIL no matching HTML value"
+    ]
+   },
+   "spec_source": {
+    "source": "linked_spec_sheet_unproven",
+    "url": "https://www.crestron.com/getmedia/61d61e36-e668-4559-8782-f2fa6e3d4086/ss_HZ2-BTNS"
+   }
+  },
+  {
+   "url": "https://www.crestron.com/Products/Catalog/Lighting-and-Environmental/Horizon/Dimmer-Switch/HZ2-AUX-DRK-NKL-ENGRAVED",
+   "variant": "single_part",
+   "children_kind": null,
+   "fields": {
+    "sku": [
+     "HZ2-AUX-DRK-NKL-ENGRAVED"
+    ],
+    "factory_part_number": [
+     "6513562"
+    ],
+    "name": [
+     "Horizon® 2 In-Wall Multiway Remote, Custom Engraved, Dark Nickel"
+    ],
+    "description": [
+     "The HZ2‑AUX in‑wall multiway remote that controls Horizon‑style dimmers and switches. Its design matches the entire line of Horizon dimmers, switches, and keypads, making it a great addition to new or retrofit installations. Its design matches the entire line of Horizon dimmers, switches, and keypads, making it a great addition to new or retrofit installations. ​ The HZ2-AUX ENGRAVED includes Custom Engraving on a large rocker button assembly (Style 6). ​​Faceplate not included."
+    ],
+    "category": [
+     "Catalog",
+     "Lighting and Environmental",
+     "Horizon",
+     "Dimmer / Switch"
+    ],
+    "image": [
+     "https://embed.widencdn.net/img/crestron/kqsgz9ft7y/600x400px/master_photo_a-HZ2-AUX-DRK-NKL_ENGRAVED_FrontLeft15_RKR.png?c=0"
+    ],
+    "spec_sheet": [
+     "https://www.crestron.com/getmedia/48cd256f-12bb-408f-a4d9-9d97ef2fefea/ss_HZ2-AUX"
+    ],
+    "specs": [
+     "Power Requirements",
+     "120VAC, 50/60 Hz",
+     "Controls",
+     "Push button (2) Push buttons, located under the button assembly; Push buttons are actuated by the installed button assembly",
+     "Button Assembly (1) Button assembly included; Default engraving: Includes default engraving on a Style 6 button assembly; Custom engraving (ENGRAVED models): Includes custom engraving on a Style 6 button assembly; Compatible with Style 6 button assemblies NOTE: The center of a rocker-style button cannot be used to actuate a push button. Rocker buttons are included on the HZ2-BTNS-2, HZ2-BTNS-3, HZ2-BTNS-4, HZ2-BTNS-5, and HZ2-BTNS-6 button assemblies.",
+     "NOTE: The HZ2‑AUX cannot be used to control a load directly. It must be used in conjunction with a HZ2‑DIMEX, HZ2‑DIMUEX, or HZ2‑SWEX.",
+     "LED Indicator and Light Sensor",
+     "LED Feedback None; For multiway control using a device that provides LED backlighting, use a HZ2‑KPCN or HZ2‑KPEX",
+     "Light Sensor None; For multiway control using a device that has a light sensor, use a HZ2‑KPCN or HZ2‑KPEX",
+     "Wire Distance",
+     "Maximum wire length of 250 ft (77 m) between HZ2-AUX and Primary Device",
+     "Connections",
+     "Line (1) Screw clamp terminal, consists of (2) wire inserts and (1) black screw head; Line power input; Accepts (1) 14-12 AWG wire per insert, do not insert wires behind screw head",
+     "Remote (1) Screw clamp terminal, consists of (2) wire inserts and (1) blue screw head; Remote input from HZ2‑AUX or HZ2‑KPEX ; Accepts (1) 14-12 AWG wire per insert, do not insert wires behind screw head",
+     "Ground (1) 12 AWG flying lead, Class 1, green with yellow stripe; Ground; Wire nut included",
+     "Environmental",
+     "Temperature 32° to 86°F (0° to 30°C)",
+     "Humidity 10% to 90% RH (noncondensing)",
+     "Pollution Degree 2",
+     "Construction",
+     "Mounting Mounts in a 1‑ to 4-gang U.S. electrical box (not included); 3.5 in. (26 mm) electrical box depth recommended; Derating required in multigang applications",
+     "Faceplate Requires a Horizon® 2 faceplate ( HZ2‑FP‑G , sold separately, metal backplate included with faceplate); Multigang installations require a 2-, 3-, or 4-gang Horizon® 2 faceplate with metal backplate ( HZ2‑FP‑G , sold separately); The metal backplate is required for all installations where the electrical box is flush with or recessed from the wall surface; The metal backplate is not recommended for electrical boxes that protrude beyond the wall surface",
+     "Dimensions",
+     "Height 4.13 in. (105 mm)",
+     "Width 1.80 in. (46 mm)",
+     "Depth (Textured) 1.75 in. (45 mm) overall, extends 0.44 in. (12 mm) from wall surface when installed",
+     "Depth (Glass, Metal) 1.83 in. (47 mm) overall, extends 0.46 in. (12 mm) from wall surface when installed",
+     "Weight",
+     "7.4 oz (208 g)",
+     "Compliance",
+     "FCC, UL, IC",
+     "Regulatory Model: M201849006"
+    ],
+    "installation": [
+     "https://www.crestron.com/getmedia/a1cf24a4-8c14-4288-9dd3-04230baf6935/mg_pi_hz2-dimuex-dimlvex-dimex-swex-kpex-aux"
+    ],
+    "manual": [
+     "https://www.crestron.com/getmedia/a1cf24a4-8c14-4288-9dd3-04230baf6935/mg_pi_hz2-dimuex-dimlvex-dimex-swex-kpex-aux",
+     "https://www.crestron.com/getmedia/7a31360d-4a66-4696-b0b5-3b364d82f399/mg_pm_horizon-2"
+    ],
+    "drawing_cad": [
+     "https://www.crestron.com/getmedia/94bbe384-658b-4ebe-a8e3-d193511b0c23/27_41_16_Integrated_Audio-Video_Horizon_V2"
+    ],
+    "certificate": [],
+    "catalog": [],
+    "lifecycle": [],
+    "etim": []
+   },
+   "trace": {
+    "sku": [
+     "read ok"
+    ],
+    "factory_part_number": [
+     "read ok"
+    ],
+    "name": [
+     "read ok"
+    ],
+    "description": [
+     "read ok"
+    ],
+    "category": [
+     "read ok"
+    ],
+    "image": [
+     "read ok"
+    ],
+    "spec_sheet": [
+     "read ok"
+    ],
+    "specs": [
+     "read ok"
+    ],
+    "installation": [
+     "read ok"
+    ],
+    "manual": [
+     "read ok"
+    ],
+    "drawing_cad": [
+     "read ok"
+    ],
+    "certificate": [
+     "read FAIL no matching HTML value"
+    ],
+    "catalog": [
+     "read FAIL no matching HTML value"
+    ],
+    "lifecycle": [
+     "read FAIL no matching HTML value"
+    ],
+    "etim": [
+     "read FAIL no matching HTML value"
+    ]
+   },
+   "spec_source": {
+    "source": "linked_spec_sheet_unproven",
+    "url": "https://www.crestron.com/getmedia/48cd256f-12bb-408f-a4d9-9d97ef2fefea/ss_HZ2-AUX"
+   }
+  },
+  {
+   "url": "https://www.crestron.com/Products/Catalog/Lighting-and-Environmental/Zum-Wired-Lighting/Load-Controller/ZUMLINK-JBOX-20A-SW",
+   "variant": "single_part",
+   "children_kind": null,
+   "fields": {
+    "sku": [
+     "ZUMLINK-JBOX-20A-SW"
+    ],
+    "factory_part_number": [
+     "6511168"
+    ],
+    "name": [
+     "Zūm® Wired J-Box Load Controller, High Inrush Switch, 20A, 100-277V with Link Communication"
+    ],
+    "description": [
+     "A Zum® Wired junction box-mounted load controllers with Zum® Link communication designed to provide intelligent lighting control as part of a complete Zūm wired commercial room lighting system."
+    ],
+    "category": [
+     "Catalog",
+     "Lighting and Environmental",
+     "Zum Wired Lighting",
+     "Load Controller"
+    ],
+    "image": [
+     "https://embed.widencdn.net/img/crestron/ifqs2rsuwx/600x400px/master_photo_a-ZUMLINK-JBOX_Front_Open.png?c=0"
+    ],
+    "spec_sheet": [
+     "https://www.crestron.com/getmedia/8693d9c5-cda6-4fcd-bc6e-c1682c437f2e/ss_ZUMLINK-JBOX-20A-SW"
+    ],
+    "specs": [
+     "Load Control",
+     "Line Voltage 100‑277VAC, 50/60 Hz",
+     "Load Rating 20A 100-277V",
+     "Motor Rating 0.5 HP @ 100-277VAC",
+     "Inrush Capability 1 Unlimited (zero-cross switching)",
+     "Wired Communications",
+     "ZUMLINK (ROOM) (2) RJ‑45 ports; In‑room Zūm Link device daisy‑chaining; 85mA power available for Zūm Link devices, including ZUMLINK‑KP keypads; Maximum 750mA pass-through current including any internal power supply",
+     "24V, OCC, GND Occupancy sensor input; 85mA available output current; Spring clamp connector; Each terminal accepts one 20-24 AWG solid wire",
+     "24V, PHO, GND Photo sensor input; Spring clamp connector; Each terminal accepts one 20-24 AWG solid wire",
+     "OVR, GND Override control input; Spring clamp connector; Each terminal accepts one 20-24 AWG solid wire",
+     "Controls and Indicators",
+     "TEST (1) Pushbutton and (1) green LED; Push to toggle the switched load output on and off; Press and hold to cycle the dimming level up and down; LED indicates that the load is turned on; LED lights and flashes during room setup and factory reset",
+     "ZUMLINK Status (1) bi‑color green/red LED; LED lights green in normal operation; LED lights red when a fault is detected",
+     "24V (1) Green LED",
+     "O (1) Red LED",
+     "D (1) Yellow LED",
+     "OVR (1) Green LED",
+     "Connections",
+     "Black (1) 14 AWG Class 1 flying lead; Line (AC power input)",
+     "White (1) 14 AWG Class 1 flying lead; Neutral",
+     "Red (1) 14 AWG Class 1 flying lead; Power monitoring, (AC power output)",
+     "Environmental",
+     "Temperature 32° to 104°F (0° to 40°C)",
+     "Humidity 10% to 90% RH (noncondensing)",
+     "Construction",
+     "Housing Plastic, white, UL 94 5VA flame rated",
+     "Mounting Mounts to the side of a 4 in. square junction box via a 1/2 in. conduit knockout; Meets the requirements of UL 2043 for installation in an environmental air-handling (plenum) space",
+     "Dimensions",
+     "Height 4.83 in. (123 mm)",
+     "Width 4.25 in. (108 mm)",
+     "Depth 2.03 in. (52 mm)",
+     "Weight",
+     "7 oz (199 g)",
+     "Compliance",
+     "Regulatory Model: M201933002 ETL Listed for the United States and Canada to UL STD 924 & CSA STD C22.2 No.141. ​ETL Listed for the United States and Canada to UL STD 916 & CSA STD C22.2 No.205."
+    ],
+    "installation": [
+     "https://www.crestron.com/getmedia/f672b74a-8c0a-41c2-afdd-bba5a705b1c6/mg_pi_zumlink-jbox_series"
+    ],
+    "manual": [
+     "https://www.crestron.com/getmedia/f672b74a-8c0a-41c2-afdd-bba5a705b1c6/mg_pi_zumlink-jbox_series",
+     "https://www.crestron.com/getmedia/bb3bd3fd-f896-440b-a42c-57d12d40495f/mg_pm_zum-wired"
+    ],
+    "drawing_cad": [
+     "https://www.crestron.com/getmedia/7ef32824-2d3d-4dfd-9fc9-eb338551e133/cf_cad_zumlink-jbox-20a-sw"
+    ],
+    "certificate": [
+     "https://www.crestron.com/getmedia/8eae127b-d62f-4c7d-89f5-11acb9e164c9/pc_2235-NRTL_Cert_ZUMLINK-JBOX-16A-LV_UL"
+    ],
+    "catalog": [],
+    "lifecycle": [],
+    "etim": []
+   },
+   "trace": {
+    "sku": [
+     "read ok"
+    ],
+    "factory_part_number": [
+     "read ok"
+    ],
+    "name": [
+     "read ok"
+    ],
+    "description": [
+     "read ok"
+    ],
+    "category": [
+     "read ok"
+    ],
+    "image": [
+     "read ok"
+    ],
+    "spec_sheet": [
+     "read ok"
+    ],
+    "specs": [
+     "read ok"
+    ],
+    "installation": [
+     "read ok"
+    ],
+    "manual": [
+     "read ok"
+    ],
+    "drawing_cad": [
+     "read ok"
+    ],
+    "certificate": [
+     "read ok"
+    ],
+    "catalog": [
+     "read FAIL no matching HTML value"
+    ],
+    "lifecycle": [
+     "read FAIL no matching HTML value"
+    ],
+    "etim": [
+     "read FAIL no matching HTML value"
+    ]
+   },
+   "spec_source": {
+    "source": "linked_spec_sheet_unproven",
+    "url": "https://www.crestron.com/getmedia/8693d9c5-cda6-4fcd-bc6e-c1682c437f2e/ss_ZUMLINK-JBOX-20A-SW"
+   }
+  },
+  {
+   "url": "https://www.crestron.com/Products/Catalog/Lighting-and-Environmental/Sensors/Occupancy-Sensors/GLS-OIR-C-NS",
+   "variant": "single_part",
+   "children_kind": null,
+   "fields": {
+    "sku": [
+     "GLS-OIR-C-NS"
+    ],
+    "factory_part_number": [
+     "6510225"
+    ],
+    "name": [
+     "Passive Infrared Ceiling Mount Occupancy Sensor"
+    ],
+    "description": [
+     "A low-profile, ceiling-mounted occupancy sensor designed for large areas up to 2,000 square feet. Passive infrared motion sensing affords excellent motion-detection while also providing superior immunity to false triggering. Connect directly to and be controlled by standalone lighting systems. The GLS-SIM Sensor Integration Module provides an interface with a Crestron control system."
+    ],
+    "category": [
+     "Catalog",
+     "Lighting and Environmental",
+     "Sensors",
+     "Occupancy Sensors"
+    ],
+    "image": [
+     "https://embed.widencdn.net/img/crestron/tlwn1dtgpj/600x400px/master_photo_a-gls-oir-c-ns.png?c=0"
+    ],
+    "spec_sheet": [
+     "https://www.crestron.com/getmedia/dd514858-9526-4424-aa84-534cba58d0a1/ss_gls-oir-c-ns_1"
+    ],
+    "specs": [
+     "Sensing",
+     "Sensor Technology Passive infrared",
+     "Coverage Area 2,000 sq ft",
+     "Coverage Pattern 360 degrees",
+     "LED Indicators",
+     "IR (1) Red LED, indicates PIR detection",
+     "IR Remote (Sold Separately)",
+     "Parameters and Settings Available Via IR Remote: Separate occupancy and vacancy sensitivity settings Timeout (30s, 2m, 5m, 10m, 15m, 30m) Walk-Through mode “Short Timeout” (Enable/Disable) LEDs (Enable/Disable) PIR sensitivity (High, Med, Low, OFF), with the option to set separate occupancy and vacancy settings US sensitivity (High, Med, Low, OFF), with the option to set separate occupancy and vacancy settings US detection (Side A only, Side B only, Both) ID of sensor Factory Reset Force Vacancy (4) Custom buttons for future additional features",
+     "Connections",
+     "(1) 5-pin 3.5 mm detachable terminal block; 16 AWG maximum wire width supported, includes the following terminals:",
+     "+24V DC power input",
+     "OCC Occupancy sensor control signal output; Provides 24 Volts DC high logic signal when occupancy is detected (PIR must sense occupancy to provide 24 Volt signal if room is transition from a vacant to occupied state; After initial occupancy is detected, further PIR detection will trigger the 24 Volt signal to maintain the occupied state); Short circuit protected; Connects to a GLS-SIM Integration Module (sold separately) on any Crestron® control system",
+     "NC Unused",
+     "G Ground",
+     "IR IR single direction, transmits information read from remote by IR receiver on sensor",
+     "Environmental",
+     "Temperature 32° to 104° F (0° to 40° C)",
+     "Humidity 10% to 90% RH (non-condensing)",
+     "Power Requirements",
+     "Current Consumption 45 mA at 24 Volts DC",
+     "Cresnet® Power Usage 1 Watt",
+     "Enclosure",
+     "Housing Plastic, white",
+     "Mounting Mounts to a 4” (102 mm) octagon box or ~3-1/2” (88 mm) diameter hole created by provided cutout template; Includes mounting screws and integral toggle clamps; A 1-1/2” (38 mm) minimum mounting depth is recommended",
+     "Dimensions",
+     "Diameter 4.80 in (122 mm)",
+     "Depth 2.30 in (59 mm) overall, 0.97 in (25 mm) exposed",
+     "Weight",
+     "5.1 oz (144 g)",
+     "Standards & Certifications",
+     "UL60730-1, FCC, CE, C-Tick, IC, Plenum Rated, California Title 24 Code"
+    ],
+    "installation": [
+     "https://www.crestron.com/getmedia/fe888690-365a-4407-b57a-2d78aa81504f/mg_ig_gls-oir-c-ns_1"
+    ],
+    "manual": [
+     "https://www.crestron.com/getmedia/fe888690-365a-4407-b57a-2d78aa81504f/mg_ig_gls-oir-c-ns_1"
+    ],
+    "drawing_cad": [],
+    "certificate": [
+     "https://www.crestron.com/getmedia/aec17cfd-531c-47ba-8eb4-0ef771797a20/pc_1814-AUS NZ declaration_GLS-ODT-C-CN",
+     "https://www.crestron.com/getmedia/87f0ec60-198b-4cbe-8fa6-de71376bffc4/pc_1812-CB_GLS-ODT",
+     "https://www.crestron.com/getmedia/04f385dd-0ea0-47c7-8aab-dd6f1d9644f1/pc_1813-DoC_GLS-ODT"
+    ],
+    "catalog": [],
+    "lifecycle": [],
+    "etim": []
+   },
+   "trace": {
+    "sku": [
+     "read ok"
+    ],
+    "factory_part_number": [
+     "read ok"
+    ],
+    "name": [
+     "read ok"
+    ],
+    "description": [
+     "read ok"
+    ],
+    "category": [
+     "read ok"
+    ],
+    "image": [
+     "read ok"
+    ],
+    "spec_sheet": [
+     "read ok"
+    ],
+    "specs": [
+     "read ok"
+    ],
+    "installation": [
+     "read ok"
+    ],
+    "manual": [
+     "read ok"
+    ],
+    "drawing_cad": [
+     "read FAIL no matching HTML value"
+    ],
+    "certificate": [
+     "read ok"
+    ],
+    "catalog": [
+     "read FAIL no matching HTML value"
+    ],
+    "lifecycle": [
+     "read FAIL no matching HTML value"
+    ],
+    "etim": [
+     "read FAIL no matching HTML value"
+    ]
+   },
+   "spec_source": {
+    "source": "linked_spec_sheet_unproven",
+    "url": "https://www.crestron.com/getmedia/dd514858-9526-4424-aa84-534cba58d0a1/ss_gls-oir-c-ns_1"
+   }
+  },
+  {
+   "url": "https://www.crestron.com/Products/Catalog/Lighting-and-Environmental/Integrated-Lighting-Systems/Cabinets-Enclosures/GLEX-FT-56-HC",
+   "variant": "single_part",
+   "children_kind": null,
+   "fields": {
+    "sku": [
+     "GLEX-FT-56-HC"
+    ],
+    "factory_part_number": [
+     "6505263"
+    ],
+    "name": [
+     "Green Light Express® Enclosure, Feed-Through, 56 Circuits, Hinged Cover"
+    ],
+    "description": [
+     "UL® listed feed‑through enclosure that houses Crestron® lighting control modules. Visit the Crestron Lighting Fixture Compatibility page to find out which Crestron lighting devices have been tested and are compatible with third party lighting fixtures."
+    ],
+    "category": [
+     "Catalog",
+     "Lighting and Environmental",
+     "Integrated Lighting Systems",
+     "Cabinets & Enclosures"
+    ],
+    "image": [],
+    "spec_sheet": [
+     "https://www.crestron.com/getmedia/14e7e70f-2721-4e66-b40d-c2ef1d774cf1/ss_GLEX-FT-HC"
+    ],
+    "specs": [
+     "Circuits per Enclosure",
+     "GLEX-FT-24-HC 24",
+     "GLEX-FT-56-HC 56",
+     "GLEX-FT-84-HC 80",
+     "Environmental",
+     "Temperature 32° to 104° F (0° to 40° C)",
+     "Humidity 10% to 90% RH (noncondensing)",
+     "Construction",
+     "Enclosure 16-gauge galvanized steel",
+     "Cover 16-gauge galvanized steel ; Hinged; Vented",
+     "Mounting Surface mount; Flush mount",
+     "Dimensions",
+     "GLEX-FT-24-HC Height: 24.25 in. (616 mm) Width: 15.13 in. (384 mm) Depth: 4.19 in. (107 mm)",
+     "GLEX-FT-56-HC Height: 39.63 in. (1,007 mm) Width: 15.13 in. (385 mm) Depth: 4.19 in. (107 mm)",
+     "GLEX-FT-84-HC Height: 62.75 in. (1,594 mm) Width: 15.13 in. (385 mm) Depth: 4.19 in. (107 mm)",
+     "Compliance",
+     "UL 508, CSA C22.2 No. 14-05; Meets UL 924, CSA C22.2 No. 141 when marked as \"EMERGENCY CIRCUITS\""
+    ],
+    "installation": [],
+    "manual": [],
+    "drawing_cad": [
+     "https://www.crestron.com/getmedia/c14d6cf1-2c75-498f-8291-82aacd1f9d20/cf_cad_glex-ft-56-hc"
+    ],
+    "certificate": [
+     "https://www.crestron.com/getmedia/9b6e2315-ac63-4ad4-aff7-a51f24b74d53/pc_1179-NRTL _Safety_Cert_FTBR_E103692_Emergency Lighting and Power Equipment_UL",
+     "https://www.crestron.com/getmedia/c1c4549e-d816-4094-976a-ee1d1dcc56ae/pc_1182-CAN_Safety_Cert_FTBR7_E103692_Emergency Lighting and Power Equipent"
+    ],
+    "catalog": [],
+    "lifecycle": [],
+    "etim": []
+   },
+   "trace": {
+    "sku": [
+     "read ok"
+    ],
+    "factory_part_number": [
+     "read ok"
+    ],
+    "name": [
+     "read ok"
+    ],
+    "description": [
+     "read ok"
+    ],
+    "category": [
+     "read ok"
+    ],
+    "image": [
+     "read FAIL no matching HTML value"
+    ],
+    "spec_sheet": [
+     "read ok"
+    ],
+    "specs": [
+     "read ok"
+    ],
+    "installation": [
+     "read FAIL no matching HTML value"
+    ],
+    "manual": [
+     "read FAIL no matching HTML value"
+    ],
+    "drawing_cad": [
+     "read ok"
+    ],
+    "certificate": [
+     "read ok"
+    ],
+    "catalog": [
+     "read FAIL no matching HTML value"
+    ],
+    "lifecycle": [
+     "read FAIL no matching HTML value"
+    ],
+    "etim": [
+     "read FAIL no matching HTML value"
+    ]
+   },
+   "spec_source": {
+    "source": "linked_spec_sheet_unproven",
+    "url": "https://www.crestron.com/getmedia/14e7e70f-2721-4e66-b40d-c2ef1d774cf1/ss_GLEX-FT-HC"
+   }
+  },
+  {
+   "url": "https://www.crestron.com/Products/Catalog/Lighting-and-Environmental/Accessories/Demo/KP-DEMO-CASE-HZ2",
+   "variant": "single_part",
+   "children_kind": null,
+   "fields": {
+    "sku": [
+     "KP-DEMO-CASE-HZ2"
+    ],
+    "factory_part_number": [
+     "6514569"
+    ],
+    "name": [
+     "Complete Carrying Case for Horizon® 2 Device Demo Boxes"
+    ],
+    "description": [
+     "The KP-DEMO-CASE-HZ2 is an attractive and sturdy carrying case that includes four KP‑DEMO‑BOX‑HZ2 units and nine engraved HZ2‑KPCN devices in a variety of finishes."
+    ],
+    "category": [
+     "Catalog",
+     "Lighting and Environmental",
+     "Accessories",
+     "Demo"
+    ],
+    "image": [
+     "https://embed.widencdn.net/img/crestron/i3qfxmoghm/600x400px/master_photo_a-KP-DEMO-CASE-HZ2_2026_Front.png?c=0"
+    ],
+    "spec_sheet": [
+     "https://www.crestron.com/getmedia/f3ff6d85-1bae-42bb-aabe-3cf3252ea733/ss_KP-DEMO-CASE-HZ2"
+    ],
+    "specs": [
+     "Case Dimensions",
+     "Height 7.00 in. (178 mm)",
+     "Width 21.10 in. (536 mm)",
+     "Depth 5.70 in. (145 mm)",
+     "Weight",
+     "13.22 lb (6.00 kg)"
+    ],
+    "installation": [],
+    "manual": [],
+    "drawing_cad": [],
+    "certificate": [],
+    "catalog": [],
+    "lifecycle": [],
+    "etim": []
+   },
+   "trace": {
+    "sku": [
+     "read ok"
+    ],
+    "factory_part_number": [
+     "read ok"
+    ],
+    "name": [
+     "read ok"
+    ],
+    "description": [
+     "read ok"
+    ],
+    "category": [
+     "read ok"
+    ],
+    "image": [
+     "read ok"
+    ],
+    "spec_sheet": [
+     "read ok"
+    ],
+    "specs": [
+     "read ok"
+    ],
+    "installation": [
+     "read FAIL no matching HTML value"
+    ],
+    "manual": [
+     "read FAIL no matching HTML value"
+    ],
+    "drawing_cad": [
+     "read FAIL no matching HTML value"
+    ],
+    "certificate": [
+     "read FAIL no matching HTML value"
+    ],
+    "catalog": [
+     "read FAIL no matching HTML value"
+    ],
+    "lifecycle": [
+     "read FAIL no matching HTML value"
+    ],
+    "etim": [
+     "read FAIL no matching HTML value"
+    ]
+   },
+   "spec_source": {
+    "source": "linked_spec_sheet_unproven",
+    "url": "https://www.crestron.com/getmedia/f3ff6d85-1bae-42bb-aabe-3cf3252ea733/ss_KP-DEMO-CASE-HZ2"
+   }
+  },
+  {
+   "url": "https://www.crestron.com/Products/Catalog/Lighting-and-Environmental/Horizon/Faceplates/HZ2-FP-G4-D1-W",
+   "variant": "single_part",
+   "children_kind": null,
+   "fields": {
+    "sku": [
+     "HZ2-FP-G4-D1-W"
+    ],
+    "factory_part_number": [
+     "6513052"
+    ],
+    "name": [
+     "Horizon® 2 Faceplate, 4-Gang, 1-Decorator, White"
+    ],
+    "description": [
+     "Horizon® 2 faceplates are essential installation components to complete the installation of all Horizon 2 devices, such as keypads, dimmers, and switches. Horizon 2 faceplates provide a finished appearance with customizable design elements."
+    ],
+    "category": [
+     "Catalog",
+     "Lighting and Environmental",
+     "Horizon",
+     "Faceplates"
+    ],
+    "image": [
+     "https://embed.widencdn.net/img/crestron/orjikg6he6/600x400px/master_photo_a-HZ2-FP-G4-D1-W_Front.png?c=0"
+    ],
+    "spec_sheet": [
+     "https://www.crestron.com/getmedia/0b1a80bc-4fa9-4d5c-a31b-17f950cfb82a/ss_HZ2-FP"
+    ],
+    "specs": [
+     "Construction",
+     "Composition (Textured models) Plastic; White, almond, or black; Textured",
+     "Composition (Glass models) Glass with plastic trim; White or black; Faceplate trim matches the glass color",
+     "Composition (Metal models) Aluminum with plastic trim; Brushed Black, Brushed Brass, Dark Bronze, or Dark Nickel; Faceplate trim is white (-W) or black (-B)",
+     "Mounting Attaches to Horizon devices mounted in a U.S. electrical box, low voltage mounting bracket (not included), or an EU/UK back box (requires HZ2-KPCN-WMKT-EU/UK-10 ); Includes a metal backplate to avoid mounting issues due to drywall or electrical box imperfections",
+     "Dimensions (Textured)",
+     "Height 4.73 in. (120 mm)",
+     "Height (Decorator Opening) 2.64 in. (67 mm)",
+     "Width, 1‑Gang 3.07 in. (78 mm)",
+     "Width, 2‑Gang 4.88 in. (124 mm)",
+     "Width, 2‑Gang (D2) 4.88 in. (124 mm)",
+     "Width, 2‑Gang (D1) 5.12 in. (130 mm)",
+     "Width, 3‑Gang 6.69 in. (170 mm)",
+     "Width, 3‑Gang (D1) 6.93 in. (176 mm)",
+     "Width, 4‑Gang 8.50 in. (216 mm)",
+     "Width, 4‑Gang (D1) 8.74 in. (222 mm)",
+     "Width (Decorator Opening) 1.32 in. (34 mm)",
+     "Depth 0.40 in. (10 mm)",
+     "Dimensions (Glass and Metal)",
+     "Depth 0.46 in. (12 mm)",
+     "Weight",
+     "1.1 – 7.5 oz (32 – 212 g)"
+    ],
+    "installation": [],
+    "manual": [
+     "https://www.crestron.com/getmedia/7a31360d-4a66-4696-b0b5-3b364d82f399/mg_pm_horizon-2"
+    ],
+    "drawing_cad": [],
+    "certificate": [],
+    "catalog": [],
+    "lifecycle": [],
+    "etim": []
+   },
+   "trace": {
+    "sku": [
+     "read ok"
+    ],
+    "factory_part_number": [
+     "read ok"
+    ],
+    "name": [
+     "read ok"
+    ],
+    "description": [
+     "read ok"
+    ],
+    "category": [
+     "read ok"
+    ],
+    "image": [
+     "read ok"
+    ],
+    "spec_sheet": [
+     "read ok"
+    ],
+    "specs": [
+     "read ok"
+    ],
+    "installation": [
+     "read FAIL no matching HTML value"
+    ],
+    "manual": [
+     "read ok"
+    ],
+    "drawing_cad": [
+     "read FAIL no matching HTML value"
+    ],
+    "certificate": [
+     "read FAIL no matching HTML value"
+    ],
+    "catalog": [
+     "read FAIL no matching HTML value"
+    ],
+    "lifecycle": [
+     "read FAIL no matching HTML value"
+    ],
+    "etim": [
+     "read FAIL no matching HTML value"
+    ]
+   },
+   "spec_source": {
+    "source": "linked_spec_sheet_unproven",
+    "url": "https://www.crestron.com/getmedia/0b1a80bc-4fa9-4d5c-a31b-17f950cfb82a/ss_HZ2-FP"
+   }
+  },
+  {
+   "url": "https://www.crestron.com/Products/Catalog/Infrastructure/DigitalMedia-Cables/Bulk-Cable/DM-CBL-ULTRA-P-SP1000",
+   "variant": "single_part",
+   "children_kind": null,
+   "fields": {
+    "sku": [
+     "DM-CBL-ULTRA-P-SP1000"
+    ],
+    "factory_part_number": [
+     "6507337"
+    ],
+    "name": [
+     "DigitalMedia™ Ultra Cable, Plenum Type CMP, 1000 ft spool"
+    ],
+    "description": [
+     "Ultra high-bandwidth CAT7a shielded twisted pair (S/FTP) cable designed to enable the distribution of 4K and Ultra HD video at distances up to 330 ft (100 m) using DigitalMedia 8G+® or HDBaseT®. Also highly recommended for 10 Gigabit Ethernet applications or anywhere an ultra high-performance CAT5e, CAT6, or CAT7 cable is required."
+    ],
+    "category": [
+     "Catalog",
+     "Infrastructure",
+     "DigitalMedia Cables",
+     "Bulk Cable"
+    ],
+    "image": [
+     "https://embed.widencdn.net/img/crestron/3y2qxd3upg/600x400px/master_photo_a-dm-cbl-ultra-p.png?c=0"
+    ],
+    "spec_sheet": [
+     "https://www.crestron.com/getmedia/524a4c69-3f81-4a05-bcfb-5853ac6a3fe0/ss_dm-cbl-ultra-p_1"
+    ],
+    "specs": [
+     "Construction",
+     "S/FTP with four individually shielded twisted pairs, overall shield, and overall jacket",
+     "Electrical & Performance",
+     "Mutual Capacitance ≤5.6 nF / 100 m @ 1 kHz",
+     "Velocity of Propagation 74% nominal",
+     "Delay Skew ≤25 ns / 100 m",
+     "Conductor DC Resistance ≤95 Ohms / km @ 20°C",
+     "Conductor DC Resistance Unbalance ≤2% @ 20°C",
+     "Pair to Ground Capacitance Unbalance ≤1600 pF / km",
+     "Characteristic Impedance 100 Ohms nominal",
+     "(4) Shielded Twisted Pairs",
+     "Colors Blue/white, orange/white, green/white, brown/white",
+     "Conductors 22 AWG solid bare copper",
+     "Insulation Foam FEP",
+     "Outer Diameter (per conductor) 0.056 inch (1.41 mm) nominal",
+     "Shield (per pair) AL foil",
+     "Overall Shield",
+     "Shield Tinned copper braid (>50% coverage)",
+     "Outer Jacket",
+     "Color Blue",
+     "Material Low Smoke PVC",
+     "Thickness 0.018 inch (0.45 mm)",
+     "Outer Diameter 0.304 inch (7.7 mm) nominal",
+     "Minimum Recommended Bend Radius 2.44 inches (62 mm)",
+     "Maximum Recommended Pull Tension 25 lbf (111 N)",
+     "Environmental",
+     "Operating Temperature -4° to 140°F (-20° to 60°C)",
+     "Weight",
+     "Bulk Cable Weight 41.67 lb / 1000 ft (62 kg / km)",
+     "Compliance",
+     "Type CMP, NEC Article 800, UL Subject 444, cUL, IEC 61156-5, ISO/IEC 11801, Category 7a"
+    ],
+    "installation": [],
+    "manual": [],
+    "drawing_cad": [],
+    "certificate": [],
+    "catalog": [],
+    "lifecycle": [],
+    "etim": []
+   },
+   "trace": {
+    "sku": [
+     "read ok"
+    ],
+    "factory_part_number": [
+     "read ok"
+    ],
+    "name": [
+     "read ok"
+    ],
+    "description": [
+     "read ok"
+    ],
+    "category": [
+     "read ok"
+    ],
+    "image": [
+     "read ok"
+    ],
+    "spec_sheet": [
+     "read ok"
+    ],
+    "specs": [
+     "read ok"
+    ],
+    "installation": [
+     "read FAIL no matching HTML value"
+    ],
+    "manual": [
+     "read FAIL no matching HTML value"
+    ],
+    "drawing_cad": [
+     "read FAIL no matching HTML value"
+    ],
+    "certificate": [
+     "read FAIL no matching HTML value"
+    ],
+    "catalog": [
+     "read FAIL no matching HTML value"
+    ],
+    "lifecycle": [
+     "read FAIL no matching HTML value"
+    ],
+    "etim": [
+     "read FAIL no matching HTML value"
+    ]
+   },
+   "spec_source": {
+    "source": "linked_spec_sheet_unproven",
+    "url": "https://www.crestron.com/getmedia/524a4c69-3f81-4a05-bcfb-5853ac6a3fe0/ss_dm-cbl-ultra-p_1"
+   }
+  },
+  {
+   "url": "https://www.crestron.com/Products/Catalog/Accessories/Power-Supplies/Power-Packs/PW-2420RUL",
+   "variant": "single_part",
+   "children_kind": null,
+   "fields": {
+    "sku": [
+     "PW-2420RUL"
+    ],
+    "factory_part_number": [],
+    "name": [
+     "Desktop Power Pack, 24VDC, 2.5A, Flying Leads, Universal"
+    ],
+    "description": [
+     "A desktop power pack designed for use with certain Crestron products. Supports US and International voltages."
+    ],
+    "category": [
+     "Catalog",
+     "Accessories",
+     "Power Supplies",
+     "Power Packs"
+    ],
+    "image": [],
+    "spec_sheet": [
+     "https://www.crestron.com/specsheets/pdfhandler.ashx?action=generatedownload&modelnumbers=PW-2420RUL"
+    ],
+    "specs": [
+     "Output Rating",
+     "24 Volts DC, 2.5 Amps, regulated",
+     "Power Requirements",
+     "1.3 Amps (maximum) @ 100-240 Volts AC, 50/60 Hz",
+     "Connections",
+     "Line (1) IEC 60320 C7 main power inlet; Mates with removable power cord, included",
+     "Load (1) 6 ft (1.83 m) attached cable with flying leads",
+     "Environmental",
+     "Temperature 32° to 104° F (0° to 40° C)",
+     "Humidity 0% to 90% RH (non-condensing)",
+     "For indoor use only",
+     "Enclosure",
+     "Plastic, black, desktop"
+    ],
+    "installation": [],
+    "manual": [],
+    "drawing_cad": [],
+    "certificate": [],
+    "catalog": [],
+    "lifecycle": [],
+    "etim": []
+   },
+   "trace": {
+    "sku": [
+     "read ok"
+    ],
+    "factory_part_number": [
+     "read FAIL no matching HTML value"
+    ],
+    "name": [
+     "read ok"
+    ],
+    "description": [
+     "read ok"
+    ],
+    "category": [
+     "read ok"
+    ],
+    "image": [
+     "read FAIL no matching HTML value"
+    ],
+    "spec_sheet": [
+     "read ok"
+    ],
+    "specs": [
+     "read ok"
+    ],
+    "installation": [
+     "read FAIL no matching HTML value"
+    ],
+    "manual": [
+     "read FAIL no matching HTML value"
+    ],
+    "drawing_cad": [
+     "read FAIL no matching HTML value"
+    ],
+    "certificate": [
+     "read FAIL no matching HTML value"
+    ],
+    "catalog": [
+     "read FAIL no matching HTML value"
+    ],
+    "lifecycle": [
+     "read FAIL no matching HTML value"
+    ],
+    "etim": [
+     "read FAIL no matching HTML value"
+    ]
+   },
+   "spec_source": {
+    "source": "linked_spec_sheet_unproven",
+    "url": "https://www.crestron.com/specsheets/pdfhandler.ashx?action=generatedownload&modelnumbers=PW-2420RUL"
+   }
+  },
+  {
+   "url": "https://www.crestron.com/Products/Catalog/Lighting-and-Environmental/In-Ceiling-Solutions/Dimmer-Switch/CLCI-1DIMFLV2EX-W",
+   "variant": "single_part",
+   "children_kind": null,
+   "fields": {
+    "sku": [
+     "CLCI-1DIMFLV2EX-W"
+    ],
+    "factory_part_number": [
+     "6503841"
+    ],
+    "name": [
+     "Wireless In-Ceiling 0-10V Dimmer, 230VAC"
+    ],
+    "description": [
+     "Offers two channels of 0-10 Volt dimming control. Wireless infiNET EX® technology connects the easy-to-install CLCI-1DIMFLV2EX-W to a Crestron® control system for complete lighting control. Visit the Crestron ® Lighting Fixture Compatibility page to find out which Crestron lighting devices have been tested and are compatible with third party lighting fixtures."
+    ],
+    "category": [
+     "Catalog",
+     "Lighting and Environmental",
+     "In-Ceiling Solutions",
+     "Dimmer / Switch"
+    ],
+    "image": [
+     "https://embed.widencdn.net/img/crestron/pjrdwtlwk8/600x400px/master_photo_a-clci-1dimflv2ex-w.png?c=0"
+    ],
+    "spec_sheet": [
+     "https://www.crestron.com/getmedia/9e5dc1a1-6c9b-4da3-a0cd-8c167a8eadb2/ss_clci-1dimflv2ex-w_1"
+    ],
+    "specs": [
+     "Load Ratings",
+     "Number of Channels 2",
+     "Maximum Load per Channel 2AX (2A fluorescent)",
+     "Dim Load Types 0-10 Volt fluorescent ballast or LED driver; 65 mA max current sink per channel",
+     "Switch Load Types Incandescent, tungsten-halogen, magnetic low-voltage, electronic low-voltage, fluorescent ballast, neon/cold cathode, motor",
+     "Input Voltage",
+     "220 to 240 Volts AC, 50/60Hz, line power",
+     "Wireless",
+     "RF Transceiver infiNET EX® 2-way RF, 2.4 GHz ISM channels 11-26 (2400 to 2483.5 MHz), default channel 15; IEEE 802.15.4 compliant",
+     "Range 30 m (100 ft) indoors, 55 m (175 ft) outdoors for device to device; 45 m (150 ft) indoors, 75 m (250 ft) outdoors for device to gateway; All distances subject to site specific conditions",
+     "Gateway Requires a CEN-RFGW-EX gateway or an MC3",
+     "Connectors",
+     "L (3) Screw terminals, connects to line AC; internal wiring in parallel",
+     "N (2) Screw terminals, connects to neutral AC; internal wiring in parallel",
+     "G (2) Screw terminals, connects to earth ground; internal wiring in parallel",
+     "R (1) Screw terminal, connects to remote switch; Remote switch wires to L and R; Consult manual for more information",
+     "-1 (1) Screw terminal, (-) 0-10V signal, channel 1",
+     "+1 (1) Screw terminal, (+) 0-10V signal, channel 1",
+     "-2 (1) Screw terminal, (-) 0-10V signal, channel 2",
+     "+2 (1) Screw terminal, (+) 0-10V signal, channel 2",
+     "N1 (1) Screw terminal, neutral, channel 1",
+     "SL1 (1) Screw terminal, switched line power, channel 1",
+     "N2 (1) Screw terminal, neutral, channel 2",
+     "SL2 (1) Screw terminal, switched line power, channel 2",
+     "Controls & Indicators",
+     "Setup (1) Miniature pushbutton, joins an infiNET EX network",
+     "Chan. 1 (1) Green LED, indicates load is switched on",
+     "Chan. 2 (1) Green LED, indicates load is switched on",
+     "Enclosure",
+     "Plastic",
+     "Environmental",
+     "Temperature 0° to 40° C (32° to 104° F)",
+     "Humidity 10% to 90% RH (non-condensing)",
+     "Dimensions",
+     "Height 178 mm (7.00 in)",
+     "Width 55 mm (2.13 in)",
+     "Length 41 mm (1.63 in)",
+     "Weight",
+     "199 g (7 oz)"
+    ],
+    "installation": [
+     "https://www.crestron.com/getmedia/10cad9df-5e11-4673-9fc0-6ff9d5432b6c/mg_ig_clci-1dimflv2ex-w_1"
+    ],
+    "manual": [
+     "https://www.crestron.com/getmedia/10cad9df-5e11-4673-9fc0-6ff9d5432b6c/mg_ig_clci-1dimflv2ex-w_1",
+     "https://www.crestron.com/getmedia/3b3588d1-9356-4d4b-a2df-b3ac1c6fff14/mg_bp_installation_setup_crestron_rf_products"
+    ],
+    "drawing_cad": [],
+    "certificate": [],
+    "catalog": [],
+    "lifecycle": [],
+    "etim": []
+   },
+   "trace": {
+    "sku": [
+     "read ok"
+    ],
+    "factory_part_number": [
+     "read ok"
+    ],
+    "name": [
+     "read ok"
+    ],
+    "description": [
+     "read ok"
+    ],
+    "category": [
+     "read ok"
+    ],
+    "image": [
+     "read ok"
+    ],
+    "spec_sheet": [
+     "read ok"
+    ],
+    "specs": [
+     "read ok"
+    ],
+    "installation": [
+     "read ok"
+    ],
+    "manual": [
+     "read ok"
+    ],
+    "drawing_cad": [
+     "read FAIL no matching HTML value"
+    ],
+    "certificate": [
+     "read FAIL no matching HTML value"
+    ],
+    "catalog": [
+     "read FAIL no matching HTML value"
+    ],
+    "lifecycle": [
+     "read FAIL no matching HTML value"
+    ],
+    "etim": [
+     "read FAIL no matching HTML value"
+    ]
+   },
+   "spec_source": {
+    "source": "linked_spec_sheet_unproven",
+    "url": "https://www.crestron.com/getmedia/9e5dc1a1-6c9b-4da3-a0cd-8c167a8eadb2/ss_clci-1dimflv2ex-w_1"
+   }
+  },
+  {
+   "url": "https://www.crestron.com/Products/Catalog/Lighting-and-Environmental/Shades/Power-Supply-Accessories/CSA-PWS-TBLOCK-3",
+   "variant": "single_part",
+   "children_kind": null,
+   "fields": {
+    "sku": [
+     "CSA-PWS-TBLOCK-3"
+    ],
+    "factory_part_number": [
+     "6508478"
+    ],
+    "name": [
+     "Terminal Block for CSA-PWS10S-HUB-ENET & CAEN-2X1, US/NA"
+    ],
+    "description": [
+     "Mounts in a CAEN enclosure to provide for termination of the AC line power feeding one or more shade power supplies."
+    ],
+    "category": [
+     "Catalog",
+     "Lighting and Environmental",
+     "Shades",
+     "Power Supply Accessories"
+    ],
+    "image": [
+     "https://embed.widencdn.net/img/crestron/tjhimal2y9/600x400px/master_photo_A-CSA-PWS-TBLOCK.png?c=0"
+    ],
+    "spec_sheet": [
+     "https://www.crestron.com/specsheets/pdfhandler.ashx?action=generatedownload&modelnumbers=CSA-PWS-TBLOCK-3"
+    ],
+    "specs": [],
+    "installation": [
+     "https://www.crestron.com/getmedia/bed612f7-2fdf-488c-bd68-5b6b4886503f/mg_ig_csa-pws-tblock-2_-3"
+    ],
+    "manual": [
+     "https://www.crestron.com/getmedia/bed612f7-2fdf-488c-bd68-5b6b4886503f/mg_ig_csa-pws-tblock-2_-3"
+    ],
+    "drawing_cad": [
+     "https://www.crestron.com/getmedia/d402e1d4-e318-49dd-bb61-86a8449c40c8/cf_cad_csa-pws-tblock-3",
+     "https://www.crestron.com/getmedia/e3b72169-3252-498a-b75b-37158ecffebc/cf_cad_csa-pws-tblock-2"
+    ],
+    "certificate": [],
+    "catalog": [],
+    "lifecycle": [],
+    "etim": []
+   },
+   "trace": {
+    "sku": [
+     "read ok"
+    ],
+    "factory_part_number": [
+     "read ok"
+    ],
+    "name": [
+     "read ok"
+    ],
+    "description": [
+     "read ok"
+    ],
+    "category": [
+     "read ok"
+    ],
+    "image": [
+     "read ok"
+    ],
+    "spec_sheet": [
+     "read ok"
+    ],
+    "specs": [
+     "read FAIL no matching HTML value"
+    ],
+    "installation": [
+     "read ok"
+    ],
+    "manual": [
+     "read ok"
+    ],
+    "drawing_cad": [
+     "read ok"
+    ],
+    "certificate": [
+     "read FAIL no matching HTML value"
+    ],
+    "catalog": [
+     "read FAIL no matching HTML value"
+    ],
+    "lifecycle": [
+     "read FAIL no matching HTML value"
+    ],
+    "etim": [
+     "read FAIL no matching HTML value"
+    ]
+   },
+   "spec_source": {
+    "source": "linked_spec_sheet_unproven",
+    "url": "https://www.crestron.com/specsheets/pdfhandler.ashx?action=generatedownload&modelnumbers=CSA-PWS-TBLOCK-3"
+   }
+  },
+  {
+   "url": "https://www.crestron.com/Products/Catalog/Lighting-and-Environmental/Integrated-Lighting-Systems/Green-Light-Express-Modules/GLXX-HDSW16-(1)",
+   "variant": "single_part",
+   "children_kind": null,
+   "fields": {
+    "sku": [
+     "GLXX-HDSW16-(1)"
+    ],
+    "factory_part_number": [
+     "6503048"
+    ],
+    "name": [
+     "16 Channel Heavy Duty Switch Module"
+    ],
+    "description": [
+     "Green Light Express® Up to 16 channels of heavy duty power switching Modular design allows adding relays when needed"
+    ],
+    "category": [
+     "Catalog",
+     "Lighting and Environmental",
+     "Integrated Lighting Systems",
+     "Green Light Express Modules"
+    ],
+    "image": [
+     "https://embed.widencdn.net/img/crestron/urrsuduwjw/600x400px/master_photo_a-GLXX-HDSW16.png?c=0"
+    ],
+    "spec_sheet": [
+     "https://www.crestron.com/specsheets/pdfhandler.ashx?action=generatedownload&modelnumbers=GLXX-HDSW16"
+    ],
+    "specs": [
+     "Load Ratings",
+     "Uses modular relays; Refer to single pole (GLR-HD-1P) or double pole (GLR-HD-2P) relay product pages",
+     "Power Requirements",
+     "Requires 24 Volts DC, delivered via 16 pin GLXX-CTRL",
+     "Connectors",
+     "(2) 16-pin IDC headers; Connect to adjacent module or GLXX-CTRL using interconnect cable provided",
+     "Environmental",
+     "Temperature 32° to 104°F (0° to 40°C)",
+     "Humidity 10% to 90% RH (non-condensing)",
+     "Heat Dissipation 52 BTU/Hr (fully populated with relays)",
+     "Electrical Regulatory Certifications",
+     "UL508, Section 41 (Endurance Test) and Section 61C (Electronic Ballasts)",
+     "IEC60669-2-1, Section 19.102 (Contact mechanisms incorporated in electronic switches, intended for fluorescent lamp circuits or other capacitive loads)",
+     "SCCR Rating - 14kA (using GLR-HD-1P); 5kA (using GLR-HD-2P)",
+     "CE"
+    ],
+    "installation": [],
+    "manual": [],
+    "drawing_cad": [
+     "https://www.crestron.com/getmedia/4fb2b2f6-b46a-44dd-8f45-c51fd32508fe/cf_cad_glxx-hdsw16_1"
+    ],
+    "certificate": [],
+    "catalog": [],
+    "lifecycle": [],
+    "etim": []
+   },
+   "trace": {
+    "sku": [
+     "read ok"
+    ],
+    "factory_part_number": [
+     "read ok"
+    ],
+    "name": [
+     "read ok"
+    ],
+    "description": [
+     "read ok"
+    ],
+    "category": [
+     "read ok"
+    ],
+    "image": [
+     "read ok"
+    ],
+    "spec_sheet": [
+     "read ok"
+    ],
+    "specs": [
+     "read ok"
+    ],
+    "installation": [
+     "read FAIL no matching HTML value"
+    ],
+    "manual": [
+     "read FAIL no matching HTML value"
+    ],
+    "drawing_cad": [
+     "read ok"
+    ],
+    "certificate": [
+     "read FAIL no matching HTML value"
+    ],
+    "catalog": [
+     "read FAIL no matching HTML value"
+    ],
+    "lifecycle": [
+     "read FAIL no matching HTML value"
+    ],
+    "etim": [
+     "read FAIL no matching HTML value"
+    ]
+   },
+   "spec_source": {
+    "source": "linked_spec_sheet_unproven",
+    "url": "https://www.crestron.com/specsheets/pdfhandler.ashx?action=generatedownload&modelnumbers=GLXX-HDSW16"
+   }
+  },
+  {
+   "url": "https://www.crestron.com/Products/Catalog/Lighting-and-Environmental/Cameo-International/Keypads/CLWI-KPLCN-ANTH",
+   "variant": "single_part",
+   "children_kind": null,
+   "fields": {
+    "sku": [
+     "CLWI-KPLCN-ANTH"
+    ],
+    "factory_part_number": [
+     "6504984"
+    ],
+    "name": [
+     "In-Wall Keypad, Cresnet, Anthracite"
+    ],
+    "description": [
+     "The CLWI-KPLCN is a companion keypad for CLWI dimmers and switches; they share the exact same aesthetics. The CLWI-KPLCN uses Cresnet® for power and communication and is suited for installation in any space. Faceplates for keypads sold separately."
+    ],
+    "category": [
+     "Catalog",
+     "Lighting and Environmental",
+     "Cameo International",
+     "Keypads"
+    ],
+    "image": [
+     "https://embed.widencdn.net/img/crestron/btfymdqf9n/600x400px/master_photo_a-clwi-kplcn.png?c=0"
+    ],
+    "spec_sheet": [
+     "https://www.crestron.com/getmedia/990e7447-b1d0-419c-ad41-8f0734270e39/ss_clwi-kplcn_1"
+    ],
+    "specs": [
+     "Connectors",
+     "NET (1) 4-pin 3.5 mm detachable terminal block; Cresnet® slave port, connects to Cresnet control network",
+     "Buttons",
+     "Configurable for (1) rocker (up/down) switch or any combination of up to (2) small rockers and (2) three-button strips; Maximum layout contains (6) buttons; Each button press is configurable for up to three discrete functions via single tap, double tap, and press and hold; Button events are programmable via the control system",
+     "Power Requirements",
+     "Cresnet Power Usage 0.5 Watts (0.02 Amps at 24 Volts DC)",
+     "Environmental",
+     "Temperature 32° to 104° F (0° to 40° C)",
+     "Humidity 10% to 90% RH (non-condensing)",
+     "Enclosure",
+     "Mountable in a 1-gang UK (BS 4662) electrical box or 1-gang European (DIN 49073) electrical box; Requires a FP-INTENSE or FP-PURE style faceplate (both sold separately)",
+     "Dimensions",
+     "Height 2.80 in (72 mm)",
+     "Width 2.80 in (72 mm)",
+     "Depth 1.24 in (32 mm) including front face w/ buttons"
+    ],
+    "installation": [
+     "https://www.crestron.com/getmedia/6d1b66a5-4db9-4418-a6f0-b33dc50fce18/mg_ig_clwi-kplcn"
+    ],
+    "manual": [
+     "https://www.crestron.com/getmedia/6d1b66a5-4db9-4418-a6f0-b33dc50fce18/mg_ig_clwi-kplcn"
+    ],
+    "drawing_cad": [],
+    "certificate": [
+     "https://www.crestron.com/getmedia/7ab2e85d-a0ff-4058-9999-5ec00dff8828/pc_1335-DoC_French_CLWI-KPLCN",
+     "https://www.crestron.com/getmedia/c1a8ada2-fbab-4914-8007-0c30f5f44de9/pc_1334-DoC_CLWI-KPLCN"
+    ],
+    "catalog": [],
+    "lifecycle": [],
+    "etim": []
+   },
+   "trace": {
+    "sku": [
+     "read ok"
+    ],
+    "factory_part_number": [
+     "read ok"
+    ],
+    "name": [
+     "read ok"
+    ],
+    "description": [
+     "read ok"
+    ],
+    "category": [
+     "read ok"
+    ],
+    "image": [
+     "read ok"
+    ],
+    "spec_sheet": [
+     "read ok"
+    ],
+    "specs": [
+     "read ok"
+    ],
+    "installation": [
+     "read ok"
+    ],
+    "manual": [
+     "read ok"
+    ],
+    "drawing_cad": [
+     "read FAIL no matching HTML value"
+    ],
+    "certificate": [
+     "read ok"
+    ],
+    "catalog": [
+     "read FAIL no matching HTML value"
+    ],
+    "lifecycle": [
+     "read FAIL no matching HTML value"
+    ],
+    "etim": [
+     "read FAIL no matching HTML value"
+    ]
+   },
+   "spec_source": {
+    "source": "linked_spec_sheet_unproven",
+    "url": "https://www.crestron.com/getmedia/990e7447-b1d0-419c-ad41-8f0734270e39/ss_clwi-kplcn_1"
+   }
+  },
+  {
+   "url": "https://www.crestron.com/Products/Catalog/Lighting-and-Environmental/Shades/Hardware/CSS-ARCH3",
+   "variant": "single_part",
+   "children_kind": null,
+   "fields": {
+    "sku": [
+     "CSS-ARCH3"
+    ],
+    "factory_part_number": [],
+    "name": [
+     "QMT3 Series Architectural Shade Hardware"
+    ],
+    "description": [
+     "QMT3 Series Architectural hardware from Crestron® is a small mounting system that allows Crestron shades to be surface-mounted on a wall or ceiling or recess-mounted in a pocket or window jamb. PHOTO: Single roll shade motorized mounting brackets shown"
+    ],
+    "category": [
+     "Catalog",
+     "Lighting and Environmental",
+     "Shades",
+     "Hardware"
+    ],
+    "image": [
+     "https://embed.widencdn.net/img/crestron/o89zajf4fu/600x400px/master_photo_a-CSS-ARCH3.png?c=0"
+    ],
+    "spec_sheet": [
+     "https://www.crestron.com/getmedia/6084ae9e-1801-4cea-bf28-346a27cdceb8/ss_css-arch3"
+    ],
+    "specs": [
+     "NOTE: Please refer to the PDF version of this spec sheet for images and dimensional drawings of each hardware component.",
+     "Mounting Brackets (Motorized)",
+     "Single Mounting Brackets —",
+     "Model Number CSA-ARCH3-BRKT (includes (1) motor side bracket and (1) idler side bracket)",
+     "Available Finishes White only",
+     "Height 2.94 in (75 mm) per bracket",
+     "Width 1.60 in (41 mm) per bracket",
+     "Depth 2.94 in (75 mm) per bracket",
+     "Dual Mounting Brackets —",
+     "Model Number CSA-ARCH3-BRKT-DUAL (includes (1) motor side bracket and (1) idler side bracket)",
+     "Height 5.75 in (147 mm) per bracket",
+     "Width 1.75 in (45 mm) per bracket",
+     "Depth 4.12 in (105 mm) per bracket",
+     "Mounting Brackets (Manual)",
+     "Model Number CSA-ARCH3-BRKT-MAN (includes (1) clutch side bracket and (1) idler side bracket)",
+     "Width 1.75 in (44 mm) per bracket",
+     "End Caps",
+     "Single Square End Caps —",
+     "Model Number CSA-ARCH3-BRKT-CAP-SQR (includes (1) motor or clutch side end cap and (1) idler side end cap)",
+     "Available Finishes White, Black, Gray, Brown, Almond",
+     "Single Curved End Caps —",
+     "Model Number CSA-ARCH3-BRKT-CAP-CRV (includes (1) motor or clutch side end cap and (1) idler side end cap)",
+     "Dual Square End Caps —",
+     "Model Number CSA-ARCH3-BRKT-DUAL-CAP-SQR (includes (1) motor side end cap and (1) idler side end cap)",
+     "Dual Curved End Caps —",
+     "Model Number CSA-ARCH3-BRKT-DUAL-CAP-CRV (includes (1) motor side end cap and (1) idler side end cap)",
+     "Fascia",
+     "Single Square Fascia —",
+     "Model Number CSA-ARCH3-FASCIA-SQR",
+     "Height 2.98 in (76 mm)",
+     "Width Up to 16 ft (4.88 m)",
+     "Depth 1.81 in (46 mm)",
+     "Single Curved Fascia —",
+     "Model Number CSA-ARCH3-FASCIA-CRV",
+     "Height 3.01 in (77 mm)",
+     "Dual Square Fascia —",
+     "Model Number CSA-ARCH3-FASCIA-DUAL-SQR",
+     "Height 5.80 in (148 mm)",
+     "Depth 1.91 in (49 mm)",
+     "Dual Curved Fascia —",
+     "Model Number CSA-ARCH3-FASCIA-DUAL-CRV",
+     "Depth 1.90 in (49 mm)",
+     "Top/Back Covers",
+     "Single Top/Back Cover —",
+     "Model Number CSA-ARCH3-TBC",
+     "Height 3.06 in (78 mm)",
+     "Depth 2.90 in (74 mm)",
+     "Dual Top/Back Cover —",
+     "Model Number CSA-ARCH3-TBC-DUAL",
+     "Height 5.88 in (150 mm)",
+     "Depth 4.17 in (106 mm)",
+     "Pockets",
+     "Single Pocket —",
+     "Model Number CSA-ARCH3-POCKET",
+     "Height 3.85 in (98 mm)",
+     "Depth 3.19 in (81 mm)",
+     "Single Pocket w/Tile Lip —",
+     "Model Number CSA-ARCH3-POCKET-TLIP",
+     "Depth 4.19 in (107 mm)",
+     "Dual Pocket —",
+     "Model Number CSA-ARCH3-POCKET-DUAL",
+     "Height 6.49 in (165 mm)",
+     "Depth 4.38 in (112 mm)",
+     "Dual Pocket w/Tile Lip —",
+     "Model Number CSA-ARCH3-POCKET-DUAL-TLIP",
+     "Depth 5.38 in (137 mm)",
+     "Pocket Flap —",
+     "Model Number CSA-ARCH3-FLAP",
+     "Height 0.59 in (15 mm)",
+     "Depth 1.82 in (47 mm)",
+     "Pocket Flap Hanger —",
+     "Model Number CSA-ARCH-FLAP-HANGER",
+     "Height 1.20 in (31 mm)",
+     "Depth 0.23 in (6 mm)",
+     "Pocket Flap Hanger Tile Lip —",
+     "Model Number CSA-ARCH-FLAP-HANGER-TLIP",
+     "Depth 0.92 in (23 mm)",
+     "Blackout Accessories",
+     "U-Channel —",
+     "Model Number CSA-ARCH-BO-CHANNEL-U",
+     "Width 2.50 in (64 mm)",
+     "Depth 1.00 in (26 mm)",
+     "H-Channel —",
+     "Model Number CSA-ARCH-BO-CHANNEL-H",
+     "Width 5.00 in (127 mm)",
+     "Sill Angle —",
+     "Model Number CSA-ARCH-BO-SILL",
+     "Height 1.75 in (45 mm)",
+     "Depth 1.09 in (28 mm)",
+     "Channel Cap —",
+     "Model Number CSA-ARCH-BO-CHANNEL CAP"
+    ],
+    "installation": [
+     "https://www.crestron.com/getmedia/539ca732-f717-420a-bf1b-f69a53e00aca/mg_ig_csa_qmt3_series_accessories_1",
+     "https://www.crestron.com/getmedia/b104a2b8-7962-45e9-83d4-bc3f32aceab3/mg_ig_csa-arch3-brkt-dual_1",
+     "https://www.crestron.com/getmedia/f946aa9b-e385-4390-ad57-9684bb6de64c/mg_ig_cs-shade-roller-manual-motor-upgrd",
+     "https://www.crestron.com/getmedia/7d90fe5e-e2bc-4f0b-a447-4bfabcdcfec9/mg_pi_csa-arch3_series",
+     "https://www.crestron.com/getmedia/a0f31eae-4fbb-42c4-b2b3-f9773e944d08/mg_qs_csa-arch3-brkt",
+     "https://www.crestron.com/getmedia/67fc1b4f-0316-4d86-9431-dfa955daf889/mg_ig_csa-arch3-brkt-man",
+     "https://www.crestron.com/getmedia/c6c7227f-e76c-4f12-86bd-f4f10c4a152f/mg_qs_chainholdtensiondevice"
+    ],
+    "manual": [
+     "https://www.crestron.com/getmedia/539ca732-f717-420a-bf1b-f69a53e00aca/mg_ig_csa_qmt3_series_accessories_1",
+     "https://www.crestron.com/getmedia/b104a2b8-7962-45e9-83d4-bc3f32aceab3/mg_ig_csa-arch3-brkt-dual_1",
+     "https://www.crestron.com/getmedia/f946aa9b-e385-4390-ad57-9684bb6de64c/mg_ig_cs-shade-roller-manual-motor-upgrd",
+     "https://www.crestron.com/getmedia/7d90fe5e-e2bc-4f0b-a447-4bfabcdcfec9/mg_pi_csa-arch3_series",
+     "https://www.crestron.com/getmedia/a0f31eae-4fbb-42c4-b2b3-f9773e944d08/mg_qs_csa-arch3-brkt",
+     "https://www.crestron.com/getmedia/67fc1b4f-0316-4d86-9431-dfa955daf889/mg_ig_csa-arch3-brkt-man",
+     "https://www.crestron.com/getmedia/c6c7227f-e76c-4f12-86bd-f4f10c4a152f/mg_qs_chainholdtensiondevice",
+     "https://www.crestron.com/getmedia/693c4143-3207-4c76-be0d-10b6b4667bd8/mg_dg_crestron_shading_solutions"
+    ],
+    "drawing_cad": [
+     "https://www.crestron.com/getmedia/08b5a683-4755-4d40-bf9b-9bb6592eb280/cf_css-arch3-brkt-dual",
+     "https://www.crestron.com/getmedia/bfc3310c-f8b5-4be0-ba2a-e1da3f2a5a47/cf_cad_csa-arch3-pocket-dual",
+     "https://www.crestron.com/getmedia/7a14b66f-7ad7-46ba-a382-8c218ca93274/cf_cad_csa-arch3-pocket",
+     "https://www.crestron.com/getmedia/2ea84d53-90dd-48ac-8e6d-5ecd1e4da634/cf_css-arch3-brkt"
+    ],
+    "certificate": [],
+    "catalog": [],
+    "lifecycle": [],
+    "etim": []
+   },
+   "trace": {
+    "sku": [
+     "read ok"
+    ],
+    "factory_part_number": [
+     "read FAIL no matching HTML value"
+    ],
+    "name": [
+     "read ok"
+    ],
+    "description": [
+     "read ok"
+    ],
+    "category": [
+     "read ok"
+    ],
+    "image": [
+     "read ok"
+    ],
+    "spec_sheet": [
+     "read ok"
+    ],
+    "specs": [
+     "read ok"
+    ],
+    "installation": [
+     "read ok"
+    ],
+    "manual": [
+     "read ok"
+    ],
+    "drawing_cad": [
+     "read ok"
+    ],
+    "certificate": [
+     "read FAIL no matching HTML value"
+    ],
+    "catalog": [
+     "read FAIL no matching HTML value"
+    ],
+    "lifecycle": [
+     "read FAIL no matching HTML value"
+    ],
+    "etim": [
+     "read FAIL no matching HTML value"
+    ]
+   },
+   "spec_source": {
+    "source": "linked_spec_sheet_unproven",
+    "url": "https://www.crestron.com/getmedia/6084ae9e-1801-4cea-bf28-346a27cdceb8/ss_css-arch3"
+   }
+  },
+  {
+   "url": "https://www.crestron.com/Products/Catalog/Lighting-and-Environmental/Zum-Wireless-Lighting/Load-Controller/ZUMMESH-DELV-B-S",
+   "variant": "single_part",
+   "children_kind": null,
+   "fields": {
+    "sku": [
+     "ZUMMESH-DELV-B-S"
+    ],
+    "factory_part_number": [
+     "6508579"
+    ],
+    "name": [
+     "Zūm™ Wireless ELV Wall-Box Dimmer, 120-277V, Black Smooth"
+    ],
+    "description": [
+     "A wireless wall-box dimmer for 120-277 Volt load control of dimmable electronic low-voltage halogen or LED, incandescent, tungsten-halogen, electronic CFL, and 2-wire fluorescent ballasts in a Zūm™ commercial lighting system. Model ZUMMESH-DELV-W-S shown. Faceplate sold separately."
+    ],
+    "category": [
+     "Catalog",
+     "Lighting and Environmental",
+     "Zum Wireless Lighting",
+     "Load Controller"
+    ],
+    "image": [
+     "https://embed.widencdn.net/img/crestron/ootastyqw8/600x400px/master_photo_a-ZUMMESH-DELV_Front.png?c=0"
+    ],
+    "spec_sheet": [
+     "https://www.crestron.com/getmedia/fe56e9ed-9e93-4c97-9792-6fe4ac384745/ss_zummesh-delv_series"
+    ],
+    "specs": [
+     "Load Control",
+     "Dimmable Load Types Electronic low-voltage (ELV transformer for halogen or LED), incandescent, tungsten-halogen, electronic CFL, 2-wire fluorescent ballast",
+     "Line/Load Voltage 120-277 Volts AC, 50/60 Hz, dedicated neutral wire required",
+     "Load Rating 500 Watts maximum [3]",
+     "Minimum Load none",
+     "Wireless Communications",
+     "RF Transceiver Zūm Mesh 2-way RF, 2.4 GHz ISM Channels 15, 20, 25, or 26 (channel auto-selected), IEEE 802.15.4 compliant, AES-128 encryption",
+     "Range 50 ft (15 m) to nearest peer-to-peer mesh network device(s), subject to site-specific conditions and individual device capabilities [2]",
+     "Note: A maximum of 32 Zūm Mesh wireless devices is permitted per room.",
+     "Controls & Indicators",
+     "Switch (1) Rocker switch (spring return to center); press up to recall the locally saved preset (turns the lighting load on at the saved preset dim level), press down to turn the lighting load off, press and hold up or down to raise or lower the dimming level; also used for creating a preset, room setup, and factory reset",
+     "Status (1) Green LED, indicates the lighting load is turned on; also used for creating a preset, room setup, and factory reset",
+     "Air-Gap Switch (1) Latching switch, opens the air-gap to de-energize the load output",
+     "Connections",
+     "Hot (1) 16 AWG (1.5 mm²) Class 1 flying lead, black, line power input",
+     "Neutral (1) 16 AWG (1.5 mm²) Class 1 flying lead, white, neutral",
+     "Ground (1) 16 AWG (1.5 mm²) Class 1 flying lead, green, ground",
+     "Load (1) 16 AWG (1.5 mm²) Class 1 flying lead, red, dimmed load output",
+     "Environmental",
+     "Temperature 32° to 104° F (0° to 40° C)",
+     "Humidity 10% to 90% RH (non-condensing)",
+     "Construction",
+     "Composition Plastic housing and front face with metal bracket",
+     "Mounting Mounts in a 1-gang (or larger) 3-1/2 inch (89 mm) deep electrical box (not included)",
+     "Faceplate Requires a decorator-style faceplate (sold separately)",
+     "Dimensions",
+     "Height 4.13 in (105 mm)",
+     "Width 1.75 in (45 mm)",
+     "Depth 1.80 in (46 mm)",
+     "Weight",
+     "5 oz (142 g)",
+     "Compliance",
+     "ETL Listed for US & Canada, IC, FCC Part 15 Class A digital device, UL 1472, CSA C22.2 No.184.1"
+    ],
+    "installation": [
+     "https://www.crestron.com/getmedia/069cfa13-b9de-4742-8e5a-085efb4f6d62/mg_ig_zummesh-delv"
+    ],
+    "manual": [
+     "https://www.crestron.com/getmedia/069cfa13-b9de-4742-8e5a-085efb4f6d62/mg_ig_zummesh-delv",
+     "https://www.crestron.com/getmedia/bb3bd3fd-f896-440b-a42c-57d12d40495f/mg_pm_zum-wired",
+     "https://www.crestron.com/getmedia/7bb26083-2624-4566-85d0-1f5f6abcd6e0/mg_eos_ZUMMESH_BLACK_PEOS_Notice"
+    ],
+    "drawing_cad": [],
+    "certificate": [],
+    "catalog": [],
+    "lifecycle": [
+     "Discontinued"
+    ],
+    "etim": []
+   },
+   "trace": {
+    "sku": [
+     "read ok"
+    ],
+    "factory_part_number": [
+     "read ok"
+    ],
+    "name": [
+     "read ok"
+    ],
+    "description": [
+     "read ok"
+    ],
+    "category": [
+     "read ok"
+    ],
+    "image": [
+     "read ok"
+    ],
+    "spec_sheet": [
+     "read ok"
+    ],
+    "specs": [
+     "read ok"
+    ],
+    "installation": [
+     "read ok"
+    ],
+    "manual": [
+     "read ok"
+    ],
+    "drawing_cad": [
+     "read FAIL no matching HTML value"
+    ],
+    "certificate": [
+     "read FAIL no matching HTML value"
+    ],
+    "catalog": [
+     "read FAIL no matching HTML value"
+    ],
+    "lifecycle": [
+     "read ok"
+    ],
+    "etim": [
+     "read FAIL no matching HTML value"
+    ]
+   },
+   "spec_source": {
+    "source": "linked_spec_sheet_unproven",
+    "url": "https://www.crestron.com/getmedia/fe56e9ed-9e93-4c97-9792-6fe4ac384745/ss_zummesh-delv_series"
+   }
+  },
+  {
+   "url": "https://www.crestron.com/Products/Catalog/Lighting-and-Environmental/Zum-Wireless-Lighting/Sensors/ZUMMESH-PIR-OCCUPANCY-BATT",
+   "variant": "single_part",
+   "children_kind": null,
+   "fields": {
+    "sku": [
+     "ZUMMESH-PIR-OCCUPANCY-BATT"
+    ],
+    "factory_part_number": [
+     "6507983"
+    ],
+    "name": [
+     "Zum™ Wireless Battery-Powered Occupancy Sensor"
+    ],
+    "description": [
+     "Provides an occupancy sensor for Zūm™ commercial room lighting systems. Reduces wasteful energy usage by automating room lighting based on occupancy and vacancy."
+    ],
+    "category": [
+     "Catalog",
+     "Lighting and Environmental",
+     "Zum Wireless Lighting",
+     "Sensors"
+    ],
+    "image": [
+     "https://embed.widencdn.net/img/crestron/2etpnbhojr/600x400px/master_photo_a-ZUMMESH-PIR-OCCUPANCY-BATT.png?c=0"
+    ],
+    "spec_sheet": [
+     "https://www.crestron.com/getmedia/6a9d8dd9-12c8-413f-bed4-9819878f0b76/ss_ZUMMESH-PIR-OCCUPANCY-BATT_1"
+    ],
+    "specs": [
+     "Sensing",
+     "Sensor Technology Passive infrared",
+     "Coverage Area 500 square feet (46.5 square meters)",
+     "Coverage Pattern 360 degrees (half mask and perforated mask included)",
+     "Major Motion Area 150 to 500 square feet (13.9 to 46.4 square meters)",
+     "Minor Motion Area 0 to 150 square feet (0 to 13.9 square meters)",
+     "Note: A maximum of eight occupancy sensors is permitted per room; do not combine occupancy sensors with vacancy sensors in the same room.",
+     "Wireless Communications",
+     "RF Transceiver Zūm Mesh 2-way RF, 2.4 GHz ISM Channels 15, 20, 25, or 26 (channel auto-selected), IEEE 802.15.4 compliant",
+     "Range 50 ft (15 m) to nearest peer-to-peer mesh network device(s), subject to site-specific conditions and individual device capabilities [2]",
+     "Note: A maximum of 32 Zūm Mesh wireless devices is permitted per room.",
+     "Controls & Indicators",
+     "Sensitivity (1) Knob (behind cover), adjusts PIR sensitivity from low to high",
+     "Timeout (1) Knob (behind cover), adjusts timeout from 30 seconds to 30 minutes",
+     "Test (1) Pushbutton (behind cover) for test mode, room setup, factory reset, and battery condition",
+     "Status (1) Red and (1) green LEDs for test mode, room setup, factory reset, and battery condition",
+     "Power",
+     "Battery (1) Ultralife® U9VL-J-P 9 Volt 1200 mAh lithium disposable battery (included)",
+     "Battery Life 10 years under normal operating conditions",
+     "Environmental",
+     "Temperature 32° to 104° F (0° to 40° C)",
+     "Humidity 0% to 95% RH (non-condensing)",
+     "Construction",
+     "Housing Plastic, removable cover, white finish",
+     "Mounting Ceiling surface mount, 3 inch (76 mm) screw spacing",
+     "Dimensions",
+     "Height 1.19 in (31 mm)",
+     "Diameter 4.38 in (112 mm)",
+     "Weight",
+     "Without Battery 3.5 oz (98 g)",
+     "With Included Battery 4.8 oz (135 g)",
+     "Compliance",
+     "UL Listed for US & Canada, CE, IC, FCC Part 15 Class A digital device, UL 60730-1, UL 916, CEC Title 24 [3] , ASHRAE 90.1 [4] , IECC [5]"
+    ],
+    "installation": [
+     "https://www.crestron.com/getmedia/d68e1bf0-af21-4bfa-9de1-7ccfa7947903/mg_ig_zummesh-pir-occupancy-batt_vacancy-batt"
+    ],
+    "manual": [
+     "https://www.crestron.com/getmedia/d68e1bf0-af21-4bfa-9de1-7ccfa7947903/mg_ig_zummesh-pir-occupancy-batt_vacancy-batt",
+     "https://www.crestron.com/getmedia/a587360c-0706-4897-b175-b1f33b77a9c2/mg_sg_zum",
+     "https://www.crestron.com/getmedia/3b3588d1-9356-4d4b-a2df-b3ac1c6fff14/mg_bp_installation_setup_crestron_rf_products"
+    ],
+    "drawing_cad": [],
+    "certificate": [
+     "https://www.crestron.com/getmedia/f5d2b2ea-78dd-4e87-86b1-9b1d52ed665e/pc_1748-Final_AUS NZ declaration_Zummesh",
+     "https://www.crestron.com/getmedia/73be5b4d-9017-47d9-9200-fb1f78c45fae/pc_1747-NRTL_Safety_Cert_ZUMMESH-KPBATT_UL"
+    ],
+    "catalog": [
+     "https://www.crestron.com/getmedia/a8620a19-d433-4853-be13-5d3a51030fac/pb_zum_sell_sheet"
+    ],
+    "lifecycle": [],
+    "etim": []
+   },
+   "trace": {
+    "sku": [
+     "read ok"
+    ],
+    "factory_part_number": [
+     "read ok"
+    ],
+    "name": [
+     "read ok"
+    ],
+    "description": [
+     "read ok"
+    ],
+    "category": [
+     "read ok"
+    ],
+    "image": [
+     "read ok"
+    ],
+    "spec_sheet": [
+     "read ok"
+    ],
+    "specs": [
+     "read ok"
+    ],
+    "installation": [
+     "read ok"
+    ],
+    "manual": [
+     "read ok"
+    ],
+    "drawing_cad": [
+     "read FAIL no matching HTML value"
+    ],
+    "certificate": [
+     "read ok"
+    ],
+    "catalog": [
+     "read ok"
+    ],
+    "lifecycle": [
+     "read FAIL no matching HTML value"
+    ],
+    "etim": [
+     "read FAIL no matching HTML value"
+    ]
+   },
+   "spec_source": {
+    "source": "linked_spec_sheet_unproven",
+    "url": "https://www.crestron.com/getmedia/6a9d8dd9-12c8-413f-bed4-9819878f0b76/ss_ZUMMESH-PIR-OCCUPANCY-BATT_1"
+   }
+  },
+  {
+   "url": "https://www.crestron.com/Products/Catalog/Lighting-and-Environmental/Shades/Samples/CSF-FABRIC-COLLECTION-HSHEER-2",
+   "variant": "single_part",
+   "children_kind": null,
+   "fields": {
+    "sku": [
+     "CSF-FABRIC-COLLECTION-HSHEER-2"
+    ],
+    "factory_part_number": [
+     "6514206"
+    ],
+    "name": [
+     "Crestron® Horizontal Sheer Shades Sample Book"
+    ],
+    "description": [
+     "A comprehensive resource for window treatment design and selection"
+    ],
+    "category": [
+     "Catalog",
+     "Lighting and Environmental",
+     "Shades",
+     "Samples"
+    ],
+    "image": [
+     "https://embed.widencdn.net/img/crestron/ppqclcdrht/600x400px/master_photo_a-csf-fabric-collection-hsheer-2_compiled.png?c=0"
+    ],
+    "spec_sheet": [
+     "https://www.crestron.com/getmedia/6bffbfb4-3b0d-4c9c-9189-97d43e1288e7/ss_CSF-FABRIC-COLLECTION-HSHEER-2"
+    ],
+    "specs": [],
+    "installation": [],
+    "manual": [
+     "https://www.crestron.com/getmedia/693c4143-3207-4c76-be0d-10b6b4667bd8/mg_dg_crestron_shading_solutions"
+    ],
+    "drawing_cad": [],
+    "certificate": [],
+    "catalog": [],
+    "lifecycle": [],
+    "etim": []
+   },
+   "trace": {
+    "sku": [
+     "read ok"
+    ],
+    "factory_part_number": [
+     "read ok"
+    ],
+    "name": [
+     "read ok"
+    ],
+    "description": [
+     "read ok"
+    ],
+    "category": [
+     "read ok"
+    ],
+    "image": [
+     "read ok"
+    ],
+    "spec_sheet": [
+     "read ok"
+    ],
+    "specs": [
+     "read FAIL no matching HTML value"
+    ],
+    "installation": [
+     "read FAIL no matching HTML value"
+    ],
+    "manual": [
+     "read ok"
+    ],
+    "drawing_cad": [
+     "read FAIL no matching HTML value"
+    ],
+    "certificate": [
+     "read FAIL no matching HTML value"
+    ],
+    "catalog": [
+     "read FAIL no matching HTML value"
+    ],
+    "lifecycle": [
+     "read FAIL no matching HTML value"
+    ],
+    "etim": [
+     "read FAIL no matching HTML value"
+    ]
+   },
+   "spec_source": {
+    "source": "linked_spec_sheet_unproven",
+    "url": "https://www.crestron.com/getmedia/6bffbfb4-3b0d-4c9c-9189-97d43e1288e7/ss_CSF-FABRIC-COLLECTION-HSHEER-2"
+   }
+  },
+  {
+   "url": "https://www.crestron.com/Products/Catalog/Accessories/Mounting-Hardware/Plastic-Boxes/TWO-GANG",
+   "variant": "single_part",
+   "children_kind": null,
+   "fields": {
+    "sku": [
+     "TWO-GANG"
+    ],
+    "factory_part_number": [
+     "6509488"
+    ],
+    "name": [
+     "Two Gang USA Plastic Box w/nails"
+    ],
+    "description": [
+     "This Two Gang Box is a back box that will fit a corresponding gang unit. It is made out of strong plastic and is perfectly suited to be used in stone walls. It can be used as a back box for two-gang mountable keypads, transmitters, etc...\nDinmensions DxHxW: 77x94x101 mm"
+    ],
+    "category": [
+     "Catalog",
+     "Accessories",
+     "Mounting Hardware",
+     "Plastic Boxes"
+    ],
+    "image": [
+     "https://embed.widencdn.net/img/crestron/llephdp0cy/600x400px/Master_Photo_eu-TWO-GANG.jpg?c=0"
+    ],
+    "spec_sheet": [
+     "https://www.crestron.com/specsheets/pdfhandler.ashx?action=generatedownload&modelnumbers=TWO-GANG"
+    ],
+    "specs": [],
+    "installation": [],
+    "manual": [],
+    "drawing_cad": [],
+    "certificate": [],
+    "catalog": [],
+    "lifecycle": [],
+    "etim": []
+   },
+   "trace": {
+    "sku": [
+     "read ok"
+    ],
+    "factory_part_number": [
+     "read ok"
+    ],
+    "name": [
+     "read ok"
+    ],
+    "description": [
+     "read ok"
+    ],
+    "category": [
+     "read ok"
+    ],
+    "image": [
+     "read ok"
+    ],
+    "spec_sheet": [
+     "read ok"
+    ],
+    "specs": [
+     "read FAIL no matching HTML value"
+    ],
+    "installation": [
+     "read FAIL no matching HTML value"
+    ],
+    "manual": [
+     "read FAIL no matching HTML value"
+    ],
+    "drawing_cad": [
+     "read FAIL no matching HTML value"
+    ],
+    "certificate": [
+     "read FAIL no matching HTML value"
+    ],
+    "catalog": [
+     "read FAIL no matching HTML value"
+    ],
+    "lifecycle": [
+     "read FAIL no matching HTML value"
+    ],
+    "etim": [
+     "read FAIL no matching HTML value"
+    ]
+   },
+   "spec_source": {
+    "source": "linked_spec_sheet_unproven",
+    "url": "https://www.crestron.com/specsheets/pdfhandler.ashx?action=generatedownload&modelnumbers=TWO-GANG"
+   }
+  },
+  {
+   "url": "https://www.crestron.com/Products/Catalog/Lighting-and-Environmental/Cameo-Express/Keypad-Buttons/CB6SE-BTNB-S_ENGRAVED",
+   "variant": "single_part",
+   "children_kind": null,
+   "fields": {
+    "sku": [
+     "CB6SE-BTNB-S_ENGRAVED"
+    ],
+    "factory_part_number": [
+     "6504467"
+    ],
+    "name": [
+     "Split Small Engravable Button Cap Pair for Cameo Express Keypads, Black Smooth, Includes Custom Engraving"
+    ],
+    "description": [
+     "CB6SE-BTN button caps provide custom engraved labeling for Cameo Express Keypads."
+    ],
+    "category": [
+     "Catalog",
+     "Lighting and Environmental",
+     "Cameo Express",
+     "Keypad Buttons"
+    ],
+    "image": [],
+    "spec_sheet": [
+     "https://www.crestron.com/specsheets/pdfhandler.ashx?action=generatedownload&modelnumbers=CB6SE-BTNB-S_ENGRAVED"
+    ],
+    "specs": [],
+    "installation": [],
+    "manual": [],
+    "drawing_cad": [],
+    "certificate": [],
+    "catalog": [],
+    "lifecycle": [],
+    "etim": []
+   },
+   "trace": {
+    "sku": [
+     "read ok"
+    ],
+    "factory_part_number": [
+     "read ok"
+    ],
+    "name": [
+     "read ok"
+    ],
+    "description": [
+     "read ok"
+    ],
+    "category": [
+     "read ok"
+    ],
+    "image": [
+     "read FAIL no matching HTML value"
+    ],
+    "spec_sheet": [
+     "read ok"
+    ],
+    "specs": [
+     "read FAIL no matching HTML value"
+    ],
+    "installation": [
+     "read FAIL no matching HTML value"
+    ],
+    "manual": [
+     "read FAIL no matching HTML value"
+    ],
+    "drawing_cad": [
+     "read FAIL no matching HTML value"
+    ],
+    "certificate": [
+     "read FAIL no matching HTML value"
+    ],
+    "catalog": [
+     "read FAIL no matching HTML value"
+    ],
+    "lifecycle": [
+     "read FAIL no matching HTML value"
+    ],
+    "etim": [
+     "read FAIL no matching HTML value"
+    ]
+   },
+   "spec_source": {
+    "source": "linked_spec_sheet_unproven",
+    "url": "https://www.crestron.com/specsheets/pdfhandler.ashx?action=generatedownload&modelnumbers=CB6SE-BTNB-S_ENGRAVED"
+   }
+  },
+  {
+   "url": "https://www.crestron.com/Products/Catalog/Lighting-and-Environmental/Integrated-Lighting-Systems/Green-Light-Modules/GLXP-HSW12-LP",
+   "variant": "single_part",
+   "children_kind": null,
+   "fields": {
+    "sku": [
+     "GLXP-HSW12-LP"
+    ],
+    "factory_part_number": [
+     "6502907"
+    ],
+    "name": [
+     "12-Channel High‑Inrush Switch Module, Low Profile"
+    ],
+    "description": [
+     "The Crestron® GLXP‑HSW12‑LP is a Crestron Green Light® switching module which features 12 independent channels of high‑inrush power switching with rugged, high‑current latching relays. Each channel is rated to control a 16 A lighting load or 1 HP motor."
+    ],
+    "category": [
+     "Catalog",
+     "Lighting and Environmental",
+     "Integrated Lighting Systems",
+     "Green Light Modules"
+    ],
+    "image": [
+     "https://embed.widencdn.net/img/crestron/lvlues5exl/600x400px/master_photo_a-glxp-hsw12.png?c=0"
+    ],
+    "spec_sheet": [
+     "https://www.crestron.com/getmedia/f6412b75-c301-4834-bbef-01325604ace8/ss_GLXP‑HSW12‑LP"
+    ],
+    "specs": [
+     "Power Requirements",
+     "Primary 100–277 VAC, 50/60Hz, supplied via channel 1 (L1, N1)",
+     "Secondary (optional) 5 W @ 24 VDC, supplied via Cresnet®",
+     "Load Ratings",
+     "Switch Channels 12",
+     "Per Channel 16 A @ 100–277 VAC, 50/60 Hz; 0.5 HP @ 120 VAC, 1 HP @ 230 VAC, 1 HP @ 277 VAC",
+     "Switch Load Types Incandescent, Magnetic Low‑Voltage, Electronic Low‑Voltage, Neon/Cold Cathode, Fluorescent Ballast, High‑Intensity Discharge, LED, Motor",
+     "Relay Lifetime 1,000,000 on/off operations at full electronic ballast load",
+     "Connectors",
+     "NET (2) 5-pin headers; Connect to adjacent module or internal connecting block using interconnect cable (block and cable provided)",
+     "N1 (1) terminal block; Line input neutral; Accepts 14–10 AWG wire; Torque to 4.43 lb-in. (0.5 Nm)",
+     "L1-L12 (12) terminal blocks; Line power inputs; Accepts 14–10 AWG wire; Torque to 4.43 lb-in. (0.5 Nm)",
+     "SW1-SW12 (12) terminal blocks; Switch channel outputs; Accepts 14–10 AWG wire; Torque to 4.43 lb-in. (0.5 Nm)",
+     "Controls and Indicators",
+     "NET ID (2) 7-Segment green LED digits and (2) miniature pushbuttons for setting Cresnet ID",
+     "SETUP (1) Red LED and (1) recessed miniature pushbutton for enabling setup mode and touch‑settable ID (TSID)",
+     "OVR (1) Red LED and (1) miniature pushbutton for enabling override mode and saving override presets",
+     "PWR (1) Green LED; solid illumination indicates line power is applied to N1 and L1; Flashing indicates Cresnet power is supplied in absence of line power",
+     "NET (1) Yellow LED; indicates communication with control processor",
+     "RESET (1) Recessed miniature pushbutton, resets internal processor",
+     "ON/OFF (12) Red LEDs and (12) miniature pushbuttons for individual manual channel activation",
+     "Environmental",
+     "Temperature 32° to 104°F (0° to 40°C)",
+     "Humidity 10% to 90% RH (noncondensing)",
+     "Humidity 160 Btu/h",
+     "Construction",
+     "Mounts in a GLEX series enclosure using integral mounting flanges",
+     "Dimensions",
+     "Height 11.07 in. (281 mm)",
+     "Width 9.5 in. (241 mm) including mounting flanges",
+     "Depth 3.07 in. (78 mm) including standoffs",
+     "Weight",
+     "7.5 lb (120 oz)",
+     "Compliance",
+     "UL®508, Section 41 (Endurance Test) and Section 61C (Electronic Ballasts); UL924, Emergency Power Equipment; IEC60669-2-1, Section 19.102 (Contact mechanisms incorporated in electronic switches, intended for fluorescent lamp circuits or other capacitive loads); SCCR Rating - 18kA; CE"
+    ],
+    "installation": [],
+    "manual": [],
+    "drawing_cad": [
+     "https://www.crestron.com/getmedia/d962a8ec-e831-4724-9f0a-9e9b4b772aba/cf_cad_glxp-hsw12-lp"
+    ],
+    "certificate": [
+     "https://www.crestron.com/getmedia/9b6e2315-ac63-4ad4-aff7-a51f24b74d53/pc_1179-NRTL _Safety_Cert_FTBR_E103692_Emergency Lighting and Power Equipment_UL",
+     "https://www.crestron.com/getmedia/571c63e7-64d5-4bb9-b5ee-4562451193ba/pc_1180-NRTL _Safety_Cert_NMTR_E103692_Power Circuit and Motor-mounted Apparatus_UL",
+     "https://www.crestron.com/getmedia/c1c4549e-d816-4094-976a-ee1d1dcc56ae/pc_1182-CAN_Safety_Cert_FTBR7_E103692_Emergency Lighting and Power Equipent",
+     "https://www.crestron.com/getmedia/33205447-2669-4634-a043-ff9d235375ab/pc_1181-CAN_Safety_Cert_NMTR7_E103692_ Power Circuit and Motor-mounted Apparatus"
+    ],
+    "catalog": [],
+    "lifecycle": [],
+    "etim": []
+   },
+   "trace": {
+    "sku": [
+     "read ok"
+    ],
+    "factory_part_number": [
+     "read ok"
+    ],
+    "name": [
+     "read ok"
+    ],
+    "description": [
+     "read ok"
+    ],
+    "category": [
+     "read ok"
+    ],
+    "image": [
+     "read ok"
+    ],
+    "spec_sheet": [
+     "read ok"
+    ],
+    "specs": [
+     "read ok"
+    ],
+    "installation": [
+     "read FAIL no matching HTML value"
+    ],
+    "manual": [
+     "read FAIL no matching HTML value"
+    ],
+    "drawing_cad": [
+     "read ok"
+    ],
+    "certificate": [
+     "read ok"
+    ],
+    "catalog": [
+     "read FAIL no matching HTML value"
+    ],
+    "lifecycle": [
+     "read FAIL no matching HTML value"
+    ],
+    "etim": [
+     "read FAIL no matching HTML value"
+    ]
+   },
+   "spec_source": {
+    "source": "linked_spec_sheet_unproven",
+    "url": "https://www.crestron.com/getmedia/f6412b75-c301-4834-bbef-01325604ace8/ss_GLXP‑HSW12‑LP"
+   }
+  },
+  {
+   "url": "https://www.crestron.com/Products/Catalog/Lighting-and-Environmental/Integrated-Lighting-Systems/CLX-Modules/CLX-2DIMU8",
+   "variant": "single_part",
+   "children_kind": null,
+   "fields": {
+    "sku": [
+     "CLX-2DIMU8"
+    ],
+    "factory_part_number": [
+     "6510757"
+    ],
+    "name": [
+     "8 Channel Universal Dimmer Module, 2 Feeds, 120V"
+    ],
+    "description": [
+     "Provides eight channels of technologically advanced universal dimming for 120 Volt residential lighting applications. Supports LED, incandescent, magnetic low-voltage, electronic low-voltage, and 2-wire dimmable fluorescent lighting loads. Installs in a CAEN or CAEN-MLO wall mount automation enclosure as part of a complete Crestron® centralized lighting control system. For commercial lighting applications, please visit www.crestronlighting.com . Photo shows module with terminal block on left. CLT-2DIMU8 terminal block sold separately. Visit the Crestron® Lighting Fixture Compatibility page to find out which Crestron lighting devices have been tested and are compatible with third party lighting fixtures."
+    ],
+    "category": [
+     "Catalog",
+     "Lighting and Environmental",
+     "Integrated Lighting Systems",
+     "CLX Modules"
+    ],
+    "image": [
+     "https://embed.widencdn.net/img/crestron/g9ztcmm7dx/600x400px/master_photo_a-CLX-2DIMU8.png?c=0"
+    ],
+    "spec_sheet": [
+     "https://www.crestron.com/getmedia/026a8255-d86d-4768-99b6-4cfb49153df0/ss_clx-2dimu8"
+    ],
+    "specs": [
+     "Load Control",
+     "Dimmer Channels 8",
+     "Dimmable Load Types LED, incandescent, electronic low voltage, magnetic low voltage [1] , 2-wire fluorescent",
+     "Switched Load Types Non-dimmable lighting [1]",
+     "Per Channel Load Rating 4 Amps (480 Watts)",
+     "Per Group Load Rating Group 1 (Channels 1-4): 16 Amps; (1,920 Watts) Group 2 (Channels 5-8): 16 Amps (1,920 Watts)",
+     "Module Total Load Rating 32 Amps (3,840 Watts) [2]",
+     "Minimum Load 0 Watts",
+     "Line/Load Voltage 120 Volts AC, 60 Hz; requires one or two single-phase feeds (may be same or different phases)",
+     "SCCR 30 kA",
+     "Connections",
+     "Via Terminal Block (sold separately) LINE 1 – 2: (2) Screw terminals, black, line power feed inputs (per group); DIM 1 – 8: (8) Screw terminals, red, load outputs (per channel); N IN 1 – 2: (2) Screw terminals, white, line power feed neutrals (per group); N OUT 1 – 8: (8) Screw terminals, white, load neutrals (per channel); Note: Each terminal accepts one 14-10 AWG wire.",
+     "Module Interconnect (2) 5-pin 0.156 inch headers; Cresnet/Override interconnect ports; Each connects to the adjacent module using the interconnect jumper provided; Connects to a CAEN-BLOCK (sold separately) when installed in the lowest position within the enclosure",
+     "Controls & Indicators",
+     "PWR (1) Green LED, indicates line power is applied to the LINE 1 terminal",
+     "NET (1) Yellow LED, indicates Cresnet communication with the control system",
+     "MODE (not labeled) (1) Pushbutton, selects the dimming mode when in Local mode",
+     "SETUP (1) Pushbutton, used to enter Local mode and test each channel",
+     "1 – 8 (8) Tri-color LEDs, each indicates the status, dimming mode, or error condition for the corresponding channel",
+     "Environmental",
+     "Temperature 32° to 104° F (0° to 40° C)",
+     "Humidity 10% to 90% RH (non-condensing)",
+     "Heat Dissipation 12 BTU/hr + (3.41 BTU/hr x Load Current in Amps); 121 BTU/hr at maximum load",
+     "Enclosure",
+     "Gray metal with black heat sink, surface mount module with (2) integral mounting flanges; Occupies 1 module space in a CAEN or CAEN-MLO enclosure",
+     "Dimensions",
+     "Height 7.63 in (194 mm)",
+     "Width 6.92 in (176 mm)",
+     "Depth 3.43 in (87 mm)",
+     "Weight",
+     "3.5 lb (1.6 kg)",
+     "Compliance",
+     "ETL Listed for the United States and Canada to UL 924 and CSA C22.2 No. 141. ETL Listed for the United States and Canada to UL 508 and CSA C22.2 No. 14."
+    ],
+    "installation": [
+     "https://www.crestron.com/getmedia/acdc4643-ab5a-413d-a2af-728a546263e0/mg_qs_clt_clx-1dimu4-hp_2dimu8"
+    ],
+    "manual": [
+     "https://www.crestron.com/getmedia/acdc4643-ab5a-413d-a2af-728a546263e0/mg_qs_clt_clx-1dimu4-hp_2dimu8"
+    ],
+    "drawing_cad": [
+     "https://www.crestron.com/getmedia/8dd7a787-30f3-438d-ae30-3a5f54d65350/cf_cad_clx-2dimu8_1"
+    ],
+    "certificate": [
+     "https://www.crestron.com/getmedia/302130cb-e009-46e4-9c36-ee4f161e7e64/pc_1947-DoC_CLX-2DIMU8",
+     "https://www.crestron.com/getmedia/e8b11044-49d5-4dc2-89a6-2fe166ca672a/pc_1191-NRTL_Safety_Cert_C2N-SDC_UL"
+    ],
+    "catalog": [],
+    "lifecycle": [],
+    "etim": []
+   },
+   "trace": {
+    "sku": [
+     "read ok"
+    ],
+    "factory_part_number": [
+     "read ok"
+    ],
+    "name": [
+     "read ok"
+    ],
+    "description": [
+     "read ok"
+    ],
+    "category": [
+     "read ok"
+    ],
+    "image": [
+     "read ok"
+    ],
+    "spec_sheet": [
+     "read ok"
+    ],
+    "specs": [
+     "read ok"
+    ],
+    "installation": [
+     "read ok"
+    ],
+    "manual": [
+     "read ok"
+    ],
+    "drawing_cad": [
+     "read ok"
+    ],
+    "certificate": [
+     "read ok"
+    ],
+    "catalog": [
+     "read FAIL no matching HTML value"
+    ],
+    "lifecycle": [
+     "read FAIL no matching HTML value"
+    ],
+    "etim": [
+     "read FAIL no matching HTML value"
+    ]
+   },
+   "spec_source": {
+    "source": "linked_spec_sheet_unproven",
+    "url": "https://www.crestron.com/getmedia/026a8255-d86d-4768-99b6-4cfb49153df0/ss_clx-2dimu8"
+   }
+  },
+  {
+   "url": "https://www.crestron.com/Products/Catalog/Accessories/Keypad-Faceplates-Covers/1-Gang/FP-G1-B-T",
+   "variant": "single_part",
+   "children_kind": null,
+   "fields": {
+    "sku": [
+     "FP-G1-B-T"
+    ],
+    "factory_part_number": [
+     "6506262"
+    ],
+    "name": [
+     "Decorator Style Faceplate, 1-Gang, Black Textured"
+    ],
+    "description": [
+     "Decorator-style faceplates for in-wall keypads, lighting controls, and other devices. Available in a variety of designer colors and finishes, with sizes up to 4-gang."
+    ],
+    "category": [
+     "Catalog",
+     "Accessories",
+     "Keypad Faceplates & Covers",
+     "1 Gang"
+    ],
+    "image": [
+     "https://embed.widencdn.net/img/crestron/msqizeyrzv/600x400px/master_photo_a-FP-G1-B-T.png?c=0"
+    ],
+    "spec_sheet": [
+     "https://www.crestron.com/specsheets/pdfhandler.ashx?action=generatedownload&modelnumbers=FP-G1-B-T"
+    ],
+    "specs": [
+     "Construction",
+     "Plastic, two-piece",
+     "Dimensions",
+     "Height 4.69 in (120 mm)",
+     "Width 2.94 in (75 mm) FP-G1; 4.75 in (121 mm) FP-G2; 6.56 in (167 mm) FP-G3; 8.37 in (213 mm) FP-G4",
+     "Depth 0.30 in (7.5 mm)"
+    ],
+    "installation": [
+     "https://www.crestron.com/getmedia/51490439-adeb-4e22-83af-37c39b80989e/mg_ig_fp-g"
+    ],
+    "manual": [
+     "https://www.crestron.com/getmedia/51490439-adeb-4e22-83af-37c39b80989e/mg_ig_fp-g"
+    ],
+    "drawing_cad": [
+     "https://www.crestron.com/getmedia/ba061eaa-e3ce-4686-a4a7-88e5e7a6bec2/cf_cad_fp-g_1"
+    ],
+    "certificate": [],
+    "catalog": [],
+    "lifecycle": [],
+    "etim": []
+   },
+   "trace": {
+    "sku": [
+     "read ok"
+    ],
+    "factory_part_number": [
+     "read ok"
+    ],
+    "name": [
+     "read ok"
+    ],
+    "description": [
+     "read ok"
+    ],
+    "category": [
+     "read ok"
+    ],
+    "image": [
+     "read ok"
+    ],
+    "spec_sheet": [
+     "read ok"
+    ],
+    "specs": [
+     "read ok"
+    ],
+    "installation": [
+     "read ok"
+    ],
+    "manual": [
+     "read ok"
+    ],
+    "drawing_cad": [
+     "read ok"
+    ],
+    "certificate": [
+     "read FAIL no matching HTML value"
+    ],
+    "catalog": [
+     "read FAIL no matching HTML value"
+    ],
+    "lifecycle": [
+     "read FAIL no matching HTML value"
+    ],
+    "etim": [
+     "read FAIL no matching HTML value"
+    ]
+   },
+   "spec_source": {
+    "source": "linked_spec_sheet_unproven",
+    "url": "https://www.crestron.com/specsheets/pdfhandler.ashx?action=generatedownload&modelnumbers=FP-G1-B-T"
+   }
+  },
+  {
+   "url": "https://www.crestron.com/Products/Catalog/Lighting-and-Environmental/Integrated-Lighting-Systems/DIN-Modules/DIN-4DIMU4",
+   "variant": "single_part",
+   "children_kind": null,
+   "fields": {
+    "sku": [
+     "DIN-4DIMU4"
+    ],
+    "factory_part_number": [
+     "6513187"
+    ],
+    "name": [
+     "Universal Dimmer, 4 Feeds, 4 Bridgeable Channels, DIN Rail Mount, 100–230VAC"
+    ],
+    "description": [
+     "The DIN-4DIMU4 is a 4-channel universal dimming control module designed to support a wide range of lighting load types."
+    ],
+    "category": [
+     "Catalog",
+     "Lighting and Environmental",
+     "Integrated Lighting Systems",
+     "DIN Modules"
+    ],
+    "image": [
+     "https://embed.widencdn.net/img/crestron/ldrvzplpmj/600x400px/master_photo_a-DIN-4DIMU4_Front.png?c=0"
+    ],
+    "spec_sheet": [
+     "https://www.crestron.com/getmedia/36263b3e-b3d4-41e8-8b50-5d4743633fde/ss_DIN-4DIMU4"
+    ],
+    "specs": [
+     "Power",
+     "Cresnet Power Usage 3.6 W (150mA @ 24VDC)",
+     "Line Voltage 100–230VAC, 50/60Hz",
+     "Load Ratings",
+     "Dimmer Channels 4",
+     "Maximum Per Channel 220 W/VA @ 100VAC; 260 W/VA @ 120VAC; 320 W/VA @ 230VAC; 1A motor load @ 100–230VAC (non-dim)",
+     "2x Bridged Channel 440 W/VA @ 100VAC; 520 W/VA @ 120VAC; 640 W/VA @ 230VAC; Up to four 1A motor loads @ 100–230VAC (non-dim)",
+     "3x Bridged Channel 660 W/VA @ 100VAC; 780 W/VA @ 120VAC; 960 W/VA @ 230VAC; Up to four 1A motor loads @ 100–230VAC (non-dim)",
+     "4x Bridged Channel and Module Total 880 W/VA @ 100VAC; 1040 W/VA @ 120VAC; 1280 W/VA @ 230VAC; Up to four 1A motor loads @ 100–230VAC (non-dim)",
+     "Maximum Terminal Pass-Through Current 10A",
+     "Load Types LED; Incandescent; Magnetic Low Voltage; Electronic Low Voltage; 2-Wire Fluorescent; Motor (non-dim)",
+     "Note: The number of modules allowed in an enclosure is dependent on the loading of those modules, the enclosure type, and the ambient temperature. See the product manual for more details.",
+     "Communications",
+     "Cresnet Cresnet secondary mode",
+     "Connectors",
+     "NET (2) Paralleled 4-pin 3.5 mm detachable terminal blocks; Cresnet secondary port; The DIN-4DIMU4 is powered via Cresnet; An external power supply (such as the DIN‑PWS60 ) can be connected.",
+     "OVERRIDE (2) Paralleled 2-pin 3.5 mm detachable terminal blocks; Sensing input for external low-voltage contact closure; Activates override mode when a closure is present;",
+     "INPUT (1) 5-pin 3.5 mm terminal block (inputs 1-4, common); Digital inputs for wet/dry contact closures or 12–24VDC signals",
+     "LINE (4) Spring release connectors with pass‑through, black; Independent LINE input for each channel; Wire gauge: 12–28AWG (0.08 to 2.5 mm)",
+     "NEUTRAL (4) Spring release connectors with pass‑through, blue; Independent NEUTRAL input for each channel; Wire gauge: 12–28AWG (0.08 to 2.5 mm)",
+     "DIM (4) Spring release connectors with pass‑through, red; Independent DIM output for each channel; Wire gauge: 12–28AWG (0.08 to 2.5 mm)",
+     "Module to Module (2) Module to module connectors; Provides Cresnet and Override to connected modules; The DIN-4DIMU4 can receive power from a connected device.",
+     "Controls and Indicators",
+     "PWR (1) Green LED; Indicates Cresnet 24V is connected",
+     "NET (1) Amber LED; Indicates device is being polled by a control system over Cresnet",
+     "MODE (1) Push button used to enter and cycle through configuration modes; (1) RGB LED indicates configuration mode: White: Output Control Orange: Override Level Configuration Blue: Output Bridging Configuration Pink: Dim Mode Configuration Green: Digital Inputs Configuration",
+     "RESET (1) Recessed push button; Push to reset the DIN-4DIMU4 ; Press and hold for ten seconds to perform a factory restore.",
+     "LOAD (4) Push buttons; Nondimmable loads: Turn the associated output on and off; Dimmable loads: Tap to turn the associated output on and off with a one second fade time; Press and hold to cycle dim, raise/lower associated output; (4) RGB LEDs provide feedback depending on operation mode; These buttons and LEDs are also used for local setup.",
+     "Environmental",
+     "Local In-Cabinent Air Temperature 32° to 122°F (0° to 50°C)",
+     "Humidity 10% to 90% RH (noncondensing)",
+     "Heat Dissipation 18 BTU/hr @ 100V full loading (220VA x 4 @100V); 18 BTU/hr @ 120V full loading (260VA x 4 @120V); 23 BTU/hr @ 230V full loading (320VA x 4 @230V)",
+     "Construction",
+     "Enclosure Light gray polycarbonate housing with polycarbonate label overlay",
+     "Mounting 35 mm DIN EN 60715 rail mount",
+     "Dimensions",
+     "Height 3.70 in. (94 mm)",
+     "Width 4.17 in. (106 mm)",
+     "Depth 2.36 in. (60 mm)",
+     "Compliance",
+     "Regulatory Model: M202304002 ETL Listed for the United States and Canada to UL 60730-1. CE compliant for applicable European market requirements."
+    ],
+    "installation": [
+     "https://www.crestron.com/getmedia/1e423770-a666-4c09-9f74-2c239fc2f16b/mg_pi_din-4dimu4"
+    ],
+    "manual": [
+     "https://www.crestron.com/getmedia/9eac9402-8522-46f1-950a-2da68acc4c16/mg_pm_din-4dimu4",
+     "https://www.crestron.com/getmedia/1e423770-a666-4c09-9f74-2c239fc2f16b/mg_pi_din-4dimu4"
+    ],
+    "drawing_cad": [
+     "https://www.crestron.com/getmedia/e940719c-21c1-4883-92f4-e3471f3eace2/cf_cad_DIN-4DIMU4"
+    ],
+    "certificate": [],
+    "catalog": [],
+    "lifecycle": [],
+    "etim": []
+   },
+   "trace": {
+    "sku": [
+     "read ok"
+    ],
+    "factory_part_number": [
+     "read ok"
+    ],
+    "name": [
+     "read ok"
+    ],
+    "description": [
+     "read ok"
+    ],
+    "category": [
+     "read ok"
+    ],
+    "image": [
+     "read ok"
+    ],
+    "spec_sheet": [
+     "read ok"
+    ],
+    "specs": [
+     "read ok"
+    ],
+    "installation": [
+     "read ok"
+    ],
+    "manual": [
+     "read ok"
+    ],
+    "drawing_cad": [
+     "read ok"
+    ],
+    "certificate": [
+     "read FAIL no matching HTML value"
+    ],
+    "catalog": [
+     "read FAIL no matching HTML value"
+    ],
+    "lifecycle": [
+     "read FAIL no matching HTML value"
+    ],
+    "etim": [
+     "read FAIL no matching HTML value"
+    ]
+   },
+   "spec_source": {
+    "source": "linked_spec_sheet_unproven",
+    "url": "https://www.crestron.com/getmedia/36263b3e-b3d4-41e8-8b50-5d4743633fde/ss_DIN-4DIMU4"
+   }
+  },
+  {
+   "url": "https://www.crestron.com/Products/Catalog/Lighting-and-Environmental/Climate-Control/Thermostats/DIN-1TSTAT8",
+   "variant": "single_part",
+   "children_kind": null,
+   "fields": {
+    "sku": [
+     "DIN-1TSTAT8"
+    ],
+    "factory_part_number": [
+     "6508087"
+    ],
+    "name": [
+     "8-Zone Radiant Heat Thermostat, DIN Rail Mount"
+    ],
+    "description": [
+     "Provides a DIN-rail mountable thermostat for multizone radiant heating systems. Works with Crestron remote temperature sensors and integrates with a Crestron® control system via Cresnet®. Provides relay control of eight heat zone valves and one main valve. Rated 1/2 HP at 240V AC."
+    ],
+    "category": [
+     "Catalog",
+     "Lighting and Environmental",
+     "Climate Control",
+     "Thermostats"
+    ],
+    "image": [
+     "https://embed.widencdn.net/img/crestron/zwpqoammok/600x400px/master_photo_a-DIN-1TSTAT8_Front.png?c=0"
+    ],
+    "spec_sheet": [
+     "https://www.crestron.com/getmedia/50c50755-b23c-4510-9eba-e302d95458d6/ss_din-1tstat8"
+    ],
+    "specs": [
+     "Contact Rating",
+     "1/2 HP @ 240 Volts AC, 50/60 Hz per zone/channel; Provides eight SPDT heat zone valve control outputs and one SPDT main valve control output",
+     "Temperature Sensing",
+     "Measurement Range 0° to 43° C (32° to 110° F)",
+     "Temperature Tolerance ±0.5° C (±1° F) over full range; +0.1°/-0.4° C (±1° F) at room temperature",
+     "Setpoint Range (Heat Only) 3° to 32° C (38° to 90° F)",
+     "Failsafe Setpoint 20° C (68° F) factory default setting, user-adjustable from 5° to 20° C (41° to 68° F); the failsafe setpoint is used at install time prior to connection of a control system, and during runtime if the normal setpoint stored in memory gets corrupted; reverts to the normal setpoint once a value is received from the control system",
+     "Main Valve Delay 5 minutes factory setting, adjustable from 0 to 5 minutes",
+     "Communications",
+     "Cresnet Cresnet slave mode",
+     "Connections",
+     "1 – 8 (8 sets of 3) Captive screw terminals; Comprises (8) zone valve control outputs with isolated common (C), normally closed (NC), and normally open (NO) terminals; Each output provides one SPDT relay rated 1/2 HP @ 240 Volts AC, 50/60 Hz",
+     "MAIN (3) Captive screw terminals; Main valve control output with isolated common (C), normally closed (NC), and normally open (NO) terminals; Provides one SPDT relay rated 1/2 HP @ 240 Volts AC, 50/60 Hz",
+     "NET (2) 4-pin detachable terminal blocks; Cresnet slave port with hardwire parallel pass-through",
+     "TEMP SENSE 1 – 8 (8) 2-pin detachable terminal blocks; Comprised (8) zone temperature sensor inputs; Each input accepts one sensor, model CHVI-RTS-1G-SM-W , CHVI-RTS-1G-N-W , CHV-RTS , or CHV-RSS (sold separately); Requires a dedicated low-capacitance twisted pair wire per zone (<7 nF per run); Supports wire lengths of 76 m (250 ft) using CAT3 or 152 m (500 ft) using CAT5; Thermostat wire is not recommended, but may be used if necessary at lengths up to 30 m (100 ft); Refer to the DIN-1TSTAT8 Installation Guide, Doc. # 7950 , for additional wiring guidelines",
+     "Controls & Indicators",
+     "1 – 8 (8) Red LEDs and (8) pushbuttons, each button toggles the corresponding zone output on and off (press and hold 10 seconds for test call), each LED indicates the corresponding zone output is on (flashes with heat call, steady without heat call)",
+     "MAIN (1) Red LED and (1) pushbutton, button toggles the main output on and off when held 10 seconds, LED indicates the main output is on (flashes with heat call, steady without heat call)",
+     "SETUP (1) Recessed pushbutton and (1) red LED for Cresnet TSID (touch-settable ID)",
+     "PWR (1) Green LED, indicates device is powered via Cresnet",
+     "NET (1) Yellow LED, indicates Cresnet communication with the control system",
+     "RESET (1) Recessed pushbutton for hardware reset",
+     "Power",
+     "Cresnet Power Usage 6 Watts (250 mA @ 24 Volts DC)",
+     "Power Consumption <6 Watts",
+     "Construction",
+     "Housing Light gray polycarbonate housing with polycarbonate label overlay, UL94 V-0 rated",
+     "Mounting 35 mm DIN EN 60715 rail mount, DIN 43880 form factor for enclosures with 45 mm front panel cutout, occupies 9 DIN module spaces (162 mm)",
+     "Environmental",
+     "Temperature -18° to 43° C (0° to 110° F)",
+     "Humidity 10% to 90% RH (non-condensing)",
+     "Heat Dissipation 20 BTU/hr maximum",
+     "For indoor use only",
+     "Dimensions",
+     "Height 94 mm (3.68 in)",
+     "Width 161 mm (6.33 in)",
+     "Depth 60 mm (2.34 in)",
+     "Weight",
+     "395 g (13.9 oz)",
+     "Compliance",
+     "CE, IC, FCC Part 15 Class B digital device"
+    ],
+    "installation": [
+     "https://www.crestron.com/getmedia/b75c9f28-8184-449f-9db0-99bfc53bba3c/mg_pi_din-1tstat8"
+    ],
+    "manual": [
+     "https://www.crestron.com/getmedia/cff67781-de9c-483c-b86e-2d7158ce43e3/mg_pm_din-1tstst8",
+     "https://www.crestron.com/getmedia/b75c9f28-8184-449f-9db0-99bfc53bba3c/mg_pi_din-1tstat8"
+    ],
+    "drawing_cad": [
+     "https://www.crestron.com/getmedia/2232d56d-5004-4477-8509-3e2d7f0ef464/cf_cad_din-1tstat8"
+    ],
+    "certificate": [],
+    "catalog": [],
+    "lifecycle": [],
+    "etim": []
+   },
+   "trace": {
+    "sku": [
+     "read ok"
+    ],
+    "factory_part_number": [
+     "read ok"
+    ],
+    "name": [
+     "read ok"
+    ],
+    "description": [
+     "read ok"
+    ],
+    "category": [
+     "read ok"
+    ],
+    "image": [
+     "read ok"
+    ],
+    "spec_sheet": [
+     "read ok"
+    ],
+    "specs": [
+     "read ok"
+    ],
+    "installation": [
+     "read ok"
+    ],
+    "manual": [
+     "read ok"
+    ],
+    "drawing_cad": [
+     "read ok"
+    ],
+    "certificate": [
+     "read FAIL no matching HTML value"
+    ],
+    "catalog": [
+     "read FAIL no matching HTML value"
+    ],
+    "lifecycle": [
+     "read FAIL no matching HTML value"
+    ],
+    "etim": [
+     "read FAIL no matching HTML value"
+    ]
+   },
+   "spec_source": {
+    "source": "linked_spec_sheet_unproven",
+    "url": "https://www.crestron.com/getmedia/50c50755-b23c-4510-9eba-e302d95458d6/ss_din-1tstat8"
+   }
+  },
+  {
+   "url": "https://www.crestron.com/Products/Catalog/Lighting-and-Environmental/Zum-Wired-Lighting/Accessories/ZUMLINK-SPLTR-RJ45",
+   "variant": "single_part",
+   "children_kind": null,
+   "fields": {
+    "sku": [
+     "ZUMLINK-SPLTR-RJ45"
+    ],
+    "factory_part_number": [
+     "6512080"
+    ],
+    "name": [
+     "Zūm® Wired RJ‑45 Splitter"
+    ],
+    "description": [
+     "Zūm® Wired RJ-45 enables one CBL‑CAT5E‑ZUMLINK‑P cable to output two Zūm Link signals."
+    ],
+    "category": [
+     "Catalog",
+     "Lighting and Environmental",
+     "Zum Wired Lighting",
+     "Accessories"
+    ],
+    "image": [
+     "https://embed.widencdn.net/img/crestron/5frshilwng/600x400px/master_photo_a-ZUMLINK-SPLTR-RJ45.png?c=0"
+    ],
+    "spec_sheet": [
+     "https://www.crestron.com/getmedia/9a104cc2-bde5-4a87-aa2f-fc165aa92a4f/ss_ZUMLINK-SPLTR-RJ45"
+    ],
+    "specs": [
+     "Connectors",
+     "ZUM LINK (3) female RJ-45 Zūm Link connectors",
+     "Dimensions",
+     "Height 0.87 in. (22 mm)",
+     "Width 0.91 in. (23 mm)",
+     "Depth 1.34 in. (34 mm)"
+    ],
+    "installation": [
+     "https://www.crestron.com/getmedia/27c0013f-125e-4eca-84f9-64c3aab3f42a/mg_pi_zumlink-spltr-rj45"
+    ],
+    "manual": [
+     "https://www.crestron.com/getmedia/27c0013f-125e-4eca-84f9-64c3aab3f42a/mg_pi_zumlink-spltr-rj45",
+     "https://www.crestron.com/getmedia/bb3bd3fd-f896-440b-a42c-57d12d40495f/mg_pm_zum-wired"
+    ],
+    "drawing_cad": [
+     "https://www.crestron.com/getmedia/cff1df11-2725-4609-aa5d-d2b4730d601f/cf_cad_ZUMLINK-SPLTR-RJ45"
+    ],
+    "certificate": [],
+    "catalog": [],
+    "lifecycle": [],
+    "etim": []
+   },
+   "trace": {
+    "sku": [
+     "read ok"
+    ],
+    "factory_part_number": [
+     "read ok"
+    ],
+    "name": [
+     "read ok"
+    ],
+    "description": [
+     "read ok"
+    ],
+    "category": [
+     "read ok"
+    ],
+    "image": [
+     "read ok"
+    ],
+    "spec_sheet": [
+     "read ok"
+    ],
+    "specs": [
+     "read ok"
+    ],
+    "installation": [
+     "read ok"
+    ],
+    "manual": [
+     "read ok"
+    ],
+    "drawing_cad": [
+     "read ok"
+    ],
+    "certificate": [
+     "read FAIL no matching HTML value"
+    ],
+    "catalog": [
+     "read FAIL no matching HTML value"
+    ],
+    "lifecycle": [
+     "read FAIL no matching HTML value"
+    ],
+    "etim": [
+     "read FAIL no matching HTML value"
+    ]
+   },
+   "spec_source": {
+    "source": "linked_spec_sheet_unproven",
+    "url": "https://www.crestron.com/getmedia/9a104cc2-bde5-4a87-aa2f-fc165aa92a4f/ss_ZUMLINK-SPLTR-RJ45"
+   }
+  },
+  {
+   "url": "https://www.crestron.com/Products/Catalog/Lighting-and-Environmental/Locks/Door-Lock-Accessories/CLK-YL-AYRL200-SCKD-26",
+   "variant": "single_part",
+   "children_kind": null,
+   "fields": {
+    "sku": [
+     "CLK-YL-AYRL200-SCKD-26"
+    ],
+    "factory_part_number": [
+     "6506660"
+    ],
+    "name": [
+     "Replacement Cylinder for Yale® Lever Locks, Schlage® style, Chrome"
+    ],
+    "description": [
+     "The CLK-YL-AYRL Replacement Cylinders let you customize the CLK-YL-YRL220-CR and CLK-YL-YRL210-CR lever locks to be keyed-alike or keyed-different. The cylinders are offered in Kwikset® and Schlage® models, with a choice of polished brass or chrome finishes."
+    ],
+    "category": [
+     "Catalog",
+     "Lighting and Environmental",
+     "Locks",
+     "Door Lock Accessories"
+    ],
+    "image": [
+     "https://embed.widencdn.net/img/crestron/jtucqdvgpo/600x400px/master_photo_a-clk-yl-ayrl200.png?c=0"
+    ],
+    "spec_sheet": [
+     "https://www.crestron.com/specsheets/pdfhandler.ashx?action=generatedownload&modelnumbers=CLK-YL-AYRL200-SCKD-26"
+    ],
+    "specs": [
+     "Construction",
+     "Cylinder Finishes Polished brass (aka bright brass), US3 [1] , for lever locks with polished brass or oil-rubbed bronze finish; chrome, US26 [1] , for lever locks with satin nickel finish",
+     "Cylinder 5-Pin",
+     "Keyways Kwikset® KW1, or Schlage® SC1",
+     "Keying KD, Keyed Different [2] ; KA, Keyed Alike",
+     "Weight",
+     "1 lb (0.46 kg)",
+     "Compliance",
+     "Regulatory Model: CLK-YL"
+    ],
+    "installation": [],
+    "manual": [],
+    "drawing_cad": [],
+    "certificate": [],
+    "catalog": [],
+    "lifecycle": [],
+    "etim": []
+   },
+   "trace": {
+    "sku": [
+     "read ok"
+    ],
+    "factory_part_number": [
+     "read ok"
+    ],
+    "name": [
+     "read ok"
+    ],
+    "description": [
+     "read ok"
+    ],
+    "category": [
+     "read ok"
+    ],
+    "image": [
+     "read ok"
+    ],
+    "spec_sheet": [
+     "read ok"
+    ],
+    "specs": [
+     "read ok"
+    ],
+    "installation": [
+     "read FAIL no matching HTML value"
+    ],
+    "manual": [
+     "read FAIL no matching HTML value"
+    ],
+    "drawing_cad": [
+     "read FAIL no matching HTML value"
+    ],
+    "certificate": [
+     "read FAIL no matching HTML value"
+    ],
+    "catalog": [
+     "read FAIL no matching HTML value"
+    ],
+    "lifecycle": [
+     "read FAIL no matching HTML value"
+    ],
+    "etim": [
+     "read FAIL no matching HTML value"
+    ]
+   },
+   "spec_source": {
+    "source": "linked_spec_sheet_unproven",
+    "url": "https://www.crestron.com/specsheets/pdfhandler.ashx?action=generatedownload&modelnumbers=CLK-YL-AYRL200-SCKD-26"
+   }
+  },
+  {
+   "url": "https://www.crestron.com/Products/Catalog/Lighting-and-Environmental/Zum-Wireless-Lighting/Accessories/ZUMMESH-KP-BATT-LM-W",
+   "variant": "single_part",
+   "children_kind": null,
+   "fields": {
+    "sku": [
+     "ZUMMESH-KP-BATT-LM-W"
+    ],
+    "factory_part_number": [
+     "6510846"
+    ],
+    "name": [
+     "Adhesive Label for Glass Mounted Zūm™ Wireless Keypads, White"
+    ],
+    "description": [
+     "The ZUMMESH‑KP‑BATT‑LM conceals the back of a Zūm™  Wireless Keypad (ZUMMESH‑KP‑BATT) when it is mounted to a transparent glass  surface."
+    ],
+    "category": [
+     "Catalog",
+     "Lighting and Environmental",
+     "Zum Wireless Lighting",
+     "Accessories"
+    ],
+    "image": [
+     "https://embed.widencdn.net/img/crestron/uufqdsx83v/600x400px/master_photo_a-ZUMMESH-KP-BATT-LM-W_Front.png?c=0"
+    ],
+    "spec_sheet": [
+     "https://www.crestron.com/getmedia/c8a49f2a-56f8-4fa6-bd5f-f3e45dab7a40/ss_ZUMMESH-KP-BATT-LM"
+    ],
+    "specs": [
+     "Construction",
+     "Material Polycarbonate, white or black",
+     "Dimensions",
+     "Height 4.75 in. (121 mm)",
+     "Width 3.00 in. (76 mm)",
+     "Depth 0.01 in. (0.2 mm)",
+     "NOTE: To provide optimal coverage, the ZUMMESH‑KP‑BATT‑LM is 1/16 in. (1.59 mm) wider and taller than a FP-G1 series (not supplied) faceplate."
+    ],
+    "installation": [
+     "https://www.crestron.com/getmedia/be3950ba-a44a-40fa-8024-a72cbf3d3c10/mg_qs_zummesh-kp-batt-lm"
+    ],
+    "manual": [
+     "https://www.crestron.com/getmedia/be3950ba-a44a-40fa-8024-a72cbf3d3c10/mg_qs_zummesh-kp-batt-lm"
+    ],
+    "drawing_cad": [
+     "https://www.crestron.com/getmedia/d5991641-0939-46b3-ba0e-a5188f02c247/cf_cad_ZUMMESH-KP-BATT-LM"
+    ],
+    "certificate": [
+     "https://www.crestron.com/getmedia/f5d2b2ea-78dd-4e87-86b1-9b1d52ed665e/pc_1748-Final_AUS NZ declaration_Zummesh",
+     "https://www.crestron.com/getmedia/0dbce89e-61d5-490f-904c-3d0791a20ac9/pc_2275-IC_Certificate_of_Acceptance_5683C-ZUMKPBATT",
+     "https://www.crestron.com/getmedia/3bcbea1b-f865-41b4-b0b4-ce6b0032f305/pc_2241-NRTL_ZUMMESH-OL-PHOTOCELL-BATT",
+     "https://www.crestron.com/getmedia/20f37891-3f5c-4a03-84ea-e6840dbb1a3b/pc_2262-FCC_Certificate_EROZUMKPBATT",
+     "https://www.crestron.com/getmedia/5c773183-b587-453a-a61d-0e7538d626b9/pc_2608-China_SRRC_ZUMMESH-KPBATT"
+    ],
+    "catalog": [],
+    "lifecycle": [],
+    "etim": []
+   },
+   "trace": {
+    "sku": [
+     "read ok"
+    ],
+    "factory_part_number": [
+     "read ok"
+    ],
+    "name": [
+     "read ok"
+    ],
+    "description": [
+     "read ok"
+    ],
+    "category": [
+     "read ok"
+    ],
+    "image": [
+     "read ok"
+    ],
+    "spec_sheet": [
+     "read ok"
+    ],
+    "specs": [
+     "read ok"
+    ],
+    "installation": [
+     "read ok"
+    ],
+    "manual": [
+     "read ok"
+    ],
+    "drawing_cad": [
+     "read ok"
+    ],
+    "certificate": [
+     "read ok"
+    ],
+    "catalog": [
+     "read FAIL no matching HTML value"
+    ],
+    "lifecycle": [
+     "read FAIL no matching HTML value"
+    ],
+    "etim": [
+     "read FAIL no matching HTML value"
+    ]
+   },
+   "spec_source": {
+    "source": "linked_spec_sheet_unproven",
+    "url": "https://www.crestron.com/getmedia/c8a49f2a-56f8-4fa6-bd5f-f3e45dab7a40/ss_ZUMMESH-KP-BATT-LM"
+   }
+  },
+  {
+   "url": "https://www.crestron.com/Products/Catalog/Lighting-and-Environmental/Steinel-Products/Sensors/ZUMLINK-US-HALLWAY-DLS-RLY",
+   "variant": "single_part",
+   "children_kind": null,
+   "fields": {
+    "sku": [
+     "ZUMLINK-US-HALLWAY-DLS-RLY"
+    ],
+    "factory_part_number": [
+     "6511739"
+    ],
+    "name": [
+     "Ultrasonic Dual-Direction Hallway Presence Detector with Daylight Sensing, HVAC Control, and Link Communication for Zūm® Wired Lighting Control"
+    ],
+    "description": [
+     "STEINEL™ ultrasonic presence detector with Zūm® Link communication. Uses presence detection and daylight sensing to maximize energy savings. The linear bidirectional coverage pattern is engineered for hallways. Includes additional relays to control a relay-input capable device."
+    ],
+    "category": [
+     "Catalog",
+     "Lighting and Environmental",
+     "Steinel Products",
+     "Sensors"
+    ],
+    "image": [
+     "https://embed.widencdn.net/img/crestron/8ns9mohvdd/600x400px/master_photo_a-zumlink-us-hallway-dls-rly.png?c=0"
+    ],
+    "spec_sheet": [
+     "https://www.crestron.com/getmedia/fe9137d0-555d-4856-a29e-51ab8b6803d4/ss_ZUMLINK-US-HALLWAY-DLS_RLY"
+    ],
+    "specs": [
+     "Load Control",
+     "Control Output 1A @ 30VAC/VDC",
+     "Zūm Link Power Bus Requirements",
+     "Max Current Consumption 28 mA",
+     "Ultrasonic Detection",
+     "Sensing Bidirectional ultrasonic (40 kHz)",
+     "Coverage 6.5 x 65 ft linear",
+     "Detection Zones Maximum: 50 x 20 ft (1,000 sq ft)/ 15 x 6 m (90 sq m)",
+     "Minimum: 40 x 20 ft (800 sq ft)/ 12 x 6 m (72 sq m)",
+     "Light Level Setting 10-1000lux / 1-100 fc",
+     "Controls & Indicators",
+     "LED (3) Blue LEDs on the sensor head frontplate Flashes upon start up and when triggered to identify itself",
+     "Connections",
+     "ZUMLINK (2) RJ-45 orange ports; In-room Zūm Link device daisy-chaining; Maximum 750mA pass-through current including any internal power supply",
+     "Output Relays (Relay models only) (1) Green: Normally open (1) Blue: Normally closed (1) Red: Common",
+     "Environmental",
+     "Temperature 32° to 104°F (0° to 40°C)",
+     "Rating IP20 rated",
+     "Enclosure",
+     "Material Plastic",
+     "Mounting Mount directly in the ceiling, 4 in. square or round junction boxes (not included), or 3 in. mud rings (not included)",
+     "Dimensions",
+     "Height 4.73 in. (121 mm)",
+     "Width 4.73 in. (121 mm)",
+     "Depth 2.84 in. (72 mm)",
+     "Compliance",
+     "Regulatory Mode: M202111004 UL® Listed"
+    ],
+    "installation": [
+     "https://www.crestron.com/getmedia/44d79e28-e269-4bc8-8943-2d90e39ebe7e/mg_pi_zumlink-sensors"
+    ],
+    "manual": [
+     "https://www.crestron.com/getmedia/44d79e28-e269-4bc8-8943-2d90e39ebe7e/mg_pi_zumlink-sensors",
+     "https://www.crestron.com/getmedia/bb3bd3fd-f896-440b-a42c-57d12d40495f/mg_pm_zum-wired"
+    ],
+    "drawing_cad": [],
+    "certificate": [
+     "https://www.crestron.com/getmedia/2e743d48-e155-4555-b28c-7e69a1e9cbe3/pc_2233-NoA_ZUMLINK-IR-QUATTRO",
+     "https://www.crestron.com/getmedia/b5d3e03a-965a-4489-b1b4-d1c71d3eaee0/pc_2232-Steinel_-_M202111001_-_4789842439_-_UL2043_Fire_Report",
+     "https://www.crestron.com/getmedia/c8b4fc38-08c7-4bcd-a277-539227737ec7/pc_2234-Steinel_-_Zumlink_Backplane_relay_-_4789963255_-_UL2043_Report-_June_2021",
+     "https://www.crestron.com/getmedia/e23aa5f2-ab5d-4d6d-9acf-5ca3f584995e/CB_Cert_ZUMLINK-IR-QUATTRO",
+     "https://www.crestron.com/getmedia/614bfb2c-c60e-4a90-bea1-bbc51c76bd0d/KCC_Cert_ZUMLINK-IR-QUATTRO",
+     "https://www.crestron.com/getmedia/e6650a40-28c9-42fc-b8e0-756d11bacab0/ML_NRTL_Cert_ZUMLINK-IR-QUATTRO"
+    ],
+    "catalog": [],
+    "lifecycle": [],
+    "etim": []
+   },
+   "trace": {
+    "sku": [
+     "read ok"
+    ],
+    "factory_part_number": [
+     "read ok"
+    ],
+    "name": [
+     "read ok"
+    ],
+    "description": [
+     "read ok"
+    ],
+    "category": [
+     "read ok"
+    ],
+    "image": [
+     "read ok"
+    ],
+    "spec_sheet": [
+     "read ok"
+    ],
+    "specs": [
+     "read ok"
+    ],
+    "installation": [
+     "read ok"
+    ],
+    "manual": [
+     "read ok"
+    ],
+    "drawing_cad": [
+     "read FAIL no matching HTML value"
+    ],
+    "certificate": [
+     "read ok"
+    ],
+    "catalog": [
+     "read FAIL no matching HTML value"
+    ],
+    "lifecycle": [
+     "read FAIL no matching HTML value"
+    ],
+    "etim": [
+     "read FAIL no matching HTML value"
+    ]
+   },
+   "spec_source": {
+    "source": "linked_spec_sheet_unproven",
+    "url": "https://www.crestron.com/getmedia/fe9137d0-555d-4856-a29e-51ab8b6803d4/ss_ZUMLINK-US-HALLWAY-DLS_RLY"
+   }
+  },
+  {
+   "url": "https://www.crestron.com/Products/Catalog/Lighting-and-Environmental/Zum-Wireless-Lighting/Control/ZUMNET-GATEWAY",
+   "variant": "single_part",
+   "children_kind": null,
+   "fields": {
+    "sku": [
+     "ZUMNET-GATEWAY"
+    ],
+    "factory_part_number": [
+     "6508255"
+    ],
+    "name": [
+     "Zūm® Net Wireless Gateway for Zūm Light Control System"
+    ],
+    "description": [
+     "Enables wireless communication between a Zūm Floor Hub and a network of Zūm Network Bridges."
+    ],
+    "category": [
+     "Catalog",
+     "Lighting and Environmental",
+     "Zum Wireless Lighting",
+     "Control"
+    ],
+    "image": [
+     "https://embed.widencdn.net/img/crestron/x088dzltg4/600x400px/master_photo_a-ZUMNET-GATEWAY.png?c=0"
+    ],
+    "spec_sheet": [
+     "https://www.crestron.com/getmedia/48cff410-da6f-4a70-aa87-4711bb9c3dd4/ss_ZUMNET-GATEWAY"
+    ],
+    "specs": [
+     "Supported Devices",
+     "Zūm Net Devices Supports Crestron Zūm Net wireless devices only 2",
+     "Maximum Devices Allowed Supports up to 50 Zūm Network Bridges per Zūm Net Gateway 2",
+     "Wireless Communications",
+     "RF Transceiver Zūm Net 2-way RF, 2.4 GHz ISM Channels 15, 20, 25, or 26 (channel auto-selected), IEEE 802.15.4 compliant",
+     "Range 100 ft (31 m) to nearest Zūm Net mesh network device(s), subject to site-specific conditions and individual device capabilities, range between floors or ceilings is limited to one level 2",
+     "Wired Communications",
+     "Ethernet 10/100 Mbps, auto-switching, auto-negotiating, auto-discovery, full/half duplex, DHCP, IEEE 802.3at Type 1 compliant",
+     "USB USB device port for setup",
+     "Controls & Indicators",
+     "PWR (1) Green LED, indicates operating power supplied via PoE or 24VDC",
+     "ACT (1) Green LED, indicates wireless RX and TX data activity",
+     "ACQUIRE (1) Recessed pushbutton with red LED, used to set up connections with wireless devices",
+     "SETUP (1) Recessed pushbutton with red LED, used to set up connection with the Zūm Hub via Ethernet",
+     "RESET (1) Recessed pushbutton, for hardware reset",
+     "LANPoE (1) Green and (1) Amber LEDs, green indicates Ethernet link status, amber indicates Ethernet activity",
+     "Connectors",
+     "ANTENNA (1) Connection for supplied antenna",
+     "COMPUTER (1) Micro‑B USB connector, female; Computer console port, for installer use only; 6 ft (2.83 m) Micro-B to A USB cable included",
+     "G (1) 4‑40 screw; Chassis ground lug",
+     "24VDC 0/75A (1) 2.1 x 5.5 mm DC power connector; 24VDC power input; PW-2407WU power pack sold separately",
+     "LAN PoE (1) 8‑pin RJ‑45 connector, female; 10Base‑T/100Base‑TX Ethernet port; Power over Ethernet compliant",
+     "Power",
+     "Power over Ethernet IEEE 802.3at Type 1 (802.3af compatible) Class 1 (3.84 W) PoE Powered Device",
+     "Power Pack 0.75 A (minimum) at 24VDC; 100‑240VAC, 50/60 Hz power pack, model PW‑2407WU sold separately",
+     "Power Consumption 2.1 W typical",
+     "Environmental",
+     "Temperature 41° to 104° F (5° to 40° C)",
+     "Humidity 10% to 90% RH (noncondensing)",
+     "Heat Dissipation 7 BTU/hr",
+     "Construction",
+     "Enclosure IFE small form factor, black and blue plastic",
+     "Mounting Freestanding, surface mount, or 35 mm DIN EN 60715 rail mount; Occupies 8 DIN module spaces (144 mm); Surface/DIN rail mounting bracket included, optional rack mount and pole mount kits sold separately",
+     "Dimensions",
+     "Height 1.35 in. (35 mm); 1.77 in. (45mm) with bracket;",
+     "Width 5.04 in. (128 mm); 5.36 in. (137 mm) with bracket;",
+     "Depth 5.20 in. (133 mm);",
+     "Weight",
+     "8.9 oz (253 g) without bracket",
+     "Compliance",
+     "IC, FCC Part 15 Class B digital service"
+    ],
+    "installation": [
+     "https://www.crestron.com/getmedia/6ce7b4b3-0d10-43da-8d52-9b207e97b687/mg_pi_zumnet-gateway",
+     "https://www.crestron.com/getmedia/2f814ed3-5d9e-4916-a149-ea04a611d01b/mg_qs_zumnet-gateway"
+    ],
+    "manual": [
+     "https://www.crestron.com/getmedia/a587360c-0706-4897-b175-b1f33b77a9c2/mg_sg_zum",
+     "https://www.crestron.com/getmedia/6ce7b4b3-0d10-43da-8d52-9b207e97b687/mg_pi_zumnet-gateway",
+     "https://www.crestron.com/getmedia/2f814ed3-5d9e-4916-a149-ea04a611d01b/mg_qs_zumnet-gateway",
+     "https://www.crestron.com/getmedia/4292ddca-5063-4b79-8d61-9b29fbb425eb/mg_sr_ip-guidelines-for-the-it-professional",
+     "https://www.crestron.com/getmedia/3b3588d1-9356-4d4b-a2df-b3ac1c6fff14/mg_bp_installation_setup_crestron_rf_products"
+    ],
+    "drawing_cad": [
+     "https://www.crestron.com/getmedia/ab282d4d-7997-4428-a97b-2759fdcca14c/cf_cad_zumnet-gateway"
+    ],
+    "certificate": [
+     "https://www.crestron.com/getmedia/657f1185-5632-4b7b-9c71-8dd2538887e4/pc_1805-NRTL_Safety_Cert_ZUMNET-GATEWAY_UL"
+    ],
+    "catalog": [
+     "https://www.crestron.com/getmedia/a8620a19-d433-4853-be13-5d3a51030fac/pb_zum_sell_sheet"
+    ],
+    "lifecycle": [],
+    "etim": []
+   },
+   "trace": {
+    "sku": [
+     "read ok"
+    ],
+    "factory_part_number": [
+     "read ok"
+    ],
+    "name": [
+     "read ok"
+    ],
+    "description": [
+     "read ok"
+    ],
+    "category": [
+     "read ok"
+    ],
+    "image": [
+     "read ok"
+    ],
+    "spec_sheet": [
+     "read ok"
+    ],
+    "specs": [
+     "read ok"
+    ],
+    "installation": [
+     "read ok"
+    ],
+    "manual": [
+     "read ok"
+    ],
+    "drawing_cad": [
+     "read ok"
+    ],
+    "certificate": [
+     "read ok"
+    ],
+    "catalog": [
+     "read ok"
+    ],
+    "lifecycle": [
+     "read FAIL no matching HTML value"
+    ],
+    "etim": [
+     "read FAIL no matching HTML value"
+    ]
+   },
+   "spec_source": {
+    "source": "linked_spec_sheet_unproven",
+    "url": "https://www.crestron.com/getmedia/48cff410-da6f-4a70-aa87-4711bb9c3dd4/ss_ZUMNET-GATEWAY"
+   }
+  },
+  {
+   "url": "https://www.crestron.com/Products/Catalog/Lighting-and-Environmental/Climate-Control/Thermostat-Accessories/CHV-RSS",
+   "variant": "single_part",
+   "children_kind": null,
+   "fields": {
+    "sku": [
+     "CHV-RSS"
+    ],
+    "factory_part_number": [
+     "6500593"
+    ],
+    "name": [
+     "Remote Slab Sensor and Outdoor Temperature Sensor"
+    ],
+    "description": [
+     "The CHV-RSS is a remote temperature sensor designed for use with select Crestron ® thermostats. Ideally suited for concrete slab, under floor, or any outdoor installation, the CHV-RSS is an extremely accurate temperature sensor potted within a rugged, waterproof stainless steel sleeve."
+    ],
+    "category": [
+     "Catalog",
+     "Lighting and Environmental",
+     "Climate Control",
+     "Thermostat Accessories"
+    ],
+    "image": [
+     "https://embed.widencdn.net/img/crestron/b7jjlo1jhg/600x400px/master_photo_a-chv-rss.png?c=0"
+    ],
+    "spec_sheet": [
+     "https://www.crestron.com/getmedia/cdd5fa40-54cc-48ea-9926-663e4d711cf7/ss_chv-rss_1"
+    ],
+    "specs": [
+     "Measurement Range",
+     "Indoor Temperature 0° to 110°F (-18° to 43°C)",
+     "Outdoor Temperature -40º to 170º F (-40º to 77 º C)",
+     "Accuracy ±1°F (±0.5°C)",
+     "Temperature Tolerance",
+     "Over Full Range ±1ºF (±0.5ºC)",
+     "At Room Temperatures ±1ºF (+0.1/-0.4ºC)",
+     "Connection",
+     "20 ft (6 m) twisted-pair pigtail; Non-polarized connection to remote sensor input of CHV-TSTAT , CHV-THSTAT , CHV-TSTATEX , CHV-TSTATEX-FCU , HZ-THSTAT , DIN-THSTAT , or DIN-1TSTAT8 ; Maximum Cable Length: CAT 6 UTP cable can be run up to 500ft (152m). CAT 6 STP cable can be run up to 250ft (76m). When using CAT 6 STP, connect the shield to ground or to the temperature sensor common connection at the thermostat. Leave the shield unconnected at the sensor.",
+     "Enclosure",
+     "Cylindrical stainless steel",
+     "Dimensions",
+     "Diameter 0.32 in (8 mm)",
+     "Depth 2.75 in (70 mm)"
+    ],
+    "installation": [
+     "https://www.crestron.com/getmedia/56e70a04-5a2f-43bc-a6ac-122f835168be/mg_ig_chv-rss_1"
+    ],
+    "manual": [
+     "https://www.crestron.com/getmedia/56e70a04-5a2f-43bc-a6ac-122f835168be/mg_ig_chv-rss_1"
+    ],
+    "drawing_cad": [
+     "https://www.crestron.com/getmedia/f56a696b-4e5b-4ffe-a21e-a5cfa5ba5288/cf_cad_chv-rss_1"
+    ],
+    "certificate": [],
+    "catalog": [
+     "https://www.crestron.com/getmedia/734a2fde-222f-47f5-8848-307c25242b6b/cs_Cave_1"
+    ],
+    "lifecycle": [],
+    "etim": []
+   },
+   "trace": {
+    "sku": [
+     "read ok"
+    ],
+    "factory_part_number": [
+     "read ok"
+    ],
+    "name": [
+     "read ok"
+    ],
+    "description": [
+     "read ok"
+    ],
+    "category": [
+     "read ok"
+    ],
+    "image": [
+     "read ok"
+    ],
+    "spec_sheet": [
+     "read ok"
+    ],
+    "specs": [
+     "read ok"
+    ],
+    "installation": [
+     "read ok"
+    ],
+    "manual": [
+     "read ok"
+    ],
+    "drawing_cad": [
+     "read ok"
+    ],
+    "certificate": [
+     "read FAIL no matching HTML value"
+    ],
+    "catalog": [
+     "read ok"
+    ],
+    "lifecycle": [
+     "read FAIL no matching HTML value"
+    ],
+    "etim": [
+     "read FAIL no matching HTML value"
+    ]
+   },
+   "spec_source": {
+    "source": "linked_spec_sheet_unproven",
+    "url": "https://www.crestron.com/getmedia/cdd5fa40-54cc-48ea-9926-663e4d711cf7/ss_chv-rss_1"
+   }
+  },
+  {
+   "url": "https://www.crestron.com/Products/Catalog/Lighting-and-Environmental/Zum-Wireless-Lighting/Keypads/ZUMMESH-KP10B-B-S",
+   "variant": "single_part",
+   "children_kind": null,
+   "fields": {
+    "sku": [
+     "ZUMMESH-KP10B-B-S"
+    ],
+    "factory_part_number": [
+     "6508024"
+    ],
+    "name": [
+     "Zum™ Wireless Keypad, 4-Button, 100-277V, Black Smooth"
+    ],
+    "description": [
+     "An AC-powered wireless keypad for controlling Zūm™ J-Box Load Controllers. Faceplate sold separately."
+    ],
+    "category": [
+     "Catalog",
+     "Lighting and Environmental",
+     "Zum Wireless Lighting",
+     "Keypads"
+    ],
+    "image": [
+     "https://embed.widencdn.net/img/crestron/b4uvplpe7v/600x400px/master_photo_a-ZUMMESH-KP.png?c=0"
+    ],
+    "spec_sheet": [
+     "https://www.crestron.com/getmedia/9e88acfe-6092-4ae3-af93-c142b0884c07/ss_zummesh-kp_1"
+    ],
+    "specs": [
+     "Wireless Communications",
+     "RF Transceiver Zūm Mesh 2-way RF, 2.4 GHz ISM Channels 15, 20, 25, or 26 (channel auto-selected), IEEE 802.15.4 compliant",
+     "Range 50 ft (15 m) to nearest peer-to-peer mesh network device(s), subject to site-specific conditions and individual device capabilities [2]",
+     "Note: A maximum of 32 Zūm Mesh wireless devices is permitted per room.",
+     "Controls & Indicators",
+     "Switch (-KP10A models) (1) 3-Position rocker switch (spring return to center); press up to recall the Scene 1 preset (switched loads on and dimmed loads at their saved preset dim levels [default=90%]), press down to turn all lighting loads off, press and hold up or down to raise or lower the dimming level for all dimmable lighting loads; also used for creating a preset, room setup, and factory reset",
+     "Buttons (-KP10B models) ON: Press to recall the Scene 1 preset (switched loads on and dimmed loads at their saved preset dim levels [default=90%]), press and hold to raise the dimming level for all dimmable lighting loads; SCENE 2: Press to recall the Scene 2 preset (switched loads on and dimmed loads at their saved preset dim levels [default=50%]), press and hold to save a new Scene 2 preset; SCENE 3: Press to recall the Scene 3 preset (switched loads on and dimmed loads at their saved preset dim levels [default=10%]), press and hold to save a new Scene 3 preset; OFF: Press to turn all loads off, press and hold to lower the dimming level for all dimmable lighting loads; Buttons are also used for creating presets, room setup, and factory reset",
+     "Feedback (1) Green LED, indicates a button press; also used for creating presets, room setup, and factory reset",
+     "Connections",
+     "Hot (1) 16 AWG Class 1 flying lead, black, line power input",
+     "Neutral (1) 16 AWG Class 1 flying leads, white, neutral",
+     "Ground (1) 16 AWG Class 1 flying lead, green, ground",
+     "Power",
+     "Line Power 100-277 Volts AC, 50/60 Hz",
+     "Environmental",
+     "Temperature 32° to 104° F (0° to 40° C)",
+     "Humidity 10% to 90% RH (non-condensing)",
+     "Construction",
+     "Composition Plastic housing and front face with metal bracket",
+     "Mounting Mounts in a 1-gang (or larger) 3-1/2 inch (89 mm) deep electrical box (not included)",
+     "Faceplate Requires a decorator-style faceplate (sold separately)",
+     "Dimensions",
+     "Height 4.13 in (105 mm)",
+     "Width 1.75 in (45 mm)",
+     "Depth 1.80 in (46 mm)",
+     "Weight",
+     "5 oz (142 g)",
+     "Compliance",
+     "UL Listed for US & Canada, IC, FCC Part 15 Class A digital device, UL 916, CEC Title 24 [3] , ASHRAE 90.1 [4] , IECC [5]"
+    ],
+    "installation": [
+     "https://www.crestron.com/getmedia/a8467844-13db-45a7-9750-7d6dab312152/mg_ig_zummesh-kp"
+    ],
+    "manual": [
+     "https://www.crestron.com/getmedia/a8467844-13db-45a7-9750-7d6dab312152/mg_ig_zummesh-kp",
+     "https://www.crestron.com/getmedia/a587360c-0706-4897-b175-b1f33b77a9c2/mg_sg_zum",
+     "https://www.crestron.com/getmedia/3b3588d1-9356-4d4b-a2df-b3ac1c6fff14/mg_bp_installation_setup_crestron_rf_products",
+     "https://www.crestron.com/getmedia/7bb26083-2624-4566-85d0-1f5f6abcd6e0/mg_eos_ZUMMESH_BLACK_PEOS_Notice"
+    ],
+    "drawing_cad": [
+     "https://www.crestron.com/getmedia/ebf5590e-4f73-4283-a1a0-fb3db3e4e243/cf_cad_zummesh-kp10a_1",
+     "https://www.crestron.com/getmedia/a49a7966-8c4d-41ed-ae25-1e52ee5be37f/cf_cad_zummesh-kp10b_1"
+    ],
+    "certificate": [
+     "https://www.crestron.com/getmedia/da1147f6-af00-4d2c-b46e-fcd9eca146b8/pc_1728-NRTL_Safety_Cert_ZUMMESH-5A-LV-x-x_UL"
+    ],
+    "catalog": [
+     "https://www.crestron.com/getmedia/a8620a19-d433-4853-be13-5d3a51030fac/pb_zum_sell_sheet"
+    ],
+    "lifecycle": [
+     "Discontinued"
+    ],
+    "etim": []
+   },
+   "trace": {
+    "sku": [
+     "read ok"
+    ],
+    "factory_part_number": [
+     "read ok"
+    ],
+    "name": [
+     "read ok"
+    ],
+    "description": [
+     "read ok"
+    ],
+    "category": [
+     "read ok"
+    ],
+    "image": [
+     "read ok"
+    ],
+    "spec_sheet": [
+     "read ok"
+    ],
+    "specs": [
+     "read ok"
+    ],
+    "installation": [
+     "read ok"
+    ],
+    "manual": [
+     "read ok"
+    ],
+    "drawing_cad": [
+     "read ok"
+    ],
+    "certificate": [
+     "read ok"
+    ],
+    "catalog": [
+     "read ok"
+    ],
+    "lifecycle": [
+     "read ok"
+    ],
+    "etim": [
+     "read FAIL no matching HTML value"
+    ]
+   },
+   "spec_source": {
+    "source": "linked_spec_sheet_unproven",
+    "url": "https://www.crestron.com/getmedia/9e88acfe-6092-4ae3-af93-c142b0884c07/ss_zummesh-kp_1"
+   }
+  },
+  {
+   "url": "https://www.crestron.com/Products/Catalog/Lighting-and-Environmental/Integrated-Lighting-Systems/Accessories/GLA-ISP-4R-DC-RJ45A",
+   "variant": "single_part",
+   "children_kind": null,
+   "fields": {
+    "sku": [
+     "GLA-ISP-4R-DC-RJ45A"
+    ],
+    "factory_part_number": [
+     "6511404"
+    ],
+    "name": [
+     "DMX Splitter, 4 Outputs, RJ-45 Connections"
+    ],
+    "description": [],
+    "category": [
+     "Catalog",
+     "Lighting and Environmental",
+     "Integrated Lighting Systems",
+     "Accessories"
+    ],
+    "image": [],
+    "spec_sheet": [
+     "https://www.crestron.com/specsheets/pdfhandler.ashx?action=generatedownload&modelnumbers=GLA-ISP-4R-DC-RJ45A"
+    ],
+    "specs": [],
+    "installation": [],
+    "manual": [],
+    "drawing_cad": [],
+    "certificate": [],
+    "catalog": [],
+    "lifecycle": [],
+    "etim": []
+   },
+   "trace": {
+    "sku": [
+     "read ok"
+    ],
+    "factory_part_number": [
+     "read ok"
+    ],
+    "name": [
+     "read ok"
+    ],
+    "description": [
+     "read FAIL no matching HTML value"
+    ],
+    "category": [
+     "read ok"
+    ],
+    "image": [
+     "read FAIL no matching HTML value"
+    ],
+    "spec_sheet": [
+     "read ok"
+    ],
+    "specs": [
+     "read FAIL no matching HTML value"
+    ],
+    "installation": [
+     "read FAIL no matching HTML value"
+    ],
+    "manual": [
+     "read FAIL no matching HTML value"
+    ],
+    "drawing_cad": [
+     "read FAIL no matching HTML value"
+    ],
+    "certificate": [
+     "read FAIL no matching HTML value"
+    ],
+    "catalog": [
+     "read FAIL no matching HTML value"
+    ],
+    "lifecycle": [
+     "read FAIL no matching HTML value"
+    ],
+    "etim": [
+     "read FAIL no matching HTML value"
+    ]
+   },
+   "spec_source": {
+    "source": "linked_spec_sheet_unproven",
+    "url": "https://www.crestron.com/specsheets/pdfhandler.ashx?action=generatedownload&modelnumbers=GLA-ISP-4R-DC-RJ45A"
+   }
+  },
+  {
+   "url": "https://www.crestron.com/Products/Catalog/Lighting-and-Environmental/Integrated-Lighting-Systems/SpaceBuilder/CL-SPACEBUILDER-CAEN-FT",
+   "variant": "single_part",
+   "children_kind": null,
+   "fields": {
+    "sku": [
+     "CL-SPACEBUILDER-CAEN-FT"
+    ],
+    "factory_part_number": [
+     "6510932"
+    ],
+    "name": [
+     "SpaceBuilder® System - CAEN FT"
+    ],
+    "description": [
+     "The Crestron® CL‑SPACEBUILDER‑CAEN‑FT SpaceBuilder® system is ideal for spaces where distributed or wireless controls are not appropriate. CL‑SPACEBUILDER‑CAEN‑FT is great for spaces that do not have accessible ceilings such as auditoriums, warehouses, sports venues, and large parking structures. The CL‑SPACEBUILDER‑CAEN‑FT is a quickly configured and shipped feed‑through panel solution that supports all analog dimming loads. Configure and order the CL‑SPACEBUILDER‑CAEN‑FT SpaceBuilder® system at www.crestron.com/spacebuilder ."
+    ],
+    "category": [
+     "Catalog",
+     "Lighting and Environmental",
+     "Integrated Lighting Systems",
+     "SpaceBuilder"
+    ],
+    "image": [
+     "https://embed.widencdn.net/img/crestron/ye3kg0tm2i/600x400px/master_photo_a-CL-SPACEBUILDER-CAEN-FT_Front.png?c=0"
+    ],
+    "spec_sheet": [
+     "https://www.crestron.com/getmedia/f7878e29-b66a-454d-9172-e7cd09f3a8cd/ss_CL-SPCEBUILDER-CAEN-FT"
+    ],
+    "specs": [
+     "Enclosures",
+     "CAEN-4X1 Refer to the CAEN‑4X1 product page for specifications.",
+     "CAEN-7X1 Refer to the CAEN‑7X1 product page for specifications.",
+     "Dimming Modules",
+     "GL-CAEN-2DIM8 KIT Refer to the GL‑CAEN‑2DIM8 KIT product page for specifications.",
+     "GL-CAEN-2DIMFLV8 KIT Refer to the GL‑CAEN‑2DIMFLV8 KIT product page for specifications.",
+     "GL-CAEN-2DIMFLV8-277 KIT Refer to the GL‑CAEN‑2DIMFLV8‑277 KIT product page for specifications.",
+     "GL-CAEN-2DIMU8 KIT Refer to the GL‑CAEN‑2DIMU8 KIT product page for specifications.",
+     "GL-CAEN-2DIMU8-277 KIT Refer to the GL‑CAEN‑2DIMU8‑277 KIT product page for specifications.",
+     "Switching Modules",
+     "GL-CAEN-4HSW4 KIT Refer to the GL‑CAEN‑4HSW4 KIT product page for specifications.",
+     "Control System Processor",
+     "DIN-AP4 Refer to the DIN‑AP4 product page for specifications.",
+     "Ethernet Uplink",
+     "DIN-CENCN-2-POE Refer to the DIN‑CENCN‑2-POE product page for specifications.",
+     "Power Supply",
+     "DIN-PWS60 Refer to the DIN‑PWS60 product page for specifications.",
+     "Circuit Breakers",
+     "This feed-through cabinet does not have over-current protection breakers.",
+     "Construction",
+     "Enclosure NEMA 1 metal enclosure suitable for installation in plenum air-handling spaces.",
+     "Environmental",
+     "Temperature 32° to 104°F (0° to 40°C)",
+     "Humidity 10% to 90% RH (noncondensing)",
+     "Dimensions",
+     "CAEN-4X1",
+     "Height 38.25 in. (972 mm)",
+     "Width 14.38 in. (365 mm)",
+     "Depth 4.00 in. (102 mm)",
+     "CAEN-7X1",
+     "Height 62.00 in. (1,575 mm)",
+     "Assembly",
+     "The individual components may also be ordered and shipped unassembled, requiring on-site assembly and any applicable certifications and inspections.",
+     "Compliance",
+     "Regulatory Model: CL-SPACEBUILDER ETL Listed for the United States and Canada under UL 50 and CSA C22.2 No. 94.1. Fully assembled enclosures manufactured in Crestron's ETL-certified panel shop are listed under UL 508A and CSA C22.2 No. 286."
+    ],
+    "installation": [],
+    "manual": [],
+    "drawing_cad": [],
+    "certificate": [],
+    "catalog": [],
+    "lifecycle": [],
+    "etim": []
+   },
+   "trace": {
+    "sku": [
+     "read ok"
+    ],
+    "factory_part_number": [
+     "read ok"
+    ],
+    "name": [
+     "read ok"
+    ],
+    "description": [
+     "read ok"
+    ],
+    "category": [
+     "read ok"
+    ],
+    "image": [
+     "read ok"
+    ],
+    "spec_sheet": [
+     "read ok"
+    ],
+    "specs": [
+     "read ok"
+    ],
+    "installation": [
+     "read FAIL no matching HTML value"
+    ],
+    "manual": [
+     "read FAIL no matching HTML value"
+    ],
+    "drawing_cad": [
+     "read FAIL no matching HTML value"
+    ],
+    "certificate": [
+     "read FAIL no matching HTML value"
+    ],
+    "catalog": [
+     "read FAIL no matching HTML value"
+    ],
+    "lifecycle": [
+     "read FAIL no matching HTML value"
+    ],
+    "etim": [
+     "read FAIL no matching HTML value"
+    ]
+   },
+   "spec_source": {
+    "source": "linked_spec_sheet_unproven",
+    "url": "https://www.crestron.com/getmedia/f7878e29-b66a-454d-9172-e7cd09f3a8cd/ss_CL-SPCEBUILDER-CAEN-FT"
+   }
+  },
+  {
+   "url": "https://www.crestron.com/Products/Catalog/Control-and-Management/Cloud-Management/Licenses/SW-XIOC",
+   "variant": "single_part",
+   "children_kind": null,
+   "fields": {
+    "sku": [
+     "SW-XIOC"
+    ],
+    "factory_part_number": [],
+    "name": [
+     "XiO Cloud® Provisioning and Management Service, Free XiO Cloud Subscription"
+    ],
+    "description": [
+     "The XiO Cloud® service is Crestron’s unifying IoT (Internet of Things) based platform for remotely provisioning, monitoring, and configuring Crestron devices across an enterprise or an entire client base. Supports a direct device‑to‑cloud connection via the Microsoft® Azure® software IoT Hub or a single sign-on (SSO) identity provider without requiring any additional hardware. The free XiO Cloud subscription allows enterprises to provision, monitor, and manage Crestron devices across virtual rooms and desks that represent their physical spaces. It also provides support for user management, cloud activity logs, alerts, and file libraries, as well as some limited dashboard and API functionality. The free XiO Cloud subscription requires an XiO Cloud account registration."
+    ],
+    "category": [
+     "Catalog",
+     "Control and Management",
+     "Cloud Management",
+     "Licenses"
+    ],
+    "image": [
+     "https://embed.widencdn.net/img/crestron/glaazwofvl/600x400px/master-photo_a-Logo_XiO_Cloud_free-tier.jpg?c=0"
+    ],
+    "spec_sheet": [
+     "https://www.crestron.com/getmedia/d60920b8-d4d8-44ab-861b-c4bb169c67d7/ss_SW-XIOC"
+    ],
+    "specs": [
+     "Cloud-Based Service",
+     "No Special Ports or Permissions Required XiO Cloud® service requires no special ports or permissions to deploy on an enterprise network.",
+     "Real-Time Communication XiO Cloud is able to communicate with devices in real time in both directions.",
+     "Global Service with Local Redundancy XiO Cloud is a worldwide service that is available globally but with local performance and redundancy. Global availability is subject to regulatory and other availability requirements.",
+     "Multitenant Hyperscale Cloud XiO Cloud is able to communicate with devices in real time in both directions.",
+     "Real-Time Communication XiO Cloud is a multitenant hyperscale cloud, which allows an enterprise to deploy thousands of devices within minutes from any location at any time.",
+     "Firmware",
+     "Update Firmware Firmware on one or more devices can be updated from XiO Cloud by selecting the desired firmware version.",
+     "Schedule Updates Firmware updates can be scheduled for a future date and time.",
+     "Device Configuration and Management",
+     "Configure Device Settings Settings for a device can be configured in the cloud even before the device hardware is received.",
+     "Configure Settings for Multiple Devices Settings for a group of devices can be configured in the cloud, allowing common settings to be configured only once instead of repeating the update on each device.",
+     "License Management Licenses for device features can be added, removed, or transferred between devices.",
+     "Remote Restart One device or a group of devices can be restarted via the cloud interface.",
+     "Load and Manage Control System Programs Compiled programs can be added to a program library then loaded to a control system. Version management functions allow all devices to be updated to the newest version or rolled back to a previous version of the program code.",
+     "File Libraries Upload and manage files, images, and EDIDs that can be configured for all applicable devices in an account.",
+     "Monitoring",
+     "Activity Log Every change made via the cloud is logged for auditing, including when the change was made, who made the change, and the nature of the change.",
+     "User Management",
+     "Locally-Provisioned Users Users can be created and removed within the XiO Cloud service.",
+     "Role-Based Access Users can be given different levels of access based on the group of devices, including read only, read/write, and administrator access levels.",
+     "Hide Groups from Users Device groups may be hidden from certain users so that only the appropriate users have access to specific devices within an enterprise.",
+     "Single Sign-On XiO Cloud can be integrated with common SSO services such as Microsoft® Active Directory® and Okta® services for single sign-on using corporate credentials.",
+     "Inventory",
+     "Claim Single Device Devices are added to XiO Cloud for management by providing the MAC address and serial number of the device. Supported Crestron devices can be claimed easily using the Crestron Device Assistant app .",
+     "Claim Multiple Devices Hundreds of devices can be claimed in bulk by using a CSV file of MAC address-serial number pairs instead of claiming each device individually.",
+     "Organize Devices by Group Devices can be organized within a hierarchy of groups, rooms, and desks so a single change can be applied to multiple devices.",
+     "Download Inventory CSV File The entire inventory of devices, including MAC address, serial number, and location within the group tree, can be downloaded as a CSV file.",
+     "Claim and Name Multiple Devices Devices can be renamed when claimed in bulk by adding an optional third device name field to the CSV import file.",
+     "Unclaim Devices Devices can be removed from the portal when they are no longer being used.",
+     "Cloud User Interface",
+     "Display Key Account Information to User Users can view key account information, including expiration, device count, and service tier, at any time.",
+     "New Feature Notification A pop-up message window tells users about new features that have been added to the service with each release.",
+     "Space Management",
+     "Building Address Book Create buildings that represent the physical spaces within an enterprise, then assign groups and rooms to those buildings.",
+     "Estate Dashboard View various account status tiles in real time, such as device status, room occupancy, alerts, and room/device utilization.",
+     "Alerts Receive alerts via email or text message when a device or room detects an issue.",
+     "XiO Cloud API",
+     "Claim devices quickly via API calls",
+     "Supported Devices",
+     "For a list of devices that are currently supported by the service, refer to the XiO Cloud Service User Guide . 1"
+    ],
+    "installation": [],
+    "manual": [
+     "https://www.crestron.com/getmedia/7519fbb5-e58c-46c7-9ab5-549ac58b507b/mg_sr_xio-cloud-service",
+     "https://www.crestron.com/getmedia/1622de5c-6ae0-4de7-b447-147c3cb5c43f/mg_cg_xio_cloud_service_third-party_device_monitoring",
+     "https://www.crestron.com/getmedia/c7290023-863f-45dc-8ea9-3b4f45c0a5df/mg_ug_xio_cloud_management_portal",
+     "https://www.crestron.com/getmedia/5480b91a-51af-4db5-90b1-99d864c68b12/mg_ug_crestron_xio_cloud_service"
+    ],
+    "drawing_cad": [],
+    "certificate": [],
+    "catalog": [],
+    "lifecycle": [],
+    "etim": []
+   },
+   "trace": {
+    "sku": [
+     "read ok"
+    ],
+    "factory_part_number": [
+     "read FAIL no matching HTML value"
+    ],
+    "name": [
+     "read ok"
+    ],
+    "description": [
+     "read ok"
+    ],
+    "category": [
+     "read ok"
+    ],
+    "image": [
+     "read ok"
+    ],
+    "spec_sheet": [
+     "read ok"
+    ],
+    "specs": [
+     "read ok"
+    ],
+    "installation": [
+     "read FAIL no matching HTML value"
+    ],
+    "manual": [
+     "read ok"
+    ],
+    "drawing_cad": [
+     "read FAIL no matching HTML value"
+    ],
+    "certificate": [
+     "read FAIL no matching HTML value"
+    ],
+    "catalog": [
+     "read FAIL no matching HTML value"
+    ],
+    "lifecycle": [
+     "read FAIL no matching HTML value"
+    ],
+    "etim": [
+     "read FAIL no matching HTML value"
+    ]
+   },
+   "spec_source": {
+    "source": "linked_spec_sheet_unproven",
+    "url": "https://www.crestron.com/getmedia/d60920b8-d4d8-44ab-861b-c4bb169c67d7/ss_SW-XIOC"
+   }
+  },
+  {
+   "url": "https://www.crestron.com/Products/Catalog/Lighting-and-Environmental/Zum-Wired-DIN-Rail-Lighting/Load-Controller/ZUMLINK-DIN-16A-LV",
+   "variant": "single_part",
+   "children_kind": null,
+   "fields": {
+    "sku": [
+     "ZUMLINK-DIN-16A-LV"
+    ],
+    "factory_part_number": [
+     "6513006"
+    ],
+    "name": [
+     "DIN Rail Load Controller, 0-10V Dimmer, 16A, 100-277V for Zūm® Lighting Control with Link Communication"
+    ],
+    "description": [
+     "Zūm® Wired DIN rail mounted load controllers with Zūm® Link communication designed to provide intelligent lighting control as part of a complete Zūm wired commercial room lighting system."
+    ],
+    "category": [
+     "Catalog",
+     "Lighting and Environmental",
+     "Zum Wired DIN Rail Lighting",
+     "Load Controller"
+    ],
+    "image": [
+     "https://embed.widencdn.net/img/crestron/liz0sgdjyi/600x400px/master_photo_a-zumlink-din-16a-lv_frontleft30.png?c=0"
+    ],
+    "spec_sheet": [
+     "https://www.crestron.com/getmedia/80966d8a-fe1b-42e2-ba67-0d2618816a14/ss_ZUMLINK-DIN-16A-LV"
+    ],
+    "specs": [
+     "Load Control",
+     "Dim Load Types 0-10V LED drivers or electronic ballasts (4‑wire)",
+     "Dim Control Output 0-10VDC, 60mA maximum sink or source",
+     "Line Voltage 100‑277VAC, 50/60 Hz",
+     "Load Rating 16A @ 100–277V",
+     "Motor Rating 1 HP @ 100-277VAC",
+     "Inrush Capability 1 300A-inrush for 16A loads; 375A-inrush for 10A loads",
+     "Switch Lifetime General Rating: 100,000 on/off operations, 16A @ 277VAC; Motor Rating: 100,000 on/off operations, 1HP @ 120/230/277VAC",
+     "Zūm Link Power Bus Requirements",
+     "Max Current Consumption 100mA With 0-10V load (60mA), without sensor terminal.",
+     "Max Allowable Sensor Terminal Current 85mA Passthrough from Zūm Link bus",
+     "Wired Communications",
+     "ZUMLINK (2) RJ‑45 ports; In‑room Zūm Link device daisy‑chaining",
+     "24V, OCC, GND Occupancy sensor input; Spring clamp connector; Each terminal accepts one 20-24 AWG solid wire",
+     "24V, PHO, GND Photo sensor input; Spring clamp connector; Each terminal accepts one 20-24 AWG solid wire",
+     "OVR, GND Override control input; Spring clamp connector: Each terminal accepts one 20-24 AWG solid wire",
+     "Controls and Indicators",
+     "TEST (1) Pushbutton and (1) bi-color green/red LED; Push to toggle the switched load output on and off; Press and hold to cycle the dimming level up and down; LED lights green when load is on; LED lights red when a fault is detected",
+     "ZUMLINK Status (1) bi‑color green/red LED; LED lights green in normal operation; LED lights red when a fault is detected",
+     "Connections",
+     "N, L, SW (Neutral, Line, Switch) (1) 3-pin terminal block; Each terminal accepts one 12-24 AWG wire",
+     "0‑10V (2) 0‑10VDC dimming control output; Spring clamp connector; Each terminal accepts one 12-24 AWG solid wire or 14-24 AWG stranded wire",
+     "Environmental",
+     "Local In-Cabinet Air Temperature 32° to 131°F (0° to 55°C)",
+     "Humidity 10% to 90% RH (noncondensing)",
+     "Heat Dissipation 5 BTU/hr @ 0A; 11 BTU/hr @ 16A",
+     "Construction",
+     "Light gray polycarbonate housing with polycarbonate label overlay, 53 mm DIN rail mount, occupies 3M module spaces, DIN 43380 for factor for enclosures with 45 mm front panel cutout",
+     "Dimensions",
+     "Height 3.69 in. (94 mm)",
+     "Width 2.08 in. (53 mm)",
+     "Depth 2.32 in. (59 mm)",
+     "Weight",
+     "4 oz (133 g)",
+     "Compliance",
+     "Regulatory Model: M202231002",
+     "ETL Listed for the United States and Canada to UL/IEC 62368-1 safety standards. CE compliant, IC certified, and compliant with FCC Part 15 Class B requirements. ETL Listed for the United States and Canada to UL STD 924 & CSA STD C22.2 No.141."
+    ],
+    "installation": [
+     "https://www.crestron.com/getmedia/05079872-5701-40a7-8e5c-529f1af47c26/mg_pi_zum-din"
+    ],
+    "manual": [
+     "https://www.crestron.com/getmedia/05079872-5701-40a7-8e5c-529f1af47c26/mg_pi_zum-din",
+     "https://www.crestron.com/getmedia/bb3bd3fd-f896-440b-a42c-57d12d40495f/mg_pm_zum-wired"
+    ],
+    "drawing_cad": [
+     "https://www.crestron.com/getmedia/485d1a95-559f-4e64-9844-4110cbe07d24/cf_cad_zumlink-din-16a-lv"
+    ],
+    "certificate": [],
+    "catalog": [],
+    "lifecycle": [],
+    "etim": []
+   },
+   "trace": {
+    "sku": [
+     "read ok"
+    ],
+    "factory_part_number": [
+     "read ok"
+    ],
+    "name": [
+     "read ok"
+    ],
+    "description": [
+     "read ok"
+    ],
+    "category": [
+     "read ok"
+    ],
+    "image": [
+     "read ok"
+    ],
+    "spec_sheet": [
+     "read ok"
+    ],
+    "specs": [
+     "read ok"
+    ],
+    "installation": [
+     "read ok"
+    ],
+    "manual": [
+     "read ok"
+    ],
+    "drawing_cad": [
+     "read ok"
+    ],
+    "certificate": [
+     "read FAIL no matching HTML value"
+    ],
+    "catalog": [
+     "read FAIL no matching HTML value"
+    ],
+    "lifecycle": [
+     "read FAIL no matching HTML value"
+    ],
+    "etim": [
+     "read FAIL no matching HTML value"
+    ]
+   },
+   "spec_source": {
+    "source": "linked_spec_sheet_unproven",
+    "url": "https://www.crestron.com/getmedia/80966d8a-fe1b-42e2-ba67-0d2618816a14/ss_ZUMLINK-DIN-16A-LV"
+   }
+  },
+  {
+   "url": "https://www.crestron.com/Products/Catalog/Lighting-and-Environmental/Zum-Wired-Lighting/Keypad-Buttons/ZUMLINK-BTN2-B-ENGRAVED",
+   "variant": "single_part",
+   "children_kind": null,
+   "fields": {
+    "sku": [
+     "ZUMLINK-BTN2-B-ENGRAVED"
+    ],
+    "factory_part_number": [
+     "6512413"
+    ],
+    "name": [
+     "Two Button Tree with Bezel for Zūm® Light Control Keypads (ZUMLINK‑KP), Engraved, Black"
+    ],
+    "description": [
+     "Provides multiple button configurations for Zūm® Wired ZUMLINK‑KP keypads. White, black, almond, gray, and red finishes offered with custom engraving. Faceplate not included. Custom order. Allow 1-2 weeks for shipment."
+    ],
+    "category": [
+     "Catalog",
+     "Lighting and Environmental",
+     "Zum Wired Lighting",
+     "Keypad Buttons"
+    ],
+    "image": [
+     "https://embed.widencdn.net/img/crestron/jmojkqngme/600x400px/master_photo_a-zumlink-btn2-b_engraved.png?c=0"
+    ],
+    "spec_sheet": [
+     "https://www.crestron.com/getmedia/72cc781b-d35d-4cc2-afa2-715329d1f328/ss_ZUMLINK-BTN"
+    ],
+    "specs": [
+     "Environmental",
+     "Temperature 32° to 104°F (0° to 40°C)",
+     "Humidity 10% to 90% RH (noncondensing)",
+     "Construction",
+     "Composition Plastic",
+     "Dimensions",
+     "Height 2.62 in. (67 mm)",
+     "Width 1.30 in. (33 mm)",
+     "Depth Rocker: 0.46 in. (12 mm) 2, 4, 6, and 8 button trees: 0.47 in. (12 mm)",
+     "Weight",
+     "~0.2 oz (6.4 g)"
+    ],
+    "installation": [
+     "https://www.crestron.com/getmedia/80a76f60-bfb3-425d-ae39-b2adf35bbedc/mg_pi_zumlink-btn"
+    ],
+    "manual": [
+     "https://www.crestron.com/getmedia/80a76f60-bfb3-425d-ae39-b2adf35bbedc/mg_pi_zumlink-btn",
+     "https://www.crestron.com/getmedia/bb3bd3fd-f896-440b-a42c-57d12d40495f/mg_pm_zum-wired"
+    ],
+    "drawing_cad": [],
+    "certificate": [],
+    "catalog": [],
+    "lifecycle": [],
+    "etim": []
+   },
+   "trace": {
+    "sku": [
+     "read ok"
+    ],
+    "factory_part_number": [
+     "read ok"
+    ],
+    "name": [
+     "read ok"
+    ],
+    "description": [
+     "read ok"
+    ],
+    "category": [
+     "read ok"
+    ],
+    "image": [
+     "read ok"
+    ],
+    "spec_sheet": [
+     "read ok"
+    ],
+    "specs": [
+     "read ok"
+    ],
+    "installation": [
+     "read ok"
+    ],
+    "manual": [
+     "read ok"
+    ],
+    "drawing_cad": [
+     "read FAIL no matching HTML value"
+    ],
+    "certificate": [
+     "read FAIL no matching HTML value"
+    ],
+    "catalog": [
+     "read FAIL no matching HTML value"
+    ],
+    "lifecycle": [
+     "read FAIL no matching HTML value"
+    ],
+    "etim": [
+     "read FAIL no matching HTML value"
+    ]
+   },
+   "spec_source": {
+    "source": "linked_spec_sheet_unproven",
+    "url": "https://www.crestron.com/getmedia/72cc781b-d35d-4cc2-afa2-715329d1f328/ss_ZUMLINK-BTN"
+   }
+  }
+ ]
+}

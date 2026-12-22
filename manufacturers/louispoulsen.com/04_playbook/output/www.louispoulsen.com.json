@@ -1,0 +1,296 @@
+{
+ "site": "https://www.louispoulsen.com",
+ "learned": "2026-12-11, louispoulsen ICM agent (sample gap-fill), plain HTTP rung 1, shape after kalco.com playbook (server HTML read steps). Next.js app (Vercel) on www.louispoulsen.com/en-us; product HTML is server-rendered: plain HTTP is enough. Walk-through of cached HTML: lp-slim-round-suspended, ph-hat-wall-lamp, ph-3-2-copper-table-lamp, aj-mini-anniversary-edition, ph-21-dusty-terracotta-table-lamp, plus the 30-page survey sample.",
+ "navigation": {
+  "start": [
+   "https://www.louispoulsen.com/en-us/commercesitemap.xml"
+  ],
+  "product_links": {
+   "do": "read",
+   "css": "loc",
+   "attr": "text",
+   "all": true
+  },
+  "instructions": "sitemapindex.xml lists /<locale>/sitemap.xml + commercesitemap.xml for ~30 locales: use /en-us/commercesitemap.xml only; product pages are depth 3 under /en-us/c/ (/en-us/c/<category>/<sub>/<slug>). Strip CDATA wrappers if present. Old /en-us/catalog/professional/... URLs 308 to /en-us/c/.",
+  "not_products": [
+   "/en-us/c/[^/]+/?$",
+   "/en-us/c/[^/]+/[^/]+/?$",
+   "/mylouis",
+   "/checkout"
+  ]
+ },
+ "variants": [
+  {
+   "name": "family",
+   "match": {
+    "url": "/en-us/c/[^/]+/[^/]+/[^/]+$",
+    "css": "th.variant-data-table__th",
+    "text": "Variant number"
+   },
+   "children_kind": "variants",
+   "fields": {
+    "sku": {
+     "steps": [
+      {
+       "do": "read",
+       "css": "a[href*=\"type=CutSheetPdf\"]",
+       "attr": "href",
+       "extract": "variantId=(\\d+)"
+      }
+     ],
+     "instructions": "Default variant number (SAP material no., 10-11 digits, e.g. 5742919069): variantId=... in the 'Cut sheet' link under the gallery. On family pages it equals the first row's 'Variant number' in 'Product variants - list view'; one-variant pages print no number, only the link carries it.",
+     "verify": "10-11 digit number; family pages: present in the Variant number column",
+     "pitfalls": [
+      "'Item no:' under 'Spare parts' are spare parts",
+      "embedded JSON variants[] starts with disabled variants: never the first sapMaterialNumber"
+     ],
+     "not_available_when": "never seen"
+    },
+    "name": {
+     "steps": [
+      {
+       "do": "read",
+       "css": "h1"
+      }
+     ],
+     "instructions": "Product title, first h1 (e.g. 'LP Slim Round Suspended').",
+     "verify": "equals <title>",
+     "pitfalls": [
+      "a second h1 'Limited stock' on limited editions"
+     ],
+     "not_available_when": "never seen"
+    },
+    "description": {
+     "steps": [
+      {
+       "do": "read",
+       "css": "li#light-concept div[role=region]"
+      }
+     ],
+     "instructions": "Accordion 'Light concept': prose about the light.",
+     "verify": "prose",
+     "pitfalls": [],
+     "not_available_when": "about 1 in 30 pages has no 'Light concept'"
+    },
+    "category": {
+     "steps": [
+      {
+       "do": "read",
+       "css": "nav.breadcrumb-container li:not(:first-child) a",
+       "all": true
+      }
+     ],
+     "instructions": "Breadcrumb above the title: Frontpage / Products / <category> / <sub-category>; linked items only.",
+     "verify": "e.g. Architectural lighting > Suspended",
+     "pitfalls": [
+      "'Frontpage' and 'Products' are site levels"
+     ],
+     "not_available_when": "never seen"
+    },
+    "image": {
+     "steps": [
+      {
+       "do": "read",
+       "css": "meta[property=\"og:image\"]",
+       "attr": "content"
+      }
+     ],
+     "instructions": "Main gallery image (og:image) on dam.louispoulsen.dk assetstream/<id>/50422.webp. Record URL; never download.",
+     "verify": "dam.louispoulsen.dk URL, differs per product",
+     "pitfalls": [],
+     "not_available_when": "never seen"
+    },
+    "specs": {
+     "steps": [
+      {
+       "do": "read",
+       "css": "li#product-details div[role=region], li#size-measurements div[role=region], li#materials-finish div[role=region], li#mounting div[role=region]",
+       "all": true
+      }
+     ],
+     "instructions": "Accordions 'Product details' (Light source, Lumen, Compliance, Other information), 'Size & measurements' (Size (in.), Weight), 'Materials & finish', 'Mounting'. In the HTML while collapsed.",
+     "verify": "4 text blocks",
+     "pitfalls": [
+      "'You might also like' cards (div.flex.justify-between) are other products"
+     ],
+     "not_available_when": "never seen"
+    },
+    "spec_sheet": {
+     "steps": [
+      {
+       "do": "read",
+       "css": "a[href*=\"type=CutSheetPdf\"]",
+       "attr": "href"
+      }
+     ],
+     "instructions": "Link 'Cut sheet' under the gallery: https://commerce.louispoulsen.com/api/downloadcenter/download?type=CutSheetPdf&id=<Name>-<productId> Cut Sheet.pdf&language=en-us&variantId=<no.>. Record; never download.",
+     "verify": "commerce.louispoulsen.com downloadcenter CutSheetPdf, language=en-us",
+     "pitfalls": [
+      "the Download picker ('Variant spec sheet [PDF]', 'Spec Sheet [PDF]' ...) is a JS combobox with file ids only: never compose its URLs"
+     ],
+     "not_available_when": "never seen"
+    },
+    "installation": {
+     "steps": [
+      {
+       "do": "read",
+       "css": "a[href*=\"type=mountinginstructions\"]",
+       "attr": "href"
+      }
+     ],
+     "instructions": "Accordion 'Mounting': link 'Mounting instructions' -> /en-us/download-center?type=mountinginstructions&productId=<id> (download-center page). Record as stated.",
+     "verify": "productId equals the id in the cut sheet name",
+     "pitfalls": [],
+     "not_available_when": "never seen"
+    },
+    "children": {
+     "steps": [
+      {
+       "do": "read",
+       "css": "tr.variant-data-table__row td:last-child .variant-data-table__cell-value",
+       "all": true
+      }
+     ],
+     "instructions": "Section 'Product variants - list view': last column 'Variant number', one per orderable variant row (with Dimension, Color, Light source, Lumen, Voltage ...).",
+     "verify": "10-11 digit numbers, first equals sku",
+     "pitfalls": [
+      "filters above the table are selects, not values"
+     ],
+     "not_available_when": "one-variant pages (single variant)"
+    }
+   }
+  },
+  {
+   "name": "single",
+   "match": {
+    "url": "/en-us/c/[^/]+/[^/]+/[^/]+$"
+   },
+   "fields": {
+    "sku": {
+     "steps": [
+      {
+       "do": "read",
+       "css": "a[href*=\"type=CutSheetPdf\"]",
+       "attr": "href",
+       "extract": "variantId=(\\d+)"
+      }
+     ],
+     "instructions": "Default variant number (SAP material no., 10-11 digits, e.g. 5742919069): variantId=... in the 'Cut sheet' link under the gallery. On family pages it equals the first row's 'Variant number' in 'Product variants - list view'; one-variant pages print no number, only the link carries it.",
+     "verify": "10-11 digit number; family pages: present in the Variant number column",
+     "pitfalls": [
+      "'Item no:' under 'Spare parts' are spare parts",
+      "embedded JSON variants[] starts with disabled variants: never the first sapMaterialNumber"
+     ],
+     "not_available_when": "never seen"
+    },
+    "name": {
+     "steps": [
+      {
+       "do": "read",
+       "css": "h1"
+      }
+     ],
+     "instructions": "Product title, first h1 (e.g. 'LP Slim Round Suspended').",
+     "verify": "equals <title>",
+     "pitfalls": [
+      "a second h1 'Limited stock' on limited editions"
+     ],
+     "not_available_when": "never seen"
+    },
+    "description": {
+     "steps": [
+      {
+       "do": "read",
+       "css": "li#light-concept div[role=region]"
+      }
+     ],
+     "instructions": "Accordion 'Light concept': prose about the light.",
+     "verify": "prose",
+     "pitfalls": [],
+     "not_available_when": "about 1 in 30 pages has no 'Light concept'"
+    },
+    "category": {
+     "steps": [
+      {
+       "do": "read",
+       "css": "nav.breadcrumb-container li:not(:first-child) a",
+       "all": true
+      }
+     ],
+     "instructions": "Breadcrumb above the title: Frontpage / Products / <category> / <sub-category>; linked items only.",
+     "verify": "e.g. Architectural lighting > Suspended",
+     "pitfalls": [
+      "'Frontpage' and 'Products' are site levels"
+     ],
+     "not_available_when": "never seen"
+    },
+    "image": {
+     "steps": [
+      {
+       "do": "read",
+       "css": "meta[property=\"og:image\"]",
+       "attr": "content"
+      }
+     ],
+     "instructions": "Main gallery image (og:image) on dam.louispoulsen.dk assetstream/<id>/50422.webp. Record URL; never download.",
+     "verify": "dam.louispoulsen.dk URL, differs per product",
+     "pitfalls": [],
+     "not_available_when": "never seen"
+    },
+    "specs": {
+     "steps": [
+      {
+       "do": "read",
+       "css": "li#product-details div[role=region], li#size-measurements div[role=region], li#materials-finish div[role=region], li#mounting div[role=region]",
+       "all": true
+      }
+     ],
+     "instructions": "Accordions 'Product details' (Light source, Lumen, Compliance, Other information), 'Size & measurements' (Size (in.), Weight), 'Materials & finish', 'Mounting'. In the HTML while collapsed.",
+     "verify": "4 text blocks",
+     "pitfalls": [
+      "'You might also like' cards (div.flex.justify-between) are other products"
+     ],
+     "not_available_when": "never seen"
+    },
+    "spec_sheet": {
+     "steps": [
+      {
+       "do": "read",
+       "css": "a[href*=\"type=CutSheetPdf\"]",
+       "attr": "href"
+      }
+     ],
+     "instructions": "Link 'Cut sheet' under the gallery: https://commerce.louispoulsen.com/api/downloadcenter/download?type=CutSheetPdf&id=<Name>-<productId> Cut Sheet.pdf&language=en-us&variantId=<no.>. Record; never download.",
+     "verify": "commerce.louispoulsen.com downloadcenter CutSheetPdf, language=en-us",
+     "pitfalls": [
+      "the Download picker ('Variant spec sheet [PDF]', 'Spec Sheet [PDF]' ...) is a JS combobox with file ids only: never compose its URLs"
+     ],
+     "not_available_when": "never seen"
+    },
+    "installation": {
+     "steps": [
+      {
+       "do": "read",
+       "css": "a[href*=\"type=mountinginstructions\"]",
+       "attr": "href"
+      }
+     ],
+     "instructions": "Accordion 'Mounting': link 'Mounting instructions' -> /en-us/download-center?type=mountinginstructions&productId=<id> (download-center page). Record as stated.",
+     "verify": "productId equals the id in the cut sheet name",
+     "pitfalls": [],
+     "not_available_when": "never seen"
+    }
+   }
+  }
+ ],
+ "not_published": {
+  "manual": "Download picker entries (Installation instructions, Catalog page, Variant spec sheet, Spec Sheet, EPS) are a JS combobox over file ids: no URL on the page; never composed",
+  "drawing_cad": "'Revit files [ZIP]', '3D Files' in the Download picker: file ids only",
+  "photometrics": "'Photometric files [IES]', 'Light distribution diagrams [JPG]': file ids only",
+  "certificate": "compliance as text in Product details",
+  "sds": "none",
+  "catalog": "'Catalog page [PDF]': file id only",
+  "lifecycle": "not stated",
+  "etim": "not on site"
+ }
+}

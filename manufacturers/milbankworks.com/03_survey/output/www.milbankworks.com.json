@@ -1,0 +1,285 @@
+{
+  "site": "https://www.milbankworks.com",
+  "surveyed": "2026-12-11",
+  "sample_size": 30,
+  "fetch_failures": {},
+  "product_url_marker": "/catalog/",
+  "page_kinds": {
+    "product": 30
+  },
+  "not_product_pages": {},
+  "family_pages": {
+    "count": 0,
+    "of": 30,
+    "examples": {}
+  },
+  "page_type": "rendered_vue",
+  "document_sections_seen": [],
+  "site_furniture_documents": [],
+  "site_furniture_routes": [
+    {
+      "field": "image",
+      "how": "meta[property=\"og:image\"]@content",
+      "value": "logo"
+    }
+  ],
+  "fields": {
+    "sku": {
+      "status": "proven",
+      "coverage": "30/30",
+      "routes": [
+        {
+          "type": "css",
+          "how": ".product-detail h1",
+          "status": "proven",
+          "proof": "30/30",
+          "examples": []
+        }
+      ],
+      "browser_instructions": [
+        "Read the exact SKU in the product detail H1. Keep punctuation as printed, including slashes."
+      ]
+    },
+    "name": {
+      "status": "proven",
+      "coverage": "30/30",
+      "routes": [
+        {
+          "type": "css",
+          "how": ".product-detail__text > p",
+          "status": "proven",
+          "proof": "30/30",
+          "examples": []
+        }
+      ],
+      "browser_instructions": [
+        "Read the product description directly above Specifications."
+      ]
+    },
+    "category": {
+      "status": "proven",
+      "coverage": "30/30",
+      "routes": [
+        {
+          "type": "css",
+          "how": ".product-detail table tr:has(> td:first-child:-soup-contains-own(\"Application\")) > td:nth-child(2)",
+          "status": "proven",
+          "proof": "30/30",
+          "examples": []
+        }
+      ],
+      "browser_instructions": [
+        "Read the value next to Application in Specifications."
+      ]
+    },
+    "image": {
+      "status": "proven",
+      "coverage": "30/30",
+      "routes": [
+        {
+          "type": "css",
+          "how": ".product-detail__image img[src^=\"/datasyncimg/\"]:not([src*=\"placeholder\"])@src",
+          "status": "proven",
+          "proof": "30/30",
+          "examples": []
+        }
+      ],
+      "browser_instructions": [
+        "Read a product gallery image URL. Ignore the site logo in Open Graph metadata."
+      ]
+    },
+    "specs": {
+      "routes": [
+        {
+          "type": "css",
+          "how": "<table> th/td pairs",
+          "proof": "30/30",
+          "status": "proven",
+          "examples": [
+            {
+              "page": "https://www.milbankworks.com/products/catalog/U5883-X-KK-BL",
+              "value": "≥5 spec values"
+            },
+            {
+              "page": "https://www.milbankworks.com/products/catalog/U5883-X-KK-K1-PED-CECHA",
+              "value": "≥5 spec values"
+            },
+            {
+              "page": "https://www.milbankworks.com/products/catalog/U5882-X-KK-5T",
+              "value": "≥5 spec values"
+            }
+          ]
+        },
+        {
+          "type": "css",
+          "how": "table.table.table-striped tr (label, value)",
+          "proof": "30/30",
+          "status": "proven",
+          "examples": [
+            {
+              "page": "https://www.milbankworks.com/products/catalog/U5883-X-KK-BL",
+              "value": "28 rows"
+            },
+            {
+              "page": "https://www.milbankworks.com/products/catalog/U5883-X-KK-K1-PED-CECHA",
+              "value": "27 rows"
+            },
+            {
+              "page": "https://www.milbankworks.com/products/catalog/U5882-X-KK-5T",
+              "value": "26 rows"
+            }
+          ]
+        }
+      ],
+      "coverage": "30/30",
+      "status": "proven",
+      "browser_instructions": "",
+      "verify": "value present and belongs to this product",
+      "pitfalls": [],
+      "not_available_when": ""
+    },
+    "spec_sheet": {
+      "status": "partial",
+      "coverage": "28/30",
+      "routes": [
+        {
+          "type": "css",
+          "how": ".product-detail a.product-detail__button--pdf[href^=\"/specsheets/\"]@href",
+          "status": "partial",
+          "proof": "28/30",
+          "examples": []
+        }
+      ],
+      "browser_instructions": [
+        "Read the Download PDF href only when it is a direct /specsheets/ link. The print-intent control has href # and no sheet URL."
+      ],
+      "pitfalls": [
+        "A Download PDF control with href # is print intent. A shared regional catalog or a sheet linked by a longer SKU is insufficient for exact REF recovery."
+      ]
+    },
+    "installation": {
+      "routes": [],
+      "coverage": "0/30",
+      "status": "not published",
+      "browser_instructions": "",
+      "verify": "value present and belongs to this product",
+      "pitfalls": [],
+      "not_available_when": "No labeled value or direct link was stated on the sampled product details."
+    },
+    "manual": {
+      "routes": [],
+      "coverage": "0/30",
+      "status": "not published",
+      "browser_instructions": "",
+      "verify": "value present and belongs to this product",
+      "pitfalls": [],
+      "not_available_when": "No labeled value or direct link was stated on the sampled product details."
+    },
+    "drawing_cad": {
+      "routes": [],
+      "coverage": "0/30",
+      "status": "not published",
+      "browser_instructions": "",
+      "verify": "value present and belongs to this product",
+      "pitfalls": [],
+      "not_available_when": "No labeled value or direct link was stated on the sampled product details."
+    },
+    "certificate": {
+      "routes": [],
+      "coverage": "0/30",
+      "status": "not published",
+      "browser_instructions": "",
+      "verify": "value present and belongs to this product",
+      "pitfalls": [],
+      "not_available_when": "No labeled value or direct link was stated on the sampled product details."
+    },
+    "sds": {
+      "routes": [],
+      "coverage": "0/30",
+      "status": "not published",
+      "browser_instructions": "",
+      "verify": "value present and belongs to this product",
+      "pitfalls": [],
+      "not_available_when": "No labeled value or direct link was stated on the sampled product details."
+    },
+    "catalog": {
+      "status": "partial",
+      "coverage": "19/30",
+      "routes": [
+        {
+          "type": "css",
+          "how": ".product-detail .appears-in a[href]@href",
+          "status": "partial",
+          "proof": "19/30",
+          "examples": []
+        }
+      ],
+      "browser_instructions": [
+        "Read regional catalog links under Appears In. Keep these as catalog links."
+      ]
+    },
+    "lifecycle": {
+      "routes": [],
+      "coverage": "0/30",
+      "status": "not published",
+      "browser_instructions": "",
+      "verify": "value present and belongs to this product",
+      "pitfalls": [],
+      "not_available_when": "No labeled value or direct link was stated on the sampled product details."
+    },
+    "children": {
+      "routes": [],
+      "coverage": "0/30",
+      "status": "not published",
+      "browser_instructions": "",
+      "verify": "every child code has its own row/page (family_explode)",
+      "pitfalls": [],
+      "not_available_when": "No labeled value or direct link was stated on the sampled product details."
+    },
+    "etim": {
+      "routes": [],
+      "coverage": "0/30",
+      "status": "not published",
+      "browser_instructions": "",
+      "verify": "value present and belongs to this product",
+      "pitfalls": [],
+      "not_available_when": "No labeled value or direct link was stated on the sampled product details."
+    }
+  },
+  "rules": [
+    "Never compose or guess a URL: every value comes from a listed route or the browser instructions.",
+    "A route below 90% of the sample is partial: try the next route, then the browser instructions, then record not_available_when."
+  ],
+  "sample_urls": [
+    "https://www.milbankworks.com/products/catalog/U5883-X-KK-BL",
+    "https://www.milbankworks.com/products/catalog/U5883-X-KK-K1-PED-CECHA",
+    "https://www.milbankworks.com/products/catalog/U5882-X-KK-5T",
+    "https://www.milbankworks.com/products/catalog/U4664-X-8507",
+    "https://www.milbankworks.com/products/catalog/U5882-X",
+    "https://www.milbankworks.com/products/catalog/U5882-X-KK-K1",
+    "https://www.milbankworks.com/products/catalog/U5882-X-KK-BLG",
+    "https://www.milbankworks.com/products/catalog/U5882-X-KK",
+    "https://www.milbankworks.com/products/catalog/U5882-X-2-200-KK-K3-DPL",
+    "https://www.milbankworks.com/products/catalog/U5883-X-KK-5T",
+    "https://www.milbankworks.com/products/catalog/U5882-X-HSP",
+    "https://www.milbankworks.com/products/catalog/U5882-X-KK-K1-PED",
+    "https://www.milbankworks.com/products/catalog/U6585-X-2-200-K3L",
+    "https://www.milbankworks.com/products/catalog/U5884-X",
+    "https://www.milbankworks.com/products/catalog/U4664-X-BAR-8526",
+    "https://www.milbankworks.com/products/catalog/U5882-X-KK-PED",
+    "https://www.milbankworks.com/products/catalog/U4664-X-8522-DPL",
+    "https://www.milbankworks.com/products/catalog/U5883-X-KK",
+    "https://www.milbankworks.com/products/catalog/U5883-X-KK-K1-ALT",
+    "https://www.milbankworks.com/products/catalog/U5883-X",
+    "https://www.milbankworks.com/products/catalog/U5882-X-KK-BL",
+    "https://www.milbankworks.com/products/catalog/U5883-X-KK-K1",
+    "https://www.milbankworks.com/products/catalog/U5883-X-KK-K1-PED",
+    "https://www.milbankworks.com/products/catalog/U6585-X-200-100-K3L-ALT",
+    "https://www.milbankworks.com/products/catalog/U4664-X-8502",
+    "https://www.milbankworks.com/products/catalog/U4664-XT-9507",
+    "https://www.milbankworks.com/products/catalog/U5882-X-KK-K1-ALT",
+    "https://www.milbankworks.com/products/catalog/U5882-X-KK-K1-PED-CECHA",
+    "https://www.milbankworks.com/products/catalog/U5882-X-2-200-KK-K3-PEP",
+    "https://www.milbankworks.com/products/catalog/U4664-X-8523"
+  ]
+}

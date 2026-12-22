@@ -1,0 +1,421 @@
+{
+ "report": {
+  "site": "https://www.mulelighting.com",
+  "pages": 6,
+  "unmatched_pages": [],
+  "variants": {
+   "series": {
+    "pages": 6,
+    "fields": {
+     "sku": "6/6",
+     "name": "6/6",
+     "description": "6/6",
+     "image": "6/6",
+     "specs": "6/6",
+     "spec_sheet": "6/6",
+     "installation": "5/6",
+     "drawing_cad": "2/6"
+    }
+   }
+  },
+  "failing": {
+   "series.installation": [
+    {
+     "page": "https://www.mulelighting.com/mule_products/amer-n4el/",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    }
+   ],
+   "series.drawing_cad": [
+    {
+     "page": "https://www.mulelighting.com/mule_products/amer-n4el/",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    },
+    {
+     "page": "https://www.mulelighting.com/mule_products/hpem-series/",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    },
+    {
+     "page": "https://www.mulelighting.com/mule_products/mx-series/",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    }
+   ]
+  },
+  "missing_instructions": [],
+  "html_only": true,
+  "page_and_robots_requests": 0,
+  "stopped": "",
+  "unattempted": 0,
+  "families": {},
+  "parts_with_parent": 0,
+  "spec_sources": {
+   "linked_spec_sheet_unproven": 6
+  }
+ },
+ "results": [
+  {
+   "url": "https://www.mulelighting.com/mule_products/mrdr-radius-series/",
+   "variant": "series",
+   "children_kind": null,
+   "fields": {
+    "sku": [
+     "MRDR Radius Series"
+    ],
+    "name": [
+     "MRDR Radius Series"
+    ],
+    "description": [
+     "COMMERCIAL GRADE THERMOPLASTIC EMERGENCY LIGHT The decorative and efficient Radius Series is ideal for commercial and institutional environments where appearance, ease of installation and low maintenance is desired. The Radius Series meets the design needs of todays specifier. Combining innovative design with reliable solid state electronics, it has the look and performance demanded by todays building environment. The unique snap-together construction and easy-to adjust lamps make this unit easy to install, maintain and service."
+    ],
+    "image": [
+     "https://www.mulelighting.com/wp-content/uploads/2019/02/MRDR-6-12-1.jpg"
+    ],
+    "specs": [
+     "• Damp location rated • Automatic brownout protection • Compact, streamlined design • Contractor friendly, snap-together design • AC lockout feature reduces installation time • Wall or ceiling mounted • UV stable, thermoplastic components • UL94-5VA flame rating • 120/277V dual primary 60Hz input • Automatic solid state charger • Quick connect mounting back plate • Low voltage disconnect • 180 minute emergency run time • Momentary test switch and LED charge indicator • Maintenance-free, sealed lead-acid battery"
+    ],
+    "spec_sheet": [
+     "https://www.mulelighting.com/wp-content/uploads/2019/02/MRDR-.pdf"
+    ],
+    "installation": [
+     "https://www.mulelighting.com/wp-content/uploads/2019/02/MRDR-6-12-series-installation-sheet.pdf"
+    ],
+    "drawing_cad": [
+     "https://www.mulelighting.com/wp-content/uploads/2019/02/MRDR_IES.zip"
+    ]
+   },
+   "trace": {
+    "sku": [
+     "read ok"
+    ],
+    "name": [
+     "read ok"
+    ],
+    "description": [
+     "read ok"
+    ],
+    "image": [
+     "read ok"
+    ],
+    "specs": [
+     "read ok"
+    ],
+    "spec_sheet": [
+     "read ok"
+    ],
+    "installation": [
+     "read ok"
+    ],
+    "drawing_cad": [
+     "read ok"
+    ]
+   },
+   "spec_source": {
+    "source": "linked_spec_sheet_unproven",
+    "url": "https://www.mulelighting.com/wp-content/uploads/2019/02/MRDR-.pdf"
+   }
+  },
+  {
+   "url": "https://www.mulelighting.com/mule_products/amer-n4el/",
+   "variant": "series",
+   "children_kind": null,
+   "fields": {
+    "sku": [
+     "AMER-AEX"
+    ],
+    "name": [
+     "AMER-AEX"
+    ],
+    "description": [
+     "The AMER-AEX Series die-cast aluminum LED exit sign is manufactured in the United States and meets BABA (Build America Buy America) requirements. The AMER-AEX Series is popular for indoor applications and is favored by architects and designers. It is designed for surface mount applications and can be mounted from the top, side, or back."
+    ],
+    "image": [
+     "https://www.mulelighting.com/wp-content/uploads/2026/03/AMER-AEX.png"
+    ],
+    "specs": [
+     "• Brushed, white or black finish • Battery backup or AC only • BABA compliant • UL 924 Listed • 5-year warranty"
+    ],
+    "spec_sheet": [
+     "https://www.mulelighting.com/wp-content/uploads/2026/03/AMER-AEX-.pdf"
+    ],
+    "installation": [],
+    "drawing_cad": []
+   },
+   "trace": {
+    "sku": [
+     "read ok"
+    ],
+    "name": [
+     "read ok"
+    ],
+    "description": [
+     "read ok"
+    ],
+    "image": [
+     "read ok"
+    ],
+    "specs": [
+     "read ok"
+    ],
+    "spec_sheet": [
+     "read ok"
+    ],
+    "installation": [
+     "read FAIL no matching HTML value"
+    ],
+    "drawing_cad": [
+     "read FAIL no matching HTML value"
+    ]
+   },
+   "spec_source": {
+    "source": "linked_spec_sheet_unproven",
+    "url": "https://www.mulelighting.com/wp-content/uploads/2026/03/AMER-AEX-.pdf"
+   }
+  },
+  {
+   "url": "https://www.mulelighting.com/mule_products/hpem-series/",
+   "variant": "series",
+   "children_kind": null,
+   "fields": {
+    "sku": [
+     "HPEM Series"
+    ],
+    "name": [
+     "HPEM Series"
+    ],
+    "description": [
+     "Our HPEM has ultra-bright, energy efficient, long-life White LED adjustable lamp heads that provide up to 100-ft center-to-center spacing with a 3-ft path of egress at 7-1/2-ft mounting height. Includes a high performance chrome-plated metallized reflector and plastic lens. 5.0 watt (12 LEDs x 0.42 watt) per head."
+    ],
+    "image": [
+     "https://www.mulelighting.com/wp-content/uploads/2025/07/HPEM.png"
+    ],
+    "specs": [
+     "• Universal 120-277 voltage. • Unique bi-color LED indicator light alerts occupant on battery condition (Red-normal, OFF-check battery). • Charge rate/power “ON” LED indicator light and push-to-test switch for mandated code compliance testing. • 9.6V long-life, maintenance-free, rechargeable lithium iron phosphate battery. • Remote capacity of 3.0 watts standard. • Internal solid-state transfer switch automatically connects the internal battery to LED lamp heads for minimum 90- minute emergency illumination. • Fully automatic solid-state, two rate charger initiates battery charging to recharge a discharged battery in 24 hours."
+    ],
+    "spec_sheet": [
+     "https://www.mulelighting.com/wp-content/uploads/2025/07/HPEM-SERIES.pdf"
+    ],
+    "installation": [
+     "https://www.mulelighting.com/wp-content/uploads/2025/07/HPEM-INSTALLATION.pdf"
+    ],
+    "drawing_cad": []
+   },
+   "trace": {
+    "sku": [
+     "read ok"
+    ],
+    "name": [
+     "read ok"
+    ],
+    "description": [
+     "read ok"
+    ],
+    "image": [
+     "read ok"
+    ],
+    "specs": [
+     "read ok"
+    ],
+    "spec_sheet": [
+     "read ok"
+    ],
+    "installation": [
+     "read ok"
+    ],
+    "drawing_cad": [
+     "read FAIL no matching HTML value"
+    ]
+   },
+   "spec_source": {
+    "source": "linked_spec_sheet_unproven",
+    "url": "https://www.mulelighting.com/wp-content/uploads/2025/07/HPEM-SERIES.pdf"
+   }
+  },
+  {
+   "url": "https://www.mulelighting.com/mule_products/emled-series-eld/",
+   "variant": "series",
+   "children_kind": null,
+   "fields": {
+    "sku": [
+     "EMLED Series – ELD"
+    ],
+    "name": [
+     "EMLED Series – ELD"
+    ],
+    "description": [
+     "LED RECESSED EMERGENCY – NEW CONSTRUCTION With spacing up to 55 ft in 9 ft ceilings, this recessed down light with a 4” trim is our most efficient emergency luminaire; very effective in long corridors, it is inconspicuous and will blend with general lighting fixtures without affecting the appearance of ceiling layouts."
+    ],
+    "image": [
+     "https://www.mulelighting.com/wp-content/uploads/2019/02/ELD.jpg"
+    ],
+    "specs": [
+     "• Dual function operation for Night or Security lighting as well as emergency lighting. • Over 50,000 hour lamp life in normal use. • Self-Test Diagnostics is standard • Normal-on switch allows timed control of night lighting • Wide lighting distribution, Standard CRI 5000K. • Universal 120/277 VAC input for standard battery or AC unit. • American manufactured major components comply with ARRA (American Recovery and Reinvestment Act) requirements and Buy American provisions."
+    ],
+    "spec_sheet": [
+     "https://www.mulelighting.com/wp-content/uploads/2019/02/ELD-EMLED-SERIES.pdf"
+    ],
+    "installation": [
+     "https://www.mulelighting.com/wp-content/uploads/2019/02/ELD-BB-INSTALLATION.pdf"
+    ],
+    "drawing_cad": [
+     "https://www.mulelighting.com/wp-content/uploads/2019/02/ELD_IES.zip"
+    ]
+   },
+   "trace": {
+    "sku": [
+     "read ok"
+    ],
+    "name": [
+     "read ok"
+    ],
+    "description": [
+     "read ok"
+    ],
+    "image": [
+     "read ok"
+    ],
+    "specs": [
+     "read ok"
+    ],
+    "spec_sheet": [
+     "read ok"
+    ],
+    "installation": [
+     "read ok"
+    ],
+    "drawing_cad": [
+     "read ok"
+    ]
+   },
+   "spec_source": {
+    "source": "linked_spec_sheet_unproven",
+    "url": "https://www.mulelighting.com/wp-content/uploads/2019/02/ELD-EMLED-SERIES.pdf"
+   }
+  },
+  {
+   "url": "https://www.mulelighting.com/mule_products/mx-series/",
+   "variant": "series",
+   "children_kind": null,
+   "fields": {
+    "sku": [
+     "MX Series"
+    ],
+    "name": [
+     "MX Series"
+    ],
+    "description": [
+     "Universal Thermoplastic LED Exit The MX Series combines an ultra-slim polycarbonate housing and dependable Mule LED performance to give you a versatile all-in-one, 21st century design. This truly universal exit sign includes the canopy and extra faces for any application. Installation is accomplished in minutes with our tool-less, Snap-In™ design. Available with red or green energy efficient LED light sources to provide years of maintenance-free illumination at a minimal cost."
+    ],
+    "image": [
+     "https://www.mulelighting.com/wp-content/uploads/2019/02/mxseries-1.jpg"
+    ],
+    "specs": [
+     "All Models • Durable scratch resistant polycarbonate housing • Diffused Super-bright LEDs – Red or Green • Even illumination – no hot spots • Dual voltage 120/277 standard • Eliminates maintenance – no more lamp changes • Ultra-slim profile, contoured design • Snap-In canopy, universal mounting • Snap-In directional chevrons • Installs in seconds with the simple Snap-In design • Universal – All signs • Damp location rated • ETL and UL listed • Meets NFPA 101, NEC, OSHA • 5 Year Limited Warranty"
+    ],
+    "spec_sheet": [
+     "https://www.mulelighting.com/wp-content/uploads/2019/02/MX-Series_3.pdf"
+    ],
+    "installation": [
+     "https://www.mulelighting.com/wp-content/uploads/2019/02/MXBRU-installation-sheet.pdf",
+     "https://www.mulelighting.com/wp-content/uploads/2019/02/MX-SERIES-SELF-DIAGNOSTICS.pdf"
+    ],
+    "drawing_cad": []
+   },
+   "trace": {
+    "sku": [
+     "read ok"
+    ],
+    "name": [
+     "read ok"
+    ],
+    "description": [
+     "read ok"
+    ],
+    "image": [
+     "read ok"
+    ],
+    "specs": [
+     "read ok"
+    ],
+    "spec_sheet": [
+     "read ok"
+    ],
+    "installation": [
+     "read ok"
+    ],
+    "drawing_cad": [
+     "read FAIL no matching HTML value"
+    ]
+   },
+   "spec_source": {
+    "source": "linked_spec_sheet_unproven",
+    "url": "https://www.mulelighting.com/wp-content/uploads/2019/02/MX-Series_3.pdf"
+   }
+  },
+  {
+   "url": "https://www.mulelighting.com/mule_products/nywlx/",
+   "variant": "series",
+   "children_kind": null,
+   "fields": {
+    "sku": [
+     "NYWLX"
+    ],
+    "name": [
+     "NYWLX"
+    ],
+    "description": [
+     "The NYWLX Series is engineered to withstand extreme conditions. This NYWLX Exit sign meets or exceeds City of New York code requirements and is NEMA 4X Rated. The NYWLX Series can be used in parking garages, breezeways and other environments where additional protections are needed due to weather conditions."
+    ],
+    "image": [
+     "https://www.mulelighting.com/wp-content/uploads/2022/06/NYWLX.png"
+    ],
+    "specs": [
+     "• New York City Approved • Suitable for Wet Locations • UL 924 Listed 90 minute emergency run time, 24 hour recharge time • Fully illuminated 8″ characters with 1″ stroke • Assembled in USA with global components"
+    ],
+    "spec_sheet": [
+     "https://www.mulelighting.com/wp-content/uploads/2022/06/NYWLX-Series.pdf"
+    ],
+    "installation": [
+     "https://www.mulelighting.com/wp-content/uploads/2022/06/NYWLX-INSTRUCTIONS.pdf"
+    ],
+    "drawing_cad": []
+   },
+   "trace": {
+    "sku": [
+     "read ok"
+    ],
+    "name": [
+     "read ok"
+    ],
+    "description": [
+     "read ok"
+    ],
+    "image": [
+     "read ok"
+    ],
+    "specs": [
+     "read ok"
+    ],
+    "spec_sheet": [
+     "read ok"
+    ],
+    "installation": [
+     "read ok"
+    ],
+    "drawing_cad": [
+     "read FAIL no matching HTML value"
+    ]
+   },
+   "spec_source": {
+    "source": "linked_spec_sheet_unproven",
+    "url": "https://www.mulelighting.com/wp-content/uploads/2022/06/NYWLX-Series.pdf"
+   }
+  }
+ ]
+}

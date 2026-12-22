@@ -1,0 +1,206 @@
+{
+  "site": "https://deltalight.com",
+  "surveyed": "2026-12-20",
+  "sample_size": 20,
+  "fetch_failures": {},
+  "product_url_marker": "/en/products/",
+  "page_kinds": {
+    "article": 18,
+    "line": 2
+  },
+  "page_type": "server_html_with_fratello_data_props",
+  "etim": "not published",
+  "fields": {
+    "sku": {
+      "status": "proven",
+      "coverage": "18/18 articles",
+      "route": "div[data-fratello-id='ProductDetail'][data-props] -> product.sku (fallback DOM div after h1.productdetail-title '<colour> - <sku>' on luminaires; absent on technical/*)"
+    },
+    "name": {
+      "status": "proven",
+      "coverage": "20/20",
+      "route": "article: h1.productdetail-title; line: .subfamily-info__text p (NOT bare h1, which is 'Find your product')"
+    },
+    "image": {
+      "status": "proven",
+      "coverage": "20/20 sampled (11/12 held-out after rejecting /assets/deltalight/images/deltalight-og.jpg placeholder)",
+      "route": "meta[property='og:image'] matching https://deltalight.com/media/cache/resolve/website_og_image/assets/..."
+    },
+    "spec_sheet": {
+      "status": "proven",
+      "coverage": "18/18 articles (0/2 lines)",
+      "route": "section.product-documents a[href*='/asset/file/'] with text 'Spec sheet' (mirrored in header.productdetail-header; excludes #finish-specifications)"
+    },
+    "description": {
+      "status": "partial",
+      "coverage": "13/18 articles full description (16/18 incl. .productdetail-shortdescription); 2/2 lines tagline h1.subfamily-title",
+      "route": "article primary: div[data-fratello-id='ProductDetail'][data-props] -> product.properties.description.value[0] (server HTML only, stripped on React hydration); fallback: .productdetail-shortdescription; line: h1.subfamily-title"
+    },
+    "specs": {
+      "status": "proven",
+      "coverage": "18/18 articles (0/2 lines)",
+      "route": "div[data-fratello-id='ProductDetail'][data-props] -> product.properties (51-63 structured keys with name, value, unit) and rendered HTML table tr (.compare-property direct text nodes + .compare-column, 3-26 pairs)"
+    },
+    "etim_class": {
+      "status": "not published",
+      "coverage": "0/20 sampled, 0/12 held-out",
+      "route": "none (no EC/EF/EV ETIM codes or ETIM labels anywhere in HTML or data-props JSON)"
+    }
+  },
+  "method": {
+    "sku": {
+      "method": "embedded",
+      "path": "product.sku",
+      "evidence": "runs/sample-gaps-2026-12-20/03_method_pick/deltalight.com/grade.json 12/12",
+      "cost": {
+        "seconds": 1.964043815251595,
+        "cpu_cores": 0.027253932041128984,
+        "peak_mb": 51.98046875,
+        "bytes": 8668778,
+        "block": null
+      }
+    },
+    "image": {
+      "method": "http",
+      "path": ".productdetail-image-wrapper img[src]",
+      "evidence": "runs/sample-gaps-2026-12-20/03_method_pick/deltalight.com/grade.json 12/12",
+      "cost": {
+        "seconds": 1.8698758255826153,
+        "cpu_cores": 0.0352133454171041,
+        "peak_mb": 54.0078125,
+        "bytes": 8668778,
+        "block": null
+      }
+    },
+    "spec_sheet": {
+      "method": "http",
+      "path": "section.product-documents a[data-ga-type=spec_sheet]",
+      "evidence": "runs/sample-gaps-2026-12-20/03_method_pick/deltalight.com/grade.json 12/12",
+      "cost": {
+        "seconds": 1.8698758255826153,
+        "cpu_cores": 0.0352133454171041,
+        "peak_mb": 54.0078125,
+        "bytes": 8668778,
+        "block": null
+      }
+    },
+    "documents": {
+      "method": "http",
+      "path": "section.product-documents a[href*=\"/asset/file/\"]",
+      "evidence": "runs/sample-gaps-2026-12-20/03_method_pick/deltalight.com/grade.json 12/12",
+      "cost": {
+        "seconds": 1.8698758255826153,
+        "cpu_cores": 0.0352133454171041,
+        "peak_mb": 54.0078125,
+        "bytes": 8668778,
+        "block": null
+      }
+    },
+    "description": {
+      "method": "embedded",
+      "path": "product.subFamily.shortDescription",
+      "evidence": "runs/sample-gaps-2026-12-20/03_method_pick/deltalight.com/grade.json 12/12",
+      "cost": {
+        "seconds": 1.964043815251595,
+        "cpu_cores": 0.027253932041128984,
+        "peak_mb": 51.98046875,
+        "bytes": 8668778,
+        "block": null
+      }
+    },
+    "specs": {
+      "method": "http",
+      "path": "tr .compare-property / .compare-column",
+      "evidence": "runs/sample-gaps-2026-12-20/03_method_pick/deltalight.com/grade.json 12/12",
+      "cost": {
+        "seconds": 1.8698758255826153,
+        "cpu_cores": 0.0352133454171041,
+        "peak_mb": 54.0078125,
+        "bytes": 8668778,
+        "block": null
+      }
+    }
+  },
+  "domain": "deltalight.com",
+  "article_path": "/en/products/[^/]+/[^/]+/[^/]+/?",
+  "extractors": {
+    "embedded": {
+      "sku": {
+        "css": "[data-fratello-id=ProductDetail]",
+        "attr": "data-props",
+        "path": "product.sku"
+      },
+      "description": {
+        "css": "[data-fratello-id=ProductDetail]",
+        "attr": "data-props",
+        "path": "product.subFamily.shortDescription"
+      }
+    },
+    "http": {
+      "exclude": "dialog,.d-none,[hidden]",
+      "name": {
+        "css": "h1.productdetail-title"
+      },
+      "sku": {
+        "css": "h1.productdetail-title + div:not([class])",
+        "split": " - "
+      },
+      "image": {
+        "css": ".productdetail-image-wrapper img",
+        "attr": "src"
+      },
+      "description": {
+        "css": ".productdetail-shortdescription"
+      },
+      "documents": {
+        "css": "section.product-documents a",
+        "attr": "href",
+        "pattern": "/asset/file/"
+      },
+      "spec_sheet": {
+        "css": "section.product-documents a[data-ga-type=spec_sheet]",
+        "attr": "href"
+      },
+      "specs": {
+        "css": "tr",
+        "pair": [
+          ".compare-property",
+          ".compare-column"
+        ]
+      }
+    },
+    "reference": {
+      "exclude": "dialog,.d-none,[hidden]",
+      "name": {
+        "css": "h1.productdetail-title"
+      },
+      "sku": {
+        "css": "h1.productdetail-title ~ div:not([class]),h1.productdetail-title ~ div[class=\"\"]",
+        "split": " - "
+      },
+      "image": {
+        "css": ".productdetail-image-wrapper img",
+        "attr": "src"
+      },
+      "description": {
+        "css": ".productdetail-shortdescription"
+      },
+      "documents": {
+        "css": "section.product-documents a",
+        "attr": "href",
+        "pattern": "/asset/file/"
+      },
+      "spec_sheet": {
+        "xpath": "//section[contains(@class,\"product-documents\")]//a[normalize-space(.)=\"Spec sheet\"]",
+        "attr": "href"
+      },
+      "specs": {
+        "css": "tr",
+        "pair": [
+          ".compare-property",
+          ".compare-column"
+        ]
+      }
+    }
+  }
+}

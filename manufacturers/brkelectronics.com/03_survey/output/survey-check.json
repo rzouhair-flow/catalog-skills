@@ -1,0 +1,25 @@
+{
+ "checked": 11,
+ "fetch_failures": {
+  "https://www.brkelectronics.com/products/sa3210a-brk-10-year-battery-ultimate-protection-smoke-alarm": "HTTP 404",
+  "https://www.brkelectronics.com/products/sa303a-brk-ionization-smoke-alarm": "HTTP 404",
+  "https://www.brkelectronics.com/products/7010ba-brk-hardwired-photoelectric-smoke-alarm-with-battery-backup": "HTTP 404",
+  "https://www.brkelectronics.com/products/sa304a-brk-smoke-alarm-with-escape-light": "HTTP 404",
+  "https://www.brkelectronics.com/products/gco1a-brk-plug-in-explosive-gas-and-carbon-monoxide-combination-alarm": "HTTP 404",
+  "https://www.brkelectronics.com/products/pc1210va-brk-combination-smoke-and-co-alarm-with-10-year-battery-voice-alerts": "HTTP 404",
+  "https://www.brkelectronics.com/products/pc1200va-brk-smoke-and-co-with-voice-and-location-battery-operated": "HTTP 404",
+  "https://www.brkelectronics.com/products/sc7010ba-brk-hardwired-photo-smoke-co-combo-alarm-with-aa-battery-backup": "HTTP 404",
+  "https://www.brkelectronics.com/products/7020bsla-brk-smoke-alarm-led-strobe": "HTTP 404"
+ },
+ "fields": {
+  "sku": "10/11",
+  "name": "11/11",
+  "image": "10/11",
+  "specs": "10/11",
+  "spec_sheet": "7/11",
+  "installation": "0/11",
+  "manual": "10/11",
+  "certificate": "3/11",
+  "sds": "2/11"
+ }
+}

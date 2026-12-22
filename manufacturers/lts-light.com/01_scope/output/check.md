@@ -1,0 +1,1 @@
+pass (lighting TBD lead p3 2026-12-13: lts-light.com confirmed with 5 product names (h1) + article codes; bot tier open (Apache/TYPO3, no WAF, fetch 200, slow origin -> 2.5 s gap); robots open except /typo3/)

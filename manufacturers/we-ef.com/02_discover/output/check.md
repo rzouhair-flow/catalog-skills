@@ -1,0 +1,1 @@
+pass (285 product URLs: 97 from 11 US category listings + 188 sibling families from each page's 'Choose a family' links; sitemap has 0 product URLs; 287 fetches all 200, 0 blocks; lighting-discovery.json holds the page fields)

@@ -1,0 +1,22 @@
+{
+ "recipe": "manufacturers/federalpacific.com/03_survey/output/federalpacific.com.json",
+ "sample": 27,
+ "page_type": "server_html",
+ "fields": {
+  "sku": "0/27 not_found_on_sample",
+  "name": "27/27 proven",
+  "category": "27/27 proven",
+  "image": "27/27 proven",
+  "specs": "0/27 not_found_on_sample",
+  "spec_sheet": "12/27 partial",
+  "installation": "12/27 partial",
+  "manual": "0/27 not_found_on_sample",
+  "drawing_cad": "6/27 partial",
+  "certificate": "2/27 partial",
+  "sds": "0/27 not_found_on_sample",
+  "catalog": "13/27 partial",
+  "lifecycle": "0/27 not_found_on_sample",
+  "children": "0/27 not_found_on_sample",
+  "etim": "0/27 not_found_on_sample"
+ }
+}

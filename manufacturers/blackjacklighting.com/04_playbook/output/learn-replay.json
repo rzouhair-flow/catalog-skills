@@ -1,0 +1,609 @@
+{
+ "report": {
+  "site": "https://blackjacklighting.com",
+  "pages": 6,
+  "unmatched_pages": [],
+  "variants": {
+   "product": {
+    "pages": 6,
+    "fields": {
+     "sku": "6/6",
+     "name": "6/6",
+     "description": "6/6",
+     "category": "6/6",
+     "image": "6/6",
+     "specs": "6/6",
+     "spec_sheet": "6/6",
+     "installation": "5/6",
+     "drawing_cad": "3/6",
+     "photometrics": "3/6"
+    }
+   }
+  },
+  "failing": {
+   "product.drawing_cad": [
+    {
+     "page": "https://blackjacklighting.com/product/surface-acrylic-globe/",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    },
+    {
+     "page": "https://blackjacklighting.com/product/extension-stem/",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    },
+    {
+     "page": "https://blackjacklighting.com/product/bls2-wall-up-down/",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    }
+   ],
+   "product.photometrics": [
+    {
+     "page": "https://blackjacklighting.com/product/surface-acrylic-globe/",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    },
+    {
+     "page": "https://blackjacklighting.com/product/extension-stem/",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    },
+    {
+     "page": "https://blackjacklighting.com/product/bls2-wall-up-down/",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    }
+   ],
+   "product.installation": [
+    {
+     "page": "https://blackjacklighting.com/product/extension-stem/",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    }
+   ]
+  },
+  "missing_instructions": [],
+  "html_only": true,
+  "page_and_robots_requests": 0,
+  "stopped": "",
+  "unattempted": 0,
+  "families": {},
+  "parts_with_parent": 0,
+  "spec_sources": {
+   "linked_spec_sheet_unproven": 6
+  }
+ },
+ "results": [
+  {
+   "url": "https://blackjacklighting.com/product/boxer-pendant/",
+   "variant": "product",
+   "children_kind": null,
+   "fields": {
+    "sku": [
+     "BOX-06P-PC-12T-30K"
+    ],
+    "name": [
+     "Boxer"
+    ],
+    "description": [
+     "Simple squared rods form a square fixture frame in this high-efficiency LED pendant. Edge lit panel at the top sends illumination down.",
+     "Finish: Polished Chrome",
+     "Size: 6in",
+     "CCT: 3000K"
+    ],
+    "category": [
+     "Signature Series",
+     "Single Pendant"
+    ],
+    "image": [
+     "https://blackjacklighting.com/wp-content/uploads/Boxer-Hero-1400x1400-1.png",
+     "https://blackjacklighting.com/wp-content/uploads/box-06p-pc-12t-30k.jpg",
+     "https://blackjacklighting.com/wp-content/uploads/Boxer-lineart-14x14-1.png"
+    ],
+    "specs": [
+     "Source LED (24V)",
+     "Finish Chrome",
+     "Size2 0-12\"",
+     "Type Small Pendant",
+     "Product CCT 3000K",
+     "IP Rating IP20"
+    ],
+    "spec_sheet": [
+     "https://blackjacklighting.com/wp-content/uploads/Boxer-Small-Pendant-SpecSheet-v2025a.pdf"
+    ],
+    "installation": [
+     "https://blackjacklighting.com/wp-content/uploads/Boxer-Pendant-Installation-Instructions-v2024a.pdf"
+    ],
+    "drawing_cad": [
+     "https://blackjacklighting.com/wp-content/uploads/BoxerPendantRevitFile.zip"
+    ],
+    "photometrics": [
+     "https://blackjacklighting.com/wp-content/uploads/Boxer06PIESFile.zip",
+     "https://blackjacklighting.com/wp-content/uploads/boxer-lm-79.pdf"
+    ]
+   },
+   "trace": {
+    "sku": [
+     "read ok"
+    ],
+    "name": [
+     "read ok"
+    ],
+    "description": [
+     "read ok"
+    ],
+    "category": [
+     "read ok"
+    ],
+    "image": [
+     "read ok"
+    ],
+    "specs": [
+     "read ok"
+    ],
+    "spec_sheet": [
+     "read ok"
+    ],
+    "installation": [
+     "read ok"
+    ],
+    "drawing_cad": [
+     "read ok"
+    ],
+    "photometrics": [
+     "read ok"
+    ]
+   },
+   "spec_source": {
+    "source": "linked_spec_sheet_unproven",
+    "url": "https://blackjacklighting.com/wp-content/uploads/Boxer-Small-Pendant-SpecSheet-v2025a.pdf"
+   }
+  },
+  {
+   "url": "https://blackjacklighting.com/product/compass/",
+   "variant": "product",
+   "children_kind": null,
+   "fields": {
+    "sku": [
+     "COM-24P-BL-27U-30K"
+    ],
+    "name": [
+     "Compass"
+    ],
+    "description": [
+     "The most recognizable, familiar and pleasing of geometric forms – the circle. Four size variations and multiple finish options augment Compass’s slim profile.",
+     "Finishes: Matte Black, White, Other (Special Order)",
+     "Sizes: 24in, 36in, 48in, 60in",
+     "CCT: 2700K, 3000K, 3500K, 4000K"
+    ],
+    "category": [
+     "Commercial Series",
+     "Single Pendant"
+    ],
+    "image": [
+     "https://blackjacklighting.com/wp-content/uploads/Compass-36in-COM-36P-BL-27U-XXK-HeroShot-V1-4000.jpg",
+     "https://blackjacklighting.com/wp-content/uploads/Compass-48in-COM-48P-WH-27U-XXK-V2.png",
+     "https://blackjacklighting.com/wp-content/uploads/Compass-60in-COM-60P-BL-27U-XXK-V2.png",
+     "https://blackjacklighting.com/wp-content/uploads/Compass-AppShot-24-36-60-BL-1400-v1.png",
+     "https://blackjacklighting.com/wp-content/uploads/Compass-Combined-lineart.png"
+    ],
+    "specs": [
+     "Shape Circle",
+     "Source LED (24V)",
+     "Product CCT 2700K, 3000K, 3500K, 4000K",
+     "Type Large Pendant",
+     "Rating JA8 Compliant",
+     "Size 20-30\", 30-40\", 40-50\", 50-60\"",
+     "Size2 13-24\", 25-48\", 48\"+",
+     "IP Rating IP20"
+    ],
+    "spec_sheet": [
+     "https://blackjacklighting.com/wp-content/uploads/Compass-24in-Pendant-SpecSheet-v2026b.pdf",
+     "https://blackjacklighting.com/wp-content/uploads/Compass-36in-Pendant-SpecSheet-v2026c.pdf",
+     "https://blackjacklighting.com/wp-content/uploads/Compass-48in-Pendant-SpecSheet-v2026b.pdf",
+     "https://blackjacklighting.com/wp-content/uploads/Compass-60in-Pendant-SpecSheet-v2026b.pdf"
+    ],
+    "installation": [
+     "https://blackjacklighting.com/wp-content/uploads/Compass-3-Wire-Install-Instructions-v2025b.pdf",
+     "https://blackjacklighting.com/wp-content/uploads/Compass-4-Wire-Install-Instructions-v2025b.pdf"
+    ],
+    "drawing_cad": [
+     "https://blackjacklighting.com/wp-content/uploads/COM-24P-BL-27U-27K.zip",
+     "https://blackjacklighting.com/wp-content/uploads/COM-36P-BL-27U-27K.zip",
+     "https://blackjacklighting.com/wp-content/uploads/COM-48P-BL-27U-27K.zip",
+     "https://blackjacklighting.com/wp-content/uploads/COM-60P-BL-27U-27K.zip"
+    ],
+    "photometrics": [
+     "https://blackjacklighting.com/wp-content/uploads/COM-24P-XX-27U-XXX_IESNA2002.zip",
+     "https://blackjacklighting.com/wp-content/uploads/COM-36P-XX-27U-XXX_IESNA2002.zip",
+     "https://blackjacklighting.com/wp-content/uploads/COM-48P-XX-27U-XXX_IESNA2002.zip",
+     "https://blackjacklighting.com/wp-content/uploads/COM-60P-XX-27U-XXX_IESNA2002.zip",
+     "https://blackjacklighting.com/wp-content/uploads/COM-24P-XX-27U-XXX-LM-79-1.pdf",
+     "https://blackjacklighting.com/wp-content/uploads/COM-36P-XX-27U-XXX-LM-79-1.pdf",
+     "https://blackjacklighting.com/wp-content/uploads/COM-48P-XX-27U-XXX-LM-79-1.pdf",
+     "https://blackjacklighting.com/wp-content/uploads/COM-60P-XX-27U-XXX-LM-79-1.pdf"
+    ]
+   },
+   "trace": {
+    "sku": [
+     "read ok"
+    ],
+    "name": [
+     "read ok"
+    ],
+    "description": [
+     "read ok"
+    ],
+    "category": [
+     "read ok"
+    ],
+    "image": [
+     "read ok"
+    ],
+    "specs": [
+     "read ok"
+    ],
+    "spec_sheet": [
+     "read ok"
+    ],
+    "installation": [
+     "read ok"
+    ],
+    "drawing_cad": [
+     "read ok"
+    ],
+    "photometrics": [
+     "read ok"
+    ]
+   },
+   "spec_source": {
+    "source": "linked_spec_sheet_unproven",
+    "url": "https://blackjacklighting.com/wp-content/uploads/Compass-24in-Pendant-SpecSheet-v2026b.pdf"
+   }
+  },
+  {
+   "url": "https://blackjacklighting.com/product/surface-acrylic-globe/",
+   "variant": "product",
+   "children_kind": null,
+   "fields": {
+    "sku": [
+     "SGL-CL-05-BL-30K-5W-SP2"
+    ],
+    "name": [
+     "Surface Acrylic Globe"
+    ],
+    "description": [
+     "Surface-mounted acrylic globes provide poignant illumination.",
+     "Finishes: Matte Black, White, Polished Chrome, Other (Special Order)",
+     "Sizes: 3in, 5in",
+     "CCT: 2700K, 3000K, 3500K, 4000K"
+    ],
+    "category": [
+     "Spec Series",
+     "Flush Mount",
+     "Surface"
+    ],
+    "image": [
+     "https://blackjacklighting.com/wp-content/uploads/SP5-5in-Acrylic-Large-Globe-WH-BG.png",
+     "https://blackjacklighting.com/wp-content/uploads/SP5-3in-Acrylic-Small-frosted-Globe-WH-BG.png",
+     "https://blackjacklighting.com/wp-content/uploads/SP5-3in-Acrylic-Small-Clear-Globe-WH-BG.png",
+     "https://blackjacklighting.com/wp-content/uploads/SP5-3in-Acrylic-Small-Bubble-Globe-WH-BG.png"
+    ],
+    "specs": [
+     "Finish Black, Chrome, Custom, White",
+     "Shape Circle",
+     "Type Decorative Surface Mount",
+     "Product CCT 2700K, 3000K, 3500K, 4000K",
+     "Source LED (24V)",
+     "Size 1-10\"",
+     "Size2 0-12\"",
+     "IP Rating IP20"
+    ],
+    "spec_sheet": [
+     "https://blackjacklighting.com/wp-content/uploads/SGL-CL-05-SpecSheet-v2024bi.pdf",
+     "https://blackjacklighting.com/wp-content/uploads/SGS-CL-03-SpecSheet-v2024di.pdf",
+     "https://blackjacklighting.com/wp-content/uploads/SGS-FR-03-SpecSheet-v2024d2i.pdf",
+     "https://blackjacklighting.com/wp-content/uploads/SGS-BU-03-SpecSheet-v2024bi.pdf"
+    ],
+    "installation": [
+     "https://blackjacklighting.com/wp-content/uploads/SGS-CL-03-SpecSheet-v2024bi.pdf",
+     "https://blackjacklighting.com/wp-content/uploads/SGS-FR-03-SpecSheet-v2024bi.pdf"
+    ],
+    "drawing_cad": [],
+    "photometrics": []
+   },
+   "trace": {
+    "sku": [
+     "read ok"
+    ],
+    "name": [
+     "read ok"
+    ],
+    "description": [
+     "read ok"
+    ],
+    "category": [
+     "read ok"
+    ],
+    "image": [
+     "read ok"
+    ],
+    "specs": [
+     "read ok"
+    ],
+    "spec_sheet": [
+     "read ok"
+    ],
+    "installation": [
+     "read ok"
+    ],
+    "drawing_cad": [
+     "read FAIL no matching HTML value"
+    ],
+    "photometrics": [
+     "read FAIL no matching HTML value"
+    ]
+   },
+   "spec_source": {
+    "source": "linked_spec_sheet_unproven",
+    "url": "https://blackjacklighting.com/wp-content/uploads/SGL-CL-05-SpecSheet-v2024bi.pdf"
+   }
+  },
+  {
+   "url": "https://blackjacklighting.com/product/jacktrack-1-4-wall/",
+   "variant": "product",
+   "children_kind": null,
+   "fields": {
+    "sku": [
+     "J1-WLRL-BL-CH048"
+    ],
+    "name": [
+     "JackTrack 1.4 – Wall"
+    ],
+    "description": [
+     "JackTack is a versatile system that can suspend any of the BlackJack’s multiport pendants and or a linear LED strip in a variety of lengths.",
+     "Finishes: Matte Black, White",
+     "Sizes: 23in, 47in, 96in+",
+     "CCT: 2700K, 3000K, 3500K, 4000K"
+    ],
+    "category": [
+     "Spec Series",
+     "Track",
+     "Systems"
+    ],
+    "image": [
+     "https://blackjacklighting.com/wp-content/uploads/JackTrack-Wall-Mount-Hero-14x14-1.png",
+     "https://blackjacklighting.com/wp-content/uploads/Jacktrack-Wall-app-14x14-1.png",
+     "https://blackjacklighting.com/wp-content/uploads/2024/01/Jack-Track-1-18-2021.jpg",
+     "https://videos.files.wordpress.com/lIgFY3Sj/jacktrack-animation-3-versions-101524.mp4"
+    ],
+    "specs": [
+     "Finish Black, White",
+     "Source LED (24V)"
+    ],
+    "spec_sheet": [
+     "https://blackjacklighting.com/wp-content/uploads/JackTrack-SpecSheet-2024working2.pdf"
+    ],
+    "installation": [
+     "https://blackjacklighting.com/wp-content/uploads/JackTrack-Installation-Instructions-ALL-v2024a3.pdf"
+    ],
+    "drawing_cad": [
+     "https://blackjacklighting.com/wp-content/uploads/JackTrack-Channel-Revit-file.zip",
+     "https://blackjacklighting.com/wp-content/uploads/JTrack-LED-Mod.zip"
+    ],
+    "photometrics": [
+     "https://blackjacklighting.com/wp-content/uploads/Jacktrack-LEDmodule-IES-File-v2025.pdf"
+    ]
+   },
+   "trace": {
+    "sku": [
+     "read ok"
+    ],
+    "name": [
+     "read ok"
+    ],
+    "description": [
+     "read ok"
+    ],
+    "category": [
+     "read ok"
+    ],
+    "image": [
+     "read ok"
+    ],
+    "specs": [
+     "read ok"
+    ],
+    "spec_sheet": [
+     "read ok"
+    ],
+    "installation": [
+     "read ok"
+    ],
+    "drawing_cad": [
+     "read ok"
+    ],
+    "photometrics": [
+     "read ok"
+    ]
+   },
+   "spec_source": {
+    "source": "linked_spec_sheet_unproven",
+    "url": "https://blackjacklighting.com/wp-content/uploads/JackTrack-SpecSheet-2024working2.pdf"
+   }
+  },
+  {
+   "url": "https://blackjacklighting.com/product/extension-stem/",
+   "variant": "product",
+   "children_kind": null,
+   "fields": {
+    "sku": [
+     "92002-PC"
+    ],
+    "name": [
+     "Extension Stem"
+    ],
+    "description": [
+     "Extension Stem to display pendants lower.",
+     "Finishes: Polished Chrome, Brushed Brass, Satin Nickel, Etched Gold",
+     "Size: 24in"
+    ],
+    "category": [
+     "Accessories"
+    ],
+    "image": [
+     "https://blackjacklighting.com/wp-content/uploads/Extension-stem-hero-2-14x14-1.png",
+     "https://blackjacklighting.com/wp-content/uploads/Extension-stem-hero-14x14-1.png",
+     "https://blackjacklighting.com/wp-content/uploads/Extension-stem-Line-art14x14.png"
+    ],
+    "specs": [
+     "Finish Brass, Chrome, Nickel",
+     "Shape Linear",
+     "Type Accessories",
+     "Product CCT 2700K, 3000K, 3500K, 4000K",
+     "Size 40-50\"",
+     "Size2 0-12\""
+    ],
+    "spec_sheet": [
+     "https://blackjacklighting.com/wp-content/uploads/Extension-Stem-Accessory-SpecSheet-v0922.pdf.pdf"
+    ],
+    "installation": [],
+    "drawing_cad": [],
+    "photometrics": []
+   },
+   "trace": {
+    "sku": [
+     "read ok"
+    ],
+    "name": [
+     "read ok"
+    ],
+    "description": [
+     "read ok"
+    ],
+    "category": [
+     "read ok"
+    ],
+    "image": [
+     "read ok"
+    ],
+    "specs": [
+     "read ok"
+    ],
+    "spec_sheet": [
+     "read ok"
+    ],
+    "installation": [
+     "read FAIL no matching HTML value"
+    ],
+    "drawing_cad": [
+     "read FAIL no matching HTML value"
+    ],
+    "photometrics": [
+     "read FAIL no matching HTML value"
+    ]
+   },
+   "spec_source": {
+    "source": "linked_spec_sheet_unproven",
+    "url": "https://blackjacklighting.com/wp-content/uploads/Extension-Stem-Accessory-SpecSheet-v0922.pdf.pdf"
+   }
+  },
+  {
+   "url": "https://blackjacklighting.com/product/bls2-wall-up-down/",
+   "variant": "product",
+   "children_kind": null,
+   "fields": {
+    "sku": [
+     "BLS2-WDU-4F-H-70-30K-BL"
+    ],
+    "name": [
+     "BLS2 – Wall Down/Up"
+    ],
+    "description": [
+     "BLS2 conforms to the needs of your project. Surface, suspended, wall mounted and recessed, available in standard or custom lengths. Two inch profile width.",
+     "Finishes: Black, White",
+     "Sizes: 24in, 48in, 96in, Custom",
+     "CCT: 2400K, 2700K, 3000K, 3500K, 4000K"
+    ],
+    "category": [
+     "Commercial Series",
+     "New Products",
+     "Linear Slot"
+    ],
+    "image": [
+     "https://blackjacklighting.com/wp-content/uploads/BLS2-Wall-down-Hero-14x14-WH-bg.png",
+     "https://blackjacklighting.com/wp-content/uploads/BLS2-Wall-up-down-Hero-2-14x14-WH-bg.png",
+     "https://blackjacklighting.com/wp-content/uploads/BLS2-Wall-App-v3.png",
+     "https://blackjacklighting.com/wp-content/uploads/BLS2-Wall-Lineart-01-02.png",
+     "https://videos.files.wordpress.com/NiDhkiim/bls2-wall-final.mp4"
+    ],
+    "specs": [
+     "Finish Black, White",
+     "Shape Linear",
+     "Type Linear Pendant",
+     "Product CCT 3000K, 3500K, 4000K",
+     "Source LED (24V)",
+     "Size 40-50\"",
+     "Size2 13-24\", 25-48\", 48\"+",
+     "New New",
+     "IP Rating IP20"
+    ],
+    "spec_sheet": [
+     "https://blackjacklighting.com/wp-content/uploads/BLS2-Wall-Down-Up-SpecSheet-v2026j.pdf",
+     "https://blackjacklighting.com/wp-content/uploads/BLS2-Acoustic-Housing-SpecSheet-v2026c.pdf"
+    ],
+    "installation": [
+     "https://blackjacklighting.com/wp-content/uploads/BLS2-WDU-Installation-Instructions-v2026c.pdf",
+     "https://blackjacklighting.com/wp-content/uploads/BLS2-Corners-Connectors-Install-v2026d.pdf",
+     "https://blackjacklighting.com/wp-content/uploads/BLS2-Continuous-Diffuser-Install-v2026c.pdf"
+    ],
+    "drawing_cad": [],
+    "photometrics": []
+   },
+   "trace": {
+    "sku": [
+     "read ok"
+    ],
+    "name": [
+     "read ok"
+    ],
+    "description": [
+     "read ok"
+    ],
+    "category": [
+     "read ok"
+    ],
+    "image": [
+     "read ok"
+    ],
+    "specs": [
+     "read ok"
+    ],
+    "spec_sheet": [
+     "read ok"
+    ],
+    "installation": [
+     "read ok"
+    ],
+    "drawing_cad": [
+     "read FAIL no matching HTML value"
+    ],
+    "photometrics": [
+     "read FAIL no matching HTML value"
+    ]
+   },
+   "spec_source": {
+    "source": "linked_spec_sheet_unproven",
+    "url": "https://blackjacklighting.com/wp-content/uploads/BLS2-Wall-Down-Up-SpecSheet-v2026j.pdf"
+   }
+  }
+ ]
+}

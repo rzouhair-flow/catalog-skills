@@ -1,0 +1,1 @@
+pass (sitemap index 3 pages: 140 /product/ EN pages; /products listing 129 links (10 aliases -> sitemap URLs, 1 404); 8 accessory listings + Luxor = 200 accessory nodes; 3049 /node/ sitemap URLs sampled = photos, skipped; 340 lines in lighting-ref-urls.txt; follow-up: accessory nodes linked from product pages)

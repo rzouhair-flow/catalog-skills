@@ -1,0 +1,22 @@
+{
+ "recipe": "manufacturers/envisionledlighting.com/03_survey/output/www.envisionledlighting.com.json",
+ "sample": 25,
+ "page_type": "js_app_shell",
+ "fields": {
+  "sku": "0/25 not_found_on_sample",
+  "name": "25/25 proven",
+  "category": "0/25 not_found_on_sample",
+  "image": "25/25 proven",
+  "specs": "23/25 proven",
+  "spec_sheet": "7/25 partial",
+  "installation": "6/25 partial",
+  "manual": "0/25 not_found_on_sample",
+  "drawing_cad": "0/25 not_found_on_sample",
+  "certificate": "0/25 not_found_on_sample",
+  "sds": "0/25 not_found_on_sample",
+  "catalog": "0/25 not_found_on_sample",
+  "lifecycle": "0/25 not_found_on_sample",
+  "children": "0/25 not_found_on_sample",
+  "etim": "0/25 not_found_on_sample"
+ }
+}

@@ -1,0 +1,444 @@
+{
+ "site": "https://pro.artika.ca",
+ "learned": "2026-12-10 from cached HTML (no live browser): 45 cached pages incl. Delta 36 (single), Skylight Pro 6-pack and Tivoli 36 (variants)",
+ "navigation": {
+  "start": [
+   "https://pro.artika.ca/collections/all"
+  ],
+  "product_links": {
+   "do": "read",
+   "css": "a[href*='/products/']",
+   "attr": "href",
+   "all": true
+  },
+  "next_page": {
+   "do": "click",
+   "css": "a[rel=next], a.pagination__item--next, a[aria-label*='Next']",
+   "optional": true
+  },
+  "instructions": "Open 'All Products' (the first breadcrumb level; link /collections/all) or one category tile from the site's home page / 'Shop' menu (e.g. Wall Sconces, Bathroom Vanity Lights, Pendants & Chandeliers, Bollards, Track Lighting, Flush Mount, Recessed). A collection page lists product cards; each card (or its 'View Product' link) goes to /products/<handle>. Follow card links only; never type or build a handle or a ?variant= address. Scroll or use the pagination links at the bottom ('Next') to reach more cards. Ignore the 'Store Locator', 'Your Quotation List' drawer, login, and the 'artikapro.com' logo link. Not verified live: collection page markup was not cached.",
+  "not_products": [
+   "/pages/",
+   "/account",
+   "/cart",
+   "/blogs/"
+  ]
+ },
+ "variants": [
+  {
+   "name": "family",
+   "match": {
+    "css": "script[data-variants]",
+    "text": "\"sku\"[\\s\\S]*\"sku\""
+   },
+   "fields": {
+    "sku": {
+     "steps": [
+      {
+       "do": "jsonld",
+       "type": "Product",
+       "key": "sku"
+      }
+     ],
+     "instructions": "Small grey line under the product title, printed '#<code>' (element p.product-sku); drop the '#'. The Product ld+json sku equals it for the variant open in the page (the ?variant=<id> in the address, else the first variant). Never use the page id, the Shopify variant id or the URL slug. When the product has colour/pack options, each choice has its own code: see children.",
+     "verify": "equals the '#code' printed under the title",
+     "pitfalls": [
+      "code reflects only the selected colour/pack variant; other variants' codes are in children",
+      "Specs list no catalog-number row, the '#code' line is the only on-page code",
+      "the survey's per-page-state sku (FAB-BRLU5C-J) is a cart/analytics artefact, ignore"
+     ],
+     "not_available_when": "never seen (30/30)"
+    },
+    "name": {
+     "steps": [
+      {
+       "do": "jsonld",
+       "type": "Product",
+       "key": "name"
+      }
+     ],
+     "instructions": "Product title (h1 class heading-4) at the top right of the gallery, e.g. 'Delta LED Indoor/Outdoor Wall Light 36\"'. The ld+json Product.name has the same text. It excludes the colour/pack choice.",
+     "pitfalls": [
+      "the first h1 in the raw HTML is 'Store Locator' (a hidden store-locator widget), so a bare 'h1' read is wrong; use h1.heading-4 or ld+json",
+      "inch marks may be HTML-escaped (&quot;)"
+     ],
+     "not_available_when": "never seen"
+    },
+    "category": {
+     "steps": [
+      {
+       "do": "jsonld",
+       "type": "BreadcrumbList",
+       "key": "itemListElement.item.name",
+       "all": true
+      }
+     ],
+     "instructions": "Breadcrumb above the title: 'All Products > All Lighting > <category, e.g. Wall Sconces or Bathroom Vanity Lights> > <product name>'. Take the levels between 'All Products' and the product; drop 'All Products' and the last (the product). 'All Lighting' is a top-level bucket, the specific category is the last remaining level when present.",
+     "pitfalls": [
+      "some products only show 'All Products > All Lighting > <product>': no specific category",
+      "'All Products' and the product name come back too; strip them"
+     ],
+     "not_available_when": "breadcrumb has no level between 'All Lighting' and the product name"
+    },
+    "image": {
+     "steps": [
+      {
+       "do": "read",
+       "css": "meta[property='og:image']",
+       "attr": "content"
+      }
+     ],
+     "instructions": "Main product photo in the gallery at the left of the title (more photos as thumbnails). The og:image meta tag and Product.image in ld+json hold its URL (cdn.shopify.com / pro.artika.ca/cdn/shop/files/..., append no width). Ignore the logo and icon svgs (spec_sheet.svg etc.).",
+     "pitfalls": [
+      "og:image follows the selected colour variant",
+      "icons under 'Technical Documents' are svg placeholders, not product photos"
+     ],
+     "not_available_when": "never seen"
+    },
+    "specs": {
+     "steps": [
+      {
+       "do": "read",
+       "css": "li.product-spec",
+       "pairs": [
+        "strong.specification-key",
+        "span.product-spec-value"
+       ],
+       "all": true
+      }
+     ],
+     "instructions": "Accordion 'Specifications' (open by default) under the description: rows of label then value, e.g. 'Lifetime (Hours) 50000', 'Light Output (Lumens) 950', 'CCT (K)', 'Voltage Range', 'Certifications', 'Main Color', 'Primary Color Finish', 'Product Weight (LB)', 'Box Dimensions (Inches, LxWxH)'. Read every row as [label, value].",
+     "pitfalls": [
+      "rows are repeated in the HTML (mobile/desktop); duplicates are removed",
+      "values describe the selected colour variant (Main Color, Primary Color Finish)",
+      "no catalog-number or series row: the parent is not named in specs"
+     ],
+     "not_available_when": "never seen (30/30)"
+    },
+    "spec_sheet": {
+     "steps": [
+      {
+       "do": "read",
+       "css": "a.product-files-list__link[title='Open Spec Sheet']",
+       "attr": "href",
+       "all": true
+      }
+     ],
+     "instructions": "Section 'Technical Documents' (below the accordions): a row of icons; the one titled 'Open Spec Sheet' (icon labelled 'Spec Sheet') links the PDF, name ends '_Specsheet.pdf'. Take its link. Specs sheets are per variant code, so verify the PDF prints the '#code' of the selected variant.",
+     "verify": "PDF prints this product's code on a row with ratings",
+     "pitfalls": [
+      "only icons, no text: match the link title attribute",
+      "sheet belongs to the selected variant; another colour has its own",
+      "hrefs start with // (protocol-relative); the browser resolves them"
+     ],
+     "not_available_when": "'Technical Documents' has no 'Open Spec Sheet' icon (7/30 surveyed)"
+    },
+    "installation": {
+     "steps": [
+      {
+       "do": "read",
+       "css": "a.product-files-list__link[title='Open Product Manual'][href*='_IM']",
+       "attr": "href",
+       "all": true
+      }
+     ],
+     "instructions": "Section 'Technical Documents', icon titled 'Open Product Manual': the file is the installation instruction sheet (name ends '_IM.pdf'). Same link as manual. Nothing is labelled 'Installation'.",
+     "pitfalls": [
+      "site calls it 'Product Manual'; the file name suffix _IM = installation manual",
+      "if a manual link has no _IM in its name, treat it as manual only"
+     ],
+     "not_available_when": "no 'Open Product Manual' icon, or its file name has no _IM"
+    },
+    "manual": {
+     "steps": [
+      {
+       "do": "read",
+       "css": "a.product-files-list__link[title='Open Product Manual']",
+       "attr": "href",
+       "all": true
+      }
+     ],
+     "instructions": "Section 'Technical Documents', icon titled 'Open Product Manual' (icon labelled 'Product Manual'). Take its PDF link.",
+     "pitfalls": [
+      "'Open IES File' (.IES.txt, photometric data) is a download too but not a manual"
+     ],
+     "not_available_when": "no 'Open Product Manual' icon (4/30 surveyed)"
+    },
+    "drawing_cad": {
+     "steps": [
+      {
+       "do": "read",
+       "css": "a.product-files-list__link[title='Open Drawing']",
+       "attr": "href",
+       "all": true
+      }
+     ],
+     "instructions": "No drawing/CAD/dimension-drawing document is published. 'Technical Documents' offers only 'Open Spec Sheet', 'Open Product Manual', 'Open IES File'. Dimensions are in the Specifications rows and the spec sheet. The IES file is photometry, not CAD: do not report it as a drawing.",
+     "pitfalls": [
+      "do not report the 'Open IES File' download as CAD"
+     ],
+     "not_available_when": "always so far (0/30)"
+    },
+    "certificate": {
+     "steps": [
+      {
+       "do": "read",
+       "css": "li.product-spec",
+       "label": "Certifications",
+       "pairs": [
+        "strong.specification-key",
+        "span.product-spec-value"
+       ],
+       "pick": 1
+      }
+     ],
+     "instructions": "No certificate document is published. The Specifications accordion has a row 'Certifications' (e.g. 'ETL') and 'Feature Intertek'; these are rating labels, not documents. Report the row text as the certification marks; there is no PDF to fetch.",
+     "pitfalls": [
+      "row value is a label, not a PDF",
+      "do not take the IES file or spec sheet as a certificate"
+     ],
+     "not_available_when": "no 'Certifications' row in Specifications"
+    },
+    "catalog": {
+     "steps": [
+      {
+       "do": "read",
+       "css": "a.product-files-list__link[title='Open Catalog']",
+       "attr": "href",
+       "all": true
+      }
+     ],
+     "instructions": "No catalog is linked from product pages. Technical Documents has no catalog icon. Brand catalogs, if any, must be found from the site's top menu, never composed.",
+     "pitfalls": [
+      "site-furniture PDFs under cdn/shop/files that name other products are not this product's catalog"
+     ],
+     "not_available_when": "always so far (0/30)"
+    },
+    "children": {
+     "steps": [
+      {
+       "do": "read",
+       "css": "script[data-variants]",
+       "text": "\"sku\"",
+       "attr": "text",
+       "all": true
+      }
+     ],
+     "instructions": "The product has options in the form beside the title: a 'Quantity' dropdown (pack size, e.g. 1 or 6) and/or 'Primary Color Finish' swatches (e.g. Matte Black, Matte White, Chrome). Every colour x quantity combination is a separate variant with its own '#code' under the title. The codes are in the page's own variant list (script tag with data-variants, JSON rows with sku and title like 'Matte White / 6'). Child = one row: code = sku, name = title. In the browser, choose each swatch/quantity (read-only, never add to quote) and read the '#code' that appears.",
+     "verify": "each child code equals the '#code' shown when that colour/quantity is selected",
+     "pitfalls": [
+      "Variants are not separate pages: ?variant=<id> only preselects. Do not build those URLs; selecting the option in the page is the way",
+      "selecting an option never opens the cart: avoid 'Add to quote' / 'Request a quote' buttons",
+      "pack variants (6) have a different code from the single (1) but the same spec sheet family"
+     ],
+     "not_available_when": "product shows no colour swatch and Quantity dropdown has a single value"
+    }
+   },
+   "children_kind": "variants"
+  },
+  {
+   "name": "single_part",
+   "match": {
+    "css": "p.product-sku"
+   },
+   "fields": {
+    "sku": {
+     "steps": [
+      {
+       "do": "jsonld",
+       "type": "Product",
+       "key": "sku"
+      }
+     ],
+     "instructions": "Small grey line under the product title, printed '#<code>' (element p.product-sku); drop the '#'. The Product ld+json sku equals it for the variant open in the page (the ?variant=<id> in the address, else the first variant). Never use the page id, the Shopify variant id or the URL slug. When the product has colour/pack options, each choice has its own code: see children.",
+     "verify": "equals the '#code' printed under the title",
+     "pitfalls": [
+      "code reflects only the selected colour/pack variant; other variants' codes are in children",
+      "Specs list no catalog-number row, the '#code' line is the only on-page code",
+      "the survey's per-page-state sku (FAB-BRLU5C-J) is a cart/analytics artefact, ignore"
+     ],
+     "not_available_when": "never seen (30/30)"
+    },
+    "name": {
+     "steps": [
+      {
+       "do": "jsonld",
+       "type": "Product",
+       "key": "name"
+      }
+     ],
+     "instructions": "Product title (h1 class heading-4) at the top right of the gallery, e.g. 'Delta LED Indoor/Outdoor Wall Light 36\"'. The ld+json Product.name has the same text. It excludes the colour/pack choice.",
+     "pitfalls": [
+      "the first h1 in the raw HTML is 'Store Locator' (a hidden store-locator widget), so a bare 'h1' read is wrong; use h1.heading-4 or ld+json",
+      "inch marks may be HTML-escaped (&quot;)"
+     ],
+     "not_available_when": "never seen"
+    },
+    "category": {
+     "steps": [
+      {
+       "do": "jsonld",
+       "type": "BreadcrumbList",
+       "key": "itemListElement.item.name",
+       "all": true
+      }
+     ],
+     "instructions": "Breadcrumb above the title: 'All Products > All Lighting > <category, e.g. Wall Sconces or Bathroom Vanity Lights> > <product name>'. Take the levels between 'All Products' and the product; drop 'All Products' and the last (the product). 'All Lighting' is a top-level bucket, the specific category is the last remaining level when present.",
+     "pitfalls": [
+      "some products only show 'All Products > All Lighting > <product>': no specific category",
+      "'All Products' and the product name come back too; strip them"
+     ],
+     "not_available_when": "breadcrumb has no level between 'All Lighting' and the product name"
+    },
+    "image": {
+     "steps": [
+      {
+       "do": "read",
+       "css": "meta[property='og:image']",
+       "attr": "content"
+      }
+     ],
+     "instructions": "Main product photo in the gallery at the left of the title (more photos as thumbnails). The og:image meta tag and Product.image in ld+json hold its URL (cdn.shopify.com / pro.artika.ca/cdn/shop/files/..., append no width). Ignore the logo and icon svgs (spec_sheet.svg etc.).",
+     "pitfalls": [
+      "og:image follows the selected colour variant",
+      "icons under 'Technical Documents' are svg placeholders, not product photos"
+     ],
+     "not_available_when": "never seen"
+    },
+    "specs": {
+     "steps": [
+      {
+       "do": "read",
+       "css": "li.product-spec",
+       "pairs": [
+        "strong.specification-key",
+        "span.product-spec-value"
+       ],
+       "all": true
+      }
+     ],
+     "instructions": "Accordion 'Specifications' (open by default) under the description: rows of label then value, e.g. 'Lifetime (Hours) 50000', 'Light Output (Lumens) 950', 'CCT (K)', 'Voltage Range', 'Certifications', 'Main Color', 'Primary Color Finish', 'Product Weight (LB)', 'Box Dimensions (Inches, LxWxH)'. Read every row as [label, value].",
+     "pitfalls": [
+      "rows are repeated in the HTML (mobile/desktop); duplicates are removed",
+      "values describe the selected colour variant (Main Color, Primary Color Finish)",
+      "no catalog-number or series row: the parent is not named in specs"
+     ],
+     "not_available_when": "never seen (30/30)"
+    },
+    "spec_sheet": {
+     "steps": [
+      {
+       "do": "read",
+       "css": "a.product-files-list__link[title='Open Spec Sheet']",
+       "attr": "href",
+       "all": true
+      }
+     ],
+     "instructions": "Section 'Technical Documents' (below the accordions): a row of icons; the one titled 'Open Spec Sheet' (icon labelled 'Spec Sheet') links the PDF, name ends '_Specsheet.pdf'. Take its link. Specs sheets are per variant code, so verify the PDF prints the '#code' of the selected variant.",
+     "verify": "PDF prints this product's code on a row with ratings",
+     "pitfalls": [
+      "only icons, no text: match the link title attribute",
+      "sheet belongs to the selected variant; another colour has its own",
+      "hrefs start with // (protocol-relative); the browser resolves them"
+     ],
+     "not_available_when": "'Technical Documents' has no 'Open Spec Sheet' icon (7/30 surveyed)"
+    },
+    "installation": {
+     "steps": [
+      {
+       "do": "read",
+       "css": "a.product-files-list__link[title='Open Product Manual'][href*='_IM']",
+       "attr": "href",
+       "all": true
+      }
+     ],
+     "instructions": "Section 'Technical Documents', icon titled 'Open Product Manual': the file is the installation instruction sheet (name ends '_IM.pdf'). Same link as manual. Nothing is labelled 'Installation'.",
+     "pitfalls": [
+      "site calls it 'Product Manual'; the file name suffix _IM = installation manual",
+      "if a manual link has no _IM in its name, treat it as manual only"
+     ],
+     "not_available_when": "no 'Open Product Manual' icon, or its file name has no _IM"
+    },
+    "manual": {
+     "steps": [
+      {
+       "do": "read",
+       "css": "a.product-files-list__link[title='Open Product Manual']",
+       "attr": "href",
+       "all": true
+      }
+     ],
+     "instructions": "Section 'Technical Documents', icon titled 'Open Product Manual' (icon labelled 'Product Manual'). Take its PDF link.",
+     "pitfalls": [
+      "'Open IES File' (.IES.txt, photometric data) is a download too but not a manual"
+     ],
+     "not_available_when": "no 'Open Product Manual' icon (4/30 surveyed)"
+    },
+    "drawing_cad": {
+     "steps": [
+      {
+       "do": "read",
+       "css": "a.product-files-list__link[title='Open Drawing']",
+       "attr": "href",
+       "all": true
+      }
+     ],
+     "instructions": "No drawing/CAD/dimension-drawing document is published. 'Technical Documents' offers only 'Open Spec Sheet', 'Open Product Manual', 'Open IES File'. Dimensions are in the Specifications rows and the spec sheet. The IES file is photometry, not CAD: do not report it as a drawing.",
+     "pitfalls": [
+      "do not report the 'Open IES File' download as CAD"
+     ],
+     "not_available_when": "always so far (0/30)"
+    },
+    "certificate": {
+     "steps": [
+      {
+       "do": "read",
+       "css": "li.product-spec",
+       "label": "Certifications",
+       "pairs": [
+        "strong.specification-key",
+        "span.product-spec-value"
+       ],
+       "pick": 1
+      }
+     ],
+     "instructions": "No certificate document is published. The Specifications accordion has a row 'Certifications' (e.g. 'ETL') and 'Feature Intertek'; these are rating labels, not documents. Report the row text as the certification marks; there is no PDF to fetch.",
+     "pitfalls": [
+      "row value is a label, not a PDF",
+      "do not take the IES file or spec sheet as a certificate"
+     ],
+     "not_available_when": "no 'Certifications' row in Specifications"
+    },
+    "catalog": {
+     "steps": [
+      {
+       "do": "read",
+       "css": "a.product-files-list__link[title='Open Catalog']",
+       "attr": "href",
+       "all": true
+      }
+     ],
+     "instructions": "No catalog is linked from product pages. Technical Documents has no catalog icon. Brand catalogs, if any, must be found from the site's top menu, never composed.",
+     "pitfalls": [
+      "site-furniture PDFs under cdn/shop/files that name other products are not this product's catalog"
+     ],
+     "not_available_when": "always so far (0/30)"
+    },
+    "children": {
+     "steps": [
+      {
+       "do": "read",
+       "css": "script[data-variants]",
+       "text": "\"sku\"",
+       "attr": "text",
+       "all": true
+      }
+     ],
+     "instructions": "Single-variant product: the variant list has one row, which is the product itself. No children; leave empty.",
+     "not_available_when": "always for single_part pages (one variant)"
+    }
+   },
+   "children_kind": "variants"
+  }
+ ]
+}

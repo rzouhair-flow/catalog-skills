@@ -1,0 +1,1 @@
+pass (check-12 res-000 (lines 0-11: 8 luminaire structures, edition, power supply, anchor kit, tote): 12/12 200 fetch, name/sku/image 12/12, desc 12/12 (after parser fix, re-parsed from the in-page dump, no reload), specs 8/8 luminaires, spec 10/12, install 8/12 (luminaires 8/8), catalog 6/12, certText 8/12, IES 0/12, cert docs 0/12 -> not published; 0 blocks)

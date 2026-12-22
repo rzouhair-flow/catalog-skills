@@ -1,0 +1,1 @@
+pass 2439 urls (rung 2 browser: /sitemap_index.xml -> /us/en/sitemap.xml, 2,727 locs, 2,439 `?sku=` product URLs, 56 families). Rung 1 engine discovery: exit=2, 0 urls (link_crawl) although curl probes were 200/301 (gap G1). Samples opened in browser, both product pages: ariadni-dimmers?sku=aycl-153p-al (Model # AYCL-153P-AL), palladiom?sku=mwp-s-44w-sn (keypad).

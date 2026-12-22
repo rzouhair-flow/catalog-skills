@@ -1,0 +1,568 @@
+[
+  {
+    "class_id": "EC011012",
+    "what_it_is": "Ceiling circulation fan",
+    "rationale": "The title identifies a ceiling fan or specifies an air-circulating multi-blade fan.",
+    "pattern": "\\b(?:ceiling fans?|\\d\\s*[- ]?blades? (?:builder )?fans?)\\b",
+    "field": "name",
+    "confidence": 0.87,
+    "exclude": "\\b(?:remotes?|wall control|switch|light kits?|fitters?|downrods?|replacements?|adapters?|mounting kits?|blades? only|controllers?)\\b"
+  },
+  {
+    "class_id": "EC011012",
+    "what_it_is": "Ceiling circulation fan",
+    "rationale": "The specifications describe a complete ceiling fan with blade count and sweep.",
+    "pattern": "\\b\\d\\s*[- ]?blades?[\\s,]+\\d{2}\\s*(?:[”\\\"″]|in(?:ches)?)\\s+(?:(?:ceiling )?fan|sweep (?:ceiling )?fan)\\b",
+    "field": "description",
+    "confidence": 0.84,
+    "exclude": "\\b(?:remotes?|wall control|switch|light kits?|fitters?|downrods?|replacements?|adapters?|mounting kits?|blades? only|controllers?)\\b"
+  },
+  {
+    "class_id": "EC004966",
+    "what_it_is": "LED strip mounting channel",
+    "rationale": "The title identifies a mounting channel made for a separate LED tape light.",
+    "pattern": "\\b(?:lighting|mounting) channels? for (?:flexible )?led (?:ribbon )?tape\\b",
+    "field": "name",
+    "confidence": 0.88,
+    "exclude": "\\b(?:integrated fixture|luminaire)\\b"
+  },
+  {
+    "class_id": "EC004966",
+    "what_it_is": "LED strip extrusion",
+    "rationale": "The description identifies an aluminum profile designed to accept a separate flexible linear lighting product.",
+    "pattern": "^.{0,145}\\b(?:profile aluminum (?:extrusion|xtrusion)|surface[- ]mounted (?:extrusion|xtrusion))\\b.{0,180}\\b(?:accept|compatible with)\\b",
+    "field": "description",
+    "confidence": 0.82,
+    "exclude": "\\b(?:fixture|luminaire|tape light kit)\\b"
+  },
+  {
+    "class_id": "EC000821",
+    "what_it_is": "High-pressure sodium lamp",
+    "rationale": "The title names a double-ended high-pressure sodium light source.",
+    "pattern": "\\bdouble[- ]ended high[- ]pressure sodium\\b",
+    "field": "name",
+    "confidence": 0.86,
+    "exclude": "\\b(?:fixture|ballast|reflector|grow light system)\\b"
+  },
+  {
+    "class_id": "EC001744",
+    "what_it_is": "Recessed LED downlight",
+    "rationale": "The description identifies the listed model itself as a complete LED downlight.",
+    "pattern": "^.{0,220}\\b(?:is an?|the [a-z0-9-]+, an?) (?:[\\w-]+[ ,]+){0,9}(?:led )?down[ -]?light\\b|^.{0,80}\\bthe [a-z0-9-]+ downlight family\\b",
+    "field": "description",
+    "confidence": 0.83,
+    "exclude": "\\b(?:accessor(?:y|ies)|spare parts?|replacement parts?|replacement (?:lens|shade|diffuser|trim|driver)|retrofit kit|led retrofit\\b|trim(?: ring| kit| only)|housing(?: kit| only)|junction box|mounting (?:brackets?|clips?|kits?|plates?)|power (?:supply|pack|feed)|controllers?|sensors?|dimmers?|connectors?|adapters?|drivers?|mounting hardware|track (?:rails?|systems?|accessories)|unlit|non[- ]?(?:lighted|illuminated)|ceiling fan(?:s| light kit)?|pull chains?)\\b|\\b(?:grow light|horticultur\\w+|hazardous (?:area|location)|explosion[- ]proof|emergency (?:light|lighting|luminaire|unit)|exit (?:sign|light)|bollard|street(?:light| light| lighting)|pole[- ]top|post[- ]top|in[- ]ground|in[- ]grade|(?:high|low)[- ]bay|sports light(?:ing)?|stadi(?:um|a)|flood ?light|tunnel light|wall[ -]?pack|step[- ]light|signage|uv[- ]?c)\\b|\\bconvertible\\b|\\b(?:pendant|suspension|suspended)\\s*[/+]\\s*(?:surface|recessed|wall)|\\b(?:wall|surface|recessed)\\s*[/+]\\s*(?:pendant|suspension|suspended)|\\b(?:mounting system|chassis|connector|clips?|cords?|only|lighting tape|strip tape|unlit|downlight trims?)\\b|\\b(?:pendant|suspended|ceiling panel|linear office|mounting frame|trim only|baffle|pinhole trim|fire cover)\\b"
+  },
+  {
+    "class_id": "EC001744",
+    "what_it_is": "Track-mounted architectural spotlight",
+    "rationale": "The product title identifies an energized track spotlight, with its size or series specification.",
+    "pattern": "\\btrack (?:m\\d+|(?:extra )?(?:small|medium|large)|monopoint|adjustable) spots?\\b",
+    "field": "name",
+    "confidence": 0.86,
+    "exclude": "\\b(?:accessor(?:y|ies)|spare parts?|replacement parts?|replacement (?:lens|shade|diffuser|trim|driver)|retrofit kit|led retrofit\\b|trim(?: ring| kit| only)|housing(?: kit| only)|junction box|mounting (?:brackets?|clips?|kits?|plates?)|power (?:supply|pack|feed)|controllers?|sensors?|dimmers?|connectors?|adapters?|drivers?|mounting hardware|track (?:rails?|systems?|accessories)|unlit|non[- ]?(?:lighted|illuminated)|ceiling fan(?:s| light kit)?|pull chains?)\\b|\\b(?:grow light|horticultur\\w+|hazardous (?:area|location)|explosion[- ]proof|emergency (?:light|lighting|luminaire|unit)|exit (?:sign|light)|bollard|street(?:light| light| lighting)|pole[- ]top|post[- ]top|in[- ]ground|in[- ]grade|(?:high|low)[- ]bay|sports light(?:ing)?|stadi(?:um|a)|flood ?light|tunnel light|wall[ -]?pack|step[- ]light|signage|uv[- ]?c)\\b|\\bconvertible\\b|\\b(?:pendant|suspension|suspended)\\s*[/+]\\s*(?:surface|recessed|wall)|\\b(?:wall|surface|recessed)\\s*[/+]\\s*(?:pendant|suspension|suspended)|\\b(?:mounting system|chassis|connector|clips?|cords?|only|lighting tape|strip tape|unlit|downlight trims?)\\b"
+  },
+  {
+    "class_id": "EC001744",
+    "what_it_is": "Track-mounted spotlight",
+    "rationale": "The description identifies a complete spotlight or projector for an electric light track.",
+    "pattern": "^.{0,195}\\b(?:track[- ]mounted (?:[\\w-]+\\s+){0,4}(?:projector|spot)(?:lights?)?|(?:led|adjustable|specification[- ]grade) track[- ]mounted luminaires?)\\b",
+    "field": "description",
+    "confidence": 0.83,
+    "exclude": "\\b(?:accessor(?:y|ies)|spare parts?|replacement parts?|replacement (?:lens|shade|diffuser|trim|driver)|retrofit kit|led retrofit\\b|trim(?: ring| kit| only)|housing(?: kit| only)|junction box|mounting (?:brackets?|clips?|kits?|plates?)|power (?:supply|pack|feed)|controllers?|sensors?|dimmers?|connectors?|adapters?|drivers?|mounting hardware|track (?:rails?|systems?|accessories)|unlit|non[- ]?(?:lighted|illuminated)|ceiling fan(?:s| light kit)?|pull chains?)\\b|\\b(?:grow light|horticultur\\w+|hazardous (?:area|location)|explosion[- ]proof|emergency (?:light|lighting|luminaire|unit)|exit (?:sign|light)|bollard|street(?:light| light| lighting)|pole[- ]top|post[- ]top|in[- ]ground|in[- ]grade|(?:high|low)[- ]bay|sports light(?:ing)?|stadi(?:um|a)|flood ?light|tunnel light|wall[ -]?pack|step[- ]light|signage|uv[- ]?c)\\b|\\bconvertible\\b|\\b(?:pendant|suspension|suspended)\\s*[/+]\\s*(?:surface|recessed|wall)|\\b(?:wall|surface|recessed)\\s*[/+]\\s*(?:pendant|suspension|suspended)|\\b(?:mounting system|chassis|connector|clips?|cords?|only|lighting tape|strip tape|unlit|downlight trims?)\\b|\\b(?:recessed|pendant|light rail|lighting rail|architectural system|housing only|beam lens)\\b"
+  },
+  {
+    "class_id": "EC002706",
+    "what_it_is": "Flexible linear LED strip",
+    "rationale": "The product is the flexible, light-emitting run described in the listing.",
+    "pattern": "^.{0,170}\\b(?:is an?|is our|offers an?) (?:[\\w-]+\\s+){0,6}flexible linear (?:lighting (?:system|solution|product)|system)\\b",
+    "field": "description",
+    "confidence": 0.82,
+    "exclude": "\\b(?:accessor(?:y|ies)|shield|cover|clip|channels?|profiles?|driver|connector|controller|optics only|cap|cove mounting)\\b"
+  },
+  {
+    "class_id": "EC011384",
+    "what_it_is": "Mirrored bathroom cabinet",
+    "rationale": "The product is sold as a bathroom cabinet with a mirror.",
+    "pattern": "\\b(?:led |lighted |illuminated )?(?:mirrored cabinet|mirror cabinet|medicine cabinet)\\b",
+    "field": "name",
+    "confidence": 0.86,
+    "exclude": "\\b(?:shelf|hinge|handle|bracket|repair|kit|replacement)\\b"
+  },
+  {
+    "class_id": "EC010550",
+    "what_it_is": "Lighted mirror",
+    "rationale": "The listing identifies a complete illuminated mirror.",
+    "pattern": "\\b(?:(?:lighted|illuminated|back[- ]lit|front[- ]lit|wardrobe|fog[- ]free|vanity|bathroom) (?:decorative |wall )?mirror|led (?:lighted )?mirror)\\b",
+    "field": "name",
+    "confidence": 0.86,
+    "exclude": "\\b(?:tv|cabinet|fixture|bracket|clips?|lights?|sconce|mounting|replacement|kit)\\b"
+  },
+  {
+    "class_id": "EC010550",
+    "what_it_is": "Illuminated decorative mirror",
+    "rationale": "The description identifies the product itself as an illuminated decorative mirror.",
+    "pattern": "\\billuminated decorative mirror with\\b",
+    "field": "description",
+    "confidence": 0.83,
+    "exclude": "\\b(?:tv|cabinet|fixture|bracket|clips?|mounting|replacement|kit)\\b"
+  },
+  {
+    "class_id": "EC001959",
+    "what_it_is": "Replaceable LED light bulb",
+    "rationale": "The listing identifies a standalone LED bulb or retrofit LED lamp.",
+    "pattern": "\\b(?:led (?:light )?bulbs?|retrofit led lamps?|led replacement (?:lamp|bulb)|type [ab] led tubes?)\\b",
+    "field": "name",
+    "confidence": 0.86,
+    "exclude": "\\b(?:holder|base adapter|fixture|socket|lampholder|cover|driver)\\b"
+  },
+  {
+    "class_id": "EC000108",
+    "what_it_is": "Fluorescent lamp",
+    "rationale": "The listing identifies a fluorescent lamp as the product.",
+    "pattern": "\\b(?:t[58](?:ho)?[^.]{0,35}\\bfluorescent lamp|fluorescent (?:tube|lamp)s?)(?:\\s*\\([^)]*\\))?$",
+    "field": "name",
+    "confidence": 0.86,
+    "exclude": "\\b(?:fixture|led|cover|sleeve|ballast|adapter|holder|replacement for|replac(?:es|ing))\\b"
+  },
+  {
+    "class_id": "EC000821",
+    "what_it_is": "High-pressure sodium lamp",
+    "rationale": "The listing identifies a standalone high-pressure sodium lamp with a mogul base.",
+    "pattern": "\\bmogul base high[- ]pressure sodium\\b",
+    "field": "name",
+    "confidence": 0.86,
+    "exclude": "\\b(?:fixture|ballast|reflector|grow light system)\\b"
+  },
+  {
+    "class_id": "EC003640",
+    "what_it_is": "Replacement lamp shade",
+    "rationale": "The listing identifies a shade supplied as a separate lighting accessory.",
+    "pattern": "\\b(?:replacement (?:lamp )?shade|lamp shade only)\\b",
+    "field": "name",
+    "confidence": 0.86
+  },
+  {
+    "class_id": "EC004966",
+    "what_it_is": "LED strip mounting profile",
+    "rationale": "The description identifies a recessed mounting profile supplied with clips and channels for LED strip lighting.",
+    "pattern": "\\bis our smallest recessed profile\\b.{0,160}\\bclips\\b.{0,160}\\bchannels\\b",
+    "field": "description",
+    "confidence": 0.82,
+    "exclude": "\\b(?:kit|luminaire|fixture)\\b"
+  },
+  {
+    "class_id": "EC002706",
+    "what_it_is": "Flexible LED tape light",
+    "rationale": "The listing identifies an LED tape or light ribbon whose integrated LEDs emit light.",
+    "pattern": "\\b(?:led (?:ribbon )?tape|led light ribbon|led light rope|flexible led strips?)\\b",
+    "field": "name",
+    "confidence": 0.86,
+    "exclude": "\\b(?:accessor(?:y|ies)|connector|end cap|mounting clips?|drivers?|adapters?|power supply|channel|profile|strip light retrofit)\\b|\\b(?:channels?|clips?|mounting system|component|rails?|harness)\\b"
+  },
+  {
+    "class_id": "EC002706",
+    "what_it_is": "Flexible LED strip",
+    "rationale": "The description identifies the product itself as a flexible LED strip or tape light.",
+    "pattern": "^(?:(?!\\b(?:for use with|designed for use with|accessor(?:y|ies)|clips?|shields?|profiles?|installation|fixture|luminaires?|channels?|connectors?)\\b)[^.]){0,110}\\b(?:flexible\\b[^.]{0,30}\\bled strip\\b|flexible tape kit\\b)",
+    "field": "description",
+    "confidence": 0.85,
+    "exclude": "\\b(?:shield|cover|clip|channel|profile|driver|connector|controller|cap)\\b"
+  },
+  {
+    "class_id": "EC002706",
+    "what_it_is": "Flexible linear LED tape",
+    "rationale": "The description identifies flexible linear LED lighting tape or a flexible LED ribbon.",
+    "pattern": "^.{0,220}\\b(?:flexible linear lighting product\\b[^.]{0,170}\\bribbon tape\\b|is a flexible linear system with side emitting leds\\b|\\bris (?:an?|our) (?:flexible )?(?:led tape light|led ribbon|tape light))",
+    "field": "description",
+    "confidence": 0.82,
+    "exclude": "\\b(?:shield|cover|clip|channel|profile|driver|connector|controller|cap)\\b"
+  },
+  {
+    "class_id": "EC000101",
+    "what_it_is": "Lighting track rail system",
+    "rationale": "The product title identifies a power track supplied for attaching separate luminaires.",
+    "pattern": "\\b(?:track systems?|(?:recessed|surface|suspended) track)(?:\\s*\\(?\\d[^)]*\\)?|\\s+lighting)?$",
+    "field": "name",
+    "confidence": 0.86,
+    "exclude": "\\b(?:head|spotlight|projector|luminaire|fixture|adapter|connector|limiter|switch|dimming)\\b"
+  },
+  {
+    "class_id": "EC000101",
+    "what_it_is": "Magnetic lighting track system",
+    "rationale": "The description identifies a modular magnetic track system that accepts separate lighting modules.",
+    "pattern": "^.{0,125}\\bis an architectural linear magnetic track lighting system\\b",
+    "field": "description",
+    "confidence": 0.83,
+    "exclude": "\\b(?:head|spotlight|projector|luminaire|fixture|adapter|connector|limiter|switch)\\b"
+  },
+  {
+    "class_id": "EC000109",
+    "what_it_is": "Linear batten light fixture",
+    "rationale": "The title identifies a rigid linear strip light or batten fixture.",
+    "pattern": "\\b(?:batten luminaire|(?:led linear|industrial) strip light|led strip light\\s*\\(\\d(?:st|nd|rd|th) generation\\))\\b",
+    "field": "name",
+    "confidence": 0.86,
+    "exclude": "\\b(?:accessor(?:y|ies)|spare parts?|replacement parts?|replacement (?:lens|shade|diffuser|trim|driver)|retrofit kit|led retrofit\\b|trim(?: ring| kit| only)|housing(?: kit| only)|junction box|mounting (?:brackets?|clips?|kits?|plates?)|power (?:supply|pack|feed)|controllers?|sensors?|dimmers?|connectors?|adapters?|drivers?|mounting hardware|track (?:rails?|systems?|accessories)|unlit|non[- ]?(?:lighted|illuminated)|ceiling fan(?:s| light kit)?|pull chains?)\\b|\\b(?:grow light|horticultur\\w+|hazardous (?:area|location)|explosion[- ]proof|emergency (?:light|lighting|luminaire|unit)|exit (?:sign|light)|bollard|street(?:light| light| lighting)|pole[- ]top|post[- ]top|in[- ]ground|in[- ]grade|(?:high|low)[- ]bay|sports light(?:ing)?|stadi(?:um|a)|flood ?light|tunnel light|wall[ -]?pack|step[- ]light|signage|uv[- ]?c)\\b|\\bconvertible\\b|\\b(?:pendant|suspension|suspended)\\s*[/+]\\s*(?:surface|recessed|wall)|\\b(?:wall|surface|recessed)\\s*[/+]\\s*(?:pendant|suspension|suspended)|\\b(?:tape|ribbon|flexible|rope|neon|led retrofit)\\b"
+  },
+  {
+    "class_id": "EC000109",
+    "what_it_is": "Linear LED batten",
+    "rationale": "The description identifies a rigid strip-light fixture by its housing and fixed linear shape.",
+    "pattern": "\\b(?:surface[- ]mount(?:ed)?|industrial|wraparound) (?:linear )?(?:led )?strip light (?:fixture|luminaire)\\b",
+    "field": "description",
+    "confidence": 0.82,
+    "exclude": "\\b(?:accessor(?:y|ies)|spare parts?|replacement parts?|replacement (?:lens|shade|diffuser|trim|driver)|retrofit kit|led retrofit\\b|trim(?: ring| kit| only)|housing(?: kit| only)|junction box|mounting (?:brackets?|clips?|kits?|plates?)|power (?:supply|pack|feed)|controllers?|sensors?|dimmers?|connectors?|adapters?|drivers?|mounting hardware|track (?:rails?|systems?|accessories)|unlit|non[- ]?(?:lighted|illuminated)|ceiling fan(?:s| light kit)?|pull chains?)\\b|\\b(?:grow light|horticultur\\w+|hazardous (?:area|location)|explosion[- ]proof|emergency (?:light|lighting|luminaire|unit)|exit (?:sign|light)|bollard|street(?:light| light| lighting)|pole[- ]top|post[- ]top|in[- ]ground|in[- ]grade|(?:high|low)[- ]bay|sports light(?:ing)?|stadi(?:um|a)|flood ?light|tunnel light|wall[ -]?pack|step[- ]light|signage|uv[- ]?c)\\b|\\bconvertible\\b|\\b(?:pendant|suspension|suspended)\\s*[/+]\\s*(?:surface|recessed|wall)|\\b(?:wall|surface|recessed)\\s*[/+]\\s*(?:pendant|suspension|suspended)|\\b(?:tape|ribbon|flexible|rope|neon|led retrofit)\\b"
+  },
+  {
+    "class_id": "EC001744",
+    "what_it_is": "Downlight or track spotlight",
+    "rationale": "The product title identifies a downlight or an energized track spotlight head.",
+    "pattern": "\\b(?:down[ -]?lights?|track[- ](?:(?:led|lighting) )?heads?|track (?:lighting fixtures?|projectors?|(?:small|medium|large|fixed|adjustable) spots?)|spot ?lights?)\\b",
+    "field": "name",
+    "confidence": 0.86,
+    "exclude": "\\b(?:accessor(?:y|ies)|spare parts?|replacement parts?|replacement (?:lens|shade|diffuser|trim|driver)|retrofit kit|trim(?: ring| kit| only)|housing(?: kit| only)|junction box|mounting (?:brackets?|clips?|kits?|plates?)|power (?:supply|pack|feed)|controllers?|sensors?|dimmers?|connectors?|adapters?|drivers?|mounting hardware|track (?:rails?|systems?|accessories)|unlit|non[- ]?(?:lighted|illuminated)|ceiling fan(?:s| light kit)?|pull chains?)\\b|\\b(?:grow light|horticultur\\w+|hazardous (?:area|location)|explosion[- ]proof|emergency (?:light|lighting|luminaire|unit)|exit (?:sign|light)|bollard|street(?:light| light| lighting)|pole[- ]top|post[- ]top|in[- ]ground|in[- ]grade|(?:high|low)[- ]bay|sports light(?:ing)?|stadi(?:um|a)|flood ?light|tunnel light|wall[ -]?pack|step[- ]light|signage|uv[- ]?c)\\b|\\bconvertible\\b|\\b(?:pendant|suspension|suspended)\\s*[/+]\\s*(?:surface|recessed|wall)|\\b(?:wall|surface|recessed)\\s*[/+]\\s*(?:pendant|suspension|suspended)|\\b(?:shaft|pendant\\s*(?:and|or)\\s*surface|baffle|conversion)\\b|\\b(?:fire (?:cover|hood)|chassis|guard|led light engine(?:s)? only|downlights?\\s+(?:covers?|rings?|faceplates?))\\b"
+  },
+  {
+    "class_id": "EC001744",
+    "what_it_is": "Downlight or track spotlight",
+    "rationale": "The description identifies the product as a downlight or track-mounted spotlight.",
+    "pattern": "^.{0,195}\\b(?:recessed down[ -]?lights?|cylinder down[ -]?lights?|adjustable down[ -]?lights?|collections? of led track projectors?|(?:is an?|offers an?|series of) (?:[\\w-]+\\s+){0,4}(?:down[ -]?light|track[- ]mounted spotlight))\\b",
+    "field": "description",
+    "confidence": 0.83,
+    "exclude": "\\b(?:accessor(?:y|ies)|spare parts?|replacement parts?|replacement (?:lens|shade|diffuser|trim|driver)|retrofit kit|led retrofit\\b|trim(?: ring| kit| only)|housing(?: kit| only)|junction box|mounting (?:brackets?|clips?|kits?|plates?)|power (?:supply|pack|feed)|controllers?|sensors?|dimmers?|connectors?|adapters?|drivers?|mounting hardware|track (?:rails?|systems?|accessories)|unlit|non[- ]?(?:lighted|illuminated)|ceiling fan(?:s| light kit)?|pull chains?)\\b|\\b(?:grow light|horticultur\\w+|hazardous (?:area|location)|explosion[- ]proof|emergency (?:light|lighting|luminaire|unit)|exit (?:sign|light)|bollard|street(?:light| light| lighting)|pole[- ]top|post[- ]top|in[- ]ground|in[- ]grade|(?:high|low)[- ]bay|sports light(?:ing)?|stadi(?:um|a)|flood ?light|tunnel light|wall[ -]?pack|step[- ]light|signage|uv[- ]?c)\\b|\\bconvertible\\b|\\b(?:pendant|suspension|suspended)\\s*[/+]\\s*(?:surface|recessed|wall)|\\b(?:wall|surface|recessed)\\s*[/+]\\s*(?:pendant|suspension|suspended)|\\b(?:baffle|conversion|pendant|suspended|chandelier|sconce|table lamp|wall wash)\\b"
+  },
+  {
+    "class_id": "EC001744",
+    "what_it_is": "Architectural spotlight",
+    "rationale": "The manufacturer's product path identifies an architectural spotlight.",
+    "pattern": "^https?://professional\\.flos\\.com/[^?#]*/subfamily/architectural-spotlights-[^/?#]+/?(?:[?#]|$)",
+    "field": "url",
+    "confidence": 0.86,
+    "exclude": "\\b(?:accessor(?:y|ies)|spare parts?|replacement parts?|replacement (?:lens|shade|diffuser|trim|driver)|retrofit kit|led retrofit\\b|trim(?: ring| kit| only)|housing(?: kit| only)|junction box|mounting (?:brackets?|clips?|kits?|plates?)|power (?:supply|pack|feed)|controllers?|sensors?|dimmers?|connectors?|adapters?|drivers?|mounting hardware|track (?:rails?|systems?|accessories)|unlit|non[- ]?(?:lighted|illuminated)|ceiling fan(?:s| light kit)?|pull chains?)\\b|\\b(?:grow light|horticultur\\w+|hazardous (?:area|location)|explosion[- ]proof|emergency (?:light|lighting|luminaire|unit)|exit (?:sign|light)|bollard|street(?:light| light| lighting)|pole[- ]top|post[- ]top|in[- ]ground|in[- ]grade|(?:high|low)[- ]bay|sports light(?:ing)?|stadi(?:um|a)|flood ?light|tunnel light|wall[ -]?pack|step[- ]light|signage|uv[- ]?c)\\b|\\bconvertible\\b|\\b(?:pendant|suspension|suspended)\\s*[/+]\\s*(?:surface|recessed|wall)|\\b(?:wall|surface|recessed)\\s*[/+]\\s*(?:pendant|suspension|suspended)"
+  },
+  {
+    "class_id": "EC001744",
+    "what_it_is": "Architectural downlight",
+    "rationale": "The manufacturer's product path identifies the product as a downlight.",
+    "pattern": "^https?://professional\\.flos\\.com/[^?#]*/subfamily/architectural-downlights-[^/?#]+/?(?:[?#]|$)",
+    "field": "url",
+    "confidence": 0.86,
+    "exclude": "\\b(?:accessor(?:y|ies)|spare parts?|replacement parts?|replacement (?:lens|shade|diffuser|trim|driver)|retrofit kit|led retrofit\\b|trim(?: ring| kit| only)|housing(?: kit| only)|junction box|mounting (?:brackets?|clips?|kits?|plates?)|power (?:supply|pack|feed)|controllers?|sensors?|dimmers?|connectors?|adapters?|drivers?|mounting hardware|track (?:rails?|systems?|accessories)|unlit|non[- ]?(?:lighted|illuminated)|ceiling fan(?:s| light kit)?|pull chains?)\\b|\\b(?:grow light|horticultur\\w+|hazardous (?:area|location)|explosion[- ]proof|emergency (?:light|lighting|luminaire|unit)|exit (?:sign|light)|bollard|street(?:light| light| lighting)|pole[- ]top|post[- ]top|in[- ]ground|in[- ]grade|(?:high|low)[- ]bay|sports light(?:ing)?|stadi(?:um|a)|flood ?light|tunnel light|wall[ -]?pack|step[- ]light|signage|uv[- ]?c)\\b|\\bconvertible\\b|\\b(?:pendant|suspension|suspended)\\s*[/+]\\s*(?:surface|recessed|wall)|\\b(?:wall|surface|recessed)\\s*[/+]\\s*(?:pendant|suspension|suspended)"
+  },
+  {
+    "class_id": "EC000302",
+    "what_it_is": "Table or desk lamp",
+    "rationale": "The product title identifies a complete table or desk lamp.",
+    "pattern": "\\b(?:table|desk|bedside) (?:led )?(?:lamp|luminaire|light fixture)s?\\b",
+    "field": "name",
+    "confidence": 0.86,
+    "exclude": "\\b(?:accessor(?:y|ies)|spare parts?|replacement parts?|replacement (?:lens|shade|diffuser|trim|driver)|retrofit kit|led retrofit\\b|trim(?: ring| kit| only)|housing(?: kit| only)|junction box|mounting (?:brackets?|clips?|kits?|plates?)|power (?:supply|pack|feed)|controllers?|sensors?|dimmers?|connectors?|adapters?|drivers?|mounting hardware|track (?:rails?|systems?|accessories)|unlit|non[- ]?(?:lighted|illuminated)|ceiling fan(?:s| light kit)?|pull chains?)\\b|\\b(?:grow light|horticultur\\w+|hazardous (?:area|location)|explosion[- ]proof|emergency (?:light|lighting|luminaire|unit)|exit (?:sign|light)|bollard|street(?:light| light| lighting)|pole[- ]top|post[- ]top|in[- ]ground|in[- ]grade|(?:high|low)[- ]bay|sports light(?:ing)?|stadi(?:um|a)|flood ?light|tunnel light|wall[ -]?pack|step[- ]light|signage|uv[- ]?c)\\b|\\bconvertible\\b|\\b(?:pendant|suspension|suspended)\\s*[/+]\\s*(?:surface|recessed|wall)|\\b(?:wall|surface|recessed)\\s*[/+]\\s*(?:pendant|suspension|suspended)|\\b(?:lights? for|stand|base only|cloth|lampshade)\\b"
+  },
+  {
+    "class_id": "EC000300",
+    "what_it_is": "Floor lamp",
+    "rationale": "The product title identifies a freestanding floor lamp.",
+    "pattern": "\\b(?:floor|standing|freestanding) (?:led )?(?:lamp|luminaire)s?\\b",
+    "field": "name",
+    "confidence": 0.86,
+    "exclude": "\\b(?:accessor(?:y|ies)|spare parts?|replacement parts?|replacement (?:lens|shade|diffuser|trim|driver)|retrofit kit|led retrofit\\b|trim(?: ring| kit| only)|housing(?: kit| only)|junction box|mounting (?:brackets?|clips?|kits?|plates?)|power (?:supply|pack|feed)|controllers?|sensors?|dimmers?|connectors?|adapters?|drivers?|mounting hardware|track (?:rails?|systems?|accessories)|unlit|non[- ]?(?:lighted|illuminated)|ceiling fan(?:s| light kit)?|pull chains?)\\b|\\b(?:grow light|horticultur\\w+|hazardous (?:area|location)|explosion[- ]proof|emergency (?:light|lighting|luminaire|unit)|exit (?:sign|light)|bollard|street(?:light| light| lighting)|pole[- ]top|post[- ]top|in[- ]ground|in[- ]grade|(?:high|low)[- ]bay|sports light(?:ing)?|stadi(?:um|a)|flood ?light|tunnel light|wall[ -]?pack|step[- ]light|signage|uv[- ]?c)\\b|\\bconvertible\\b|\\b(?:pendant|suspension|suspended)\\s*[/+]\\s*(?:surface|recessed|wall)|\\b(?:wall|surface|recessed)\\s*[/+]\\s*(?:pendant|suspension|suspended)|\\b(?:recessed|inset|table|base only|lampshade)\\b|\\b(?:alternative to|power pack)\\b"
+  },
+  {
+    "class_id": "EC000302",
+    "what_it_is": "Table lamp",
+    "rationale": "The description identifies a complete table lamp as the primary item.",
+    "pattern": "^.{0,150}\\b(?:table|desk|bedside) (?:led )?(?:lamp|luminaire)s?\\b",
+    "field": "description",
+    "confidence": 0.83,
+    "exclude": "\\b(?:accessor(?:y|ies)|spare parts?|replacement parts?|replacement (?:lens|shade|diffuser|trim|driver)|retrofit kit|led retrofit\\b|trim(?: ring| kit| only)|housing(?: kit| only)|junction box|mounting (?:brackets?|clips?|kits?|plates?)|power (?:supply|pack|feed)|controllers?|sensors?|dimmers?|connectors?|adapters?|drivers?|mounting hardware|track (?:rails?|systems?|accessories)|unlit|non[- ]?(?:lighted|illuminated)|ceiling fan(?:s| light kit)?|pull chains?)\\b|\\b(?:grow light|horticultur\\w+|hazardous (?:area|location)|explosion[- ]proof|emergency (?:light|lighting|luminaire|unit)|exit (?:sign|light)|bollard|street(?:light| light| lighting)|pole[- ]top|post[- ]top|in[- ]ground|in[- ]grade|(?:high|low)[- ]bay|sports light(?:ing)?|stadi(?:um|a)|flood ?light|tunnel light|wall[ -]?pack|step[- ]light|signage|uv[- ]?c)\\b|\\bconvertible\\b|\\b(?:pendant|suspension|suspended)\\s*[/+]\\s*(?:surface|recessed|wall)|\\b(?:wall|surface|recessed)\\s*[/+]\\s*(?:pendant|suspension|suspended)|\\b(?:floor|ceiling|wall|pendant|shade|stand|lights? for)\\b"
+  },
+  {
+    "class_id": "EC000300",
+    "what_it_is": "Floor lamp",
+    "rationale": "The description identifies a freestanding floor lamp as the primary item.",
+    "pattern": "^(?![^.]{0,150}\\b(?:alternative to|pairs? with|match with|available as)\\b).{0,155}\\b(?:floor|freestanding) (?:led )?(?:lamp|luminaire)s?\\b",
+    "field": "description",
+    "confidence": 0.83,
+    "exclude": "\\b(?:accessor(?:y|ies)|spare parts?|replacement parts?|replacement (?:lens|shade|diffuser|trim|driver)|retrofit kit|led retrofit\\b|trim(?: ring| kit| only)|housing(?: kit| only)|junction box|mounting (?:brackets?|clips?|kits?|plates?)|power (?:supply|pack|feed)|controllers?|sensors?|dimmers?|connectors?|adapters?|drivers?|mounting hardware|track (?:rails?|systems?|accessories)|unlit|non[- ]?(?:lighted|illuminated)|ceiling fan(?:s| light kit)?|pull chains?)\\b|\\b(?:grow light|horticultur\\w+|hazardous (?:area|location)|explosion[- ]proof|emergency (?:light|lighting|luminaire|unit)|exit (?:sign|light)|bollard|street(?:light| light| lighting)|pole[- ]top|post[- ]top|in[- ]ground|in[- ]grade|(?:high|low)[- ]bay|sports light(?:ing)?|stadi(?:um|a)|flood ?light|tunnel light|wall[ -]?pack|step[- ]light|signage|uv[- ]?c)\\b|\\bconvertible\\b|\\b(?:pendant|suspension|suspended)\\s*[/+]\\s*(?:surface|recessed|wall)|\\b(?:wall|surface|recessed)\\s*[/+]\\s*(?:pendant|suspension|suspended)|\\b(?:wall|table|ceiling|pendant|recessed|inset|shade|base only)\\b"
+  },
+  {
+    "class_id": "EC001743",
+    "what_it_is": "Pendant or chandelier",
+    "rationale": "The title identifies a suspended decorative luminaire.",
+    "pattern": "\\b(?:pendants?|chandeliers?|suspension (?:light|lamps?|luminaires?))\\b",
+    "field": "name",
+    "confidence": 0.86,
+    "exclude": "\\b(?:accessor(?:y|ies)|spare parts?|replacement parts?|replacement (?:lens|shade|diffuser|trim|driver)|retrofit kit|led retrofit\\b|trim(?: ring| kit| only)|housing(?: kit| only)|junction box|mounting (?:brackets?|clips?|kits?|plates?)|power (?:supply|pack|feed)|controllers?|sensors?|dimmers?|connectors?|adapters?|drivers?|mounting hardware|track (?:rails?|systems?|accessories)|unlit|non[- ]?(?:lighted|illuminated)|ceiling fan(?:s| light kit)?|pull chains?)\\b|\\b(?:grow light|horticultur\\w+|hazardous (?:area|location)|explosion[- ]proof|emergency (?:light|lighting|luminaire|unit)|exit (?:sign|light)|bollard|street(?:light| light| lighting)|pole[- ]top|post[- ]top|in[- ]ground|in[- ]grade|(?:high|low)[- ]bay|sports light(?:ing)?|stadi(?:um|a)|flood ?light|tunnel light|wall[ -]?pack|step[- ]light|signage|uv[- ]?c)\\b|\\bconvertible\\b|\\b(?:pendant|suspension|suspended)\\s*[/+]\\s*(?:surface|recessed|wall)|\\b(?:wall|surface|recessed)\\s*[/+]\\s*(?:pendant|suspension|suspended)|\\b(?:semi[- ]?flush|wall sconce|pendant[- ]mount (?:kit|bracket|accessor\\w+)|pendant (?:kit|stem|cord|shade|mounting|adapter|station|speaker)|down[ -]?light|chandelier (?:shade|bulb))\\b"
+  },
+  {
+    "class_id": "EC001743",
+    "what_it_is": "Suspended linear luminaire",
+    "rationale": "The product title identifies a suspended, energized linear fixture.",
+    "pattern": "\\b(?:suspended (?:linear|led|luminaire|fixture)|(?:linear|led) suspended|suspended acoustic (?:luminaire|light|fixture))\\b",
+    "field": "name",
+    "confidence": 0.84,
+    "exclude": "\\b(?:accessor(?:y|ies)|spare parts?|replacement parts?|replacement (?:lens|shade|diffuser|trim|driver)|retrofit kit|led retrofit\\b|trim(?: ring| kit| only)|housing(?: kit| only)|junction box|mounting (?:brackets?|clips?|kits?|plates?)|power (?:supply|pack|feed)|controllers?|sensors?|dimmers?|connectors?|adapters?|drivers?|mounting hardware|track (?:rails?|systems?|accessories)|unlit|non[- ]?(?:lighted|illuminated)|ceiling fan(?:s| light kit)?|pull chains?)\\b|\\b(?:grow light|horticultur\\w+|hazardous (?:area|location)|explosion[- ]proof|emergency (?:light|lighting|luminaire|unit)|exit (?:sign|light)|bollard|street(?:light| light| lighting)|pole[- ]top|post[- ]top|in[- ]ground|in[- ]grade|(?:high|low)[- ]bay|sports light(?:ing)?|stadi(?:um|a)|flood ?light|tunnel light|wall[ -]?pack|step[- ]light|signage|uv[- ]?c)\\b|\\bconvertible\\b|\\b(?:pendant|suspension|suspended)\\s*[/+]\\s*(?:surface|recessed|wall)|\\b(?:wall|surface|recessed)\\s*[/+]\\s*(?:pendant|suspension|suspended)|\\b(?:ceiling panels?|acoustic baffle(?: unlit)?|canopy kit|down[ -]?light|track)\\b"
+  },
+  {
+    "class_id": "EC001743",
+    "what_it_is": "Island pendant light",
+    "rationale": "The title identifies a multi-light island fixture or island light.",
+    "pattern": "\\b(?:\\d+\\s*(?:-| )?(?:light|lt) island|island (?:light|chandelier|pendant))\\b",
+    "field": "name",
+    "confidence": 0.84,
+    "exclude": "\\b(?:accessor(?:y|ies)|spare parts?|replacement parts?|replacement (?:lens|shade|diffuser|trim|driver)|retrofit kit|led retrofit\\b|trim(?: ring| kit| only)|housing(?: kit| only)|junction box|mounting (?:brackets?|clips?|kits?|plates?)|power (?:supply|pack|feed)|controllers?|sensors?|dimmers?|connectors?|adapters?|drivers?|mounting hardware|track (?:rails?|systems?|accessories)|unlit|non[- ]?(?:lighted|illuminated)|ceiling fan(?:s| light kit)?|pull chains?)\\b|\\b(?:grow light|horticultur\\w+|hazardous (?:area|location)|explosion[- ]proof|emergency (?:light|lighting|luminaire|unit)|exit (?:sign|light)|bollard|street(?:light| light| lighting)|pole[- ]top|post[- ]top|in[- ]ground|in[- ]grade|(?:high|low)[- ]bay|sports light(?:ing)?|stadi(?:um|a)|flood ?light|tunnel light|wall[ -]?pack|step[- ]light|signage|uv[- ]?c)\\b|\\bconvertible\\b|\\b(?:pendant|suspension|suspended)\\s*[/+]\\s*(?:surface|recessed|wall)|\\b(?:wall|surface|recessed)\\s*[/+]\\s*(?:pendant|suspension|suspended)|\\b(?:ceiling flush|wall sconce)\\b"
+  },
+  {
+    "class_id": "EC001743",
+    "what_it_is": "Pendant luminaire",
+    "rationale": "The description identifies the complete fixture as a pendant or suspension lamp.",
+    "pattern": "^(?!.{0,260}\\b(?:pendant|suspended)\\s*(?:,|/|or|and)\\s*(?:surface|recessed|wall)\\b)(?:(?!\\b(?:for use with|accessor(?:y|ies)|paired with|companion to|canopy|mounting)\\b)[^.]){0,200}\\b(?:pendant (?:linear )?(?:luminaire|light|lamp|fixture|globe)|(?:led|cylinder|acoustic|bowl-style|architectural|suspended) pendant|(?:metallic |metal )?suspension lamp|contemporary chandelier|(?:is an?|the \\w+ is an?) (?:[\\w-]+\\s+){0,3}(?:pendant|chandelier))\\b|^.{0,100}\\b(?:contemporary|decorative|open office|modern) chandelier\\b",
+    "field": "description",
+    "confidence": 0.82,
+    "exclude": "\\b(?:accessor(?:y|ies)|spare parts?|replacement parts?|replacement (?:lens|shade|diffuser|trim|driver)|retrofit kit|led retrofit\\b|trim(?: ring| kit| only)|housing(?: kit| only)|junction box|mounting (?:brackets?|clips?|kits?|plates?)|power (?:supply|pack|feed)|controllers?|sensors?|dimmers?|connectors?|adapters?|drivers?|mounting hardware|track (?:rails?|systems?|accessories)|unlit|non[- ]?(?:lighted|illuminated)|ceiling fan(?:s| light kit)?|pull chains?)\\b|\\b(?:grow light|horticultur\\w+|hazardous (?:area|location)|explosion[- ]proof|emergency (?:light|lighting|luminaire|unit)|exit (?:sign|light)|bollard|street(?:light| light| lighting)|pole[- ]top|post[- ]top|in[- ]ground|in[- ]grade|(?:high|low)[- ]bay|sports light(?:ing)?|stadi(?:um|a)|flood ?light|tunnel light|wall[ -]?pack|step[- ]light|signage|uv[- ]?c)\\b|\\bconvertible\\b|\\b(?:pendant|suspension|suspended)\\s*[/+]\\s*(?:surface|recessed|wall)|\\b(?:wall|surface|recessed)\\s*[/+]\\s*(?:pendant|suspension|suspended)|\\b(?:sconce|wall mount|recessed|surface|flush|ceiling panel|down[ -]?light|unlit|cylinder wall|floor|table|lights? tracks?)\\b"
+  },
+  {
+    "class_id": "EC001743",
+    "what_it_is": "Suspended linear luminaire",
+    "rationale": "The description identifies a complete suspended linear fixture.",
+    "pattern": "\\b(?:suspended linear (?:led )?(?:lighting fixture|luminaire|fixture)|(?:suspended|suspension|pendant)[- ]mounted (?:linear )?(?:led )?(?:luminaire|fixture)|linear (?:luminaire|fixture) (?:designed )?for (?:pendant|suspended) mounting)\\b",
+    "field": "description",
+    "confidence": 0.83,
+    "exclude": "\\b(?:accessor(?:y|ies)|spare parts?|replacement parts?|replacement (?:lens|shade|diffuser|trim|driver)|retrofit kit|led retrofit\\b|trim(?: ring| kit| only)|housing(?: kit| only)|junction box|mounting (?:brackets?|clips?|kits?|plates?)|power (?:supply|pack|feed)|controllers?|sensors?|dimmers?|connectors?|adapters?|drivers?|mounting hardware|track (?:rails?|systems?|accessories)|unlit|non[- ]?(?:lighted|illuminated)|ceiling fan(?:s| light kit)?|pull chains?)\\b|\\b(?:grow light|horticultur\\w+|hazardous (?:area|location)|explosion[- ]proof|emergency (?:light|lighting|luminaire|unit)|exit (?:sign|light)|bollard|street(?:light| light| lighting)|pole[- ]top|post[- ]top|in[- ]ground|in[- ]grade|(?:high|low)[- ]bay|sports light(?:ing)?|stadi(?:um|a)|flood ?light|tunnel light|wall[ -]?pack|step[- ]light|signage|uv[- ]?c)\\b|\\bconvertible\\b|\\b(?:pendant|suspension|suspended)\\s*[/+]\\s*(?:surface|recessed|wall)|\\b(?:wall|surface|recessed)\\s*[/+]\\s*(?:pendant|suspension|suspended)|\\b(?:surface|recessed|wall mount|down[ -]?light|track|accessor\\w+)\\b|\\b(?:spot|flood|projector)\\b"
+  },
+  {
+    "class_id": "EC002892",
+    "what_it_is": "Ceiling or wall luminaire",
+    "rationale": "The title identifies a flush ceiling fixture, wall sconce, vanity luminaire, or recessed ceiling panel.",
+    "pattern": "\\b(?:wall sconce|sconces?|wall (?:lamps?|luminaires?|lights?|lighting fixtures?)|ceiling (?:lamps?|luminaires?|lights?|lighting fixtures?)|(?:semi[- ]?)?flush[- ]?mount(?:s|ed)?|troffers?|flat panel (?:lights?|luminaires?)|led flat panel|wall cylinders?|vanity (?:lights?|bars?|fixtures?|\\d+\\s*(?:\\\"|in\\.?)))\\b",
+    "field": "name",
+    "confidence": 0.86,
+    "exclude": "\\b(?:accessor(?:y|ies)|spare parts?|replacement parts?|replacement (?:lens|shade|diffuser|trim|driver)|retrofit kit|led retrofit\\b|trim(?: ring| kit| only)|housing(?: kit| only)|junction box|mounting (?:brackets?|clips?|kits?|plates?)|power (?:supply|pack|feed)|controllers?|sensors?|dimmers?|connectors?|adapters?|drivers?|mounting hardware|track (?:rails?|systems?|accessories)|unlit|non[- ]?(?:lighted|illuminated)|ceiling fan(?:s| light kit)?|pull chains?)\\b|\\b(?:grow light|horticultur\\w+|hazardous (?:area|location)|explosion[- ]proof|emergency (?:light|lighting|luminaire|unit)|exit (?:sign|light)|bollard|street(?:light| light| lighting)|pole[- ]top|post[- ]top|in[- ]ground|in[- ]grade|(?:high|low)[- ]bay|sports light(?:ing)?|stadi(?:um|a)|flood ?light|tunnel light|wall[ -]?pack|step[- ]light|signage|uv[- ]?c)\\b|\\bconvertible\\b|\\b(?:pendant|suspension|suspended)\\s*[/+]\\s*(?:surface|recessed|wall)|\\b(?:wall|surface|recessed)\\s*[/+]\\s*(?:pendant|suspension|suspended)|\\b(?:down[ -]?lights?|spotlights?|track|solar|wall wash|up/down cylinder|decorative (?:lighted |illuminated )?mirror|mirror tv|lampshade)\\b"
+  },
+  {
+    "class_id": "EC002892",
+    "what_it_is": "Vanity or bath wall light",
+    "rationale": "The title identifies an illuminated bath or vanity fixture.",
+    "pattern": "\\b(?:\\d+\\s*(?:-| )?(?:lights?|lt) (?:ada )?(?:bath|vanity)|vanity|bathbar|bath bar)(?:\\s*[-–—]|\\s*$|\\s+light\\b)",
+    "field": "name",
+    "confidence": 0.84,
+    "exclude": "\\b(?:accessor(?:y|ies)|spare parts?|replacement parts?|replacement (?:lens|shade|diffuser|trim|driver)|retrofit kit|led retrofit\\b|trim(?: ring| kit| only)|housing(?: kit| only)|junction box|mounting (?:brackets?|clips?|kits?|plates?)|power (?:supply|pack|feed)|controllers?|sensors?|dimmers?|connectors?|adapters?|drivers?|mounting hardware|track (?:rails?|systems?|accessories)|unlit|non[- ]?(?:lighted|illuminated)|ceiling fan(?:s| light kit)?|pull chains?)\\b|\\b(?:grow light|horticultur\\w+|hazardous (?:area|location)|explosion[- ]proof|emergency (?:light|lighting|luminaire|unit)|exit (?:sign|light)|bollard|street(?:light| light| lighting)|pole[- ]top|post[- ]top|in[- ]ground|in[- ]grade|(?:high|low)[- ]bay|sports light(?:ing)?|stadi(?:um|a)|flood ?light|tunnel light|wall[ -]?pack|step[- ]light|signage|uv[- ]?c)\\b|\\bconvertible\\b|\\b(?:pendant|suspension|suspended)\\s*[/+]\\s*(?:surface|recessed|wall)|\\b(?:wall|surface|recessed)\\s*[/+]\\s*(?:pendant|suspension|suspended)|\\b(?:mirror|sink|cabinet|panel|replacement|accessor\\w+)\\b"
+  },
+  {
+    "class_id": "EC002892",
+    "what_it_is": "Under-cabinet luminaire",
+    "rationale": "The product title identifies an installed under-cabinet lighting fixture.",
+    "pattern": "\\bunder[- ]cab(?:inet)?(?:\\s+((?:led )?(?:light(?:ing)?|fixture|luminaire|strip)))?\\s*$|\\bunder[- ]cabinet (?:led )?(?:lighting fixture|luminaire|light bar|strip fixture)\\b",
+    "field": "name",
+    "confidence": 0.84,
+    "exclude": "\\b(?:accessor(?:y|ies)|spare parts?|replacement parts?|replacement (?:lens|shade|diffuser|trim|driver)|retrofit kit|led retrofit\\b|trim(?: ring| kit| only)|housing(?: kit| only)|junction box|mounting (?:brackets?|clips?|kits?|plates?)|power (?:supply|pack|feed)|controllers?|sensors?|dimmers?|connectors?|adapters?|drivers?|mounting hardware|track (?:rails?|systems?|accessories)|unlit|non[- ]?(?:lighted|illuminated)|ceiling fan(?:s| light kit)?|pull chains?)\\b|\\b(?:grow light|horticultur\\w+|hazardous (?:area|location)|explosion[- ]proof|emergency (?:light|lighting|luminaire|unit)|exit (?:sign|light)|bollard|street(?:light| light| lighting)|pole[- ]top|post[- ]top|in[- ]ground|in[- ]grade|(?:high|low)[- ]bay|sports light(?:ing)?|stadi(?:um|a)|flood ?light|tunnel light|wall[ -]?pack|step[- ]light|signage|uv[- ]?c)\\b|\\bconvertible\\b|\\b(?:pendant|suspension|suspended)\\s*[/+]\\s*(?:surface|recessed|wall)|\\b(?:wall|surface|recessed)\\s*[/+]\\s*(?:pendant|suspension|suspended)|\\b(?:lighting tape|led tape|ribbon|receptacle|power strip)\\b"
+  },
+  {
+    "class_id": "EC002892",
+    "what_it_is": "Surface or recessed luminaire",
+    "rationale": "The description identifies a complete recessed, surface-mounted, or wall-mounted luminaire.",
+    "pattern": "^(?!.{0,260}\\b(?:pendant|suspended)\\s*(?:,|/|or|and)\\s*(?:surface|recessed|wall)\\b).{0,175}\\b(?:wall[- ]mounted|wall|ceiling[- ]mounted|ceiling|surface[- ]mounted|surface|recessed|lay[- ]in|grid[- ]mounted) (?:[\\w-]+\\s+){0,3}(?:luminaire|light fixture|lighting fixture)s?\\b",
+    "field": "description",
+    "confidence": 0.82,
+    "exclude": "\\b(?:accessor(?:y|ies)|spare parts?|replacement parts?|replacement (?:lens|shade|diffuser|trim|driver)|retrofit kit|led retrofit\\b|trim(?: ring| kit| only)|housing(?: kit| only)|junction box|mounting (?:brackets?|clips?|kits?|plates?)|power (?:supply|pack|feed)|controllers?|sensors?|dimmers?|connectors?|adapters?|drivers?|mounting hardware|track (?:rails?|systems?|accessories)|unlit|non[- ]?(?:lighted|illuminated)|ceiling fan(?:s| light kit)?|pull chains?)\\b|\\b(?:grow light|horticultur\\w+|hazardous (?:area|location)|explosion[- ]proof|emergency (?:light|lighting|luminaire|unit)|exit (?:sign|light)|bollard|street(?:light| light| lighting)|pole[- ]top|post[- ]top|in[- ]ground|in[- ]grade|(?:high|low)[- ]bay|sports light(?:ing)?|stadi(?:um|a)|flood ?light|tunnel light|wall[ -]?pack|step[- ]light|signage|uv[- ]?c)\\b|\\bconvertible\\b|\\b(?:pendant|suspension|suspended)\\s*[/+]\\s*(?:surface|recessed|wall)|\\b(?:wall|surface|recessed)\\s*[/+]\\s*(?:pendant|suspension|suspended)|\\b(?:ground|deck|stair|underwater|step|orientation|down[ -]?lights?|spots?|track|projector|wall wash|flood|mirror|pendant|suspension|suspended|chandelier|floor|table)\\b"
+  },
+  {
+    "class_id": "EC002892",
+    "what_it_is": "Recessed architectural ceiling panel",
+    "rationale": "The title identifies a recessed or lay-in illuminated architectural fabric panel.",
+    "pattern": "\\b(?:recessed|lay[- ]in)\\b[^.]{0,70}\\bfabric light form\\b",
+    "field": "name",
+    "confidence": 0.83,
+    "exclude": "\\b(?:accessor(?:y|ies)|spare parts?|replacement parts?|replacement (?:lens|shade|diffuser|trim|driver)|retrofit kit|led retrofit\\b|trim(?: ring| kit| only)|housing(?: kit| only)|junction box|mounting (?:brackets?|clips?|kits?|plates?)|power (?:supply|pack|feed)|controllers?|sensors?|dimmers?|connectors?|adapters?|drivers?|mounting hardware|track (?:rails?|systems?|accessories)|unlit|non[- ]?(?:lighted|illuminated)|ceiling fan(?:s| light kit)?|pull chains?)\\b|\\b(?:grow light|horticultur\\w+|hazardous (?:area|location)|explosion[- ]proof|emergency (?:light|lighting|luminaire|unit)|exit (?:sign|light)|bollard|street(?:light| light| lighting)|pole[- ]top|post[- ]top|in[- ]ground|in[- ]grade|(?:high|low)[- ]bay|sports light(?:ing)?|stadi(?:um|a)|flood ?light|tunnel light|wall[ -]?pack|step[- ]light|signage|uv[- ]?c)\\b|\\bconvertible\\b|\\b(?:pendant|suspension|suspended)\\s*[/+]\\s*(?:surface|recessed|wall)|\\b(?:wall|surface|recessed)\\s*[/+]\\s*(?:pendant|suspension|suspended)"
+  },
+  {
+    "class_id": "EC002892",
+    "what_it_is": "Ceiling or wall luminaire",
+    "rationale": "The description identifies a complete ceiling, bath, or wall fixture.",
+    "pattern": "^.{0,175}\\b(?:wall sconces?|wall (?:lamp|light)s? (?:with|for|providing)|ceiling (?:lamp|light)s? (?:with|for|providing)|flush[- ]?mount[^.]{0,40}(?:luminaire|fixture|light|made)|(?:led|bathroom|vanity) (?:bath ?bar|vanity light))\\b",
+    "field": "description",
+    "confidence": 0.82,
+    "exclude": "\\b(?:accessor(?:y|ies)|spare parts?|replacement parts?|replacement (?:lens|shade|diffuser|trim|driver)|retrofit kit|led retrofit\\b|trim(?: ring| kit| only)|housing(?: kit| only)|junction box|mounting (?:brackets?|clips?|kits?|plates?)|power (?:supply|pack|feed)|controllers?|sensors?|dimmers?|connectors?|adapters?|drivers?|mounting hardware|track (?:rails?|systems?|accessories)|unlit|non[- ]?(?:lighted|illuminated)|ceiling fan(?:s| light kit)?|pull chains?)\\b|\\b(?:grow light|horticultur\\w+|hazardous (?:area|location)|explosion[- ]proof|emergency (?:light|lighting|luminaire|unit)|exit (?:sign|light)|bollard|street(?:light| light| lighting)|pole[- ]top|post[- ]top|in[- ]ground|in[- ]grade|(?:high|low)[- ]bay|sports light(?:ing)?|stadi(?:um|a)|flood ?light|tunnel light|wall[ -]?pack|step[- ]light|signage|uv[- ]?c)\\b|\\bconvertible\\b|\\b(?:pendant|suspension|suspended)\\s*[/+]\\s*(?:surface|recessed|wall)|\\b(?:wall|surface|recessed)\\s*[/+]\\s*(?:pendant|suspension|suspended)|\\b(?:mirror|cabinet|pendant|chandelier|table|floor|down[ -]?light|spotlight|track|wall wash|clearance\\W*lot)\\b"
+  },
+  {
+    "class_id": "EC000300",
+    "what_it_is": "Floor lamp",
+    "rationale": "The manufacturer's product URL places the listing in its corresponding fixture category.",
+    "pattern": "^https?://(?:(?:www\\.)?estiluz\\.com/(?:[a-z]{2}_[a-z]{2}/)?|(?:www\\.)?eltorrent\\.com/(?:[a-z]{2}/)?(?:lamps/)?|usa\\.flos\\.com/)(?:modern-)?floor-(?:lamps|lights)/[^/?#]+/?(?:[?#]|$)",
+    "field": "url",
+    "confidence": 0.81,
+    "exclude": "\\b(?:accessor(?:y|ies)|spare parts?|replacement parts?|replacement (?:lens|shade|diffuser|trim|driver)|retrofit kit|led retrofit\\b|trim(?: ring| kit| only)|housing(?: kit| only)|junction box|mounting (?:brackets?|clips?|kits?|plates?)|power (?:supply|pack|feed)|controllers?|sensors?|dimmers?|connectors?|adapters?|drivers?|mounting hardware|track (?:rails?|systems?|accessories)|unlit|non[- ]?(?:lighted|illuminated)|ceiling fan(?:s| light kit)?|pull chains?)\\b|\\b(?:grow light|horticultur\\w+|hazardous (?:area|location)|explosion[- ]proof|emergency (?:light|lighting|luminaire|unit)|exit (?:sign|light)|bollard|street(?:light| light| lighting)|pole[- ]top|post[- ]top|in[- ]ground|in[- ]grade|(?:high|low)[- ]bay|sports light(?:ing)?|stadi(?:um|a)|flood ?light|tunnel light|wall[ -]?pack|step[- ]light|signage|uv[- ]?c)\\b|\\bconvertible\\b|\\b(?:pendant|suspension|suspended)\\s*[/+]\\s*(?:surface|recessed|wall)|\\b(?:wall|surface|recessed)\\s*[/+]\\s*(?:pendant|suspension|suspended)|\\btable\\b"
+  },
+  {
+    "class_id": "EC000302",
+    "what_it_is": "Table lamp",
+    "rationale": "The manufacturer's product URL places the listing in its corresponding fixture category.",
+    "pattern": "^https?://(?:(?:www\\.)?estiluz\\.com/(?:[a-z]{2}_[a-z]{2}/)?|(?:www\\.)?eltorrent\\.com/(?:[a-z]{2}/)?(?:lamps/)?|usa\\.flos\\.com/)(?:modern-)?(?:table|desk)-(?:lamps|lights)/[^/?#]+/?(?:[?#]|$)",
+    "field": "url",
+    "confidence": 0.81,
+    "exclude": "\\b(?:accessor(?:y|ies)|spare parts?|replacement parts?|replacement (?:lens|shade|diffuser|trim|driver)|retrofit kit|led retrofit\\b|trim(?: ring| kit| only)|housing(?: kit| only)|junction box|mounting (?:brackets?|clips?|kits?|plates?)|power (?:supply|pack|feed)|controllers?|sensors?|dimmers?|connectors?|adapters?|drivers?|mounting hardware|track (?:rails?|systems?|accessories)|unlit|non[- ]?(?:lighted|illuminated)|ceiling fan(?:s| light kit)?|pull chains?)\\b|\\b(?:grow light|horticultur\\w+|hazardous (?:area|location)|explosion[- ]proof|emergency (?:light|lighting|luminaire|unit)|exit (?:sign|light)|bollard|street(?:light| light| lighting)|pole[- ]top|post[- ]top|in[- ]ground|in[- ]grade|(?:high|low)[- ]bay|sports light(?:ing)?|stadi(?:um|a)|flood ?light|tunnel light|wall[ -]?pack|step[- ]light|signage|uv[- ]?c)\\b|\\bconvertible\\b|\\b(?:pendant|suspension|suspended)\\s*[/+]\\s*(?:surface|recessed|wall)|\\b(?:wall|surface|recessed)\\s*[/+]\\s*(?:pendant|suspension|suspended)|\\bfloor\\b"
+  },
+  {
+    "class_id": "EC001743",
+    "what_it_is": "Pendant luminaire",
+    "rationale": "The manufacturer's product URL places the listing in its corresponding fixture category.",
+    "pattern": "^https?://(?:(?:www\\.)?estiluz\\.com/(?:[a-z]{2}_[a-z]{2}/)?|(?:www\\.)?eltorrent\\.com/(?:[a-z]{2}/)?(?:lamps/)?|usa\\.flos\\.com/)(?:modern-)?(?:hanging|suspension|pendant)-(?:lamps|lights)/[^/?#]+/?(?:[?#]|$)",
+    "field": "url",
+    "confidence": 0.81,
+    "exclude": "\\b(?:accessor(?:y|ies)|spare parts?|replacement parts?|replacement (?:lens|shade|diffuser|trim|driver)|retrofit kit|led retrofit\\b|trim(?: ring| kit| only)|housing(?: kit| only)|junction box|mounting (?:brackets?|clips?|kits?|plates?)|power (?:supply|pack|feed)|controllers?|sensors?|dimmers?|connectors?|adapters?|drivers?|mounting hardware|track (?:rails?|systems?|accessories)|unlit|non[- ]?(?:lighted|illuminated)|ceiling fan(?:s| light kit)?|pull chains?)\\b|\\b(?:grow light|horticultur\\w+|hazardous (?:area|location)|explosion[- ]proof|emergency (?:light|lighting|luminaire|unit)|exit (?:sign|light)|bollard|street(?:light| light| lighting)|pole[- ]top|post[- ]top|in[- ]ground|in[- ]grade|(?:high|low)[- ]bay|sports light(?:ing)?|stadi(?:um|a)|flood ?light|tunnel light|wall[ -]?pack|step[- ]light|signage|uv[- ]?c)\\b|\\bconvertible\\b|\\b(?:pendant|suspension|suspended)\\s*[/+]\\s*(?:surface|recessed|wall)|\\b(?:wall|surface|recessed)\\s*[/+]\\s*(?:pendant|suspension|suspended)|\\b(?:floor|table|sconce|wall|flush|downlight)\\b|\\b(?:aplique|applique)\\b"
+  },
+  {
+    "class_id": "EC002892",
+    "what_it_is": "Ceiling or wall luminaire",
+    "rationale": "The manufacturer's product URL places the listing in its corresponding fixture category.",
+    "pattern": "^https?://(?:(?:www\\.)?estiluz\\.com/(?:[a-z]{2}_[a-z]{2}/)?|(?:www\\.)?eltorrent\\.com/(?:[a-z]{2}/)?(?:lamps/)?|usa\\.flos\\.com/)(?:modern-)?(?:wall|ceiling)-(?:lamps|lights)/[^/?#]+/?(?:[?#]|$)",
+    "field": "url",
+    "confidence": 0.81,
+    "exclude": "\\b(?:accessor(?:y|ies)|spare parts?|replacement parts?|replacement (?:lens|shade|diffuser|trim|driver)|retrofit kit|led retrofit\\b|trim(?: ring| kit| only)|housing(?: kit| only)|junction box|mounting (?:brackets?|clips?|kits?|plates?)|power (?:supply|pack|feed)|controllers?|sensors?|dimmers?|connectors?|adapters?|drivers?|mounting hardware|track (?:rails?|systems?|accessories)|unlit|non[- ]?(?:lighted|illuminated)|ceiling fan(?:s| light kit)?|pull chains?)\\b|\\b(?:grow light|horticultur\\w+|hazardous (?:area|location)|explosion[- ]proof|emergency (?:light|lighting|luminaire|unit)|exit (?:sign|light)|bollard|street(?:light| light| lighting)|pole[- ]top|post[- ]top|in[- ]ground|in[- ]grade|(?:high|low)[- ]bay|sports light(?:ing)?|stadi(?:um|a)|flood ?light|tunnel light|wall[ -]?pack|step[- ]light|signage|uv[- ]?c)\\b|\\bconvertible\\b|\\b(?:pendant|suspension|suspended)\\s*[/+]\\s*(?:surface|recessed|wall)|\\b(?:wall|surface|recessed)\\s*[/+]\\s*(?:pendant|suspension|suspended)|\\b(?:mirror|pendant|suspension|floor|table|downlight|spotlight)\\b"
+  },
+  {
+    "class_id": "EC000101",
+    "what_it_is": "Lighting track rail",
+    "rationale": "The manufacturer identifies the product as its Superrail lighting track system.",
+    "pattern": "^https?://(?:www\\.)?iguzzini\\.com/[^?#]*/superrail/?(?:[?#]|$)",
+    "field": "url",
+    "confidence": 0.83,
+    "exclude": "\\b(?:spots?|heads?|projectors?|modules?|spotlights?|pendants?|connectors?|end caps?)\\b"
+  },
+  {
+    "class_id": "EC002892",
+    "what_it_is": "Under-cabinet luminaire",
+    "rationale": "The name identifies a hard-mounted undercabinet lighting fixture.",
+    "pattern": "\\b(?:led )?undercabinet\\b",
+    "field": "name",
+    "confidence": 0.85,
+    "exclude": "\\b(?:accessor(?:y|ies)|spare parts?|replacement parts?|replacement (?:lens|shade|diffuser|trim|driver)|retrofit kit|led retrofit\\b|trim(?: ring| kit| only)|housing(?: kit| only)|junction box|mounting (?:brackets?|clips?|kits?|plates?)|power (?:supply|pack|feed)|controllers?|sensors?|dimmers?|connectors?|adapters?|drivers?|mounting hardware|track (?:rails?|systems?|accessories)|unlit|non[- ]?(?:lighted|illuminated)|ceiling fan(?:s| light kit)?|pull chains?)\\b|\\b(?:grow light|horticultur\\w+|hazardous (?:area|location)|explosion[- ]proof|emergency (?:light|lighting|luminaire|unit)|exit (?:sign|light)|bollard|street(?:light| light| lighting)|pole[- ]top|post[- ]top|in[- ]ground|in[- ]grade|(?:high|low)[- ]bay|sports light(?:ing)?|stadi(?:um|a)|flood ?light|tunnel light|wall[ -]?pack|step[- ]light|signage|uv[- ]?c)\\b|\\bconvertible\\b|\\b(?:pendant|suspension|suspended)\\s*[/+]\\s*(?:surface|recessed|wall)|\\b(?:wall|surface|recessed)\\s*[/+]\\s*(?:pendant|suspension|suspended)|\\b(?:mounting system|chassis|connector|clips?|cords?|only|lighting tape|strip tape|unlit|downlight trims?)\\b|\\b(?:adaptor|adapter|mounting clips?|clips?|wedges?|replacement|mere cabinet|different product)\\b"
+  },
+  {
+    "class_id": "EC002892",
+    "what_it_is": "Wraparound ceiling luminaire",
+    "rationale": "The title identifies a complete LED wraparound fixture.",
+    "pattern": "\\b(?:led wrap(?:around)?|wraparound (?:led )?(?:light|fixture|luminaire))\\b",
+    "field": "name",
+    "confidence": 0.86,
+    "exclude": "\\b(?:accessor(?:y|ies)|spare parts?|replacement parts?|replacement (?:lens|shade|diffuser|trim|driver)|retrofit kit|led retrofit\\b|trim(?: ring| kit| only)|housing(?: kit| only)|junction box|mounting (?:brackets?|clips?|kits?|plates?)|power (?:supply|pack|feed)|controllers?|sensors?|dimmers?|connectors?|adapters?|drivers?|mounting hardware|track (?:rails?|systems?|accessories)|unlit|non[- ]?(?:lighted|illuminated)|ceiling fan(?:s| light kit)?|pull chains?)\\b|\\b(?:grow light|horticultur\\w+|hazardous (?:area|location)|explosion[- ]proof|emergency (?:light|lighting|luminaire|unit)|exit (?:sign|light)|bollard|street(?:light| light| lighting)|pole[- ]top|post[- ]top|in[- ]ground|in[- ]grade|(?:high|low)[- ]bay|sports light(?:ing)?|stadi(?:um|a)|flood ?light|tunnel light|wall[ -]?pack|step[- ]light|signage|uv[- ]?c)\\b|\\bconvertible\\b|\\b(?:pendant|suspension|suspended)\\s*[/+]\\s*(?:surface|recessed|wall)|\\b(?:wall|surface|recessed)\\s*[/+]\\s*(?:pendant|suspension|suspended)|\\b(?:mounting system|chassis|connector|clips?|cords?|only|lighting tape|strip tape|unlit|downlight trims?)\\b|\\b(?:lens|diffuser|cover|replacement)\\b"
+  },
+  {
+    "class_id": "EC002892",
+    "what_it_is": "Ceiling luminaire",
+    "rationale": "The description identifies the complete product as a ceiling-mounted fixture.",
+    "pattern": "^(?![^.]{0,185}\\b(?:for use with|compatible with|accessor(?:y|ies)|for replacing)\\b).{0,190}\\b(?:ceiling fixture|ceiling[- ]mounted (?:led )?(?:lights?|luminaires?)|fixture (?:designed )?for (?:directly )?mounting (?:to|on) (?:the )?ceiling)\\b",
+    "field": "description",
+    "confidence": 0.83,
+    "exclude": "\\b(?:accessor(?:y|ies)|spare parts?|replacement parts?|replacement (?:lens|shade|diffuser|trim|driver)|retrofit kit|led retrofit\\b|trim(?: ring| kit| only)|housing(?: kit| only)|junction box|mounting (?:brackets?|clips?|kits?|plates?)|power (?:supply|pack|feed)|controllers?|sensors?|dimmers?|connectors?|adapters?|drivers?|mounting hardware|track (?:rails?|systems?|accessories)|unlit|non[- ]?(?:lighted|illuminated)|ceiling fan(?:s| light kit)?|pull chains?)\\b|\\b(?:grow light|horticultur\\w+|hazardous (?:area|location)|explosion[- ]proof|emergency (?:light|lighting|luminaire|unit)|exit (?:sign|light)|bollard|street(?:light| light| lighting)|pole[- ]top|post[- ]top|in[- ]ground|in[- ]grade|(?:high|low)[- ]bay|sports light(?:ing)?|stadi(?:um|a)|flood ?light|tunnel light|wall[ -]?pack|step[- ]light|signage|uv[- ]?c)\\b|\\bconvertible\\b|\\b(?:pendant|suspension|suspended)\\s*[/+]\\s*(?:surface|recessed|wall)|\\b(?:wall|surface|recessed)\\s*[/+]\\s*(?:pendant|suspension|suspended)|\\b(?:mounting system|chassis|connector|clips?|cords?|only|lighting tape|strip tape|unlit|downlight trims?)\\b|\\b(?:pendant|suspended|down[ -]?lights?|chandelier|table|floor|track|wall ?washer)\\b"
+  },
+  {
+    "class_id": "EC002892",
+    "what_it_is": "Mounted linear luminaire",
+    "rationale": "The description specifies recessed, ceiling, or wall mounting for the complete linear luminaire.",
+    "pattern": "^(?![^.]{0,195}\\b(?:pendant|suspend(?:ed|ing)?|integrated into separate fixtures|for use with)\\b).{0,195}\\b(?:recessed (?:ambient )?(?:led|linear led) luminaires?|linear (?:led )?luminaires? (?:designed )?for (?:wall|ceiling|recessed) mounting|luminaire (?:designed )?for recessed. vandal[- ]resistant)\\b",
+    "field": "description",
+    "confidence": 0.83,
+    "exclude": "\\b(?:accessor(?:y|ies)|spare parts?|replacement parts?|replacement (?:lens|shade|diffuser|trim|driver)|retrofit kit|led retrofit\\b|trim(?: ring| kit| only)|housing(?: kit| only)|junction box|mounting (?:brackets?|clips?|kits?|plates?)|power (?:supply|pack|feed)|controllers?|sensors?|dimmers?|connectors?|adapters?|drivers?|mounting hardware|track (?:rails?|systems?|accessories)|unlit|non[- ]?(?:lighted|illuminated)|ceiling fan(?:s| light kit)?|pull chains?)\\b|\\b(?:grow light|horticultur\\w+|hazardous (?:area|location)|explosion[- ]proof|emergency (?:light|lighting|luminaire|unit)|exit (?:sign|light)|bollard|street(?:light| light| lighting)|pole[- ]top|post[- ]top|in[- ]ground|in[- ]grade|(?:high|low)[- ]bay|sports light(?:ing)?|stadi(?:um|a)|flood ?light|tunnel light|wall[ -]?pack|step[- ]light|signage|uv[- ]?c)\\b|\\bconvertible\\b|\\b(?:pendant|suspension|suspended)\\s*[/+]\\s*(?:surface|recessed|wall)|\\b(?:wall|surface|recessed)\\s*[/+]\\s*(?:pendant|suspension|suspended)|\\b(?:mounting system|chassis|connector|clips?|cords?|only|lighting tape|strip tape|unlit|downlight trims?)\\b|\\b(?:pendant|suspended|down[ -]?lights?|mirror|track|system of accessories|compact spotlight)\\b"
+  },
+  {
+    "class_id": "EC002892",
+    "what_it_is": "Wall sconce luminaire",
+    "rationale": "The description identifies the product itself as a mounted architectural sconce.",
+    "pattern": "^(?!.{0,190}\\b(?:companion|coordinating|instead of|alternative to)\\b).{0,170}\\b(?:interior|exterior|outdoor|indoor|church|contemporary|modern) (?:led )?sconces?\\b",
+    "field": "description",
+    "confidence": 0.82,
+    "exclude": "\\b(?:accessor(?:y|ies)|spare parts?|replacement parts?|replacement (?:lens|shade|diffuser|trim|driver)|retrofit kit|led retrofit\\b|trim(?: ring| kit| only)|housing(?: kit| only)|junction box|mounting (?:brackets?|clips?|kits?|plates?)|power (?:supply|pack|feed)|controllers?|sensors?|dimmers?|connectors?|adapters?|drivers?|mounting hardware|track (?:rails?|systems?|accessories)|unlit|non[- ]?(?:lighted|illuminated)|ceiling fan(?:s| light kit)?|pull chains?)\\b|\\b(?:grow light|horticultur\\w+|hazardous (?:area|location)|explosion[- ]proof|emergency (?:light|lighting|luminaire|unit)|exit (?:sign|light)|bollard|street(?:light| light| lighting)|pole[- ]top|post[- ]top|in[- ]ground|in[- ]grade|(?:high|low)[- ]bay|sports light(?:ing)?|stadi(?:um|a)|flood ?light|tunnel light|wall[ -]?pack|step[- ]light|signage|uv[- ]?c)\\b|\\bconvertible\\b|\\b(?:pendant|suspension|suspended)\\s*[/+]\\s*(?:surface|recessed|wall)|\\b(?:wall|surface|recessed)\\s*[/+]\\s*(?:pendant|suspension|suspended)|\\b(?:mounting system|chassis|connector|clips?|cords?|only|lighting tape|strip tape|unlit|downlight trims?)\\b|\\b(?:pendant|chandelier|mirror|table|floor|track|spot)\\b"
+  },
+  {
+    "class_id": "EC000109",
+    "what_it_is": "Linear LED batten",
+    "rationale": "The title specifies a multi-tube rigid linear LED strip fixture.",
+    "pattern": "\\b(?:double|single) tube\\b.{0,35}\\bled strip lights?\\b",
+    "field": "name",
+    "confidence": 0.85,
+    "exclude": "\\b(?:accessor(?:y|ies)|spare parts?|replacement parts?|replacement (?:lens|shade|diffuser|trim|driver)|retrofit kit|led retrofit\\b|trim(?: ring| kit| only)|housing(?: kit| only)|junction box|mounting (?:brackets?|clips?|kits?|plates?)|power (?:supply|pack|feed)|controllers?|sensors?|dimmers?|connectors?|adapters?|drivers?|mounting hardware|track (?:rails?|systems?|accessories)|unlit|non[- ]?(?:lighted|illuminated)|ceiling fan(?:s| light kit)?|pull chains?)\\b|\\b(?:grow light|horticultur\\w+|hazardous (?:area|location)|explosion[- ]proof|emergency (?:light|lighting|luminaire|unit)|exit (?:sign|light)|bollard|street(?:light| light| lighting)|pole[- ]top|post[- ]top|in[- ]ground|in[- ]grade|(?:high|low)[- ]bay|sports light(?:ing)?|stadi(?:um|a)|flood ?light|tunnel light|wall[ -]?pack|step[- ]light|signage|uv[- ]?c)\\b|\\bconvertible\\b|\\b(?:pendant|suspension|suspended)\\s*[/+]\\s*(?:surface|recessed|wall)|\\b(?:wall|surface|recessed)\\s*[/+]\\s*(?:pendant|suspension|suspended)|\\b(?:mounting system|chassis|connector|clips?|cords?|only|lighting tape|strip tape|unlit|downlight trims?)\\b"
+  },
+  {
+    "class_id": "EC001743",
+    "what_it_is": "Suspended chandelier",
+    "rationale": "The manufacturer's product URL identifies a chandelier or pendant lighting fixture.",
+    "pattern": "^https?://(?:www\\.)?lightart\\.com/product/[^/?#]*(?:pendant|chandelier)(?:[-\\w]*)/?(?:[?#]|$)",
+    "field": "url",
+    "confidence": 0.83,
+    "exclude": "\\b(?:accessor(?:y|ies)|spare parts?|replacement parts?|replacement (?:lens|shade|diffuser|trim|driver)|retrofit kit|led retrofit\\b|trim(?: ring| kit| only)|housing(?: kit| only)|junction box|mounting (?:brackets?|clips?|kits?|plates?)|power (?:supply|pack|feed)|controllers?|sensors?|dimmers?|connectors?|adapters?|drivers?|mounting hardware|track (?:rails?|systems?|accessories)|unlit|non[- ]?(?:lighted|illuminated)|ceiling fan(?:s| light kit)?|pull chains?)\\b|\\b(?:grow light|horticultur\\w+|hazardous (?:area|location)|explosion[- ]proof|emergency (?:light|lighting|luminaire|unit)|exit (?:sign|light)|bollard|street(?:light| light| lighting)|pole[- ]top|post[- ]top|in[- ]ground|in[- ]grade|(?:high|low)[- ]bay|sports light(?:ing)?|stadi(?:um|a)|flood ?light|tunnel light|wall[ -]?pack|step[- ]light|signage|uv[- ]?c)\\b|\\bconvertible\\b|\\b(?:pendant|suspension|suspended)\\s*[/+]\\s*(?:surface|recessed|wall)|\\b(?:wall|surface|recessed)\\s*[/+]\\s*(?:pendant|suspension|suspended)|\\b(?:mounting system|chassis|connector|clips?|cords?|only|lighting tape|strip tape|unlit|downlight trims?)\\b|\\b(?:table|floor|wall|sconce|ceiling|replacement|shade only|unlit)\\b"
+  },
+  {
+    "class_id": "EC001743",
+    "what_it_is": "Decorative pendant light",
+    "rationale": "The manufacturer's product URL identifies the listed fixture in the decorative pendant range.",
+    "pattern": "^https?://(?:www\\.)?mercltg\\.com/product/architectural/decorative-pendants/[^/?#]+/?(?:[?#]|$)",
+    "field": "url",
+    "confidence": 0.84,
+    "exclude": "\\b(?:accessor(?:y|ies)|spare parts?|replacement parts?|replacement (?:lens|shade|diffuser|trim|driver)|retrofit kit|led retrofit\\b|trim(?: ring| kit| only)|housing(?: kit| only)|junction box|mounting (?:brackets?|clips?|kits?|plates?)|power (?:supply|pack|feed)|controllers?|sensors?|dimmers?|connectors?|adapters?|drivers?|mounting hardware|track (?:rails?|systems?|accessories)|unlit|non[- ]?(?:lighted|illuminated)|ceiling fan(?:s| light kit)?|pull chains?)\\b|\\b(?:grow light|horticultur\\w+|hazardous (?:area|location)|explosion[- ]proof|emergency (?:light|lighting|luminaire|unit)|exit (?:sign|light)|bollard|street(?:light| light| lighting)|pole[- ]top|post[- ]top|in[- ]ground|in[- ]grade|(?:high|low)[- ]bay|sports light(?:ing)?|stadi(?:um|a)|flood ?light|tunnel light|wall[ -]?pack|step[- ]light|signage|uv[- ]?c)\\b|\\bconvertible\\b|\\b(?:pendant|suspension|suspended)\\s*[/+]\\s*(?:surface|recessed|wall)|\\b(?:wall|surface|recessed)\\s*[/+]\\s*(?:pendant|suspension|suspended)|\\b(?:mounting system|chassis|connector|clips?|cords?|only|lighting tape|strip tape|unlit|downlight trims?)\\b"
+  },
+  {
+    "class_id": "EC001743",
+    "what_it_is": "Decorative pendant light",
+    "rationale": "The manufacturer's product URL identifies the listed fixture in its pendant section.",
+    "pattern": "^https?://(?:www\\.)?louispoulsen\\.com/[^?#]*/(?:decorative|architectural)-lighting/pendants/[^/?#]+/?(?:[?#]|$)",
+    "field": "url",
+    "confidence": 0.84,
+    "exclude": "\\b(?:accessor(?:y|ies)|spare parts?|replacement parts?|replacement (?:lens|shade|diffuser|trim|driver)|retrofit kit|led retrofit\\b|trim(?: ring| kit| only)|housing(?: kit| only)|junction box|mounting (?:brackets?|clips?|kits?|plates?)|power (?:supply|pack|feed)|controllers?|sensors?|dimmers?|connectors?|adapters?|drivers?|mounting hardware|track (?:rails?|systems?|accessories)|unlit|non[- ]?(?:lighted|illuminated)|ceiling fan(?:s| light kit)?|pull chains?)\\b|\\b(?:grow light|horticultur\\w+|hazardous (?:area|location)|explosion[- ]proof|emergency (?:light|lighting|luminaire|unit)|exit (?:sign|light)|bollard|street(?:light| light| lighting)|pole[- ]top|post[- ]top|in[- ]ground|in[- ]grade|(?:high|low)[- ]bay|sports light(?:ing)?|stadi(?:um|a)|flood ?light|tunnel light|wall[ -]?pack|step[- ]light|signage|uv[- ]?c)\\b|\\bconvertible\\b|\\b(?:pendant|suspension|suspended)\\s*[/+]\\s*(?:surface|recessed|wall)|\\b(?:wall|surface|recessed)\\s*[/+]\\s*(?:pendant|suspension|suspended)|\\b(?:mounting system|chassis|connector|clips?|cords?|only|lighting tape|strip tape|unlit|downlight trims?)\\b|\\b(?:wall|table|floor)\\b"
+  },
+  {
+    "class_id": "EC000302",
+    "what_it_is": "Table lamp",
+    "rationale": "The manufacturer's product URL identifies the listed fixture as a table light.",
+    "pattern": "^https?://(?:www\\.)?louispoulsen\\.com/[^?#]*/(?:decorative-lighting|outdoor)/table/[^/?#]+/?(?:[?#]|$)",
+    "field": "url",
+    "confidence": 0.84,
+    "exclude": "\\b(?:accessor(?:y|ies)|spare parts?|replacement parts?|replacement (?:lens|shade|diffuser|trim|driver)|retrofit kit|led retrofit\\b|trim(?: ring| kit| only)|housing(?: kit| only)|junction box|mounting (?:brackets?|clips?|kits?|plates?)|power (?:supply|pack|feed)|controllers?|sensors?|dimmers?|connectors?|adapters?|drivers?|mounting hardware|track (?:rails?|systems?|accessories)|unlit|non[- ]?(?:lighted|illuminated)|ceiling fan(?:s| light kit)?|pull chains?)\\b|\\b(?:grow light|horticultur\\w+|hazardous (?:area|location)|explosion[- ]proof|emergency (?:light|lighting|luminaire|unit)|exit (?:sign|light)|bollard|street(?:light| light| lighting)|pole[- ]top|post[- ]top|in[- ]ground|in[- ]grade|(?:high|low)[- ]bay|sports light(?:ing)?|stadi(?:um|a)|flood ?light|tunnel light|wall[ -]?pack|step[- ]light|signage|uv[- ]?c)\\b|\\bconvertible\\b|\\b(?:pendant|suspension|suspended)\\s*[/+]\\s*(?:surface|recessed|wall)|\\b(?:wall|surface|recessed)\\s*[/+]\\s*(?:pendant|suspension|suspended)|\\b(?:mounting system|chassis|connector|clips?|cords?|only|lighting tape|strip tape|unlit|downlight trims?)\\b|\\b(?:ceiling|floor|wall|pendant)\\b"
+  },
+  {
+    "class_id": "EC000300",
+    "what_it_is": "Floor lamp",
+    "rationale": "The manufacturer's product URL identifies the listed fixture as a floor light.",
+    "pattern": "^https?://(?:www\\.)?louispoulsen\\.com/[^?#]*/(?:decorative-lighting|outdoor)/floor/[^/?#]+/?(?:[?#]|$)",
+    "field": "url",
+    "confidence": 0.84,
+    "exclude": "\\b(?:accessor(?:y|ies)|spare parts?|replacement parts?|replacement (?:lens|shade|diffuser|trim|driver)|retrofit kit|led retrofit\\b|trim(?: ring| kit| only)|housing(?: kit| only)|junction box|mounting (?:brackets?|clips?|kits?|plates?)|power (?:supply|pack|feed)|controllers?|sensors?|dimmers?|connectors?|adapters?|drivers?|mounting hardware|track (?:rails?|systems?|accessories)|unlit|non[- ]?(?:lighted|illuminated)|ceiling fan(?:s| light kit)?|pull chains?)\\b|\\b(?:grow light|horticultur\\w+|hazardous (?:area|location)|explosion[- ]proof|emergency (?:light|lighting|luminaire|unit)|exit (?:sign|light)|bollard|street(?:light| light| lighting)|pole[- ]top|post[- ]top|in[- ]ground|in[- ]grade|(?:high|low)[- ]bay|sports light(?:ing)?|stadi(?:um|a)|flood ?light|tunnel light|wall[ -]?pack|step[- ]light|signage|uv[- ]?c)\\b|\\bconvertible\\b|\\b(?:pendant|suspension|suspended)\\s*[/+]\\s*(?:surface|recessed|wall)|\\b(?:wall|surface|recessed)\\s*[/+]\\s*(?:pendant|suspension|suspended)|\\b(?:mounting system|chassis|connector|clips?|cords?|only|lighting tape|strip tape|unlit|downlight trims?)\\b|\\b(?:ceiling|table|wall|pendant)\\b"
+  },
+  {
+    "class_id": "EC002892",
+    "what_it_is": "Wall or ceiling luminaire",
+    "rationale": "The manufacturer's product URL identifies the listed fixture as a wall or ceiling light.",
+    "pattern": "^https?://(?:www\\.)?louispoulsen\\.com/[^?#]*/(?:(?:decorative-lighting|outdoor)/(?:wall|wall-and-ceiling)|architectural-lighting/surface-mounted)/[^/?#]+/?(?:[?#]|$)",
+    "field": "url",
+    "confidence": 0.83,
+    "exclude": "\\b(?:accessor(?:y|ies)|spare parts?|replacement parts?|replacement (?:lens|shade|diffuser|trim|driver)|retrofit kit|led retrofit\\b|trim(?: ring| kit| only)|housing(?: kit| only)|junction box|mounting (?:brackets?|clips?|kits?|plates?)|power (?:supply|pack|feed)|controllers?|sensors?|dimmers?|connectors?|adapters?|drivers?|mounting hardware|track (?:rails?|systems?|accessories)|unlit|non[- ]?(?:lighted|illuminated)|ceiling fan(?:s| light kit)?|pull chains?)\\b|\\b(?:grow light|horticultur\\w+|hazardous (?:area|location)|explosion[- ]proof|emergency (?:light|lighting|luminaire|unit)|exit (?:sign|light)|bollard|street(?:light| light| lighting)|pole[- ]top|post[- ]top|in[- ]ground|in[- ]grade|(?:high|low)[- ]bay|sports light(?:ing)?|stadi(?:um|a)|flood ?light|tunnel light|wall[ -]?pack|step[- ]light|signage|uv[- ]?c)\\b|\\bconvertible\\b|\\b(?:pendant|suspension|suspended)\\s*[/+]\\s*(?:surface|recessed|wall)|\\b(?:wall|surface|recessed)\\s*[/+]\\s*(?:pendant|suspension|suspended)|\\b(?:mounting system|chassis|connector|clips?|cords?|only|lighting tape|strip tape|unlit|downlight trims?)\\b|\\b(?:mirror|pendant|down[ -]?light|spotlight|table|floor)\\b"
+  },
+  {
+    "class_id": "EC002892",
+    "what_it_is": "Ceiling or wall luminaire",
+    "rationale": "The manufacturer's product path specifies a recessed, surface, or wall-mounted linear luminaire.",
+    "pattern": "^https?://(?:www\\.)?mercltg\\.com/product/(?:mercury-recessed-led|essentials/surface-wall-linear-led|architectural/wall-mount)/[^/?#]+/?(?:[?#]|$)",
+    "field": "url",
+    "confidence": 0.83,
+    "exclude": "\\b(?:accessor(?:y|ies)|spare parts?|replacement parts?|replacement (?:lens|shade|diffuser|trim|driver)|retrofit kit|led retrofit\\b|trim(?: ring| kit| only)|housing(?: kit| only)|junction box|mounting (?:brackets?|clips?|kits?|plates?)|power (?:supply|pack|feed)|controllers?|sensors?|dimmers?|connectors?|adapters?|drivers?|mounting hardware|track (?:rails?|systems?|accessories)|unlit|non[- ]?(?:lighted|illuminated)|ceiling fan(?:s| light kit)?|pull chains?)\\b|\\b(?:grow light|horticultur\\w+|hazardous (?:area|location)|explosion[- ]proof|emergency (?:light|lighting|luminaire|unit)|exit (?:sign|light)|bollard|street(?:light| light| lighting)|pole[- ]top|post[- ]top|in[- ]ground|in[- ]grade|(?:high|low)[- ]bay|sports light(?:ing)?|stadi(?:um|a)|flood ?light|tunnel light|wall[ -]?pack|step[- ]light|signage|uv[- ]?c)\\b|\\bconvertible\\b|\\b(?:pendant|suspension|suspended)\\s*[/+]\\s*(?:surface|recessed|wall)|\\b(?:wall|surface|recessed)\\s*[/+]\\s*(?:pendant|suspension|suspended)|\\b(?:mounting system|chassis|connector|clips?|cords?|only|lighting tape|strip tape|unlit|downlight trims?)\\b|\\b(?:downlight|pendant|track)\\b"
+  },
+  {
+    "class_id": "EC000109",
+    "what_it_is": "LED strip batten",
+    "rationale": "The manufacturer's product path identifies a rigid LED strip fixture in its linear range.",
+    "pattern": "^https?://(?:www\\.)?mercltg\\.com/product/essentials/strip-lighting-led/[^/?#]+/?(?:[?#]|$)",
+    "field": "url",
+    "confidence": 0.83,
+    "exclude": "\\b(?:accessor(?:y|ies)|spare parts?|replacement parts?|replacement (?:lens|shade|diffuser|trim|driver)|retrofit kit|led retrofit\\b|trim(?: ring| kit| only)|housing(?: kit| only)|junction box|mounting (?:brackets?|clips?|kits?|plates?)|power (?:supply|pack|feed)|controllers?|sensors?|dimmers?|connectors?|adapters?|drivers?|mounting hardware|track (?:rails?|systems?|accessories)|unlit|non[- ]?(?:lighted|illuminated)|ceiling fan(?:s| light kit)?|pull chains?)\\b|\\b(?:grow light|horticultur\\w+|hazardous (?:area|location)|explosion[- ]proof|emergency (?:light|lighting|luminaire|unit)|exit (?:sign|light)|bollard|street(?:light| light| lighting)|pole[- ]top|post[- ]top|in[- ]ground|in[- ]grade|(?:high|low)[- ]bay|sports light(?:ing)?|stadi(?:um|a)|flood ?light|tunnel light|wall[ -]?pack|step[- ]light|signage|uv[- ]?c)\\b|\\bconvertible\\b|\\b(?:pendant|suspension|suspended)\\s*[/+]\\s*(?:surface|recessed|wall)|\\b(?:wall|surface|recessed)\\s*[/+]\\s*(?:pendant|suspension|suspended)|\\b(?:mounting system|chassis|connector|clips?|cords?|only|lighting tape|strip tape|unlit|downlight trims?)\\b"
+  },
+  {
+    "class_id": "EC001744",
+    "what_it_is": "Recessed downlight",
+    "rationale": "The product URL explicitly identifies a recessed architectural downlight.",
+    "pattern": "^https?://(?:(?:www\\.)?lumenpulse\\.com/products/\\d+/downlight-multi-\\d+|(?:www\\.)?lumenwerx\\.com/(?:en/)?product-line/[^/?#]*-downlights?)/?(?:[?#]|$)",
+    "field": "url",
+    "confidence": 0.85,
+    "exclude": "\\b(?:accessor(?:y|ies)|spare parts?|replacement parts?|replacement (?:lens|shade|diffuser|trim|driver)|retrofit kit|led retrofit\\b|trim(?: ring| kit| only)|housing(?: kit| only)|junction box|mounting (?:brackets?|clips?|kits?|plates?)|power (?:supply|pack|feed)|controllers?|sensors?|dimmers?|connectors?|adapters?|drivers?|mounting hardware|track (?:rails?|systems?|accessories)|unlit|non[- ]?(?:lighted|illuminated)|ceiling fan(?:s| light kit)?|pull chains?)\\b|\\b(?:grow light|horticultur\\w+|hazardous (?:area|location)|explosion[- ]proof|emergency (?:light|lighting|luminaire|unit)|exit (?:sign|light)|bollard|street(?:light| light| lighting)|pole[- ]top|post[- ]top|in[- ]ground|in[- ]grade|(?:high|low)[- ]bay|sports light(?:ing)?|stadi(?:um|a)|flood ?light|tunnel light|wall[ -]?pack|step[- ]light|signage|uv[- ]?c)\\b|\\bconvertible\\b|\\b(?:pendant|suspension|suspended)\\s*[/+]\\s*(?:surface|recessed|wall)|\\b(?:wall|surface|recessed)\\s*[/+]\\s*(?:pendant|suspension|suspended)|\\b(?:mounting system|chassis|connector|clips?|cords?|only|lighting tape|strip tape|unlit|downlight trims?)\\b"
+  }
+]

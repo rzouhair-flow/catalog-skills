@@ -1,0 +1,24 @@
+{
+  "site": "https://www.i2systems.com",
+  "learned": "2026-12-11 sample-icm i2systems agent: curl reads of all 26 product pages (title, __NEXT_DATA__ downloads/images); learned on runway, gen4, canopy, apeiron",
+  "navigation": {
+    "start": ["https://www.i2systems.com/"],
+    "product_links": {"do": "read", "css": "a[href]", "attr": "href", "all": true},
+    "instructions": "Home nav lists the family pages (/runway/, /gen4/...); sitemap.xml (apex host) mixes projects, blog and landing pages. compose_corner is linked only from the sitemap."
+  },
+  "not_published": {
+    "sku": "family pages; embedded partNumber values are mounting accessories (VLA-6, G-CLP-FX1); ordering codes only in spec PDFs"
+  },
+  "variants": [
+    {
+      "name": "family",
+      "match": {"url": "i2systems\\.com/", "css": "script#__NEXT_DATA__"},
+      "fields": {
+        "name": {"steps": [{"do": "read", "css": "title", "extract": "^(?:I2systems - |i2Systems )?\\s*([^|]+?)\\s*(?:\\||$)"}], "instructions": "Family name = <title> before ' | ', without 'I2systems - ' (h1 is a hero tagline on some pages).", "verify": "matches the URL slug family", "pitfalls": ["h1 'Lighting Never Looked So Good' on runway"], "not_available_when": "never seen"},
+        "spec_sheet": {"steps": [{"do": "read", "css": "script#__NEXT_DATA__", "extract": "(https://i2cms\\.s3[^\"]*/media/documents/[^\"]*(?:SPEC|Spec|spec)[^\"]*\\.pdf)"}], "instructions": "Downloads list in __NEXT_DATA__: first content_type spec_sheet file (i2cms S3 /media/documents/...SPEC....pdf). Record URL only.", "verify": "file name starts with the family code (R-SPEC, V4-SPEC, CANOPY-SS-SPEC)", "pitfalls": ["gen5 links gen_3_spec_sheet.pdf as published"], "not_available_when": "compose_corner"},
+        "installation": {"steps": [{"do": "read", "css": "script#__NEXT_DATA__", "extract": "(https://i2cms\\.s3[^\"]*/media/documents/[^\"]*INSTALL[^\"]*\\.pdf)"}], "instructions": "Downloads content_type install_guide (…-INSTALL.pdf). Record URL only.", "verify": "INSTALL in file name", "pitfalls": [], "not_available_when": "marine/elevator/retail pages"},
+        "image": {"steps": [{"do": "read", "css": "script#__NEXT_DATA__", "extract": "\"image\":\"(https://i2cms\\.s3[^\"]*/original_images/[^\"]*)\""}], "instructions": "First hero image URL in __NEXT_DATA__ (original_images). No og:image.", "verify": "render of this family", "pitfalls": ["canopy shows an MDL group render"], "not_available_when": "never seen"}
+      }
+    }
+  ]
+}

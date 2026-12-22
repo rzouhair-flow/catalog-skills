@@ -1,0 +1,340 @@
+{
+ "site": "https://schonbek.com",
+ "surveyed": "2026-12-13",
+ "sample_size": 30,
+ "fetch_failures": {},
+ "product_url_marker": "/product/",
+ "page_kinds": {
+  "product": 30
+ },
+ "not_product_pages": {},
+ "family_pages": {
+  "count": 0,
+  "of": 30,
+  "examples": {}
+ },
+ "page_type": "server_html",
+ "document_sections_seen": [],
+ "site_furniture_documents": [
+  "https://schonbek.com/literature/schonbek-international-220v-catalog/"
+ ],
+ "site_furniture_routes": [
+  {
+   "field": "category",
+   "how": "BreadcrumbList",
+   "value": ""
+  },
+  {
+   "field": "image",
+   "how": "meta[property=\"og:image\"]@content",
+   "value": "https://schonbek.com/images/sch-website-meta-image-2.jpg"
+  }
+ ],
+ "fields": {
+  "sku": {
+   "routes": [],
+   "coverage": "0/30",
+   "status": "not_found_on_sample",
+   "browser_instructions": "",
+   "verify": "equals the code printed on the page heading or spec table, not a page id",
+   "pitfalls": [],
+   "not_available_when": ""
+  },
+  "name": {
+   "routes": [
+    {
+     "type": "css",
+     "how": "h1",
+     "proof": "30/30",
+     "status": "proven",
+     "examples": [
+      {
+       "page": "https://schonbek.com/product/san-marco-2/",
+       "value": "San marco"
+      },
+      {
+       "page": "https://schonbek.com/product/baronet-7/",
+       "value": "Baronet"
+      },
+      {
+       "page": "https://schonbek.com/product/ledzeppa-2/",
+       "value": "Ledzeppa"
+      }
+     ]
+    }
+   ],
+   "coverage": "30/30",
+   "status": "proven",
+   "browser_instructions": "",
+   "verify": "value present and belongs to this product",
+   "pitfalls": [],
+   "not_available_when": ""
+  },
+  "category": {
+   "routes": [
+    {
+     "type": "json_ld",
+     "how": "BreadcrumbList",
+     "proof": "30/30",
+     "status": "site_furniture",
+     "examples": [
+      {
+       "page": "https://schonbek.com/product/san-marco-2/",
+       "value": "San Marco"
+      },
+      {
+       "page": "https://schonbek.com/product/baronet-7/",
+       "value": "Baronet"
+      },
+      {
+       "page": "https://schonbek.com/product/ledzeppa-2/",
+       "value": "LEDZeppa"
+      }
+     ],
+     "why": "same value on 30/30 products: "
+    }
+   ],
+   "coverage": "0/30",
+   "status": "not_found_on_sample",
+   "browser_instructions": "",
+   "verify": "the page breadcrumb, without Home/Products",
+   "pitfalls": [],
+   "not_available_when": ""
+  },
+  "image": {
+   "routes": [
+    {
+     "type": "css",
+     "how": "meta[property=\"og:image\"]@content",
+     "proof": "30/30",
+     "status": "site_furniture",
+     "examples": [
+      {
+       "page": "https://schonbek.com/product/san-marco-2/",
+       "value": "https://schonbek.com/images/sch-website-meta-image-2.jpg"
+      },
+      {
+       "page": "https://schonbek.com/product/baronet-7/",
+       "value": "https://schonbek.com/images/sch-website-meta-image-2.jpg"
+      },
+      {
+       "page": "https://schonbek.com/product/ledzeppa-2/",
+       "value": "https://schonbek.com/images/sch-website-meta-image-2.jpg"
+      }
+     ],
+     "why": "same value on 30/30 products: https://schonbek.com/images/sch-website-meta-image-2.jpg"
+    }
+   ],
+   "coverage": "0/30",
+   "status": "not_found_on_sample",
+   "browser_instructions": "",
+   "verify": "a product photo URL, not a logo or placeholder",
+   "pitfalls": [],
+   "not_available_when": ""
+  },
+  "specs": {
+   "routes": [
+    {
+     "type": "css",
+     "how": "div.right (label, value)",
+     "proof": "30/30",
+     "status": "proven",
+     "examples": [
+      {
+       "page": "https://schonbek.com/product/san-marco-2/",
+       "value": "16 rows"
+      },
+      {
+       "page": "https://schonbek.com/product/baronet-7/",
+       "value": "16 rows"
+      },
+      {
+       "page": "https://schonbek.com/product/ledzeppa-2/",
+       "value": "15 rows"
+      }
+     ]
+    }
+   ],
+   "coverage": "30/30",
+   "status": "proven",
+   "browser_instructions": "",
+   "verify": "value present and belongs to this product",
+   "pitfalls": [],
+   "not_available_when": ""
+  },
+  "spec_sheet": {
+   "routes": [
+    {
+     "type": "css",
+     "how": "a[href*=\"/specsheet/\"]",
+     "proof": "30/30",
+     "status": "proven",
+     "examples": [
+      {
+       "page": "https://schonbek.com/product/san-marco-2/",
+       "value": "https://schonbek.com/downloads/specsheet/signatureld.php?ppid=3110"
+      },
+      {
+       "page": "https://schonbek.com/product/baronet-7/",
+       "value": "https://schonbek.com/downloads/specsheet/schonbek.php?ppid=2792"
+      },
+      {
+       "page": "https://schonbek.com/product/ledzeppa-2/",
+       "value": "https://schonbek.com/downloads/specsheet/led-signature.php?ppid=4674"
+      }
+     ],
+     "label_variants": [
+      "Spec Sheet"
+     ]
+    }
+   ],
+   "coverage": "30/30",
+   "status": "proven",
+   "browser_instructions": "",
+   "verify": "the PDF prints this product's code on a row with ratings (spec_resolve matcher); a family sheet must list this code",
+   "pitfalls": [],
+   "not_available_when": ""
+  },
+  "installation": {
+   "routes": [
+    {
+     "type": "css",
+     "how": "a[href*=\"/INST_SHEET/\"]",
+     "proof": "29/30",
+     "status": "proven",
+     "examples": [
+      {
+       "page": "https://schonbek.com/product/san-marco-2/",
+       "value": "https://wac-schonbek.s3.amazonaws.com/INST_SHEET/S8606_INSSHT.pdf"
+      },
+      {
+       "page": "https://schonbek.com/product/baronet-7/",
+       "value": "https://wac-schonbek.s3.amazonaws.com/INST_SHEET/BN1424_INSSHT.pdf"
+      },
+      {
+       "page": "https://schonbek.com/product/sterling-4/",
+       "value": "https://wac-schonbek.s3.amazonaws.com/INST_SHEET/2991_INSSHT.pdf"
+      }
+     ],
+     "label_variants": [
+      "Instruction Sheet"
+     ]
+    }
+   ],
+   "coverage": "29/30",
+   "status": "proven",
+   "browser_instructions": "",
+   "verify": "value present and belongs to this product",
+   "pitfalls": [],
+   "not_available_when": ""
+  },
+  "manual": {
+   "routes": [],
+   "coverage": "0/30",
+   "status": "not_found_on_sample",
+   "browser_instructions": "",
+   "verify": "value present and belongs to this product",
+   "pitfalls": [],
+   "not_available_when": ""
+  },
+  "drawing_cad": {
+   "routes": [],
+   "coverage": "0/30",
+   "status": "not_found_on_sample",
+   "browser_instructions": "",
+   "verify": "value present and belongs to this product",
+   "pitfalls": [],
+   "not_available_when": ""
+  },
+  "certificate": {
+   "routes": [],
+   "coverage": "0/30",
+   "status": "not_found_on_sample",
+   "browser_instructions": "",
+   "verify": "value present and belongs to this product",
+   "pitfalls": [],
+   "not_available_when": ""
+  },
+  "sds": {
+   "routes": [],
+   "coverage": "0/30",
+   "status": "not_found_on_sample",
+   "browser_instructions": "",
+   "verify": "value present and belongs to this product",
+   "pitfalls": [],
+   "not_available_when": ""
+  },
+  "catalog": {
+   "routes": [],
+   "coverage": "0/30",
+   "status": "not_found_on_sample",
+   "browser_instructions": "",
+   "verify": "value present and belongs to this product",
+   "pitfalls": [],
+   "not_available_when": ""
+  },
+  "lifecycle": {
+   "routes": [],
+   "coverage": "0/30",
+   "status": "not_found_on_sample",
+   "browser_instructions": "",
+   "verify": "value present and belongs to this product",
+   "pitfalls": [],
+   "not_available_when": ""
+  },
+  "children": {
+   "routes": [],
+   "coverage": "0/30",
+   "status": "not_found_on_sample",
+   "browser_instructions": "",
+   "verify": "every child code has its own row/page (family_explode)",
+   "pitfalls": [],
+   "not_available_when": ""
+  },
+  "etim": {
+   "routes": [],
+   "coverage": "0/30",
+   "status": "not_found_on_sample",
+   "browser_instructions": "",
+   "verify": "value present and belongs to this product",
+   "pitfalls": [],
+   "not_available_when": ""
+  }
+ },
+ "rules": [
+  "Never compose or guess a URL: every value comes from a listed route or the browser instructions.",
+  "A route below 90% of the sample is partial: try the next route, then the browser instructions, then record not_available_when."
+ ],
+ "sample_urls": [
+  "https://schonbek.com/product/san-marco-2/",
+  "https://schonbek.com/product/baronet-7/",
+  "https://schonbek.com/product/ledzeppa-2/",
+  "https://schonbek.com/product/sterling-4/",
+  "https://schonbek.com/product/solitude-20/",
+  "https://schonbek.com/product/renaissance-rock-crystal-4/",
+  "https://schonbek.com/product/new-orleans-4/",
+  "https://schonbek.com/product/soiree-2/",
+  "https://schonbek.com/product/pop-star-2/",
+  "https://schonbek.com/product/verve-led-9/",
+  "https://schonbek.com/product/jasmine-2/",
+  "https://schonbek.com/product/sterling-16/",
+  "https://schonbek.com/product/dyana-4/",
+  "https://schonbek.com/product/milano-3/",
+  "https://schonbek.com/product/echelon/",
+  "https://schonbek.com/product/chantant-26/",
+  "https://schonbek.com/product/la-scala-3/",
+  "https://schonbek.com/product/trilliane-14/",
+  "https://schonbek.com/product/emilea-11/",
+  "https://schonbek.com/product/olde-world-17/",
+  "https://schonbek.com/product/chantant-8/",
+  "https://schonbek.com/product/catalena-3/",
+  "https://schonbek.com/product/petit-crystal-deluxe-11/",
+  "https://schonbek.com/product/siena-4/",
+  "https://schonbek.com/product/trilliane-strands-5/",
+  "https://schonbek.com/product/chatter-3/",
+  "https://schonbek.com/product/plumeria-2/",
+  "https://schonbek.com/product/sarella-3/",
+  "https://schonbek.com/product/olde-world-4/",
+  "https://schonbek.com/product/hanover-4/"
+ ]
+}

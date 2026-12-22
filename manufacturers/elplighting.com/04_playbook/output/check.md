@@ -1,0 +1,1 @@
+pass (playbook = 06_run/output/lighting-capture/capture.js: fetch-based; spec = download-pdf (Catalog Cut), install = download-install, ies = download-ies + listing zips by series code (build step), cert not published)

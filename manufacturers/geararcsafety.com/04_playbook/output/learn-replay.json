@@ -1,0 +1,361 @@
+{
+ "report": {
+  "site": "https://www.geararcsafety.com",
+  "pages": 4,
+  "unmatched_pages": [],
+  "variants": {
+   "ordering_table_family": {
+    "pages": 4,
+    "fields": {
+     "name": "4/4",
+     "category": "3/4",
+     "sku": "4/4",
+     "children": "4/4",
+     "specs": "4/4",
+     "spec_sheet": "0/4",
+     "image": "0/4",
+     "image_stylesheet": "4/4"
+    }
+   }
+  },
+  "failing": {
+   "ordering_table_family.category": [
+    {
+     "page": "https://www.geararcsafety.com/gear_pubj_026.htm",
+     "trace": [
+      "read ok"
+     ]
+    }
+   ],
+   "ordering_table_family.spec_sheet": [
+    {
+     "page": "https://www.geararcsafety.com/gear_pubj_026.htm",
+     "trace": []
+    },
+    {
+     "page": "https://www.geararcsafety.com/gear_pubj_032.htm",
+     "trace": []
+    },
+    {
+     "page": "https://www.geararcsafety.com/gear_pubj_035.htm",
+     "trace": []
+    }
+   ],
+   "ordering_table_family.image": [
+    {
+     "page": "https://www.geararcsafety.com/gear_pubj_026.htm",
+     "trace": []
+    },
+    {
+     "page": "https://www.geararcsafety.com/gear_pubj_032.htm",
+     "trace": []
+    },
+    {
+     "page": "https://www.geararcsafety.com/gear_pubj_035.htm",
+     "trace": []
+    }
+   ]
+  },
+  "missing_instructions": [],
+  "html_only": true,
+  "page_and_robots_requests": 0,
+  "stopped": "",
+  "unattempted": 0,
+  "families": {
+   "listed": 4
+  },
+  "parts_with_parent": 0,
+  "spec_sources": {
+   "none": 4
+  }
+ },
+ "results": [
+  {
+   "url": "https://www.geararcsafety.com/gear_pubj_026.htm",
+   "variant": "ordering_table_family",
+   "children_kind": "listed",
+   "fields": {
+    "name": [
+     "Diagonal Cutters"
+    ],
+    "category": [],
+    "sku": [
+     "40030",
+     "40032",
+     "40034",
+     "40035"
+    ],
+    "children": [
+     "40030",
+     "40032",
+     "40034",
+     "40035"
+    ],
+    "specs": [
+     "40030 4 1/2\"  Diagonal Cutting Pliers",
+     "40032 6\" Diagonal Cutting Pliers",
+     "40034 7\" Diagonal Cutting Pliers",
+     "40035 8\"  \n\t\tDiagonal Cutting Pliers"
+    ],
+    "spec_sheet": [],
+    "image": [],
+    "image_stylesheet": [
+     "https://www.geararcsafety.com/gear_pubj_026_p.css"
+    ]
+   },
+   "trace": {
+    "name": [
+     "read ok"
+    ],
+    "category": [
+     "read ok"
+    ],
+    "sku": [
+     "read ok"
+    ],
+    "children": [
+     "read ok"
+    ],
+    "specs": [
+     "read ok"
+    ],
+    "spec_sheet": [],
+    "image": [],
+    "image_stylesheet": [
+     "read ok"
+    ]
+   },
+   "family": {
+    "kind": "listed",
+    "children": [
+     {
+      "code": "",
+      "url": "40030"
+     },
+     {
+      "code": "",
+      "url": "40032"
+     },
+     {
+      "code": "",
+      "url": "40034"
+     },
+     {
+      "code": "",
+      "url": "40035"
+     }
+    ]
+   }
+  },
+  {
+   "url": "https://www.geararcsafety.com/gear_pubj_032.htm",
+   "variant": "ordering_table_family",
+   "children_kind": "listed",
+   "fields": {
+    "name": [
+     "Crimpers"
+    ],
+    "category": [
+     "Crimping Pliers"
+    ],
+    "sku": [
+     "40080"
+    ],
+    "children": [
+     "40080"
+    ],
+    "specs": [
+     "40080 10\" Crimping Pliers"
+    ],
+    "spec_sheet": [],
+    "image": [],
+    "image_stylesheet": [
+     "https://www.geararcsafety.com/gear_pubj_032_p.css"
+    ]
+   },
+   "trace": {
+    "name": [
+     "read ok"
+    ],
+    "category": [
+     "read ok"
+    ],
+    "sku": [
+     "read ok"
+    ],
+    "children": [
+     "read ok"
+    ],
+    "specs": [
+     "read ok"
+    ],
+    "spec_sheet": [],
+    "image": [],
+    "image_stylesheet": [
+     "read ok"
+    ]
+   },
+   "family": {
+    "kind": "listed",
+    "children": [
+     {
+      "code": "",
+      "url": "40080"
+     }
+    ]
+   }
+  },
+  {
+   "url": "https://www.geararcsafety.com/gear_pubj_035.htm",
+   "variant": "ordering_table_family",
+   "children_kind": "listed",
+   "fields": {
+    "name": [
+     "Probes"
+    ],
+    "category": [
+     "Hook & Probes"
+    ],
+    "sku": [
+     "40116",
+     "40117",
+     "40118",
+     "40119",
+     "40120"
+    ],
+    "children": [
+     "40116",
+     "40117",
+     "40118",
+     "40119",
+     "40120"
+    ],
+    "specs": [
+     "40116 7\" Straight Point Probe",
+     "40117 7\" 90 Degree Bend Point",
+     "40118 7\" 45 Degree Bend Point",
+     "40119 7\"  \n\t\tHook Point",
+     "40120 4 PCS Hook and Probe Set"
+    ],
+    "spec_sheet": [],
+    "image": [],
+    "image_stylesheet": [
+     "https://www.geararcsafety.com/gear_pubj_035_p.css"
+    ]
+   },
+   "trace": {
+    "name": [
+     "read ok"
+    ],
+    "category": [
+     "read ok"
+    ],
+    "sku": [
+     "read ok"
+    ],
+    "children": [
+     "read ok"
+    ],
+    "specs": [
+     "read ok"
+    ],
+    "spec_sheet": [],
+    "image": [],
+    "image_stylesheet": [
+     "read ok"
+    ]
+   },
+   "family": {
+    "kind": "listed",
+    "children": [
+     {
+      "code": "",
+      "url": "40116"
+     },
+     {
+      "code": "",
+      "url": "40117"
+     },
+     {
+      "code": "",
+      "url": "40118"
+     },
+     {
+      "code": "",
+      "url": "40119"
+     },
+     {
+      "code": "",
+      "url": "40120"
+     }
+    ]
+   }
+  },
+  {
+   "url": "https://www.geararcsafety.com/gear_pubj_037.htm",
+   "variant": "ordering_table_family",
+   "children_kind": "listed",
+   "fields": {
+    "name": [
+     "Nylon Pliers  Fuse Pullers"
+    ],
+    "category": [
+     "Nylon Pliers",
+     "Fuse Puller"
+    ],
+    "sku": [
+     "40252",
+     "40250"
+    ],
+    "children": [
+     "40252",
+     "40250"
+    ],
+    "specs": [
+     "40252 7\" Plastic Pliers with Guards",
+     "40250 Fuse Puller 1/2\"-1\" Diameter"
+    ],
+    "spec_sheet": [],
+    "image": [],
+    "image_stylesheet": [
+     "https://www.geararcsafety.com/gear_pubj_037_p.css"
+    ]
+   },
+   "trace": {
+    "name": [
+     "read ok"
+    ],
+    "category": [
+     "read ok"
+    ],
+    "sku": [
+     "read ok"
+    ],
+    "children": [
+     "read ok"
+    ],
+    "specs": [
+     "read ok"
+    ],
+    "spec_sheet": [],
+    "image": [],
+    "image_stylesheet": [
+     "read ok"
+    ]
+   },
+   "family": {
+    "kind": "listed",
+    "children": [
+     {
+      "code": "",
+      "url": "40252"
+     },
+     {
+      "code": "",
+      "url": "40250"
+     }
+    ]
+   }
+  }
+ ]
+}

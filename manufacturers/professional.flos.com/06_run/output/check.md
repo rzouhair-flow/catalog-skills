@@ -1,0 +1,2 @@
+pass 378/378 matched (355 with fields)
+unmatched.tsv 0 lines (variant matches by URL); 23 empty pages checked by status (dead-urls.txt): 20 x 404 dead sitemap links, 1 x 301 to all-products listing, 2 x 200 but ~12 MB pages the replay read nothing from (G8). 26 live models print no US code rows (e.g. superarchimoon-outdoor-model447). Coverage over 378: name/category/image 355, spec_sheet/children/specs 329; 13,181 codes, 13,177 sheet links. Time 11m28s, DELAY=2, rung 1, 0 blocks.

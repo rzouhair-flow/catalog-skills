@@ -1,0 +1,363 @@
+{
+ "report": {
+  "site": "https://alliancecomposites.com",
+  "pages": 1,
+  "unmatched_pages": [],
+  "variants": {
+   "family": {
+    "pages": 1,
+    "fields": {
+     "name": "1/1",
+     "spec_sheet": "1/1",
+     "children": "1/1"
+    }
+   }
+  },
+  "failing": {},
+  "missing_instructions": [],
+  "html_only": true,
+  "page_and_robots_requests": 2,
+  "stopped": "",
+  "unattempted": 0,
+  "families": {
+   "listed": 1
+  },
+  "parts_with_parent": 0,
+  "spec_sources": {
+   "linked_spec_sheet_unproven": 1
+  }
+ },
+ "results": [
+  {
+   "url": "https://alliancecomposites.com/products/round-tapered-fiberglass-light-poles/",
+   "variant": "family",
+   "children_kind": "listed",
+   "fields": {
+    "name": [
+     "Round Tapered Fiberglass Light Pole"
+    ],
+    "spec_sheet": [
+     "https://alliancecomposites.com/wp-content/uploads/2024/05/FULL-Round-DB-Pole-Spec-Sheet-MN-FINAL-05.28.24.pdf",
+     "https://alliancecomposites.com/wp-content/uploads/2025/01/Round-AB-Pole-Spec-Sheet-FINAL-01.08.25.pdf"
+    ],
+    "children": [
+     "https://alliancecomposites.com/wp-content/uploads/2025/07/D3TS15F00X1XGXHHM.pdf",
+     "https://alliancecomposites.com/wp-content/uploads/2025/07/D3TS15F00X2XGXHHM-1.pdf",
+     "https://alliancecomposites.com/wp-content/uploads/2025/07/D3TS15F00X3XGXHHM.pdf",
+     "https://alliancecomposites.com/wp-content/uploads/2025/07/D4TS20F00X1XGXHHM.pdf",
+     "https://alliancecomposites.com/wp-content/uploads/2025/07/D4TS20F00X2XGXHHM.pdf",
+     "https://alliancecomposites.com/wp-content/uploads/2025/07/D4TS20F00X3XGXHHM.pdf",
+     "https://alliancecomposites.com/wp-content/uploads/2025/07/D4TS24F00X1XGXHHM.pdf",
+     "https://alliancecomposites.com/wp-content/uploads/2025/07/D4TS24F00X2XGXHHM.pdf",
+     "https://alliancecomposites.com/wp-content/uploads/2025/07/D4TS24F00X3XGXHHM.pdf",
+     "https://alliancecomposites.com/wp-content/uploads/2025/07/D5TS30F00X1XGXHHM.pdf",
+     "https://alliancecomposites.com/wp-content/uploads/2025/07/D5TS30F00X2XGXHHM.pdf",
+     "https://alliancecomposites.com/wp-content/uploads/2025/07/D5TS30F00X3XGXHHM.pdf",
+     "https://alliancecomposites.com/wp-content/uploads/2025/07/D5TS35F00X1XGXHHM.pdf",
+     "https://alliancecomposites.com/wp-content/uploads/2025/07/D5TS35F00X2XGXHHM.pdf",
+     "https://alliancecomposites.com/wp-content/uploads/2025/07/D5TS35F00X3XGXHHM.pdf",
+     "https://alliancecomposites.com/wp-content/uploads/2025/07/D3TI15F00X1XGXHHM.pdf",
+     "https://alliancecomposites.com/wp-content/uploads/2025/07/D3TI15F00X2XGXHHM.pdf",
+     "https://alliancecomposites.com/wp-content/uploads/2025/07/D3TI15F00X3XGXHHM.pdf",
+     "https://alliancecomposites.com/wp-content//uploads/2025/07/D4TI20F00X1XGXHHM.pdf",
+     "https://alliancecomposites.com/wp-content/uploads/2025/07/D4TI20F00X2XGXHHM.pdf",
+     "https://alliancecomposites.com/wp-content/uploads/2025/07/D4TI20F00X3XGXHHM.pdf",
+     "https://alliancecomposites.com/wp-content/uploads/2025/07/D4TI24F00X1XGXHHM.pdf",
+     "https://alliancecomposites.com/wp-content/uploads/2025/07/D4TI24F00X2XGXHHM.pdf",
+     "https://alliancecomposites.com/wp-content/uploads/2025/07/D4TI24F00X3XGXHHM.pdf",
+     "https://alliancecomposites.com/wp-content/uploads/2025/07/D5TI30F00X1XGXHHM.pdf",
+     "https://alliancecomposites.com/wp-content/uploads/2025/07/D5TI30F00X2XGXHHM.pdf",
+     "https://alliancecomposites.com/wp-content/uploads/2025/07/D5TI30F00X3XGXHHM.pdf",
+     "https://alliancecomposites.com/wp-content/uploads/2025/07/D5TI35F00X1XGXHHM.pdf",
+     "https://alliancecomposites.com/wp-content/uploads/2025/07/D5TI35F00X2XGXHHM.pdf",
+     "https://alliancecomposites.com/wp-content/uploads/2025/07/D5TI35F00X3XGXHHM.pdf",
+     "https://alliancecomposites.com/wp-content/uploads/2025/07/D3TH15F00X1XGXHHM.pdf",
+     "https://alliancecomposites.com/wp-content/uploads/2025/07/D3TH15F00X2XGXHHM.pdf",
+     "https://alliancecomposites.com/wp-content/uploads/2025/07/D3TH15F00X3XGXHHM.pdf",
+     "https://alliancecomposites.com/wp-content/uploads/2025/07/D4TH20F00X1XGXHHM.pdf",
+     "https://alliancecomposites.com/wp-content/uploads/2025/07/D4TH20F00X2XGXHHM.pdf",
+     "https://alliancecomposites.com/wp-content/uploads/2025/07/D4TH20F00X3XGXHHM.pdf",
+     "https://alliancecomposites.com/wp-content/uploads/2025/07/D4TH24F00X1XGXHHM.pdf",
+     "https://alliancecomposites.com/wp-content/uploads/2025/07/D4TH24F00X2XGXHHM.pdf",
+     "https://alliancecomposites.com/wp-content/uploads/2025/07/D4TH24F00X3XGXHHM.pdf",
+     "https://alliancecomposites.com/wp-content/uploads/2025/07/D5TH30F00X1XGXHHM.pdf",
+     "https://alliancecomposites.com/wp-content/uploads/2025/07/D5TH30F00X2XGXHHM.pdf",
+     "https://alliancecomposites.com/wp-content/uploads/2025/07/D5TH30F00X3XGXHHM.pdf",
+     "https://alliancecomposites.com/wp-content/uploads/2025/07/D5TH35F00X1XGXHHM.pdf",
+     "https://alliancecomposites.com/wp-content/uploads/2025/07/D5TH35F00X2XGXHHM.pdf",
+     "https://alliancecomposites.com/wp-content/uploads/2025/07/D3TE15F00X1XGXHH.pdf",
+     "https://alliancecomposites.com/wp-content/uploads/2025/07/D3TE15F00X2XGXHH.pdf",
+     "https://alliancecomposites.com/wp-content/uploads/2025/07/D3TE15F00X3XGXHH.pdf",
+     "https://alliancecomposites.com/wp-content/uploads/2025/07/D4TE20F00X1XGXHH.pdf",
+     "https://alliancecomposites.com/wp-content/uploads/2025/07/D4TE20F00X2XGXHH.pdf",
+     "https://alliancecomposites.com/wp-content/uploads/2025/07/D4TE20F00X3XGXHH.pdf",
+     "https://alliancecomposites.com/wp-content/uploads/2025/07/D4TE24F00X1XGXHH.pdf",
+     "https://alliancecomposites.com/wp-content/uploads/2025/07/D4TE24F00X2XGXHH.pdf",
+     "https://alliancecomposites.com/wp-content/uploads/2025/07/D4TE24F00X3XGXHH.pdf",
+     "https://alliancecomposites.com/wp-content/uploads/2025/07/D5TE30F00X1XGXHH.pdf",
+     "https://alliancecomposites.com/wp-content/uploads/2025/07/D5TE30F00X2XGXHH.pdf",
+     "https://alliancecomposites.com/wp-content/uploads/2025/07/D5TE30F00X3XGXHH.pdf",
+     "https://alliancecomposites.com/wp-content/uploads/2025/07/D5TE35F00X1XGXHH.pdf",
+     "https://alliancecomposites.com/wp-content/uploads/2025/07/D5TE35F00X2XGXHH.pdf",
+     "https://alliancecomposites.com/wp-content/uploads/2025/07/D5TE35F00X3XGXHH.pdf"
+    ]
+   },
+   "trace": {
+    "name": [
+     "read ok"
+    ],
+    "spec_sheet": [
+     "read ok"
+    ],
+    "children": [
+     "read ok"
+    ]
+   },
+   "spec_source": {
+    "source": "linked_spec_sheet_unproven",
+    "url": "https://alliancecomposites.com/wp-content/uploads/2024/05/FULL-Round-DB-Pole-Spec-Sheet-MN-FINAL-05.28.24.pdf"
+   },
+   "family": {
+    "kind": "listed",
+    "children": [
+     {
+      "code": "",
+      "url": "https://alliancecomposites.com/wp-content/uploads/2025/07/D3TS15F00X1XGXHHM.pdf"
+     },
+     {
+      "code": "",
+      "url": "https://alliancecomposites.com/wp-content/uploads/2025/07/D3TS15F00X2XGXHHM-1.pdf"
+     },
+     {
+      "code": "",
+      "url": "https://alliancecomposites.com/wp-content/uploads/2025/07/D3TS15F00X3XGXHHM.pdf"
+     },
+     {
+      "code": "",
+      "url": "https://alliancecomposites.com/wp-content/uploads/2025/07/D4TS20F00X1XGXHHM.pdf"
+     },
+     {
+      "code": "",
+      "url": "https://alliancecomposites.com/wp-content/uploads/2025/07/D4TS20F00X2XGXHHM.pdf"
+     },
+     {
+      "code": "",
+      "url": "https://alliancecomposites.com/wp-content/uploads/2025/07/D4TS20F00X3XGXHHM.pdf"
+     },
+     {
+      "code": "",
+      "url": "https://alliancecomposites.com/wp-content/uploads/2025/07/D4TS24F00X1XGXHHM.pdf"
+     },
+     {
+      "code": "",
+      "url": "https://alliancecomposites.com/wp-content/uploads/2025/07/D4TS24F00X2XGXHHM.pdf"
+     },
+     {
+      "code": "",
+      "url": "https://alliancecomposites.com/wp-content/uploads/2025/07/D4TS24F00X3XGXHHM.pdf"
+     },
+     {
+      "code": "",
+      "url": "https://alliancecomposites.com/wp-content/uploads/2025/07/D5TS30F00X1XGXHHM.pdf"
+     },
+     {
+      "code": "",
+      "url": "https://alliancecomposites.com/wp-content/uploads/2025/07/D5TS30F00X2XGXHHM.pdf"
+     },
+     {
+      "code": "",
+      "url": "https://alliancecomposites.com/wp-content/uploads/2025/07/D5TS30F00X3XGXHHM.pdf"
+     },
+     {
+      "code": "",
+      "url": "https://alliancecomposites.com/wp-content/uploads/2025/07/D5TS35F00X1XGXHHM.pdf"
+     },
+     {
+      "code": "",
+      "url": "https://alliancecomposites.com/wp-content/uploads/2025/07/D5TS35F00X2XGXHHM.pdf"
+     },
+     {
+      "code": "",
+      "url": "https://alliancecomposites.com/wp-content/uploads/2025/07/D5TS35F00X3XGXHHM.pdf"
+     },
+     {
+      "code": "",
+      "url": "https://alliancecomposites.com/wp-content/uploads/2025/07/D3TI15F00X1XGXHHM.pdf"
+     },
+     {
+      "code": "",
+      "url": "https://alliancecomposites.com/wp-content/uploads/2025/07/D3TI15F00X2XGXHHM.pdf"
+     },
+     {
+      "code": "",
+      "url": "https://alliancecomposites.com/wp-content/uploads/2025/07/D3TI15F00X3XGXHHM.pdf"
+     },
+     {
+      "code": "",
+      "url": "https://alliancecomposites.com/wp-content//uploads/2025/07/D4TI20F00X1XGXHHM.pdf"
+     },
+     {
+      "code": "",
+      "url": "https://alliancecomposites.com/wp-content/uploads/2025/07/D4TI20F00X2XGXHHM.pdf"
+     },
+     {
+      "code": "",
+      "url": "https://alliancecomposites.com/wp-content/uploads/2025/07/D4TI20F00X3XGXHHM.pdf"
+     },
+     {
+      "code": "",
+      "url": "https://alliancecomposites.com/wp-content/uploads/2025/07/D4TI24F00X1XGXHHM.pdf"
+     },
+     {
+      "code": "",
+      "url": "https://alliancecomposites.com/wp-content/uploads/2025/07/D4TI24F00X2XGXHHM.pdf"
+     },
+     {
+      "code": "",
+      "url": "https://alliancecomposites.com/wp-content/uploads/2025/07/D4TI24F00X3XGXHHM.pdf"
+     },
+     {
+      "code": "",
+      "url": "https://alliancecomposites.com/wp-content/uploads/2025/07/D5TI30F00X1XGXHHM.pdf"
+     },
+     {
+      "code": "",
+      "url": "https://alliancecomposites.com/wp-content/uploads/2025/07/D5TI30F00X2XGXHHM.pdf"
+     },
+     {
+      "code": "",
+      "url": "https://alliancecomposites.com/wp-content/uploads/2025/07/D5TI30F00X3XGXHHM.pdf"
+     },
+     {
+      "code": "",
+      "url": "https://alliancecomposites.com/wp-content/uploads/2025/07/D5TI35F00X1XGXHHM.pdf"
+     },
+     {
+      "code": "",
+      "url": "https://alliancecomposites.com/wp-content/uploads/2025/07/D5TI35F00X2XGXHHM.pdf"
+     },
+     {
+      "code": "",
+      "url": "https://alliancecomposites.com/wp-content/uploads/2025/07/D5TI35F00X3XGXHHM.pdf"
+     },
+     {
+      "code": "",
+      "url": "https://alliancecomposites.com/wp-content/uploads/2025/07/D3TH15F00X1XGXHHM.pdf"
+     },
+     {
+      "code": "",
+      "url": "https://alliancecomposites.com/wp-content/uploads/2025/07/D3TH15F00X2XGXHHM.pdf"
+     },
+     {
+      "code": "",
+      "url": "https://alliancecomposites.com/wp-content/uploads/2025/07/D3TH15F00X3XGXHHM.pdf"
+     },
+     {
+      "code": "",
+      "url": "https://alliancecomposites.com/wp-content/uploads/2025/07/D4TH20F00X1XGXHHM.pdf"
+     },
+     {
+      "code": "",
+      "url": "https://alliancecomposites.com/wp-content/uploads/2025/07/D4TH20F00X2XGXHHM.pdf"
+     },
+     {
+      "code": "",
+      "url": "https://alliancecomposites.com/wp-content/uploads/2025/07/D4TH20F00X3XGXHHM.pdf"
+     },
+     {
+      "code": "",
+      "url": "https://alliancecomposites.com/wp-content/uploads/2025/07/D4TH24F00X1XGXHHM.pdf"
+     },
+     {
+      "code": "",
+      "url": "https://alliancecomposites.com/wp-content/uploads/2025/07/D4TH24F00X2XGXHHM.pdf"
+     },
+     {
+      "code": "",
+      "url": "https://alliancecomposites.com/wp-content/uploads/2025/07/D4TH24F00X3XGXHHM.pdf"
+     },
+     {
+      "code": "",
+      "url": "https://alliancecomposites.com/wp-content/uploads/2025/07/D5TH30F00X1XGXHHM.pdf"
+     },
+     {
+      "code": "",
+      "url": "https://alliancecomposites.com/wp-content/uploads/2025/07/D5TH30F00X2XGXHHM.pdf"
+     },
+     {
+      "code": "",
+      "url": "https://alliancecomposites.com/wp-content/uploads/2025/07/D5TH30F00X3XGXHHM.pdf"
+     },
+     {
+      "code": "",
+      "url": "https://alliancecomposites.com/wp-content/uploads/2025/07/D5TH35F00X1XGXHHM.pdf"
+     },
+     {
+      "code": "",
+      "url": "https://alliancecomposites.com/wp-content/uploads/2025/07/D5TH35F00X2XGXHHM.pdf"
+     },
+     {
+      "code": "",
+      "url": "https://alliancecomposites.com/wp-content/uploads/2025/07/D3TE15F00X1XGXHH.pdf"
+     },
+     {
+      "code": "",
+      "url": "https://alliancecomposites.com/wp-content/uploads/2025/07/D3TE15F00X2XGXHH.pdf"
+     },
+     {
+      "code": "",
+      "url": "https://alliancecomposites.com/wp-content/uploads/2025/07/D3TE15F00X3XGXHH.pdf"
+     },
+     {
+      "code": "",
+      "url": "https://alliancecomposites.com/wp-content/uploads/2025/07/D4TE20F00X1XGXHH.pdf"
+     },
+     {
+      "code": "",
+      "url": "https://alliancecomposites.com/wp-content/uploads/2025/07/D4TE20F00X2XGXHH.pdf"
+     },
+     {
+      "code": "",
+      "url": "https://alliancecomposites.com/wp-content/uploads/2025/07/D4TE20F00X3XGXHH.pdf"
+     },
+     {
+      "code": "",
+      "url": "https://alliancecomposites.com/wp-content/uploads/2025/07/D4TE24F00X1XGXHH.pdf"
+     },
+     {
+      "code": "",
+      "url": "https://alliancecomposites.com/wp-content/uploads/2025/07/D4TE24F00X2XGXHH.pdf"
+     },
+     {
+      "code": "",
+      "url": "https://alliancecomposites.com/wp-content/uploads/2025/07/D4TE24F00X3XGXHH.pdf"
+     },
+     {
+      "code": "",
+      "url": "https://alliancecomposites.com/wp-content/uploads/2025/07/D5TE30F00X1XGXHH.pdf"
+     },
+     {
+      "code": "",
+      "url": "https://alliancecomposites.com/wp-content/uploads/2025/07/D5TE30F00X2XGXHH.pdf"
+     },
+     {
+      "code": "",
+      "url": "https://alliancecomposites.com/wp-content/uploads/2025/07/D5TE30F00X3XGXHH.pdf"
+     },
+     {
+      "code": "",
+      "url": "https://alliancecomposites.com/wp-content/uploads/2025/07/D5TE35F00X1XGXHH.pdf"
+     },
+     {
+      "code": "",
+      "url": "https://alliancecomposites.com/wp-content/uploads/2025/07/D5TE35F00X2XGXHH.pdf"
+     },
+     {
+      "code": "",
+      "url": "https://alliancecomposites.com/wp-content/uploads/2025/07/D5TE35F00X3XGXHH.pdf"
+     }
+    ]
+   }
+  }
+ ]
+}

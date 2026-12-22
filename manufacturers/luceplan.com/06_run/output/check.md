@@ -1,0 +1,1 @@
+pass (lighting p1 2026-12-13: 167/167 fetch 200 in 8 batches (res-000..007), tabs 2->6, gap 2 s, 0 blocks; lighting-results 167 url keys, products 167, models 500 (331 codes); spec 162, install 160, IES 116, image 166, desc 167, catalog 5, cert 0 (not published); dupcheck GATE PASS)

@@ -1,0 +1,1 @@
+pass flagged: sku order code on PDPs (6/6), family pages carry listed children (6/6, first 8 tiles of totalProducts only); name/category 12/12; exit=0, 12 pages, 0 unmatched, 0 missing instructions; rung 1 HTTP --html-only

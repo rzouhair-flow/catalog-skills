@@ -1,0 +1,2 @@
+pass
+survey engine refused all cached pages as "bot screen" (false positive: Cloudflare challenge-platform precursor script on normal pages; gap row); recipe hand-written from walk-through and proved by site_playbook replay on 30 sampled pages: name/category/image 30/30, sku 26/30 (option products print empty SKU), spec_sheet 15/30, installation 6/30. 3 pages (the-apollo 4300, the-colonial EPC01, the-adams EP023): sku differs per page and equals the printed SKU: row. site_survey check left to 05 (rung 2).

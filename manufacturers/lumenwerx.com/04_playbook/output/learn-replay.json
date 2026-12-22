@@ -1,0 +1,670 @@
+{
+ "report": {
+  "site": "https://lumenwerx.com",
+  "pages": 6,
+  "unmatched_pages": [],
+  "variants": {
+   "product": {
+    "pages": 6,
+    "fields": {
+     "sku": "0/6",
+     "name": "6/6",
+     "description": "6/6",
+     "category": "6/6",
+     "image": "6/6",
+     "specs": "6/6",
+     "spec_sheet": "6/6",
+     "installation": "6/6",
+     "drawing_cad": "6/6",
+     "catalog": "6/6",
+     "parent": "6/6"
+    }
+   }
+  },
+  "failing": {
+   "product.sku": [
+    {
+     "page": "https://lumenwerx.com/product/ubik/",
+     "trace": []
+    },
+    {
+     "page": "https://lumenwerx.com/product/cava-t/",
+     "trace": []
+    },
+    {
+     "page": "https://lumenwerx.com/product/shalo-ultra-5/",
+     "trace": []
+    }
+   ]
+  },
+  "missing_instructions": [],
+  "html_only": true,
+  "page_and_robots_requests": 3,
+  "stopped": "",
+  "unattempted": 0,
+  "families": {},
+  "parts_with_parent": 0,
+  "spec_sources": {
+   "linked_spec_sheet_unproven": 6
+  }
+ },
+ "results": [
+  {
+   "url": "https://lumenwerx.com/product/ubik/",
+   "variant": "product",
+   "children_kind": null,
+   "fields": {
+    "sku": [],
+    "name": [
+     "Ubik"
+    ],
+    "description": [
+     "Geometric purity meets the best in illumination performance in Ubik, the luminaire family engineered to offer a multitude of sleek, sophisticated options for interior spaces. From linear downlighting and long linear runs to elaborate light patterns and striking corner illumination, Ubik’s potential is immense. These compact 2″ square fixtures are offered with HLO, parabolic louvers, and wall wash optics for direct illumination, and wide-spread or translucent optics for indirect illumination."
+    ],
+    "category": [
+     "Linear"
+    ],
+    "image": [
+     "https://lumenwerx.com/app/uploads/2023/10/Ubik-pendant-SPL-2-1536x1536-1.jpg"
+    ],
+    "specs": [
+     "Product Type Linear",
+     "Sizes H 2 ¹⁵⁄₁₆\" , W 2 ⅝\"",
+     "Optics HLO , TIO , WIO2",
+     "CCT/Lights & Colors Static White , Dim to Warm (Sola) , Tunable White (Duo)",
+     "Certification Declare",
+     "Mounting Pendant",
+     "LumenXpress Yes (Standard Options Only) Full details: LumenXpress brochure",
+     "Distribution Types Direct , Direct/Indirect",
+     "Optics TIO , PAR , MBPL , MSPL , MWPL , WIO2",
+     "Optics HLO , TIO , WIO2 , WWB , WWS , WWW",
+     "Distribution Types Direct , Wall Wash",
+     "Sizes H 3 ¾\" , W 2 ⅝\"",
+     "Mounting Recessed",
+     "Distribution Type Direct",
+     "Distribution Type Wall Wash",
+     "Optics HLO , TIO , PAR , WIO2",
+     "Mounting Wall"
+    ],
+    "spec_sheet": [
+     "https://lumenwerx.com/wp-content/files/UBIK-PENDANT-SPEC.pdf"
+    ],
+    "installation": [
+     "https://lumenwerx.com/wp-content/files/UBIK-PENDANT-CABLE-INST.pdf",
+     "https://lumenwerx.com/wp-content/files/UBIK-PENDANT-STEM-INST.pdf",
+     "https://lumenwerx.com/wp-content/files/UBIK-RECESSED-DRYWALL-MUD-FLANGE-INST.pdf",
+     "https://lumenwerx.com/wp-content/files/UBIK-RECESSED-DRYWALL-TRIM-TRIMLESS-INST.pdf",
+     "https://lumenwerx.com/wp-content/files/UBIK-RECESSED-GRID-INST.pdf",
+     "https://lumenwerx.com/wp-content/files/UBIK-WALL-INST.pdf",
+     "https://lumenwerx.com/wp-content/files/UBIK-DRIVER-REPLACEMENT-INST.pdf",
+     "https://lumenwerx.com/wp-content/files/UBIK-LED-BOARD-REPLACEMENT-INST.pdf"
+    ],
+    "drawing_cad": [
+     "https://lumenwerx.com/wp-content/files/ubik-pendant-direct-ies.zip",
+     "https://lumenwerx.com/wp-content/files/ubik-pendant-direct-indirect-HLO-XXXX-ies.zip",
+     "https://lumenwerx.com/wp-content/files/ubik-pendant-direct-indirect-MBPL-XXXX-ies.zip",
+     "https://lumenwerx.com/wp-content/files/ubik-pendant-direct-indirect-MSPL-XXXX-ies.zip",
+     "https://lumenwerx.com/wp-content/files/ubik-pendant-direct-indirect-MWPL-XXXX-ies.zip",
+     "https://lumenwerx.com/wp-content/files/ubik-pendant-direct-indirect-WWB-XXXX-ies.zip",
+     "https://lumenwerx.com/wp-content/files/ubik-pendant-direct-indirect-WWS-XXXX-ies.zip",
+     "https://lumenwerx.com/wp-content/files/ubik-pendant-direct-indirect-WWW-XXXX-ies.zip",
+     "https://lumenwerx.com/wp-content/files/ubik-recessed-direct-ies.zip",
+     "https://lumenwerx.com/wp-content/files/ubik-wall-direct-ies.zip",
+     "https://lumenwerx.com/wp-content/files/ubik-wall-direct-indirect-HLO-TIO-ies.zip",
+     "https://lumenwerx.com/wp-content/files/ubik-wall-direct-indirect-MXPL-TIO-ies.zip",
+     "https://lumenwerx.com/wp-content/files/Ubik-Pendant-revit.zip",
+     "https://lumenwerx.com/wp-content/files/Ubik-Recessed-revit.zip",
+     "https://lumenwerx.com/wp-content/files/Ubik-Wall-Revit.zip"
+    ],
+    "catalog": [
+     "https://lumenwerx.com/wp-content/files/Lumenwerx-Ubik-Collection-Brochure.pdf"
+    ],
+    "parent": [
+     "https://lumenwerx.com/collection/ubik/"
+    ]
+   },
+   "trace": {
+    "sku": [],
+    "name": [
+     "read ok"
+    ],
+    "description": [
+     "read ok"
+    ],
+    "category": [
+     "read ok"
+    ],
+    "image": [
+     "read ok"
+    ],
+    "specs": [
+     "read ok"
+    ],
+    "spec_sheet": [
+     "read ok"
+    ],
+    "installation": [
+     "read ok"
+    ],
+    "drawing_cad": [
+     "read ok"
+    ],
+    "catalog": [
+     "read ok"
+    ],
+    "parent": [
+     "read ok"
+    ]
+   },
+   "spec_source": {
+    "source": "linked_spec_sheet_unproven",
+    "url": "https://lumenwerx.com/wp-content/files/UBIK-PENDANT-SPEC.pdf"
+   }
+  },
+  {
+   "url": "https://lumenwerx.com/product/cava-t/",
+   "variant": "product",
+   "children_kind": null,
+   "fields": {
+    "sku": [],
+    "name": [
+     "Cava-T"
+    ],
+    "description": [
+     "Cava-T provides a pleasant canopy of gentle luminescence that brightens everyday workspaces and other areas needing a warm colorful array. Luminaires are available in 1′ × 4′ and 2′ × 2′ sized modules for a variety of ceiling conditions. Ideal for educational settings, offices, and healthcare applications where modular recessed luminaires are required."
+    ],
+    "category": [
+     "Arch. Troffer"
+    ],
+    "image": [
+     "https://lumenwerx.com/app/uploads/2023/10/Cava-T-1X4-recessed-1.jpg"
+    ],
+    "specs": [
+     "Product Type Arch. Troffer",
+     "Size 1' × 4'",
+     "Optic RLO",
+     "CCT/Lights & Colors Static White , Dim to Warm (Sola) , Tunable White (Duo) , RGBW (Quadro)",
+     "Certification Declare",
+     "Mounting Recessed",
+     "Distribution Type Direct",
+     "Size 2' × 2'",
+     "LumenXpress Yes (Standard Options Only) Full details: LumenXpress brochure"
+    ],
+    "spec_sheet": [
+     "https://lumenwerx.com/wp-content/files/CAVA-T-14-RECESSED-SPEC.pdf"
+    ],
+    "installation": [
+     "https://lumenwerx.com/wp-content/files/CAVA-T-DRYWALL-MOUNT-INST.pdf",
+     "https://lumenwerx.com/wp-content/files/CAVA-T-GRID-CEILING-INST.pdf",
+     "https://lumenwerx.com/wp-content/files/CAVA-T-GRID-CEILING-WITH-REMOTE-BATTERY-PACK-INST.pdf",
+     "https://lumenwerx.com/wp-content/files/CAVA-T-CHROMAWERX-LED-BOARD-REPLACEMENT.pdf",
+     "https://lumenwerx.com/wp-content/files/CAVA-T-LED-BOARD-REPLACEMENT.pdf",
+     "https://lumenwerx.com/wp-content/files/CAVA-T-CHROMAWERX-DRIVER-REPLACEMENT-INST.pdf",
+     "https://lumenwerx.com/wp-content/files/CAVA-T-DRIVER-REPLACEMENT-INST.pdf"
+    ],
+    "drawing_cad": [
+     "https://lumenwerx.com/wp-content/files/cava-t-recessed-1x4-ies.zip",
+     "https://lumenwerx.com/wp-content/files/cava-t-recessed-2x2-ies.zip",
+     "https://lumenwerx.com/wp-content/files/Cava-T-14.zip",
+     "https://lumenwerx.com/wp-content/files/Cava-T-22.zip"
+    ],
+    "catalog": [
+     "https://lumenwerx.com/wp-content/files/Lumenwerx-Cava-Collection-Brochure.pdf"
+    ],
+    "parent": [
+     "https://lumenwerx.com/collection/cava/"
+    ]
+   },
+   "trace": {
+    "sku": [],
+    "name": [
+     "read ok"
+    ],
+    "description": [
+     "read ok"
+    ],
+    "category": [
+     "read ok"
+    ],
+    "image": [
+     "read ok"
+    ],
+    "specs": [
+     "read ok"
+    ],
+    "spec_sheet": [
+     "read ok"
+    ],
+    "installation": [
+     "read ok"
+    ],
+    "drawing_cad": [
+     "read ok"
+    ],
+    "catalog": [
+     "read ok"
+    ],
+    "parent": [
+     "read ok"
+    ]
+   },
+   "spec_source": {
+    "source": "linked_spec_sheet_unproven",
+    "url": "https://lumenwerx.com/wp-content/files/CAVA-T-14-RECESSED-SPEC.pdf"
+   }
+  },
+  {
+   "url": "https://lumenwerx.com/product/shalo-ultra-5/",
+   "variant": "product",
+   "children_kind": null,
+   "fields": {
+    "sku": [],
+    "name": [
+     "Shalo Ultra 5"
+    ],
+    "description": [
+     "Shalo Ultra 5″ delivers high-quality illumination in an ultra-slim 1” profile, offering up to 1200 lm/ft, with two optics: the Shallow Lambertian Optic and the low-glare Shallow Micro-Prismatic Optic. With remote and integral driver options, it is designed for surface, recessed, and perimeter mounting. Available as standalones, continuous runs, and patterns, featuring 90° leveled or inner corners."
+    ],
+    "category": [
+     "Linear"
+    ],
+    "image": [
+     "https://lumenwerx.com/app/uploads/2025/04/Shalo-ultra-5-inch-wood-slat-1024x1024.jpg"
+    ],
+    "specs": [
+     "Product Type Linear",
+     "Size W 5\"",
+     "Optics SLO , SMPO",
+     "CCT/Light & Color Static White",
+     "Mounting Surface",
+     "Distribution Type Direct"
+    ],
+    "spec_sheet": [
+     "https://lumenwerx.com/wp-content/files/SHALO-ULTRA-5-RECESSED-SPEC.pdf"
+    ],
+    "installation": [
+     "https://lumenwerx.com/wp-content/files/SHALO-ULTRA-2-3-5-SURFACE-UNIVERSAL-GRID-INST.pdf",
+     "https://lumenwerx.com/wp-content/files/SHALO-ULTRA-2-3-5-WOOD-SLAT-INST.pdf",
+     "https://lumenwerx.com/wp-content/files/SHALO-ULTRA-2-5-RECESSED-DRYWALL-MUD-FLANGE-INST.pdf",
+     "https://lumenwerx.com/wp-content/files/SHALO-ULTRA-2-5-RECESSED-GRID-INST.pdf",
+     "https://lumenwerx.com/wp-content/files/SHALO-ULTRA-2-5-RECESSED-TRIM-TRIMLESS-INST.pdf"
+    ],
+    "drawing_cad": [
+     "https://lumenwerx.com/wp-content/files/shalo-ultra-5-ies.zip",
+     "https://lumenwerx.com/wp-content/files/Shalo_Ultra_5-Recessed-revit.zip",
+     "https://lumenwerx.com/wp-content/files/Shalo_Ultra_5-Surface-revit.zip"
+    ],
+    "catalog": [
+     "https://lumenwerx.com/wp-content/files/Lumenwerx-Shalo-Ultra-Brochure.pdf"
+    ],
+    "parent": [
+     "https://lumenwerx.com/collection/shalo-ultra/"
+    ]
+   },
+   "trace": {
+    "sku": [],
+    "name": [
+     "read ok"
+    ],
+    "description": [
+     "read ok"
+    ],
+    "category": [
+     "read ok"
+    ],
+    "image": [
+     "read ok"
+    ],
+    "specs": [
+     "read ok"
+    ],
+    "spec_sheet": [
+     "read ok"
+    ],
+    "installation": [
+     "read ok"
+    ],
+    "drawing_cad": [
+     "read ok"
+    ],
+    "catalog": [
+     "read ok"
+    ],
+    "parent": [
+     "read ok"
+    ]
+   },
+   "spec_source": {
+    "source": "linked_spec_sheet_unproven",
+    "url": "https://lumenwerx.com/wp-content/files/SHALO-ULTRA-5-RECESSED-SPEC.pdf"
+   }
+  },
+  {
+   "url": "https://lumenwerx.com/product/pop-color/",
+   "variant": "product",
+   "children_kind": null,
+   "fields": {
+    "sku": [],
+    "name": [
+     "Pop Color"
+    ],
+    "description": [
+     "Pop Color features a 4.75″ deep painted housing with a uniformly luminous diffuser that sits flush or drops up to 4″ below the ceiling. The diffuser and light engine form a fully enclosed unit secured by a twist-and-lock mechanism for easy maintenance, with no exposed hardware. Pop Color delivers up to 125 LPW and is available in nine standard housing colors, as well as custom finishes. Pop Color offers a choice of round or square housings in nominal 12″, 24″, 36″, and 48″ sizes. All are suitable for surface or pendant mounting with direct or direct/indirect light distributions. Diffuser drops are 1″, 2″, 3″, or 4″ below the edge of the housing. A broad range of color temperature, light output, electrical, and control options is offered. Each output option maintains the same diffuser brightness across different luminaire sizes, providing a visually consistent hierarchy of scale."
+    ],
+    "category": [
+     "Arch. Decorative"
+    ],
+    "image": [
+     "https://lumenwerx.com/app/uploads/2023/11/Pop-color-round-24-surface-direct-flush_GreyBG.jpg"
+    ],
+    "specs": [
+     "Product Type Arch. Decorative",
+     "Size Ø 12\"",
+     "Optic ULO",
+     "CCT/Lights & Colors Static White , Dim to Warm (Sola) , Tunable White (Duo)",
+     "Certification Declare",
+     "Mounting Pendant",
+     "Distribution Type Direct",
+     "Mounting Surface",
+     "Size Ø 24\"",
+     "Distribution Types Direct , Direct/Indirect",
+     "Size Ø 36\"",
+     "Size Ø 48\"",
+     "Size 1′ × 1′",
+     "Size 2' × 2'",
+     "Size 4' × 4'"
+    ],
+    "spec_sheet": [
+     "https://lumenwerx.com/wp-content/files/POPCOLOR12-ROUND-PENDANT-SPEC.pdf"
+    ],
+    "installation": [
+     "https://lumenwerx.com/wp-content/files/POP-COLOR-LED-BOARD-REPLACEMENT-INST.pdf",
+     "https://lumenwerx.com/wp-content/files/POP-COLOR-DRIVER-REPLACEMENT-INST.pdf",
+     "https://lumenwerx.com/wp-content/files/POP-COLOR-RO-PENDANT-CABLE-INST.pdf",
+     "https://lumenwerx.com/wp-content/files/POP-COLOR-RO-SURFACE-WALL-MOUNT-INST.pdf",
+     "https://lumenwerx.com/wp-content/files/POP-COLOR-44-SQ-SURFACE-MOUNT-INST.pdf",
+     "https://lumenwerx.com/wp-content/files/POP-COLOR-SQ-PENDANT-CABLE-INST.pdf",
+     "https://lumenwerx.com/wp-content/files/POP-COLOR-SQ-SURFACE-WALL-MOUNT-INST.pdf"
+    ],
+    "drawing_cad": [
+     "https://lumenwerx.com/wp-content/files/pop-color-round-12-direct-ies.zip",
+     "https://lumenwerx.com/wp-content/files/pop-color-round-24-direct-ies.zip",
+     "https://lumenwerx.com/wp-content/files/pop-color-round-24-direct-indirect-ies.zip",
+     "https://lumenwerx.com/wp-content/files/pop-color-round-36-direct-ies.zip",
+     "https://lumenwerx.com/wp-content/files/pop-color-round-36-direct-indirect-ies.zip",
+     "https://lumenwerx.com/wp-content/files/pop-color-round-48-direct-ies.zip",
+     "https://lumenwerx.com/wp-content/files/pop-color-round-48-direct-indirect-ies.zip",
+     "https://lumenwerx.com/wp-content/files/pop-color-square-1x1-direct-ies.zip",
+     "https://lumenwerx.com/wp-content/files/pop-color-square-2x2-direct-ies.zip",
+     "https://lumenwerx.com/wp-content/files/pop-color-square-2x2-direct-indirect-ies.zip",
+     "https://lumenwerx.com/wp-content/files/pop-color-square-4x4-direct-ies.zip",
+     "https://lumenwerx.com/wp-content/files/pop-color-square-4x4-direct-indirect-ies.zip",
+     "https://lumenwerx.com/wp-content/files/Pop-Color-Round-Pendant-Direct.zip",
+     "https://lumenwerx.com/wp-content/files/Pop-Color-Round-Pendant-Direct-Indirect.zip",
+     "https://lumenwerx.com/wp-content/files/Pop-Color-Round-Surface.zip",
+     "https://lumenwerx.com/wp-content/files/Pop-Color-Square-Pendant-Direct.zip",
+     "https://lumenwerx.com/wp-content/files/Pop-Color-Square-Pendant-Direct-Indirect.zip",
+     "https://lumenwerx.com/wp-content/files/Pop-Color-Square-Surface.zip"
+    ],
+    "catalog": [
+     "https://lumenwerx.com/wp-content/files/Lumenwerx-Pop-Collection-Brochure.pdf"
+    ],
+    "parent": [
+     "https://lumenwerx.com/collection/pop/"
+    ]
+   },
+   "trace": {
+    "sku": [],
+    "name": [
+     "read ok"
+    ],
+    "description": [
+     "read ok"
+    ],
+    "category": [
+     "read ok"
+    ],
+    "image": [
+     "read ok"
+    ],
+    "specs": [
+     "read ok"
+    ],
+    "spec_sheet": [
+     "read ok"
+    ],
+    "installation": [
+     "read ok"
+    ],
+    "drawing_cad": [
+     "read ok"
+    ],
+    "catalog": [
+     "read ok"
+    ],
+    "parent": [
+     "read ok"
+    ]
+   },
+   "spec_source": {
+    "source": "linked_spec_sheet_unproven",
+    "url": "https://lumenwerx.com/wp-content/files/POPCOLOR12-ROUND-PENDANT-SPEC.pdf"
+   }
+  },
+  {
+   "url": "https://lumenwerx.com/product/cubito/",
+   "variant": "product",
+   "children_kind": null,
+   "fields": {
+    "sku": [],
+    "name": [
+     "Cubito"
+    ],
+    "description": [
+     "A fresh face on a familiar form. It’s lighting with an edge! Cubito illuminates its square profile through two adjacent sides, forming a luminous right angle 2 ½” on each side."
+    ],
+    "category": [
+     "Linear"
+    ],
+    "image": [
+     "https://lumenwerx.com/app/uploads/2023/10/Cubito-wall.jpg"
+    ],
+    "specs": [
+     "Product Type Linear",
+     "Size W 2.5\"",
+     "Optic HLO",
+     "CCT/Light & Color Static White",
+     "Certification Declare",
+     "Mounting Pendant",
+     "LumenXpress Yes (Standard Options Only) Full details: LumenXpress brochure",
+     "Distribution Type Direct",
+     "Mounting Surface",
+     "Mounting Wall",
+     "Mounting Wall-Recessed"
+    ],
+    "spec_sheet": [
+     "https://lumenwerx.com/wp-content/files/CUBITO-PENDANT-SPEC.pdf"
+    ],
+    "installation": [
+     "https://lumenwerx.com/wp-content/files/CUBITO-LED-SURFACE-WALL-MOUNT-INST.pdf",
+     "https://lumenwerx.com/wp-content/files/CUBITO-LED-DMF-CORNER-MOUNT-INST.pdf",
+     "https://lumenwerx.com/wp-content/files/CUBITO-PENDANT-INST.pdf"
+    ],
+    "drawing_cad": [
+     "https://lumenwerx.com/wp-content/files/cubito-diamond-pendant-ies.zip",
+     "https://lumenwerx.com/wp-content/files/cubito-recessed-ies.zip",
+     "https://lumenwerx.com/wp-content/files/cubito-surface-ies.zip",
+     "https://lumenwerx.com/wp-content/files/cubito-wall-ies.zip",
+     "https://lumenwerx.com/wp-content/files/Cubito-Recessed.zip",
+     "https://lumenwerx.com/wp-content/files/Cubito-Surface.zip",
+     "https://lumenwerx.com/wp-content/files/Cubito-Wall.zip"
+    ],
+    "catalog": [
+     "https://lumenwerx.com/wp-content/files/Lumenwerx-Cubito-Brochure.pdf"
+    ],
+    "parent": [
+     "https://lumenwerx.com/collection/cubito/"
+    ]
+   },
+   "trace": {
+    "sku": [],
+    "name": [
+     "read ok"
+    ],
+    "description": [
+     "read ok"
+    ],
+    "category": [
+     "read ok"
+    ],
+    "image": [
+     "read ok"
+    ],
+    "specs": [
+     "read ok"
+    ],
+    "spec_sheet": [
+     "read ok"
+    ],
+    "installation": [
+     "read ok"
+    ],
+    "drawing_cad": [
+     "read ok"
+    ],
+    "catalog": [
+     "read ok"
+    ],
+    "parent": [
+     "read ok"
+    ]
+   },
+   "spec_source": {
+    "source": "linked_spec_sheet_unproven",
+    "url": "https://lumenwerx.com/wp-content/files/CUBITO-PENDANT-SPEC.pdf"
+   }
+  },
+  {
+   "url": "https://lumenwerx.com/product/rim-shapes/",
+   "variant": "product",
+   "children_kind": null,
+   "fields": {
+    "sku": [],
+    "name": [
+     "Rim Shapes"
+    ],
+    "description": [
+     "Rim Shapes is available in over 13 shapes, some of which can be mounted as standalone pieces or combined to form new, unique luminaires. Certain shape (Round and Square) sizes can be reversed to have outward light or be mounted vertically."
+    ],
+    "category": [
+     "Curvilinear"
+    ],
+    "image": [
+     "https://lumenwerx.com/app/uploads/2023/10/Rim-round-pendant.jpg"
+    ],
+    "specs": [
+     "Product Types Curvilinear , Arch. Decorative",
+     "Size W 1\"",
+     "Optic ULO",
+     "CCT/Lights & Colors Static White , Dim to Warm (Sola) , Tunable White (Duo) , RGBW (Quadro)",
+     "Mounting Pendant",
+     "LumenXpress Yes (Standard Options Only) Full details: LumenXpress brochure",
+     "Distribution Types Direct , Inward & Outward",
+     "Product Type Arch. Decorative",
+     "Distribution Type Direct"
+    ],
+    "spec_sheet": [
+     "https://lumenwerx.com/wp-content/files/RIM-ROUND-PENDANT-SPEC.pdf"
+    ],
+    "installation": [
+     "https://lumenwerx.com/wp-content/files/RIM-MULTIPLE-PENDANT-RDB-SINGLE-CANOPY-INST.pdf",
+     "https://lumenwerx.com/wp-content/files/RIM-PENDANT-JOINER-SYSTEM-INST.pdf",
+     "https://lumenwerx.com/wp-content/files/RIM-LINEAR-PENDANT-LCD-MULTIPLE-CANOPIES-INST.pdf",
+     "https://lumenwerx.com/wp-content/files/RIM-LINEAR-PENDANT-RDB-MULTIPLE-CANOPIES-INST.pdf",
+     "https://lumenwerx.com/wp-content/files/RIM-PENDANT-RCD-SINGLE-CANOPY-INST.pdf",
+     "https://lumenwerx.com/wp-content/files/RIM-PENDANT-RCD-SCD-MULTIPLE-CANOPIES-INST.pdf",
+     "https://lumenwerx.com/wp-content/files/RIM-PENDANT-RDB-MULTIPLE-CANOPIES-INST.pdf",
+     "https://lumenwerx.com/wp-content/files/RIM-PENDANT-RDB-SINGLE-CANOPY-INST.pdf",
+     "https://lumenwerx.com/wp-content/files/RIM-PENDANT-SCD-SINGLE-CANOPY-INST.pdf"
+    ],
+    "drawing_cad": [
+     "https://lumenwerx.com/wp-content/files/rim-round-ies.zip",
+     "https://lumenwerx.com/wp-content/files/rim-square-ies.zip",
+     "https://lumenwerx.com/wp-content/files/rim-rounded-square-ies.zip",
+     "https://lumenwerx.com/wp-content/files/rim-rectangle-ies.zip",
+     "https://lumenwerx.com/wp-content/files/rim-rounded-rectangle-ies.zip",
+     "https://lumenwerx.com/wp-content/files/rim-oval-ies.zip",
+     "https://lumenwerx.com/wp-content/files/rim-triangle-ies.zip",
+     "https://lumenwerx.com/wp-content/files/rim-hexagon-ies.zip",
+     "https://lumenwerx.com/wp-content/files/rim-linear-ies.zip",
+     "https://lumenwerx.com/wp-content/files/rim-verso-round-ies.zip",
+     "https://lumenwerx.com/wp-content/files/rim-verso-square-ies.zip",
+     "https://lumenwerx.com/wp-content/files/Rim-Round-Pendant-Direct-Indirect-24.zip",
+     "https://lumenwerx.com/wp-content/files/Rim-Round-Pendant-Direct-Indirect-36.zip",
+     "https://lumenwerx.com/wp-content/files/Rim-Round-Pendant-Direct-Indirect-48.zip",
+     "https://lumenwerx.com/wp-content/files/Rim-Round-Pendant-Direct-Indirect-60.zip",
+     "https://lumenwerx.com/wp-content/files/Rim-Round-Pendant-Direct-Indirect-72.zip",
+     "https://lumenwerx.com/wp-content/files/Rim-Round-Pendant-Direct-Indirect-96-120-144-revit.zip",
+     "https://lumenwerx.com/wp-content/files/Rim-Square-Pendant-Direct-Indirect-12.zip",
+     "https://lumenwerx.com/wp-content/files/Rim-Square-Pendant-Direct-Indirect-24.zip",
+     "https://lumenwerx.com/wp-content/files/Rim-Square-Pendant-Direct-Indirect-48.zip",
+     "https://lumenwerx.com/wp-content/files/Rim-Rounded-Square-revit.zip",
+     "https://lumenwerx.com/wp-content/files/Rim-Pendant-Rounded_Rectangle-revit.zip",
+     "https://lumenwerx.com/wp-content/files/Rim-Pendant-Hexagon-revit.zip",
+     "https://lumenwerx.com/wp-content/files/Rim-Air-Round-R24-revit.zip",
+     "https://lumenwerx.com/wp-content/files/Rim-Air-Round-R36-revit.zip",
+     "https://lumenwerx.com/wp-content/files/Rim-Air-Round-R48-revit.zip",
+     "https://lumenwerx.com/wp-content/files/Rim-Linear-Pendant-Direct-Indirect-2S.zip",
+     "https://lumenwerx.com/wp-content/files/Rim-Linear-Pendant-Direct-Indirect-4S.zip",
+     "https://lumenwerx.com/wp-content/files/Rim-Linear-Pendant-Direct-Indirect-5S.zip",
+     "https://lumenwerx.com/wp-content/files/Rim-Linear-Pendant-Direct-Indirect-6S.zip",
+     "https://lumenwerx.com/wp-content/files/Rim-Linear-Pendant-Direct-Indirect-8S.zip",
+     "https://lumenwerx.com/wp-content/files/Rim-Pendant-Triangle-revit.zip"
+    ],
+    "catalog": [
+     "https://lumenwerx.com/wp-content/files/Lumenwerx-Rim-Collection-Brochure.pdf"
+    ],
+    "parent": [
+     "https://lumenwerx.com/collection/rim/"
+    ]
+   },
+   "trace": {
+    "sku": [],
+    "name": [
+     "read ok"
+    ],
+    "description": [
+     "read ok"
+    ],
+    "category": [
+     "read ok"
+    ],
+    "image": [
+     "read ok"
+    ],
+    "specs": [
+     "read ok"
+    ],
+    "spec_sheet": [
+     "read ok"
+    ],
+    "installation": [
+     "read ok"
+    ],
+    "drawing_cad": [
+     "read ok"
+    ],
+    "catalog": [
+     "read ok"
+    ],
+    "parent": [
+     "read ok"
+    ]
+   },
+   "spec_source": {
+    "source": "linked_spec_sheet_unproven",
+    "url": "https://lumenwerx.com/wp-content/files/RIM-ROUND-PENDANT-SPEC.pdf"
+   }
+  }
+ ]
+}

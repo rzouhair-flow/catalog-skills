@@ -1,0 +1,224 @@
+{
+ "site": "https://productsearch.tpicorp.com",
+ "surveyed": "2026-12-11",
+ "sample_size": 0,
+ "fetch_failures": {},
+ "product_url_marker": "",
+ "page_kinds": {
+  "other": 30
+ },
+ "not_product_pages": {
+  "https://productsearch.tpicorp.com/heating/duct-heaters/pd/pd-series-packaged-duct-heater": "other",
+  "https://productsearch.tpicorp.com/thermostats/GuardsAccessories/Guards/TG-Series-Thermostat-Guards": "other",
+  "https://productsearch.tpicorp.com/heating/electric-infrared-heaters/InfraredControls/ICPControlPanels": "other",
+  "https://productsearch.tpicorp.com/Ventilation/Roof-Ventilators/Roof-Ventilator/Direct-Drive-Roof-Ventilators": "other",
+  "https://productsearch.tpicorp.com/heating/air-curtain/cf-c/cfc-series-tpi-commercial-air-curtains": "other",
+  "https://productsearch.tpicorp.com/heating/specialty-heaters/tsh/tsh-series-fan-forced-kickspace-specialty-heater": "other",
+  "https://productsearch.tpicorp.com/heating/portable-heaters/HD-Portables-Infrared/rhg-series-portable-infrared-instant-onoff-heat-gun": "other",
+  "https://productsearch.tpicorp.com/thermostats/line-voltage-thermostats/Line-Voltage-Thermostats/lr-series-bi-metal-outdoor-thermostats": "other",
+  "https://productsearch.tpicorp.com/heating/architectural-sill-line/RadiusFrontBottomIntake-9100-9300/9100DraftBarrier": "other",
+  "https://productsearch.tpicorp.com/heating/wall-convectors/8800/8800-series-institutional-wall-convector": "other",
+  "https://productsearch.tpicorp.com/heating/ceiling-and-cove/3470/3470-series-commercial-fan-forced-surface-mounted-ceiling-heater": "other",
+  "https://productsearch.tpicorp.com/heating/thermal-area-treatment/HR/hr-series-hot-room-heater": "other",
+  "https://productsearch.tpicorp.com/Ventilation/circulators/24-inches-and-30-inches-assembled-heads-and-mounts/industrial-assembled-circulator-heads": "other",
+  "https://productsearch.tpicorp.com/lighting/Lights-Products/StandardMachineTool/StandardDutyMachineToolLights": "other",
+  "https://productsearch.tpicorp.com/Ventilation/Tubeaxial-Duct-Fan/TubeaxialDuctFan/Tubeaxial-Direct-Drive-Duct-Fans-w-1Phase": "other",
+  "https://productsearch.tpicorp.com/Ventilation/exhaust-fans-and-guards/venturi-mounted-direct-drive/venturi-mounted-direct-drive-exhaust-fans": "other",
+  "https://productsearch.tpicorp.com/heating/wall-heaters/4400/4400-series-low-profile-commercial-fan-forced-wall-heater-with-wall-box-Single": "other",
+  "https://productsearch.tpicorp.com/lighting/Loading-Dock-Lights/loading-dock-lights-w-Fully-Assembled-Standard-Duty-Loading-Dock-Arms/Incandescent": "other",
+  "https://productsearch.tpicorp.com/heating/baseboard-heaters/2900C/2900c-series-electric-baseboard-heavy-duty-commercial-convection-heater": "other",
+  "https://productsearch.tpicorp.com/heating/In-Floor-Heat/FH-INfloor/fh-series-in-floor-fan-forced-specialty-heater": "other",
+  "https://productsearch.tpicorp.com/Ventilation/industrial-blowers/36-inches-42-inches-and-48-inches-belt-drive-portable/36-inches-and-42-inches-and-48-inches-tpi-commercial-belt-drive-portable-blowers": "other",
+  "https://productsearch.tpicorp.com/Ventilation/workstation-fans/Commercial-Floor/TPI-commercial-floor-fans": "other",
+  "https://productsearch.tpicorp.com/heating/unit-heaters/5600/5600-series-multiple-wattage-fan-forced-unit-heater": "other",
+  "https://productsearch.tpicorp.com/thermostats/Controls/HumidistatDeHumidistat/Electromechanical-DeHumidistat": "other",
+  "https://productsearch.tpicorp.com/Ventilation/Ceiling-Fans/industrial-ceiling-fans/industrial-ceiling-fans": "other",
+  "https://productsearch.tpicorp.com/heating/hazardous-location-and-washdown/fep/hazardous-location-convector-fep-series-single-phase-hazardous-location-wall-convector": "other",
+  "https://productsearch.tpicorp.com/heating/duct-heaters/HotPod/hotpod-supplemental-duct-mounted-heating-system": "other",
+  "https://productsearch.tpicorp.com/heating/electric-infrared-heaters/mm/mm-series-mitey-midget-electric-infrared-heater": "other",
+  "https://productsearch.tpicorp.com/Ventilation/Roof-Ventilators/Belt-Drive-Hooded-Roof-Ventilator/Belt-Drive-Hooded-Roof-Ventilators": "other",
+  "https://productsearch.tpicorp.com/heating/specialty-heaters/rph/rph-series-pumphouse-convection-specialty-heater": "other"
+ },
+ "family_pages": {
+  "count": 0,
+  "of": 0,
+  "examples": {}
+ },
+ "page_type": "server_html",
+ "document_sections_seen": [],
+ "site_furniture_documents": [],
+ "site_furniture_routes": [],
+ "fields": {
+  "sku": {
+   "routes": [],
+   "coverage": "0/0",
+   "status": "no_product_pages_in_sample",
+   "browser_instructions": "",
+   "verify": "equals the code printed on the page heading or spec table, not a page id",
+   "pitfalls": [],
+   "not_available_when": ""
+  },
+  "name": {
+   "routes": [],
+   "coverage": "0/0",
+   "status": "no_product_pages_in_sample",
+   "browser_instructions": "",
+   "verify": "value present and belongs to this product",
+   "pitfalls": [],
+   "not_available_when": ""
+  },
+  "category": {
+   "routes": [],
+   "coverage": "0/0",
+   "status": "no_product_pages_in_sample",
+   "browser_instructions": "",
+   "verify": "the page breadcrumb, without Home/Products",
+   "pitfalls": [],
+   "not_available_when": ""
+  },
+  "image": {
+   "routes": [],
+   "coverage": "0/0",
+   "status": "no_product_pages_in_sample",
+   "browser_instructions": "",
+   "verify": "a product photo URL, not a logo or placeholder",
+   "pitfalls": [],
+   "not_available_when": ""
+  },
+  "specs": {
+   "routes": [],
+   "coverage": "0/0",
+   "status": "no_product_pages_in_sample",
+   "browser_instructions": "",
+   "verify": "value present and belongs to this product",
+   "pitfalls": [],
+   "not_available_when": ""
+  },
+  "spec_sheet": {
+   "routes": [],
+   "coverage": "0/0",
+   "status": "no_product_pages_in_sample",
+   "browser_instructions": "",
+   "verify": "the PDF prints this product's code on a row with ratings (spec_resolve matcher); a family sheet must list this code",
+   "pitfalls": [],
+   "not_available_when": ""
+  },
+  "installation": {
+   "routes": [],
+   "coverage": "0/0",
+   "status": "no_product_pages_in_sample",
+   "browser_instructions": "",
+   "verify": "value present and belongs to this product",
+   "pitfalls": [],
+   "not_available_when": ""
+  },
+  "manual": {
+   "routes": [],
+   "coverage": "0/0",
+   "status": "no_product_pages_in_sample",
+   "browser_instructions": "",
+   "verify": "value present and belongs to this product",
+   "pitfalls": [],
+   "not_available_when": ""
+  },
+  "drawing_cad": {
+   "routes": [],
+   "coverage": "0/0",
+   "status": "no_product_pages_in_sample",
+   "browser_instructions": "",
+   "verify": "value present and belongs to this product",
+   "pitfalls": [],
+   "not_available_when": ""
+  },
+  "certificate": {
+   "routes": [],
+   "coverage": "0/0",
+   "status": "no_product_pages_in_sample",
+   "browser_instructions": "",
+   "verify": "value present and belongs to this product",
+   "pitfalls": [],
+   "not_available_when": ""
+  },
+  "sds": {
+   "routes": [],
+   "coverage": "0/0",
+   "status": "no_product_pages_in_sample",
+   "browser_instructions": "",
+   "verify": "value present and belongs to this product",
+   "pitfalls": [],
+   "not_available_when": ""
+  },
+  "catalog": {
+   "routes": [],
+   "coverage": "0/0",
+   "status": "no_product_pages_in_sample",
+   "browser_instructions": "",
+   "verify": "value present and belongs to this product",
+   "pitfalls": [],
+   "not_available_when": ""
+  },
+  "lifecycle": {
+   "routes": [],
+   "coverage": "0/0",
+   "status": "no_product_pages_in_sample",
+   "browser_instructions": "",
+   "verify": "value present and belongs to this product",
+   "pitfalls": [],
+   "not_available_when": ""
+  },
+  "children": {
+   "routes": [],
+   "coverage": "0/0",
+   "status": "no_product_pages_in_sample",
+   "browser_instructions": "",
+   "verify": "every child code has its own row/page (family_explode)",
+   "pitfalls": [],
+   "not_available_when": ""
+  },
+  "etim": {
+   "routes": [],
+   "coverage": "0/0",
+   "status": "no_product_pages_in_sample",
+   "browser_instructions": "",
+   "verify": "value present and belongs to this product",
+   "pitfalls": [],
+   "not_available_when": ""
+  }
+ },
+ "rules": [
+  "Never compose or guess a URL: every value comes from a listed route or the browser instructions.",
+  "A route below 90% of the sample is partial: try the next route, then the browser instructions, then record not_available_when."
+ ],
+ "sample_urls": [
+  "https://productsearch.tpicorp.com/heating/duct-heaters/pd/pd-series-packaged-duct-heater",
+  "https://productsearch.tpicorp.com/thermostats/GuardsAccessories/Guards/TG-Series-Thermostat-Guards",
+  "https://productsearch.tpicorp.com/heating/electric-infrared-heaters/InfraredControls/ICPControlPanels",
+  "https://productsearch.tpicorp.com/Ventilation/Roof-Ventilators/Roof-Ventilator/Direct-Drive-Roof-Ventilators",
+  "https://productsearch.tpicorp.com/heating/air-curtain/cf-c/cfc-series-tpi-commercial-air-curtains",
+  "https://productsearch.tpicorp.com/heating/specialty-heaters/tsh/tsh-series-fan-forced-kickspace-specialty-heater",
+  "https://productsearch.tpicorp.com/heating/portable-heaters/HD-Portables-Infrared/rhg-series-portable-infrared-instant-onoff-heat-gun",
+  "https://productsearch.tpicorp.com/thermostats/line-voltage-thermostats/Line-Voltage-Thermostats/lr-series-bi-metal-outdoor-thermostats",
+  "https://productsearch.tpicorp.com/heating/architectural-sill-line/RadiusFrontBottomIntake-9100-9300/9100DraftBarrier",
+  "https://productsearch.tpicorp.com/heating/wall-convectors/8800/8800-series-institutional-wall-convector",
+  "https://productsearch.tpicorp.com/heating/ceiling-and-cove/3470/3470-series-commercial-fan-forced-surface-mounted-ceiling-heater",
+  "https://productsearch.tpicorp.com/heating/thermal-area-treatment/HR/hr-series-hot-room-heater",
+  "https://productsearch.tpicorp.com/Ventilation/circulators/24-inches-and-30-inches-assembled-heads-and-mounts/industrial-assembled-circulator-heads",
+  "https://productsearch.tpicorp.com/lighting/Lights-Products/StandardMachineTool/StandardDutyMachineToolLights",
+  "https://productsearch.tpicorp.com/Ventilation/Tubeaxial-Duct-Fan/TubeaxialDuctFan/Tubeaxial-Direct-Drive-Duct-Fans-w-1Phase",
+  "https://productsearch.tpicorp.com/Ventilation/exhaust-fans-and-guards/venturi-mounted-direct-drive/venturi-mounted-direct-drive-exhaust-fans",
+  "https://productsearch.tpicorp.com/heating/wall-heaters/4400/4400-series-low-profile-commercial-fan-forced-wall-heater-with-wall-box-Single",
+  "https://productsearch.tpicorp.com/lighting/Loading-Dock-Lights/loading-dock-lights-w-Fully-Assembled-Standard-Duty-Loading-Dock-Arms/Incandescent",
+  "https://productsearch.tpicorp.com/heating/baseboard-heaters/2900C/2900c-series-electric-baseboard-heavy-duty-commercial-convection-heater",
+  "https://productsearch.tpicorp.com/heating/In-Floor-Heat/FH-INfloor/fh-series-in-floor-fan-forced-specialty-heater",
+  "https://productsearch.tpicorp.com/Ventilation/industrial-blowers/36-inches-42-inches-and-48-inches-belt-drive-portable/36-inches-and-42-inches-and-48-inches-tpi-commercial-belt-drive-portable-blowers",
+  "https://productsearch.tpicorp.com/Ventilation/workstation-fans/Commercial-Floor/TPI-commercial-floor-fans",
+  "https://productsearch.tpicorp.com/heating/unit-heaters/5600/5600-series-multiple-wattage-fan-forced-unit-heater",
+  "https://productsearch.tpicorp.com/thermostats/Controls/HumidistatDeHumidistat/Electromechanical-DeHumidistat",
+  "https://productsearch.tpicorp.com/Ventilation/Ceiling-Fans/industrial-ceiling-fans/industrial-ceiling-fans",
+  "https://productsearch.tpicorp.com/heating/hazardous-location-and-washdown/fep/hazardous-location-convector-fep-series-single-phase-hazardous-location-wall-convector",
+  "https://productsearch.tpicorp.com/heating/duct-heaters/HotPod/hotpod-supplemental-duct-mounted-heating-system",
+  "https://productsearch.tpicorp.com/heating/electric-infrared-heaters/mm/mm-series-mitey-midget-electric-infrared-heater",
+  "https://productsearch.tpicorp.com/Ventilation/Roof-Ventilators/Belt-Drive-Hooded-Roof-Ventilator/Belt-Drive-Hooded-Roof-Ventilators",
+  "https://productsearch.tpicorp.com/heating/specialty-heaters/rph/rph-series-pumphouse-convection-specialty-heater"
+ ]
+}

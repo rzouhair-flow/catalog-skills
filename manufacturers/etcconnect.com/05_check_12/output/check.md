@@ -1,0 +1,1 @@
+pass: batch 000 = 12 pages (lines 0-11, 5 products) 12/12 200, 0 blocks: name 12/12, description 12/12, image 5/5 features pages, docs 318 links on 6 documentation pages (Datasheets, Product Specs, Manuals incl. Installation Guides, Photometry Files, CE Compliance, Product Catalog).

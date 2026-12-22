@@ -1,0 +1,1590 @@
+{
+ "report": {
+  "site": "https://www.cooperlighting.com",
+  "pages": 3,
+  "unmatched_pages": [],
+  "variants": {
+   "aem_order_code_detail": {
+    "pages": 2,
+    "fields": {
+     "name": "2/2",
+     "brand": "2/2",
+     "category": "0/2",
+     "category_terms": "0/2",
+     "canonical_url": "2/2",
+     "image": "2/2",
+     "gallery": "2/2",
+     "overview": "2/2",
+     "resource_groups": "2/2",
+     "spec_sheet": "2/2",
+     "installation": "2/2",
+     "ies": "0/2",
+     "bim": "0/2",
+     "other_documents": "2/2",
+     "other_pdf_documents": "2/2",
+     "highlights": "2/2",
+     "heading_code_candidate": "2/2",
+     "sku": "2/2",
+     "brand_url": "2/2",
+     "breadcrumb_links": "2/2",
+     "subcategory": "0/2",
+     "specs": "2/2",
+     "publisher_resources": "2/2",
+     "cad": "0/2",
+     "configurator_url": "0/2",
+     "stock_table_schema": "0/2",
+     "family_parent": "2/2",
+     "upc": "2/2",
+     "pack_size": "2/2",
+     "etim": "0/2",
+     "lifecycle": "0/2",
+     "sheet_generator": "0/2",
+     "children": "0/2",
+     "family_name": "2/2",
+     "spec_lamp_type": "2/2",
+     "spec_amperage_rating": "2/2",
+     "spec_color_temperature_max": "2/2",
+     "spec_mounting": "2/2",
+     "spec_voltage_rating": "2/2",
+     "spec_wattage": "2/2",
+     "spec_product_weight": "1/2",
+     "spec_pallet_quantity": "2/2",
+     "spec_country_of_origin": "2/2",
+     "spec_dimensional_data": "1/2",
+     "spec_asset": "2/2",
+     "spec_download": "2/2",
+     "technical_labels": "2/2",
+     "technical_rows": "2/2",
+     "technical_description": "2/2",
+     "technical_image_note": "0/2"
+    }
+   },
+   "aem_product_detail": {
+    "pages": 1,
+    "fields": {
+     "name": "1/1",
+     "brand": "1/1",
+     "category": "0/1",
+     "category_terms": "0/1",
+     "canonical_url": "1/1",
+     "image": "1/1",
+     "gallery": "1/1",
+     "sku": "0/1",
+     "overview": "1/1",
+     "resource_groups": "1/1",
+     "spec_sheet": "0/1",
+     "installation": "1/1",
+     "ies": "0/1",
+     "bim": "0/1",
+     "other_documents": "1/1",
+     "other_pdf_documents": "1/1",
+     "highlights": "1/1",
+     "brand_url": "1/1",
+     "breadcrumb_links": "1/1",
+     "subcategory": "0/1",
+     "specs": "0/1",
+     "publisher_resources": "1/1",
+     "cad": "0/1",
+     "configurator_url": "0/1",
+     "stock_table_schema": "0/1",
+     "family_parent": "0/1",
+     "upc": "0/1",
+     "pack_size": "0/1",
+     "etim": "0/1",
+     "lifecycle": "0/1",
+     "sheet_generator": "0/1",
+     "children": "0/1",
+     "family_name": "0/1",
+     "spec_lamp_type": "0/1",
+     "spec_amperage_rating": "0/1",
+     "spec_color_temperature_max": "0/1",
+     "spec_mounting": "0/1",
+     "spec_voltage_rating": "0/1",
+     "spec_wattage": "0/1",
+     "spec_product_weight": "0/1",
+     "spec_pallet_quantity": "0/1",
+     "spec_country_of_origin": "0/1",
+     "spec_dimensional_data": "0/1",
+     "spec_asset": "0/1",
+     "spec_download": "0/1",
+     "technical_labels": "0/1",
+     "technical_rows": "0/1",
+     "technical_description": "0/1",
+     "technical_image_note": "0/1"
+    }
+   }
+  },
+  "failing": {
+   "aem_order_code_detail.category": [
+    {
+     "page": "https://www.cooperlighting.com/global/brands/halo/1065154/lcr-series-canless-led-downlighting/lcr615rd9fse020",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    },
+    {
+     "page": "https://www.cooperlighting.com/global/brands/metalux/11399995/mms-multi-mount-selectable-panel/24mms-l3c3-unv",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    }
+   ],
+   "aem_order_code_detail.category_terms": [
+    {
+     "page": "https://www.cooperlighting.com/global/brands/halo/1065154/lcr-series-canless-led-downlighting/lcr615rd9fse020",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    },
+    {
+     "page": "https://www.cooperlighting.com/global/brands/metalux/11399995/mms-multi-mount-selectable-panel/24mms-l3c3-unv",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    }
+   ],
+   "aem_order_code_detail.ies": [
+    {
+     "page": "https://www.cooperlighting.com/global/brands/halo/1065154/lcr-series-canless-led-downlighting/lcr615rd9fse020",
+     "trace": [
+      "read FAIL no matching JSON value"
+     ]
+    },
+    {
+     "page": "https://www.cooperlighting.com/global/brands/metalux/11399995/mms-multi-mount-selectable-panel/24mms-l3c3-unv",
+     "trace": [
+      "read FAIL no matching JSON value"
+     ]
+    }
+   ],
+   "aem_order_code_detail.bim": [
+    {
+     "page": "https://www.cooperlighting.com/global/brands/halo/1065154/lcr-series-canless-led-downlighting/lcr615rd9fse020",
+     "trace": [
+      "read FAIL no matching JSON value"
+     ]
+    },
+    {
+     "page": "https://www.cooperlighting.com/global/brands/metalux/11399995/mms-multi-mount-selectable-panel/24mms-l3c3-unv",
+     "trace": [
+      "read FAIL no matching JSON value"
+     ]
+    }
+   ],
+   "aem_order_code_detail.subcategory": [
+    {
+     "page": "https://www.cooperlighting.com/global/brands/halo/1065154/lcr-series-canless-led-downlighting/lcr615rd9fse020",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    },
+    {
+     "page": "https://www.cooperlighting.com/global/brands/metalux/11399995/mms-multi-mount-selectable-panel/24mms-l3c3-unv",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    }
+   ],
+   "aem_order_code_detail.cad": [
+    {
+     "page": "https://www.cooperlighting.com/global/brands/halo/1065154/lcr-series-canless-led-downlighting/lcr615rd9fse020",
+     "trace": [
+      "read FAIL no matching JSON value"
+     ]
+    },
+    {
+     "page": "https://www.cooperlighting.com/global/brands/metalux/11399995/mms-multi-mount-selectable-panel/24mms-l3c3-unv",
+     "trace": [
+      "read FAIL no matching JSON value"
+     ]
+    }
+   ],
+   "aem_order_code_detail.configurator_url": [
+    {
+     "page": "https://www.cooperlighting.com/global/brands/halo/1065154/lcr-series-canless-led-downlighting/lcr615rd9fse020",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    },
+    {
+     "page": "https://www.cooperlighting.com/global/brands/metalux/11399995/mms-multi-mount-selectable-panel/24mms-l3c3-unv",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    }
+   ],
+   "aem_order_code_detail.stock_table_schema": [
+    {
+     "page": "https://www.cooperlighting.com/global/brands/halo/1065154/lcr-series-canless-led-downlighting/lcr615rd9fse020",
+     "trace": [
+      "read FAIL no matching JSON value"
+     ]
+    },
+    {
+     "page": "https://www.cooperlighting.com/global/brands/metalux/11399995/mms-multi-mount-selectable-panel/24mms-l3c3-unv",
+     "trace": [
+      "read FAIL no matching JSON value"
+     ]
+    }
+   ],
+   "aem_order_code_detail.etim": [
+    {
+     "page": "https://www.cooperlighting.com/global/brands/halo/1065154/lcr-series-canless-led-downlighting/lcr615rd9fse020",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    },
+    {
+     "page": "https://www.cooperlighting.com/global/brands/metalux/11399995/mms-multi-mount-selectable-panel/24mms-l3c3-unv",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    }
+   ],
+   "aem_order_code_detail.lifecycle": [
+    {
+     "page": "https://www.cooperlighting.com/global/brands/halo/1065154/lcr-series-canless-led-downlighting/lcr615rd9fse020",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    },
+    {
+     "page": "https://www.cooperlighting.com/global/brands/metalux/11399995/mms-multi-mount-selectable-panel/24mms-l3c3-unv",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    }
+   ],
+   "aem_order_code_detail.sheet_generator": [
+    {
+     "page": "https://www.cooperlighting.com/global/brands/halo/1065154/lcr-series-canless-led-downlighting/lcr615rd9fse020",
+     "trace": [
+      "read FAIL no matching JSON value"
+     ]
+    },
+    {
+     "page": "https://www.cooperlighting.com/global/brands/metalux/11399995/mms-multi-mount-selectable-panel/24mms-l3c3-unv",
+     "trace": [
+      "read FAIL no matching JSON value"
+     ]
+    }
+   ],
+   "aem_order_code_detail.children": [
+    {
+     "page": "https://www.cooperlighting.com/global/brands/halo/1065154/lcr-series-canless-led-downlighting/lcr615rd9fse020",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    },
+    {
+     "page": "https://www.cooperlighting.com/global/brands/metalux/11399995/mms-multi-mount-selectable-panel/24mms-l3c3-unv",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    }
+   ],
+   "aem_order_code_detail.spec_dimensional_data": [
+    {
+     "page": "https://www.cooperlighting.com/global/brands/halo/1065154/lcr-series-canless-led-downlighting/lcr615rd9fse020",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    }
+   ],
+   "aem_order_code_detail.technical_image_note": [
+    {
+     "page": "https://www.cooperlighting.com/global/brands/halo/1065154/lcr-series-canless-led-downlighting/lcr615rd9fse020",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    },
+    {
+     "page": "https://www.cooperlighting.com/global/brands/metalux/11399995/mms-multi-mount-selectable-panel/24mms-l3c3-unv",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    }
+   ],
+   "aem_order_code_detail.spec_product_weight": [
+    {
+     "page": "https://www.cooperlighting.com/global/brands/metalux/11399995/mms-multi-mount-selectable-panel/24mms-l3c3-unv",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    }
+   ],
+   "aem_product_detail.category": [
+    {
+     "page": "https://www.cooperlighting.com/global/brands/halo/134992/pwt250pc-series",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    }
+   ],
+   "aem_product_detail.category_terms": [
+    {
+     "page": "https://www.cooperlighting.com/global/brands/halo/134992/pwt250pc-series",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    }
+   ],
+   "aem_product_detail.sku": [
+    {
+     "page": "https://www.cooperlighting.com/global/brands/halo/134992/pwt250pc-series",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    }
+   ],
+   "aem_product_detail.spec_sheet": [
+    {
+     "page": "https://www.cooperlighting.com/global/brands/halo/134992/pwt250pc-series",
+     "trace": [
+      "read FAIL no matching JSON value"
+     ]
+    }
+   ],
+   "aem_product_detail.ies": [
+    {
+     "page": "https://www.cooperlighting.com/global/brands/halo/134992/pwt250pc-series",
+     "trace": [
+      "read FAIL no matching JSON value"
+     ]
+    }
+   ],
+   "aem_product_detail.bim": [
+    {
+     "page": "https://www.cooperlighting.com/global/brands/halo/134992/pwt250pc-series",
+     "trace": [
+      "read FAIL no matching JSON value"
+     ]
+    }
+   ],
+   "aem_product_detail.subcategory": [
+    {
+     "page": "https://www.cooperlighting.com/global/brands/halo/134992/pwt250pc-series",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    }
+   ],
+   "aem_product_detail.specs": [
+    {
+     "page": "https://www.cooperlighting.com/global/brands/halo/134992/pwt250pc-series",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    }
+   ],
+   "aem_product_detail.cad": [
+    {
+     "page": "https://www.cooperlighting.com/global/brands/halo/134992/pwt250pc-series",
+     "trace": [
+      "read FAIL no matching JSON value"
+     ]
+    }
+   ],
+   "aem_product_detail.configurator_url": [
+    {
+     "page": "https://www.cooperlighting.com/global/brands/halo/134992/pwt250pc-series",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    }
+   ],
+   "aem_product_detail.stock_table_schema": [
+    {
+     "page": "https://www.cooperlighting.com/global/brands/halo/134992/pwt250pc-series",
+     "trace": [
+      "read FAIL no matching JSON value"
+     ]
+    }
+   ],
+   "aem_product_detail.family_parent": [
+    {
+     "page": "https://www.cooperlighting.com/global/brands/halo/134992/pwt250pc-series",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    }
+   ],
+   "aem_product_detail.upc": [
+    {
+     "page": "https://www.cooperlighting.com/global/brands/halo/134992/pwt250pc-series",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    }
+   ],
+   "aem_product_detail.pack_size": [
+    {
+     "page": "https://www.cooperlighting.com/global/brands/halo/134992/pwt250pc-series",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    }
+   ],
+   "aem_product_detail.etim": [
+    {
+     "page": "https://www.cooperlighting.com/global/brands/halo/134992/pwt250pc-series",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    }
+   ],
+   "aem_product_detail.lifecycle": [
+    {
+     "page": "https://www.cooperlighting.com/global/brands/halo/134992/pwt250pc-series",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    }
+   ],
+   "aem_product_detail.sheet_generator": [
+    {
+     "page": "https://www.cooperlighting.com/global/brands/halo/134992/pwt250pc-series",
+     "trace": [
+      "read FAIL no matching JSON value"
+     ]
+    }
+   ],
+   "aem_product_detail.children": [
+    {
+     "page": "https://www.cooperlighting.com/global/brands/halo/134992/pwt250pc-series",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    }
+   ],
+   "aem_product_detail.family_name": [
+    {
+     "page": "https://www.cooperlighting.com/global/brands/halo/134992/pwt250pc-series",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    }
+   ],
+   "aem_product_detail.spec_lamp_type": [
+    {
+     "page": "https://www.cooperlighting.com/global/brands/halo/134992/pwt250pc-series",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    }
+   ],
+   "aem_product_detail.spec_amperage_rating": [
+    {
+     "page": "https://www.cooperlighting.com/global/brands/halo/134992/pwt250pc-series",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    }
+   ],
+   "aem_product_detail.spec_color_temperature_max": [
+    {
+     "page": "https://www.cooperlighting.com/global/brands/halo/134992/pwt250pc-series",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    }
+   ],
+   "aem_product_detail.spec_mounting": [
+    {
+     "page": "https://www.cooperlighting.com/global/brands/halo/134992/pwt250pc-series",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    }
+   ],
+   "aem_product_detail.spec_voltage_rating": [
+    {
+     "page": "https://www.cooperlighting.com/global/brands/halo/134992/pwt250pc-series",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    }
+   ],
+   "aem_product_detail.spec_wattage": [
+    {
+     "page": "https://www.cooperlighting.com/global/brands/halo/134992/pwt250pc-series",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    }
+   ],
+   "aem_product_detail.spec_product_weight": [
+    {
+     "page": "https://www.cooperlighting.com/global/brands/halo/134992/pwt250pc-series",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    }
+   ],
+   "aem_product_detail.spec_pallet_quantity": [
+    {
+     "page": "https://www.cooperlighting.com/global/brands/halo/134992/pwt250pc-series",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    }
+   ],
+   "aem_product_detail.spec_country_of_origin": [
+    {
+     "page": "https://www.cooperlighting.com/global/brands/halo/134992/pwt250pc-series",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    }
+   ],
+   "aem_product_detail.spec_dimensional_data": [
+    {
+     "page": "https://www.cooperlighting.com/global/brands/halo/134992/pwt250pc-series",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    }
+   ],
+   "aem_product_detail.spec_asset": [
+    {
+     "page": "https://www.cooperlighting.com/global/brands/halo/134992/pwt250pc-series",
+     "trace": [
+      "read FAIL no matching JSON value"
+     ]
+    }
+   ],
+   "aem_product_detail.spec_download": [
+    {
+     "page": "https://www.cooperlighting.com/global/brands/halo/134992/pwt250pc-series",
+     "trace": [
+      "read FAIL no matching JSON value"
+     ]
+    }
+   ],
+   "aem_product_detail.technical_labels": [
+    {
+     "page": "https://www.cooperlighting.com/global/brands/halo/134992/pwt250pc-series",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    }
+   ],
+   "aem_product_detail.technical_rows": [
+    {
+     "page": "https://www.cooperlighting.com/global/brands/halo/134992/pwt250pc-series",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    }
+   ],
+   "aem_product_detail.technical_description": [
+    {
+     "page": "https://www.cooperlighting.com/global/brands/halo/134992/pwt250pc-series",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    }
+   ],
+   "aem_product_detail.technical_image_note": [
+    {
+     "page": "https://www.cooperlighting.com/global/brands/halo/134992/pwt250pc-series",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    }
+   ]
+  },
+  "missing_instructions": [],
+  "html_only": true,
+  "page_and_robots_requests": 4,
+  "stopped": "",
+  "unattempted": 0,
+  "families": {},
+  "parts_with_parent": 0,
+  "spec_sources": {
+   "linked_spec_sheet_unproven": 2,
+   "none": 1
+  }
+ },
+ "results": [
+  {
+   "url": "https://www.cooperlighting.com/global/brands/halo/1065154/lcr-series-canless-led-downlighting/lcr615rd9fse020",
+   "variant": "aem_order_code_detail",
+   "children_kind": "listed",
+   "fields": {
+    "name": [
+     "LCR615RD9FSE020"
+    ],
+    "brand": [
+     "HALO"
+    ],
+    "category": [],
+    "category_terms": [],
+    "canonical_url": [
+     "https://www.cooperlighting.com/global/brands/halo/1065154/lcr-series-canless-led-downlighting/lcr615rd9fse020"
+    ],
+    "image": [
+     "https://www.assets.cooperlighting.com/is/image/CLS/8cfbf9b94c5d47df9b39ad3c0160a529"
+    ],
+    "gallery": [
+     "https://www.assets.cooperlighting.com/is/image/CLS/8cfbf9b94c5d47df9b39ad3c0160a529"
+    ],
+    "overview": [
+     "6\" Canless LED Downlight, 1500 Lumens, Round, UNV 120-277, 50/60Hz, Dual Dim with 0-10V and Phase Cut options for 100 percent to 5 percent dimming"
+    ],
+    "resource_groups": [
+     "Spec Sheets",
+     "Brochures",
+     "Installation Instructions",
+     "Product Selection Guides",
+     "Sell Sheets",
+     "Technical Information"
+    ],
+    "spec_sheet": [
+     "https://www.assets.cooperlighting.com/is/content/CLS/08573301c611493b867fafc801321525"
+    ],
+    "installation": [
+     "https://www.assets.cooperlighting.com/is/content/CLS/9f1947ba8b5a43d58eeaafc801322030"
+    ],
+    "ies": [],
+    "bim": [],
+    "other_documents": [
+     "https://www.assets.cooperlighting.com/is/content/CLS/cf44b11fafd847f28aabad6500ccde18",
+     "https://www.assets.cooperlighting.com/is/content/CLS/9f1947ba8b5a43d58eeaafc801322030",
+     "https://www.assets.cooperlighting.com/is/content/CLS/halo-product-guide-2025-brochure",
+     "https://www.assets.cooperlighting.com/is/content/CLS/f83950dad06a46cdbcfcad400149d0de",
+     "https://www.assets.cooperlighting.com/is/content/CLS/c6f6881350064fef89d3afc801321b55",
+     "https://www.assets.cooperlighting.com/is/content/CLS/e329296-halo-2-coc",
+     "https://www.assets.cooperlighting.com/is/content/CLS/9d70e0acceda418d803bafea00dcf7e6"
+    ],
+    "other_pdf_documents": [
+     "https://www.assets.cooperlighting.com/is/content/CLS/cf44b11fafd847f28aabad6500ccde18",
+     "https://www.assets.cooperlighting.com/is/content/CLS/9f1947ba8b5a43d58eeaafc801322030",
+     "https://www.assets.cooperlighting.com/is/content/CLS/halo-product-guide-2025-brochure",
+     "https://www.assets.cooperlighting.com/is/content/CLS/f83950dad06a46cdbcfcad400149d0de",
+     "https://www.assets.cooperlighting.com/is/content/CLS/c6f6881350064fef89d3afc801321b55",
+     "https://www.assets.cooperlighting.com/is/content/CLS/e329296-halo-2-coc",
+     "https://www.assets.cooperlighting.com/is/content/CLS/9d70e0acceda418d803bafea00dcf7e6"
+    ],
+    "highlights": [
+     "6\" Round",
+     "Canless installation with remote driver / junction box, no housing required",
+     "6-color Field-SeleCCTable: 2700K, 3000K, 3500K, 4000K, 5000K, 6500K",
+     "Brightness (Lumens): Up to 3000lm ( 6”)",
+     "Dimming (up to 2100 Lumens): Dual Dimming to 5% (0-10V and phase cut LE/TE) and universal voltage 120-277V",
+     "Dimming (above 2100 Lumens): 0-10V Dimming to 5% and universal voltage 120-277V",
+     "Emergency Battery pack available",
+     "Decorative smooth and baffle trim overlays",
+     "AIR-TITE, wet location-listed, IC-rated, and ENERGY STAR® certified",
+     "50,000 hrs of maintenance-free operation",
+     "5-year warranty"
+    ],
+    "heading_code_candidate": [
+     "LCR615RD9FSE020"
+    ],
+    "sku": [
+     "LCR615RD9FSE020"
+    ],
+    "brand_url": [
+     "https://www.cooperlighting.com/global/brands/halo"
+    ],
+    "breadcrumb_links": [
+     "https://www.cooperlighting.com/global/brands",
+     "https://www.cooperlighting.com/global/product-list#c=halo_CA",
+     "https://www.cooperlighting.com/global/brands/halo/1065154/lcr-series-canless-led-downlighting"
+    ],
+    "subcategory": [],
+    "specs": [
+     "Brand Name Halo",
+     "Family LCR Series Canless LED Downlighting",
+     "Description 6\" Canless LED Downlight, 1500 Lumens, Round, UNV 120-277, 50/60Hz, Dual Dim with 0-10V and Phase Cut options for 100 percent to 5 percent dimming",
+     "Lamp Type LED",
+     "UPC 080083261628",
+     "Amperage Rating 0.05A @ 277V",
+     "Color Temperature Max 6500K",
+     "Mounting Fixture Mounted",
+     "Voltage Rating 120-277V",
+     "Wattage 16W",
+     "Product Weight 2.04",
+     "Case Quantity 4",
+     "Pallet Quantity 160",
+     "Country of Origin CN",
+     "Elk Grove Village, IL Yes",
+     "Bloomington, CA Yes",
+     "Mountain Top, PA Yes",
+     "Irving, TX Yes",
+     "Peachtree City, GA Yes",
+     "Markham, Canada Yes",
+     "Calgary, AB, Canada Yes"
+    ],
+    "publisher_resources": [
+     "{\"items\":[{\"title\":\"Spec Sheets\",\"anchor\":\"ESS\",\"order\":0,\"list\":[{\"url\":\"https://www.assets.cooperlighting.com/is/content/CLS/08573301c611493b867fafc801321525\",\"type\":\"scene7_content\",\"title\":\"HALO LCR6 spec sheet\",\"fileSize\":\"1 MB\",\"fileSizeBytes\":1991395,\"fileName\":\"halo-lcr6-spec-sheet.pdf\",\"order\":1,\"downloadUrl\":\"/api/assets/v1/file/CLS/content/08573301c611493b867fafc801321525/HALO-LCR6-spec-sheet_LCR615RD9FSE020.pdf\",\"groupKey\":\"ESS\",\"assetCollection\":false}],\"total\":1},{\"title\":\"Brochures\",\"anchor\":\"BRO\",\"order\":5,\"list\":[{\"url\":\"https://www.assets.cooperlighting.com/is/content/CLS/cf44b11fafd847f28aabad6500ccde18\",\"type\":\"scene7_content\",\"title\":\"HALO Canless Direct Mount Design Guide\",\"fileSize\":\"20 MB\",\"fileSizeBytes\":21124574,\"fileName\":\"halo-canless-direct-mount-design-guide.pdf\",\"order\":1,\"downloadUrl\":\"/api/assets/v1/file/CLS/content/cf44b11fafd847f28aabad6500ccde18/HALO-Canless-Direct-Mount-Design-Guide.pdf\",\"groupKey\":\"BRO\",\"assetCollection\":false}],\"total\":1},{\"title\":\"Installation Instructions\",\"anchor\":\"INI\",\"order\":9,\"list\":[{\"url\":\"https://www.assets.cooperlighting.com/is/content/CLS/9f1947ba8b5a43d58eeaafc801322030\",\"type\":\"scene7_content\",\"title\":\"HALO LCR2, LCR4, LCR6, LCR8 Downlight and Wall Wash Series instructions\",\"fileSize\":\"1 MB\",\"fileSizeBytes\":1656872,\"fileName\":\"halo-lcr2-lcr4-lcr6-lcr8-downlight-and-wall-wash-series-instructions.pdf\",\"order\":1,\"downloadUrl\":\"/api/assets/v1/file/CLS/content/9f1947ba8b5a43d58eeaafc801322030/HALO-LCR2-LCR4-LCR6-LCR8-Downlight-and-Wall-Wash-Series-instructions.pdf\",\"groupKey\":\"INI\",\"assetCollection\":false}],\"total\":1},{\"title\":\"Product Selection Guides\",\"anchor\":\"PSG\",\"order\":11,\"list\":[{\"url\":\"https://www.assets.cooperlighting.com/is/content/CLS/halo-product-guide-2025-brochure\",\"type\":\"scene7_content\",\"title\":\"HALO Product Series Overview Selection Guide\",\"fileSize\":\"6 MB\",\"fileSizeBytes\":6883330,\"fileName\":\"halo-product-series-overview-selection-guide.pdf\",\"order\":1,\"downloadUrl\":\"/api/assets/v1/file/CLS/content/halo-product-guide-2025-brochure/HALO-Product-Series-Overview-Selection-Guide.pdf\",\"groupKey\":\"PSG\",\"assetCollection\":false},{\"url\":\"https://www.assets.cooperlighting.com/is/content/CLS/f83950dad06a46cdbcfcad400149d0de\",\"type\":\"scene7_content\",\"title\":\"HALO Recessed Product Selection Guide\",\"fileSize\":\"4 MB\",\"fileSizeBytes\":5017354,\"fileName\":\"halo-recessed-product-selection-guide.pdf\",\"order\":1,\"downloadUrl\":\"/api/assets/v1/file/CLS/content/f83950dad06a46cdbcfcad400149d0de/HALO-Recessed-Product-Selection-Guide.pdf\",\"groupKey\":\"PSG\",\"assetCollection\":false}],\"total\":2},{\"title\":\"Sell Sheets\",\"anchor\":\"SSW\",\"order\":13,\"list\":[{\"url\":\"https://www.assets.cooperlighting.com/is/content/CLS/c6f6881350064fef89d3afc801321b55\",\"type\":\"scene7_content\",\"title\":\"HALO LCR Series sell sheet\",\"fileSize\":\"1 MB\",\"fileSizeBytes\":1358892,\"fileName\":\"halo-lcr-series-sell-sheet.pdf\",\"order\":1,\"downloadUrl\":\"/api/assets/v1/file/CLS/content/c6f6881350064fef89d3afc801321b55/HALO-LCR-Series-sell-sheet.pdf\",\"groupKey\":\"SSW\",\"assetCollection\":false}],\"total\":1},{\"title\":\"Technical Information\",\"anchor\":\"TDS\",\"order\":14,\"list\":[{\"url\":\"https://www.assets.cooperlighting.com/is/content/CLS/e329296-halo-2-coc\",\"type\":\"scene7_content\",\"title\":\"UL Certificate of Compliance - e329296-halo-2\",\"fileSize\":\"297 KB\",\"fileSizeBytes\":304657,\"fileName\":\"ul-certificate-of-compliance-e329296-halo-2.pdf\",\"order\":1,\"downloadUrl\":\"/api/assets/v1/file/CLS/content/e329296-halo-2-coc/UL-Certificate-of-Compliance-e329296-halo-2.pdf\",\"groupKey\":\"TDS\",\"assetCollection\":false},{\"url\":\"https://www.assets.cooperlighting.com/is/content/CLS/9d70e0acceda418d803bafea00dcf7e6\",\"type\":\"scene7_content\",\"title\":\"HALO LCR Series Dimming Guide\",\"fileSize\":\"253 KB\",\"fileSizeBytes\":259710,\"fileName\":\"halo-lcr-series-dimming-guide.pdf\",\"order\":1,\"downloadUrl\":\"/api/assets/v1/file/CLS/content/9d70e0acceda418d803bafea00dcf7e6/HALO-LCR-Series-Dimming-Guide.pdf\",\"groupKey\":\"TDS\",\"assetCollection\":false}],\"total\":2}],\"translations\":{\"configureheading\":\"Configurable Spec Sheet\"},\"enableSelectAllButton\":true}"
+    ],
+    "cad": [],
+    "configurator_url": [],
+    "stock_table_schema": [],
+    "family_parent": [
+     "https://www.cooperlighting.com/global/brands/halo/1065154/lcr-series-canless-led-downlighting"
+    ],
+    "upc": [
+     "080083261628"
+    ],
+    "pack_size": [
+     "4"
+    ],
+    "etim": [],
+    "lifecycle": [],
+    "sheet_generator": [],
+    "children": [],
+    "family_name": [
+     "LCR Series Canless LED Downlighting"
+    ],
+    "spec_lamp_type": [
+     "LED"
+    ],
+    "spec_amperage_rating": [
+     "0.05A @ 277V"
+    ],
+    "spec_color_temperature_max": [
+     "6500K"
+    ],
+    "spec_mounting": [
+     "Fixture Mounted"
+    ],
+    "spec_voltage_rating": [
+     "120-277V"
+    ],
+    "spec_wattage": [
+     "16W"
+    ],
+    "spec_product_weight": [
+     "2.04"
+    ],
+    "spec_pallet_quantity": [
+     "160"
+    ],
+    "spec_country_of_origin": [
+     "CN"
+    ],
+    "spec_dimensional_data": [],
+    "spec_asset": [
+     "https://www.assets.cooperlighting.com/is/content/CLS/08573301c611493b867fafc801321525"
+    ],
+    "spec_download": [
+     "/api/assets/v1/file/CLS/content/08573301c611493b867fafc801321525/HALO-LCR6-spec-sheet_LCR615RD9FSE020.pdf"
+    ],
+    "technical_labels": [
+     "Brand Name",
+     "Family",
+     "Description",
+     "Lamp Type",
+     "UPC",
+     "Amperage Rating",
+     "Color Temperature Max",
+     "Mounting",
+     "Voltage Rating",
+     "Wattage",
+     "Product Weight",
+     "Case Quantity",
+     "Pallet Quantity",
+     "Country of Origin",
+     "Elk Grove Village, IL",
+     "Bloomington, CA",
+     "Mountain Top, PA",
+     "Irving, TX",
+     "Peachtree City, GA",
+     "Markham, Canada",
+     "Calgary, AB, Canada"
+    ],
+    "technical_rows": [
+     "Brand Name Halo",
+     "Family LCR Series Canless LED Downlighting",
+     "Description 6\" Canless LED Downlight, 1500 Lumens, Round, UNV 120-277, 50/60Hz, Dual Dim with 0-10V and Phase Cut options for 100 percent to 5 percent dimming",
+     "Lamp Type LED",
+     "UPC 080083261628",
+     "Amperage Rating 0.05A @ 277V",
+     "Color Temperature Max 6500K",
+     "Mounting Fixture Mounted",
+     "Voltage Rating 120-277V",
+     "Wattage 16W",
+     "Product Weight 2.04",
+     "Case Quantity 4",
+     "Pallet Quantity 160",
+     "Country of Origin CN",
+     "Elk Grove Village, IL Yes",
+     "Bloomington, CA Yes",
+     "Mountain Top, PA Yes",
+     "Irving, TX Yes",
+     "Peachtree City, GA Yes",
+     "Markham, Canada Yes",
+     "Calgary, AB, Canada Yes"
+    ],
+    "technical_description": [
+     "6\" Canless LED Downlight, 1500 Lumens, Round, UNV 120-277, 50/60Hz, Dual Dim with 0-10V and Phase Cut options for 100 percent to 5 percent dimming"
+    ],
+    "technical_image_note": []
+   },
+   "trace": {
+    "name": [
+     "read ok"
+    ],
+    "brand": [
+     "read ok"
+    ],
+    "category": [
+     "read FAIL no matching HTML value"
+    ],
+    "category_terms": [
+     "read FAIL no matching HTML value"
+    ],
+    "canonical_url": [
+     "read ok"
+    ],
+    "image": [
+     "read ok"
+    ],
+    "gallery": [
+     "read ok"
+    ],
+    "overview": [
+     "read ok"
+    ],
+    "resource_groups": [
+     "read ok"
+    ],
+    "spec_sheet": [
+     "read ok"
+    ],
+    "installation": [
+     "read ok"
+    ],
+    "ies": [
+     "read FAIL no matching JSON value"
+    ],
+    "bim": [
+     "read FAIL no matching JSON value"
+    ],
+    "other_documents": [
+     "read ok"
+    ],
+    "other_pdf_documents": [
+     "read ok"
+    ],
+    "highlights": [
+     "read ok"
+    ],
+    "heading_code_candidate": [
+     "read ok"
+    ],
+    "sku": [
+     "read ok"
+    ],
+    "brand_url": [
+     "read ok"
+    ],
+    "breadcrumb_links": [
+     "read ok"
+    ],
+    "subcategory": [
+     "read FAIL no matching HTML value"
+    ],
+    "specs": [
+     "read ok"
+    ],
+    "publisher_resources": [
+     "read ok"
+    ],
+    "cad": [
+     "read FAIL no matching JSON value"
+    ],
+    "configurator_url": [
+     "read FAIL no matching HTML value"
+    ],
+    "stock_table_schema": [
+     "read FAIL no matching JSON value"
+    ],
+    "family_parent": [
+     "read ok"
+    ],
+    "upc": [
+     "read ok"
+    ],
+    "pack_size": [
+     "read ok"
+    ],
+    "etim": [
+     "read FAIL no matching HTML value"
+    ],
+    "lifecycle": [
+     "read FAIL no matching HTML value"
+    ],
+    "sheet_generator": [
+     "read FAIL no matching JSON value"
+    ],
+    "children": [
+     "read FAIL no matching HTML value"
+    ],
+    "family_name": [
+     "read ok"
+    ],
+    "spec_lamp_type": [
+     "read ok"
+    ],
+    "spec_amperage_rating": [
+     "read ok"
+    ],
+    "spec_color_temperature_max": [
+     "read ok"
+    ],
+    "spec_mounting": [
+     "read ok"
+    ],
+    "spec_voltage_rating": [
+     "read ok"
+    ],
+    "spec_wattage": [
+     "read ok"
+    ],
+    "spec_product_weight": [
+     "read ok"
+    ],
+    "spec_pallet_quantity": [
+     "read ok"
+    ],
+    "spec_country_of_origin": [
+     "read ok"
+    ],
+    "spec_dimensional_data": [
+     "read FAIL no matching HTML value"
+    ],
+    "spec_asset": [
+     "read ok"
+    ],
+    "spec_download": [
+     "read ok"
+    ],
+    "technical_labels": [
+     "read ok"
+    ],
+    "technical_rows": [
+     "read ok"
+    ],
+    "technical_description": [
+     "read ok"
+    ],
+    "technical_image_note": [
+     "read FAIL no matching HTML value"
+    ]
+   },
+   "spec_source": {
+    "source": "linked_spec_sheet_unproven",
+    "url": "https://www.assets.cooperlighting.com/is/content/CLS/08573301c611493b867fafc801321525"
+   }
+  },
+  {
+   "url": "https://www.cooperlighting.com/global/brands/metalux/11399995/mms-multi-mount-selectable-panel/24mms-l3c3-unv",
+   "variant": "aem_order_code_detail",
+   "children_kind": "listed",
+   "fields": {
+    "name": [
+     "24MMS-L3C3-UNV"
+    ],
+    "brand": [
+     "Metalux"
+    ],
+    "category": [],
+    "category_terms": [],
+    "canonical_url": [
+     "https://www.cooperlighting.com/global/brands/metalux/11399995/mms-multi-mount-selectable-panel/24mms-l3c3-unv"
+    ],
+    "image": [
+     "https://www.assets.cooperlighting.com/is/image/CLS/MX-MMS-2x4-45-TPM"
+    ],
+    "gallery": [
+     "https://www.assets.cooperlighting.com/is/image/CLS/MX-MMS-2x4-45-TPM",
+     "https://www.assets.cooperlighting.com/is/image/CLS/metalux-mms-2x4-surface-healthcare-rend-2400x1350"
+    ],
+    "overview": [
+     "2'x4', Mulit Mount Selectable, Direct Mount LED Backlit Panel, 120 - 277V, 48 W, 6000 Lumen"
+    ],
+    "resource_groups": [
+     "Spec Sheets",
+     "High Res Images",
+     "Brochures",
+     "Installation Instructions"
+    ],
+    "spec_sheet": [
+     "https://www.assets.cooperlighting.com/is/content/CLS/metalux-mms-multimount-selectable-panel-specsheet"
+    ],
+    "installation": [
+     "https://www.assets.cooperlighting.com/is/content/CLS/metalux-mms-multimount-selectable-panel-instr"
+    ],
+    "ies": [],
+    "bim": [],
+    "other_documents": [
+     "https://www.assets.cooperlighting.com/is/image/CLS/metalux-mms-2x4-surface-healthcare-rend-2400x1350",
+     "https://www.assets.cooperlighting.com/is/content/CLS/f8746f70d8d240e9a169af35012d313e",
+     "https://www.assets.cooperlighting.com/is/content/CLS/metalux-mms-multimount-selectable-panel-instr"
+    ],
+    "other_pdf_documents": [
+     "https://www.assets.cooperlighting.com/is/content/CLS/f8746f70d8d240e9a169af35012d313e",
+     "https://www.assets.cooperlighting.com/is/content/CLS/metalux-mms-multimount-selectable-panel-instr"
+    ],
+    "highlights": [
+     "(4) Versatile mounting options: Surface/Direct (no surface mount kit needed), Wall, Recessed, Suspended (with kit)",
+     "Fully selectable panel family provides field flexibility and SKU reduction",
+     "1' x 1', 1' x 2', 6\" x 4' with (5) CCT Selectable: 2700K, 3000K, 3500K, 4000K, 5000K",
+     "1' x 4', 2' x 2', 2' x 4' with (3) CCT Selectable: 3500K, 4000K, 5000K",
+     "Superior 90 CRI color quality comes standard on all sizes",
+     "High performance efficacy up to 130 lumens per watt",
+     "Simplified backlit design that allows “hands free” installation",
+     "0-10V continuous dimming to 5% for increased energy savings",
+     "Selectable switches are located on top of the junction box, for quick adjustment before and after installation",
+     "Emergency, flex, and sensor options available"
+    ],
+    "heading_code_candidate": [
+     "24MMS-L3C3-UNV"
+    ],
+    "sku": [
+     "24MMS-L3C3-UNV"
+    ],
+    "brand_url": [
+     "https://www.cooperlighting.com/global/brands/metalux"
+    ],
+    "breadcrumb_links": [
+     "https://www.cooperlighting.com/global/brands",
+     "https://www.cooperlighting.com/global/product-list#c=metalux_CA",
+     "https://www.cooperlighting.com/global/brands/metalux/11399995/mms-multi-mount-selectable-panel"
+    ],
+    "subcategory": [],
+    "specs": [
+     "Brand Name Metalux",
+     "Family MMS Multi-Mount Selectable Panel",
+     "Description 2'x4', Mulit Mount Selectable, Direct Mount LED Backlit Panel, 120 - 277V, 48 W, 6000 Lumen",
+     "Lamp Type LED",
+     "UPC 080083292059",
+     "Amperage Rating 0.17A at 277V",
+     "Color Temperature Max 5000K",
+     "Mounting Direct Mount",
+     "Voltage Rating 120-227V",
+     "Wattage 48W",
+     "Case Quantity 1",
+     "Pallet Quantity 20",
+     "Country of Origin CN",
+     "Dimensional Data 2'x4'",
+     "Elk Grove Village, IL Yes",
+     "Bloomington, CA Yes",
+     "Mountain Top, PA Yes",
+     "Irving, TX Yes",
+     "Peachtree City, GA Yes",
+     "Markham, Canada Yes",
+     "Calgary, AB, Canada Yes"
+    ],
+    "publisher_resources": [
+     "{\"items\":[{\"title\":\"Spec Sheets\",\"anchor\":\"ESS\",\"order\":0,\"list\":[{\"url\":\"https://www.assets.cooperlighting.com/is/content/CLS/metalux-mms-multimount-selectable-panel-specsheet\",\"type\":\"scene7_content\",\"title\":\"Metalux MMS Multi-Mount Selectable Panel spec sheet\",\"fileSize\":\"6 MB\",\"fileSizeBytes\":6338306,\"fileName\":\"metalux-mms-multi-mount-selectable-panel-spec-sheet.pdf\",\"order\":1,\"downloadUrl\":\"/api/assets/v1/file/CLS/content/metalux-mms-multimount-selectable-panel-specsheet/Metalux-MMS-Multi-Mount-Selectable-Panel-spec-sheet_24MMS-L3C3-UNV.pdf\",\"groupKey\":\"ESS\",\"assetCollection\":false}],\"total\":1},{\"title\":\"High Res Images\",\"anchor\":\"PUP\",\"order\":3,\"list\":[{\"url\":\"https://www.assets.cooperlighting.com/is/image/CLS/metalux-mms-2x4-surface-healthcare-rend-2400x1350\",\"type\":\"image\",\"title\":\"Metalux MMS 2x4 surface healthcare\",\"fileSize\":\"1 MB\",\"fileSizeBytes\":1500691,\"fileName\":\"metalux-mms-2x4-surface-healthcare.jpg\",\"order\":3,\"downloadUrl\":\"/api/assets/v1/file/CLS/image/metalux-mms-2x4-surface-healthcare-rend-2400x1350/Metalux-MMS-2x4-surface-healthcare?highres\",\"groupKey\":\"PUP\",\"responsiveImage\":{\"altText\":\"Metalux MMS 2x4 surface healthcare\",\"bgSetRenditions\":\"https://www.assets.cooperlighting.com/is/image/CLS/metalux-mms-2x4-surface-healthcare-rend-2400x1350?wid=2000&hei=1500&qlt=82 2000w, https://www.assets.cooperlighting.com/is/image/CLS/metalux-mms-2x4-surface-healthcare-rend-2400x1350?wid=768&hei=576&qlt=82 768w, https://www.assets.cooperlighting.com/is/image/CLS/metalux-mms-2x4-surface-healthcare-rend-2400x1350?wid=600&hei=450&qlt=82 600w, https://www.assets.cooperlighting.com/is/image/CLS/metalux-mms-2x4-surface-healthcare-rend-2400x1350?wid=300&hei=225&qlt=82 300w\",\"commaSeparatedRenditions\":\"https://www.assets.cooperlighting.com/is/image/CLS/metalux-mms-2x4-surface-healthcare-rend-2400x1350?wid=2000&hei=1500&qlt=82 2000w, https://www.assets.cooperlighting.com/is/image/CLS/metalux-mms-2x4-surface-healthcare-rend-2400x1350?wid=768&hei=576&qlt=82 768w, https://www.assets.cooperlighting.com/is/image/CLS/metalux-mms-2x4-surface-healthcare-rend-2400x1350?wid=600&hei=450&qlt=82 600w, https://www.assets.cooperlighting.com/is/image/CLS/metalux-mms-2x4-surface-healthcare-rend-2400x1350?wid=300&hei=225&qlt=82 300w\",\"lazyLoading\":true,\"native\":false,\"parentFit\":false,\"renditions\":[{\"mimeType\":\"image/jpeg\",\"minWidth\":768,\"width\":2000,\"source\":\"https://www.assets.cooperlighting.com/is/image/CLS/metalux-mms-2x4-surface-healthcare-rend-2400x1350?wid=2000&hei=1500&qlt=82\",\"media\":\"(min-width: 769px)\"},{\"mimeType\":\"image/jpeg\",\"minWidth\":600,\"width\":768,\"source\":\"https://www.assets.cooperlighting.com/is/image/CLS/metalux-mms-2x4-surface-healthcare-rend-2400x1350?wid=768&hei=576&qlt=82\",\"media\":\"(min-width: 601px)\"},{\"mimeType\":\"image/jpeg\",\"minWidth\":300,\"width\":600,\"source\":\"https://www.assets.cooperlighting.com/is/image/CLS/metalux-mms-2x4-surface-healthcare-rend-2400x1350?wid=600&hei=450&qlt=82\",\"media\":\"(min-width: 301px)\"},{\"mimeType\":\"image/jpeg\",\"minWidth\":0,\"width\":300,\"source\":\"https://www.assets.cooperlighting.com/is/image/CLS/metalux-mms-2x4-surface-healthcare-rend-2400x1350?wid=300&hei=225&qlt=82\",\"media\":\"(min-width: 0px)\"}],\"sizes\":\"\",\"smallestRendition\":\"https://www.assets.cooperlighting.com/is/image/CLS/metalux-mms-2x4-surface-healthcare-rend-2400x1350?wid=300&hei=225&qlt=82\"},\"assetCollection\":false}],\"total\":1},{\"title\":\"Brochures\",\"anchor\":\"BRO\",\"order\":5,\"list\":[{\"url\":\"https://www.assets.cooperlighting.com/is/content/CLS/f8746f70d8d240e9a169af35012d313e\",\"type\":\"scene7_content\",\"title\":\"Metalux Selectable brochure\",\"fileSize\":\"20 MB\",\"fileSizeBytes\":21586132,\"fileName\":\"metalux-selectable-brochure.pdf\",\"order\":1,\"downloadUrl\":\"/api/assets/v1/file/CLS/content/f8746f70d8d240e9a169af35012d313e/Metalux-Selectable-brochure.pdf\",\"groupKey\":\"BRO\",\"assetCollection\":false}],\"total\":1},{\"title\":\"Installation Instructions\",\"anchor\":\"INI\",\"order\":9,\"list\":[{\"url\":\"https://www.assets.cooperlighting.com/is/content/CLS/metalux-mms-multimount-selectable-panel-instr\",\"type\":\"scene7_content\",\"title\":\"Metalux MMS Multi-Mount Selectable Panel instruction sheet\",\"fileSize\":\"3 MB\",\"fileSizeBytes\":3951050,\"fileName\":\"metalux-mms-multi-mount-selectable-panel-instruction-sheet.pdf\",\"order\":1,\"downloadUrl\":\"/api/assets/v1/file/CLS/content/metalux-mms-multimount-selectable-panel-instr/Metalux-MMS-Multi-Mount-Selectable-Panel-instruction-sheet.pdf\",\"groupKey\":\"INI\",\"assetCollection\":false}],\"total\":1}],\"translations\":{\"configureheading\":\"Configurable Spec Sheet\"},\"enableSelectAllButton\":true}"
+    ],
+    "cad": [],
+    "configurator_url": [],
+    "stock_table_schema": [],
+    "family_parent": [
+     "https://www.cooperlighting.com/global/brands/metalux/11399995/mms-multi-mount-selectable-panel"
+    ],
+    "upc": [
+     "080083292059"
+    ],
+    "pack_size": [
+     "1"
+    ],
+    "etim": [],
+    "lifecycle": [],
+    "sheet_generator": [],
+    "children": [],
+    "family_name": [
+     "MMS Multi-Mount Selectable Panel"
+    ],
+    "spec_lamp_type": [
+     "LED"
+    ],
+    "spec_amperage_rating": [
+     "0.17A at 277V"
+    ],
+    "spec_color_temperature_max": [
+     "5000K"
+    ],
+    "spec_mounting": [
+     "Direct Mount"
+    ],
+    "spec_voltage_rating": [
+     "120-227V"
+    ],
+    "spec_wattage": [
+     "48W"
+    ],
+    "spec_product_weight": [],
+    "spec_pallet_quantity": [
+     "20"
+    ],
+    "spec_country_of_origin": [
+     "CN"
+    ],
+    "spec_dimensional_data": [
+     "2'x4'"
+    ],
+    "spec_asset": [
+     "https://www.assets.cooperlighting.com/is/content/CLS/metalux-mms-multimount-selectable-panel-specsheet"
+    ],
+    "spec_download": [
+     "/api/assets/v1/file/CLS/content/metalux-mms-multimount-selectable-panel-specsheet/Metalux-MMS-Multi-Mount-Selectable-Panel-spec-sheet_24MMS-L3C3-UNV.pdf"
+    ],
+    "technical_labels": [
+     "Brand Name",
+     "Family",
+     "Description",
+     "Lamp Type",
+     "UPC",
+     "Amperage Rating",
+     "Color Temperature Max",
+     "Mounting",
+     "Voltage Rating",
+     "Wattage",
+     "Case Quantity",
+     "Pallet Quantity",
+     "Country of Origin",
+     "Dimensional Data",
+     "Elk Grove Village, IL",
+     "Bloomington, CA",
+     "Mountain Top, PA",
+     "Irving, TX",
+     "Peachtree City, GA",
+     "Markham, Canada",
+     "Calgary, AB, Canada"
+    ],
+    "technical_rows": [
+     "Brand Name Metalux",
+     "Family MMS Multi-Mount Selectable Panel",
+     "Description 2'x4', Mulit Mount Selectable, Direct Mount LED Backlit Panel, 120 - 277V, 48 W, 6000 Lumen",
+     "Lamp Type LED",
+     "UPC 080083292059",
+     "Amperage Rating 0.17A at 277V",
+     "Color Temperature Max 5000K",
+     "Mounting Direct Mount",
+     "Voltage Rating 120-227V",
+     "Wattage 48W",
+     "Case Quantity 1",
+     "Pallet Quantity 20",
+     "Country of Origin CN",
+     "Dimensional Data 2'x4'",
+     "Elk Grove Village, IL Yes",
+     "Bloomington, CA Yes",
+     "Mountain Top, PA Yes",
+     "Irving, TX Yes",
+     "Peachtree City, GA Yes",
+     "Markham, Canada Yes",
+     "Calgary, AB, Canada Yes"
+    ],
+    "technical_description": [
+     "2'x4', Mulit Mount Selectable, Direct Mount LED Backlit Panel, 120 - 277V, 48 W, 6000 Lumen"
+    ],
+    "technical_image_note": []
+   },
+   "trace": {
+    "name": [
+     "read ok"
+    ],
+    "brand": [
+     "read ok"
+    ],
+    "category": [
+     "read FAIL no matching HTML value"
+    ],
+    "category_terms": [
+     "read FAIL no matching HTML value"
+    ],
+    "canonical_url": [
+     "read ok"
+    ],
+    "image": [
+     "read ok"
+    ],
+    "gallery": [
+     "read ok"
+    ],
+    "overview": [
+     "read ok"
+    ],
+    "resource_groups": [
+     "read ok"
+    ],
+    "spec_sheet": [
+     "read ok"
+    ],
+    "installation": [
+     "read ok"
+    ],
+    "ies": [
+     "read FAIL no matching JSON value"
+    ],
+    "bim": [
+     "read FAIL no matching JSON value"
+    ],
+    "other_documents": [
+     "read ok"
+    ],
+    "other_pdf_documents": [
+     "read ok"
+    ],
+    "highlights": [
+     "read ok"
+    ],
+    "heading_code_candidate": [
+     "read ok"
+    ],
+    "sku": [
+     "read ok"
+    ],
+    "brand_url": [
+     "read ok"
+    ],
+    "breadcrumb_links": [
+     "read ok"
+    ],
+    "subcategory": [
+     "read FAIL no matching HTML value"
+    ],
+    "specs": [
+     "read ok"
+    ],
+    "publisher_resources": [
+     "read ok"
+    ],
+    "cad": [
+     "read FAIL no matching JSON value"
+    ],
+    "configurator_url": [
+     "read FAIL no matching HTML value"
+    ],
+    "stock_table_schema": [
+     "read FAIL no matching JSON value"
+    ],
+    "family_parent": [
+     "read ok"
+    ],
+    "upc": [
+     "read ok"
+    ],
+    "pack_size": [
+     "read ok"
+    ],
+    "etim": [
+     "read FAIL no matching HTML value"
+    ],
+    "lifecycle": [
+     "read FAIL no matching HTML value"
+    ],
+    "sheet_generator": [
+     "read FAIL no matching JSON value"
+    ],
+    "children": [
+     "read FAIL no matching HTML value"
+    ],
+    "family_name": [
+     "read ok"
+    ],
+    "spec_lamp_type": [
+     "read ok"
+    ],
+    "spec_amperage_rating": [
+     "read ok"
+    ],
+    "spec_color_temperature_max": [
+     "read ok"
+    ],
+    "spec_mounting": [
+     "read ok"
+    ],
+    "spec_voltage_rating": [
+     "read ok"
+    ],
+    "spec_wattage": [
+     "read ok"
+    ],
+    "spec_product_weight": [
+     "read FAIL no matching HTML value"
+    ],
+    "spec_pallet_quantity": [
+     "read ok"
+    ],
+    "spec_country_of_origin": [
+     "read ok"
+    ],
+    "spec_dimensional_data": [
+     "read ok"
+    ],
+    "spec_asset": [
+     "read ok"
+    ],
+    "spec_download": [
+     "read ok"
+    ],
+    "technical_labels": [
+     "read ok"
+    ],
+    "technical_rows": [
+     "read ok"
+    ],
+    "technical_description": [
+     "read ok"
+    ],
+    "technical_image_note": [
+     "read FAIL no matching HTML value"
+    ]
+   },
+   "spec_source": {
+    "source": "linked_spec_sheet_unproven",
+    "url": "https://www.assets.cooperlighting.com/is/content/CLS/metalux-mms-multimount-selectable-panel-specsheet"
+   }
+  },
+  {
+   "url": "https://www.cooperlighting.com/global/brands/halo/134992/pwt250pc-series",
+   "variant": "aem_product_detail",
+   "children_kind": "listed",
+   "fields": {
+    "name": [
+     "PWT250PC Series"
+    ],
+    "brand": [
+     "HALO"
+    ],
+    "category": [],
+    "category_terms": [],
+    "canonical_url": [
+     "https://www.cooperlighting.com/global/brands/halo/134992/pwt250pc-series"
+    ],
+    "image": [
+     "https://www.assets.cooperlighting.com/is/image/CLS/4b056e7f45fb42d7a8fdad3c015dfe48"
+    ],
+    "gallery": [
+     "https://www.assets.cooperlighting.com/is/image/CLS/4b056e7f45fb42d7a8fdad3c015dfe48"
+    ],
+    "sku": [],
+    "overview": [
+     "300 Watt PAR, plastic twin head floodlight with photo control."
+    ],
+    "resource_groups": [
+     "Installation Instructions",
+     "Product Selection Guides"
+    ],
+    "spec_sheet": [],
+    "installation": [
+     "https://www.assets.cooperlighting.com/is/content/CLS/bdbb9f98a637469d9fa6ad40006c36d6"
+    ],
+    "ies": [],
+    "bim": [],
+    "other_documents": [
+     "https://www.assets.cooperlighting.com/is/content/CLS/bdbb9f98a637469d9fa6ad40006c36d6",
+     "https://www.assets.cooperlighting.com/is/content/CLS/halo-outdoor-product-selection-guide-1"
+    ],
+    "other_pdf_documents": [
+     "https://www.assets.cooperlighting.com/is/content/CLS/bdbb9f98a637469d9fa6ad40006c36d6",
+     "https://www.assets.cooperlighting.com/is/content/CLS/halo-outdoor-product-selection-guide-1"
+    ],
+    "highlights": [
+     "Weatherproof and corrosion-resistant construction",
+     "Nighttime ON/Daytime OFF",
+     "Built-in photo control",
+     "Perfect for wall-mount or eave-mount applications",
+     "Two 150W (maximum) PAR bulbs sold separately",
+     "Available in bronze (PWT250PC) and white (PWT250PCW)"
+    ],
+    "brand_url": [
+     "https://www.cooperlighting.com/global/brands/halo"
+    ],
+    "breadcrumb_links": [
+     "https://www.cooperlighting.com/global/brands",
+     "https://www.cooperlighting.com/global/product-list#c=halo_CA"
+    ],
+    "subcategory": [],
+    "specs": [],
+    "publisher_resources": [
+     "{\"items\":[{\"title\":\"Installation Instructions\",\"anchor\":\"INI\",\"order\":9,\"list\":[{\"url\":\"https://www.assets.cooperlighting.com/is/content/CLS/bdbb9f98a637469d9fa6ad40006c36d6\",\"type\":\"scene7_content\",\"title\":\"HALO PWT250PC - PWT250PCW Instruction Sheet\",\"fileSize\":\"606 KB\",\"fileSizeBytes\":620599,\"fileName\":\"halo-pwt250pc-pwt250pcw-instruction-sheet.pdf\",\"order\":1,\"downloadUrl\":\"/api/assets/v1/file/CLS/content/bdbb9f98a637469d9fa6ad40006c36d6/HALO-PWT250PC-PWT250PCW-Instruction-Sheet.pdf\",\"groupKey\":\"INI\",\"assetCollection\":false}],\"total\":1},{\"title\":\"Product Selection Guides\",\"anchor\":\"PSG\",\"order\":11,\"list\":[{\"url\":\"https://www.assets.cooperlighting.com/is/content/CLS/halo-outdoor-product-selection-guide-1\",\"type\":\"scene7_content\",\"title\":\"HALO Outdoor Product Selection Guide\",\"fileSize\":\"7 MB\",\"fileSizeBytes\":8198471,\"fileName\":\"halo-outdoor-product-selection-guide.pdf\",\"order\":1,\"downloadUrl\":\"/api/assets/v1/file/CLS/content/halo-outdoor-product-selection-guide-1/HALO-Outdoor-Product-Selection-Guide.pdf\",\"groupKey\":\"PSG\",\"assetCollection\":false}],\"total\":1}],\"translations\":{\"configureheading\":\"Configurable Spec Sheet\"},\"enableSelectAllButton\":true}"
+    ],
+    "cad": [],
+    "configurator_url": [],
+    "stock_table_schema": [],
+    "family_parent": [],
+    "upc": [],
+    "pack_size": [],
+    "etim": [],
+    "lifecycle": [],
+    "sheet_generator": [],
+    "children": [],
+    "family_name": [],
+    "spec_lamp_type": [],
+    "spec_amperage_rating": [],
+    "spec_color_temperature_max": [],
+    "spec_mounting": [],
+    "spec_voltage_rating": [],
+    "spec_wattage": [],
+    "spec_product_weight": [],
+    "spec_pallet_quantity": [],
+    "spec_country_of_origin": [],
+    "spec_dimensional_data": [],
+    "spec_asset": [],
+    "spec_download": [],
+    "technical_labels": [],
+    "technical_rows": [],
+    "technical_description": [],
+    "technical_image_note": []
+   },
+   "trace": {
+    "name": [
+     "read ok"
+    ],
+    "brand": [
+     "read ok"
+    ],
+    "category": [
+     "read FAIL no matching HTML value"
+    ],
+    "category_terms": [
+     "read FAIL no matching HTML value"
+    ],
+    "canonical_url": [
+     "read ok"
+    ],
+    "image": [
+     "read ok"
+    ],
+    "gallery": [
+     "read ok"
+    ],
+    "sku": [
+     "read FAIL no matching HTML value"
+    ],
+    "overview": [
+     "read ok"
+    ],
+    "resource_groups": [
+     "read ok"
+    ],
+    "spec_sheet": [
+     "read FAIL no matching JSON value"
+    ],
+    "installation": [
+     "read ok"
+    ],
+    "ies": [
+     "read FAIL no matching JSON value"
+    ],
+    "bim": [
+     "read FAIL no matching JSON value"
+    ],
+    "other_documents": [
+     "read ok"
+    ],
+    "other_pdf_documents": [
+     "read ok"
+    ],
+    "highlights": [
+     "read ok"
+    ],
+    "brand_url": [
+     "read ok"
+    ],
+    "breadcrumb_links": [
+     "read ok"
+    ],
+    "subcategory": [
+     "read FAIL no matching HTML value"
+    ],
+    "specs": [
+     "read FAIL no matching HTML value"
+    ],
+    "publisher_resources": [
+     "read ok"
+    ],
+    "cad": [
+     "read FAIL no matching JSON value"
+    ],
+    "configurator_url": [
+     "read FAIL no matching HTML value"
+    ],
+    "stock_table_schema": [
+     "read FAIL no matching JSON value"
+    ],
+    "family_parent": [
+     "read FAIL no matching HTML value"
+    ],
+    "upc": [
+     "read FAIL no matching HTML value"
+    ],
+    "pack_size": [
+     "read FAIL no matching HTML value"
+    ],
+    "etim": [
+     "read FAIL no matching HTML value"
+    ],
+    "lifecycle": [
+     "read FAIL no matching HTML value"
+    ],
+    "sheet_generator": [
+     "read FAIL no matching JSON value"
+    ],
+    "children": [
+     "read FAIL no matching HTML value"
+    ],
+    "family_name": [
+     "read FAIL no matching HTML value"
+    ],
+    "spec_lamp_type": [
+     "read FAIL no matching HTML value"
+    ],
+    "spec_amperage_rating": [
+     "read FAIL no matching HTML value"
+    ],
+    "spec_color_temperature_max": [
+     "read FAIL no matching HTML value"
+    ],
+    "spec_mounting": [
+     "read FAIL no matching HTML value"
+    ],
+    "spec_voltage_rating": [
+     "read FAIL no matching HTML value"
+    ],
+    "spec_wattage": [
+     "read FAIL no matching HTML value"
+    ],
+    "spec_product_weight": [
+     "read FAIL no matching HTML value"
+    ],
+    "spec_pallet_quantity": [
+     "read FAIL no matching HTML value"
+    ],
+    "spec_country_of_origin": [
+     "read FAIL no matching HTML value"
+    ],
+    "spec_dimensional_data": [
+     "read FAIL no matching HTML value"
+    ],
+    "spec_asset": [
+     "read FAIL no matching JSON value"
+    ],
+    "spec_download": [
+     "read FAIL no matching JSON value"
+    ],
+    "technical_labels": [
+     "read FAIL no matching HTML value"
+    ],
+    "technical_rows": [
+     "read FAIL no matching HTML value"
+    ],
+    "technical_description": [
+     "read FAIL no matching HTML value"
+    ],
+    "technical_image_note": [
+     "read FAIL no matching HTML value"
+    ]
+   }
+  }
+ ]
+}

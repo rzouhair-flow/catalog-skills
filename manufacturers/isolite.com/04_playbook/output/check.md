@@ -1,0 +1,1 @@
+pass (site = origin, 0 empty instructions, learned 7 incl. e3max/ variant from 05 round 1, check-12 = 12 unseen; learn replay 7/7 sku/name/description/category/image/specs/spec_sheet, installation 6/7, drawing_cad 3/7, manual 1/7)

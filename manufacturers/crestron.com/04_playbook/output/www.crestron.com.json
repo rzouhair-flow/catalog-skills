@@ -1,0 +1,265 @@
+{
+ "site": "https://www.crestron.com",
+ "learned": "2026-12-20, gapfill-disc-crestron.com (gemini-4-neon) on 40 gap-sample URLs (04_playbook/output/learned.txt) and proved on 12 held-out URLs (04_playbook/output/check-12.txt). Rung 1 plain HTTP (2 requests/product: GET <product_url> + GET /Handlers/ResourceHandler.ashx?dID=<document_id> injected into #doc-stage; 0 blocks, 2 s delay, empty robots.txt, open tier). Listing pages (/Products/Catalog/<cat>/<subcat>) state sku, name, image (311x260px), and product URL; description, spec sheet, and specs table live only on product pages + ResourceHandler. ETIM not published.",
+ "navigation": {
+  "start": [
+   "https://www.crestron.com/Products/Catalog"
+  ],
+  "product_links": {
+   "do": "read",
+   "css": "a[href*='/Products/Catalog/']",
+   "attr": "href",
+   "all": true
+  },
+  "instructions": "Catalog product pages live under /Products/Catalog/<Category>/<Subcategory>/<Series>/<SKU>. Listing pages load product cards via /CMSPages/ProductSubcategoryItemTemplate.aspx (ps=2000 returns all items in a series). Never compose product URLs; follow links shown on listing pages or input gap lists. Color/finish/engraving variants each have their own URL.",
+  "not_products": [
+   "/Support/",
+   "/Software-Firmware/",
+   "/Products/Featured-Solutions/",
+   "/Training/",
+   "/About/"
+  ]
+ },
+ "variants": [
+  {
+   "name": "single_part",
+   "match": {
+    "url": "/Products/Catalog/",
+    "css": "p.model-name"
+   },
+   "fields": {
+    "sku": {
+     "steps": [
+      {
+       "do": "read",
+       "css": "script[type='application/ld+json']",
+       "extract": "\"sku\"\\s*:\\s*\"([^\"]+)\""
+      }
+     ],
+     "instructions": "Canonical Crestron model/part code in JSON-LD Product.sku (note: Crestron emits 'type':'Product' without '@type'). Visible heading is p.model-name right above p.model-title; prefer JSON-LD sku because engraved SKUs replace the final hyphen with a space in p.model-name (e.g. 'HZ2-AUX-DRK-NKL ENGRAVED' vs 'HZ2-AUX-DRK-NKL-ENGRAVED').",
+     "pitfalls": [
+      "Crestron JSON-LD uses 'context'/'type' instead of '@context'/'@type', so standard jsonld steps skip it; read via script CSS + regex",
+      "Engraved SKUs show a space before ENGRAVED in p.model-name while URL and JSON-LD sku use a hyphen or underscore"
+     ],
+     "verify": "matches the SKU printed in p.model-name and the last path segment of the product URL",
+     "not_available_when": ""
+    },
+    "factory_part_number": {
+     "steps": [
+      {
+       "do": "read",
+       "css": "div.material-number",
+       "extract": "Material Number:\\s*(\\S+)",
+       "optional": true
+      }
+     ],
+     "instructions": "7-digit Crestron Material Number printed below the product title as 'Material Number: <digits>' inside div.material-number.",
+     "not_available_when": "software/licenses or older items that omit Material Number (~13% of pages)"
+    },
+    "document_id": {
+     "steps": [
+      {
+       "do": "read",
+       "css": "#btn-fav[data-id], .support-open[data-id], .project-item-add[data-id]",
+       "attr": "data-id"
+      }
+     ],
+     "instructions": "Kentico DocumentID integer on #btn-fav[data-id] (also .support-open[data-id] and .project-item-add[data-id]). Required for rung-1 plain-HTTP workers to fetch the page's public document list from https://www.crestron.com/Handlers/ResourceHandler.ashx?dID=<document_id> and inject it into #doc-stage (empty in raw server HTML).",
+     "verify": "numeric integer ID present on every product page",
+     "not_available_when": ""
+    },
+    "name": {
+     "steps": [
+      {
+       "do": "read",
+       "css": "p.model-title"
+      }
+     ],
+     "instructions": "Short descriptive product title printed immediately under the model code in p.model-title (also in JSON-LD Product.description). Do not use <title> (contains '[Crestron Electronics, Inc.]').",
+     "pitfalls": [
+      "Pages have no <h1>; model code is p.model-name and product title is p.model-title",
+      "JSON-LD Product.name holds the SKU while Product.description holds this short title"
+     ],
+     "verify": "matches p.model-title text on the page",
+     "not_available_when": ""
+    },
+    "description": {
+     "steps": [
+      {
+       "do": "read",
+       "css": "div.model-short-description, #panel1 > .row > .medium-9 > div:first-child",
+       "text": "[A-Za-z0-9]{3,}",
+       "optional": true
+      }
+     ],
+     "instructions": "Read the product summary paragraph in div.model-short-description right below Material Number. When div.model-short-description is empty (e.g. lock cylinders like CLK-YL-AYRL200-SCKD-26), fall back to the Overview tab body in #panel1 > .row > .medium-9 > div:first-child. Do not use meta[name='description'] as primary because it is empty on ~23% of pages.",
+     "pitfalls": [
+      "div.model-short-description is present in DOM even when empty; require non-whitespace text so fallback reaches #panel1",
+      "Some bare accessories (e.g. GLA-ISP-4R-DC-RJ45A) publish only p.model-title with both short description and Overview empty"
+     ],
+     "verify": "matches the marketing summary printed under the header or in the Overview tab",
+     "not_available_when": "both div.model-short-description and #panel1 Overview are empty (~3% of accessory pages)"
+    },
+    "category": {
+     "steps": [
+      {
+       "do": "read",
+       "css": ".CMSBreadCrumbsLink",
+       "all": true
+      }
+     ],
+     "instructions": "Breadcrumb trail above the product header (.CMSBreadCrumbsLink items: Home > Products > Catalog > Category > Subcategory > Series). Drop 'Home', 'Products', and 'Catalog' prefixes when normalizing.",
+     "not_available_when": ""
+    },
+    "image": {
+     "steps": [
+      {
+       "do": "read",
+       "css": "a#modelImage img[src]:not([src*='preview-unavailable']), a[data-zoom-id='modelImage'] img[src]:not([src*='preview-unavailable']), img[src*='widencdn.net/img/crestron/'][src*='/600x400px/']",
+       "attr": "src",
+       "optional": true
+      }
+     ],
+     "instructions": "Main product photo in the hero MagicZoom gallery (600x400px Widen CDN URL under embed.widencdn.net/img/crestron/.../600x400px/...). Higher resolution than meta[property='og:image'] (334x240px). Exclude /Crestron/media/Crestron/GeneralSiteImages/preview-unavailable_v1_transparent.png (placeholder shown when Crestron has no product photo).",
+     "pitfalls": [
+      "About 20% of accessory/engraved/software pages set both hero <img> and og:image to preview-unavailable_v1_transparent.png; never record that placeholder",
+      "Related-product cards lower on the page use 261x261px widencdn images; never select generic img[src*='widencdn'] without scoping to the hero or 600x400px",
+      "Software pages like D3PRO may have an inline diagram inside #panel1 while having no product photo"
+     ],
+     "verify": "real embed.widencdn.net product photo for this model, never preview-unavailable_v1_transparent.png",
+     "not_available_when": "hero image and og:image are preview-unavailable_v1_transparent.png (~20% of pages)"
+    },
+    "spec_sheet": {
+     "steps": [
+      {
+       "do": "read",
+       "css": "div[data-magellan-target*='section_label_Spec_Sheets'] > div.model-resource-info > div.medium-8 a[href], div[data-magellan-target*='section_label_Spec_Sheets'] > div.model-resource-info > div.medium-14 a[href]",
+       "attr": "href",
+       "all": true,
+       "optional": true
+      }
+     ],
+     "instructions": "Resources tab (#doc-stage), section 'Spec Sheets' (container data-magellan-target=' section_label_Spec_Sheets', note leading space). Note: raw server HTML leaves #doc-stage empty and populates it via GET /Handlers/ResourceHandler.ashx?dID=<document_id> (HTTP 200 over plain HTTP, no auth). Links are either curated PDFs under /getmedia/<guid>/ss_<slug> (no .pdf extension) or dynamically generated spec sheets under /specsheets/pdfhandler.ashx?action=generatedownload&modelnumbers=<SKU>. Always use direct child combinators (> div.model-resource-info) because unclosed divs in #doc-stage nest later sections (Software/Firmware, Multimedia) inside Spec Sheets.",
+     "pitfalls": [
+      "data-magellan-target and id attributes have a leading space (' section_label_Spec_Sheets'); use substring attribute match (*=)",
+      "Unclosed <div> tags in #doc-stage nest subsequent resource sections inside earlier ones; descendant selectors leak Firmware and Drawing links into Spec Sheets",
+      "Each resource row has two links (title in .medium-8 and PDF icon in .medium-2) to the same URL; read only .medium-8 and .medium-14 to avoid duplicates",
+      "Curated /getmedia/<guid>/ss_* URLs do not end in .pdf; never filter by .pdf extension"
+     ],
+     "verify": "URL under /getmedia/.../ss_* or /specsheets/pdfhandler.ashx?action=generatedownload&modelnumbers=...",
+     "not_available_when": "section_label_Spec_Sheets absent from #doc-stage (rare; 0/30 on sample)"
+    },
+    "specs": {
+     "steps": [
+      {
+       "do": "read",
+       "css": "#panel2 table tr",
+       "all": true,
+       "optional": true
+      }
+     ],
+     "instructions": "Specifications tab (#panel2): table rows (tr) grouped by section headers td.productSpecTDHead. Older Kentico pages use 3-column rows (spacer td, td.productSpecTDNameOdd/Even, td.productSpecTDValueOdd/Even); newer pages use 2-column rows (td label, td value); software pages may use 1-column rows with <strong>label</strong> + value. Pages without specs print 'There are no additional specifications available for this product.'",
+     "pitfalls": [
+      "Do not restrict to .productSpecTDName/.productSpecTDValue — about half of pages use plain 2-column <td> pairs under #panel2 table",
+      "About 20% of simple accessories (plastic boxes, engraved buttons, terminal blocks, fabric samples) publish no spec table"
+     ],
+     "verify": "rows match the Specifications tab (#panel2) table",
+     "not_available_when": "#panel2 prints 'There are no additional specifications available for this product.' (~20% of accessory pages)"
+    },
+    "installation": {
+     "steps": [
+      {
+       "do": "read",
+       "css": "div[data-magellan-target*='section_label_Guides_Manuals'] > div.model-resource-info > div.medium-8 a[href*='/mg_ig_'], div[data-magellan-target*='section_label_Guides_Manuals'] > div.model-resource-info > div.medium-8 a[href*='/mg_io_'], div[data-magellan-target*='section_label_Guides_Manuals'] > div.model-resource-info > div.medium-8 a[href*='/mg_qs_'], div[data-magellan-target*='section_label_Guides_Manuals'] > div.model-resource-info > div.medium-8 a[href*='/mg_qsg_'], div[data-magellan-target*='section_label_Guides_Manuals'] > div.model-resource-info > div.medium-8 a[href*='/mg_pi_']",
+       "attr": "href",
+       "all": true,
+       "optional": true
+      }
+     ],
+     "instructions": "Resources tab (#doc-stage), section 'Guides & Manuals' (direct child rows): take Installation Guide (/mg_ig_, /mg_io_), Quick Start (/mg_qs_, /mg_qsg_), and in-box Product Information (/mg_pi_) links. Exclude generic Best Practices (/mg_bp_).",
+     "not_available_when": "accessories and simple hardware publish no installation guide (~45% of pages)"
+    },
+    "manual": {
+     "steps": [
+      {
+       "do": "read",
+       "css": "div[data-magellan-target*='section_label_Guides_Manuals'] > div.model-resource-info > div.medium-8 a[href]",
+       "attr": "href",
+       "all": true,
+       "optional": true
+      }
+     ],
+     "instructions": "Resources tab (#doc-stage), section 'Guides & Manuals' (direct child rows): all manual/guide links (/mg_pm_ Product Manual, /mg_ug_ User Guide, /mg_cg_ Configuration Guide, /mg_sr_ Security Reference, etc.).",
+     "not_available_when": "no Guides & Manuals section (~35% of pages)"
+    },
+    "drawing_cad": {
+     "steps": [
+      {
+       "do": "read",
+       "css": "div[data-magellan-target*='section_label_Specifier_Resources'] > div.model-resource-info > div.medium-8 a[href]",
+       "attr": "href",
+       "all": true,
+       "optional": true
+      }
+     ],
+     "instructions": "Resources tab (#doc-stage), section 'Specifier Resources' (direct child rows): CAD drawings (/getmedia/.../cf_cad_...), BIM/Revit files.",
+     "not_available_when": "no Specifier Resources section (~60% of pages)"
+    },
+    "certificate": {
+     "steps": [
+      {
+       "do": "read",
+       "css": "div[data-magellan-target*='section_label_Product_Certificates'] > div.model-resource-info > div.medium-8 a[href]",
+       "attr": "href",
+       "all": true,
+       "optional": true
+      }
+     ],
+     "instructions": "Resources tab (#doc-stage), section 'Product Certificates' (direct child rows): UL, CE, FCC, UKCA, RoHS certificates.",
+     "not_available_when": "no Product Certificates section (~80% of pages)"
+    },
+    "catalog": {
+     "steps": [
+      {
+       "do": "read",
+       "css": "div[data-magellan-target*='section_label_Marketing_Resources'] > div.model-resource-info > div.medium-8 a[href]",
+       "attr": "href",
+       "all": true,
+       "optional": true
+      }
+     ],
+     "instructions": "Resources tab (#doc-stage), section 'Marketing Resources' (direct child rows): product brochures and catalogs.",
+     "not_available_when": "no Marketing Resources section (~90% of pages)"
+    },
+    "lifecycle": {
+     "steps": [
+      {
+       "do": "read",
+       "css": "p.availability-header.discontinued",
+       "optional": true
+      }
+     ],
+     "instructions": "Discontinued notice shown in div.availability-wrapper as p.availability-header.discontinued ('Discontinued'). Active products leave this container empty.",
+     "not_available_when": "active products (only discontinued pages show this banner)"
+    },
+    "etim": {
+     "steps": [
+      {
+       "do": "read",
+       "css": "#panel2",
+       "extract": "\\b(EC\\d{6})\\b",
+       "optional": true
+      }
+     ],
+     "instructions": "Not published on crestron.com product pages (0/40 sample pages, 0/3 browser-rendered pages). Record only if an official ECxxxxxx ETIM class code is explicitly printed on the page.",
+     "not_available_when": "always on crestron.com (ETIM codes are not published)"
+    }
+   }
+  }
+ ],
+ "notes": [
+  "Rung 1 plain HTTP works for 100% of fields with 2 requests per product: (1) GET <product_url> (returns sku, factory_part_number, document_id, name, description, category, image, specs, lifecycle), and (2) GET https://www.crestron.com/Handlers/ResourceHandler.ashx?dID=<document_id> (returns #doc-stage HTML containing spec_sheet, installation, manual, drawing_cad, certificate, catalog). Kentico CMS behind Azure App Gateway, empty robots.txt, open tier, 0 blocks.",
+  "Raw product-page HTML leaves <div id='doc-stage'></div> empty; inject ResourceHandler.ashx?dID=<document_id> into #doc-stage (or render in browser) before running site_playbook --html-only.",
+  "Two spec table formats exist inside #panel2: legacy 3-column productSpecTDName/Value and newer 2-column td pairs; '#panel2 table tr' reads both."
+ ]
+}

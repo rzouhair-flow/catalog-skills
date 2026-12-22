@@ -1,0 +1,243 @@
+{
+  "site": "https://www.spproducts.com",
+  "surveyed": "2026-12-11",
+  "sample_size": 0,
+  "fetch_failures": {
+    "https://www.spproducts.com/IP3C.html": "HTTP 404"
+  },
+  "product_url_marker": "",
+  "page_kinds": {
+    "other": 29
+  },
+  "not_product_pages": {
+    "https://www.spproducts.com/IP22.html": "other",
+    "https://www.spproducts.com/IP32.html": "other",
+    "https://www.spproducts.com/IP13b.html": "other",
+    "https://www.spproducts.com/IP1.html": "other",
+    "https://www.spproducts.com/IP11d.html": "other",
+    "https://www.spproducts.com/IP13n.html": "other",
+    "https://www.spproducts.com/IP13k.html": "other",
+    "https://www.spproducts.com/IP12u.html": "other",
+    "https://www.spproducts.com/IP25.html": "other",
+    "https://www.spproducts.com/IP28.html": "other",
+    "https://www.spproducts.com/IP12e.html": "other",
+    "https://www.spproducts.com/IP13j.html": "other",
+    "https://www.spproducts.com/IP12n.html": "other",
+    "https://www.spproducts.com/IP13aa.html": "other",
+    "https://www.spproducts.com/IP9.html": "other",
+    "https://www.spproducts.com/IP13m.html": "other",
+    "https://www.spproducts.com/IP4.html": "other",
+    "https://www.spproducts.com/IP12c.html": "other",
+    "https://www.spproducts.com/IP26.html": "other",
+    "https://www.spproducts.com/IP21a.html": "other",
+    "https://www.spproducts.com/IP13ff.html": "other",
+    "https://www.spproducts.com/IP11c.html": "other",
+    "https://www.spproducts.com/IP13r.html": "other",
+    "https://www.spproducts.com/IP18.html": "other",
+    "https://www.spproducts.com/IP13dd.html": "other",
+    "https://www.spproducts.com/IP5-5a.html": "other",
+    "https://www.spproducts.com/IP12f.html": "other",
+    "https://www.spproducts.com/IP36.html": "other",
+    "https://www.spproducts.com/IP3.html": "other"
+  },
+  "family_pages": {
+    "count": 0,
+    "of": 0,
+    "examples": {}
+  },
+  "page_type": "server_html",
+  "document_sections_seen": [],
+  "site_furniture_documents": [],
+  "site_furniture_routes": [],
+  "fields": {
+    "sku": {
+      "routes": [],
+      "coverage": "0/0",
+      "status": "not published",
+      "browser_instructions": "",
+      "verify": "equals the code printed on the page heading or spec table, not a page id",
+      "pitfalls": [],
+      "not_available_when": "The HTML does not state an orderable code on the inspected reference pages. Page IDs and image alt text identify graphics, not verified order codes."
+    },
+    "name": {
+      "routes": [
+        {
+          "type": "css",
+          "how": "head title",
+          "status": "partial"
+        }
+      ],
+      "coverage": "0/0",
+      "status": "partial",
+      "browser_instructions": "Read the page title. It often gives a publisher page identifier. The title can disagree with the technical graphic.",
+      "verify": "value present and belongs to this product",
+      "pitfalls": [],
+      "not_available_when": ""
+    },
+    "category": {
+      "routes": [],
+      "coverage": "0/0",
+      "status": "no_product_pages_in_sample",
+      "browser_instructions": "",
+      "verify": "the page breadcrumb, without Home/Products",
+      "pitfalls": [],
+      "not_available_when": ""
+    },
+    "image": {
+      "routes": [
+        {
+          "type": "css",
+          "how": "#page img[src^=\"pages/\"]@src",
+          "status": "partial"
+        }
+      ],
+      "coverage": "0/0",
+      "status": "partial",
+      "browser_instructions": "Read the technical graphic URL inside the page container. This is an illustrated catalog page and can cover multiple products.",
+      "verify": "a product photo URL, not a logo or placeholder",
+      "pitfalls": [],
+      "not_available_when": ""
+    },
+    "specs": {
+      "routes": [],
+      "coverage": "0/0",
+      "status": "no_product_pages_in_sample",
+      "browser_instructions": "",
+      "verify": "value present and belongs to this product",
+      "pitfalls": [],
+      "not_available_when": ""
+    },
+    "spec_sheet": {
+      "routes": [
+        {
+          "type": "css",
+          "how": "a[href^=\"pdfs/\"][href$=\".pdf\"]:has(img#pdf)@href",
+          "status": "partial"
+        }
+      ],
+      "coverage": "0/0",
+      "status": "partial",
+      "browser_instructions": "Read the dedicated PDF control under the main graphic. Flag a conflicting click-handler destination or mismatch with the main graphic as needs_file. A graphic link may refer to a combined document.",
+      "verify": "the PDF prints this product's code on a row with ratings (spec_resolve matcher); a family sheet must list this code",
+      "pitfalls": [],
+      "not_available_when": ""
+    },
+    "installation": {
+      "routes": [],
+      "coverage": "0/0",
+      "status": "no_product_pages_in_sample",
+      "browser_instructions": "",
+      "verify": "value present and belongs to this product",
+      "pitfalls": [],
+      "not_available_when": ""
+    },
+    "manual": {
+      "routes": [],
+      "coverage": "0/0",
+      "status": "no_product_pages_in_sample",
+      "browser_instructions": "",
+      "verify": "value present and belongs to this product",
+      "pitfalls": [],
+      "not_available_when": ""
+    },
+    "drawing_cad": {
+      "routes": [],
+      "coverage": "0/0",
+      "status": "no_product_pages_in_sample",
+      "browser_instructions": "",
+      "verify": "value present and belongs to this product",
+      "pitfalls": [],
+      "not_available_when": ""
+    },
+    "certificate": {
+      "routes": [],
+      "coverage": "0/0",
+      "status": "no_product_pages_in_sample",
+      "browser_instructions": "",
+      "verify": "value present and belongs to this product",
+      "pitfalls": [],
+      "not_available_when": ""
+    },
+    "sds": {
+      "routes": [],
+      "coverage": "0/0",
+      "status": "no_product_pages_in_sample",
+      "browser_instructions": "",
+      "verify": "value present and belongs to this product",
+      "pitfalls": [],
+      "not_available_when": ""
+    },
+    "catalog": {
+      "routes": [],
+      "coverage": "0/0",
+      "status": "no_product_pages_in_sample",
+      "browser_instructions": "",
+      "verify": "value present and belongs to this product",
+      "pitfalls": [],
+      "not_available_when": ""
+    },
+    "lifecycle": {
+      "routes": [],
+      "coverage": "0/0",
+      "status": "no_product_pages_in_sample",
+      "browser_instructions": "",
+      "verify": "value present and belongs to this product",
+      "pitfalls": [],
+      "not_available_when": ""
+    },
+    "children": {
+      "routes": [],
+      "coverage": "0/0",
+      "status": "no_product_pages_in_sample",
+      "browser_instructions": "",
+      "verify": "every child code has its own row/page (family_explode)",
+      "pitfalls": [],
+      "not_available_when": ""
+    },
+    "etim": {
+      "routes": [],
+      "coverage": "0/0",
+      "status": "no_product_pages_in_sample",
+      "browser_instructions": "",
+      "verify": "value present and belongs to this product",
+      "pitfalls": [],
+      "not_available_when": ""
+    }
+  },
+  "rules": [
+    "Never compose or guess a URL: every value comes from a listed route or the browser instructions.",
+    "A route below 90% of the sample is partial: try the next route, then the browser instructions, then record not_available_when."
+  ],
+  "sample_urls": [
+    "https://www.spproducts.com/IP22.html",
+    "https://www.spproducts.com/IP32.html",
+    "https://www.spproducts.com/IP13b.html",
+    "https://www.spproducts.com/IP1.html",
+    "https://www.spproducts.com/IP11d.html",
+    "https://www.spproducts.com/IP13n.html",
+    "https://www.spproducts.com/IP13k.html",
+    "https://www.spproducts.com/IP12u.html",
+    "https://www.spproducts.com/IP25.html",
+    "https://www.spproducts.com/IP28.html",
+    "https://www.spproducts.com/IP12e.html",
+    "https://www.spproducts.com/IP13j.html",
+    "https://www.spproducts.com/IP12n.html",
+    "https://www.spproducts.com/IP13aa.html",
+    "https://www.spproducts.com/IP9.html",
+    "https://www.spproducts.com/IP13m.html",
+    "https://www.spproducts.com/IP4.html",
+    "https://www.spproducts.com/IP12c.html",
+    "https://www.spproducts.com/IP26.html",
+    "https://www.spproducts.com/IP21a.html",
+    "https://www.spproducts.com/IP3C.html",
+    "https://www.spproducts.com/IP13ff.html",
+    "https://www.spproducts.com/IP11c.html",
+    "https://www.spproducts.com/IP13r.html",
+    "https://www.spproducts.com/IP18.html",
+    "https://www.spproducts.com/IP13dd.html",
+    "https://www.spproducts.com/IP5-5a.html",
+    "https://www.spproducts.com/IP12f.html",
+    "https://www.spproducts.com/IP36.html",
+    "https://www.spproducts.com/IP3.html"
+  ]
+}

@@ -1,0 +1,293 @@
+{
+  "site": "https://two.parts",
+  "surveyed": "2026-12-11",
+  "sample_size": 4,
+  "fetch_failures": {},
+  "product_url_marker": "",
+  "page_kinds": {
+    "product": 4
+  },
+  "not_product_pages": {},
+  "family_pages": {
+    "count": 0,
+    "of": 4,
+    "examples": {}
+  },
+  "page_type": "server_html",
+  "document_sections_seen": [
+    "Specs + Downloads"
+  ],
+  "site_furniture_documents": [],
+  "site_furniture_routes": [],
+  "fields": {
+    "sku": {
+      "routes": [],
+      "coverage": "0",
+      "status": "not published",
+      "browser_instructions": "model name only (Helium Pendant, Canopy01); no orderable code on page; colours chosen in quote form",
+      "verify": "",
+      "pitfalls": [],
+      "not_available_when": "always"
+    },
+    "name": {
+      "routes": [
+        {
+          "type": "css",
+          "how": "h2.product-title",
+          "proof": "hand 2/2 + 4 sample",
+          "status": "proven",
+          "examples": [
+            {
+              "page": "https://two.parts/helium/",
+              "value": "Helium Pendant"
+            }
+          ]
+        }
+      ],
+      "coverage": "hand",
+      "status": "proven",
+      "browser_instructions": "h2.product-title in #product-rightside",
+      "verify": "",
+      "pitfalls": [],
+      "not_available_when": ""
+    },
+    "category": {
+      "routes": [
+        {
+          "type": "json_ld",
+          "how": "BreadcrumbList",
+          "proof": "4/4",
+          "status": "proven",
+          "examples": [
+            {
+              "page": "https://two.parts/canopy02/",
+              "value": "Canopy02"
+            },
+            {
+              "page": "https://two.parts/argon/",
+              "value": "Argon Pendant"
+            },
+            {
+              "page": "https://two.parts/helium/",
+              "value": "Helium Pendant"
+            }
+          ]
+        }
+      ],
+      "coverage": "4/4",
+      "status": "not published",
+      "browser_instructions": "breadcrumb holds only the product name; spec row Type (Indoor Pendant Fixture) is the nearest category",
+      "verify": "the page breadcrumb, without Home/Products",
+      "pitfalls": [],
+      "not_available_when": ""
+    },
+    "image": {
+      "routes": [
+        {
+          "type": "css",
+          "how": "#product-details img (first)",
+          "proof": "hand",
+          "status": "proven"
+        }
+      ],
+      "coverage": "hand",
+      "status": "proven",
+      "browser_instructions": "first img in #product-details hero column",
+      "verify": "",
+      "pitfalls": [],
+      "not_available_when": ""
+    },
+    "specs": {
+      "routes": [],
+      "coverage": "0/4",
+      "status": "not_found_on_sample",
+      "browser_instructions": "",
+      "verify": "value present and belongs to this product",
+      "pitfalls": [],
+      "not_available_when": ""
+    },
+    "spec_sheet": {
+      "routes": [
+        {
+          "type": "css",
+          "how": "a[href*=\"/TwoParts_\"] (title Cut Sheets + Install Guide)",
+          "proof": "hand",
+          "status": "proven"
+        }
+      ],
+      "coverage": "hand",
+      "status": "proven",
+      "browser_instructions": "Downloads row: Cut Sheets + Install Guide PDF (survey called it installation)",
+      "verify": "TwoParts_<Name>_<date>.pdf",
+      "pitfalls": [],
+      "not_available_when": ""
+    },
+    "installation": {
+      "routes": [
+        {
+          "type": "css",
+          "how": "a[href] document link",
+          "proof": "4/4",
+          "status": "proven",
+          "examples": [
+            {
+              "page": "https://two.parts/canopy02/",
+              "value": "https://two.parts/wp-content/uploads/2026/04/TwoParts_Canopy02_260401.pdf"
+            },
+            {
+              "page": "https://two.parts/argon/",
+              "value": "https://two.parts/wp-content/uploads/2026/04/TwoParts_Argon_260401.pdf"
+            },
+            {
+              "page": "https://two.parts/helium/",
+              "value": "https://two.parts/wp-content/uploads/2026/04/TwoParts_Helium_260401.pdf"
+            }
+          ],
+          "label_variants": [
+            "Cut Sheets + Install Guide Cut Sheets + Install Guide",
+            "Photographs Photographs",
+            "Dimmer Compatibility 10/25/40W Dimmer Compatibility 10/25/40",
+            "Cut Sheet + Install Guide Cut Sheet + Install Guide"
+          ]
+        }
+      ],
+      "coverage": "4/4",
+      "status": "not published",
+      "browser_instructions": "same PDF as spec_sheet (cut sheet + install guide combined)",
+      "verify": "value present and belongs to this product",
+      "pitfalls": [],
+      "not_available_when": ""
+    },
+    "manual": {
+      "routes": [],
+      "coverage": "0/4",
+      "status": "not_found_on_sample",
+      "browser_instructions": "",
+      "verify": "value present and belongs to this product",
+      "pitfalls": [],
+      "not_available_when": ""
+    },
+    "drawing_cad": {
+      "routes": [
+        {
+          "type": "css",
+          "how": "a[href] document link",
+          "proof": "3/4",
+          "status": "partial",
+          "examples": [
+            {
+              "page": "https://two.parts/canopy02/",
+              "value": "https://two.parts/wp-content/uploads/2019/06/twoparts_canopy01_mm.zip"
+            },
+            {
+              "page": "https://two.parts/helium/",
+              "value": "https://two.parts/wp-content/uploads/2018/03/twoparts_helium_cad.zip"
+            },
+            {
+              "page": "https://two.parts/oxygen/",
+              "value": "https://two.parts/wp-content/uploads/2018/03/twoparts_oxygen_cad.zip"
+            }
+          ],
+          "label_variants": [
+            "IES + Revit + DWG IES + Revit + DWG",
+            "2D + 3D CAD 2D + 3D CAD"
+          ]
+        }
+      ],
+      "coverage": "3/4",
+      "status": "partial",
+      "browser_instructions": "",
+      "verify": "value present and belongs to this product",
+      "pitfalls": [],
+      "not_available_when": ""
+    },
+    "certificate": {
+      "routes": [],
+      "coverage": "0/4",
+      "status": "not_found_on_sample",
+      "browser_instructions": "",
+      "verify": "value present and belongs to this product",
+      "pitfalls": [],
+      "not_available_when": ""
+    },
+    "sds": {
+      "routes": [],
+      "coverage": "0/4",
+      "status": "not_found_on_sample",
+      "browser_instructions": "",
+      "verify": "value present and belongs to this product",
+      "pitfalls": [],
+      "not_available_when": ""
+    },
+    "catalog": {
+      "routes": [
+        {
+          "type": "css",
+          "how": "a[href*=\"/05/\"]",
+          "proof": "4/4",
+          "status": "proven",
+          "examples": [
+            {
+              "page": "https://two.parts/canopy02/",
+              "value": "https://two.parts/wp-content/uploads/2026/05/twoparts_catalog5.pdf"
+            },
+            {
+              "page": "https://two.parts/argon/",
+              "value": "https://two.parts/wp-content/uploads/2026/05/twoparts_catalog5.pdf"
+            },
+            {
+              "page": "https://two.parts/helium/",
+              "value": "https://two.parts/wp-content/uploads/2026/05/twoparts_catalog5.pdf"
+            }
+          ],
+          "label_variants": [
+            "Download Catalog"
+          ]
+        }
+      ],
+      "coverage": "4/4",
+      "status": "not published",
+      "browser_instructions": "twoparts_catalog5.pdf is the site-wide footer link (furniture)",
+      "verify": "value present and belongs to this product",
+      "pitfalls": [],
+      "not_available_when": ""
+    },
+    "lifecycle": {
+      "routes": [],
+      "coverage": "0/4",
+      "status": "not_found_on_sample",
+      "browser_instructions": "",
+      "verify": "value present and belongs to this product",
+      "pitfalls": [],
+      "not_available_when": ""
+    },
+    "children": {
+      "routes": [],
+      "coverage": "0/4",
+      "status": "not_found_on_sample",
+      "browser_instructions": "",
+      "verify": "every child code has its own row/page (family_explode)",
+      "pitfalls": [],
+      "not_available_when": ""
+    },
+    "etim": {
+      "routes": [],
+      "coverage": "0/4",
+      "status": "not_found_on_sample",
+      "browser_instructions": "",
+      "verify": "value present and belongs to this product",
+      "pitfalls": [],
+      "not_available_when": ""
+    }
+  },
+  "rules": [
+    "Never compose or guess a URL: every value comes from a listed route or the browser instructions.",
+    "A route below 90% of the sample is partial: try the next route, then the browser instructions, then record not_available_when."
+  ],
+  "sample_urls": [
+    "https://two.parts/canopy02/",
+    "https://two.parts/argon/",
+    "https://two.parts/helium/",
+    "https://two.parts/oxygen/"
+  ]
+}

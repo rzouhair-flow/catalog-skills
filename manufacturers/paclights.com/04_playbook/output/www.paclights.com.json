@@ -1,0 +1,183 @@
+{
+  "site": "https://www.paclights.com",
+  "learned": "2026-12-11, paclights ICM agent (sample gap-fill), plain HTTP rung 1 (no Crawl-delay, DELAY 2). WordPress + WooCommerce (Flatsome theme, catalog mode). Shape after delraylighting.com playbook. One variant: product_meta span.sku (series), About tab 'Specs & Variations' (wpdtSimpleTable on newer pages, price-table boxes on older), 'Documents & Downloads' accordions with /wp-content/uploads/{spec,install,ies}/ links. Pages: bw-led-light-bulb, fess-exit-sign, fhu-series-led-high-bays, rkln-led-linear-retrofit-kits, fsta-series-led-roadway-lights, flnt-task-architectural-task-linear, se-pc-photo-control + 30-page survey sample.",
+  "navigation": {
+    "start": [
+      "https://www.paclights.com/product-sitemap.xml"
+    ],
+    "product_links": {
+      "do": "read",
+      "css": "loc",
+      "attr": "text",
+      "all": true
+    },
+    "instructions": "Yoast /sitemap_index.xml -> product-sitemap.xml = 56 /product/ pages (+ /all-products/, /networked-lighting-control/). WooCommerce discovery adds 23 older/discontinued /product/ pages (all 200): 79 total.",
+    "not_products": [
+      "/product-category/",
+      "/all-products/",
+      "/networked-lighting-control/",
+      "/wp-content/uploads/"
+    ]
+  },
+  "variants": [
+    {
+      "name": "product",
+      "match": {
+        "url": "/product/[^/]+/?$",
+        "css": ".product_meta .sku"
+      },
+      "children_kind": "listed",
+      "fields": {
+        "sku": {
+          "steps": [
+            {
+              "do": "read",
+              "css": ".product_meta .sku"
+            }
+          ],
+          "instructions": "product_meta line under the quote buttons: 'SKU: <code>' (span.sku), e.g. BW, FESS, FHU, FLNT-TASK. Series code (sku_kind series); model codes are the children.",
+          "verify": "equals the code in the title",
+          "pitfalls": [
+            "series code, not an orderable model"
+          ],
+          "not_available_when": "never seen"
+        },
+        "name": {
+          "steps": [
+            {
+              "do": "read",
+              "css": "h1.product_title"
+            }
+          ],
+          "instructions": "Page heading h1.product-title.",
+          "verify": "belongs to this product",
+          "pitfalls": [
+            "discontinued pages prefix '(DISCONTINUED)'"
+          ],
+          "not_available_when": "never seen"
+        },
+        "category": {
+          "steps": [
+            {
+              "do": "read",
+              "css": ".woocommerce-breadcrumb"
+            }
+          ],
+          "instructions": "Breadcrumb above the title: Home / <category> / <subcategory>.",
+          "verify": "without Home",
+          "pitfalls": [],
+          "not_available_when": "never seen"
+        },
+        "image": {
+          "steps": [
+            {
+              "do": "read",
+              "css": ".woocommerce-product-gallery__image a",
+              "attr": "href"
+            }
+          ],
+          "instructions": "Main gallery image: first slide links the full-size jpg (/wp-content/uploads/...). og:image holds the same URL. Record URL only.",
+          "verify": "named after the product",
+          "pitfalls": [],
+          "not_available_when": "never seen"
+        },
+        "specs": {
+          "steps": [
+            {
+              "do": "read",
+              "css": "table.wpdtSimpleTable tr, .pricing-table",
+              "all": true
+            }
+          ],
+          "instructions": "About tab, 'Specs & Variations': newer pages a table (Model | LED Wattage | Lumen@5000K...), older pages price-table boxes (wattage, model code, lumen bullets).",
+          "verify": "",
+          "pitfalls": [],
+          "not_available_when": "pages with only 'Documents & Downloads' (e.g. fess-exit-sign)"
+        },
+        "children": {
+          "steps": [
+            {
+              "do": "read",
+              "css": "table.wpdtSimpleTable tbody tr td:first-child, .pricing-table-header .price",
+              "all": true,
+              "text": "^\\s*(?=.*[0-9-])[A-Z][A-Z0-9/.+-]*(\\s+-?\\s*[A-Z0-9/][A-Z0-9/.+-]*)*\\s*$"
+            }
+          ],
+          "instructions": "First column (Model / MODEL) of each Specs & Variations row, or the big code in each price-table box (FHU100). Listed model codes; never build codes.",
+          "verify": "count equals the rows/boxes",
+          "pitfalls": [
+            "sub-header rows (fsta: 'Adjustable Wattage / Lumen') and a second 'Family' table (se-pc) are not models",
+            "a second \"Family\" table repeats the family code (BW/2, SE-PC) as its last value",
+            "codes may carry spaces (\"FWPT/2 - 029\", \"XHB 150\", \"FSMR 5D10\"): kept as printed"
+          ],
+          "not_available_when": "no Specs & Variations section"
+        },
+        "spec_sheet": {
+          "steps": [
+            {
+              "do": "read",
+              "css": "a[href*=\"/uploads/spec/\"]",
+              "attr": "href",
+              "all": true
+            }
+          ],
+          "instructions": "Accordion 'Spec & Sales Sheets' / 'Specification & Sales Sheets' / 'Spec Sheets': PDFs under /wp-content/uploads/spec/ (current, then 'Previous Generations'). The first is the current sheet. Record URLs only.",
+          "verify": "PDF under /uploads/spec/",
+          "pitfalls": [
+            "previous-generation sheets listed after the current one"
+          ],
+          "not_available_when": "never seen"
+        },
+        "installation": {
+          "steps": [
+            {
+              "do": "read",
+              "css": "a[href*=\"/uploads/install/\"]",
+              "attr": "href",
+              "all": true
+            }
+          ],
+          "instructions": "Accordion 'Installation Guide': PDFs under /wp-content/uploads/install/. Record URLs only.",
+          "verify": "",
+          "pitfalls": [],
+          "not_available_when": "1/30 survey pages list none"
+        },
+        "photometrics": {
+          "steps": [
+            {
+              "do": "read",
+              "css": "a[href*=\"/uploads/ies/\"]",
+              "attr": "href",
+              "all": true
+            }
+          ],
+          "instructions": "Accordion 'IES Files': .ies links under /wp-content/uploads/ies/<SERIES>/. Newer pages embed an OpenLumen JS widget instead (not read). Record URLs only.",
+          "verify": "",
+          "pitfalls": [],
+          "not_available_when": "OpenLumen widget or no IES (21/30 survey pages)"
+        },
+        "lifecycle": {
+          "steps": [
+            {
+              "do": "read",
+              "css": "h1.product_title",
+              "extract": "\\((DISCONTINUED)\\)"
+            }
+          ],
+          "instructions": "'(DISCONTINUED)' prefix on the title = discontinued; no prefix = active.",
+          "verify": "",
+          "pitfalls": [],
+          "not_available_when": "active products print nothing"
+        }
+      }
+    }
+  ],
+  "not_published": {
+    "manual": "installation guides only",
+    "certificate": "DLC QPL accordion is a wpDataTables server-side AJAX table, empty in HTML",
+    "drawing_cad": "no CAD/BIM",
+    "sds": "none",
+    "catalog": "sales sheets sit in the spec accordion (read as spec_sheet)",
+    "etim": "not on site"
+  }
+}

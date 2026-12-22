@@ -1,0 +1,185 @@
+{
+ "site": "https://www.luxxbox.com",
+ "learned": "2026-12-11, luxxbox ICM agent (sample gap-fill), rung 1 plain HTTP. WordPress. Walk-through of cached HTML: blade, linea-mesh, kurtain, adhesive-tape, vapor-echo, illi.",
+ "navigation": {
+  "start": [
+   "https://www.luxxbox.com/sitemap_index.xml"
+  ],
+  "product_links": {
+   "do": "read",
+   "css": "a[href*='/product/']",
+   "attr": "href",
+   "all": true
+  },
+  "instructions": "sitemap_index.xml -> product sitemap = 50 /product/<slug>/; /categories/<x>/ listings (12) link 47 of them. Old slugs 301 (waffle-discs -> waffle-acoustic-discs, frames -> frames-blocks).",
+  "not_products": [
+   "/categories/",
+   "/learn/",
+   "/catalogues/",
+   "/product-downloads"
+  ]
+ },
+ "variants": [
+  {
+   "name": "product",
+   "match": {
+    "url": "/product/[^/]+/$"
+   },
+   "children_kind": "configurable",
+   "fields": {
+    "sku": {
+     "steps": [
+      {
+       "do": "read",
+       "css": ".product-sku",
+       "optional": true
+      }
+     ],
+     "instructions": "Not published: no model/SKU printed; h1 = family name. Codes only in image file names (not proof). Never compose.",
+     "verify": "no code",
+     "pitfalls": [],
+     "not_available_when": "always",
+     "sku_kind": "not published"
+    },
+    "name": {
+     "steps": [
+      {
+       "do": "read",
+       "css": "h1"
+      }
+     ],
+     "instructions": "H1 product name (e.g. 'Blade', 'Linea Mesh').",
+     "verify": "equals <title> product part",
+     "pitfalls": [
+      "Similar products tiles"
+     ],
+     "not_available_when": "never seen"
+    },
+    "category": {
+     "steps": [
+      {
+       "do": "read",
+       "css": ".breadcrumb-category",
+       "optional": true
+      }
+     ],
+     "instructions": "Not published on product pages (BreadcrumbList = product only); categories via /categories/<x>/ listings.",
+     "verify": "none",
+     "pitfalls": [],
+     "not_available_when": "always"
+    },
+    "image": {
+     "steps": [
+      {
+       "do": "read",
+       "css": "img.no-lazy-load",
+       "attr": "src"
+      }
+     ],
+     "instructions": "First slider image (img.no-lazy-load, /wp-content/uploads/.../LX-<code>-...-768x768.png). Record URL only.",
+     "verify": "product render, not logo",
+     "pitfalls": [
+      "og:image missing on ~half the pages"
+     ],
+     "not_available_when": "never seen"
+    },
+    "spec_sheet": {
+     "steps": [
+      {
+       "do": "read",
+       "css": "a[href$='.pdf']",
+       "text": "View spec sheet",
+       "attr": "href"
+      }
+     ],
+     "instructions": "Anchor 'View spec sheet' (US sheet, /wp-content/uploads/.../LX-<Name>-Spec-Sheet[_US].pdf). Locale variants _ITA/_FR/_DE/_EN-EU in the checkbox list are skipped.",
+     "verify": "file name carries product name + Spec-Sheet",
+     "pitfalls": [
+      "locale sheets"
+     ],
+     "not_available_when": "samples, tape, some accessories"
+    },
+    "installation": {
+     "steps": [
+      {
+       "do": "read",
+       "css": ".content-checkbox:has(label:-soup-contains(\"Install\")) input[name=product_resource_download], .content-checkbox:has(label:-soup-contains(\"Electrical Installation\")) input[name=product_resource_download]",
+       "attr": "value",
+       "all": true
+      }
+     ],
+     "instructions": "Section 'Downloadable Files': checkbox list, URL in input value, type in label. Labels 'Install Guide: ...', 'Installation Instructions', 'Electrical Installation (...)'. Record URL only.",
+     "verify": "file name carries this product",
+     "pitfalls": [
+      "'External Files' section links other sites"
+     ],
+     "not_available_when": "~40%"
+    },
+    "manual": {
+     "steps": [
+      {
+       "do": "read",
+       "css": ".content-checkbox:has(label:-soup-contains(\"Care Manual\")) input[name=product_resource_download]",
+       "attr": "value",
+       "all": true
+      }
+     ],
+     "instructions": "Section 'Downloadable Files': checkbox list, URL in input value, type in label. Label 'Care Manual'. Record URL only.",
+     "verify": "file name carries this product",
+     "pitfalls": [
+      "'External Files' section links other sites"
+     ],
+     "not_available_when": "rare"
+    },
+    "photometry": {
+     "steps": [
+      {
+       "do": "read",
+       "css": ".content-checkbox:has(label:-soup-contains(\"IES Files\")) input[name=product_resource_download], .content-checkbox:has(label:-soup-contains(\"LDT Files\")) input[name=product_resource_download]",
+       "attr": "value",
+       "all": true
+      }
+     ],
+     "instructions": "Section 'Downloadable Files': checkbox list, URL in input value, type in label. Labels 'IES Files', 'LDT Files' (lighting products). Record URL only.",
+     "verify": "file name carries this product",
+     "pitfalls": [
+      "'External Files' section links other sites"
+     ],
+     "not_available_when": "non-lighting products"
+    },
+    "drawing_cad": {
+     "steps": [
+      {
+       "do": "read",
+       "css": ".content-checkbox:has(label:-soup-contains(\"Revit\")) input[name=product_resource_download], .content-checkbox:has(label:-soup-contains(\"DWG\")) input[name=product_resource_download]",
+       "attr": "value",
+       "all": true
+      }
+     ],
+     "instructions": "Section 'Downloadable Files': checkbox list, URL in input value, type in label. Labels 'Revit File(s)', 'DWG File'. Record URL only.",
+     "verify": "file name carries this product",
+     "pitfalls": [
+      "'External Files' section links other sites"
+     ],
+     "not_available_when": "most"
+    },
+    "certificate": {
+     "steps": [
+      {
+       "do": "read",
+       "css": ".content-checkbox:has(label:-soup-contains(\"Declare Label\")) input[name=product_resource_download], .content-checkbox:has(label:-soup-contains(\"Environmental Profile\")) input[name=product_resource_download], .content-checkbox:has(label:-soup-contains(\"Material\")) input[name=product_resource_download]",
+       "attr": "value",
+       "all": true
+      }
+     ],
+     "instructions": "Section 'Downloadable Files': checkbox list, URL in input value, type in label. Labels 'Declare Label', 'Environmental Profile', 'Material Sustainability/Circularity'. Record URL only.",
+     "verify": "file name carries this product",
+     "pitfalls": [
+      "'External Files' section links other sites"
+     ],
+     "not_available_when": "about half"
+    }
+   }
+  }
+ ]
+}

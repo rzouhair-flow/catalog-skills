@@ -1,0 +1,123 @@
+{
+ "site": "https://contechlighting.com",
+ "pages": 8,
+ "unmatched_pages": [],
+ "variants": {
+  "leviton_product_page": {
+   "pages": 8,
+   "fields": {
+    "sku": "8/8",
+    "name": "8/8",
+    "description": "8/8",
+    "category": "6/8",
+    "image": "8/8",
+    "specs": "8/8",
+    "spec_sheet": "8/8",
+    "installation": "6/8",
+    "drawing_cad": "5/8",
+    "catalog": "0/8",
+    "certificate": "0/8"
+   }
+  }
+ },
+ "failing": {
+  "leviton_product_page.catalog": [
+   {
+    "page": "https://contechlighting.com/products/ctl93",
+    "trace": [
+     "read FAIL no matching HTML value"
+    ]
+   },
+   {
+    "page": "https://contechlighting.com/products/ctl17-f-series",
+    "trace": [
+     "read FAIL no matching HTML value"
+    ]
+   },
+   {
+    "page": "https://contechlighting.com/products/tlt24v1rgb",
+    "trace": [
+     "read FAIL no matching HTML value"
+    ]
+   }
+  ],
+  "leviton_product_page.certificate": [
+   {
+    "page": "https://contechlighting.com/products/ctl93",
+    "trace": [
+     "read FAIL no matching HTML value"
+    ]
+   },
+   {
+    "page": "https://contechlighting.com/products/ctl17-f-series",
+    "trace": [
+     "read FAIL no matching HTML value"
+    ]
+   },
+   {
+    "page": "https://contechlighting.com/products/tlt24v1rgb",
+    "trace": [
+     "read FAIL no matching HTML value"
+    ]
+   }
+  ],
+  "leviton_product_page.installation": [
+   {
+    "page": "https://contechlighting.com/products/ctl17-f-series",
+    "trace": [
+     "read FAIL no matching HTML value"
+    ]
+   },
+   {
+    "page": "https://contechlighting.com/products/o2cd-9018",
+    "trace": [
+     "read FAIL no matching HTML value"
+    ]
+   }
+  ],
+  "leviton_product_page.drawing_cad": [
+   {
+    "page": "https://contechlighting.com/products/afex1315din-series",
+    "trace": [
+     "read FAIL no matching HTML value"
+    ]
+   },
+   {
+    "page": "https://contechlighting.com/products/o2cd-9018",
+    "trace": [
+     "read FAIL no matching HTML value"
+    ]
+   },
+   {
+    "page": "https://contechlighting.com/products/nftp41",
+    "trace": [
+     "read FAIL no matching HTML value"
+    ]
+   }
+  ],
+  "leviton_product_page.category": [
+   {
+    "page": "https://contechlighting.com/products/o2cd-9018",
+    "trace": [
+     "read FAIL no matching HTML value"
+    ]
+   },
+   {
+    "page": "https://contechlighting.com/products/nftp41",
+    "trace": [
+     "read FAIL no matching HTML value"
+    ]
+   }
+  ]
+ },
+ "missing_instructions": [],
+ "html_only": true,
+ "page_and_robots_requests": 0,
+ "stopped": "",
+ "unattempted": 0,
+ "families": {},
+ "parts_with_parent": 0,
+ "spec_sources": {
+  "linked_spec_sheet_unproven": 8
+ }
+}

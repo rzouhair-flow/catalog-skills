@@ -1,0 +1,190 @@
+{
+ "report": {
+  "site": "https://www.jlc-tech.com",
+  "pages": 3,
+  "unmatched_pages": [],
+  "variants": {
+   "product": {
+    "pages": 3,
+    "fields": {
+     "sku": "3/3",
+     "name": "3/3",
+     "image": "3/3",
+     "spec_sheet": "3/3",
+     "installation": "2/3",
+     "drawing_cad": "3/3"
+    }
+   }
+  },
+  "failing": {
+   "product.installation": [
+    {
+     "page": "https://www.jlc-tech.com/gemini-1/",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    }
+   ]
+  },
+  "missing_instructions": [],
+  "html_only": true,
+  "page_and_robots_requests": 0,
+  "stopped": "",
+  "unattempted": 0,
+  "families": {},
+  "parts_with_parent": 0,
+  "spec_sources": {
+   "linked_spec_sheet_unproven": 3
+  }
+ },
+ "results": [
+  {
+   "url": "https://www.jlc-tech.com/sorella/",
+   "variant": "product",
+   "children_kind": null,
+   "fields": {
+    "sku": [
+     "Sorella"
+    ],
+    "name": [
+     "Sorella"
+    ],
+    "image": [
+     "https://www.jlc-tech.com/wp-content/uploads/2026/03/Sorella_Diffusing-Lens-Button_2.jpg"
+    ],
+    "spec_sheet": [
+     "https://www.jlc-tech.com/wp-content/uploads/2022/07/Sorella_Product-Order-Spec-f.pdf"
+    ],
+    "installation": [
+     "https://www.jlc-tech.com/wp-content/uploads/2022/12/Sorella-Mud-Flange-Instruction-Sheet.pdf",
+     "https://www.jlc-tech.com/wp-content/uploads/2022/12/Sorella-Flange-Trim-Instruction-Sheet.pdf",
+     "https://www.jlc-tech.com/wp-content/uploads/2022/12/Sorella-Housing-Chicago-Plenum-Installation-Instruction-Sheet.pdf"
+    ],
+    "drawing_cad": [
+     "https://www.jlc-tech.com/wp-content/uploads/2023/04/SORELLA-REVIT-FAMILY.zip"
+    ]
+   },
+   "trace": {
+    "sku": [
+     "read ok"
+    ],
+    "name": [
+     "read ok"
+    ],
+    "image": [
+     "read ok"
+    ],
+    "spec_sheet": [
+     "read ok"
+    ],
+    "installation": [
+     "read ok"
+    ],
+    "drawing_cad": [
+     "read ok"
+    ]
+   },
+   "spec_source": {
+    "source": "linked_spec_sheet_unproven",
+    "url": "https://www.jlc-tech.com/wp-content/uploads/2022/07/Sorella_Product-Order-Spec-f.pdf"
+   }
+  },
+  {
+   "url": "https://www.jlc-tech.com/t-bar-up/",
+   "variant": "product",
+   "children_kind": null,
+   "fields": {
+    "sku": [
+     "T-BAR UP"
+    ],
+    "name": [
+     "T-BAR UP"
+    ],
+    "image": [
+     "https://www.jlc-tech.com/wp-content/uploads/2026/04/t-bar-up-new-tile-3.png"
+    ],
+    "spec_sheet": [
+     "https://www.jlc-tech.com/wp-content/uploads/2026/04/T-BAR-UP_Product-Order-Spec.pdf"
+    ],
+    "installation": [
+     "https://www.jlc-tech.com/wp-content/uploads/2026/04/T-BAR-UP-Instruction-Sheet-9_16-15_16-Armstrong.pdf",
+     "https://www.jlc-tech.com/wp-content/uploads/2026/04/T-BAR-UP-Instruction-Sheet-9_16-15_16-Universal.pdf"
+    ],
+    "drawing_cad": [
+     "https://www.jlc-tech.com/wp-content/uploads/2026/07/T-BAR-UP-REVIT-FILES.zip"
+    ]
+   },
+   "trace": {
+    "sku": [
+     "read ok"
+    ],
+    "name": [
+     "read ok"
+    ],
+    "image": [
+     "read ok"
+    ],
+    "spec_sheet": [
+     "read ok"
+    ],
+    "installation": [
+     "read ok"
+    ],
+    "drawing_cad": [
+     "read ok"
+    ]
+   },
+   "spec_source": {
+    "source": "linked_spec_sheet_unproven",
+    "url": "https://www.jlc-tech.com/wp-content/uploads/2026/04/T-BAR-UP_Product-Order-Spec.pdf"
+   }
+  },
+  {
+   "url": "https://www.jlc-tech.com/gemini-1/",
+   "variant": "product",
+   "children_kind": null,
+   "fields": {
+    "sku": [
+     "GEMINI 1\""
+    ],
+    "name": [
+     "GEMINI 1\""
+    ],
+    "image": [
+     "https://www.jlc-tech.com/wp-content/uploads/2026/10/Gemini-1-From-Below-1-new-1.jpg"
+    ],
+    "spec_sheet": [
+     "https://www.jlc-tech.com/wp-content/uploads/2026/10/Gemini1_Product-Order-Spec.pdf"
+    ],
+    "installation": [],
+    "drawing_cad": [
+     "https://www.jlc-tech.com/wp-content/uploads/2026/10/Gemini-1in-Revit.zip"
+    ]
+   },
+   "trace": {
+    "sku": [
+     "read ok"
+    ],
+    "name": [
+     "read ok"
+    ],
+    "image": [
+     "read ok"
+    ],
+    "spec_sheet": [
+     "read ok"
+    ],
+    "installation": [
+     "read FAIL no matching HTML value"
+    ],
+    "drawing_cad": [
+     "read ok"
+    ]
+   },
+   "spec_source": {
+    "source": "linked_spec_sheet_unproven",
+    "url": "https://www.jlc-tech.com/wp-content/uploads/2026/10/Gemini1_Product-Order-Spec.pdf"
+   }
+  }
+ ]
+}

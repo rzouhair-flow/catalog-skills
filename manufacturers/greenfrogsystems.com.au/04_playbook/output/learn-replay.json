@@ -1,0 +1,240 @@
+{
+ "report": {
+  "site": "https://greenfrogsystems.com.au",
+  "pages": 4,
+  "unmatched_pages": [],
+  "variants": {
+   "product": {
+    "pages": 4,
+    "fields": {
+     "name": "4/4",
+     "sku": "4/4",
+     "category": "4/4",
+     "image": "4/4",
+     "spec_sheet": "3/4",
+     "specs": "3/4"
+    }
+   }
+  },
+  "failing": {
+   "product.spec_sheet": [
+    {
+     "page": "https://greenfrogsystems.com.au/anti-climbing-spike-collar/",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    }
+   ],
+   "product.specs": [
+    {
+     "page": "https://greenfrogsystems.com.au/anti-climbing-spike-collar/",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    }
+   ]
+  },
+  "missing_instructions": [],
+  "html_only": true,
+  "page_and_robots_requests": 0,
+  "stopped": "",
+  "unattempted": 0,
+  "families": {},
+  "parts_with_parent": 0,
+  "spec_sources": {
+   "linked_spec_sheet_unproven": 3,
+   "none": 1
+  }
+ },
+ "results": [
+  {
+   "url": "https://greenfrogsystems.com.au/msl-50/",
+   "variant": "product",
+   "children_kind": null,
+   "fields": {
+    "name": [
+     "MSL-50"
+    ],
+    "sku": [
+     "MSL-50"
+    ],
+    "category": [
+     "Shelter"
+    ],
+    "image": [
+     "https://greenfrogsystems.sirv.com/Images/PRODUCTS/MSL-50.jpg"
+    ],
+    "spec_sheet": [
+     "https://greenfrogsystems.com.au/wp-content/uploads/2026/06/MSL-50.pdf"
+    ],
+    "specs": [
+     "Lighting Typical Power / Delivered Lumens (1) 7.5 W / 1,018 lm PIR (Sensor) +7.5 W (+1,018 lm) Default CCT 4000K CCT Options 3000K, 590 nm Turtle-Friendly Optics (LEDiL) T5 Expected Lifetime 100,000 hours (L90 B10) Operation Operating Modes Dimming (DIM): both banks dimmable, dusk-to-dawn Surprise Light (SP): both banks on PIR Dual mode (DIM-PIR): one bank dimmable all night, one bank on PIR Options Pole-mounted on/off switch; custom timer Solar & Battery Solar Panel 50 Wp monocrystalline, split panel / fixture design Panel Efficiency Rating 21% Expandable Twin, triple or quad panel configurations (EXP) Battery Type LiFePO4, 12.8 V Battery Capacity 36 Ah / 460.8 Wh Charge Controller Integrated, with Advanced Power Scaling Estimated Autonomy (APS) (2) 5–8+ nights Mounting Mounting Surface mount Mount Heights 2.5–4 m Design & Compliance Luminaire 316 stainless steel, toughened glass lens; 318.2 × 319.4 × 86.0 mm; 19.5 kg Solar Panel Size 530 × 530 × 28.7 mm IP Rating IP66 luminaire / IP68 connectors IK Rating IK10 Operating Temperature −20 °C to +70 °C Certifications CE, ISO 9001 Warranty 5-year complete unit warranty"
+    ]
+   },
+   "trace": {
+    "name": [
+     "read ok"
+    ],
+    "sku": [
+     "read ok"
+    ],
+    "category": [
+     "read ok"
+    ],
+    "image": [
+     "read ok"
+    ],
+    "spec_sheet": [
+     "read ok"
+    ],
+    "specs": [
+     "read ok"
+    ]
+   },
+   "spec_source": {
+    "source": "linked_spec_sheet_unproven",
+    "url": "https://greenfrogsystems.com.au/wp-content/uploads/2026/06/MSL-50.pdf"
+   }
+  },
+  {
+   "url": "https://greenfrogsystems.com.au/nomad-4/",
+   "variant": "product",
+   "children_kind": null,
+   "fields": {
+    "name": [
+     "NOMAD 4"
+    ],
+    "sku": [
+     "NOMAD 4"
+    ],
+    "category": [
+     "Temporary"
+    ],
+    "image": [
+     "https://greenfrogsystems.sirv.com/Images/NOMAD-4/NOMAD-4_Single.png"
+    ],
+    "spec_sheet": [
+     "https://greenfrogsystems.com.au/wp-content/uploads/2026/09/NOMAD_4-1000-A_Datasheet.pdf",
+     "https://greenfrogsystems.com.au/wp-content/uploads/2026/09/NOMAD_4-1000-B_Datasheet.pdf"
+    ],
+    "specs": [
+     "Model Model Codes 4-1000-A (single arm) 4-1000-B (dual arm) Lighting Compliance Road Lighting Design AS/NZS 1158 Category V Site Lighting Design Lighting design and site report with each proposal; drive power adjusted to the design Lighting Luminaire Type High-output road-optic LED LED Quantity 4-1000-A: 1 4-1000-B: 2 LED Power 4-1000-A: 150 W 4-1000-B: 2 × 150 W (300 W total) Drive Power Adjustable to the site design Optics Road optics CCT Options 3000K, 4000K Solar & Battery Solar Array 1,000 W total, 2 × 500 W panels Panel Efficiency Rating 21% Array Mounting Rotating T-piece, turned north after base placement Controller KX1000, automatic power scaling Battery Type LiFePO4 Capacity 10 kWh standard; optional second 10 kWh (20 kWh total) Auxiliary Power Optional second battery for cameras, sensors, telemetry and other devices Zero-Sun Reserve (1) Engineered per site for both models; figures with every proposal Structure Luminaire Mounting Height 11.5 m Overall Height 11,630 mm to mast tip, excluding luminaire Outreach 4-1000-A: 1 × 4.0 m arm 4-1000-B: 2 × 3.0 m arms, 6.0 m tip to tip Upper Mast 7,000 mm T-Piece 1,619 mm Base Dimensions 1,500 × 1,500 × 1,106 mm, with forklift pockets Empty Base Weight 548 kg; ballasted on site to schedule Finish Hot-dip galvanised steel throughout Ballast & Wind Standard Fill Sand, aggregate or ore-based fill to prescribed density and marked level Fill Method Top-filled on site; ballast schedule with each unit Wind Engineering AS/NZS 1170.2; wind region and terrain category set per site in the ballast schedule Deployment Base Placement Forklift Pole Erection Crane or lifting device at each installation Sequence Fork base, fill ballast, rotate array, erect pole, aim luminaires Redeployment Empty ballast, lower pole by crane, fork base out; re-ballast and re-erect Footings & Power No concrete footings or grid connection Operation Silent solar; no fuel Connectivity Remote Monitoring Satellite; no mobile coverage needed Remote Functions Fleet status, battery state, lighting schedules Warranty Warranty 10 years structural (base and mast) Lighting and power system: 5-year complete unit warranty"
+    ]
+   },
+   "trace": {
+    "name": [
+     "read ok"
+    ],
+    "sku": [
+     "read ok"
+    ],
+    "category": [
+     "read ok"
+    ],
+    "image": [
+     "read ok"
+    ],
+    "spec_sheet": [
+     "read ok"
+    ],
+    "specs": [
+     "read ok"
+    ]
+   },
+   "spec_source": {
+    "source": "linked_spec_sheet_unproven",
+    "url": "https://greenfrogsystems.com.au/wp-content/uploads/2026/09/NOMAD_4-1000-A_Datasheet.pdf"
+   }
+  },
+  {
+   "url": "https://greenfrogsystems.com.au/skybase-1000/",
+   "variant": "product",
+   "children_kind": null,
+   "fields": {
+    "name": [
+     "SKYBASE-1000"
+    ],
+    "sku": [
+     "SKYBASE-1000"
+    ],
+    "category": [
+     "Road"
+    ],
+    "image": [
+     "https://greenfrogsystems.sirv.com/Images/SKYBASE-1000/skybase-1000-1.jpg"
+    ],
+    "spec_sheet": [
+     "https://greenfrogsystems.com.au/wp-content/uploads/2026/06/SKYBASE-1000.pdf"
+    ],
+    "specs": [
+     "Lighting Lighting Output 60–300 W LED, up to 42,000 lm Luminaire Sylvania RoadLED Midi DC Compliance AS/NZS 1158 Category V Outreach Single or twin arms, 3–4 m Solar & Battery Solar Panels 600 Wp or 1000 Wp monocrystalline Panel Efficiency Rating 21% Panel Tilt 15° or 30° Battery Type LiFePO4, passive cell balancing Battery Capacity 24 V system, 4–6 batteries, up to 10.24 kWh Life Cycles 2,000–6,000, depending on use and conditions Estimated Autonomy (1) 4–10+ nights Operation Controls Bluetooth commissioning module (optional); remote diagnostics Ports DC output for device charging (optional) Structure Pole Height 9–11.5 m, hot-dip galvanised steel Overall Height 11,500 mm (11.5 m pole) Foundation Concrete block base, 1.4 × 1.4 × 1.2 m typical; certified custom designs available Wind Cyclone-rated structural options Design & Compliance Security Lockable, vandal-resistant battery enclosure IP Rating IP66 / IP68 controller and connectors IK Rating IK08 Operating Temperature −20 °C to +60 °C Certifications CE, FCC, ANSI C136.31, ISO 9001 Warranty 5-year complete unit warranty"
+    ]
+   },
+   "trace": {
+    "name": [
+     "read ok"
+    ],
+    "sku": [
+     "read ok"
+    ],
+    "category": [
+     "read ok"
+    ],
+    "image": [
+     "read ok"
+    ],
+    "spec_sheet": [
+     "read ok"
+    ],
+    "specs": [
+     "read ok"
+    ]
+   },
+   "spec_source": {
+    "source": "linked_spec_sheet_unproven",
+    "url": "https://greenfrogsystems.com.au/wp-content/uploads/2026/06/SKYBASE-1000.pdf"
+   }
+  },
+  {
+   "url": "https://greenfrogsystems.com.au/anti-climbing-spike-collar/",
+   "variant": "product",
+   "children_kind": null,
+   "fields": {
+    "name": [
+     "Anti Climbing Spike Collar"
+    ],
+    "sku": [
+     "Anti Climbing Spike Collar"
+    ],
+    "category": [
+     "Options"
+    ],
+    "image": [
+     "https://greenfrogsystems.com.au/wp-content/uploads/2016/09/spike-collar-prod.jpg"
+    ],
+    "spec_sheet": [],
+    "specs": []
+   },
+   "trace": {
+    "name": [
+     "read ok"
+    ],
+    "sku": [
+     "read ok"
+    ],
+    "category": [
+     "read ok"
+    ],
+    "image": [
+     "read ok"
+    ],
+    "spec_sheet": [
+     "read FAIL no matching HTML value"
+    ],
+    "specs": [
+     "read FAIL no matching HTML value"
+    ]
+   }
+  }
+ ]
+}

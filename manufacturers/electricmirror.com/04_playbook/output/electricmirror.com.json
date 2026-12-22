@@ -1,0 +1,174 @@
+{
+ "site": "https://electricmirror.com",
+ "learned": "2026-12-11, electricmirror ICM agent (sample gap-fill), rung 3 (visible browser through user proxy) captures replayed from cache; shape after soleracorp.com playbook. Walk-through of cached HTML: luna-lighted-mirror-hospitality, ambiance-led-mirrored-cabinet-residential, be2005-frame-lit-mirror-hospitality, element-lighted-mirror-hospitality (finish variations), ellura-lighted-mirror-commercial, grace-makeup-mirror-hospitality, plus the 30-page survey sample.",
+ "navigation": {
+  "start": [
+   "https://electricmirror.com/product-sitemap.xml"
+  ],
+  "product_links": {
+   "do": "read",
+   "css": "loc",
+   "attr": "text",
+   "all": true
+  },
+  "instructions": "robots.txt Sitemap -> sitemap_index.xml -> product-sitemap.xml (WooCommerce products, 542 locs). Keep lighting only: slugs with lighted|-led-|corridor-lighting|makeup-mirror|frame-lit|selah-polycarbonate, minus mirror-tv|entertainment. Finish/stone/wood swatches, vanities, decorative (non-lit) mirrors are also 'products' in the sitemap: out of scope. Cloudflare blocks plain HTTP and the unproxied browser: rung 3 only.",
+  "not_products": [
+   "/shop/",
+   "/wp-content/",
+   "-vanity-",
+   "-marble/",
+   "-granite/",
+   "-quartzite/",
+   "-quartz/",
+   "-solid-surface/",
+   "-wood-wd-",
+   "decorative-mirror",
+   "mirror-tv",
+   "entertainment"
+  ]
+ },
+ "variants": [
+  {
+   "name": "product",
+   "match": {
+    "css": "a[href*='spec-sheet' i]"
+   },
+   "fields": {
+    "sku": {
+     "steps": [
+      {
+       "do": "read",
+       "css": "h1",
+       "extract": "^\\s*(BE\\d{4})\\s*$",
+       "optional": true
+      }
+     ],
+     "sku_kind": "not published",
+     "instructions": "No orderable code is printed: h1 is the series marketing name (e.g. 'Luna™ Lighted Mirror') and the WooCommerce variation data (finish swatches) has an empty sku. Only Bespoke frame-lit pages print a series code as the whole h1 (BE2001, BE2002, BE2005): record it; otherwise sku not published. Never build codes from spec sheets or IES file names.",
+     "verify": "BE#### equals the h1 on bespoke pages; empty elsewhere",
+     "pitfalls": [
+      "IES zip names (BELA-24X42-LSE, FUS3-24X36-D1-LSE-30K) look like order codes: file names, never proof",
+      "the same series has separate Hospitality/Commercial/Residential pages (URL suffix)"
+     ],
+     "not_available_when": "every non-bespoke page"
+    },
+    "name": {
+     "steps": [
+      {
+       "do": "read",
+       "css": "h1"
+      }
+     ],
+     "instructions": "Product heading (the only h1), e.g. 'Luna™ Lighted Mirror', 'Ambiance™ LED Mirrored Cabinet', 'BE2005'.",
+     "verify": "equals the last breadcrumb item",
+     "pitfalls": [
+      "<title> adds '| Electric Mirror® <Channel>'"
+     ],
+     "not_available_when": "never seen"
+    },
+    "category": {
+     "steps": [
+      {
+       "do": "read",
+       "css": ".jet-breadcrumbs__item a.jet-breadcrumbs__item-link:not(.is-home)",
+       "all": true
+      }
+     ],
+     "instructions": "Breadcrumb under the menu: Home / <Channel: Hospitality|Commercial|Residential> / [<Category: Lighted Mirrors, Wardrobe Mirrors, Bespoke Frame-Lit Mirrors...>] / <product>. Category = channel + middle item.",
+     "verify": "starts Home, channel second",
+     "pitfalls": [
+      "Yoast JSON-LD breadcrumb says Home > Shop: not the visible path"
+     ],
+     "not_available_when": "never seen"
+    },
+    "description": {
+     "steps": [
+      {
+       "do": "read",
+       "css": "meta[name='description']",
+       "attr": "content",
+       "optional": true
+      }
+     ],
+     "instructions": "Marketing paragraph under the h1 (same as meta description when set).",
+     "verify": "prose about this product",
+     "pitfalls": [],
+     "not_available_when": "meta description missing on some pages"
+    },
+    "image": {
+     "steps": [
+      {
+       "do": "read",
+       "css": "meta[property='og:image']",
+       "attr": "content"
+      }
+     ],
+     "instructions": "Hero photo; og:image is the product's main image under /wp-content/uploads/. Record URL only.",
+     "verify": "URL under /wp-content/uploads/",
+     "pitfalls": [
+      "menu mega-menu thumbnails are site furniture"
+     ],
+     "not_available_when": "never seen"
+    },
+    "specs": {
+     "steps": [
+      {
+       "do": "read",
+       "css": ".jet-toggle__content-inner li, .jet-toggle__content-inner p",
+       "all": true
+      }
+     ],
+     "instructions": "Accordion sections LIGHTING FEATURES & BENEFITS and GENERAL FEATURES & BENEFITS (li), AVAILABLE OPTIONS (CCT, dimming, voltage) and STANDARD SIZES (W x H x D lines) in .jet-toggle__content-inner. No label/value table; full ordering in the spec sheet.",
+     "verify": "features, options, sizes of this product",
+     "pitfalls": [
+      "footnote numbers 1-4 trail option lines"
+     ],
+     "not_available_when": "never seen"
+    },
+    "spec_sheet": {
+     "steps": [
+      {
+       "do": "read",
+       "css": "a[href*='spec-sheet' i]",
+       "attr": "href"
+      }
+     ],
+     "instructions": "Button 'SPECIFICATION SHEET' under the description: /wp-content/uploads/<Name>-Spec-Sheet-v<n>-<channel letter>.pdf (one per page; repeated in a sticky bar). Record href; never open.",
+     "verify": "PDF under /wp-content/uploads/ with Spec-Sheet in the name",
+     "pitfalls": [
+      "'See technology specification sheets' footnote is text, not a link",
+      "/product-specifications/ in the footer is a site-wide page"
+     ],
+     "not_available_when": "never seen"
+    },
+    "drawing_cad": {
+     "steps": [
+      {
+       "do": "read",
+       "css": "a[href*='IESNA' i]",
+       "attr": "href",
+       "all": true,
+       "optional": true
+      }
+     ],
+     "instructions": "Links labelled 'IES file' (zip of IES photometry per size) on some pages. Record hrefs; never download.",
+     "verify": "zip under /wp-content/uploads/ with IESNA in name",
+     "pitfalls": [
+      "IES and Photometry menu link /photometrics-ies/ is a site-wide page"
+     ],
+     "not_available_when": "about 2 in 3 pages have no IES links"
+    }
+   }
+  }
+ ],
+ "not_published": {
+  "installation": "site-wide /installation-instructions/ page only",
+  "manual": "none on product pages",
+  "certificate": "none",
+  "sds": "none",
+  "catalog": "site-wide catalog pages only",
+  "lifecycle": "not stated",
+  "children": "finish variations only (WooCommerce attributes, empty sku); no part list",
+  "etim": "not on site"
+ }
+}

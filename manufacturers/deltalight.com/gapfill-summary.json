@@ -1,0 +1,19 @@
+{
+ "host": "deltalight.com",
+ "gap_urls": 25175,
+ "loaded": 24537,
+ "filled_urls": {
+  "image": 0,
+  "spec": 63,
+  "desc": 16021,
+  "cls": 0,
+  "feat": 22721
+ },
+ "filled_products": {
+  "image": 0,
+  "spec": 63,
+  "desc": 16021,
+  "cls": 0,
+  "feat": 22721
+ }
+}

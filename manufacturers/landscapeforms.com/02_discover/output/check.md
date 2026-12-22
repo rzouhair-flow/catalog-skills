@@ -1,0 +1,1 @@
+pass (260 product URLs from the products sitemap (2035 entries = 260 pages + 1775 document/image entries); /lighting listing 35 products, all in sitemap; 9 lighting sub-listings are JS-built (0 links in fetched HTML), category comes from each page; lines 0-57 lighting by name, page cat decides)

@@ -1,0 +1,18 @@
+{
+  "product_url_shape": "https://www.lumentruss.com/products/?<type>/<slug> e.g. /products/?led-profiles/1100, ?power-supply/ltps-..., ?luminaire/exa, ?led-engine/B3528-..., ?wood/pike. Same WordPress /products/ page rendered by a Vue app (custom-app/public/js/_/product.js); canonical link carries the full ?type/slug URL. Query string is the identity: never strip it. French twin pages are under /fr/.",
+  "listing_pages": [
+    "/products/ (menu: product-type tiles ?product-type=led-channels|led-tape|flexible-neon|gypsum|luminaire|power-supply|components)",
+    "/products/?<type> (e.g. ?led-profiles, ?power-supply) category lists"
+  ],
+  "product_link_selector": "Listing tiles are built by JS (not in static HTML). b-breadcrumb-item[href^='/products/?'] on a product page; the sitemap lists every product URL.",
+  "paging": "None seen. Category lists are client-rendered.",
+  "sitemap": "https://www.lumentruss.com/sitemap.xml (355 urls): 51 led-profiles, 13 led-engine, 10 power-supply, 8 luminaire, 6 gypsum, 5 wood, 5 controllers, 4 each flexible-neon, track-light-system, sensors, plus /fr/ pages (faq-items 94, portfolio 19).",
+  "instructions": "Take product URLs from the sitemap /products/?<type>/<slug>. Server HTML of a product page has the title/description (inside Vue share component title='LED Profiles - 1100'), breadcrumb, and PDF links under /wp-content/uploads/lumentruss_files/LUMINERGIE/Lumentruss/: LT_INSTALLATION/LT_<n>_IS.pdf (installation), LT_ORDERING_SHEET/LT_<n>_OS.pdf (ordering/spec). Shared charts (voltage drop, gauge, bracket, strip compatibility, dimming report) are site-wide furniture, not product docs. No JSON-LD, no tables.",
+  "pitfalls": [
+    "Every product URL returns the same <title> 'Products - LumenTruss'; do not classify by title.",
+    "?led-profiles/1100 is a REAL product (family of profile 1100), earlier 'other' verdict was a classifier miss, not a bad URL.",
+    "/store/<dealer>/ are dealer-locator pages, not products.",
+    "robots.txt blocks ClaudeBot/GPTBot etc. (User-agent list) but allows * except /wp-admin, /wp-includes, /feed.",
+    "site_survey sees no sku/specs in static HTML so classifies as 'other'."
+  ]
+}

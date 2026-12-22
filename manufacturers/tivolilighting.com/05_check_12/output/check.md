@@ -1,0 +1,1 @@
+pass (lighting lead p3: lines 0-11 via capture.js batch 000: 12/12 200, desc 12/12, image 12/12, specs 12/12, spec 12/12, install 8/12 (Muse sconces publish none), IES 3/12, sale sheet 3/12, UL/CSA cert 0/12; 0 blocks at 2 s, 2 tabs, 8-32 s per page)

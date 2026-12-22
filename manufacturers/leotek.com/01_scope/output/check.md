@@ -1,0 +1,1 @@
+pass (lighting lead p4 2026-12-13: leotek.com confirmed, 4/4 proof pages 200 with h1 + document library; one brand LEOTEK; bot tier open (Cloudflare CDN, no challenge, fetch 200 at 2 s); robots allows /product/ and admin-ajax; sitemap 54 products; no REF -> full site)

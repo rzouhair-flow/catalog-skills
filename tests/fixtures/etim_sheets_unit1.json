@@ -1,0 +1,82 @@
+{
+  "unit": {
+    "id": 3001,
+    "kind": "sheets",
+    "tier": "example",
+    "manufacturer": "Leviton",
+    "lease_minutes": 30
+  },
+  "instructions": "Read each sheet on its own. Every extracted value must carry a verbatim quote from that sheet's text. Numbers must appear in their quote.",
+  "etim_class": {"id": "EC000125", "description": "Socket outlet"},
+  "features": "EF000007 (A) Colour\n    allowed: EV000202 White; EV000206 Black\nEF001438 (N) Nominal voltage [ETIM unit: V]\nEF000227 (N) Nominal current [ETIM unit: A]\nEF002169 (L) With hinged lid",
+  "sheets": [
+    {
+      "document_id": 501,
+      "text": "Leviton Commercial Specification Sheet. Series TBR Duplex Receptacles. Electrical Ratings: Voltage 125 V AC. Hinged Lid: No. Ordering Table: TBR20-W | 20 A | Color: White. TBR15-B | 15 A | Color: Black.",
+      "parts": [
+        {"id": 10, "part_number": "TBR20-W", "rider": false},
+        {"id": 11, "part_number": "TBR15-B", "rider": false},
+        {"id": 12, "part_number": "TBR99-X", "rider": true}
+      ]
+    }
+  ],
+  "response_schema": {
+    "type": "object",
+    "properties": {
+      "sheets": {
+        "type": "array",
+        "items": {
+          "type": "object",
+          "properties": {
+            "document_id": {"type": "integer"},
+            "sheet_check": {
+              "type": "object",
+              "properties": {
+                "verdict": {"type": "string", "enum": ["matches", "general", "wrong"]},
+                "evidence": {"type": "string"}
+              },
+              "required": ["verdict", "evidence"]
+            },
+            "common": {"type": "array"},
+            "parts": {"type": "array"}
+          },
+          "required": ["document_id", "sheet_check", "common", "parts"]
+        }
+      }
+    },
+    "required": ["sheets"]
+  },
+  "submit_to": "/example/taxonomy/tasks/3001/submit",
+  "release_to": "/example/taxonomy/tasks/3001/release",
+  "_reference_answer": {
+    "sheets": [
+      {
+        "document_id": 501,
+        "sheet_check": {
+          "verdict": "matches",
+          "evidence": "Ordering Table: TBR20-W | 20 A | Color: White."
+        },
+        "common": [
+          {"feature_id": "EF001438", "number": 125, "unit": "V", "quote": "Voltage 125 V AC"},
+          {"feature_id": "EF002169", "boolean": false, "quote": "Hinged Lid: No"}
+        ],
+        "parts": [
+          {
+            "part_number": "TBR20-W",
+            "features": [
+              {"feature_id": "EF000227", "number": 20, "unit": "A", "quote": "TBR20-W | 20 A | Color: White"},
+              {"feature_id": "EF000007", "value_code": "EV000202", "quote": "TBR20-W | 20 A | Color: White"}
+            ]
+          },
+          {
+            "part_number": "TBR15-B",
+            "features": [
+              {"feature_id": "EF000227", "number": 15, "unit": "A", "quote": "TBR15-B | 15 A | Color: Black"},
+              {"feature_id": "EF000007", "value_code": "EV000206", "quote": "TBR15-B | 15 A | Color: Black"}
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

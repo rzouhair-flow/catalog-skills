@@ -1,0 +1,420 @@
+{
+  "site": "https://liton.com",
+  "surveyed": "2026-12-11",
+  "sample_size": 24,
+  "fetch_failures": {},
+  "product_url_marker": "/coloronix-rgb-w-lighting/",
+  "page_kinds": {
+    "product": 24,
+    "other": 6
+  },
+  "not_product_pages": {
+    "https://liton.com/ss2-rgbw-120r-special-order.html": "other",
+    "https://liton.com/6-recessed-rgbw-downlight-bluetooth-dmx-ir.html": "other",
+    "https://liton.com/4-recessed-rgbw-downlight-bluetooth-dmx-ir.html": "other",
+    "https://liton.com/ss2-rgbw-5l-16.html": "other",
+    "https://liton.com/ss3-rgbw-3r.html": "other",
+    "https://liton.com/adjustable-underwater-rgb-6-led-flood-spot-light-30w-650-lumen-30-beam.html": "other"
+  },
+  "family_pages": {
+    "count": 18,
+    "of": 24,
+    "examples": {
+      "https://liton.com/featured-collections1/coloronix-rgb-w-lighting/wall-mount/4-square-1-direction/4-square-1-direction-wall-mount-ip65-amber-turtle-safe-280lm-14w.html": {
+        "why": "no single product id; heading names a range",
+        "heading": "| WD1Q340 :  4\" Square 1-Direction Wall Mount (IP65) Amber (Turtle Safe) 280lm ("
+      },
+      "https://liton.com/featured-collections1/coloronix-rgb-w-lighting/wall-mount/6-square-2-direction/6-square-2-direction-wall-mount-ip65-2-x-1000lm-2600lm-20w-60w-usa.html": {
+        "why": "no single product id; heading names a range",
+        "heading": "WD2Q360-USA :  6\" Square 2-Direction Wall Mount (IP65) - 2 x 1000lm-2600lm (20W-"
+      },
+      "https://liton.com/featured-collections1/coloronix-rgb-w-lighting/wall-mount/4-round-1-direction/4-round-1-direction-wall-mount-ip65-1000lm-1500lm-10w-15w-usa.html": {
+        "why": "no single product id; heading names a range",
+        "heading": "WD1340-USA :  4\" Round 1-Direction Wall Mount (IP65) - 1000lm-1500lm (10W-15W)"
+      },
+      "https://liton.com/featured-collections1/coloronix-rgb-w-lighting/wall-mount/4-square-2-direction/4-square-2-direction-wall-mount-ip65.html": {
+        "why": "no single product id; heading names a range",
+        "heading": "WD2Q340 :  4\" SQUARE 2-DIRECTION WALL MOUNT (IP65) - 2 x 1000lm/1500lm (20W-30W)"
+      },
+      "https://liton.com/featured-collections1/coloronix-rgb-w-lighting/wall-mount/6-square-1-direction/6-square-1-direction-wall-mount-ip65-1000lm-2600lm-10w-30w.html": {
+        "why": "no single product id; heading names a range",
+        "heading": "WD1Q360 :  6\" Square 1-Direction Wall Mount (IP65) - 1000lm-2600lm (10W-30W)"
+      }
+    }
+  },
+  "page_type": "server_html",
+  "document_sections_seen": [
+    "Downloads"
+  ],
+  "site_furniture_documents": [
+    "https://liton.com//media/files/brochures/liton_outdoor_wd_series_sell_sheet.pdf"
+  ],
+  "site_furniture_routes": [],
+  "fields": {
+    "sku": {
+      "routes": [
+        {
+          "type": "css",
+          "how": "form[data-product-sku]@data-product-sku",
+          "proof": "hand 3/3",
+          "status": "proven",
+          "examples": [
+            {
+              "page": "https://liton.com/scc12.html",
+              "value": "SCC12"
+            },
+            {
+              "page": "https://liton.com/ss2-rgbw-8r-04.html",
+              "value": "SS2-RGBW-8R-04"
+            }
+          ]
+        }
+      ],
+      "coverage": "hand",
+      "status": "proven",
+      "browser_instructions": "h1 prefix 'CODE : name'; add-to-cart form data-product-sku",
+      "verify": "equals h1 prefix",
+      "pitfalls": [],
+      "not_available_when": ""
+    },
+    "name": {
+      "routes": [
+        {
+          "type": "css",
+          "how": "h1",
+          "proof": "24/24",
+          "status": "proven",
+          "examples": [
+            {
+              "page": "https://liton.com/featured-collections1/coloronix-rgb-w-lighting/wall-mount/4-square-1-direction/4-square-1-direction-wall-mount-ip65-amber-turtle-safe-280lm-14w.html",
+              "value": "| WD1Q340 :  4\" Square 1-Direction Wall Mount (IP65) Amber (Turtle Safe) 280lm ("
+            },
+            {
+              "page": "https://liton.com/featured-collections1/coloronix-rgb-w-lighting/wall-mount/6-square-2-direction/6-square-2-direction-wall-mount-ip65-2-x-1000lm-2600lm-20w-60w-usa.html",
+              "value": "WD2Q360-USA :  6\" Square 2-Direction Wall Mount (IP65) - 2 x 1000lm-2600lm (20W-"
+            },
+            {
+              "page": "https://liton.com/featured-collections1/coloronix-rgb-w-lighting/wall-mount/4-round-1-direction/4-round-1-direction-wall-mount-ip65-1000lm-1500lm-10w-15w-usa.html",
+              "value": "WD1340-USA :  4\" Round 1-Direction Wall Mount (IP65) - 1000lm-1500lm (10W-15W)"
+            }
+          ]
+        }
+      ],
+      "coverage": "24/24",
+      "status": "proven",
+      "browser_instructions": "h1 span[itemprop=name] (h1 text = CODE : name)",
+      "verify": "value present and belongs to this product",
+      "pitfalls": [],
+      "not_available_when": ""
+    },
+    "category": {
+      "routes": [],
+      "coverage": "0/24",
+      "status": "not_found_on_sample",
+      "browser_instructions": "",
+      "verify": "the page breadcrumb, without Home/Products",
+      "pitfalls": [],
+      "not_available_when": ""
+    },
+    "image": {
+      "routes": [
+        {
+          "type": "css",
+          "how": "meta[property=\"og:image\"]@content",
+          "proof": "24/24",
+          "status": "proven",
+          "examples": [
+            {
+              "page": "https://liton.com/featured-collections1/coloronix-rgb-w-lighting/wall-mount/4-square-1-direction/4-square-1-direction-wall-mount-ip65-amber-turtle-safe-280lm-14w.html",
+              "value": "https://liton.com/media/catalog/product/cache/e63ad26b27534ee7888d14698f3d5c02/w/d/wd1q340_1_1_3_1_1.jpg"
+            },
+            {
+              "page": "https://liton.com/featured-collections1/coloronix-rgb-w-lighting/wall-mount/6-square-2-direction/6-square-2-direction-wall-mount-ip65-2-x-1000lm-2600lm-20w-60w-usa.html",
+              "value": "https://liton.com/media/catalog/product/cache/e63ad26b27534ee7888d14698f3d5c02/w/d/wd2q360_1_5.jpg"
+            },
+            {
+              "page": "https://liton.com/featured-collections1/coloronix-rgb-w-lighting/wall-mount/4-round-1-direction/4-round-1-direction-wall-mount-ip65-1000lm-1500lm-10w-15w-usa.html",
+              "value": "https://liton.com/media/catalog/product/cache/e63ad26b27534ee7888d14698f3d5c02/w/d/wd1340_2_11.jpg"
+            }
+          ]
+        }
+      ],
+      "coverage": "24/24",
+      "status": "proven",
+      "browser_instructions": "",
+      "verify": "a product photo URL, not a logo or placeholder",
+      "pitfalls": [],
+      "not_available_when": ""
+    },
+    "specs": {
+      "routes": [
+        {
+          "type": "css",
+          "how": "div.product-item-sku.mb-3 (label, value)",
+          "proof": "18/24",
+          "status": "partial",
+          "examples": [
+            {
+              "page": "https://liton.com/featured-collections1/coloronix-rgb-w-lighting/wall-mount/4-square-1-direction/4-square-1-direction-wall-mount-ip65-amber-turtle-safe-280lm-14w.html",
+              "value": "15 rows"
+            },
+            {
+              "page": "https://liton.com/featured-collections1/coloronix-rgb-w-lighting/wall-mount/6-square-2-direction/6-square-2-direction-wall-mount-ip65-2-x-1000lm-2600lm-20w-60w-usa.html",
+              "value": "18 rows"
+            },
+            {
+              "page": "https://liton.com/featured-collections1/coloronix-rgb-w-lighting/wall-mount/4-round-1-direction/4-round-1-direction-wall-mount-ip65-1000lm-1500lm-10w-15w-usa.html",
+              "value": "18 rows"
+            }
+          ]
+        },
+        {
+          "type": "css",
+          "how": "div.product.details (label, value)",
+          "proof": "2/24",
+          "status": "partial",
+          "examples": [
+            {
+              "page": "https://liton.com/featured-collections1/coloronix-rgb-w-lighting/wall-mount/10-round-open-face/10-round-open-face-wall-luminaire.html",
+              "value": "25 rows"
+            },
+            {
+              "page": "https://liton.com/featured-collections1/coloronix-rgb-w-lighting/wall-mount/10-round-open-face/10-round-open-face-wall-luminaire-usa.html",
+              "value": "23 rows"
+            }
+          ]
+        }
+      ],
+      "coverage": "18/24",
+      "status": "partial",
+      "browser_instructions": "",
+      "verify": "value present and belongs to this product",
+      "pitfalls": [],
+      "not_available_when": ""
+    },
+    "spec_sheet": {
+      "routes": [
+        {
+          "type": "css",
+          "how": "a[href] document link",
+          "proof": "24/24",
+          "status": "proven",
+          "examples": [
+            {
+              "page": "https://liton.com/featured-collections1/coloronix-rgb-w-lighting/wall-mount/4-square-1-direction/4-square-1-direction-wall-mount-ip65-amber-turtle-safe-280lm-14w.html",
+              "value": "https://liton.com/media/files/cutsheets/WD1Q340_Amber_CS.pdf"
+            },
+            {
+              "page": "https://liton.com/featured-collections1/coloronix-rgb-w-lighting/wall-mount/6-square-2-direction/6-square-2-direction-wall-mount-ip65-2-x-1000lm-2600lm-20w-60w-usa.html",
+              "value": "https://liton.com/media/files/cutsheets/WD2Q360-USA_CS.pdf"
+            },
+            {
+              "page": "https://liton.com/featured-collections1/coloronix-rgb-w-lighting/wall-mount/4-round-1-direction/4-round-1-direction-wall-mount-ip65-1000lm-1500lm-10w-15w-usa.html",
+              "value": "https://liton.com/media/files/cutsheets/WD1340-USA_CS.pdf"
+            }
+          ],
+          "label_variants": [
+            "Specification Sheets",
+            "1-Page Submittal"
+          ]
+        }
+      ],
+      "coverage": "24/24",
+      "status": "proven",
+      "browser_instructions": "",
+      "verify": "the PDF prints this product's code on a row with ratings (spec_resolve matcher); a family sheet must list this code",
+      "pitfalls": [],
+      "not_available_when": ""
+    },
+    "installation": {
+      "routes": [
+        {
+          "type": "css",
+          "how": "a[href*=\"/instructions/\"]",
+          "proof": "23/24",
+          "status": "proven",
+          "examples": [
+            {
+              "page": "https://liton.com/featured-collections1/coloronix-rgb-w-lighting/wall-mount/4-square-1-direction/4-square-1-direction-wall-mount-ip65-amber-turtle-safe-280lm-14w.html",
+              "value": "https://liton.com/media/files/instructions/WD1Q340_WD2Q340_inst.pdf"
+            },
+            {
+              "page": "https://liton.com/featured-collections1/coloronix-rgb-w-lighting/wall-mount/6-square-2-direction/6-square-2-direction-wall-mount-ip65-2-x-1000lm-2600lm-20w-60w-usa.html",
+              "value": "https://liton.com/media/files/instructions/WD1Q360_WD2Q360_inst.pdf"
+            },
+            {
+              "page": "https://liton.com/featured-collections1/coloronix-rgb-w-lighting/wall-mount/4-round-1-direction/4-round-1-direction-wall-mount-ip65-1000lm-1500lm-10w-15w-usa.html",
+              "value": "https://liton.com/media/files/instructions/WD1340_WD2340_inst.pdf"
+            }
+          ],
+          "label_variants": [
+            "Instruction Sheet"
+          ]
+        }
+      ],
+      "coverage": "23/24",
+      "status": "proven",
+      "browser_instructions": "",
+      "verify": "value present and belongs to this product",
+      "pitfalls": [],
+      "not_available_when": ""
+    },
+    "manual": {
+      "routes": [],
+      "coverage": "0/24",
+      "status": "not_found_on_sample",
+      "browser_instructions": "",
+      "verify": "value present and belongs to this product",
+      "pitfalls": [],
+      "not_available_when": ""
+    },
+    "drawing_cad": {
+      "routes": [
+        {
+          "type": "css",
+          "how": "a[href] document link",
+          "proof": "19/24",
+          "status": "partial",
+          "examples": [
+            {
+              "page": "https://liton.com/featured-collections1/coloronix-rgb-w-lighting/wall-mount/4-square-1-direction/4-square-1-direction-wall-mount-ip65-amber-turtle-safe-280lm-14w.html",
+              "value": "https://liton.com/media/files/revit/WD1Q340_rev.zip"
+            },
+            {
+              "page": "https://liton.com/featured-collections1/coloronix-rgb-w-lighting/wall-mount/6-square-2-direction/6-square-2-direction-wall-mount-ip65-2-x-1000lm-2600lm-20w-60w-usa.html",
+              "value": "https://liton.com/media/files/photometry/WD2Q360_phmy.pdf"
+            },
+            {
+              "page": "https://liton.com/featured-collections1/coloronix-rgb-w-lighting/wall-mount/4-round-1-direction/4-round-1-direction-wall-mount-ip65-1000lm-1500lm-10w-15w-usa.html",
+              "value": "https://liton.com/media/files/photometry/WD1340_phmy.pdf"
+            }
+          ],
+          "label_variants": [
+            "Photometry",
+            "REVIT File"
+          ]
+        }
+      ],
+      "coverage": "19/24",
+      "status": "partial",
+      "browser_instructions": "",
+      "verify": "value present and belongs to this product",
+      "pitfalls": [],
+      "not_available_when": ""
+    },
+    "certificate": {
+      "routes": [],
+      "coverage": "0/24",
+      "status": "not_found_on_sample",
+      "browser_instructions": "",
+      "verify": "value present and belongs to this product",
+      "pitfalls": [],
+      "not_available_when": ""
+    },
+    "sds": {
+      "routes": [],
+      "coverage": "0/24",
+      "status": "not_found_on_sample",
+      "browser_instructions": "",
+      "verify": "value present and belongs to this product",
+      "pitfalls": [],
+      "not_available_when": ""
+    },
+    "catalog": {
+      "routes": [
+        {
+          "type": "css",
+          "how": "a[href*=\"/brochures/\"]",
+          "proof": "6/24",
+          "status": "partial",
+          "examples": [
+            {
+              "page": "https://liton.com/featured-collections1/coloronix-rgb-w-lighting/wall-mount/10-round-open-face/10-round-open-face-wall-luminaire.html",
+              "value": "https://liton.com//media/files/brochures/liton_outdoor_surface_sconce_sell_sheet.pdf"
+            },
+            {
+              "page": "https://liton.com/featured-collections1/coloronix-rgb-w-lighting/lumenpole-columns/round-ground-mount/lumenpole-round-bollard-column-6-frosted-lens-rgbw-31-40-59-78-98-118-and-144-height-800lm-2000lm-20w-53w-usa.html",
+              "value": "https://liton.com//media/files/brochures/liton_outdoor_lumenpole_sell_sheet.pdf"
+            },
+            {
+              "page": "https://liton.com/featured-collections1/coloronix-rgb-w-lighting/ceiling/surface-mount/10-round-open-face/10-round-open-face-ceiling-surface-luminaire-usa.html",
+              "value": "https://liton.com//media/files/brochures/liton_outdoor_surface_sconce_sell_sheet.pdf"
+            }
+          ],
+          "label_variants": [
+            "Brochure"
+          ]
+        }
+      ],
+      "coverage": "6/24",
+      "status": "partial",
+      "browser_instructions": "",
+      "verify": "value present and belongs to this product",
+      "pitfalls": [],
+      "not_available_when": ""
+    },
+    "lifecycle": {
+      "routes": [],
+      "coverage": "0/24",
+      "status": "not_found_on_sample",
+      "browser_instructions": "",
+      "verify": "value present and belongs to this product",
+      "pitfalls": [],
+      "not_available_when": ""
+    },
+    "children": {
+      "routes": [],
+      "coverage": "0/24",
+      "status": "not_found_on_sample",
+      "browser_instructions": "",
+      "verify": "every child code has its own row/page (family_explode)",
+      "pitfalls": [],
+      "not_available_when": ""
+    },
+    "etim": {
+      "routes": [],
+      "coverage": "0/24",
+      "status": "not_found_on_sample",
+      "browser_instructions": "",
+      "verify": "value present and belongs to this product",
+      "pitfalls": [],
+      "not_available_when": ""
+    }
+  },
+  "rules": [
+    "Never compose or guess a URL: every value comes from a listed route or the browser instructions.",
+    "A route below 90% of the sample is partial: try the next route, then the browser instructions, then record not_available_when."
+  ],
+  "sample_urls": [
+    "https://liton.com/featured-collections1/coloronix-rgb-w-lighting/wall-mount/4-square-1-direction/4-square-1-direction-wall-mount-ip65-amber-turtle-safe-280lm-14w.html",
+    "https://liton.com/featured-collections1/coloronix-rgb-w-lighting/wall-mount/6-square-2-direction/6-square-2-direction-wall-mount-ip65-2-x-1000lm-2600lm-20w-60w-usa.html",
+    "https://liton.com/ss2-rgbw-120r-special-order.html",
+    "https://liton.com/featured-collections1/coloronix-rgb-w-lighting/wall-mount/4-round-1-direction/4-round-1-direction-wall-mount-ip65-1000lm-1500lm-10w-15w-usa.html",
+    "https://liton.com/featured-collections1/coloronix-rgb-w-lighting/wall-mount/4-square-2-direction/4-square-2-direction-wall-mount-ip65.html",
+    "https://liton.com/featured-collections1/coloronix-rgb-w-lighting/wall-mount/10-round-open-face/10-round-open-face-wall-luminaire.html",
+    "https://liton.com/featured-collections1/coloronix-rgb-w-lighting/lumenpole-columns/round-ground-mount/lumenpole-round-bollard-column-6-frosted-lens-rgbw-31-40-59-78-98-118-and-144-height-800lm-2000lm-20w-53w-usa.html",
+    "https://liton.com/featured-collections1/coloronix-rgb-w-lighting/wall-mount/6-square-1-direction/6-square-1-direction-wall-mount-ip65-1000lm-2600lm-10w-30w.html",
+    "https://liton.com/featured-collections1/coloronix-rgb-w-lighting/wall-mount/4-round-2-direction/4-round-2-direction-wall-mount-ip65-2-x-1000lm-1500lm-20w-30w.html",
+    "https://liton.com/featured-collections1/coloronix-rgb-w-lighting/wall-mount/6-round-1-direction/6-round-1-direction-wall-mount-ip65-1000lm-2600lm-10w-30w-usa.html",
+    "https://liton.com/featured-collections1/coloronix-rgb-w-lighting/wall-mount/6-round-2-direction/6-round-2-direction-wall-mount-ip65-2-x-1000lm-2600lm-20w-60w.html",
+    "https://liton.com/featured-collections1/coloronix-rgb-w-lighting/ceiling/surface-mount/10-round-open-face/10-round-open-face-ceiling-surface-luminaire-usa.html",
+    "https://liton.com/featured-collections1/coloronix-rgb-w-lighting/wall-mount/4-square-1-direction/4-square-1-direction-wall-mount-ip65-1000lm-1500lm-10w-15w.html",
+    "https://liton.com/featured-collections1/coloronix-rgb-w-lighting/wall-mount/6-square-2-direction/6-square-2-direction-wall-mount-ip65-2-x-1000lm-2600lm-20w-60w.html",
+    "https://liton.com/6-recessed-rgbw-downlight-bluetooth-dmx-ir.html",
+    "https://liton.com/featured-collections1/coloronix-rgb-w-lighting/wall-mount/4-round-1-direction/4-round-1-direction-wall-mount-ip65-amber-turtle-safe-200lm-12w.html",
+    "https://liton.com/featured-collections1/coloronix-rgb-w-lighting/wall-mount/4-square-2-direction/4-square-2-direction-wall-mount-ip65-usa.html",
+    "https://liton.com/featured-collections1/coloronix-rgb-w-lighting/wall-mount/10-round-open-face/10-round-open-face-wall-luminaire-usa.html",
+    "https://liton.com/featured-collections1/coloronix-rgb-w-lighting/lumenpole-columns/round-ground-mount/lumenpole-round-bollard-column-6-frosted-lens-rgbw-31-40-59-78-98-118-and-144-height-650lm-1700lm-20w-53w.html",
+    "https://liton.com/featured-collections1/coloronix-rgb-w-lighting/wall-mount/6-square-1-direction/6-square-1-direction-wall-mount-ip65-1000lm-2600lm-10w-30w-usa.html",
+    "https://liton.com/featured-collections1/coloronix-rgb-w-lighting/wall-mount/4-round-2-direction/4-round-2-direction-wall-mount-ip65-2-x-1000lm-1500lm-20w-30w-usa.html",
+    "https://liton.com/featured-collections1/coloronix-rgb-w-lighting/wall-mount/6-round-1-direction/6-round-1-direction-wall-mount-ip65-1000lm-2600lm-10w-30w.html",
+    "https://liton.com/featured-collections1/coloronix-rgb-w-lighting/wall-mount/6-round-2-direction/6-round-2-direction-wall-mount-ip65-2-x-1000lm-2600lm-20w-60w-usa.html",
+    "https://liton.com/featured-collections1/coloronix-rgb-w-lighting/ceiling/surface-mount/10-round-open-face/10-round-open-face-ceiling-surface-luminaire.html",
+    "https://liton.com/featured-collections1/coloronix-rgb-w-lighting/wall-mount/4-square-1-direction/4-square-1-direction-wall-mount-ip65-1000lm-1500lm-10w-15w-usa.html",
+    "https://liton.com/4-recessed-rgbw-downlight-bluetooth-dmx-ir.html",
+    "https://liton.com/featured-collections1/coloronix-rgb-w-lighting/wall-mount/4-round-1-direction/4-round-1-direction-wall-mount-ip65-1000lm-1500lm-10w-15w.html",
+    "https://liton.com/ss2-rgbw-5l-16.html",
+    "https://liton.com/ss3-rgbw-3r.html",
+    "https://liton.com/adjustable-underwater-rgb-6-led-flood-spot-light-30w-650-lumen-30-beam.html"
+  ]
+}

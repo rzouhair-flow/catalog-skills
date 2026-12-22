@@ -1,0 +1,95 @@
+{
+ "site": "https://www.inter-lux.com",
+ "learned": "2026-12-11, interlux ICM agent (sample gap-fill). Rung 2: engine httpx gets Cloudflare 403, all 460 product pages captured in the Playwright MCP browser and replayed from cache (--html-only). WordPress, server HTML; shape copied from manufacturers/estiluz.com (server HTML, read steps only). Walk-through of cached HTML: 20-linear-direct-indirect-suspended, anello, zta-70-bay, ellipse, 3-protools-plus-downlight-round, triedro-table-wall, plus the 30-page survey sample and a label census over all 460 cached pages.",
+ "navigation": {
+  "start": ["https://www.inter-lux.com/products-sitemap.xml", "https://www.inter-lux.com/product-filter/"],
+  "instructions": "Products = /products/<slug>/ links in products-sitemap.xml (459) = the /product-filter/ listing cards (459, JS-built, no pager). Same set.",
+  "not_products": ["/family-category/", "/brands-category/", "/files/", "/literature/", "/photos/", "/wp-content/uploads/"]
+ },
+ "variants": [
+  {
+   "name": "product",
+   "match": {"url": "/products/[^/]+/?$"},
+   "fields": {
+    "name": {
+     "steps": [{"do": "read", "css": "#product_main_image ~ h1, h1"}],
+     "instructions": "H1 at top of the main column (e.g. 'Anello', 'ZTA.70 Bay', '20 Linear Direct – Indirect Suspended'); same as JSON-LD Product.name.",
+     "verify": "equals the <title> before ' - Inter-lux'",
+     "pitfalls": ["Related Products tiles repeat other product names"],
+     "not_available_when": "never seen"
+    },
+    "description": {
+     "steps": [{"do": "read", "css": "#product_main_content h2, #product_main_content p", "all": true}],
+     "instructions": "#product_main_content: H2 summary line then paragraphs/bullets under the main image.",
+     "verify": "value present and belongs to this product",
+     "pitfalls": ["'View ... Flipbook >' H2 link is navigation"],
+     "not_available_when": "rare"
+    },
+    "category": {
+     "steps": [{"do": "read", "css": ".il-product-category", "optional": true}],
+     "instructions": "Not published on the product page: breadcrumb is Home > Products > <name> (site furniture). Categories exist only as listing pages (/downlights/, /cove/...) and /product-filter facets.",
+     "verify": "no value",
+     "pitfalls": [],
+     "not_available_when": "always"
+    },
+    "sku": {
+     "steps": [{"do": "read", "css": ".il-product-sku", "optional": true}],
+     "instructions": "Not published: no orderable or model code on any page (JSON-LD Product has no sku/mpn; H1 = series name). Ordering codes only in the 'Spec Page' PDF ordering table; IES file labels ('20LDI IES') are file names, never proof. Never compose.",
+     "verify": "no value",
+     "pitfalls": ["'add QS in front of part number' text on Archiline pages prints no code"],
+     "not_available_when": "always",
+     "sku_kind": "not published"
+    },
+    "image": {
+     "steps": [{"do": "read", "css": "#product_main_image img, meta[property=\"og:image\"]", "attr": "src", "all": true}],
+     "instructions": "Main slider #product_main_image (first img = primary, /wp-content/uploads/...). Record URLs only.",
+     "verify": "URL under /wp-content/uploads/",
+     "pitfalls": ["BAA-BABA flag and award logos inside #product_main_content are badges, not product photos", "gallery tab images are project photos"],
+     "not_available_when": "never seen"
+    },
+    "specs": {
+     "steps": [{"do": "read", "css": "#product_main_content li", "all": true}],
+     "instructions": "No label/value table; feature bullets under the description (efficacy, CRI, L70, listings, warranty). Full data in the Spec Page PDF.",
+     "verify": "contains lm/W, K, CRI or listing values",
+     "pitfalls": ["Related Products strip (div.product_related_product_image) is not specs"],
+     "not_available_when": "~half of pages: paragraph-only description"
+    },
+    "spec_sheet": {
+     "steps": [{"do": "read", "css": ".specify-inner > ul:first-of-type a[href], .learnmore-inner a[href]", "attr": "href"}],
+     "instructions": "Tab 'Specify': first row, label 'Spec Page' (or 'Static White Spec Page', or the model name on distributed-brand pages e.g. 'Ellipse', 'Galassia Wall Single'). PDF under /wp-content/uploads/. Fallback: 'Catalogs' tab. Links only.",
+     "verify": "PDF name carries the product name",
+     "pitfalls": ["later Specify rows 'LED Specifications', 'Emergency Constant Current', 'Driver Information' are shared generic PDFs", "triedro-table-wall lists 'Instructions' first"],
+     "not_available_when": "2/460 pages have no Specify documents (circolo-selection, xenia-recessed-blade-2)"
+    },
+    "photometry": {
+     "steps": [{"do": "read", "css": ".specify-inner > ul:has(li.grid-li:-soup-contains(\"Photometry\")) a[href]", "attr": "href", "all": true}],
+     "instructions": "Tab 'Specify': row labelled 'Photometry' (or 'Photometry & Wiring').",
+     "verify": "PDF name carries 'Photometry'",
+     "pitfalls": [],
+     "not_available_when": "~70% of pages"
+    },
+    "installation": {
+     "steps": [{"do": "read", "css": ".installation-inner a[href]", "attr": "href", "all": true}],
+     "instructions": "Tab 'Installation': rows 'Instructions', 'Installation Instructions', 'Plaster/Bezel/Grid Trim Instructions'.",
+     "verify": "value present and belongs to this product",
+     "pitfalls": ["'LED Specifications' and 'Drivers / Wiring Diagrams' rows repeat here and are generic"],
+     "not_available_when": "~12% of pages"
+    },
+    "drawing_cad": {
+     "steps": [{"do": "read", "css": ".iesfiles-inner a[href]", "attr": "href", "all": true}],
+     "instructions": "Tab 'IES / 3D Drawings': IES zip and REVIT zip links (labels like '20LDI IES', '20LDI SXX REVIT').",
+     "verify": "zip under /wp-content/uploads/",
+     "pitfalls": [],
+     "not_available_when": "~23% of pages"
+    },
+    "catalog": {
+     "steps": [{"do": "read", "css": ".learnmore-inner a[href]", "attr": "href", "all": true}],
+     "instructions": "Tab 'Catalogs': 'Catalog' / '<Family> Brochure' PDFs.",
+     "verify": "value present",
+     "pitfalls": [],
+     "not_available_when": "~66% of pages"
+    }
+   }
+  }
+ ]
+}

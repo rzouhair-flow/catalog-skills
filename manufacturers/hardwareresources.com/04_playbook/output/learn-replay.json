@@ -1,0 +1,128 @@
+{
+ "report": {
+  "site": "https://www.hardwareresources.com",
+  "pages": 1,
+  "unmatched_pages": [],
+  "variants": {
+   "product": {
+    "pages": 1,
+    "fields": {
+     "name": "1/1",
+     "sku": "1/1",
+     "image": "1/1",
+     "description": "0/1",
+     "specs": "1/1",
+     "spec_sheet": "0/1",
+     "install_guide": "0/1",
+     "certificates": "0/1",
+     "resources": "1/1"
+    }
+   }
+  },
+  "failing": {
+   "product.description": [
+    {
+     "page": "https://www.hardwareresources.com/l-10mm-rgb-tttc.html",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    }
+   ],
+   "product.spec_sheet": [
+    {
+     "page": "https://www.hardwareresources.com/l-10mm-rgb-tttc.html",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    }
+   ],
+   "product.install_guide": [
+    {
+     "page": "https://www.hardwareresources.com/l-10mm-rgb-tttc.html",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    }
+   ],
+   "product.certificates": [
+    {
+     "page": "https://www.hardwareresources.com/l-10mm-rgb-tttc.html",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    }
+   ]
+  },
+  "missing_instructions": [],
+  "html_only": true,
+  "page_and_robots_requests": 0,
+  "stopped": "",
+  "unattempted": 0,
+  "families": {},
+  "parts_with_parent": 0,
+  "spec_sources": {
+   "none": 1
+  }
+ },
+ "results": [
+  {
+   "url": "https://www.hardwareresources.com/l-10mm-rgb-tttc.html",
+   "variant": "product",
+   "children_kind": null,
+   "fields": {
+    "name": [
+     "RGB 10mm 4-pin Tape-To-Tape Connector"
+    ],
+    "sku": [
+     "L-10MM-RGB-TTTC"
+    ],
+    "image": [
+     "https://www.hardwareresources.com/media/catalog/product/L/-/L-10MM-RGB-TTTC_0_ae03b1.jpg?width=265&height=265&canvas=265,265&quality=80&bg-color=255,255,255&fit=bounds"
+    ],
+    "description": [],
+    "specs": [
+     "Item Number L-10MM-RGB-TTTC",
+     "Sold By Each",
+     "Finish Clear",
+     "Environment Dry",
+     "Operating Temperature -4°F to 140°F (-20°C to 60°C)"
+    ],
+    "spec_sheet": [],
+    "install_guide": [],
+    "certificates": [],
+    "resources": [
+     "https://images.salsify.com/image/upload/s--inXJNqI5--/onihdoelnyvjfunbkskr.pdf"
+    ]
+   },
+   "trace": {
+    "name": [
+     "read ok"
+    ],
+    "sku": [
+     "read ok"
+    ],
+    "image": [
+     "read ok"
+    ],
+    "description": [
+     "read FAIL no matching HTML value"
+    ],
+    "specs": [
+     "read ok"
+    ],
+    "spec_sheet": [
+     "read FAIL no matching HTML value"
+    ],
+    "install_guide": [
+     "read FAIL no matching HTML value"
+    ],
+    "certificates": [
+     "read FAIL no matching HTML value"
+    ],
+    "resources": [
+     "read ok"
+    ]
+   }
+  }
+ ]
+}

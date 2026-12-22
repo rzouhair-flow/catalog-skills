@@ -1,0 +1,251 @@
+{
+  "site": "https://www.jlc-tech.com",
+  "surveyed": "2026-12-11",
+  "sample_size": 10,
+  "fetch_failures": {},
+  "product_url_marker": "",
+  "page_kinds": {
+    "product": 10
+  },
+  "not_product_pages": {
+    "https://www.jlc-tech.com/teralyte-1/": "other",
+    "https://www.jlc-tech.com/teralyte-2/": "other"
+  },
+  "family_pages": {
+    "count": 0,
+    "of": 8,
+    "examples": {}
+  },
+  "page_type": "server_html",
+  "document_sections_seen": [],
+  "site_furniture_documents": [
+    "https://www.jlc-tech.com/wp-content/uploads/2022/08/940_T_BAR_LED1.pdf"
+  ],
+  "site_furniture_routes": [],
+  "fields": {
+    "sku": {
+      "routes": [
+        {
+          "type": "css",
+          "how": "meta[property=\"og:title\"]@content",
+          "proof": "",
+          "status": "proven",
+          "examples": [],
+          "hand": true
+        }
+      ],
+      "coverage": "10/10",
+      "status": "proven",
+      "browser_instructions": "No orderable code on pages: the product series name is the code (T-BAR LED, T-BAR ECO DC, GEMINI 4\"); ordering grammar is in the 'Spec Sheet' (Product-Order-Spec PDF).",
+      "verify": "value present and belongs to this product",
+      "pitfalls": [
+        "series code, not an orderable part"
+      ],
+      "not_available_when": "",
+      "sku_kind": "series"
+    },
+    "name": {
+      "routes": [
+        {
+          "type": "css",
+          "how": "meta[property=\"og:title\"]@content",
+          "proof": "",
+          "status": "proven",
+          "examples": [],
+          "hand": true
+        }
+      ],
+      "coverage": "10/10",
+      "status": "proven",
+      "browser_instructions": "Page title (og:title) before ' - JLC-Tech' (T-BAR LED, GEMINI 4\", Drivers ...); the visible h2.page-title often reads 'default-page-title-block' (theme placeholder).",
+      "verify": "value present and belongs to this product",
+      "pitfalls": [
+        "h2.page-title is a placeholder on most product pages"
+      ],
+      "not_available_when": ""
+    },
+    "category": {
+      "routes": [],
+      "coverage": "0/10",
+      "status": "not_published",
+      "browser_instructions": "Category is only the home mega-menu group (T-Grid / Slot / Perimeter / Gypsum / Specialty / Data Center Integration, Drivers and Controls, Battery Backup Kits); product pages show only breadcrumb JLC-Tech > <product>.",
+      "verify": "",
+      "pitfalls": [],
+      "not_available_when": "all pages"
+    },
+    "image": {
+      "routes": [
+        {
+          "type": "css",
+          "how": "meta[property=\"og:image\"]@content",
+          "proof": "8/8",
+          "status": "proven",
+          "examples": [
+            {
+              "page": "https://www.jlc-tech.com/sorella/",
+              "value": "https://www.jlc-tech.com/wp-content/uploads/2026/03/Sorella_Diffusing-Lens-Button_2.jpg"
+            },
+            {
+              "page": "https://www.jlc-tech.com/t-bar-up/",
+              "value": "https://www.jlc-tech.com/wp-content/uploads/2026/04/t-bar-up-new-tile-3.png"
+            },
+            {
+              "page": "https://www.jlc-tech.com/gemini-1/",
+              "value": "https://www.jlc-tech.com/wp-content/uploads/2026/10/Gemini-1-From-Below-1-new-1.jpg"
+            }
+          ]
+        }
+      ],
+      "coverage": "8/8",
+      "status": "proven",
+      "browser_instructions": "",
+      "verify": "a product photo URL, not a logo or placeholder",
+      "pitfalls": [],
+      "not_available_when": ""
+    },
+    "specs": {
+      "routes": [],
+      "coverage": "0/8",
+      "status": "not_found_on_sample",
+      "browser_instructions": "",
+      "verify": "value present and belongs to this product",
+      "pitfalls": [],
+      "not_available_when": ""
+    },
+    "spec_sheet": {
+      "routes": [
+        {
+          "type": "css",
+          "how": "a.product-download-button:-soup-contains(\"Spec Sheet\")@href",
+          "proof": "",
+          "status": "proven",
+          "examples": [],
+          "hand": true
+        }
+      ],
+      "coverage": "10/10",
+      "status": "proven",
+      "browser_instructions": "Downloads block: button 'Spec Sheet' (…_Product-Order-Spec….pdf; drivers/battery kits: …Order-Spec / …spec….pdf).",
+      "verify": "value present and belongs to this product",
+      "pitfalls": [
+        "'Health Product Declaration' PDF on every page is the same T-BAR LED HPD (site furniture)"
+      ],
+      "not_available_when": ""
+    },
+    "installation": {
+      "routes": [
+        {
+          "type": "css",
+          "how": "a[href$=\".pdf\"][href*=\"nstruction\" i], a[href$=\".pdf\"][href*=\"nstallation\" i]@href",
+          "proof": "",
+          "status": "proven",
+          "examples": [],
+          "hand": true
+        }
+      ],
+      "coverage": "9/10",
+      "status": "proven",
+      "browser_instructions": "Downloads block, 'Installation Instructions': buttons Armstrong / Universal / Grid Ceiling / Flange Trim / 100W ... (instruction PDFs).",
+      "verify": "value present and belongs to this product",
+      "pitfalls": [],
+      "not_available_when": ""
+    },
+    "manual": {
+      "routes": [],
+      "coverage": "0/8",
+      "status": "not_found_on_sample",
+      "browser_instructions": "",
+      "verify": "value present and belongs to this product",
+      "pitfalls": [],
+      "not_available_when": ""
+    },
+    "drawing_cad": {
+      "routes": [
+        {
+          "type": "css",
+          "how": "a.product-download-button:-soup-contains(\"Revit\")@href",
+          "proof": "",
+          "status": "partial",
+          "examples": [],
+          "hand": true
+        }
+      ],
+      "coverage": "7/10",
+      "status": "partial",
+      "browser_instructions": "Downloads block: button 'Revit Files' (…REVIT-FAMILY.zip). Record URL only.",
+      "verify": "value present and belongs to this product",
+      "pitfalls": [],
+      "not_available_when": "drivers, kits, T-BAR RGBW/X-Series/STAX, TERALyte 1 (8/22)"
+    },
+    "certificate": {
+      "routes": [],
+      "coverage": "0/8",
+      "status": "not_found_on_sample",
+      "browser_instructions": "",
+      "verify": "value present and belongs to this product",
+      "pitfalls": [],
+      "not_available_when": ""
+    },
+    "sds": {
+      "routes": [],
+      "coverage": "0/8",
+      "status": "not_found_on_sample",
+      "browser_instructions": "",
+      "verify": "value present and belongs to this product",
+      "pitfalls": [],
+      "not_available_when": ""
+    },
+    "catalog": {
+      "routes": [],
+      "coverage": "0/8",
+      "status": "not_found_on_sample",
+      "browser_instructions": "",
+      "verify": "value present and belongs to this product",
+      "pitfalls": [],
+      "not_available_when": ""
+    },
+    "lifecycle": {
+      "routes": [],
+      "coverage": "0/8",
+      "status": "not_found_on_sample",
+      "browser_instructions": "",
+      "verify": "value present and belongs to this product",
+      "pitfalls": [],
+      "not_available_when": ""
+    },
+    "children": {
+      "routes": [],
+      "coverage": "0/8",
+      "status": "not_found_on_sample",
+      "browser_instructions": "",
+      "verify": "every child code has its own row/page (family_explode)",
+      "pitfalls": [],
+      "not_available_when": ""
+    },
+    "etim": {
+      "routes": [],
+      "coverage": "0/8",
+      "status": "not_found_on_sample",
+      "browser_instructions": "",
+      "verify": "value present and belongs to this product",
+      "pitfalls": [],
+      "not_available_when": ""
+    }
+  },
+  "rules": [
+    "Never compose or guess a URL: every value comes from a listed route or the browser instructions.",
+    "A route below 90% of the sample is partial: try the next route, then the browser instructions, then record not_available_when."
+  ],
+  "sample_urls": [
+    "https://www.jlc-tech.com/sorella/",
+    "https://www.jlc-tech.com/t-bar-up/",
+    "https://www.jlc-tech.com/gemini-1/",
+    "https://www.jlc-tech.com/teralyte-1/",
+    "https://www.jlc-tech.com/t-bar-stax/",
+    "https://www.jlc-tech.com/giro/",
+    "https://www.jlc-tech.com/gemini-2/",
+    "https://www.jlc-tech.com/t-bar-eco-dc/",
+    "https://www.jlc-tech.com/t-bar-led-x-series/",
+    "https://www.jlc-tech.com/teralyte-2/"
+  ]
+}

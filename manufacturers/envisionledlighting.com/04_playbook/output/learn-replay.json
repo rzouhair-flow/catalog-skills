@@ -1,0 +1,675 @@
+{
+ "report": {
+  "site": "https://www.envisionledlighting.com",
+  "pages": 7,
+  "unmatched_pages": [],
+  "variants": {
+   "product": {
+    "pages": 7,
+    "fields": {
+     "sku": "7/7",
+     "name": "7/7",
+     "category": "7/7",
+     "description": "0/7",
+     "image": "7/7",
+     "specs": "7/7",
+     "spec_sheet": "3/7",
+     "installation": "2/7",
+     "certificate": "0/7",
+     "photometry": "0/7"
+    }
+   }
+  },
+  "failing": {
+   "product.description": [
+    {
+     "page": "https://www.envisionledlighting.com/products/2-up-light",
+     "trace": [
+      "read FAIL no matching JSON value"
+     ]
+    },
+    {
+     "page": "https://www.envisionledlighting.com/products/2-uplight-ledrrr",
+     "trace": [
+      "read FAIL no matching JSON value"
+     ]
+    },
+    {
+     "page": "https://www.envisionledlighting.com/products/20d-optic-led-sqm",
+     "trace": [
+      "read FAIL no matching JSON value"
+     ]
+    }
+   ],
+   "product.installation": [
+    {
+     "page": "https://www.envisionledlighting.com/products/2-up-light",
+     "trace": [
+      "read FAIL no matching JSON value"
+     ]
+    },
+    {
+     "page": "https://www.envisionledlighting.com/products/20d-optic-led-sqm",
+     "trace": [
+      "read FAIL no matching JSON value"
+     ]
+    },
+    {
+     "page": "https://www.envisionledlighting.com/products/24d-optic-led-dljbx-6rg",
+     "trace": [
+      "read FAIL no matching JSON value"
+     ]
+    }
+   ],
+   "product.certificate": [
+    {
+     "page": "https://www.envisionledlighting.com/products/2-up-light",
+     "trace": [
+      "read FAIL no matching JSON value"
+     ]
+    },
+    {
+     "page": "https://www.envisionledlighting.com/products/2-uplight-ledrrr",
+     "trace": [
+      "read FAIL no matching JSON value"
+     ]
+    },
+    {
+     "page": "https://www.envisionledlighting.com/products/20d-optic-led-sqm",
+     "trace": [
+      "read FAIL no matching JSON value"
+     ]
+    }
+   ],
+   "product.photometry": [
+    {
+     "page": "https://www.envisionledlighting.com/products/2-up-light",
+     "trace": [
+      "read FAIL no matching JSON value"
+     ]
+    },
+    {
+     "page": "https://www.envisionledlighting.com/products/2-uplight-ledrrr",
+     "trace": [
+      "read FAIL no matching JSON value"
+     ]
+    },
+    {
+     "page": "https://www.envisionledlighting.com/products/20d-optic-led-sqm",
+     "trace": [
+      "read FAIL no matching JSON value"
+     ]
+    }
+   ],
+   "product.spec_sheet": [
+    {
+     "page": "https://www.envisionledlighting.com/products/20d-optic-led-sqm",
+     "trace": [
+      "read FAIL no matching JSON value"
+     ]
+    },
+    {
+     "page": "https://www.envisionledlighting.com/products/24d-optic-led-dljbx-6rg",
+     "trace": [
+      "read FAIL no matching JSON value"
+     ]
+    },
+    {
+     "page": "https://www.envisionledlighting.com/products/24v-electronic-transformer",
+     "trace": [
+      "read FAIL no matching JSON value"
+     ]
+    }
+   ]
+  },
+  "missing_instructions": [],
+  "html_only": true,
+  "page_and_robots_requests": 0,
+  "stopped": "",
+  "unattempted": 0,
+  "families": {},
+  "parts_with_parent": 0,
+  "spec_sources": {
+   "linked_spec_sheet_unproven": 3,
+   "none": 4
+  }
+ },
+ "results": [
+  {
+   "url": "https://www.envisionledlighting.com/products/2-up-light",
+   "variant": "product",
+   "children_kind": null,
+   "fields": {
+    "sku": [
+     "ALIN-2FT-UL-5CCT"
+    ],
+    "name": [
+     "2' LED Up Light"
+    ],
+    "category": [
+     "Components "
+    ],
+    "description": [],
+    "image": [
+     "https://www.datocms-assets.com/65469/1779463107-alin-1ft-ul-5cct.jpg?auto=format&fit=crop&w=100"
+    ],
+    "specs": [
+     "Watts: 2.5W/4W/5W",
+     "2.5W/4W/5W",
+     "Lumens: 600/480/300",
+     "600/480/300",
+     "Voltage: 120-277V",
+     "120-277V",
+     "Dimming: 0-10V",
+     "0-10V",
+     "IP Rating: Wet Location",
+     "Wet Location",
+     "Beam: N/A",
+     "N/A",
+     "CRI: N/A",
+     "CCT: 5CCT/50k/40k/35k/30k/27k",
+     "5CCT/50k/40k/35k/30k/27k",
+     "Warranty: N/A",
+     "Size: 2'",
+     "2'"
+    ],
+    "spec_sheet": [
+     "https://www.datocms-assets.com/65469/1779464149-led-alin2-fl-v3.pdf"
+    ],
+    "installation": [],
+    "certificate": [],
+    "photometry": []
+   },
+   "trace": {
+    "sku": [
+     "read ok"
+    ],
+    "name": [
+     "read ok"
+    ],
+    "category": [
+     "read ok"
+    ],
+    "description": [
+     "read FAIL no matching JSON value"
+    ],
+    "image": [
+     "read ok"
+    ],
+    "specs": [
+     "read ok"
+    ],
+    "spec_sheet": [
+     "read ok"
+    ],
+    "installation": [
+     "read FAIL no matching JSON value"
+    ],
+    "certificate": [
+     "read FAIL no matching JSON value"
+    ],
+    "photometry": [
+     "read FAIL no matching JSON value"
+    ]
+   },
+   "spec_source": {
+    "source": "linked_spec_sheet_unproven",
+    "url": "https://www.datocms-assets.com/65469/1779464149-led-alin2-fl-v3.pdf"
+   }
+  },
+  {
+   "url": "https://www.envisionledlighting.com/products/2-uplight-ledrrr",
+   "variant": "product",
+   "children_kind": null,
+   "fields": {
+    "sku": [
+     "ALIN-4FT-UL-5CCT"
+    ],
+    "name": [
+     "4' UpLight LED"
+    ],
+    "category": [
+     "Indoor Lighting"
+    ],
+    "description": [],
+    "image": [
+     "https://www.datocms-assets.com/65469/1708466590-alin-4ft-ul-5cct_01.jpg?auto=format&fit=crop&w=100"
+    ],
+    "specs": [
+     "Watts: 10W/7.5W/5W",
+     "10W/7.5W/5W",
+     "Lumens: 1,200/900/600",
+     "1,200/900/600",
+     "Voltage: 120-277V",
+     "120-277V",
+     "Dimming: 0-10V",
+     "0-10V",
+     "IP Rating: Damp Location",
+     "Damp Location",
+     "Beam: 130°",
+     "130°",
+     "CRI: >80",
+     ">80",
+     "CCT: 5CCT/50k/40k/35k/30k/27k",
+     "5CCT/50k/40k/35k/30k/27k",
+     "Warranty: 5 Year Limited Warranty",
+     "5 Year Limited Warranty"
+    ],
+    "spec_sheet": [
+     "https://www.datocms-assets.com/65469/1754411354-led-alin2-2.pdf"
+    ],
+    "installation": [
+     "https://www.datocms-assets.com/65469/1780692412-alin2-fl-linear-light-installation-instructions_v3.pdf"
+    ],
+    "certificate": [],
+    "photometry": []
+   },
+   "trace": {
+    "sku": [
+     "read ok"
+    ],
+    "name": [
+     "read ok"
+    ],
+    "category": [
+     "read ok"
+    ],
+    "description": [
+     "read FAIL no matching JSON value"
+    ],
+    "image": [
+     "read ok"
+    ],
+    "specs": [
+     "read ok"
+    ],
+    "spec_sheet": [
+     "read ok"
+    ],
+    "installation": [
+     "read ok"
+    ],
+    "certificate": [
+     "read FAIL no matching JSON value"
+    ],
+    "photometry": [
+     "read FAIL no matching JSON value"
+    ]
+   },
+   "spec_source": {
+    "source": "linked_spec_sheet_unproven",
+    "url": "https://www.datocms-assets.com/65469/1754411354-led-alin2-2.pdf"
+   }
+  },
+  {
+   "url": "https://www.envisionledlighting.com/products/20d-optic-led-sqm",
+   "variant": "product",
+   "children_kind": null,
+   "fields": {
+    "sku": [
+     "OPTIC-50X26-20D"
+    ],
+    "name": [
+     "20D Optic: LED-SQM"
+    ],
+    "category": [
+     "Optic Lens"
+    ],
+    "description": [],
+    "image": [
+     "https://www.datocms-assets.com/65469/1706740391-optic-50x26-20d_01.jpg?auto=format&fit=crop&w=100"
+    ],
+    "specs": [
+     "Watts: 0W",
+     "0W",
+     "Lumens: N/A",
+     "N/A",
+     "Voltage: N/A",
+     "Dimming: N/A",
+     "IP Rating: N/A",
+     "Beam: N/A",
+     "CRI: N/A",
+     "Finish: N/A"
+    ],
+    "spec_sheet": [],
+    "installation": [],
+    "certificate": [],
+    "photometry": []
+   },
+   "trace": {
+    "sku": [
+     "read ok"
+    ],
+    "name": [
+     "read ok"
+    ],
+    "category": [
+     "read ok"
+    ],
+    "description": [
+     "read FAIL no matching JSON value"
+    ],
+    "image": [
+     "read ok"
+    ],
+    "specs": [
+     "read ok"
+    ],
+    "spec_sheet": [
+     "read FAIL no matching JSON value"
+    ],
+    "installation": [
+     "read FAIL no matching JSON value"
+    ],
+    "certificate": [
+     "read FAIL no matching JSON value"
+    ],
+    "photometry": [
+     "read FAIL no matching JSON value"
+    ]
+   }
+  },
+  {
+   "url": "https://www.envisionledlighting.com/products/24d-optic-led-dljbx-6rg",
+   "variant": "product",
+   "children_kind": null,
+   "fields": {
+    "sku": [
+     "OPTIC-90X25-24D"
+    ],
+    "name": [
+     "24D Optic: LED-DLJBX-6RG"
+    ],
+    "category": [
+     "Optic Lens"
+    ],
+    "description": [],
+    "image": [
+     "https://www.datocms-assets.com/65469/1706740783-optic-90x25-24d_01.jpg?auto=format&fit=crop&w=100"
+    ],
+    "specs": [
+     "Watts: 0W",
+     "0W",
+     "Lumens: N/A",
+     "N/A",
+     "Voltage: N/A",
+     "Dimming: N/A",
+     "IP Rating: N/A",
+     "Beam: N/A",
+     "CRI: N/A",
+     "Finish: N/A"
+    ],
+    "spec_sheet": [],
+    "installation": [],
+    "certificate": [],
+    "photometry": []
+   },
+   "trace": {
+    "sku": [
+     "read ok"
+    ],
+    "name": [
+     "read ok"
+    ],
+    "category": [
+     "read ok"
+    ],
+    "description": [
+     "read FAIL no matching JSON value"
+    ],
+    "image": [
+     "read ok"
+    ],
+    "specs": [
+     "read ok"
+    ],
+    "spec_sheet": [
+     "read FAIL no matching JSON value"
+    ],
+    "installation": [
+     "read FAIL no matching JSON value"
+    ],
+    "certificate": [
+     "read FAIL no matching JSON value"
+    ],
+    "photometry": [
+     "read FAIL no matching JSON value"
+    ]
+   }
+  },
+  {
+   "url": "https://www.envisionledlighting.com/products/24v-electronic-transformer",
+   "variant": "product",
+   "children_kind": null,
+   "fields": {
+    "sku": [
+     "LPV-60W-24V"
+    ],
+    "name": [
+     "24V Electronic Transformer"
+    ],
+    "category": [
+     "Striplights"
+    ],
+    "description": [],
+    "image": [
+     "https://www.datocms-assets.com/65469/1656118041-lpv-60w-24v.jpg?auto=format&fit=crop&w=100"
+    ],
+    "specs": [
+     "Watts: 60W",
+     "60W",
+     "Lumens: N/A",
+     "N/A",
+     "Voltage: 12V DC",
+     "12V DC",
+     "Dimming: Triac",
+     "Triac",
+     "IP Rating: N/A",
+     "Beam: N/A",
+     "CRI: N/A",
+     "Finish: N/A",
+     "CCT: N/A",
+     "Warranty: 3 Year Limited Warranty",
+     "3 Year Limited Warranty"
+    ],
+    "spec_sheet": [],
+    "installation": [],
+    "certificate": [],
+    "photometry": []
+   },
+   "trace": {
+    "sku": [
+     "read ok"
+    ],
+    "name": [
+     "read ok"
+    ],
+    "category": [
+     "read ok"
+    ],
+    "description": [
+     "read FAIL no matching JSON value"
+    ],
+    "image": [
+     "read ok"
+    ],
+    "specs": [
+     "read ok"
+    ],
+    "spec_sheet": [
+     "read FAIL no matching JSON value"
+    ],
+    "installation": [
+     "read FAIL no matching JSON value"
+    ],
+    "certificate": [
+     "read FAIL no matching JSON value"
+    ],
+    "photometry": [
+     "read FAIL no matching JSON value"
+    ]
+   }
+  },
+  {
+   "url": "https://www.envisionledlighting.com/products/2x4-surface-mount-kit-3-height-for-all-panels-and-troffers",
+   "variant": "product",
+   "children_kind": null,
+   "fields": {
+    "sku": [
+     "2X4-SM-3"
+    ],
+    "name": [
+     "2x4 Surface Mount Kit 3\" Height for all panels and troffers"
+    ],
+    "category": [
+     "Components"
+    ],
+    "description": [],
+    "image": [
+     "https://www.datocms-assets.com/65469/1750360365-2x4-sm-3.jpg?auto=format&fit=crop&w=100"
+    ],
+    "specs": [
+     "Watts: 0W",
+     "0W",
+     "Lumens: N/A",
+     "N/A",
+     "Voltage: N/A",
+     "Dimming: N/A",
+     "IP Rating: N/A",
+     "Beam: N/A",
+     "Finish: White",
+     "White",
+     "CCT: N/A",
+     "Warranty: 5 Year Limited Warranty",
+     "5 Year Limited Warranty",
+     "Size: 2x4",
+     "2x4"
+    ],
+    "spec_sheet": [
+     "https://www.datocms-assets.com/65469/1692651064-led_pnl.pdf"
+    ],
+    "installation": [],
+    "certificate": [],
+    "photometry": []
+   },
+   "trace": {
+    "sku": [
+     "read ok"
+    ],
+    "name": [
+     "read ok"
+    ],
+    "category": [
+     "read ok"
+    ],
+    "description": [
+     "read FAIL no matching JSON value"
+    ],
+    "image": [
+     "read ok"
+    ],
+    "specs": [
+     "read ok"
+    ],
+    "spec_sheet": [
+     "read ok"
+    ],
+    "installation": [
+     "read FAIL no matching JSON value"
+    ],
+    "certificate": [
+     "read FAIL no matching JSON value"
+    ],
+    "photometry": [
+     "read FAIL no matching JSON value"
+    ]
+   },
+   "spec_source": {
+    "source": "linked_spec_sheet_unproven",
+    "url": "https://www.datocms-assets.com/65469/1692651064-led_pnl.pdf"
+   }
+  },
+  {
+   "url": "https://www.envisionledlighting.com/products/3-gimbal-downlight-snaptrim-line-duplicate1212112",
+   "variant": "product",
+   "children_kind": null,
+   "fields": {
+    "sku": [
+     "LED-DLJBX-ADJ-3-8W-40K-WH"
+    ],
+    "name": [
+     "3\" Gimbal Downlight: SnapTrim-Line (duplicate)"
+    ],
+    "category": [
+     "Final Production"
+    ],
+    "description": [],
+    "image": [
+     "https://www.datocms-assets.com/65469/1687823651-led-dljbx-adj-3-6w-3wd-wh-r_01.jpg?auto=format&fit=crop&w=100"
+    ],
+    "specs": [
+     "Watts: 8W",
+     "8W",
+     "Lumens: 600",
+     "600",
+     "Voltage: 120v",
+     "120v",
+     "Dimming: Triac",
+     "Triac",
+     "IP Rating: Wet Location",
+     "Wet Location",
+     "Beam: 38°",
+     "38°",
+     "CRI: >90",
+     ">90",
+     "Finish: White",
+     "White",
+     "CCT: 4000k",
+     "4000k",
+     "Warranty: 5 Year Limited Warranty",
+     "5 Year Limited Warranty",
+     "Size: 3\"",
+     "3\""
+    ],
+    "spec_sheet": [],
+    "installation": [
+     "https://www.datocms-assets.com/65469/1651011245-led-dljbx-adj-3-8w_instructions.pdf"
+    ],
+    "certificate": [],
+    "photometry": []
+   },
+   "trace": {
+    "sku": [
+     "read ok"
+    ],
+    "name": [
+     "read ok"
+    ],
+    "category": [
+     "read ok"
+    ],
+    "description": [
+     "read FAIL no matching JSON value"
+    ],
+    "image": [
+     "read ok"
+    ],
+    "specs": [
+     "read ok"
+    ],
+    "spec_sheet": [
+     "read FAIL no matching JSON value"
+    ],
+    "installation": [
+     "read ok"
+    ],
+    "certificate": [
+     "read FAIL no matching JSON value"
+    ],
+    "photometry": [
+     "read FAIL no matching JSON value"
+    ]
+   }
+  }
+ ]
+}

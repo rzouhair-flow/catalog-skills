@@ -1,0 +1,1 @@
+pass (no sitemap; catalog L&E = 22 series pages -> listing endpoint ps=2000: 1082 product URLs (unique URL key 1082, unique sku 1082), 72 subcategories; series totals = sum of subcategory counts checked on Cameo/Dimmers 17 and Zum-Outdoor 0; lighting-ref-urls.txt = 1082)

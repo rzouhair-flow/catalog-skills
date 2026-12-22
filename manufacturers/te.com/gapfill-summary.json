@@ -1,0 +1,19 @@
+{
+ "host": "te.com",
+ "gap_urls": 199536,
+ "loaded": 18033,
+ "filled_urls": {
+  "image": 38,
+  "spec": 1797,
+  "desc": 859,
+  "cls": 0,
+  "feat": 16417
+ },
+ "filled_products": {
+  "image": 38,
+  "spec": 1797,
+  "desc": 859,
+  "cls": 0,
+  "feat": 16417
+ }
+}

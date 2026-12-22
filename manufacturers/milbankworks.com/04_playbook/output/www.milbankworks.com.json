@@ -1,0 +1,163 @@
+{
+ "site": "https://www.milbankworks.com",
+ "learned": "2026-12-11 sample visible Playwright; product templates learned from https://www.milbankworks.com/products/catalog/U4664-X-8502, https://www.milbankworks.com/products/catalog/U4664-X-8507, https://www.milbankworks.com/products/catalog/U6585-X-2-200-K3L, https://www.milbankworks.com/products/catalog/U5882-X-2-200-KK-K3-DPL, https://www.milbankworks.com/products/catalog/U5883-X-KK-K1",
+ "navigation": {
+  "start": [
+   "https://www.milbankworks.com/products"
+  ],
+  "product_links": {
+   "do": "read",
+   "css": "a[href*=\"/products/catalog/\"]",
+   "attr": "href",
+   "all": true
+  },
+  "instructions": "Use the public Product Finder to search a REF SKU or its documented series. Read each catalog link. Use Load More until all scoped product results are visible. Verify the exact SKU in the detail heading.",
+  "not_products": [
+   "/getmedia/",
+   "/about/",
+   "/resources/"
+  ]
+ },
+ "variants": [
+  {
+   "name": "catalog detail",
+   "match": {
+    "url": "/products/catalog/",
+    "css": ".product-detail h1"
+   },
+   "fields": {
+    "sku": {
+     "instructions": "Read the exact orderable code in the detail H1. Preserve / and -.",
+     "steps": [
+      {
+       "do": "read",
+       "css": ".product-detail h1"
+      }
+     ]
+    },
+    "name": {
+     "instructions": "Read the description paragraph directly above Specifications.",
+     "steps": [
+      {
+       "do": "read",
+       "css": ".product-detail__text > p"
+      }
+     ]
+    },
+    "category": {
+     "instructions": "Read Application in the Specifications table.",
+     "steps": [
+      {
+       "do": "read",
+       "css": ".product-detail table tr:has(> td:first-child:-soup-contains-own(\"Application\")) > td:nth-child(2)"
+      }
+     ]
+    },
+    "specs": {
+     "instructions": "Read every row of Specifications as the shown label and value.",
+     "steps": [
+      {
+       "do": "read",
+       "css": ".product-detail__text table tbody tr",
+       "all": true
+      }
+     ]
+    },
+    "image": {
+     "instructions": "Read a product gallery image. Ignore the sitewide Open Graph logo.",
+     "steps": [
+      {
+       "do": "read",
+       "css": ".product-detail__image img[src^=\"/datasyncimg/\"]:not([src*=\"placeholder\"])",
+       "attr": "src"
+      }
+     ]
+    },
+    "spec_sheet": {
+     "instructions": "Use the direct Download PDF link beneath the product image. If href is #, the control opens Print and there is no direct sheet link.",
+     "steps": [
+      {
+       "do": "read",
+       "css": ".product-detail a.product-detail__button--pdf[href^=\"/specsheets/\"]",
+       "attr": "href"
+      }
+     ]
+    },
+    "catalog": {
+     "instructions": "Record the regional links under Appears In as catalogs.",
+     "steps": [
+      {
+       "do": "read",
+       "css": ".product-detail .appears-in a[href]",
+       "attr": "href",
+       "all": true
+      }
+     ]
+    },
+    "installation": {
+     "instructions": "No labeled installation instructions were exposed on the surveyed detail template.",
+     "steps": []
+    },
+    "manual": {
+     "instructions": "No labeled product manuals were exposed on the surveyed detail template.",
+     "steps": []
+    },
+    "drawing_cad": {
+     "instructions": "No labeled drawing or CAD links were exposed on the surveyed detail template.",
+     "steps": []
+    },
+    "certificate": {
+     "instructions": "A Standard row may state UL status. No standalone certificate link was exposed.",
+     "steps": []
+    },
+    "sds": {
+     "instructions": "No labeled SDS link was exposed on the surveyed detail template.",
+     "steps": []
+    },
+    "lifecycle": {
+     "instructions": "No availability or lifecycle status was stated in the surveyed detail template.",
+     "steps": []
+    },
+    "children": {
+     "instructions": "The page represents one exact SKU. Use the public Product Finder for other variants.",
+     "steps": []
+    },
+    "etim": {
+     "instructions": "No manufacturer ETIM code was exposed on the surveyed detail template.",
+     "steps": []
+    },
+    "description": {
+     "instructions": "Read the description paragraph directly above Specifications (empty on enclosure-only pages).",
+     "steps": [
+      {
+       "do": "read",
+       "css": ".product-detail__text > p"
+      }
+     ]
+    },
+    "install_guide": {
+     "instructions": "Links in the product detail whose text or href names installation instructions.",
+     "steps": [
+      {
+       "do": "read",
+       "css": ".product-detail a[href*=\"install\" i], .product-detail a:-soup-contains(\"Install\")",
+       "attr": "href",
+       "all": true
+      }
+     ]
+    },
+    "certificates": {
+     "instructions": "Links in the product detail naming UL / CSA / certificate / declaration / RoHS.",
+     "steps": [
+      {
+       "do": "read",
+       "css": ".product-detail a[href*=\"cert\" i], .product-detail a:-soup-contains(\"Certificate\"), .product-detail a:-soup-contains(\"UL \"), .product-detail a:-soup-contains(\"RoHS\")",
+       "attr": "href",
+       "all": true
+      }
+     ]
+    }
+   }
+  }
+ ]
+}

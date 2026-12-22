@@ -1,0 +1,224 @@
+{
+  "site": "https://www.skp-cs.com",
+  "surveyed": "2026-12-11",
+  "sample_size": 0,
+  "fetch_failures": {},
+  "product_url_marker": "",
+  "page_kinds": {
+    "other": 4
+  },
+  "not_product_pages": {
+    "https://www.skp-cs.com/products/utility-poles-and-accessories/pole-top-extensions": "other",
+    "https://www.skp-cs.com/products/lighting-products/hinged-poles": "other",
+    "https://www.skp-cs.com/products/utility-crossarms": "other",
+    "https://www.skp-cs.com/products/utility-crossarms/h-frame-arms": "other"
+  },
+  "family_pages": {
+    "count": 0,
+    "of": 0,
+    "examples": {}
+  },
+  "page_type": "server_html",
+  "document_sections_seen": [],
+  "site_furniture_documents": [],
+  "site_furniture_routes": [],
+  "fields": {
+    "sku": {
+      "routes": [],
+      "coverage": "0",
+      "status": "not published",
+      "browser_instructions": "pole-type pages; series codes (S-Series, AS-Series...) only as spec-page link texts = children; ordering in PDFs",
+      "verify": "",
+      "pitfalls": [],
+      "not_available_when": "always"
+    },
+    "name": {
+      "routes": [
+        {
+          "type": "css",
+          "how": "h1",
+          "proof": "hand",
+          "status": "proven",
+          "examples": [
+            {
+              "page": "https://www.skp-cs.com/products/lighting-products/round-tapered-poles",
+              "value": "Round Tapered Poles"
+            }
+          ]
+        }
+      ],
+      "coverage": "hand",
+      "status": "proven",
+      "browser_instructions": "hero h1 (.slide-content)",
+      "verify": "value belongs to this page",
+      "pitfalls": [],
+      "not_available_when": ""
+    },
+    "category": {
+      "routes": [],
+      "coverage": "0/0",
+      "status": "no_product_pages_in_sample",
+      "browser_instructions": "",
+      "verify": "the page breadcrumb, without Home/Products",
+      "pitfalls": [],
+      "not_available_when": ""
+    },
+    "image": {
+      "routes": [],
+      "coverage": "0",
+      "status": "not published",
+      "browser_instructions": "hero is the generic shakespeare_banner.gif on every page; nav thumbnails are site furniture",
+      "verify": "",
+      "pitfalls": [],
+      "not_available_when": "always"
+    },
+    "specs": {
+      "routes": [],
+      "coverage": "0/0",
+      "status": "no_product_pages_in_sample",
+      "browser_instructions": "",
+      "verify": "value present and belongs to this product",
+      "pitfalls": [],
+      "not_available_when": ""
+    },
+    "spec_sheet": {
+      "routes": [
+        {
+          "type": "css",
+          "how": "a[href*=\"specification-pages\"]@href",
+          "proof": "hand",
+          "status": "partial",
+          "examples": [
+            {
+              "page": "https://www.skp-cs.com/products/lighting-products/round-tapered-poles",
+              "value": "https://az276019.vo.msecnd.net/valmontstaging/docs/librariesprovider33/lighting-specification-pages---pdf-files/rt-direct-burial---mar-2016/spc7694-shakespeare-s-series-direct-burial-1115.pdf?sfvrsn=2"
+            }
+          ]
+        }
+      ],
+      "coverage": "hand",
+      "status": "partial",
+      "browser_instructions": "per-series spec PDFs on light-pole pages (Valmont CDN az276019.vo.msecnd.net)",
+      "verify": "value belongs to this page",
+      "pitfalls": [],
+      "not_available_when": ""
+    },
+    "installation": {
+      "routes": [],
+      "coverage": "0/0",
+      "status": "no_product_pages_in_sample",
+      "browser_instructions": "",
+      "verify": "value present and belongs to this product",
+      "pitfalls": [],
+      "not_available_when": ""
+    },
+    "manual": {
+      "routes": [],
+      "coverage": "0/0",
+      "status": "no_product_pages_in_sample",
+      "browser_instructions": "",
+      "verify": "value present and belongs to this product",
+      "pitfalls": [],
+      "not_available_when": ""
+    },
+    "drawing_cad": {
+      "routes": [],
+      "coverage": "0/0",
+      "status": "no_product_pages_in_sample",
+      "browser_instructions": "",
+      "verify": "value present and belongs to this product",
+      "pitfalls": [],
+      "not_available_when": ""
+    },
+    "certificate": {
+      "routes": [],
+      "coverage": "0/0",
+      "status": "no_product_pages_in_sample",
+      "browser_instructions": "",
+      "verify": "value present and belongs to this product",
+      "pitfalls": [],
+      "not_available_when": ""
+    },
+    "sds": {
+      "routes": [],
+      "coverage": "0/0",
+      "status": "no_product_pages_in_sample",
+      "browser_instructions": "",
+      "verify": "value present and belongs to this product",
+      "pitfalls": [],
+      "not_available_when": ""
+    },
+    "catalog": {
+      "routes": [
+        {
+          "type": "css",
+          "how": "a[href*=\"literature\"]@href, a[href*=\"/crossarms/\"]@href",
+          "proof": "hand",
+          "status": "partial",
+          "examples": [
+            {
+              "page": "https://www.skp-cs.com/products/utility-crossarms/h-frame-arms",
+              "value": "utility-product-literature/utility-crossarms-catalog.pdf"
+            }
+          ]
+        }
+      ],
+      "coverage": "hand",
+      "status": "partial",
+      "browser_instructions": "brochures, catalogs, ordering matrices (lighting-product-literature, utility-product-literature, librariesprovider108/crossarms)",
+      "verify": "value belongs to this page",
+      "pitfalls": [],
+      "not_available_when": ""
+    },
+    "lifecycle": {
+      "routes": [],
+      "coverage": "0/0",
+      "status": "no_product_pages_in_sample",
+      "browser_instructions": "",
+      "verify": "value present and belongs to this product",
+      "pitfalls": [],
+      "not_available_when": ""
+    },
+    "children": {
+      "routes": [
+        {
+          "type": "css",
+          "how": "a[href*=\"specification-pages\"] text",
+          "proof": "hand",
+          "status": "partial",
+          "examples": [
+            {
+              "page": "https://www.skp-cs.com/products/lighting-products/round-tapered-poles",
+              "value": "S-Series - Round Tapered, Direct Burial Light Poles"
+            }
+          ]
+        }
+      ],
+      "coverage": "hand",
+      "status": "partial",
+      "browser_instructions": "one link per series on light-pole pages (pdf_listed family)",
+      "verify": "value belongs to this page",
+      "pitfalls": [],
+      "not_available_when": ""
+    },
+    "etim": {
+      "routes": [],
+      "coverage": "0/0",
+      "status": "no_product_pages_in_sample",
+      "browser_instructions": "",
+      "verify": "value present and belongs to this product",
+      "pitfalls": [],
+      "not_available_when": ""
+    }
+  },
+  "rules": [
+    "Never compose or guess a URL: every value comes from a listed route or the browser instructions.",
+    "A route below 90% of the sample is partial: try the next route, then the browser instructions, then record not_available_when."
+  ],
+  "sample_urls": [
+    "https://www.skp-cs.com/products/utility-poles-and-accessories/pole-top-extensions",
+    "https://www.skp-cs.com/products/lighting-products/hinged-poles",
+    "https://www.skp-cs.com/products/utility-crossarms",
+    "https://www.skp-cs.com/products/utility-crossarms/h-frame-arms"
+  ]
+}

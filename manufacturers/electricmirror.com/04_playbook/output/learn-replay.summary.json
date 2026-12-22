@@ -1,0 +1,72 @@
+{
+ "site": "https://electricmirror.com",
+ "pages": 6,
+ "unmatched_pages": [],
+ "variants": {
+  "product": {
+   "pages": 6,
+   "fields": {
+    "sku": "1/6",
+    "name": "6/6",
+    "category": "6/6",
+    "description": "6/6",
+    "image": "6/6",
+    "specs": "6/6",
+    "spec_sheet": "6/6",
+    "drawing_cad": "2/6"
+   }
+  }
+ },
+ "failing": {
+  "product.sku": [
+   {
+    "page": "https://electricmirror.com/luna-lighted-mirror-hospitality/",
+    "trace": [
+     "read FAIL no matching HTML value"
+    ]
+   },
+   {
+    "page": "https://electricmirror.com/ambiance-led-mirrored-cabinet-residential/",
+    "trace": [
+     "read FAIL no matching HTML value"
+    ]
+   },
+   {
+    "page": "https://electricmirror.com/element-lighted-mirror-hospitality/",
+    "trace": [
+     "read FAIL no matching HTML value"
+    ]
+   }
+  ],
+  "product.drawing_cad": [
+   {
+    "page": "https://electricmirror.com/luna-lighted-mirror-hospitality/",
+    "trace": [
+     "read FAIL no matching HTML value"
+    ]
+   },
+   {
+    "page": "https://electricmirror.com/ambiance-led-mirrored-cabinet-residential/",
+    "trace": [
+     "read FAIL no matching HTML value"
+    ]
+   },
+   {
+    "page": "https://electricmirror.com/be2005-frame-lit-mirror-hospitality/",
+    "trace": [
+     "read FAIL no matching HTML value"
+    ]
+   }
+  ]
+ },
+ "missing_instructions": [],
+ "html_only": true,
+ "page_and_robots_requests": 0,
+ "stopped": "",
+ "unattempted": 0,
+ "families": {},
+ "parts_with_parent": 0,
+ "spec_sources": {
+  "linked_spec_sheet_unproven": 6
+ }
+}

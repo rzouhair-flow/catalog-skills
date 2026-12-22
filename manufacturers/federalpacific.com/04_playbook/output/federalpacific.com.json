@@ -1,0 +1,137 @@
+{
+ "site": "https://federalpacific.com",
+ "learned": "2026-12-13 sample gap2 full-site run, fixed proxy (playwright_proxy), lead agent. Walk-through: pse-dead-front, psi-live-front, metal-enclosed/powercon, lineator-auhf, mining/parts-components, dry-type/low-voltage-transformers. WordPress + Elementor + Yoast, server HTML. One page per product line/type (no orderable SKU). Documentation and Resources = Elementor loop grid of 'resource' posts; each card div.e-loop-item carries document-type-<type> classes and an <a href> to the PDF; 6 cards per page, Load More = <page>/2/, /3/ (only page 1 is in the replay).",
+ "navigation": {
+  "start": [
+   "https://federalpacific.com/products-sitemap.xml"
+  ],
+  "instructions": "Product pages are the leaf URLs of products-sitemap.xml (/products/<category>/<line>/ or /products/<category>/<family>/<line>/). Category and family listings (/products/<category>/, metal-enclosed/, pad-mounted-switchgear/, passive-harmonic-filters/) are family-urls. Never compose a slug.",
+  "not_products": [
+   "/documents/",
+   "/wp-content/",
+   "/industries/",
+   "/services/"
+  ]
+ },
+ "variants": [
+  {
+   "name": "product_line",
+   "match": {
+    "css": "h1"
+   },
+   "fields": {
+    "name": {
+     "steps": [
+      {
+       "do": "read",
+       "css": "h1"
+      }
+     ],
+     "instructions": "Product line title in the h1 (e.g. 'PSE Dead-Front Pad-Mounted Switchgear')."
+    },
+    "sku": {
+     "steps": [
+      {
+       "do": "read",
+       "css": "h1",
+       "optional": true,
+       "extract": "\\b(PSE|PSI/II|PSV|PLD|FTDF|PMDF|AUHF|AUSF|SUHF|ED|HP2|HP)\\b"
+      }
+     ],
+     "instructions": "not published: pages are product lines; no orderable code is printed. The type code in the h1 (PSE, PSI/II, PSV, PLD, FTDF, PMDF, Lineator AUHF...) is the series; other lines have none."
+    },
+    "category": {
+     "steps": [
+      {
+       "do": "read",
+       "css": "script.yoast-schema-graph",
+       "attr": "text",
+       "extract": "\"BreadcrumbList\"[\\s\\S]*?\"position\":2,\"name\":\"([^\"]+)\""
+      }
+     ],
+     "instructions": "Yoast JSON-LD BreadcrumbList in script.yoast-schema-graph: position 2 = top category (e.g. 'Medium-Voltage Power Distribution Switchgear'); position 3 (when not the product) = family (e.g. 'Pad-Mounted Switchgear'). The jsonld step needs a browser DOM, so the replay reads the script text."
+    },
+    "image": {
+     "steps": [
+      {
+       "do": "read",
+       "css": "meta[property='og:image']",
+       "attr": "content"
+      }
+     ],
+     "instructions": "og:image = hero product photo under /wp-content/uploads/."
+    },
+    "description": {
+     "steps": [
+      {
+       "do": "read",
+       "css": "meta[name='description']",
+       "attr": "content"
+      }
+     ],
+     "instructions": "Yoast meta description (one sentence); the page intro paragraph under the h1 is the long form."
+    },
+    "spec_sheet": {
+     "steps": [
+      {
+       "do": "read",
+       "css": ".e-loop-item.document-type-specification a[href], .e-loop-item.document-type-technical-data-sheet a[href], .e-loop-item.document-type-product-bulletin a[href]",
+       "attr": "href",
+       "all": true,
+       "optional": true
+      }
+     ],
+     "instructions": "Documentation and Resources cards labelled SPECIFICATION, TECHNICAL DATA SHEET or PRODUCT BULLETIN (classes document-type-specification / -technical-data-sheet / -product-bulletin). Page 1 shows 6 cards; Load More (<page>/2/...) holds the rest. When none, the PRODUCT CATALOG section (document-type-product-catalog) is the nearest sheet."
+    },
+    "installation": {
+     "steps": [
+      {
+       "do": "read",
+       "css": ".e-loop-item.document-type-manual a[href]",
+       "attr": "href",
+       "all": true,
+       "optional": true
+      }
+     ],
+     "instructions": "Cards labelled INSTRUCTION BOOK / MANUAL (document-type-manual): IB-xx-xxx and IN-xxxx PDFs."
+    },
+    "certificate": {
+     "steps": [
+      {
+       "do": "read",
+       "css": ".e-loop-item.document-type-certifications-awards a[href]",
+       "attr": "href",
+       "all": true,
+       "optional": true
+      }
+     ],
+     "instructions": "Cards labelled CERTIFICATIONS & AWARDS (document-type-certifications-awards), e.g. ABS Certificates (Mirus). Rare: UL/IEEE compliance is printed as text in Technical Overview."
+    },
+    "catalog": {
+     "steps": [
+      {
+       "do": "read",
+       "css": ".e-loop-item.document-type-product-catalog a[href], .e-loop-item.document-type-brochure a[href]",
+       "attr": "href",
+       "all": true,
+       "optional": true
+      }
+     ],
+     "instructions": "Cards labelled PRODUCT CATALOG or BROCHURE."
+    },
+    "drawing_cad": {
+     "steps": [
+      {
+       "do": "read",
+       "css": ".e-loop-item.document-type-product-drawing a[href]",
+       "attr": "href",
+       "all": true,
+       "optional": true
+      }
+     ],
+     "instructions": "Cards labelled PRODUCT DRAWING (Mirus Lineator outline drawings, one per model code)."
+    }
+   }
+  }
+ ]
+}

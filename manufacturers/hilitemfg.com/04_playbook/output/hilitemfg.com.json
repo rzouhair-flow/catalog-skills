@@ -1,0 +1,175 @@
+{
+ "site": "https://hilitemfg.com",
+ "learned": "2026-12-20, gapfill-disc-hilitemfg.com (Gemini Neon), stage 04. Learned on 8 pages across vapor-jars, rlm-shades, newproducts, accessories, and architectural-post-tops-and-poles (listed in learned.txt), verified against 40-page sample in 03_survey. Site is a React/Vite SPA backed by a public unauthenticated JSON API at https://hilitemfg.com/service/api/<product_path> (plain HTTP 200; URL-encode spaces as %20). Listing API (/service/api/<category_path>) provides only title, prd_number, and img (no documents, descriptions, or dimension tables), so 0 product pages drop out of 06 for gap fields; deterministic bulk workers should call /service/api/<product_path> over plain HTTP (rung 1) or capture rendered DOM via Playwright waiting for h2.product-inner-head (rung 2). ETIM not published (0/40).",
+ "api": {
+  "url_template": "https://hilitemfg.com/service/api/{path}",
+  "rung": 1,
+  "auth": "none",
+  "encoding": "URL-encode spaces in {path} as %20; supports both 3-segment and 4-segment product paths",
+  "fields": {
+   "sku": "data.basic_details.number (series summary) and data.base_options[].num / data.availabel_options shade-size option num",
+   "name": "data.basic_details.name_b2b (prefix with data.breadcrumb2_name if generic like 'Stem Mount')",
+   "category": "[data.breadcrumb1_name, data.breadcrumb2_name, data.breadcrumb3_name] (non-null)",
+   "image": "data.slider_images (prefer primary==true, else [0]).large",
+   "spec_sheet": "data.documents[] where link_label and link_title do not match /color chart/i -> link_file_url",
+   "description": "data.seo_details.description and/or HTML-stripped data.basic_details.body_b2b (fallback body_b2c)",
+   "specs": "dimensions (size, height, width, length, projection, canopy) from data.base_options[] or data.availabel_options[] per data.productMeasurementIn + option groups from data.availabel_options[].title + ratings from data.labels[].title",
+   "etim": "not published"
+  }
+ },
+ "navigation": {
+  "start": [
+   "https://hilitemfg.com/products"
+  ],
+  "product_links": {
+   "do": "read",
+   "css": ".category-product-box a[href], a[href^='/']",
+   "attr": "href",
+   "all": true
+  },
+  "instructions": "Product URLs are 3- or 4-segment paths under category slugs (/rlm-shades/*, /vapor-jars/*, /residential/*, /commercial-and-industrial/*, /accessories/*, /newproducts/*, /quickship/*, /billiard-island-lighting/*, /hanging-pot-racks/*, /architectural-post-tops-and-poles/*, /a-touch-of-class/*, /sign-light/*). Never compose URLs; follow sitemap or given gap URLs. Wait for h2.product-inner-head in the browser because the SPA renders an empty category skeleton until /service/api/<path> responds.",
+  "not_products": [
+   "/products",
+   "/cart",
+   "/about",
+   "/contact",
+   "/search"
+  ]
+ },
+ "variants": [
+  {
+   "name": "product_page",
+   "match": {
+    "css": "h2.product-inner-head"
+   },
+   "fields": {
+    "sku": {
+     "steps": [
+      {
+       "do": "read",
+       "css": "#baseoption_table tbody tr td:first-child strong",
+       "extract": "^\\s*([^(\\n]+?)\\s*(?:\\(|$)"
+      }
+     ],
+     "instructions": "Read the first cell ('Product Number') of #baseoption_table inside Tab 1 ('Product Information', already mounted in DOM) and strip trailing parenthetical '(Shade Size)' or repeated size description. Most fixtures are configurable series (sku_kind: series); when multiple rows appear, read all rows as children. Ignore 'ITEM CODE:' inside .related-products-section. Via API: data.basic_details.number.",
+     "verify": "equals the base series/model code printed in #baseoption_table",
+     "pitfalls": [
+      ".related-products-section prints 'ITEM CODE: ...' for other products; never read it.",
+      "Single product pages frequently cover 2-4 shade-size models (rows in #baseoption_table)."
+     ]
+    },
+    "name": {
+     "steps": [
+      {
+       "do": "read",
+       "css": "h2.product-inner-head"
+      }
+     ],
+     "instructions": "Read h2.product-inner-head directly below the breadcrumb. When the heading is a generic mounting style (e.g. 'Stem Mount', 'Post Light', 'Wall Sconce'), the parent collection in .breadcum-main ul li:nth-last-child(2) gives the series name. Ignore mega-menu h2 tags. Via API: data.basic_details.name_b2b.",
+     "verify": "matches h2.product-inner-head",
+     "pitfalls": [
+      "Header mega-menu contains many h2 tags ('RLM SHADES', 'VAPOR JARS', etc.) before h2.product-inner-head."
+     ]
+    },
+    "category": {
+     "steps": [
+      {
+       "do": "read",
+       "css": ".breadcum-main ul li a[href^='/']:not([href='/products'])",
+       "all": true
+      }
+     ],
+     "instructions": "Read breadcrumb links in .breadcum-main ul li a, skipping 'Home' (href='#') and 'Products' (href='/products'). Note the site's CSS typo 'breadcum-main'. Via API: [breadcrumb1_name, breadcrumb2_name, breadcrumb3_name].",
+     "verify": "breadcrumb hierarchy without Home or Products"
+    },
+    "image": {
+     "steps": [
+      {
+       "do": "read",
+       "css": ".product-gallery-image-frame img.slider-img",
+       "attr": "src"
+      }
+     ],
+     "instructions": "Read src of .product-gallery-image-frame img.slider-img (full-resolution .large.jpg under https://hilitemfg.com/service/uploads/products/<id>/img/). Extra gallery photos live in #tab2 (.chocolat-parent img). Ignore logos (/img/*.png), menu icons (/service/uploads/catprod/*.menuicon.jpg), and .related-products-section images. Via API: data.slider_images (primary==true else [0]).large.",
+     "verify": "URL under /uploads/products/<id>/img/",
+     "pitfalls": [
+      "The wrapper div has style='visibility: hidden' before Owl finishes measuring, but img.slider-img@src is already populated."
+     ]
+    },
+    "description": {
+     "steps": [
+      {
+       "do": "read",
+       "css": "meta[name='description']",
+       "attr": "content",
+       "optional": true
+      }
+     ],
+     "instructions": "Read meta[name='description']@content (populated by React from /service/api/<path> -> data.seo_details.description). Also check description_body (.tabs .tab:first-of-type > div from basic_details.body_b2b) for additional specification/finish prose. Via API: combine data.seo_details.description and stripped data.basic_details.body_b2b.",
+     "verify": "product description prose belonging to this product (never generic site tagline)",
+     "not_available_when": "data.seo_details.description is null (~57% of pages; check description_body as secondary source)"
+    },
+    "description_body": {
+     "steps": [
+      {
+       "do": "read",
+       "css": ".tabs .tab:first-of-type > div",
+       "optional": true
+      }
+     ],
+     "instructions": "Read the first direct div inside Tab 1 ('Product Information': .tabs .tab:first-of-type > div), which renders data.basic_details.body_b2b (finish/mounting/socket/application prose bullets, especially on /newproducts/* and selected RLM pages where seo_details.description is null).",
+     "verify": "product description or specification notes printed inside Tab 1 above #baseoption_table",
+     "not_available_when": "data.basic_details.body_b2b is null or empty (~80% of pages)"
+    },
+    "specs": {
+     "steps": [
+      {
+       "do": "read",
+       "css": "#baseoption_table tbody tr, .tabs .tab:first-of-type > ul li",
+       "all": true
+      }
+     ],
+     "instructions": "Read the dimensional table #baseoption_table in Tab 1 ('Product Information': columns Product Number, Size, Height, Width, Length, Projection) together with the Tab 1 'NOTES:' certification/rating list (.tabs .tab:first-of-type > ul li: UL Listed, Wet/Dry Rating, Energy Efficient, Made in the USA). Configurator option groups live in .product-item-sec .fixture-head-main span. NEVER read div.box-shadow-seller (Related Products). Via API: base_options + availabel_options + labels + body_b2b.",
+     "verify": "dimension rows and/or technical rating/specification lines for this product",
+     "pitfalls": [
+      "div.box-shadow-seller belongs to RELATED PRODUCTS and must be excluded.",
+      "Do not stack a second read step on specs in --html-only mode because the last step overwrites earlier values; combine selectors in one read step."
+     ]
+    },
+    "spec_sheet": {
+     "steps": [
+      {
+       "do": "read",
+       "css": "#documents table.main_table tbody tr a[href*='/uploads/products/']:not([href*='COLOR CHART']):not([href*='color chart']):not([href*='Color Chart'])",
+       "attr": "href",
+       "all": true,
+       "optional": true
+      }
+     ],
+     "instructions": "All 3 CSS tabs are already in the DOM (visually click 'Product Document' #tab3 if needed). Read every a[href*='/uploads/products/'] inside #documents table.main_table tbody tr EXCEPT 'Color Chart' (COLOR CHART.pdf). This captures 'A) Spec sheets' / 'A) Spec sheet' (Specification Sheets / Specifications), 'general' (Downloadable/Printable Cut Sheet, How to Order Guide), 'Pole Specs' (Pole Specifications), and 'other' (per-model PDFs like H-38114). Ignore the footer link 'LED SPECS' (/uploads/ledspecs/...). Preserve spaces, ampersands, and exact filenames in href. Via API: data.documents[] excluding /color chart/i -> link_file_url.",
+     "verify": "PDF URL under https://new.hilitemfg.com/uploads/products/<id>/, not COLOR CHART.pdf and not /uploads/ledspecs/",
+     "pitfalls": [
+      "Footer link 'LED SPECS' (https://new.hilitemfg.com/uploads/ledspecs/led specs updated 6-13 -2025.pdf) is site furniture on every page.",
+      "'B) Color Chart' (COLOR CHART.pdf) sits in #documents alongside spec sheets; exclude it.",
+      "~35% of pages (especially /newproducts/*, /accessories/*, /billiard-island-lighting/*, /hanging-pot-racks/*) have documents=[] in Hi-Lite's backend."
+     ],
+     "not_available_when": "Product Document tab (#documents) has no rows (documents=[] in /service/api)"
+    },
+    "children": {
+     "steps": [
+      {
+       "do": "read",
+       "css": "#baseoption_table tbody tr td:first-child strong",
+       "all": true,
+       "extract": "^\\s*([^(\\n]+?)\\s*(?:\\(|$)",
+       "optional": true
+      }
+     ],
+     "instructions": "Read every row's first cell in #baseoption_table tbody tr when 2 or more shade-size / model rows exist on the page. Do not read .related-products-section links as children.",
+     "verify": "distinct size/model codes printed in #baseoption_table",
+     "not_available_when": "Single-row #baseoption_table (~50% of pages)"
+    }
+   }
+  }
+ ]
+}

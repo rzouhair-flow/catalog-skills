@@ -1,0 +1,2 @@
+pass flagged: sku not published
+rung 1 HTTP + browser capture (JS Downloads tabs). Survey 30/30 product pages, then sample cut to 25 (cache-only re-survey: 25/25 product; name/image/specs/spec_sheet/drawing_cad 25/25, installation 23/25) so 05 keeps 12 unseen of only 43 pages; blind check + site_survey check left to 05 (rung-2 rule). Earlier check on 13 pages kept as survey-check-13-presample25.json (all hand routes 13/13). sku: configurable, grammar in __NUXT_DATA__ catalogueGroups; proof rev-6, rev-flex-4, novalink.

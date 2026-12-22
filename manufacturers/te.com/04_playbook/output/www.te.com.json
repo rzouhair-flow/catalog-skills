@@ -1,0 +1,234 @@
+{
+ "site": "https://www.te.com",
+ "learned": "2026-12-10, from cached HTML of the 30 surveyed pages (no live browser)",
+ "navigation": {
+  "start": [
+   "https://www.te.com/en/products.html"
+  ],
+  "product_links": {
+   "do": "read",
+   "css": "a[href*='/en/product-']",
+   "attr": "href",
+   "all": true
+  },
+  "instructions": "Open 'Products' in the header menu; each top category (e.g. Automotive Parts, Switches) lists sub-categories, which open product listing pages (/en/plp/...) of product cards. Each card links to a single-part page /en/product-<code>.html. Follow card links only; never type or compose a product URL. Listing pages paginate / load more. A single 'Related products' or 'Also in series' link on a product page is another part, not a child. Ignore the language/country picker, sign-in, cart and quote controls and cookie banner.",
+  "not_products": [
+   "/en/products/",
+   "/en/plp/",
+   "/en/search",
+   "/en/support",
+   "/en/solutions"
+  ]
+ },
+ "variants": [
+  {
+   "name": "single_part",
+   "match": {
+    "css": "script[type='application/ld+json']",
+    "text": "\"@type\"\\s*:\\s*\"Product(Model)?\""
+   },
+   "fields": {
+    "sku": {
+     "steps": [
+      {
+       "do": "jsonld",
+       "type": "Product|ProductModel",
+       "key": "productID"
+      }
+     ],
+     "instructions": "The TE part number: the big heading at the top of the page (e.g. '4-2448106-1'), also 'TE Internal #' in the feature list.",
+     "pitfalls": [
+      "Product.mpn is the BRAND part number (DEUTSCH, Corcom, Potter & Brumfield), not the TE number: it goes to factory_part_number"
+     ],
+     "verify": "equals the code in the /en/product-<code>.html URL",
+     "not_available_when": ""
+    },
+    "factory_part_number": {
+     "steps": [
+      {
+       "do": "jsonld",
+       "type": "Product|ProductModel",
+       "key": "mpn"
+      }
+     ],
+     "instructions": "The brand's own part number, shown under the heading as the manufacturer/brand number (e.g. DEUTSCH 'DT06-6S-EE14' on TE 4-2448106-1). Same as the TE number when TE is the brand.",
+     "pitfalls": [
+      "Both numbers are real; catalog matches sku AND factory_part_number"
+     ],
+     "not_available_when": ""
+    },
+    "name": {
+     "steps": [
+      {
+       "do": "jsonld",
+       "type": "Product|ProductModel",
+       "key": "name"
+      }
+     ],
+     "instructions": "Short product title in the page data (e.g. 'JPT A REC 2.8 Contact SRC Sn'). The visible text under the part-number heading is the longer description ('Receptacle Terminal, 24 - 20 AWG, ...'); use that when the short title is missing.",
+     "pitfalls": [
+      "h1 is the part number, not the name",
+      "browser tab title and meta description add 'Get ... specs, pricing' marketing text; ignore"
+     ]
+    },
+    "category": {
+     "steps": [
+      {
+       "do": "jsonld",
+       "type": "Product|ProductModel",
+       "key": "category"
+      }
+     ],
+     "instructions": "Breadcrumb above the product heading: '<top category> > <sub category> > <series page>' (e.g. 'Automotive Parts > Automotive Terminals > 2.8 mm Terminals - DIN 72036'). The leaf product category (e.g. 'Automotive Terminals', 'Toggle Switches') is also in the page data. Report the category names, drop the last breadcrumb item when it is a series/family page.",
+     "pitfalls": [
+      "breadcrumb has 2-3 items; last one is a series page, not a category (but on some pages it IS the category: 'Switches > Toggle Switches')",
+      "menu2-header / nav mega-menu text is site navigation, not the product category"
+     ],
+     "verify": "matches the breadcrumb"
+    },
+    "image": {
+     "steps": [
+      {
+       "do": "jsonld",
+       "type": "Product|ProductModel",
+       "key": "image"
+      }
+     ],
+     "instructions": "Main product photo left of the heading. URL is under te.com/catalog/common/images/PartImages/pr<code>.jpg (the page also has a small PartThumbnails/th<code>.jpg in the og:image tag).",
+     "pitfalls": [
+      "thumbnail in og:image is smaller than the PartImages one",
+      "can be a generic placeholder when TE has no photo"
+     ]
+    },
+    "specs": {
+     "steps": [
+      {
+       "do": "read",
+       "css": "#pdp-features-tabpanel h3",
+       "pairs": [
+        "span.feature-title",
+        "em.feature-value"
+       ],
+       "all": true
+      }
+     ],
+     "instructions": "Tab 'Features' (also the 'Product Features' list at the top of the page): groups 'Product Type Features', 'Body Features', 'Contact Features', 'Termination Features', 'Dimensions', 'Usage Conditions', 'Operation/Application', 'Industry Standards', 'Packaging Features', 'Other'. Each row is 'Label :' then value. Take every row with its group.",
+     "pitfalls": [
+      "div.menu2-header is the site mega-menu (20 rows of nav links), NOT specs; the old recipe route is wrong",
+      "label ends with ' :' and units are thin-space separated; normalise",
+      "'Wire Size Search' rows are search facets, keep but low value"
+     ],
+     "not_available_when": "Features tab missing / empty (rare, discontinued parts)"
+    },
+    "spec_sheet": {
+     "steps": [
+      {
+       "do": "read",
+       "css": "a[href*='DocumentDelivery'][href*='DocType=Data%20Sheet'][href*='DocFormat=pdf'], a[href*='DocumentDelivery'][href*='DocType=Specification%20Or%20Standard'][href*='DocFormat=pdf']:not([href*='DocNm=408-']):not([href*='MANUAL' i])",
+       "attr": "href",
+       "all": true
+      }
+     ],
+     "instructions": "Tab 'Documents', group 'Datasheets & Catalog Pages' item(s) 'Data Sheet' (e.g. ENG_DS_1-1773950-7_A.pdf), else group 'Product Specifications' (e.g. ENG_SS_114-18022_C.pdf). Take the PDF links, English first. Not the 'Catalog Section' links.",
+     "pitfalls": [
+      "every document appears twice (tif/pdf or per language): keep DocFormat=pdf and DocLang=English",
+      "a Data Sheet can be series-wide",
+      "document download needs no login, but never click it; read the href only"
+     ],
+     "not_available_when": "Documents tab has no 'Datasheets & Catalog Pages' nor 'Product Specifications' group (about 1 in 4)"
+    },
+    "installation": {
+     "steps": [
+      {
+       "do": "read",
+       "css": "a[href*='DocumentDelivery'][href*='DocNm=408-'][href*='DocFormat=pdf']",
+       "attr": "href",
+       "all": true
+      }
+     ],
+     "instructions": "Tab 'Documents', group 'Instruction Sheets' (document numbers start 408-, e.g. 408-8623). PDF links only.",
+     "pitfalls": [
+      "group is filed under DocType 'Specification Or Standard', same as Product Specifications; tell them apart by the group heading / the 408- number"
+     ],
+     "not_available_when": "no 'Instruction Sheets' group (about 9 of 10 parts)"
+    },
+    "manual": {
+     "steps": [
+      {
+       "do": "read",
+       "css": "a[href*='DocumentDelivery'][href*='MANUAL' i][href*='DocFormat=pdf']",
+       "attr": "href",
+       "all": true
+      }
+     ],
+     "instructions": "Tab 'Documents', group 'Product Specifications': an entry whose title says USER_MANUAL / manual (e.g. 1042580_USER_MANUAL_FN5420_RWK5420.pdf). TE has no separate manual group.",
+     "pitfalls": [
+      "manuals sit inside 'Product Specifications'; also returned by spec_sheet when the file name is not MANUAL"
+     ],
+     "not_available_when": "no manual-named document (nearly all parts)"
+    },
+    "drawing_cad": {
+     "steps": [
+      {
+       "do": "read",
+       "css": "a[href*='DocumentDelivery'][href*='DocType=Customer%20Drawing'][href*='DocFormat=pdf'], a[href*='DocumentDelivery'][href*='DocType=Customer%20View%20Model'][href*='.zip']",
+       "attr": "href",
+       "all": true
+      }
+     ],
+     "instructions": "Tab 'Documents', groups 'Product Drawings' (Customer Drawing PDF, e.g. ENG_CD_964280_C.pdf) and 'CAD Files' (3D STEP/IGES and 2D DXF zips, e.g. ENG_CVM_964280-2_B9.3d_stp.zip). Take the PDF drawing links and the CAD zip links.",
+     "pitfalls": [
+      "drawings are also offered as .tif: skip",
+      "CAD zip links are direct hrefs (app-ecad-register); read, do not click"
+     ],
+     "not_available_when": "no 'Product Drawings' and no 'CAD Files' group (about 1 in 7)"
+    },
+    "certificate": {
+     "steps": [
+      {
+       "do": "read",
+       "css": "a[href*='DocumentDelivery'][href*='DocType=Agency%20Approval%20Document']",
+       "attr": "href",
+       "all": true
+      }
+     ],
+     "instructions": "Tab 'Documents', group 'Agency Approvals' (UL_CERT_..., CSA_CERT_... PDFs). The 'Product Compliance' tab only states RoHS/REACH/ELV status as text; those are not downloadable certificates.",
+     "pitfalls": [
+      "Product Compliance tab text is not a document"
+     ],
+     "not_available_when": "no 'Agency Approvals' group (about 3 of 4 parts)"
+    },
+    "sds": {
+     "steps": [
+      {
+       "do": "read",
+       "css": "a[href*='DocumentDelivery'][href*='DocType=Safety' i], a[href*='DocumentDelivery'][href*='SDS' i]",
+       "attr": "href",
+       "all": true
+      }
+     ],
+     "instructions": "Not published: TE parts show no Safety Data Sheet group under Documents; 'Product Compliance' shows RoHS/REACH text, no SDS link. Report 'not published' unless a link labelled Safety Data Sheet / SDS appears.",
+     "not_available_when": "always (none of 30 surveyed pages)"
+    },
+    "catalog": {
+     "steps": [
+      {
+       "do": "read",
+       "css": "a[href*='DocumentDelivery'][href*='DocType=Catalog%20Section']",
+       "attr": "href",
+       "all": true
+      }
+     ],
+     "instructions": "Tab 'Documents', group 'Datasheets & Catalog Pages', entries of type 'Catalog Section' (e.g. ENG_CS_1-1773xxx_x.pdf). PDF link.",
+     "pitfalls": [
+      "same group also holds Data Sheet links; keep only Catalog Section"
+     ],
+     "not_available_when": "no Catalog Section in the group (about 2 of 3 parts)"
+    }
+   }
+  }
+ ],
+ "notes": [
+  "CAT-* pages (product-CAT-...) are schema.org ProductModel, numeric part pages are Product: steps accept both"
+ ]
+}

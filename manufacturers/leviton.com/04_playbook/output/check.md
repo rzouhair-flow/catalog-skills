@@ -1,0 +1,1 @@
+pass (capture.js is the routing for this run: 06_run/output/lighting-capture/capture.js; every field routed: sku, name, description, image, category, specs, spec, install, catalog, IES, cert; engine playbook not written; parser proven on the 12 check pages replayed offline in the browser via route.fulfill, 12/12)

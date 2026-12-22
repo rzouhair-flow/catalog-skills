@@ -1,0 +1,1 @@
+pass (lighting path): parser checked on the first 30 pages by split-4 (p4): 30/30 name, desc, image, spec; doc types re-derived from labels in build-results.py; full recipe/playbook not built (lighting brief, links only)

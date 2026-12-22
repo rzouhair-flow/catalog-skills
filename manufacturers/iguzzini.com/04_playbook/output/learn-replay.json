@@ -1,0 +1,578 @@
+{
+ "report": {
+  "site": "https://www.iguzzini.com",
+  "pages": 6,
+  "unmatched_pages": [],
+  "variants": {
+   "product_group": {
+    "pages": 6,
+    "fields": {
+     "name": "6/6",
+     "sku": "0/6",
+     "group_code": "6/6",
+     "category": "6/6",
+     "image": "6/6",
+     "specs": "6/6",
+     "spec_sheet": "6/6",
+     "installation": "5/6",
+     "ies": "5/6",
+     "drawing_cad": "3/6",
+     "catalog": "1/6"
+    }
+   }
+  },
+  "failing": {
+   "product_group.sku": [
+    {
+     "page": "https://www.iguzzini.com/us/laser-evo-downlight-300-cone/",
+     "trace": []
+    },
+    {
+     "page": "https://www.iguzzini.com/us/allure-small-6/",
+     "trace": []
+    },
+    {
+     "page": "https://www.iguzzini.com/us/ipro-3-floodlight/",
+     "trace": []
+    }
+   ],
+   "product_group.installation": [
+    {
+     "page": "https://www.iguzzini.com/us/laser-evo-downlight-300-cone/",
+     "trace": [
+      "read FAIL no matching JSON value"
+     ]
+    }
+   ],
+   "product_group.catalog": [
+    {
+     "page": "https://www.iguzzini.com/us/allure-small-6/",
+     "trace": [
+      "read FAIL no matching JSON value"
+     ]
+    },
+    {
+     "page": "https://www.iguzzini.com/us/ipro-3-floodlight/",
+     "trace": [
+      "read FAIL no matching JSON value"
+     ]
+    },
+    {
+     "page": "https://www.iguzzini.com/us/palco-spotlight-medium/",
+     "trace": [
+      "read FAIL no matching JSON value"
+     ]
+    }
+   ],
+   "product_group.drawing_cad": [
+    {
+     "page": "https://www.iguzzini.com/us/palco-spotlight-medium/",
+     "trace": [
+      "read FAIL no matching JSON value"
+     ]
+    },
+    {
+     "page": "https://www.iguzzini.com/us/2-circuit-track/",
+     "trace": [
+      "read FAIL no matching JSON value"
+     ]
+    },
+    {
+     "page": "https://www.iguzzini.com/us/libera-pre-configured-linear-pendant/",
+     "trace": [
+      "read FAIL no matching JSON value"
+     ]
+    }
+   ],
+   "product_group.ies": [
+    {
+     "page": "https://www.iguzzini.com/us/2-circuit-track/",
+     "trace": [
+      "read FAIL no matching JSON value"
+     ]
+    }
+   ]
+  },
+  "missing_instructions": [],
+  "html_only": true,
+  "page_and_robots_requests": 0,
+  "stopped": "",
+  "unattempted": 0,
+  "families": {},
+  "parts_with_parent": 0,
+  "spec_sources": {
+   "linked_spec_sheet_unproven": 6
+  }
+ },
+ "results": [
+  {
+   "url": "https://www.iguzzini.com/us/laser-evo-downlight-300-cone/",
+   "variant": "product_group",
+   "children_kind": null,
+   "fields": {
+    "name": [
+     "Laser Evo 3 Downlight Cone ø3\" (75mm)"
+    ],
+    "sku": [],
+    "group_code": [
+     "G.0562"
+    ],
+    "category": [
+     "Indoor",
+     "Downlights & Recessed luminaires",
+     "Laser Evo"
+    ],
+    "image": [
+     "https://www.iguzzini.com/globalassets/products/indoor/laser-evo/na-media/laser-evo-3-downlight-cone-o3-(75mm)/laser-evo-recessed-cone-75-frame-group-line-iguzzini-01.jpg"
+    ],
+    "specs": [
+     "W system: 9.8W, 11.7W, 11.8W, 12W, 12.7W",
+     "W source: 7.9W, 9.9W, 10W, 10.7W, 10.8W",
+     "lm system: 679 - 1432lm",
+     "Luminous efficiency (real value): 69 - 122lm/W",
+     "CRI: 90, 95, 97",
+     "Optic and beam angle: Reflector Spot 14°, 29°, Reflector Flood 40°, Reflector Wide Flood 55°, Lens Super Spot 8°, Lens Spot 14°"
+    ],
+    "spec_sheet": [
+     "https://dam.iguzzini.com/adaptivemedia/rendition?id=bbda687c2fb567dd0eff111680e1e6fb6b3a3750",
+     "https://dam.iguzzini.com/adaptivemedia/rendition?id=03fa7c46233ef7ea4dcac0ac01fb1196b8c9cd85"
+    ],
+    "installation": [],
+    "ies": [
+     "https://dam.iguzzini.com/adaptivemedia/rendition?id=0686635e7c28c38766179d412adc8fe121927700"
+    ],
+    "drawing_cad": [
+     "https://dam.iguzzini.com/adaptivemedia/rendition?id=68f259f5f53327df9efe3f681151d37f2b685ce3",
+     "https://dam.iguzzini.com/adaptivemedia/rendition?id=262da276d7738b76774ab7f2ebdc3973fdd86f4f"
+    ],
+    "catalog": [
+     "https://dam.iguzzini.com/adaptivemedia/rendition?id=8d40fa8322823ab4ec625d941d28094e72bd48cd"
+    ]
+   },
+   "trace": {
+    "name": [
+     "read ok"
+    ],
+    "sku": [],
+    "group_code": [
+     "read ok"
+    ],
+    "category": [
+     "read ok"
+    ],
+    "image": [
+     "read ok"
+    ],
+    "specs": [
+     "read ok"
+    ],
+    "spec_sheet": [
+     "read ok"
+    ],
+    "installation": [
+     "read FAIL no matching JSON value"
+    ],
+    "ies": [
+     "read ok"
+    ],
+    "drawing_cad": [
+     "read ok"
+    ],
+    "catalog": [
+     "read ok"
+    ]
+   },
+   "spec_source": {
+    "source": "linked_spec_sheet_unproven",
+    "url": "https://dam.iguzzini.com/adaptivemedia/rendition?id=bbda687c2fb567dd0eff111680e1e6fb6b3a3750"
+   }
+  },
+  {
+   "url": "https://www.iguzzini.com/us/allure-small-6/",
+   "variant": "product_group",
+   "children_kind": null,
+   "fields": {
+    "name": [
+     "Allure - 6\" (Small)"
+    ],
+    "sku": [],
+    "group_code": [
+     "G.0421"
+    ],
+    "category": [
+     "Indoor",
+     "Wall luminaires",
+     "Allure"
+    ],
+    "image": [
+     "https://www.iguzzini.com/globalassets/products/indoor/allure/na-media/allure---6-(small)/allure_img-variante_small.jpg"
+    ],
+    "specs": [
+     "W system: 8.7W, 11.6W",
+     "lm system: 648 - 1242lm",
+     "Luminous efficiency (real value): 74 - 112lm/W",
+     "CRI: 80",
+     "Optic and beam angle: AF - UP - Asymmetrical Forward Up, AF - DOWN - Asymmetrical forward down, AS - UP - Asymmetrical Side Up, AS - DOWN - Asymmetrical Side Down, AF / AF - Asymmetrical Forward / asymmetrical forward, AF / AS - Asymmetrical forward / asymmetrical side, AS / AS - Asymmetrical Side / Asymmetrical Side, AF / AS - Asymmetrical side / asymmetrical forward",
+     "Designer: iGuzzini"
+    ],
+    "spec_sheet": [
+     "https://dam.iguzzini.com/adaptivemedia/rendition?id=3ec8bc4418567b9cc16d2881bc93e970bd0448b7"
+    ],
+    "installation": [
+     "https://dam.iguzzini.com/adaptivemedia/rendition?id=1e6590887940c1c4a1485be938473fa812fd9571"
+    ],
+    "ies": [
+     "\thttps://dam.iguzzini.com/adaptivemedia/rendition?id=f023a8794d19d19e45aebdf116c797afcf5af579"
+    ],
+    "drawing_cad": [
+     "https://dam.iguzzini.com/adaptivemedia/rendition?id=beedb213046460a762c19f2976b5cdb9b93dc751"
+    ],
+    "catalog": []
+   },
+   "trace": {
+    "name": [
+     "read ok"
+    ],
+    "sku": [],
+    "group_code": [
+     "read ok"
+    ],
+    "category": [
+     "read ok"
+    ],
+    "image": [
+     "read ok"
+    ],
+    "specs": [
+     "read ok"
+    ],
+    "spec_sheet": [
+     "read ok"
+    ],
+    "installation": [
+     "read ok"
+    ],
+    "ies": [
+     "read ok"
+    ],
+    "drawing_cad": [
+     "read ok"
+    ],
+    "catalog": [
+     "read FAIL no matching JSON value"
+    ]
+   },
+   "spec_source": {
+    "source": "linked_spec_sheet_unproven",
+    "url": "https://dam.iguzzini.com/adaptivemedia/rendition?id=3ec8bc4418567b9cc16d2881bc93e970bd0448b7"
+   }
+  },
+  {
+   "url": "https://www.iguzzini.com/us/ipro-3-floodlight/",
+   "variant": "product_group",
+   "children_kind": null,
+   "fields": {
+    "name": [
+     "iPro 3 FloodLight"
+    ],
+    "sku": [],
+    "group_code": [
+     "G.0128"
+    ],
+    "category": [
+     "Outdoor",
+     "Floodlights",
+     "iPro"
+    ],
+    "image": [
+     "https://www.iguzzini.com/globalassets/products/indoor/ipro/na-media/ipro-3-floodlight/81.jpg"
+    ],
+    "specs": [
+     "W system: 7.7W",
+     "lm system: 435lm, 490lm, 550lm, 595lm",
+     "Luminous efficiency (real value): 48lm/W, 54lm/W, 61lm/W, 66lm/W",
+     "CRI: 80",
+     "Optic and beam angle: S - Spot 13°, F - Flood 31°, VWF - Very Wide Flood 78°, Elliptical longitudinal 49°, Transversal elliptical 49°",
+     "Designer: Mario Cucinella"
+    ],
+    "spec_sheet": [
+     "https://dam.iguzzini.com/adaptivemedia/rendition?id=59fccafae5182ab7379382b879361fb6673e2c00"
+    ],
+    "installation": [
+     "https://dam.iguzzini.com/adaptivemedia/rendition?id=c7c516689272b0c373d7062f46ebcc9e0ff4ef41"
+    ],
+    "ies": [
+     "https://dam.iguzzini.com/adaptivemedia/rendition?id=fc3a4eff250265a3b87c19e69384974f754227a5"
+    ],
+    "drawing_cad": [
+     "https://dam.iguzzini.com/adaptivemedia/rendition?id=483e0dc2e903477bacdea70ffbd479b77c981952"
+    ],
+    "catalog": []
+   },
+   "trace": {
+    "name": [
+     "read ok"
+    ],
+    "sku": [],
+    "group_code": [
+     "read ok"
+    ],
+    "category": [
+     "read ok"
+    ],
+    "image": [
+     "read ok"
+    ],
+    "specs": [
+     "read ok"
+    ],
+    "spec_sheet": [
+     "read ok"
+    ],
+    "installation": [
+     "read ok"
+    ],
+    "ies": [
+     "read ok"
+    ],
+    "drawing_cad": [
+     "read ok"
+    ],
+    "catalog": [
+     "read FAIL no matching JSON value"
+    ]
+   },
+   "spec_source": {
+    "source": "linked_spec_sheet_unproven",
+    "url": "https://dam.iguzzini.com/adaptivemedia/rendition?id=59fccafae5182ab7379382b879361fb6673e2c00"
+   }
+  },
+  {
+   "url": "https://www.iguzzini.com/us/palco-spotlight-medium/",
+   "variant": "product_group",
+   "children_kind": null,
+   "fields": {
+    "name": [
+     "Palco Medium Ø4¾\" (122mm)"
+    ],
+    "sku": [],
+    "group_code": [
+     "G.0052"
+    ],
+    "category": [
+     "Indoor",
+     "Fixtures for mains voltage track",
+     "Palco"
+    ],
+    "image": [
+     "https://www.iguzzini.com/globalassets/products/indoor/palco/na-media/palco-medium-o4-(122mm)/pro_med.jpg"
+    ],
+    "specs": [
+     "W system: 9.5W, 13W",
+     "lm system: 395 - 3080lm",
+     "Luminous efficiency (real value): 33 - 82lm/W",
+     "CRI: 80, 90",
+     "Optic and beam angle: SS - SuperSpot 4°, S - Spot 11°, M - Medium 18°, F - Flood 28°, WF - Wide Flood 42°",
+     "Designer: Artec Studio"
+    ],
+    "spec_sheet": [
+     "https://dam.iguzzini.com/adaptivemedia/rendition?&id=5c4229f0c92b3308ae834113c1d38ef228e41a2d"
+    ],
+    "installation": [
+     "https://dam.iguzzini.com/adaptivemedia/rendition?id=12cb0fc44a4401c763ce2d8797f90b787b4fb294"
+    ],
+    "ies": [
+     "\thttps://dam.iguzzini.com/adaptivemedia/rendition?id=03d97b915faa62e46145dfc8550ab6e2bbd2b497"
+    ],
+    "drawing_cad": [],
+    "catalog": []
+   },
+   "trace": {
+    "name": [
+     "read ok"
+    ],
+    "sku": [],
+    "group_code": [
+     "read ok"
+    ],
+    "category": [
+     "read ok"
+    ],
+    "image": [
+     "read ok"
+    ],
+    "specs": [
+     "read ok"
+    ],
+    "spec_sheet": [
+     "read ok"
+    ],
+    "installation": [
+     "read ok"
+    ],
+    "ies": [
+     "read ok"
+    ],
+    "drawing_cad": [
+     "read FAIL no matching JSON value"
+    ],
+    "catalog": [
+     "read FAIL no matching JSON value"
+    ]
+   },
+   "spec_source": {
+    "source": "linked_spec_sheet_unproven",
+    "url": "https://dam.iguzzini.com/adaptivemedia/rendition?&id=5c4229f0c92b3308ae834113c1d38ef228e41a2d"
+   }
+  },
+  {
+   "url": "https://www.iguzzini.com/us/2-circuit-track/",
+   "variant": "product_group",
+   "children_kind": null,
+   "fields": {
+    "name": [
+     "2-Circuit Track"
+    ],
+    "sku": [],
+    "group_code": [
+     "G.0197"
+    ],
+    "category": [
+     "Indoor",
+     "Fixtures for mains voltage track",
+     "Mains voltage Track"
+    ],
+    "image": [
+     "https://www.iguzzini.com/globalassets/products/indoor/mains-voltage-track/na-media/2-circuit-track/gruppo(2).jpg"
+    ],
+    "specs": [
+     "Designer: iGuzzini"
+    ],
+    "spec_sheet": [
+     "https://dam.iguzzini.com/adaptivemedia/rendition?id=780a3bd1cdd350f2cd0807f08393139c0d564cd8"
+    ],
+    "installation": [
+     "https://dam.iguzzini.com/adaptivemedia/rendition?id=f44ce997bf95393012e8b098680b3a66f11ad67e"
+    ],
+    "ies": [],
+    "drawing_cad": [],
+    "catalog": []
+   },
+   "trace": {
+    "name": [
+     "read ok"
+    ],
+    "sku": [],
+    "group_code": [
+     "read ok"
+    ],
+    "category": [
+     "read ok"
+    ],
+    "image": [
+     "read ok"
+    ],
+    "specs": [
+     "read ok"
+    ],
+    "spec_sheet": [
+     "read ok"
+    ],
+    "installation": [
+     "read ok"
+    ],
+    "ies": [
+     "read FAIL no matching JSON value"
+    ],
+    "drawing_cad": [
+     "read FAIL no matching JSON value"
+    ],
+    "catalog": [
+     "read FAIL no matching JSON value"
+    ]
+   },
+   "spec_source": {
+    "source": "linked_spec_sheet_unproven",
+    "url": "https://dam.iguzzini.com/adaptivemedia/rendition?id=780a3bd1cdd350f2cd0807f08393139c0d564cd8"
+   }
+  },
+  {
+   "url": "https://www.iguzzini.com/us/libera-pre-configured-linear-pendant/",
+   "variant": "product_group",
+   "children_kind": null,
+   "fields": {
+    "name": [
+     "Libera Pre-Configured - Pendant Linear"
+    ],
+    "sku": [],
+    "group_code": [
+     "G.0423"
+    ],
+    "category": [
+     "Indoor",
+     "Pendants",
+     "Libera"
+    ],
+    "image": [
+     "https://www.iguzzini.com/globalassets/products/indoor/libera/na-media/libera-pre-configured---pendant-linear/libera-sospensione-640x640.jpg"
+    ],
+    "specs": [
+     "W system: 1.3W, 2.2W, 2.6W, 5W, 5.9W",
+     "lm system: 166lm, 278lm, 307lm, 588lm, 589lm",
+     "Luminous efficiency (real value): 99lm/W, 117lm/W, 118lm/W, 126lm/W, 127lm/W",
+     "CRI: 90",
+     "Optic and beam angle: GL - general lighting 1°, UGR - Luminance control UGR<19",
+     "Designer: Artec Studio"
+    ],
+    "spec_sheet": [
+     "https://dam.iguzzini.com/adaptivemedia/rendition?id=4ba6559377daf3bd0e51b3929dbde858e33ef180"
+    ],
+    "installation": [
+     "https://dam.iguzzini.com/adaptivemedia/rendition?id=7a771be210a2dfc0e0f39875f3018bfffa667824"
+    ],
+    "ies": [
+     "https://dam.iguzzini.com/adaptivemedia/rendition?id=9bd67e29a07bd1e0412869351d4a524fca2a57b7"
+    ],
+    "drawing_cad": [],
+    "catalog": []
+   },
+   "trace": {
+    "name": [
+     "read ok"
+    ],
+    "sku": [],
+    "group_code": [
+     "read ok"
+    ],
+    "category": [
+     "read ok"
+    ],
+    "image": [
+     "read ok"
+    ],
+    "specs": [
+     "read ok"
+    ],
+    "spec_sheet": [
+     "read ok"
+    ],
+    "installation": [
+     "read ok"
+    ],
+    "ies": [
+     "read ok"
+    ],
+    "drawing_cad": [
+     "read FAIL no matching JSON value"
+    ],
+    "catalog": [
+     "read FAIL no matching JSON value"
+    ]
+   },
+   "spec_source": {
+    "source": "linked_spec_sheet_unproven",
+    "url": "https://dam.iguzzini.com/adaptivemedia/rendition?id=4ba6559377daf3bd0e51b3929dbde858e33ef180"
+   }
+  }
+ ]
+}

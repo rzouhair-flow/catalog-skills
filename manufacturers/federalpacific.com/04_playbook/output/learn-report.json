@@ -1,0 +1,149 @@
+{
+ "site": "https://federalpacific.com",
+ "pages": 6,
+ "unmatched_pages": [],
+ "variants": {
+  "product_line": {
+   "pages": 6,
+   "fields": {
+    "name": "6/6",
+    "sku": "3/6",
+    "category": "6/6",
+    "image": "6/6",
+    "description": "6/6",
+    "spec_sheet": "2/6",
+    "installation": "4/6",
+    "certificate": "0/6",
+    "catalog": "2/6",
+    "drawing_cad": "1/6"
+   }
+  }
+ },
+ "failing": {
+  "product_line.certificate": [
+   {
+    "page": "https://federalpacific.com/products/power-distribution-switchgear/pad-mounted-switchgear/pse-dead-front/",
+    "trace": [
+     "read FAIL no matching HTML value"
+    ]
+   },
+   {
+    "page": "https://federalpacific.com/products/power-distribution-switchgear/pad-mounted-switchgear/psi-live-front/",
+    "trace": [
+     "read FAIL no matching HTML value"
+    ]
+   },
+   {
+    "page": "https://federalpacific.com/products/power-distribution-switchgear/metal-enclosed/powercon/",
+    "trace": [
+     "read FAIL no matching HTML value"
+    ]
+   }
+  ],
+  "product_line.catalog": [
+   {
+    "page": "https://federalpacific.com/products/power-distribution-switchgear/pad-mounted-switchgear/pse-dead-front/",
+    "trace": [
+     "read FAIL no matching HTML value"
+    ]
+   },
+   {
+    "page": "https://federalpacific.com/products/power-distribution-switchgear/pad-mounted-switchgear/psi-live-front/",
+    "trace": [
+     "read FAIL no matching HTML value"
+    ]
+   },
+   {
+    "page": "https://federalpacific.com/products/power-quality-solutions/passive-harmonic-filters/lineator-auhf/",
+    "trace": [
+     "read FAIL no matching HTML value"
+    ]
+   }
+  ],
+  "product_line.drawing_cad": [
+   {
+    "page": "https://federalpacific.com/products/power-distribution-switchgear/pad-mounted-switchgear/pse-dead-front/",
+    "trace": [
+     "read FAIL no matching HTML value"
+    ]
+   },
+   {
+    "page": "https://federalpacific.com/products/power-distribution-switchgear/pad-mounted-switchgear/psi-live-front/",
+    "trace": [
+     "read FAIL no matching HTML value"
+    ]
+   },
+   {
+    "page": "https://federalpacific.com/products/power-distribution-switchgear/metal-enclosed/powercon/",
+    "trace": [
+     "read FAIL no matching HTML value"
+    ]
+   }
+  ],
+  "product_line.spec_sheet": [
+   {
+    "page": "https://federalpacific.com/products/power-distribution-switchgear/pad-mounted-switchgear/psi-live-front/",
+    "trace": [
+     "read FAIL no matching HTML value"
+    ]
+   },
+   {
+    "page": "https://federalpacific.com/products/power-distribution-switchgear/metal-enclosed/powercon/",
+    "trace": [
+     "read FAIL no matching HTML value"
+    ]
+   },
+   {
+    "page": "https://federalpacific.com/products/power-quality-solutions/passive-harmonic-filters/lineator-auhf/",
+    "trace": [
+     "read FAIL no matching HTML value"
+    ]
+   }
+  ],
+  "product_line.sku": [
+   {
+    "page": "https://federalpacific.com/products/power-distribution-switchgear/metal-enclosed/powercon/",
+    "trace": [
+     "read FAIL no matching HTML value"
+    ]
+   },
+   {
+    "page": "https://federalpacific.com/products/mining/parts-components/",
+    "trace": [
+     "read FAIL no matching HTML value"
+    ]
+   },
+   {
+    "page": "https://federalpacific.com/products/dry-type/low-voltage-transformers/",
+    "trace": [
+     "read FAIL no matching HTML value"
+    ]
+   }
+  ],
+  "product_line.installation": [
+   {
+    "page": "https://federalpacific.com/products/power-quality-solutions/passive-harmonic-filters/lineator-auhf/",
+    "trace": [
+     "read FAIL no matching HTML value"
+    ]
+   },
+   {
+    "page": "https://federalpacific.com/products/mining/parts-components/",
+    "trace": [
+     "read FAIL no matching HTML value"
+    ]
+   }
+  ]
+ },
+ "missing_instructions": [],
+ "html_only": true,
+ "page_and_robots_requests": 0,
+ "stopped": "",
+ "unattempted": 0,
+ "families": {},
+ "parts_with_parent": 0,
+ "spec_sources": {
+  "linked_spec_sheet_unproven": 2,
+  "none": 4
+ }
+}

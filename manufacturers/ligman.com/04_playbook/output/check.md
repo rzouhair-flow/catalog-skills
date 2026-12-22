@@ -1,0 +1,1 @@
+pass (playbook = 06_run/output/lighting-capture/capture.js: fetch-based; docs from #downloads by label: Product/Family spec sheet, Installation manual, IES, CE document (certificate), technical drawing / CAD / BIM / ULD kept in docs; catalog not published per product (catalogues page only))

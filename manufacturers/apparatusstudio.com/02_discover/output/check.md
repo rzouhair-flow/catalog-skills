@@ -1,0 +1,1 @@
+pass (sitemap_products_1 255 = /products.json 255 exactly (0 diff); 175 lighting by product_type in lighting-ref-urls.txt (in-stock first, then pip- made-to-order); 80 non-lighting out of scope; products-json.json saved)

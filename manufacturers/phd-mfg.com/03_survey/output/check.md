@@ -1,0 +1,2 @@
+pass (sample 8 = all REF pages in gap scope; contract minimum 25 not reachable, G2)
+survey --cache-only on 8 browser-captured pages: sku/name/category/spec_sheet 8/8 proven, image og:image 7/8 (hand route img.wp-post-image 8/8 in 04), description not a survey field (hand route in 04); installation/certificate not published (approvals are text only). 3 pages opened: sku 152 / 935 / 4201 = figure number printed in product_meta, values are product data

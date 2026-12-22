@@ -1,0 +1,206 @@
+{
+ "site": "https://www.led.com",
+ "learned": "2026-12-11 agent (ICM led.com Evolve run), from cached browser pages: ERLC, EMBA, EAP1, Town & Country, ECLS, EWAS (learned.txt); routes checked on all 48 cached pages. Copied structure from currentlighting.com (same Drupal/cdn.currentlighting.com template, but led.com has no brand div, no photometry table, h1 not split).",
+ "navigation": {
+  "start": [
+   "https://www.led.com/products/outdoor-lighting"
+  ],
+  "product_links": {
+   "do": "read",
+   "css": "a[href^='https://www.led.com/']",
+   "attr": "href",
+   "all": true
+  },
+  "instructions": "No sitemap (robots Sitemap: www.gecurrent.com/sitemap.xml redirects to the home page). Product listing /products/outdoor-lighting shows brand facet links EVOLVE (19) and EVOLVE ROADWAY (29); each facet listing is paged (?page=1 from its pager, 15 per page). Product pages = /<slug>/<numeric id>. The /brands/evolve 'Explore Products' link returns the site's own 403 'No Result(s)' page. Rung 1 is 403: browser only."
+ },
+ "not_published": {
+  "sku_orderable": "ordering grid only in spec sheet PDFs (needs_file)",
+  "manual": "no user manuals",
+  "certificate": "no certificates; Certifications/Ratings are spec rows",
+  "sds": "none",
+  "lifecycle": "none",
+  "etim": "none",
+  "children": "no configuration table on pages"
+ },
+ "variants": [
+  {
+   "name": "series",
+   "match": {
+    "css": "script[type='application/ld+json']",
+    "text": "\"Product\""
+   },
+   "children_kind": null,
+   "fields": {
+    "name": {
+     "steps": [
+      {
+       "do": "read",
+       "css": "h1"
+      }
+     ],
+     "instructions": "Page heading h1 (also JSON-LD Product.name): series name, e.g. 'Evolve® ERLC', 'EAP1 Proline Switchable Area Light', 'EMBA' (poles print only the code).",
+     "pitfalls": [
+      "some headings carry a note: 'Evolve® LED Post Top EPPE - Agent Restricted'"
+     ]
+    },
+    "brand": {
+     "steps": [
+      {
+       "do": "read",
+       "css": "h1",
+       "extract": "(?-i:(Evolve))"
+      }
+     ],
+     "instructions": "Brand is printed only as the 'Evolve®' prefix of the heading. ProLine switchable (EAP1/ECP2/EFP1/EWP1), poles and brackets print no brand on the page; they are Evolve by the listing facet (EVOLVE / EVOLVE ROADWAY) that links them.",
+     "not_available_when": "poles, brackets, ProLine switchable pages (brand only from the listing facet)"
+    },
+    "sku": {
+     "steps": [
+      {
+       "do": "read",
+       "css": "h1, div.product-family-desc",
+       "extract": "(?-i:\\b((?!LED\\b)[A-Z][A-Z0-9]{2,}(?:-[A-Z0-9]+)?)\\b)"
+      }
+     ],
+     "instructions": "No SKU pages: each /<slug>/<numeric id> is a series page and JSON-LD Product.sku is empty. Series code = first upper-case code token of the h1 (ERLC, EAP1, ERHM04, SSS-E, ESPL in '(ESPL)', EPPE); when the heading is a marketing name (Town & Country, Salem, Americana, Avery Streetdreams, Twin Contemporary) the intro div.product-family-desc prints '<CODE> Series' (EPTT, EPST, EPAM, EPAS, EPTC). Orderable codes only in the spec sheet ordering grid (needs_file).",
+     "pitfalls": [
+      "'LED' is an upper-case word in headings/intros: excluded",
+      "Mounting Brackets prints no code: sku not published there"
+     ],
+     "not_available_when": "brackets-and-mounting-accessories prints no code"
+    },
+    "description": {
+     "steps": [
+      {
+       "do": "read",
+       "css": "meta[name='description']",
+       "attr": "content"
+      }
+     ],
+     "instructions": "Intro sentence under the heading (div.product-family-desc; same text in meta description and JSON-LD Product.description)."
+    },
+    "category": {
+     "steps": [
+      {
+       "do": "read",
+       "css": "script[type='application/ld+json']",
+       "text": "WebPage",
+       "attr": "text",
+       "extract": "\"@type\":\\s*\"WebPage\",\\s*\"url\":\\s*\"[^\"]*\",\\s*\"name\":\\s*\"[^\"|]*\\|\\s*([^\"|]+?)\\s*\\|"
+      }
+     ],
+     "instructions": "No visible breadcrumb. JSON-LD WebPage.name is '<name> Outdoor Lighting | <subcategory> | Current': take the middle segment (Area & Site, Flood, Wall Mount, Canopy & Garage, Roadway & Street, Decorative Post Top, Poles & Brackets), the outdoor menu subcategory.",
+     "pitfalls": [
+      "BreadcrumbList position 2/3 = URL slug and node id: not categories",
+      "dataLayer web_product_menu_subcat_grouping says 'LED Deco Lamps' on poles: not used"
+     ]
+    },
+    "image": {
+     "steps": [
+      {
+       "do": "read",
+       "css": "a[href*='/site/prodimage1200/']",
+       "attr": "href",
+       "all": true
+      }
+     ],
+     "instructions": "Photo gallery beside the heading; links to 1200 px images on cdn.currentlighting.com/site/prodimage1200/ (served via a marvel-b1-cdn.bc0a.com prefix in JSON-LD). First = main image. URLs only.",
+     "pitfalls": [
+      "carousel repeats slides: de-duplicated"
+     ]
+    },
+    "specs": {
+     "steps": [
+      {
+       "do": "read",
+       "css": "table tr",
+       "all": true
+      }
+     ],
+     "instructions": "Section 'Specifications': one table, rows '<label> | <value>' (Voltage Offering, Lumen Range, CCT Offering, CRI, Efficacy Range, Ratings, Warranty, Product Technology...). Poles have 2 rows (Ratings, Warranty).",
+     "pitfalls": [
+      "the Specifications block is printed twice (desktop/print): rows de-duplicated",
+      "html-only replay reads whole rows '<label> <value>'"
+     ],
+     "not_available_when": "Mounting Brackets has no Specifications table"
+    },
+    "spec_sheet": {
+     "steps": [
+      {
+       "do": "read",
+       "css": ".spec_anchorLink a[href*='/site/specsheet/']",
+       "attr": "href",
+       "all": true
+      }
+     ],
+     "instructions": "Accordion '#accordion' panel 'Spec Sheets' under Product Documents: every link on cdn.currentlighting.com/site/specsheet/ (several generations per series, e.g. ERLC Gen7 + Gen6).",
+     "not_available_when": "Mounting Brackets and SSS-E list no spec sheet"
+    },
+    "installation": {
+     "steps": [
+      {
+       "do": "read",
+       "css": ".spec_anchorLink a[href*='/site/installationmanuals/']",
+       "attr": "href",
+       "all": true
+      }
+     ],
+     "instructions": "Panel 'Technical Documents': installation manuals on /site/installationmanuals/ (accessory manuals such as surge protector / FAM are listed too).",
+     "not_available_when": "poles and brackets have no Technical Documents panel"
+    },
+    "catalog": {
+     "steps": [
+      {
+       "do": "read",
+       "css": ".spec_anchorLink a[href*='/site/brochure/']",
+       "attr": "href",
+       "all": true
+      }
+     ],
+     "instructions": "Panel 'Brochures / Catalogs' (/site/brochure/).",
+     "pitfalls": [
+      "mostly portfolio brochures shared by many pages (Evolve Outdoor Fixtures OLP3186 on 22/48, LightGrid CTRL046 18, Poles & Brackets OLP3189 15): links, not product-specific proof"
+     ]
+    },
+    "drawing_cad": {
+     "steps": [
+      {
+       "do": "read",
+       "css": ".spec_anchorLink a[href*='/site/bim/']",
+       "attr": "href",
+       "all": true
+      }
+     ],
+     "instructions": "Panel 'Design / BIM Files': Revit links on /raw/upload/site/bim/ (2/48 pages).",
+     "not_available_when": "almost all Evolve pages publish no BIM"
+    },
+    "ies": {
+     "steps": [
+      {
+       "do": "read",
+       "css": ".spec_anchorLink a[href*='/site/ies/']",
+       "attr": "href",
+       "all": true
+      }
+     ],
+     "instructions": "Panel 'IES': zipped IES sets on /raw/upload/site/ies/*.zip (no per-configuration photometry table on led.com).",
+     "not_available_when": "poles, brackets"
+    },
+    "warranty": {
+     "steps": [
+      {
+       "do": "read",
+       "css": ".spec_anchorLink a[href*='/site/warranty/']",
+       "attr": "href",
+       "all": true
+      }
+     ],
+     "instructions": "Panel 'Warranties': Evolve luminaire / pole limited warranty PDFs (/site/warranty/), shared by the brand.",
+     "pitfalls": [
+      "brand-wide documents: site furniture for proof"
+     ]
+    }
+   }
+  }
+ ]
+}

@@ -1,0 +1,42 @@
+{
+  "site": "https://www.lightingservicesinc.com",
+  "learned": "2026-12-11, sample B1 agent (sample gap-fill), plain HTTP rung 1, shape after ledlinearusa.com / soleracorp.com playbooks. Walk-through of server HTML: lp1-superspot-series (downloads accordion: Spec Sheet, Fixture Fittings, Control Info, Photometry, Installation Instructions, Technical Info, Brochures, CAD), 5-series-unitrack-housings, plus the 30-page survey sample (sslgr30-series, wireless-dmx-controltrack, lx2048-series).",
+  "navigation": {
+    "start": ["https://www.lightingservicesinc.com/sitemap.xml"],
+    "product_links": {"do": "read", "css": "loc", "all": true},
+    "instructions": "sitemap.xml -> ?page=1, ?page=2: product pages are /product/<slug> (58). /products is the listing (pager ?page=1..4; facet filters ?f[0]= are robots-disallowed). /product/product-builder is the configurator, not a product. /gallery and /resources are project galleries and document pages.",
+    "not_products": ["/products", "/product/product-builder", "/gallery/", "/resources/", "/sites/default/files/"]
+  },
+  "variants": [
+    {
+      "name": "series",
+      "match": {"css": ".attributes h1"},
+      "fields": {
+        "sku": {"steps": [{"do": "read", "css": ".attributes h1"}], "sku_kind": "series",
+          "instructions": "Heading right of the photo gallery (.attributes h1): the series heading, e.g. 'LP1 SuperSPOT Series', 'LX2048 Series'. No orderable catalog number is printed on the page (Product Builder / spec sheet ordering guide build them): never build one.",
+          "verify": "equals <title> before ' | Lighting Services Inc'", "pitfalls": ["IES/LM-79 file names (LP1-IES-ZE411-903004) are file names, never proof"], "not_available_when": "never seen"},
+        "name": {"steps": [{"do": "read", "css": ".attributes h1"}],
+          "instructions": "Same heading as sku.", "verify": "equals the <title> prefix", "pitfalls": [], "not_available_when": "never seen"},
+        "specs": {"steps": [{"do": "read", "css": ".attributes .field--label-above", "all": true}],
+          "instructions": "Label/value list under the h1: Effective Throw, Beam Spread, Delivered Lumens, Size and Weight, Colors, Lifetime, Wattage, Availability, Warranty (div.field__label + value).",
+          "verify": "label + value text", "pitfalls": ["Colors is icons only (no text)"], "not_available_when": "never seen"},
+        "description": {"steps": [{"do": "read", "css": ".field--name-field-product-specs li", "all": true, "optional": true}],
+          "instructions": "'Product Specifications' bullet list below the Summary.", "verify": "bullets about this product", "pitfalls": [], "not_available_when": "some accessories"},
+        "image": {"steps": [{"do": "read", "css": "meta[property='og:image']", "attr": "content"}],
+          "instructions": "og:image meta = the first gallery photo (/sites/default/files/styles/extra_large/public/<yyyy-mm>/<name>.jpg.webp). Record the URL; never download.",
+          "verify": "file name names the product (lp1.jpg), not a logo", "pitfalls": [], "not_available_when": "never seen"},
+        "spec_sheet": {"steps": [{"do": "read", "css": "#spec-sheet .views-field-field-media-document a", "attr": "href", "all": true}],
+          "instructions": "Downloads accordion 'Spec Sheet' (div#spec-sheet, in server HTML though collapsed): each row's document link (e.g. 'LP1 Spec Sheet 08-25', accessories sheet, CONTROLTrack variant sheet). Record hrefs; never open.",
+          "verify": "PDF under /sites/default/files/", "pitfalls": ["Fixture Fittings, Control Info, Technical Info are other accordions"], "not_available_when": "rare: 1/30 sample page has no Spec Sheet accordion"},
+        "installation": {"steps": [{"do": "read", "css": "#installation-instructions .views-field-field-media-document a", "attr": "href", "all": true, "optional": true}],
+          "instructions": "Downloads accordion 'Installation Instructions'.", "verify": "PDF", "pitfalls": [], "not_available_when": "some accessories"},
+        "drawing_cad": {"steps": [{"do": "read", "css": "#cad .views-field-field-media-document a", "attr": "href", "all": true, "optional": true}],
+          "instructions": "Downloads accordion 'CAD'. URLs only.", "verify": "dwg/zip/pdf", "pitfalls": ["never download"], "not_available_when": "some pages"},
+        "certificate": {"steps": [{"do": "read", "css": "#technical-info .views-field-field-media-document a", "attr": "href", "all": true, "optional": true}],
+          "instructions": "Downloads accordion 'Technical Info' (reliability reports, application sheets).", "verify": "PDF", "pitfalls": ["generic IS-#### notes repeat across products"], "not_available_when": "some pages"},
+        "catalog": {"steps": [{"do": "read", "css": "#brochures .views-field-field-media-document a", "attr": "href", "all": true, "optional": true}],
+          "instructions": "Downloads accordion 'Brochures'.", "verify": "PDF", "pitfalls": ["LED Lighting Brochure repeats across pages"], "not_available_when": "about a third of pages"}
+      }
+    }
+  ]
+}

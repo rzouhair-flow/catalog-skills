@@ -1,0 +1,206 @@
+{
+ "site": "https://www.acuitybrands.com",
+ "learned": "2026-12-10, acuity ICM agent (lighting-icm-2026-12-10), rung 2 only: 30 series pages captured in the Playwright MCP browser (rendered DOM) and replayed from cache; 3-4 per brand: Lithonia RSAO/6JBK/6\" P Series/FMLSDL, Holophane PPSQL2/NYA/MGC/AERS, Gotham EVO6SQ/Incito/EVO food service/EVO4 wall wash, Juno LSPREAD/TR25/QC/T1051L, Mark SLOT6/RUBIK/SLOT4/SLOT1, Peerless Aptitude/Prim/Apex, Hydrel Lowell/HYLINE100/4421C/Wander3, nLight rPODL/rPODLA/rSBOR. URLs in learned.txt. | 2026-12-13 lighting lead: added description (Overview box, 12/12 check-12 cached) and DOC_Type=Catalogs to catalog.",
+ "access": "Cloudflare 403 to plain HTTP (even robots.txt). Every page must be captured in the visible browser and imported into the cache (_tools/import_browser_pages.py) before --html-only replay; an uncached page makes the replay fetch robots.txt, get 403 and write a 45-min .cooldown.json hold.",
+ "navigation": {
+  "start": [
+   "https://www.acuitybrands.com/sitemap.xml"
+  ],
+  "product_links": {
+   "do": "read",
+   "css": "loc",
+   "attr": "text",
+   "all": true
+  },
+  "instructions": "robots.txt -> /sitemap.xml (one flat sitemap, ~4,084 <loc>). Product pages are /products/detail/<page id>/<brand-seg>/<series-slug>/<tagline-slug> (3,393). /products/family/<slug> (118) are marketing landings that client-redirect to brand subdomains (juno.acuitybrands.com ...): not product pages. Brand segment selects scope (lithonia-lighting, holophane, gotham-lighting, juno, mark-architectural-lighting, peerless, hydrel, nlight in scope; distech-controls, atrius, ke2-therm etc. out).",
+  "not_products": [
+   "/products/family/",
+   "/resources/",
+   "/support/",
+   "/who-we-are/"
+  ]
+ },
+ "variants": [
+  {
+   "name": "series",
+   "match": {
+    "url": "/products/detail/\\d+/"
+   },
+   "children_kind": "configurable",
+   "fields": {
+    "name": {
+     "steps": [
+      {
+       "do": "read",
+       "css": "h1"
+      }
+     ],
+     "instructions": "Page heading (h1) at the top left of the gallery, e.g. 'EVO® 6\" Square Downlight', 'RSAO'. The browser tab title adds ' - <tagline>': ignore it.",
+     "pitfalls": [
+      "HTML entities in names (&amp;, ®, ™): decode before matching"
+     ]
+    },
+    "sku": {
+     "steps": [
+      {
+       "do": "read",
+       "css": "table.specifications-table tr td:last-child",
+       "label": "^Series\\b",
+       "attr": "text",
+       "all": true
+      }
+     ],
+     "instructions": "Tab 'Specifications' (next to 'Overview'): the row labelled exactly 'Series'. Value = series code(s), comma separated when the page covers several series (e.g. 'EVO6SQ, EVO6SQSH'). These are configuration prefixes, not full catalog numbers.",
+     "verify": "equals the Series row printed on the page",
+     "pitfalls": [
+      "Gotham pages also have 'Product Series' (e.g. EVO): read 'Series', not 'Product Series'",
+      "the /products/detail/<id>/ number is a page id, never a SKU",
+      "a comma list is one value: split on ', ' downstream"
+     ]
+    },
+    "category": {
+     "steps": [
+      {
+       "do": "read",
+       "css": "table.specifications-table tr td:last-child",
+       "label": "^Product Type\\b",
+       "attr": "text"
+      }
+     ],
+     "instructions": "Specifications table, row 'Product Type' (Downlight, Pole, Linear, Track Head, Sensor ...). The JSON-LD breadcrumb has no category (only 'Acuity Brands Lighting > Products > <name>').",
+     "pitfalls": [
+      "breadcrumb carries no category"
+     ]
+    },
+    "description": {
+     "steps": [
+      {
+       "do": "read",
+       "css": ".tabs__section__overview .show-more-section-body"
+      }
+     ],
+     "instructions": "Tab 'Overview' (open by default, under the gallery): the marketing paragraph(s) in the 'Read More' box. Full text; meta description is the same text cut at about 200 characters (fallback only).",
+     "pitfalls": [
+      "meta name=description / og:description are truncated: use the Overview box",
+      "the 'Read More' toggle text is outside the box",
+      "discontinued pages: the box starts with 'This product has been discontinued ... contact your local sales representative'; notice-only text (262/2,224) is a lifecycle signal, not a description"
+     ],
+     "not_available_when": "accessory/replacement-part pages with no Overview text"
+    },
+    "image": {
+     "steps": [
+      {
+       "do": "read",
+       "css": "img.pdp-gallery-image",
+       "attr": "data-src",
+       "all": true
+      }
+     ],
+     "instructions": "Photo gallery at the top of the page; first image is the hero. URLs are on img.acuitybrands.com/public-assets/catalog/<page id>/. Record URLs only.",
+     "pitfalls": [
+      "meta og:image is the brand LOGO (pdp-logos/logo_png-<brand>.png), not a product photo",
+      "thumbnails (_thm) repeat the gallery (_mid)"
+     ]
+    },
+    "specs": {
+     "steps": [
+      {
+       "do": "read",
+       "css": "table.specifications-table tr",
+       "attr": "text",
+       "all": true
+      }
+     ],
+     "instructions": "Tab 'Specifications': two-column table, label (td 1) and value (td 2), e.g. 'Aperture Size | 6 IN', 'CCT / LED Color | 2700 K, 3000 K ...'. Each row reads as '<label> <value>'. Values are option ranges for the whole series.",
+     "pitfalls": [
+      "the 'Overview' marketing text (OPTICS / PERFORMANCE bullets) is not the spec table",
+      "html-only replay cannot use pairs: rows are 'label value' strings"
+     ]
+    },
+    "spec_sheet": {
+     "steps": [
+      {
+       "do": "read",
+       "css": "a.document-link[href$='DOC_Type=SPEC_SHEET']",
+       "attr": "href",
+       "all": true
+      }
+     ],
+     "instructions": "PRODUCT INFORMATION > 'Spec Sheets' accordion: rows with Document Type 'Spec Sheet'; the 'View' link of each row (one per series/variant, e.g. EVO6SQ.pdf, EVO6SQ-NTUNE.pdf). Links only: /api/ is disallowed by robots.txt, never fetch.",
+     "verify": "link URL ends with DOC_Type=SPEC_SHEET",
+     "pitfalls": [
+      "'Replacement Part Spec Sheet' (DOC_Type=Replacement_Part_Spec_Sheet) is not this product's sheet",
+      "the BUILD CAT. # / SUBMITTAL SPEC SHEET configurator is not a document: do not click",
+      "each row also has a Download link (&attachment=true): same file"
+     ]
+    },
+    "installation": {
+     "steps": [
+      {
+       "do": "read",
+       "css": "a.document-link[href$='DOC_Type=Installation_Instruction_Sheets']",
+       "attr": "href",
+       "all": true
+      }
+     ],
+     "instructions": "PRODUCT INFORMATION > 'Technical Documents' accordion: rows with Document Type 'Installation Instructions'; take each 'View' link.",
+     "not_available_when": "about 1 in 6 pages (accessories, controllers) list none"
+    },
+    "manual": {
+     "steps": [
+      {
+       "do": "read",
+       "css": "a.document-link[href$='DOC_Type=User_Manual']",
+       "attr": "href",
+       "all": true
+      }
+     ],
+     "instructions": "'Technical Documents' accordion, Document Type 'User Manual'.",
+     "not_available_when": "most fixtures (5/30 in survey, mostly controls/dynamic)"
+    },
+    "sds": {
+     "steps": [
+      {
+       "do": "read",
+       "css": "a.document-link[href$='DOC_Type=Material_Safety_Data_Sheet']",
+       "attr": "href",
+       "all": true
+      }
+     ],
+     "instructions": "'Technical Documents' accordion, Document Type 'Material Safety Data Sheet'.",
+     "not_available_when": "only products with batteries (4/30)"
+    },
+    "catalog": {
+     "steps": [
+      {
+       "do": "read",
+       "css": "a.document-link[href$='DOC_Type=Brochures'], a.document-link[href$='DOC_Type=Sell_Sheet'], a.document-link[href$='DOC_Type=Catalogs']",
+       "attr": "href",
+       "all": true
+      }
+     ],
+     "instructions": "Document Type 'Brochures', 'Sell Sheet' or 'Catalogs' rows (Spec Sheets or Technical Documents accordion).",
+     "not_available_when": "about half the pages (15/30)"
+    },
+    "drawing_cad": {
+     "steps": [
+      {
+       "do": "read",
+       "css": "a.document-link[href$='DOC_Type=CAD'], a.document-link[href$='DOC_Type=2D_Model'], a.document-link[href$='DOC_Type=Revit_Model'], a.document-link[href$='DOC_Type=Riser_Model']",
+       "attr": "href",
+       "all": true
+      }
+     ],
+     "instructions": "'Technical Documents' / 'Revit Component Files' rows with Document Type CAD, 2D Model, Revit Model or Riser Model. IES and BIM files sit in the 'Photometry & Revit (BIM)' accordion inside a JS search widget (links are template-filled): record them only from the rendered page, never call its search API.",
+     "not_available_when": "CAD-type rows on few pages (2/30); IES/BIM only in the JS widget"
+    }
+   }
+  }
+ ],
+ "not_published": {
+  "children": "Full catalog numbers: configurator (BUILD CAT. #) or 'View Stocked Products' (agent/distributor login). Ordering grammar is in each Spec Sheet PDF. Family kind: configurable.",
+  "lifecycle": "No product status on live pages; '(Discontinued)' tags only on document rows.",
+  "certificate": "No certificate documents; listings are spec rows (Regulatory Listing, Compliance, Environmental Listing).",
+  "etim": "No ETIM codes on pages."
+ }
+}

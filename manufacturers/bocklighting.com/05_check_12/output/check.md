@@ -1,0 +1,1 @@
+pass: batch 000 = 12 pages (lines 0-11) 12/12 200, 0 blocks: name 12/12, description 12/12, image 12/12, category 12/12, spec 3/12, IES 2/12, install 0/12 on page (hub route), cert 0/12, catalog 0/12.

@@ -1,0 +1,1 @@
+pass: routes in 06_run/output/lighting-capture/capture.js: name=h1, description=meta description + features text, image=first product image (not og:image, site-wide), spec=Datasheets/Product Specs, install=Manuals titled Install*/Setup, IES=Photometry Files, cert=CE Compliance/DofC/ATM, catalog=Product Catalog. sku not published on pages.

@@ -1,0 +1,725 @@
+{
+ "site": "https://www.nvent.com",
+ "surveyed": "2026-12-10",
+ "sample_size": 29,
+ "fetch_failures": {},
+ "product_url_marker": "/products/",
+ "page_kinds": {
+  "product": 29,
+  "listing": 2
+ },
+ "not_product_pages": {
+  "https://www.nvent.com/en-us/industrial-automation": "listing",
+  "https://www.nvent.com/en-us/lenton": "listing"
+ },
+ "family_pages": {
+  "count": 9,
+  "of": 29,
+  "examples": {
+   "https://www.nvent.com/en-us/hoffman/products/qline-i-cover-screw-kit-0": {
+    "why": "children listed on page",
+    "how": "parts table (spec_table)"
+   },
+   "https://www.nvent.com/en-us/schroff/products/intelligent-pdu-en6xxx-230-vac-1-ph": {
+    "why": "children listed on page",
+    "how": "parts table (spec_table)"
+   },
+   "https://www.nvent.com/en-us/eriflex/products/dmh-metallic-spacer-0": {
+    "why": "children listed on page",
+    "how": "parts table (spec_table)"
+   },
+   "https://www.nvent.com/en-us/erico/products/cable-cable-rail-0": {
+    "why": "children listed on page",
+    "how": "parts table (spec_table)"
+   },
+   "https://www.nvent.com/en-us/lenton/products/t-series-horizontal-transition-installation-equipment-0": {
+    "why": "children listed on page",
+    "how": "parts table (spec_table)"
+   }
+  }
+ },
+ "page_type": "server_html",
+ "document_sections_seen": [
+  "Specifications",
+  "Installation Manual / Instruction Sheet",
+  "Technical Handbook",
+  "Drawing Document"
+ ],
+ "site_furniture_documents": [
+  "https://nvent.widen.net/content/jg25umgswm/original/nvent-rohs-declaration-efs-89230492.pdf",
+  "https://nvent.widen.net/content/jg25umgswm/original/nvent-rohs-declaration-efs-89230492.pdf?asset_type=Declaration",
+  "https://nvent.widen.net/content/nqvvxsew7o/original/nvent-tsca-declaration-efs-89230477.pdf",
+  "https://nvent.widen.net/content/nqvvxsew7o/original/nvent-tsca-declaration-efs-89230477.pdf?asset_type=Declaration",
+  "https://nvent.widen.net/content/ritypsq3mn/original/nvent-prop-65-declaration-efs-89230493.pdf",
+  "https://nvent.widen.net/content/ritypsq3mn/original/nvent-prop-65-declaration-efs-89230493.pdf?asset_type=Declaration",
+  "https://nvent.widen.net/content/uqwze94ffx/original/nvent-reach-declaration-efs-89230491.pdf",
+  "https://nvent.widen.net/content/uqwze94ffx/original/nvent-reach-declaration-efs-89230491.pdf?asset_type=Declaration",
+  "https://nvent.widen.net/content/vvwcm1xrmk/original/erico-distributor-statement---china.pdf?asset_type=Declaration"
+ ],
+ "fields": {
+  "sku": {
+   "routes": [
+    {
+     "type": "json_ld",
+     "how": "Product.sku",
+     "proof": "5/29",
+     "status": "partial",
+     "examples": [
+      {
+       "page": "https://www.nvent.com/en-us/caddy/products/efssp612as08",
+       "value": "SP612AS08"
+      },
+      {
+       "page": "https://www.nvent.com/en-us/caddy/products/efs4qti58",
+       "value": "4QTI58"
+      },
+      {
+       "page": "https://www.nvent.com/en-us/schroff/products/series-702-inserterextractor",
+       "value": "A702-1"
+      }
+     ]
+    },
+    {
+     "type": "page_state",
+     "how": "embedded JSON key \"sku\"",
+     "proof": "5/29",
+     "status": "partial",
+     "examples": [
+      {
+       "page": "https://www.nvent.com/en-us/caddy/products/efssp612as08",
+       "value": "SP612AS08"
+      },
+      {
+       "page": "https://www.nvent.com/en-us/caddy/products/efs4qti58",
+       "value": "4QTI58"
+      },
+      {
+       "page": "https://www.nvent.com/en-us/schroff/products/series-702-inserterextractor",
+       "value": "A702-1"
+      }
+     ]
+    }
+   ],
+   "coverage": "5/29",
+   "status": "partial",
+   "browser_instructions": "",
+   "verify": "equals the code printed on the page heading or spec table, not a page id",
+   "pitfalls": [],
+   "not_available_when": ""
+  },
+  "name": {
+   "routes": [
+    {
+     "type": "css",
+     "how": "h1",
+     "proof": "29/29",
+     "status": "proven",
+     "examples": [
+      {
+       "page": "https://www.nvent.com/en-us/caddy/products/efssp612as08",
+       "value": "BCSP Assembly, 4\" Box Depth, 8\" Box, 3/8\" Rod"
+      },
+      {
+       "page": "https://www.nvent.com/en-us/erico/products/modular-tdx-panel-protector-300-ka-0",
+       "value": "Modular TDX Panel Protector, 300 kA"
+      },
+      {
+       "page": "https://www.nvent.com/en-us/lenton/products/a12-standard-transition-coupler-coated-0",
+       "value": "A12 Standard Transition Coupler, Coated"
+      }
+     ]
+    },
+    {
+     "type": "json_ld",
+     "how": "Product.name",
+     "proof": "5/29",
+     "status": "partial",
+     "examples": [
+      {
+       "page": "https://www.nvent.com/en-us/caddy/products/efssp612as08",
+       "value": "BCSP Assembly, 4\" Box Depth, 8\" Box, 3/8\" Rod"
+      },
+      {
+       "page": "https://www.nvent.com/en-us/caddy/products/efs4qti58",
+       "value": "nVent CADDY Rod Lock Spring Steel Rod Hanger to Flange Clip, 1/4\" Rod, 5/16\"–1/2\" Flange"
+      },
+      {
+       "page": "https://www.nvent.com/en-us/schroff/products/series-702-inserterextractor",
+       "value": "702 Inserter/Extractor"
+      }
+     ]
+    }
+   ],
+   "coverage": "29/29",
+   "status": "proven",
+   "browser_instructions": "",
+   "verify": "value present and belongs to this product",
+   "pitfalls": [],
+   "not_available_when": ""
+  },
+  "category": {
+   "routes": [
+    {
+     "type": "css",
+     "how": "nav[class*=breadcrumb]",
+     "proof": "29/29",
+     "status": "proven",
+     "examples": [
+      {
+       "page": "https://www.nvent.com/en-us/caddy/products/efssp612as08",
+       "value": "nVent CADDY Standard Prefab Assemblies > nVent CADDY BCSP Box/Conduit Securement Platform Assembly > BCSP Assembly, 4\" Box Depth, 8\" Box, 3/8\" Rod"
+      },
+      {
+       "page": "https://www.nvent.com/en-us/erico/products/modular-tdx-panel-protector-300-ka-0",
+       "value": "Surge Protection > Power Surge Protection > Non-DIN Rail Surge Protection > Transient Discriminating Panel Protectors > Modular TDX Panel Protector, 300 kA"
+      },
+      {
+       "page": "https://www.nvent.com/en-us/lenton/products/a12-standard-transition-coupler-coated-0",
+       "value": "Construction and Building Infrastructure > Concrete Reinforcement > Couplers > A12 Standard Transition Coupler, Coated"
+      }
+     ]
+    }
+   ],
+   "coverage": "29/29",
+   "status": "proven",
+   "browser_instructions": "",
+   "verify": "the page breadcrumb, without Home/Products",
+   "pitfalls": [],
+   "not_available_when": ""
+  },
+  "image": {
+   "routes": [
+    {
+     "type": "css",
+     "how": "meta[property=\"og:image\"]@content",
+     "proof": "29/29",
+     "status": "proven",
+     "examples": [
+      {
+       "page": "https://www.nvent.com/en-us/caddy/products/efssp612as08",
+       "value": "…"
+      },
+      {
+       "page": "https://www.nvent.com/en-us/erico/products/modular-tdx-panel-protector-300-ka-0",
+       "value": "…"
+      },
+      {
+       "page": "https://www.nvent.com/en-us/lenton/products/a12-standard-transition-coupler-coated-0",
+       "value": "…"
+      }
+     ]
+    },
+    {
+     "type": "json_ld",
+     "how": "Product.image",
+     "proof": "5/29",
+     "status": "partial",
+     "examples": [
+      {
+       "page": "https://www.nvent.com/en-us/caddy/products/efssp612as08",
+       "value": "…"
+      },
+      {
+       "page": "https://www.nvent.com/en-us/caddy/products/efs4qti58",
+       "value": "…"
+      },
+      {
+       "page": "https://www.nvent.com/en-us/schroff/products/series-702-inserterextractor",
+       "value": "…"
+      }
+     ]
+    }
+   ],
+   "coverage": "29/29",
+   "status": "proven",
+   "browser_instructions": "",
+   "verify": "a product photo URL, not a logo or placeholder",
+   "pitfalls": [],
+   "not_available_when": ""
+  },
+  "specs": {
+   "routes": [
+    {
+     "type": "css",
+     "how": "li.region-link__item (label, value)",
+     "proof": "29/29",
+     "status": "proven",
+     "examples": [
+      {
+       "page": "https://www.nvent.com/en-us/caddy/products/efssp612as08",
+       "value": "96 rows"
+      },
+      {
+       "page": "https://www.nvent.com/en-us/erico/products/modular-tdx-panel-protector-300-ka-0",
+       "value": "96 rows"
+      },
+      {
+       "page": "https://www.nvent.com/en-us/lenton/products/a12-standard-transition-coupler-coated-0",
+       "value": "96 rows"
+      }
+     ]
+    },
+    {
+     "type": "css",
+     "how": "<spec-table> component",
+     "proof": "16/29",
+     "status": "partial",
+     "examples": [
+      {
+       "page": "https://www.nvent.com/en-us/caddy/products/efssp612as08",
+       "value": "present"
+      },
+      {
+       "page": "https://www.nvent.com/en-us/lenton/products/a12-standard-transition-coupler-coated-0",
+       "value": "present"
+      },
+      {
+       "page": "https://www.nvent.com/en-us/hoffman/products/qline-i-cover-screw-kit-0",
+       "value": "present"
+      }
+     ]
+    },
+    {
+     "type": "page_state",
+     "how": "embedded JSON {\"name\",\"value\"} list",
+     "proof": "4/29",
+     "status": "partial",
+     "examples": [
+      {
+       "page": "https://www.nvent.com/en-us/caddy/products/efssp612as08",
+       "value": "10 pairs"
+      },
+      {
+       "page": "https://www.nvent.com/en-us/caddy/products/efs4qti58",
+       "value": "9 pairs"
+      },
+      {
+       "page": "https://www.nvent.com/en-us/schroff/products/series-702-inserterextractor",
+       "value": "5 pairs"
+      }
+     ]
+    },
+    {
+     "type": "css",
+     "how": "dl dt/dd pairs",
+     "proof": "3/29",
+     "status": "partial",
+     "examples": [
+      {
+       "page": "https://www.nvent.com/en-us/caddy/products/efssp612as08",
+       "value": "≥5 spec values"
+      },
+      {
+       "page": "https://www.nvent.com/en-us/caddy/products/efs4qti58",
+       "value": "≥5 spec values"
+      },
+      {
+       "page": "https://www.nvent.com/en-us/hoffman/products/encxd303012e3ptss4",
+       "value": "≥5 spec values"
+      }
+     ]
+    },
+    {
+     "type": "css",
+     "how": "<table> th/td pairs",
+     "proof": "3/29",
+     "status": "partial",
+     "examples": [
+      {
+       "page": "https://www.nvent.com/en-us/erico/products/cable-cable-rail-0",
+       "value": "≥5 spec values"
+      },
+      {
+       "page": "https://www.nvent.com/en-us/schroff/products/series-702-inserterextractor",
+       "value": "≥5 spec values"
+      },
+      {
+       "page": "https://www.nvent.com/en-us/erico/products/copper-or-steel-stud-steel-surface-0",
+       "value": "≥5 spec values"
+      }
+     ]
+    }
+   ],
+   "coverage": "29/29",
+   "status": "proven",
+   "browser_instructions": "",
+   "verify": "value present and belongs to this product",
+   "pitfalls": [],
+   "not_available_when": ""
+  },
+  "spec_sheet": {
+   "routes": [
+    {
+     "type": "css",
+     "how": "a[href*=\"/original/\"]",
+     "proof": "9/29",
+     "status": "partial",
+     "examples": [
+      {
+       "page": "https://www.nvent.com/en-us/caddy/products/efssp612as08",
+       "value": "https://nvent.widen.net/content/q4ntu5aktw/original/n1374405-usen.pdf?asset_type=Data Sheet"
+      },
+      {
+       "page": "https://www.nvent.com/en-us/schroff/products/intelligent-pdu-en6xxx-230-vac-1-ph",
+       "value": "https://nvent.widen.net/content/y0cydbecvv/original/en6350-spec-sheet-r.pdf?asset_type=Data Sheet"
+      },
+      {
+       "page": "https://www.nvent.com/en-us/caddy/products/efs4qti58",
+       "value": "https://nvent.widen.net/content/9612a54shp/original/h85934-usen.pdf?asset_type=Data Sheet"
+      }
+     ],
+     "label_variants": [
+      "nVent ERICO Cadweld Welded Electrical Connections 3.08 MB En",
+      "nVent CADDY Prefabricated and Custom Solutions 2.34 MB Engli",
+      "EN6350-Spec-Sheet-R.pdf English EN6350-Spec-Sheet-R.pdf",
+      "EN6337 Spec Sheet.pdf English EN6337 Spec Sheet.pdf",
+      "EN6380-Spec-Sheet-R.pdf English EN6380-Spec-Sheet-R.pdf"
+     ]
+    },
+    {
+     "type": "page_state",
+     "how": "PDF in embedded JSON",
+     "proof": "2/29",
+     "status": "partial",
+     "examples": [
+      {
+       "page": "https://www.nvent.com/en-us/schroff/products/intelligent-pdu-en6xxx-230-vac-1-ph",
+       "value": "https://nvent.widen.net/content/y0cydbecvv/original/en6350-spec-sheet-r.pdf"
+      },
+      {
+       "page": "https://www.nvent.com/en-us/hoffman/products/encxd303012e3ptss4",
+       "value": "https://nvent.widen.net/content/tddhnmikkf/original/spec-01464.pdf"
+      }
+     ],
+     "label_variants": [
+      "</a> </div> <div class= document-list__wrapper > <a href=",
+      "eet</h3> <div> <div class= document-list__wrapper > <a href="
+     ]
+    }
+   ],
+   "coverage": "9/29",
+   "status": "partial",
+   "browser_instructions": "",
+   "verify": "the PDF prints this product's code on a row with ratings (spec_resolve matcher); a family sheet must list this code",
+   "pitfalls": [],
+   "not_available_when": ""
+  },
+  "installation": {
+   "routes": [
+    {
+     "type": "css",
+     "how": "a[href*=\"/original/\"]",
+     "proof": "11/29",
+     "status": "partial",
+     "examples": [
+      {
+       "page": "https://www.nvent.com/en-us/erico/products/modular-tdx-panel-protector-300-ka-0",
+       "value": "https://nvent.widen.net/content/gyvtyngu4s/original/ipcr1510.pdf?asset_type=Installation Manual / Instruction Sheet"
+      },
+      {
+       "page": "https://www.nvent.com/en-us/lenton/products/a12-standard-transition-coupler-coated-0",
+       "value": "https://nvent.widen.net/content/dxv7q7kdqz/original/ipnasc01.pdf?asset_type=Installation Manual / Instruction Sheet"
+      },
+      {
+       "page": "https://www.nvent.com/en-us/schroff/products/intelligent-pdu-en6xxx-230-vac-1-ph",
+       "value": "https://nvent.widen.net/content/3ogfhlellk/original/enlogic-advantage-series-user-manual.pdf?asset_type=Installation Manual / Instruction Sheet"
+      }
+     ],
+     "label_variants": [
+      "TDX100M And TDX200M Series 4.69 MB English TDX100M And TDX20",
+      "nVent LENTON Installation Instructions Standard Coupler – Am",
+      "nVent LENTON Field Touch Up Recommendations for Epoxy Coated",
+      "ENLOGIC-Advantage-Series-User-Manual.pdf English ENLOGIC-Adv",
+      "Quick-Start-Guide-of-iPDU-Advantage-Series.pdf English Quick"
+     ]
+    }
+   ],
+   "coverage": "11/29",
+   "status": "partial",
+   "browser_instructions": "",
+   "verify": "value present and belongs to this product",
+   "pitfalls": [],
+   "not_available_when": ""
+  },
+  "manual": {
+   "routes": [
+    {
+     "type": "css",
+     "how": "a[href*=\"/original/\"]",
+     "proof": "2/29",
+     "status": "partial",
+     "examples": [
+      {
+       "page": "https://www.nvent.com/en-us/erico/products/modular-tdx-panel-protector-300-ka-0",
+       "value": "https://nvent.widen.net/content/a7cpvftcwz/original/tncr009.pdf?asset_type=Technical Handbook"
+      },
+      {
+       "page": "https://www.nvent.com/en-us/lenton/products/a12-standard-transition-coupler-coated-0",
+       "value": "https://nvent.widen.net/content/r8v6jja7qu/original/c514w-usen.pdf?asset_type=Technical Handbook"
+      }
+     ],
+     "label_variants": [
+      "Technical Note TN CR 009, What national standards are applic",
+      "Technical Note TN CR 022, More Frequently Asked Questions 89",
+      "Technical Note TN CR 018, A Guide to Power Quality Problems ",
+      "Technical Note TN CR 007, - What are clamping voltages, supp",
+      "Technical Note TN CR 024, How to Select the Best Value Trans"
+     ]
+    },
+    {
+     "type": "page_state",
+     "how": "PDF in embedded JSON",
+     "proof": "1/29",
+     "status": "partial",
+     "examples": [
+      {
+       "page": "https://www.nvent.com/en-us/schroff/products/intelligent-pdu-en6xxx-230-vac-1-ph",
+       "value": "https://nvent.widen.net/content/3ogfhlellk/original/enlogic-advantage-series-user-manual.pdf"
+      }
+     ],
+     "label_variants": [
+      "eet</h3> <div> <div class= document-list__wrapper > <a href="
+     ]
+    }
+   ],
+   "coverage": "2/29",
+   "status": "partial",
+   "browser_instructions": "",
+   "verify": "value present and belongs to this product",
+   "pitfalls": [],
+   "not_available_when": ""
+  },
+  "drawing_cad": {
+   "routes": [
+    {
+     "type": "css",
+     "how": "a[href*=\"/original/\"]",
+     "proof": "2/29",
+     "status": "partial",
+     "examples": [
+      {
+       "page": "https://www.nvent.com/en-us/schroff/products/intelligent-pdu-en6xxx-230-vac-1-ph",
+       "value": "https://nvent.widen.net/content/7cezca2ryo/original/en6350-wxyz_da_e1_released.pdf?asset_type=Drawing Document"
+      },
+      {
+       "page": "https://www.nvent.com/en-us/schroff/products/series-702-inserterextractor",
+       "value": "https://nvent.widen.net/content/qaqxn1snas/original/702-extractor-step-files.zip?asset_type=3D Step"
+      }
+     ],
+     "label_variants": [
+      "EN6350-WXYZ_DA_E1_Released.pdf 13.28 MB English EN6350-WXYZ_",
+      "TA-EN6325A-E1.pdf 753 KB English TA-EN6325A-E1.pdf",
+      "TA-EN6329A-E1.pdf 784 KB English TA-EN6329A-E1.pdf",
+      "EN6380-WXYZ_DA_E1_Released.pdf 18.02 MB English EN6380-WXYZ_",
+      "702 Extractor CAD Files 121 KB Chinese, English, French, Ger"
+     ]
+    }
+   ],
+   "coverage": "2/29",
+   "status": "partial",
+   "browser_instructions": "",
+   "verify": "value present and belongs to this product",
+   "pitfalls": [],
+   "not_available_when": ""
+  },
+  "certificate": {
+   "routes": [
+    {
+     "type": "css",
+     "how": "a[href*=\"/original/\"]",
+     "proof": "12/29",
+     "status": "partial",
+     "examples": [
+      {
+       "page": "https://www.nvent.com/en-us/lenton/products/a12-standard-transition-coupler-coated-0",
+       "value": "https://nvent.widen.net/content/5gimzmhhr4/original/iapmo-ues-er-0129-en.pdf?asset_type=Certification"
+      },
+      {
+       "page": "https://www.nvent.com/en-us/hoffman/products/qline-i-cover-screw-kit-0",
+       "value": "https://nvent.widen.net/content/uzxgqkf1s0/original/ce-ukca-00017_proline-12.pdf?asset_type=Approval Agency Certificate"
+      },
+      {
+       "page": "https://www.nvent.com/en-us/schroff/products/intelligent-pdu-en6xxx-230-vac-1-ph",
+       "value": "https://nvent.widen.net/content/yuk9ejwiwl/original/nvent-rohs-declaration-_schroff.pdf?asset_type=Declaration"
+      }
+     ],
+     "label_variants": [
+      "nVent TSCA Hoffman 201 KB English nVent TSCA Hoffman",
+      "nVent REACH Hoffman 214 KB English nVent REACH Hoffman",
+      "nVent Prop 65 Hoffman 220 KB English nVent Prop 65 Hoffman",
+      "nVent RoHS Hoffman 160 KB English nVent RoHS Hoffman",
+      "nVent RoHS SCHROFF 125 KB English nVent RoHS SCHROFF"
+     ]
+    },
+    {
+     "type": "page_state",
+     "how": "PDF in embedded JSON",
+     "proof": "5/29",
+     "status": "partial",
+     "examples": [
+      {
+       "page": "https://www.nvent.com/en-us/hoffman/products/qline-i-cover-screw-kit-0",
+       "value": "https://nvent.widen.net/content/uzxgqkf1s0/original/ce-ukca-00017_proline-12.pdf"
+      },
+      {
+       "page": "https://www.nvent.com/en-us/schroff/products/intelligent-pdu-en6xxx-230-vac-1-ph",
+       "value": "https://nvent.widen.net/content/yuk9ejwiwl/original/nvent-rohs-declaration-_schroff.pdf"
+      },
+      {
+       "page": "https://www.nvent.com/en-us/hoffman/products/ground-mounted-plinth-pgm-0",
+       "value": "https://nvent.widen.net/content/ksprcbjt57/original/nvent-tsca-declaration-hoffman.pdf"
+      }
+     ],
+     "label_variants": [
+      "/a> </div> <div class= document-list__wrapper > <a href=",
+      "ons</h3> <div> <div class= document-list__wrapper > <a href=",
+      "ate</h3> <div> <div class= document-list__wrapper > <a href="
+     ]
+    }
+   ],
+   "coverage": "12/29",
+   "status": "partial",
+   "browser_instructions": "",
+   "verify": "value present and belongs to this product",
+   "pitfalls": [],
+   "not_available_when": ""
+  },
+  "sds": {
+   "routes": [],
+   "coverage": "0/29",
+   "status": "not_found_on_sample",
+   "browser_instructions": "",
+   "verify": "value present and belongs to this product",
+   "pitfalls": [],
+   "not_available_when": ""
+  },
+  "catalog": {
+   "routes": [
+    {
+     "type": "css",
+     "how": "a[href*=\"/original/\"]",
+     "proof": "10/29",
+     "status": "partial",
+     "examples": [
+      {
+       "page": "https://www.nvent.com/en-us/erico/products/modular-tdx-panel-protector-300-ka-0",
+       "value": "https://nvent.widen.net/content/rm28r7w39q/original/h84330-en.pdf?asset_type=Brochure"
+      },
+      {
+       "page": "https://www.nvent.com/en-us/lenton/products/a12-standard-transition-coupler-coated-0",
+       "value": "https://nvent.widen.net/content/92xmlyocff/original/cp7j-usen.pdf?asset_type=Brochure"
+      },
+      {
+       "page": "https://www.nvent.com/en-us/eriflex/products/dmh-metallic-spacer-0",
+       "value": "https://nvent.widen.net/content/0zfsgoimf0/original/p1184b-wwen.pdf?asset_type=Brochure"
+      }
+     ],
+     "label_variants": [
+      "nVent ERICO Protection Solutions from the Ground Up 2.78 MB ",
+      "nVent CADDY Fixing, Fastening And Support Products for Elect",
+      "Rail Solutions - Expertly Engineered. Global Capabilities 4.",
+      "Solutions for Electrical Power And Ground Connections 9.5 MB",
+      "Grounding And Bonding for Electrical Systems 22.67 MB Englis"
+     ]
+    },
+    {
+     "type": "page_state",
+     "how": "PDF in embedded JSON",
+     "proof": "1/29",
+     "status": "partial",
+     "examples": [
+      {
+       "page": "https://www.nvent.com/en-us/caddy/products/efssp612as08",
+       "value": "https://nvent.widen.net/content/hs9sytsveq/original/caddy-fly-h87487-prefabbrochure-usen.pdf"
+      }
+     ],
+     "label_variants": [
+      "yer</h3> <div> <div class= document-list__wrapper > <a href="
+     ]
+    }
+   ],
+   "coverage": "10/29",
+   "status": "partial",
+   "browser_instructions": "",
+   "verify": "value present and belongs to this product",
+   "pitfalls": [],
+   "not_available_when": ""
+  },
+  "lifecycle": {
+   "routes": [],
+   "coverage": "0/29",
+   "status": "not_found_on_sample",
+   "browser_instructions": "",
+   "verify": "value present and belongs to this product",
+   "pitfalls": [],
+   "not_available_when": ""
+  },
+  "children": {
+   "routes": [
+    {
+     "type": "css",
+     "how": "parts table (spec_table)",
+     "proof": "11/29",
+     "status": "partial",
+     "examples": [
+      {
+       "page": "https://www.nvent.com/en-us/lenton/products/a12-standard-transition-coupler-coated-0",
+       "value": "1 parts"
+      },
+      {
+       "page": "https://www.nvent.com/en-us/hoffman/products/qline-i-cover-screw-kit-0",
+       "value": "4 parts"
+      },
+      {
+       "page": "https://www.nvent.com/en-us/schroff/products/intelligent-pdu-en6xxx-230-vac-1-ph",
+       "value": "4 parts"
+      }
+     ]
+    }
+   ],
+   "coverage": "11/29",
+   "status": "partial",
+   "browser_instructions": "",
+   "verify": "every child code has its own row/page (family_explode)",
+   "pitfalls": [],
+   "not_available_when": ""
+  }
+ },
+ "rules": [
+  "Never compose or guess a URL: every value comes from a listed route or the browser instructions.",
+  "A route below 90% of the sample is partial: try the next route, then the browser instructions, then record not_available_when."
+ ],
+ "sample_urls": [
+  "https://www.nvent.com/en-us/caddy/products/efssp612as08",
+  "https://www.nvent.com/en-us/erico/products/modular-tdx-panel-protector-300-ka-0",
+  "https://www.nvent.com/en-us/lenton/products/a12-standard-transition-coupler-coated-0",
+  "https://www.nvent.com/en-us/hoffman/products/qline-i-cover-screw-kit-0",
+  "https://www.nvent.com/en-us/schroff/products/intelligent-pdu-en6xxx-230-vac-1-ph",
+  "https://www.nvent.com/en-us/products/electrical-enclosures/general-accessories/enclosure-lifting-devices",
+  "https://www.nvent.com/en-us/products/grounding-bonding-lightning-and-surge-protection/exothermic-welding/high-performance-molds",
+  "https://www.nvent.com/en-us/eriflex/products/dmh-metallic-spacer-0",
+  "https://www.nvent.com/en-us/products/cooling-and-climate-control/air-conditioning/cooling-accessories",
+  "https://www.nvent.com/en-us/products/electronics-cabinets-racks-and-systems/front-panels-and-cassettes",
+  "https://www.nvent.com/en-us/industrial-automation",
+  "https://www.nvent.com/en-us/products/electrical-fixing-and-fastening/cable-pathways-and-trays/conduit-and-protective-insulation",
+  "https://www.nvent.com/en-us/products/construction-and-building-infrastructure/splicing/couplers",
+  "https://www.nvent.com/en-us/caddy/products/efs4qti58",
+  "https://www.nvent.com/en-us/erico/products/cable-cable-rail-0",
+  "https://www.nvent.com/en-us/lenton/products/t-series-horizontal-transition-installation-equipment-0",
+  "https://www.nvent.com/en-us/hoffman/products/ground-mounted-plinth-pgm-0",
+  "https://www.nvent.com/en-us/schroff/products/series-702-inserterextractor",
+  "https://www.nvent.com/en-us/products/electrical-enclosures/panels-and-panel-boards/door-panel-concept-hmi-enclosure",
+  "https://www.nvent.com/en-us/products/grounding-bonding-lightning-and-surge-protection/exothermic-welding/steel-surface-connection-molds",
+  "https://www.nvent.com/en-us/eriflex/products/eb-168-earthing-and-neutral-busbar-0",
+  "https://www.nvent.com/en-us/products/cooling-and-climate-control/ventilation/enclosure-exhaust-vents",
+  "https://www.nvent.com/en-us/products/electronics-cabinets-racks-and-systems/rack-mount-enclosures",
+  "https://www.nvent.com/en-us/lenton",
+  "https://www.nvent.com/en-us/products/electrical-fixing-and-fastening/railway-systems/rail-surge-plane-supports",
+  "https://www.nvent.com/en-us/products/construction-and-building-infrastructure/concrete-reinforcement/drive-pin-assembly-and-components",
+  "https://www.nvent.com/en-us/caddy/products/independent-support-clip-0",
+  "https://www.nvent.com/en-us/erico/products/copper-or-steel-stud-steel-surface-0",
+  "https://www.nvent.com/en-us/lenton/products/dt14-swaged-terminator-plain-0",
+  "https://www.nvent.com/en-us/hoffman/products/encxd303012e3ptss4",
+  "https://www.nvent.com/en-us/caddy/products/efscat48hp8z34"
+ ]
+}

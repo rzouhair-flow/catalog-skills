@@ -1,0 +1,254 @@
+{
+  "site": "https://www.lightlogix.com",
+  "surveyed": "2026-12-11",
+  "sample_size": 1,
+  "fetch_failures": {},
+  "product_url_marker": "/exr-series-linear-vapor-tight/",
+  "page_kinds": {
+    "other": 7,
+    "product": 1
+  },
+  "not_product_pages": {
+    "https://www.lightlogix.com/products/g-series-round/": "other",
+    "https://www.lightlogix.com/products/nsf-linear-highbay/": "other",
+    "https://www.lightlogix.com/products/emergency-lighting/": "other",
+    "https://www.lightlogix.com/products/c1d1-a2-series-emergency-lighting-new/": "other",
+    "https://www.lightlogix.com/products/c-series-round/": "other",
+    "https://www.lightlogix.com/products/exms-c1d2-motion-sensor/": "other",
+    "https://www.lightlogix.com/products/high-ambient-90c-flood-series/": "other"
+  },
+  "family_pages": {
+    "count": 1,
+    "of": 1,
+    "examples": {
+      "https://www.lightlogix.com/products/exr-series-linear-vapor-tight/": {
+        "why": "no single product id; heading names a range",
+        "heading": "EXR SERIES Linear Vapor Tight “NEW”"
+      }
+    }
+  },
+  "page_type": "server_html",
+  "document_sections_seen": [
+    "Specifications and Features"
+  ],
+  "site_furniture_documents": [],
+  "site_furniture_routes": [],
+  "fields": {
+    "sku": {
+      "routes": [
+        {
+          "type": "css",
+          "how": "#order_series option@value",
+          "proof": "hand",
+          "status": "proven",
+          "examples": [
+            {
+              "page": "https://www.lightlogix.com/products/d-series-flood/",
+              "value": "EXD"
+            },
+            {
+              "page": "https://www.lightlogix.com/products/exms-c1d2-motion-sensor/",
+              "value": "EXMS-IN02-A-B1"
+            }
+          ]
+        }
+      ],
+      "coverage": "hand",
+      "status": "proven",
+      "browser_instructions": "Ordering Information configurator: first select (Series) option value = series code; other selects build the order code (configurable, never compose)",
+      "verify": "value belongs to this product",
+      "pitfalls": [],
+      "not_available_when": "",
+      "sku_kind": "series"
+    },
+    "name": {
+      "routes": [
+        {
+          "type": "css",
+          "how": "h1.page-heading",
+          "proof": "hand",
+          "status": "proven",
+          "examples": [
+            {
+              "page": "https://www.lightlogix.com/products/d-series-flood/",
+              "value": "EXD Series Flood"
+            }
+          ]
+        }
+      ],
+      "coverage": "hand",
+      "status": "proven",
+      "browser_instructions": "page heading",
+      "verify": "value belongs to this product",
+      "pitfalls": [],
+      "not_available_when": ""
+    },
+    "category": {
+      "routes": [],
+      "coverage": "0/8",
+      "status": "not published",
+      "browser_instructions": "breadcrumb = Home > Products > <name>; menu groups are certification classes (Class I Div I, NSF, High Ambient) linked as /products/certifications/<x>/ listings, not printed on the product page",
+      "verify": "",
+      "pitfalls": [
+        "BreadcrumbList last item is the product name, not a category"
+      ],
+      "not_available_when": "always"
+    },
+    "image": {
+      "routes": [
+        {
+          "type": "css",
+          "how": "meta[property=\"og:image\"]@content",
+          "proof": "hand",
+          "status": "proven",
+          "examples": [
+            {
+              "page": "https://www.lightlogix.com/products/d-series-flood/",
+              "value": "https://www.lightlogix.com/wp-content/uploads/2023/03/EXD-SERIES-PIC1-1.jpg"
+            }
+          ]
+        }
+      ],
+      "coverage": "hand",
+      "status": "proven",
+      "browser_instructions": "og:image = first gallery photo",
+      "verify": "value belongs to this product",
+      "pitfalls": [],
+      "not_available_when": ""
+    },
+    "specs": {
+      "routes": [
+        {
+          "type": "css",
+          "how": "h2:-soup-contains(\"Specifications and Features\") + p",
+          "proof": "hand",
+          "status": "partial",
+          "examples": []
+        }
+      ],
+      "coverage": "hand",
+      "status": "partial",
+      "browser_instructions": "bullet list after the h2 Specifications and Features (wp blocks; motion sensor page uses h1 blocks)",
+      "verify": "value belongs to this product",
+      "pitfalls": [],
+      "not_available_when": ""
+    },
+    "spec_sheet": {
+      "routes": [
+        {
+          "type": "css",
+          "how": ".product-buttons a[href]@href",
+          "proof": "hand",
+          "status": "proven",
+          "examples": [
+            {
+              "page": "https://www.lightlogix.com/products/d-series-flood/",
+              "value": "https://www.lightlogix.com/wp-content/uploads/2023/07/EXD-FLOOD-C1D1-SPECS-1.pdf"
+            }
+          ]
+        }
+      ],
+      "coverage": "hand",
+      "status": "proven",
+      "browser_instructions": "green \"Specification Sheet\" button under the gallery",
+      "verify": "value belongs to this product",
+      "pitfalls": [],
+      "not_available_when": ""
+    },
+    "installation": {
+      "routes": [],
+      "coverage": "0/1",
+      "status": "not_found_on_sample",
+      "browser_instructions": "",
+      "verify": "value present and belongs to this product",
+      "pitfalls": [],
+      "not_available_when": ""
+    },
+    "manual": {
+      "routes": [],
+      "coverage": "0/1",
+      "status": "not_found_on_sample",
+      "browser_instructions": "",
+      "verify": "value present and belongs to this product",
+      "pitfalls": [],
+      "not_available_when": ""
+    },
+    "drawing_cad": {
+      "routes": [],
+      "coverage": "0/1",
+      "status": "not_found_on_sample",
+      "browser_instructions": "",
+      "verify": "value present and belongs to this product",
+      "pitfalls": [],
+      "not_available_when": ""
+    },
+    "certificate": {
+      "routes": [],
+      "coverage": "0/8",
+      "status": "not published",
+      "browser_instructions": "only a ratings list (Class I Div I, UL 844, IP66), no certificate documents",
+      "verify": "",
+      "pitfalls": [],
+      "not_available_when": ""
+    },
+    "sds": {
+      "routes": [],
+      "coverage": "0/1",
+      "status": "not_found_on_sample",
+      "browser_instructions": "",
+      "verify": "value present and belongs to this product",
+      "pitfalls": [],
+      "not_available_when": ""
+    },
+    "catalog": {
+      "routes": [],
+      "coverage": "0/1",
+      "status": "not_found_on_sample",
+      "browser_instructions": "",
+      "verify": "value present and belongs to this product",
+      "pitfalls": [],
+      "not_available_when": ""
+    },
+    "lifecycle": {
+      "routes": [],
+      "coverage": "0/1",
+      "status": "not_found_on_sample",
+      "browser_instructions": "",
+      "verify": "value present and belongs to this product",
+      "pitfalls": [],
+      "not_available_when": ""
+    },
+    "children": {
+      "routes": [],
+      "coverage": "0/1",
+      "status": "not_found_on_sample",
+      "browser_instructions": "",
+      "verify": "every child code has its own row/page (family_explode)",
+      "pitfalls": [],
+      "not_available_when": ""
+    },
+    "etim": {
+      "routes": [],
+      "coverage": "0/1",
+      "status": "not_found_on_sample",
+      "browser_instructions": "",
+      "verify": "value present and belongs to this product",
+      "pitfalls": [],
+      "not_available_when": ""
+    }
+  },
+  "rules": [
+    "Never compose or guess a URL: every value comes from a listed route or the browser instructions.",
+    "A route below 90% of the sample is partial: try the next route, then the browser instructions, then record not_available_when."
+  ],
+  "sample_urls": [
+    "https://www.lightlogix.com/products/g-series-round/",
+    "https://www.lightlogix.com/products/nsf-linear-highbay/",
+    "https://www.lightlogix.com/products/emergency-lighting/",
+    "https://www.lightlogix.com/products/c1d1-a2-series-emergency-lighting-new/",
+    "https://www.lightlogix.com/products/c-series-round/",
+    "https://www.lightlogix.com/products/exr-series-linear-vapor-tight/",
+    "https://www.lightlogix.com/products/exms-c1d2-motion-sensor/",
+    "https://www.lightlogix.com/products/high-ambient-90c-flood-series/"
+  ]
+}

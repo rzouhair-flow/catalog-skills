@@ -1,0 +1,141 @@
+{
+  "site": "https://www.modalight.com",
+  "learned": "2026-12-11, modalight agent (sample gap-fill). Wix site; documents in a JS doc bar (links or lightboxes) so pages are browser-captured with doc annotations (rung 2 for documents only; plain HTTP 200). Walk-through: minicovewhitelight, starflex, starflexrgb, edge, graze-ext-white + survey sample 30.",
+  "navigation": {
+    "start": [
+      "https://www.modalight.com/pages-sitemap.xml",
+      "https://www.modalight.com/cove",
+      "https://www.modalight.com/graze",
+      "https://www.modalight.com/newmodawash",
+      "https://www.modalight.com/asymmetric",
+      "https://www.modalight.com/flex",
+      "https://www.modalight.com/3dflex",
+      "https://www.modalight.com/superneon",
+      "https://www.modalight.com/modaflex"
+    ],
+    "instructions": "Flat Wix slugs, no product path. Product pages = slugs linked from the family listings (cove, graze, newmodawash, asymmetric, 3dflex, superneon, modaflex, flex > newpowerflex/originalflexseries > flexinterior/flexexterior) plus sitemap leaf pages carrying a Specs icon. 29 listed pages are missing from pages-sitemap.xml. power/xtrusion/legacy/dmx* are PDF-only listings (no product pages).",
+    "not_products": [
+      "/post/",
+      "/projects",
+      "/news",
+      "/legacy",
+      "/power",
+      "/xtrusion",
+      "/dmx"
+    ]
+  },
+  "variants": [
+    {
+      "name": "product",
+      "match": {
+        "url": "^https://www\\.modalight\\.com/[a-z0-9-]+$",
+        "css": "title"
+      },
+      "children_kind": "configurable",
+      "fields": {
+        "name": {
+          "steps": [
+            {
+              "do": "read",
+              "css": "title",
+              "extract": "^\\s*([^|]+?)\\s*(?:\\||$)"
+            }
+          ],
+          "instructions": "Page title before ' | ' (= big heading at top).",
+          "verify": "equals the page heading",
+          "pitfalls": [
+            "og:* metas are Wix template junk"
+          ],
+          "not_available_when": "never seen"
+        },
+        "image": {
+          "steps": [
+            {
+              "do": "read",
+              "css": "#PAGES_CONTAINER img[src*=\"static.wixstatic.com/media\"]",
+              "attr": "src"
+            }
+          ],
+          "instructions": "First image in page content (hero render) on static.wixstatic.com/media; URL only.",
+          "verify": "a product render, not the logo",
+          "pitfalls": [
+            "logo is in the header, outside #PAGES_CONTAINER"
+          ],
+          "not_available_when": "never seen"
+        },
+        "specs": {
+          "steps": [
+            {
+              "do": "read",
+              "css": "#PAGES_CONTAINER [data-testid=\"richTextElement\"]:-soup-contains(\"•\")",
+              "all": true
+            }
+          ],
+          "instructions": "FEATURES bullet list ('• 5W/ft up to 502 lm/ft • CRI 95 ...').",
+          "verify": "values belong to this product",
+          "pitfalls": [],
+          "not_available_when": "~40% (3D Flex, Wash, Asymmetric, newer Graze/Cove templates) have no bullet list"
+        },
+        "spec_sheet": {
+          "steps": [
+            {
+              "do": "read",
+              "css": "div[data-moda-doc=\"Specs\"] a",
+              "attr": "href",
+              "all": true
+            }
+          ],
+          "instructions": "Document bar under the intro: icons labelled Product Guide / Specs / Installs / LED Data / IES / Revit / CAD. Pair label to the icon drawn directly above it (Wix absolute layout; DOM order lies). Icon with href = the file; icon without href opens a lightbox ([role=dialog]) listing PDFs per voltage/CCT: click, read all links, Escape. Browser capture stores them as hidden div[data-moda-doc=\"<label>\"] (G6 stopgap annotation). spec_sheet = all 'Specs' links.",
+          "verify": "PDF prints this series' ordering table",
+          "pitfalls": [
+            "IES/Compatibility icons often link /findarep",
+            "several sheets per page (ELV/0-10V or 2700K..4000K): keep all"
+          ],
+          "not_available_when": "placeholder page new-color-changing-powerflex"
+        },
+        "installation": {
+          "steps": [
+            {
+              "do": "read",
+              "css": "div[data-moda-doc=\"Installs\"] a",
+              "attr": "href",
+              "all": true
+            }
+          ],
+          "instructions": "Document bar under the intro: icons labelled Product Guide / Specs / Installs / LED Data / IES / Revit / CAD. Pair label to the icon drawn directly above it (Wix absolute layout; DOM order lies). Icon with href = the file; icon without href opens a lightbox ([role=dialog]) listing PDFs per voltage/CCT: click, read all links, Escape. Browser capture stores them as hidden div[data-moda-doc=\"<label>\"] (G6 stopgap annotation). installation = 'Installs' links.",
+          "verify": "an install guide PDF",
+          "pitfalls": [],
+          "not_available_when": "placeholder page only"
+        },
+        "catalog": {
+          "steps": [
+            {
+              "do": "read",
+              "css": "div[data-moda-doc=\"Product Guide\"] a",
+              "attr": "href",
+              "all": true
+            }
+          ],
+          "instructions": "Document bar under the intro: icons labelled Product Guide / Specs / Installs / LED Data / IES / Revit / CAD. Pair label to the icon drawn directly above it (Wix absolute layout; DOM order lies). Icon with href = the file; icon without href opens a lightbox ([role=dialog]) listing PDFs per voltage/CCT: click, read all links, Escape. Browser capture stores them as hidden div[data-moda-doc=\"<label>\"] (G6 stopgap annotation). catalog = 'Product Guide' links.",
+          "verify": "a product guide PDF",
+          "pitfalls": [],
+          "not_available_when": "only Cove/Graze/Mini/Nano templates (~30%) have Product Guide"
+        },
+        "drawing_cad": {
+          "steps": [
+            {
+              "do": "read",
+              "css": "div[data-moda-doc=\"Revit\"] a, div[data-moda-doc=\"CAD\"] a",
+              "attr": "href",
+              "all": true
+            }
+          ],
+          "instructions": "Document bar under the intro: icons labelled Product Guide / Specs / Installs / LED Data / IES / Revit / CAD. Pair label to the icon drawn directly above it (Wix absolute layout; DOM order lies). Icon with href = the file; icon without href opens a lightbox ([role=dialog]) listing PDFs per voltage/CCT: click, read all links, Escape. Browser capture stores them as hidden div[data-moda-doc=\"<label>\"] (G6 stopgap annotation). drawing_cad = 'Revit' (zip) + 'CAD' (dwg on <id>.filesusr.com) links.",
+          "verify": "zip/dwg links for this series",
+          "pitfalls": [],
+          "not_available_when": "flex/superneon/modaflex pages (~55%) have no Revit/CAD"
+        }
+      }
+    }
+  ]
+}

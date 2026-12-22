@@ -1,0 +1,235 @@
+{
+  "version": 1,
+  "updated_at": "2026-12-07T18:52:23+00:00",
+  "count": 10,
+  "domains": {
+    "aflglobal.com": {
+      "transport": "direct_http",
+      "grain": "family",
+      "needs_proxy": false,
+      "needs_js_render": false,
+      "pdf_spec_fallback": false,
+      "blocked_reason": null,
+      "detected_platform": "ssr_html",
+      "discovered_api": null,
+      "signals": {
+        "direct_status": 200,
+        "proxy_status": null,
+        "runtime_mode": "harness",
+        "browser_backend": "playwright_mcp",
+        "direct_specs": 7,
+        "js_shell_detected": false
+      },
+      "sample_url": "https://www.aflglobal.com/en/products/conductor-accessories/substation-accessories/bronze-connectors/230-kv-bronze-bolted-cable-ground-clamp-to-pipe-or-rod",
+      "domain": "aflglobal.com",
+      "updated_at": "2026-12-07T18:02:56+00:00"
+    },
+    "belden.com": {
+      "transport": "playwright_headed",
+      "grain": "sku",
+      "needs_proxy": false,
+      "needs_js_render": true,
+      "pdf_spec_fallback": false,
+      "blocked_reason": null,
+      "detected_platform": "headed_browser_challenge",
+      "discovered_api": null,
+      "signals": {
+        "direct_status": 403,
+        "proxy_status": null,
+        "runtime_mode": "harness",
+        "browser_backend": "playwright_mcp",
+        "playwright_tried": true,
+        "headed_tried": true
+      },
+      "sample_url": "https://www.belden.com/products/patch-cords-cordsets-assemblies/fiber-pre-term-assemblies/fiber-harnesses/tl41cldblcbxxxm",
+      "domain": "belden.com",
+      "updated_at": "2026-12-07T18:06:38+00:00",
+      "needs_headed": true
+    },
+    "genlyte.com": {
+      "transport": "discovered_api",
+      "grain": "sku",
+      "needs_proxy": false,
+      "needs_js_render": false,
+      "pdf_spec_fallback": false,
+      "blocked_reason": null,
+      "detected_platform": "signify_product_search",
+      "discovered_api": {
+        "kind": "signify_product_search",
+        "endpoint": "https://api.microservices.signify.com/api/product/v1/gen/en_US/search",
+        "query_param": "filters",
+        "id_query_param": "item",
+        "sample_item": "SC-11009266",
+        "sample_family_id": "LP_CF_10997674_EU"
+      },
+      "signals": {
+        "direct_status": 200,
+        "proxy_status": null,
+        "runtime_mode": "harness",
+        "browser_backend": "playwright_mcp",
+        "direct_specs": 0,
+        "js_shell_detected": true,
+        "js_reasons": [
+          "embedded_api:signify_product_search",
+          "query_item_missing_from_ssr_text",
+          "spa_markers:window.__initial_state__,productsearchurl"
+        ],
+        "api_specs": 14
+      },
+      "sample_url": "https://www.genlyte.com/en-us/products/outdoor-luminaires/decorative-outdoor/posttop/lumec/omniscape-led-post-top-comfortedge-s-osp-c/LP_CF_10997674_EU/family?item=SC-11009266",
+      "domain": "genlyte.com",
+      "updated_at": "2026-12-07T18:02:50+00:00"
+    },
+    "hogslat.com": {
+      "transport": "direct_http",
+      "grain": "sku",
+      "needs_proxy": false,
+      "needs_js_render": false,
+      "pdf_spec_fallback": false,
+      "blocked_reason": null,
+      "detected_platform": "microdata_ecommerce",
+      "discovered_api": null,
+      "signals": {
+        "direct_status": 200,
+        "proxy_status": null,
+        "runtime_mode": "harness",
+        "browser_backend": "playwright_mcp",
+        "direct_specs": 8,
+        "js_shell_detected": false
+      },
+      "sample_url": "https://www.hogslat.com/herculesag-hornet-2600-prod-handle-with-usb-charger",
+      "domain": "hogslat.com",
+      "updated_at": "2026-12-07T18:44:51+00:00"
+    },
+    "larsonelectronics.com": {
+      "transport": "playwright_headed",
+      "grain": "sku",
+      "needs_proxy": false,
+      "needs_js_render": true,
+      "pdf_spec_fallback": false,
+      "blocked_reason": null,
+      "detected_platform": "headed_browser_challenge",
+      "discovered_api": null,
+      "signals": {
+        "direct_status": 403,
+        "proxy_status": null,
+        "runtime_mode": "harness",
+        "browser_backend": "playwright_mcp",
+        "playwright_tried": true,
+        "headed_tried": true
+      },
+      "sample_url": "https://www.larsonelectronics.com/product/340102/161-kV-High-Voltage-Coupling-Capacitor-Voltage-Transformer---161-000Y-92-953V-Grounded-Wye-Primary-Voltage--115-69V-Secondary--0-6XWYZ--ZZ-Accuracy-Class--Light-Gray",
+      "domain": "larsonelectronics.com",
+      "updated_at": "2026-12-07T18:06:23+00:00",
+      "needs_headed": true
+    },
+    "rablighting.com": {
+      "transport": "direct_http",
+      "grain": "sku",
+      "needs_proxy": false,
+      "needs_js_render": false,
+      "pdf_spec_fallback": false,
+      "blocked_reason": null,
+      "detected_platform": "ssr_html",
+      "discovered_api": null,
+      "signals": {
+        "direct_status": 200,
+        "proxy_status": null,
+        "runtime_mode": "harness",
+        "browser_backend": "playwright_mcp",
+        "direct_specs": 7,
+        "js_shell_detected": true,
+        "js_reasons": [
+          "unrendered_template_bindings(57)"
+        ]
+      },
+      "sample_url": "https://www.rablighting.com/product/LCLCSENSE/M/EG/A",
+      "domain": "rablighting.com",
+      "updated_at": "2026-12-07T18:52:23+00:00"
+    },
+    "rectorseal.com": {
+      "transport": "playwright_proxy",
+      "grain": "sku",
+      "needs_proxy": false,
+      "needs_js_render": true,
+      "pdf_spec_fallback": false,
+      "blocked_reason": null,
+      "detected_platform": "microdata_ecommerce",
+      "discovered_api": null,
+      "signals": {
+        "direct_status": 200,
+        "proxy_status": null,
+        "runtime_mode": "harness",
+        "browser_backend": "playwright_mcp",
+        "direct_specs": 9,
+        "js_shell_detected": false
+      },
+      "sample_url": "https://rectorseal.com/m08096/",
+      "domain": "rectorseal.com",
+      "updated_at": "2026-12-07T18:05:02+00:00"
+    },
+    "satco.com": {
+      "transport": "direct_http",
+      "grain": "sku",
+      "needs_proxy": false,
+      "needs_js_render": false,
+      "pdf_spec_fallback": false,
+      "blocked_reason": null,
+      "detected_platform": "ssr_html",
+      "discovered_api": null,
+      "signals": {
+        "direct_status": 200,
+        "proxy_status": null,
+        "runtime_mode": "harness",
+        "browser_backend": "playwright_mcp",
+        "direct_specs": 34,
+        "js_shell_detected": false
+      },
+      "sample_url": "https://www.satco.com/products/62-1294",
+      "domain": "satco.com",
+      "updated_at": "2026-12-07T18:44:35+00:00"
+    },
+    "schurter.com": {
+      "transport": "direct_http",
+      "grain": "family",
+      "needs_proxy": false,
+      "needs_js_render": false,
+      "pdf_spec_fallback": false,
+      "blocked_reason": null,
+      "detected_platform": "ssr_html",
+      "discovered_api": null,
+      "signals": {
+        "direct_status": 200,
+        "proxy_status": null,
+        "runtime_mode": "harness",
+        "browser_backend": "playwright_mcp",
+        "direct_specs": 5,
+        "js_shell_detected": false
+      },
+      "sample_url": "https://www.schurter.com/en/datasheet/MSM_II_MO_SPDT",
+      "domain": "schurter.com",
+      "updated_at": "2026-12-07T18:03:19+00:00"
+    },
+    "waclighting.com": {
+      "transport": "direct_http",
+      "grain": "family",
+      "needs_proxy": false,
+      "needs_js_render": false,
+      "pdf_spec_fallback": false,
+      "blocked_reason": null,
+      "detected_platform": "ssr_html",
+      "discovered_api": null,
+      "signals": {
+        "direct_status": 200,
+        "proxy_status": null,
+        "runtime_mode": "harness",
+        "browser_backend": "playwright_mcp",
+        "direct_specs": 11,
+        "js_shell_detected": false
+      },
+      "sample_url": "https://waclighting.com/product/logos-3/",
+      "domain": "waclighting.com",
+      "updated_at": "2026-12-07T18:02:47+00:00"
+    }
+  }
+}

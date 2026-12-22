@@ -1,0 +1,23 @@
+{
+  "site": "https://lumoscielo.com",
+  "learned": "2026-12-11 sample-icm lumoscielo agent: curl reads of LumosCielo, LumosPerfo-Light (+ sample Grafico, Lineo)",
+  "navigation": {
+    "start": ["https://lumoscielo.com/"],
+    "product_links": {"do": "read", "css": "a[href^=\"https://lumoscielo.com/Lumos\"]", "attr": "href", "all": true},
+    "instructions": "Home nav Products lists 6 family pages; sitemap.xml has 2 dead ones (/LumosPerfo/, /LumosMetallo/)."
+  },
+  "not_published": {
+    "sku": "family pages, no codes",
+    "spec_sheet": "product pages link only https://lumoscielo.com/Downloads/ (family sections list CCT/WW/RGBW spec PDFs)"
+  },
+  "variants": [
+    {
+      "name": "family",
+      "match": {"url": "/Lumos"},
+      "fields": {
+        "name": {"steps": [{"do": "read", "css": "title"}], "instructions": "<title> holds the family name (no h1), e.g. 'LumosBespoke Luminous Ceiling Panels' on /LumosCielo/.", "verify": "family word matches URL", "pitfalls": [], "not_available_when": "never seen"},
+        "image": {"steps": [{"do": "read", "css": ".gallery img", "attr": "src"}], "instructions": "First gallery image (img/<Family>-Gallery-Img1.webp).", "verify": "file name holds the family", "pitfalls": [], "not_available_when": "never seen"}
+      }
+    }
+  ]
+}

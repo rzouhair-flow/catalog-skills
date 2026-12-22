@@ -1,0 +1,24 @@
+{
+  "site": "https://www.valmontstructures.com",
+  "learned": "2026-12-11 sample-icm valmont agent: curl reads of ds210-round-tapered-steel-pole-20-50, acorn-finial; replay on survey-cached lempea, dsf20-dsf35-internal-hinged-pole, merganser, classic-low-4b-composite-base-cover, cast-base-with-nut-cover",
+  "navigation": {
+    "start": ["https://www.valmontstructures.com/product-catalog/us/poles-and-posts"],
+    "product_links": {"do": "read", "css": "a[href^=\"/product-catalog/us/\"]", "attr": "href", "all": true},
+    "instructions": "Header Product Catalog menu -> US categories (poles-and-posts, pole-assemblies, arms, brackets, base-covers, accessories); each category page lists all its products (no pager). sitemap.xml is valmont.com's corporate sitemap."
+  },
+  "not_published": {
+    "sku": "product pages name a series/model (DS210, Merganser); orderable reference numbers are the children list"
+  },
+  "variants": [
+    {
+      "name": "product",
+      "match": {"url": "/product-catalog/us/", "css": "h1"},
+      "fields": {
+        "name": {"steps": [{"do": "read", "css": "h1"}], "instructions": "Product name in h1, e.g. \"DS210 Round Tapered Steel Pole (20'-50')\", 'Acorn Finial'.", "verify": "matches URL slug", "pitfalls": [], "not_available_when": "never seen"},
+        "children": {"steps": [{"do": "read", "css": "#divForm p", "optional": true}], "instructions": "'View Reference Numbers' toggles #divForm: a <br>-separated list of orderable reference numbers (SPC7204, R590A200, DS210-782A389...). Read the text; split on whitespace.", "verify": "codes share the series prefix", "pitfalls": ["hidden by display:none, present in HTML"], "not_available_when": "accessories and covers without reference numbers"},
+        "spec_sheet": {"steps": [{"do": "read", "css": "a.product-line-list-btn", "text": "Specification|Sales Sheet", "attr": "href"}], "instructions": "Button 'Download Specification Sheet' -> valmont.showpad.com/share/<id> (Showpad viewer page, not a direct PDF); some covers only have 'Download Sales Sheet'. Record URL only.", "verify": "showpad share link", "pitfalls": ["other product-line-list-btn buttons (brochures) may exist"], "not_available_when": "some accessories"},
+        "image": {"steps": [{"do": "read", "css": ".feature-content-inner-image img", "attr": "src"}], "instructions": "Product image beside the feature text (webassets.valmont.com .../product-catalog/content/...).", "verify": "file name holds the model", "pitfalls": [], "not_available_when": "never seen"}
+      }
+    }
+  ]
+}

@@ -1,0 +1,558 @@
+[
+  {
+    "class_id": null,
+    "what_it_is": "lighting-system application or API",
+    "rationale": "The listing describes a mobile or hosted application or an API, with insufficient evidence for an ETIM hardware class.",
+    "pattern": "^(?:(?:PRO|LITE|CAT) Mobile App|CORE (?:Locate App|Lighting App|Insights App|Admin App|Public REST API))\\b",
+    "field": "name",
+    "confidence": 0
+  },
+  {
+    "class_id": null,
+    "what_it_is": "non-electrical exit marker",
+    "rationale": "The listing identifies a photoluminescent or self-luminous marker without evidence of a powered sign luminaire.",
+    "pattern": "^(?:Lifeline Custom Graphics|Lifeline LEX|Lucenta|PH 100|PL 100|EG100 Photoluminescent Thermoplastic Series|Ever Brite 7200/7300|P50 Aluminum|P50 Acrylic|Ever Brite (?:Pf50|Pm100|Pf100)|Ever Green Series – Egx|PXP Tritium Thermoplastic Series)$",
+    "field": "name",
+    "confidence": 0
+  },
+  {
+    "class_id": null,
+    "what_it_is": "non-electrical exit marker",
+    "rationale": "The description identifies a passive self-luminous sign.",
+    "pattern": "\\bnon[- ]electrical self[- ]luminous sign\\b|\\bphotoluminescent exit sign\\b.{0,90}\\b(?:no electricity|non[- ]electrical|no power)\\b",
+    "field": "description",
+    "confidence": 0
+  },
+  {
+    "class_id": null,
+    "what_it_is": "emergency power transfer switch",
+    "rationale": "This product transfers an electrical branch circuit between normal and emergency sources, and the listing lacks evidence for a specific transfer-switch class.",
+    "pattern": "\\bemergency lighting transfer switch\\b",
+    "field": "description",
+    "confidence": 0,
+    "exclude": "\\b(?:luminaire|exit sign|emergency light(?:ing)? unit|emergency light(?:s)?|exit combo)\\b"
+  },
+  {
+    "class_id": null,
+    "what_it_is": "elevator emergency inverter",
+    "rationale": "The listing supplies backup power for elevators and does not establish an emergency-lighting power supply.",
+    "pattern": "\\belevator emergency inverter\\b",
+    "field": "name",
+    "confidence": 0
+  },
+  {
+    "class_id": "EC000981",
+    "what_it_is": "explosion-proof emergency or exit luminaire",
+    "rationale": "The emergency sign or luminaire is explicitly described as explosion-proof.",
+    "pattern": "\\bexplosion[- ]proof\\b.{0,30}\\b(?:emergency|exit|edge[- ]lit)\\b|\\b(?:emergency|exit)\\b.{0,30}\\bexplosion[- ]proof\\b",
+    "field": "name",
+    "confidence": 0.9,
+    "exclude": "\\b(?:remote heads?|guards?|covers?|drivers?|packs?)\\b"
+  },
+  {
+    "class_id": "EC000981",
+    "what_it_is": "explosion-proof emergency or exit luminaire",
+    "rationale": "The source explicitly describes the listed self-contained exit sign as explosion-proof.",
+    "pattern": "\\bexplosion[- ]proof, self[- ]contained LED edgelit sign\\b",
+    "field": "description",
+    "confidence": 0.91
+  },
+  {
+    "class_id": "EC001959",
+    "what_it_is": "replacement LED lamp for exit luminaire",
+    "rationale": "The listing describes separate LED bulbs for replacing the lamps in an existing exit sign.",
+    "pattern": "^(?:RT2 Retrofit LED Lamp Series|Quick Fit Series)$",
+    "field": "name",
+    "confidence": 0.91
+  },
+  {
+    "class_id": "EC002556",
+    "what_it_is": "LED sign retrofit lighting assembly",
+    "rationale": "The listing is a separate LED retrofit assembly for an existing exit sign.",
+    "pattern": "^(?:LEDGE Retrofit Edge-lit Series|RT1 Retrofit LED Linear Series)$",
+    "field": "name",
+    "confidence": 0.87
+  },
+  {
+    "class_id": "EC002557",
+    "what_it_is": "emergency luminaire guard or mounting hardware",
+    "rationale": "The title or manufacturer description identifies a protective shield or mounting kit for an existing sign or fixture.",
+    "pattern": "^(?:Guards\\ Polycarbonate\\ and\\ Wire|Wet\\ Location\\ Guards\\ Polycarbonate|RAZOR\\ RS|Telesis\\ VRWP|Telesis\\ TCVS|Hang\\-True\\ Pendant\\ Kit|Mounting\\ Brackets\\ and\\ Shelves|ER\\-KIT\\ Series\\ Pendant\\ Kits|Tamper\\ Proof\\ Screws\\ and\\ Screwdriver\\ Bits|XEB\\-WC\\ Wire\\ Cover|Wg\\ Sti\\ 9640|Wg\\ Sti\\ 9641|Wg\\ Sti\\ 9703|Wwg\\ 1|Wwg\\ 3|Wlvr1|Wlvr2|LightLEEDer\\ Flush\\ Trim\\ Ring)(?:\\s*\\([^)]*\\))?$",
+    "field": "name",
+    "confidence": 0.89
+  },
+  {
+    "class_id": "EC001957",
+    "what_it_is": "combination exit sign and emergency luminaire",
+    "rationale": "The product is described as combining exit identification and emergency egress light heads.",
+    "pattern": "^.{0,260}\\b(?:exit\\s*(?:sign\\s*)?(?:/|and|&)\\s*(?:led\\s+)?emergency(?:\\s+(?:led|light(?:ing)?|thermoplastic)){0,4}\\s*(?:combo|combination)|(?:combo|combination|combined)\\b.{0,50}\\b(?:led\\s+)?exit(?:\\s+sign)?\\s*(?:/|and|&)\\s*(?:led\\s+)?emergency(?:\\s+light(?:ing)?)?|emergency light\\s*(?:/|and|&)\\s*(?:led\\s+)?exit(?:\\s+sign)?|exit (?:sign[ /]+)?combo|combination (?:led )?exit(?: sign)? offers.{0,50}emergency lighting|combines the architectural design of an edge[- ]lit exit sign with.{0,75}emergency (?:led )?lamp heads?|combining led exit illumination with reliable led lamp heads)\\b",
+    "field": "description",
+    "confidence": 0.88,
+    "exclude": "\\b(?:bulbs?|guards?|replacement|remote heads?|covers?|shields?|driver|inverter|pictogram|brackets?|pendant kit)\\b|\\b(?:accessor(?:y|ies)|remotes?|remote heads?|parts?)\\b"
+  },
+  {
+    "class_id": "EC001957",
+    "what_it_is": "combination exit sign and emergency luminaire",
+    "rationale": "The public product description identifies this model as an integrated exit sign and emergency lamp unit.",
+    "pattern": "^(?:LPXC\\ Series|APC\\ Combo\\ with\\ Square\\ Heads|LPXCG55SF/LPXCR55SF\\ with\\ Connected\\ Emergency\\ Lighting|Telesis\\ TWLCOM|Telesis\\ TWPCOM|Telesis\\ TEXCOM|Chief\\ Series\\ –\\ Cwl|S900C\\-G3\\ Series\\ LED\\ Edge\\-Lit\\ Combo\\ with\\ GUARDIAN\\ G3|TPXC\\-G3\\ Series\\ Thermoplastic\\ LED\\ Combo\\ with\\ GUARDIAN\\ G3|WPXC\\-G3\\ Series\\ Weatherproof\\ Thermoplastic\\ LED\\ Combo\\ with\\ GUARDIAN\\ G3|VLED\\-EL90L\\-G3\\ Series\\ Thermoplastic\\ LED\\ Combo\\ with\\ GUARDIAN\\ G3)(?:\\s*\\([^)]*\\))?$",
+    "field": "name",
+    "confidence": 0.89,
+    "exclude": "\\b\\B|\\b(?:accessor(?:y|ies)|remotes?|remote heads?|parts?)\\b"
+  },
+  {
+    "class_id": "EC000479",
+    "what_it_is": "exit pictogram or sign insert",
+    "rationale": "The product name identifies a separate pictogram or legend insert for an exit sign.",
+    "pattern": "\\b(?:exit|running man|egress) (?:sign )?(?:pictograms?|legend plates?|replacement legend|legend insert)\\b|\\bpictogram (?:panel|plate|insert)\\b",
+    "field": "name",
+    "confidence": 0.9
+  },
+  {
+    "class_id": "EC002557",
+    "what_it_is": "emergency luminaire guard or shield",
+    "rationale": "The product is a protective wire guard or vandal shield sold as a luminaire accessory.",
+    "pattern": "^(?:Heavy Duty Guards|Wire ?Guards?|Vandal(?:[- ]Resistant)? Shield)\\b",
+    "field": "name",
+    "confidence": 0.92
+  },
+  {
+    "class_id": "EC002557",
+    "what_it_is": "emergency luminaire guard or shield",
+    "rationale": "The description identifies a guard or shield that protects a separate emergency light or sign.",
+    "pattern": "\\bwire ?guards provide enhanced protection for emergency lighting equipment\\b|\\b(?:vandal[- ]resistant|exit) shield protects your (?:exit sign|emergency lighting)\\b|^vandal resistant shields\\s*clear polycarbonate vandal shields\\b",
+    "field": "description",
+    "confidence": 0.89
+  },
+  {
+    "class_id": "EC002005",
+    "what_it_is": "emergency inverter test and monitor station",
+    "rationale": "The description identifies the unit as a remote test switch that monitors the emergency-lighting inverter.",
+    "pattern": "^the remote test switch and monitor option allows the user to fully monitor the status of the sine wave inverter\\b",
+    "field": "description",
+    "confidence": 0.89
+  },
+  {
+    "class_id": "EC000471",
+    "what_it_is": "luminaire emergency battery or conversion unit",
+    "rationale": "The listing identifies a retrofit emergency driver or battery pack that powers an existing luminaire in emergency mode.",
+    "pattern": "\\b(?:emergency(?: lighting)? (?:battery (?:back[- ]?up )?packs?|conversion (?:kits?|packs?)|(?:led |fluorescent )?drivers?|(?:led )?ballasts?)|(?:led |fluorescent )?emergency battery (?:back[- ]?up )?packs?|(?:led |fluorescent )?emergency drivers?|battery back[- ]?up emergency driver)\\b",
+    "field": "name",
+    "confidence": 0.92,
+    "exclude": "\\b(?:with |includes? |and |for (?:the )?)(?:integrated |optional )?(?:emergency(?: lighting)? (?:battery|driver|ballast)|battery back[- ]?up emergency driver)\\b|\\b(?:remote head|exit signs?|wall packs?|pendants?|downlights?|troffers?|high bays?|combos?|covers?|shields?|without|wall mount|streetlights?)\\b"
+  },
+  {
+    "class_id": "EC000471",
+    "what_it_is": "luminaire emergency battery or conversion unit",
+    "rationale": "The description says this separate emergency power unit converts or powers an existing luminaire during an outage.",
+    "pattern": "^\\s*(?:constant power led emergency driver\\b|the (?:[\\w/-]+\\s+){0,7}is (?:a|an) (?:ul classified )?(?:led )?emergency (?:driver|battery pack)\\b|when ac power fails, the sure[- ]lites .{0,55}emergency battery pack\\b|the evenlite\\s+lcpsd series led conversion packs\\b)",
+    "field": "description",
+    "confidence": 0.89,
+    "exclude": "\\b(?:exit signs?|troffers?|retrofit luminaire|wall packs?|pendants?|downlights?|high bays?|combos?|with emergency|covers?|shields?)\\b"
+  },
+  {
+    "class_id": "EC000471",
+    "what_it_is": "emergency power pack for a luminaire",
+    "rationale": "The listing describes a micro-inverter that supplies emergency power to an existing individual fixture.",
+    "pattern": "^MI-(?:25|50) Series (?:25|50)W Emergency Micro Inverter$",
+    "field": "name",
+    "confidence": 0.88
+  },
+  {
+    "class_id": "EC002678",
+    "what_it_is": "emergency lighting central inverter",
+    "rationale": "The product is a listed emergency-lighting inverter that provides backup power to connected lighting.",
+    "pattern": "\\bemergency lighting(?: AutoDim)? (?:(?:micro|mini)[ /-]+)*(?:inverter|inverters)\\b|\\b(?:central lighting inverter|central emergency (?:lighting )?(?:inverter|power supply)|lighting central inverter)\\b",
+    "field": "name",
+    "confidence": 0.92,
+    "exclude": "\\b(?:monitor|switch|relay|panel for|faceplate|shield|guard|bracket|LED driver)\\b"
+  },
+  {
+    "class_id": "EC002678",
+    "what_it_is": "emergency lighting central inverter",
+    "rationale": "The product is identified as a central emergency-lighting inverter or a dedicated emergency-lighting power supply.",
+    "pattern": "^(?:evenlite[’']?s? liteminder central inverter system|the liteminder central inverter system|the evenlite mip is a refined, fully featured emergency lighting inverter)\\b",
+    "field": "description",
+    "confidence": 0.9
+  },
+  {
+    "class_id": "EC001437",
+    "what_it_is": "emergency-lighting bypass relay",
+    "rationale": "The product name identifies a separate relay that switches the emergency bypass circuit.",
+    "pattern": "\\b(?:emergency bypass relay|dimming relay with emergency bypass|relay bypass output module)\\b",
+    "field": "name",
+    "confidence": 0.89,
+    "exclude": "\\b(?:control panel|panel|test(?:er|ing)?|monitor)\\b"
+  },
+  {
+    "class_id": "EC001957",
+    "what_it_is": "combination exit sign and emergency luminaire",
+    "rationale": "The listing is an integrated exit sign and egress illumination unit.",
+    "pattern": "\\b(?:exit\\s*(?:sign)?\\s*(?:/|&|and|with|[-—])\\s*(?:led )?(?:emergency|e[mM] unit)|(?:exit|exit sign|emergency (?:light(?:ing)?|unit)) (?:combination|combo)|(?:combination|combo)(?: (?:led|thermoplastic|illuminated|compact|steel|die[- ]cast))* (?:exit|exit sign))\\b",
+    "field": "name",
+    "confidence": 0.92,
+    "exclude": "\\b(?:pictogram|remote head|guards?|covers?|replacement|shields?|battery pack|driver)\\b|\\b(?:accessor(?:y|ies)|remotes?|remote heads?|parts?)\\b"
+  },
+  {
+    "class_id": "EC001957",
+    "what_it_is": "combination exit sign and emergency luminaire",
+    "rationale": "The product description identifies a unit combining exit signage and emergency light heads.",
+    "pattern": "^.{0,185}\\b(?:combination (?:led )?exit\\s*[/&]\\s*emergency|(?:led )?combination exit sign and emergency light|combination emergency unit\\s*/\\s*exit sign|exit sign and emergency (?:combination|light heads)|exit sign combo is specifically designed)\\b",
+    "field": "description",
+    "confidence": 0.89,
+    "exclude": "\\b(?:pictogram|replacement|remote head|guards?|covers?|shields?|bracket|driver|battery pack)\\b|\\b(?:accessor(?:y|ies)|remotes?|remote heads?|parts?)\\b"
+  },
+  {
+    "class_id": "EC001957",
+    "what_it_is": "emergency path luminaire",
+    "rationale": "The listing identifies a complete lighting unit intended to illuminate the egress path during an outage.",
+    "pattern": "\\b(?:emergency (?:path|egress) (?:luminaire|light(?:ing)?)|egress emergency light|emergency (?:luminaire|light fixtures?|lighting units?|light units?|lights?)(?:$|[\\s,;()\\-–—]))",
+    "field": "name",
+    "confidence": 0.9,
+    "exclude": "\\b(?:with emergency|exit|driver|ballast|packs?|lens|relay|battery|inverter|guard|switch|shields?|covers?|mounting bracket|power unit|test(?:ing)?|control(?:ler)?|without|remote heads?)\\b|\\b(?:accessor(?:y|ies)|remotes?|remote heads?|parts?)\\b"
+  },
+  {
+    "class_id": "EC001957",
+    "what_it_is": "emergency path luminaire",
+    "rationale": "The description identifies a complete self-contained or code-compliant fixture that supplies emergency egress illumination.",
+    "pattern": "^(?:.{0,140}\\b(?:self[- ]contained emergency (?:lighting fixture|lighting unit|luminaire)|(?:code[- ]compliant|approved) emergency (?:luminaire|light(?:ing)? unit|lighting solution)|emergency lighting units? (?:are|is|with)|Emergency Light (?:SEL|ATLEM) series)|\\s*the weatherlite emergency light\\b|\\s*(?:aperion (?:apal|apl2) delivers high[- ]performance emergency lighting|the weatherway delivers dependable high[- ]performance egress lighting))",
+    "field": "description",
+    "confidence": 0.87,
+    "exclude": "\\b(?:exit|drivers?|ballasts?|inverters?|guards?|relays?|shields?|covers?|battery packs?|switch|controllers?|remote heads?)\\b|\\b(?:accessor(?:y|ies)|remotes?|remote heads?|parts?)\\b"
+  },
+  {
+    "class_id": "EC001957",
+    "what_it_is": "emergency remote-head luminaire",
+    "rationale": "The product is a complete illumination head for use on a remote emergency-lighting circuit.",
+    "pattern": "^(?:.{0,75}\\b(?:emergency lighting|emergency light) remote heads?|Evolve Remote Head)\\b",
+    "field": "name",
+    "confidence": 0.88,
+    "exclude": "\\b(?:guards?|shields?|lenses?|covers?|mounting bracket|wiring)\\b|\\b(?:accessor(?:y|ies)|remotes?|remote heads?|parts?)\\b"
+  },
+  {
+    "class_id": "EC001957",
+    "what_it_is": "emergency remote-head luminaire",
+    "rationale": "The source describes a remote illumination head intended for emergency-lighting power.",
+    "pattern": "^(?:.{0,130}\\bremote heads?\\b.{0,75}\\b(?:emergency light|nema 4x|no battery)\\b|indoor remote head for use with isolite[’']s\\b)",
+    "field": "description",
+    "confidence": 0.86,
+    "exclude": "\\b(?:guards?|shields?|covers?|mounting bracket|connector|power pack)\\b|\\b(?:accessor(?:y|ies)|remotes?|remote heads?|parts?)\\b"
+  },
+  {
+    "class_id": "EC001955",
+    "what_it_is": "illuminated exit sign",
+    "rationale": "The listing identifies an electrically illuminated exit sign that marks the egress route.",
+    "pattern": "\\b(?:(?:led|edge[- ]lit|electrical|illuminated|self[- ]powered|ac[- ]only)(?: (?:die[- ]cast|steel|red|green|emergency)){0,2} exit(?: signs?| series|\\b)|exit signs?)\\b",
+    "field": "name",
+    "confidence": 0.9,
+    "exclude": "\\b(?:photoluminescent|self[- ]luminous|non[- ]electrical|pictogram|guard|shields?|covers?|replacement|lens|inserts?|plates?|batter(?:y|ies)|drivers?|inverters?|remote head|without|combos?|combinations?|emergency (?:light|unit))\\b"
+  },
+  {
+    "class_id": "EC001955",
+    "what_it_is": "illuminated exit sign",
+    "rationale": "The description identifies the listed fixture as an exit sign with LED illumination.",
+    "pattern": "^(?:.{0,175}\\b(?:led|illuminated|edge[- ]lit|edgelit) exit(?: signs?|\\b)|wet location photoluminescent/led die[- ]cast aluminum exit sign\\b|photoluminescent/led die[- ]cast aluminum exit sign\\b|the aurora exit sign combines convenience and reliability with ultra[- ]low operating costs\\b|the [\\w-]+ exit sign\\b.{0,90}\\b(?:powered|leds?|illuminated)\\b)",
+    "field": "description",
+    "confidence": 0.88,
+    "exclude": "\\b(?:pictogram|guards?|replacement|remote heads?|covers?|shields?|driver|battery pack|inverter|combos?|combinations?|emergency light|transfer switch|power control)\\b"
+  },
+  {
+    "class_id": "EC002955",
+    "what_it_is": "accessory for LED driver or module",
+    "rationale": "The title identifies an accessory sold separately for an LED driver or LED module.",
+    "pattern": "\\b(?:LED driver|LED module) (?:mounting (?:kit|bracket)|cover|shield|harness|accessory|adapter|enclosure|housing)\\b",
+    "field": "name",
+    "confidence": 0.89
+  },
+  {
+    "class_id": "EC002710",
+    "what_it_is": "LED driver",
+    "rationale": "The name identifies a separately sold driver supplying the LED load.",
+    "pattern": "\\b(?:led drivers?|(?:constant current|constant voltage) drivers?)\\b",
+    "field": "name",
+    "confidence": 0.88,
+    "exclude": "\\b(?:with|including|w/|driverless|emergency|dmx|converter|module for|brackets?|covers?|shields?|adapter|housings?|downlights?|pendants?|wall packs?|luminaires?|troffers?|spotlights?|floodlights?|high bays?|track heads?)\\b"
+  },
+  {
+    "class_id": "EC001497",
+    "what_it_is": "lamp ballast",
+    "rationale": "The product is a separately listed operating ballast for a fluorescent or HID lamp.",
+    "pattern": "\\bballast (?:CMH|HID|fluorescent|MH|HPS) lamps?\\b|\\b(?:CMH|HID|fluorescent|metal halide|HPS) ballast\\b",
+    "field": "name",
+    "confidence": 0.9,
+    "exclude": "\\b(?:with|integrated|reflector|fixture|luminaire|retrofit lamp|emergency|bracket)\\b"
+  },
+  {
+    "class_id": "EC000011",
+    "what_it_is": "wallplate for domestic switching device",
+    "rationale": "The product is a separate wallplate for wallbox switching devices.",
+    "pattern": "\\bscrewless wall ?plate\\b",
+    "field": "name",
+    "confidence": 0.91,
+    "exclude": "\\bwith\\b"
+  },
+  {
+    "class_id": "EC002649",
+    "what_it_is": "switch color-change kit",
+    "rationale": "The listed kit modifies the finish of a separately sold wall switch or station.",
+    "pattern": "^(?:EVO Lite G3|LightSync Digital G3 Switch|LightSync Digital Wall Occupancy Sensor) Color Change Kit\\b",
+    "field": "name",
+    "confidence": 0.86
+  },
+  {
+    "class_id": "EC001583",
+    "what_it_is": "bus-system termination accessory",
+    "rationale": "The title and device family identify a plug used only to terminate the CAT lighting-control bus.",
+    "pattern": "^CAT Terminator Plug\\b",
+    "field": "name",
+    "confidence": 0.91
+  },
+  {
+    "class_id": "EC001099",
+    "what_it_is": "lighting network protocol gateway",
+    "rationale": "This standalone device translates between lighting-control network protocols or physical network media.",
+    "pattern": "\\b(?:BACnet[- /](?:IP )?Gateway Module|Area Hub\\s*\\(WAH-C-POE-ID\\)|DALI Digital to Analog Converter|LightLEEDer Fiber Optic Converter|LightSync Bluetooth Interface\\s*\\(LSBTI\\)|Ethernet Interface Module)\\b",
+    "field": "name",
+    "confidence": 0.88,
+    "exclude": "\\b(?:tech tool|test|network switch|lighting control panel)\\b"
+  },
+  {
+    "class_id": "EC000698",
+    "what_it_is": "lighting bus repeater",
+    "rationale": "The listing identifies a dedicated repeater that extends a lighting-control data line.",
+    "pattern": "^(?:Network Repeater, RPTR|LightSync Power Supply Repeater(?: [46])?)\\b",
+    "field": "name",
+    "confidence": 0.88
+  },
+  {
+    "class_id": "EC000688",
+    "what_it_is": "contact closure input module for lighting bus",
+    "rationale": "The module accepts dry-contact signals and exposes them on the lighting-control bus.",
+    "pattern": "^(?:(?:CAT|PRO|LITE) Contact Closure Input(?: Module)?|LightSync Digital (?:Conditional )?Input Module)\\b",
+    "field": "name",
+    "confidence": 0.89
+  },
+  {
+    "class_id": "EC001097",
+    "what_it_is": "bus-controlled switching actuator",
+    "rationale": "The product is a bus-addressable relay that directly switches a lighting load.",
+    "pattern": "\\bDALI Field Relay\\b",
+    "field": "name",
+    "confidence": 0.87,
+    "exclude": "\\b(?:test tool|converter)\\b"
+  },
+  {
+    "class_id": "EC001094",
+    "what_it_is": "bus-controlled dimming actuator",
+    "rationale": "The product provides dimming output for luminaires on the named lighting-control network.",
+    "pattern": "^(?:(?:PRO Universal Voltage|CAT) Dimming Switchpack|(?:PRO|LITE|CAT) Emergency(?: Dimming)? Switchpack|LITE Switchpack|CAT Phase Dimmer|LightSync Digital Dimming Module|LightSync Line Voltage Dimmer|LightLEEDer[- ]EVO Remote20 Dimming Relay)\\b",
+    "field": "name",
+    "confidence": 0.87,
+    "exclude": "\\b(?:test tool|wallstation)\\b"
+  },
+  {
+    "class_id": "EC000534",
+    "what_it_is": "networked lighting controller",
+    "rationale": "The product is the room, area or panel controller of a named lighting-control system.",
+    "pattern": "^(?:(?:WaveLinx |PRO |Outdoor )?Area Controller|(?:LightSync EVO (?:Integrated 2 )?)?Room Controller|(?:PRO )?Emergency Power Control|(?:Apprentice 3|LightLEEDer(?: Programmable| Emergency UL924)?|LightSync Digital EVO-.+) Lighting Control Panel|LightLEEDer Network Controller|LightLEEDer EVO(?: Integrated 2 Relay Controller)?|LightLEEDer EVO Integrated -4, -8 Relay Panel|Networked Relay Panel|DALI Panel|Touchscreen Wall Controller|Cellular Node Network Lighting Controller|Ultra Narrow Band \\(UNB\\) Network Lighting Control Telecell)(?:\\s*(?:$|[,(/])|,)",
+    "field": "name",
+    "confidence": 0.88,
+    "exclude": "\\b(?:wallstation|remote|bypass relay|coupler|switchpack|retrofit insert|interface|sensors?|mounting plate)\\b"
+  },
+  {
+    "class_id": "EC000534",
+    "what_it_is": "networked lighting controller",
+    "rationale": "The description identifies a distributed controller that manages a room or lighting network.",
+    "pattern": "^(?:the LightLEEDer EVO is a distributed lighting controller|the LightSync EVO room controller is a distributed lighting panel|the (?:apprentice3|lightleeder) programmable lighting control (?:relay )?panel\\b)",
+    "field": "description",
+    "confidence": 0.89,
+    "exclude": "\\b(?:retrofit inserts?|test(?:ing)? tools?|relay board|switchpack|interface module)\\b"
+  },
+  {
+    "class_id": "EC001587",
+    "what_it_is": "wall-mounted lighting bus control station",
+    "rationale": "The device is a wallstation or keypad that sends lighting-control commands on the named control network.",
+    "pattern": "^(?:(?:CAT|DALI 2|PRO(?: Battery-Powered)?|LITE(?: Battery-Powered)?) Wallstation|Room Controller\\s*/\\s*DLVP (?:Scene|Zone) Wallstation|LightSync Digital (?:G3 Switch|Touch Button Switch|Touch Screen 2|Key Switch Station)|EVO Lite G3 Switch)\\b",
+    "field": "name",
+    "confidence": 0.86,
+    "exclude": "\\b(?:coupler|kit|mounting|faceplate|with dimming load|color change|line voltage)\\b"
+  },
+  {
+    "class_id": "EC001582",
+    "what_it_is": "lighting-network occupancy sensor",
+    "rationale": "The sensor provides occupancy detection for a named lighting-control bus or wireless lighting network.",
+    "pattern": "^(?:(?:CAT|DALI 2|PRO|LITE)(?: Wireless)? (?:Occupancy Ceiling|Dual Technology Ceiling|Ceiling|Outdoor Fixture High\\s*/\\s*Low Mount|Industrial Fixture Mount High\\s*/\\s*Low Bay|High Bay 2) Sensor|LightSync Digital (?:Ceiling|Wall) Occupancy Sensor|EVO Lite Wall Sensor)\\b",
+    "field": "name",
+    "confidence": 0.88,
+    "exclude": "\\b(?:extension|repeater|extender|multiplier|bracket|cover|interface|kit|spare|relay|switchpack|controller|power pack)\\b"
+  },
+  {
+    "class_id": "EC000133",
+    "what_it_is": "stand-alone occupancy or vacancy detector",
+    "rationale": "The listing identifies a complete motion or presence detector, including sensor switches that detect occupancy.",
+    "pattern": "\\b(?:occupancy (?:dual tech )?(?:ceiling |wall(?:box)? )?sensor(?: switch)?|vacancy (?:sensing wall switch|sensor)|(?:PIR|ultrasonic|dual tech(?:nology)?) (?:wall(?:/corner)?|ceiling) sensor|PIR wallbox occupancy sensor|movement sensor|motion detector)\\b",
+    "field": "name",
+    "confidence": 0.89,
+    "exclude": "\\b(?:cover|shield|fixture with|luminaire with|high bay with|bracket|pack|switchpack|kit|controller|converter|sensor module|extender|interface|replacement|separate|DALI|CAT|WaveLinx|LightSync|LightLEEDer|ceiling downlight|floodlight|wall pack)\\b"
+  },
+  {
+    "class_id": "EC000133",
+    "what_it_is": "stand-alone occupancy or vacancy detector",
+    "rationale": "The source describes a complete wall switch whose principal control function is occupancy or vacancy detection.",
+    "pattern": "^.{0,100}\\b(?:occupancy|vacancy) sensing wall switch\\b.{0,34}\\b(?:is|designed)\\b",
+    "field": "description",
+    "confidence": 0.88,
+    "exclude": "\\b(?:with sensor|cover|shield|bracket|pack|switchpack|kit|controller|sensor module|extender|interface|replacement|DALI|CAT|WaveLinx|LightSync|LightLEEDer|floodlight|wall pack)\\b"
+  },
+  {
+    "class_id": "EC000533",
+    "what_it_is": "daylight photosensor for lighting controls",
+    "rationale": "The listed photosensor reports light levels to the lighting-control system.",
+    "pattern": "^(?:DLC-PD / PC - Analog Photosensor|PPS-5 - Outdoor Contact Input Photosensor|DSCM-FMOIR - Room Controller/DLVP Cat5 Daylight Sensor and Remotes|LightSync Digital (?:Indoor Photo Sensor Head|Outdoor Photo Sensor Head|Photocell Sensor RJ45|Photo Sensor Controller(?: 4 Input Module)?))\\b",
+    "field": "name",
+    "confidence": 0.87
+  },
+  {
+    "class_id": "EC000533",
+    "what_it_is": "lighting-control interface or accessory",
+    "rationale": "The product is a named interface, expansion module or handheld accessory of an existing lighting control system.",
+    "pattern": "^(?:(?:CAT Sensor|CAT Bluetooth Programming|Relay) Interface Module|Lighting Relay Module|Room Controller / DLVP.*Interface Coupler|WS-RJ45 - Lead Wallstation Interface Coupler|RCPC - Room Controller/DLVP Partition Control Interface|OCC-RJ45 - Input/Output Cat5 Low Voltage Sensor Coupler|Partitioning IR Transmitter/Receiver|DLVP (?:Personal|Programming) Remote|HHPR-RC-PK - Room Controller Personal Remote|ISHH-01 / ISHH-02 - Stand Alone Integrated Sensor Remotes|IR Remote \\(ACC-P-RT\\)|LightLEEDer DMX512 Input Modules|LightSync Digital DMX Driver Module|LightSync Occupancy Sensor Module)\\b",
+    "field": "name",
+    "confidence": 0.86
+  },
+  {
+    "class_id": "EC000025",
+    "what_it_is": "wall-box lighting dimmer",
+    "rationale": "The listing identifies a wall-box slide dimmer controlling the connected lighting load.",
+    "pattern": "\\b(?:wallswitch (?:0[- ]?10\\s*v )?(?:slide )?dimmer|wall[- ]switch (?:0[- ]?10\\s*v )?(?:slide )?dimmer|0[- ]?10\\s*v slide dimmer|decorator dimmer)\\b",
+    "field": "name",
+    "confidence": 0.89,
+    "exclude": "\\b(?:driver|sensor dimmer|with|control module|converter|cap|kit|wireless)\\b"
+  },
+  {
+    "class_id": "EC001594",
+    "what_it_is": "timer switch for lighting",
+    "rationale": "The name identifies a wall switch with a digital countdown control for a lighting circuit.",
+    "pattern": "\\bdigital wall switch timer\\b",
+    "field": "name",
+    "confidence": 0.9
+  },
+  {
+    "class_id": "EC000029",
+    "what_it_is": "momentary lighting switch",
+    "rationale": "The listing identifies a push-button or toggle switch with a momentary contact action.",
+    "pattern": "\\b(?:momentary (?:decorator|toggle) switch|wet location touch button switch)\\b",
+    "field": "name",
+    "confidence": 0.89
+  },
+  {
+    "class_id": "EC000189",
+    "what_it_is": "photocontrol switch",
+    "rationale": "The product is explicitly a dusk-to-dawn switch or a separate photocontrol that switches lighting in response to daylight.",
+    "pattern": "\\b(?:dusk[- ]to[- ]dawn (?:photo(?:cell|control) )?switch|(?:twist[- ]lock|lock[- ]type) photo(?:control|cell))\\b",
+    "field": "name",
+    "confidence": 0.88,
+    "exclude": "\\b(?:with|option|cap|receptacle|sensor socket|post top|area light|wall pack|luminaire|bollard)\\b"
+  },
+  {
+    "class_id": "EC001957",
+    "what_it_is": "emergency egress luminaire",
+    "rationale": "The product description identifies the fixture as a dedicated egress or UL 924 emergency light.",
+    "pattern": "^.{0,230}\\b(?:emergency egress light(?:ing)?|recessed LED emergency light|(?:UL\\s*924|NYC) (?:and NYC )?(?:listed|code compliant|approved)(?: LED)? emergency light|(?:Emergency|Emergency Lighting) (?:Light )?Unit (?:is|features|has)|(?:the |this )?[\\w/-]+ emergency light is (?:designed|New York City approved)|high[- ]performance LED emergency lights)\\b",
+    "field": "description",
+    "confidence": 0.88,
+    "exclude": "\\b(?:exit|guards?|replacement|remote head|covers?|shields?|inverter|driver|controls?|relay|switch|batter(?:y|ies)|mounting|conversion|kit)\\b|\\b(?:accessor(?:y|ies)|remotes?|remote heads?|parts?)\\b"
+  },
+  {
+    "class_id": "EC001957",
+    "what_it_is": "emergency egress luminaire",
+    "rationale": "This product is described as a separate fixture with emergency-operating illumination.",
+    "pattern": "^(?:ATLEMINI|SELW|AEL2\\ Series|APEL\\ Series|CU2\\-LED\\ Series|SELMREC|SEL17\\ Series|XR6C\\-LED\\ Series|SELDWA|SELM|SELMTG|APELMINI|AP2SQLED30/AP2HSQLED30|Telesis\\ TEBL|Tufflite\\ SCHL|Tufflite\\ SNY|Décor\\ Designer\\ MM|Décor\\ Designer\\ SM|Waylighter|E\\ 1\\ Led\\ Series|Rem\\ 800\\ Ho|SvH\\ Series\\ Hazardous\\ Location|Nyled\\ Lx\\ Series|Recessed\\ Series\\ –\\ Rg\\ 80|Recessed\\ Series\\ –\\ Rel|Ssl\\ Ho\\ Series|Emled\\ Series\\ –\\ Eue|Emled\\ Series\\ –\\ Eae|NXFE\\ Series\\ NEMA\\ 4X,\\ UL\\-EPH\\ Classified,\\ LED\\ Emergency\\ Unit|LED\\-60\\ Thermoplastic\\ Series|LEM54\\ Weatherproof\\ Thermoplastic\\ Series|NY\\-LED\\ NYC\\ Steel\\ Series|Stealth\\ LED\\ Series|NFT\\ Thermoplastic\\ Series|QMR\\ Series\\ Micro\\ LED\\ Thermoplastic\\ Emergency\\ Unit|CP\\-EMX\\ NEMA\\ Hazardous\\ Series)(?:\\s*\\([^)]*\\))?$",
+    "field": "name",
+    "confidence": 0.87,
+    "exclude": "\\b\\B|\\b(?:accessor(?:y|ies)|remotes?|remote heads?|parts?)\\b"
+  },
+  {
+    "class_id": "EC001957",
+    "what_it_is": "emergency remote-head luminaire",
+    "rationale": "The named model is an emergency remote lamp head or compact fixture supplying emergency path illumination.",
+    "pattern": "^(?:CSRL|Telesis\\ ERH\\ LED|Telesis\\ PI\\ LED|Telesis\\ ER4X|HLWR|Phoenix\\ PRO|Phoenix\\ PRI|Telesis\\ TCRH\\ LED|APWR\\ Series|SRP\\ /\\ SRM\\ /\\ SRPA\\ Series|Renegade\\ LED\\ Thermoplastic\\ Series|RL1\\-WP\\ LED\\ Weatherproof\\ Thermoplastic\\ Series|RL52\\ Series\\ LED\\ Remote|CHIR\\ Series\\ City\\ of\\ Chicago\\ Steel\\ LED\\ Remote\\ Lamps|MIST\\ Series\\ NEMA\\ 4X,\\ Compact,\\ Aluminum\\ LED\\ Remote\\ Lamps|NXFR\\ Series\\ NEMA\\ 4X,\\ UL\\-EPH\\ Classified,\\ LED\\ Remote\\ Lamp|JLED\\ Series\\ Remote\\ LED\\ Lamps|RSMR\\ Series\\ LED\\ Remote\\ Lamps|HLR\\ Series\\ Hazardous\\ Location\\ LED\\ Remote|Mrb\\ Series|Asrled\\ Series|R\\ Asrled\\ Series)(?:\\s*\\([^)]*\\))?$",
+    "field": "name",
+    "confidence": 0.87,
+    "exclude": "\\b\\B|\\b(?:accessor(?:y|ies)|remotes?|remote heads?|parts?)\\b"
+  },
+  {
+    "class_id": "EC001955",
+    "what_it_is": "illuminated sign luminaire",
+    "rationale": "The product is a complete illuminated exit or directional sign identified by the source.",
+    "pattern": "\\b(?:LED (?:directional|diffused specialty) signage|400EX Specialty Signage Die-cast|VEX(?:-WP)? Specialty Signage (?:Weatherproof|Thermoplastic) Series|900EX Series Specialty Signage Edge-lit|CHX Series|ES Series|EUX Series|LPXW Series|TPX Series|APXH7RG Series|Sentry CCDS Recessed|Telesis (?:TSCT|TSMA|TEXZ|TEXZU|TLX|TWL|TS|TEXCS(?:-URC)?|TWLNR)|Slimline (?:Recessed|SLV)|Razor MK3 Remote|Sentry (?:SHY|SWL)|Tufflite TXPE|RMPE Running Man Thermoplastic Series|S900RM Running Man Edge-lit Series|QXT Series Thin Thermoplastic Exit|450 Ultraslim Die-cast Series|CP Champion Edge-lit Series|CP-EX Hazardous NEMA 4X Series)\\b",
+    "field": "name",
+    "confidence": 0.87,
+    "exclude": "\\b(?:remote head|covers?|with emergency lights?|guards?|combo|battery packs?)\\b"
+  },
+  {
+    "class_id": "EC002678",
+    "what_it_is": "emergency lighting central inverter",
+    "rationale": "The named product is an inverter listed for backup of connected emergency lighting circuits.",
+    "pattern": "^LiteMinder Optimus (?:Single|Two|Split|Three) Phase$|^INV(?:-T Three Phase Series|20/ INV35/ INV55 / INV110/ INV220/ INV375/ INV600|-I-S Single Phase Series|-U-S Single Phase Uninterruptible Power System|W-S Outdoor-Rated Single Phase PS|W-T Outdoor Rated Three Phase Series|SM-S Single Phase Small Inverter|M Mini Inverter)$",
+    "field": "name",
+    "confidence": 0.89
+  },
+  {
+    "class_id": "EC002678",
+    "what_it_is": "emergency lighting central inverter",
+    "rationale": "The source identifies a centralized emergency inverter supplying connected lighting loads.",
+    "pattern": "^(?:PWII|EMS750|Wr\\ 3\\ Three\\ Phase\\ Inverter|Ceps\\ D\\ Series\\ Inverter|Ceps\\ E\\ \\&\\ Ceps\\ Ie\\ Inverter|Ceps\\ M\\ Inverter|Wr\\ I\\ Single\\ Phase\\ Inverter|Lps\\ Series|Lps\\ High\\ Wattage\\ Inverter|Ceps\\ Em)(?:\\s*\\([^)]*\\))?$",
+    "field": "name",
+    "confidence": 0.86
+  },
+  {
+    "class_id": "EC000471",
+    "what_it_is": "luminaire emergency battery or conversion unit",
+    "rationale": "The named device is a separate pack supplying an existing fixture during power loss.",
+    "pattern": "^(?:EMS|EBP500\\ and\\ EBP1400\\ Fluorescent\\ EBP|XEB\\-75\\-CF\\-LM\\ 300\\-750\\ Lumens|Blem\\ Cp|Tru\\ Sine\\ Mps\\ Led\\ Micro\\ Inverter|Tru\\ Sine\\ Sps\\ Led\\ Micro\\ Inverter)(?:\\s*\\([^)]*\\))?$",
+    "field": "name",
+    "confidence": 0.87
+  },
+  {
+    "class_id": "EC000534",
+    "what_it_is": "lighting-network controller",
+    "rationale": "This titled product manages the attached fixtures, control panels or addressable devices in a named lighting network.",
+    "pattern": "^(?:PRO Area Controller with IP66-Outdoor Rated Enclosure|Lighting Management System \\(LMS\\) - Cellular|PLANet® Lighting Management System \\(LMS\\), Powered by Telensa|LightLEEDer Emergency UL924 Lighting Control Panel|CEPC - Emergency Power Control|RRU - Emergency Power Control|Emergency Power Control for Integrated Fixtures)\\b",
+    "field": "name",
+    "confidence": 0.86
+  },
+  {
+    "class_id": "EC001099",
+    "what_it_is": "lighting network protocol bridge",
+    "rationale": "This model bridges or extends communications in a named lighting-control network.",
+    "pattern": "^(?:WaveLinx Area Hub|Ultra Narrow Band \\(UNB\\) Network Lighting Control Base Station|LightSync Bluetooth Interface \\(LSBTI\\)|CORE BACnet/IP|CORE OpenADR Interface|CORE Mechoshades Interface)\\b",
+    "field": "name",
+    "confidence": 0.87,
+    "exclude": "\\btech tool\\b"
+  },
+  {
+    "class_id": "EC000533",
+    "what_it_is": "lighting-control accessory",
+    "rationale": "The source describes a sensor interface, related control accessory or compatible control module for a separate lighting network.",
+    "pattern": "^(?:PRO Outdoor Lighting Control Module|PRO Outdoor Sensor Extender / Multiplier|PRO Integrated Components|OEM WaveLinx LITE Components|LightLEEDer (?:Douglas|GE|Greengate CKM|Hubbell LX|LCD GR2400|Micro[lL]ite|PCI & Greengate|Wattstopper|Z-MAX) Retrofit Insert|LightLEEDer (?:Serial Interface Control Modules|UL924 Phase Monitor Module)|LightSync Digital Serial (?:AV )?Interface Module)\\b",
+    "field": "name",
+    "confidence": 0.86
+  },
+  {
+    "class_id": "EC000533",
+    "what_it_is": "lighting-network outdoor multisensor",
+    "rationale": "The source describes a lighting-control system accessory sensing motion and daylight among its inputs.",
+    "pattern": "^(?:Outdoor\\ Multisensor\\ \\(OMS\\))(?:\\s*\\([^)]*\\))?$",
+    "field": "name",
+    "confidence": 0.87
+  },
+  {
+    "class_id": "EC002924",
+    "what_it_is": "standalone LED fixture controller",
+    "rationale": "The device is listed as an LED luminaire controller or DMX/RDM fixture controller rather than a light-emitting fixture.",
+    "pattern": "\\b(?:DMX/RDM (?:LED )?(?:fixture|luminaire) controller|LED fixture controller)\\b",
+    "field": "name",
+    "confidence": 0.87,
+    "exclude": "\\b(?:with|voltage input|luminaire with)\\b"
+  }
+]

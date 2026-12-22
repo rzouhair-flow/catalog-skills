@@ -1,0 +1,33 @@
+{
+  "site": "https://www.led-llc.com",
+  "learned": "2026-12-11, captured both scoped family pages in visible Playwright. See learned.txt.",
+  "navigation": {"instructions": "Use the two scoped detail URLs from the publisher sitemap. The LumiCleanse brand landing is separate."},
+  "variants": [
+    {
+      "name": "uv_c_tower_family",
+      "match": {"url": "/lumicleanse-sample$", "css": "#product-table thead"},
+      "children_kind": "listed",
+      "fields": {
+        "name": {"steps": [{"do": "read", "css": "head title", "extract": " - (.+?) [|] Light Efficient Design"}], "instructions": "Read the family name in the browser title."},
+        "sku": {"steps": [{"do": "read", "css": "#product-table tbody .products-td", "all": true}], "instructions": "Read each code under Products."},
+        "children": {"steps": [{"do": "read", "css": "#product-table tbody .products-td", "all": true}], "instructions": "Use each Products cell as the part code under this family URL."},
+        "specs": {"steps": [{"do": "read", "css": "#product-table tbody tr", "all": true}], "instructions": "Read W and Replaces alongside each SKU. File labels have no URLs in the ordering table."},
+        "spec_sheet": {"steps": [{"do": "read", "css": "a.technical-document[href*='LED-9210_Spec_Sheet.pdf']", "attr": "href"}], "instructions": "The Technical Documents section repeats one LED-9210 candidate. Associate it only with LED-9210. Other table sheet targets are empty."},
+        "image": {"steps": [], "instructions": "The photos include inconsistent promotional graphics. Require an image tied to the UV-C product before recording one."}
+      }
+    },
+    {
+      "name": "t5_t8_glass_family",
+      "match": {"url": "/t5-t8-glass$", "css": "#product-items thead"},
+      "children_kind": "listed",
+      "fields": {
+        "name": {"steps": [{"do": "read", "css": "head title", "extract": " - (.+?) [|] Light Efficient Design"}], "instructions": "Read the family name in the browser title."},
+        "sku": {"steps": [{"do": "read", "css": "#product-items [itemprop='sku']", "all": true}], "instructions": "Read the full item numbers from the stock table."},
+        "children": {"steps": [{"do": "read", "css": "#product-items [itemprop='sku']", "all": true}], "instructions": "Keep the stock-table item numbers under this family URL."},
+        "specs": {"steps": [{"do": "read", "css": "#product-table tbody tr", "all": true}], "instructions": "Read W, Replaces, Type, Base and Length within each family-model row."},
+        "spec_sheet": {"steps": [{"do": "read", "css": "#product-table .spec-sheets-td a[href*='.pdf']", "attr": "href", "all": true}], "instructions": "Read model sheet anchors in their table column. Apply them only to the source rows; the stock-table reference SKU has no exact sheet link."},
+        "image": {"steps": [{"do": "read", "css": "meta[property='og:image']", "attr": "content"}], "instructions": "Read the family image from the page metadata."}
+      }
+    }
+  ]
+}

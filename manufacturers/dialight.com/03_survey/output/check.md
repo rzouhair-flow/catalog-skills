@@ -1,0 +1,1 @@
+pass (WordPress theme dialight + em-product-configurator; server HTML = loaded page (vigilant-led-high-bay: same accordion documents + part table page 1 via fetch); ?page=N ignored server-side, paging only via admin-ajax (deterministic order, same page 1 x5); part pages repeat family documents + per-part attribute table already in the row description)

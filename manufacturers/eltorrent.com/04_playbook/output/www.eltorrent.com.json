@@ -1,0 +1,106 @@
+{
+ "site": "https://www.eltorrent.com",
+ "learned": "2026-12-11, eltorrent ICM agent (sample gap-fill), plain HTTP rung 1 (no Crawl-delay). WordPress + WooCommerce + WPML (es default, /en/) on a Divi theme. Product page: h1 name, woocommerce-breadcrumb, product gallery anchors, and a link list inside the description module (.et_pb_wc_description): 'Data sheet' / 'Technical Datasheet' PDF, 'Assembly instructions (EU|USA)' PDF/ZIP, '3D files', '2D files' ZIPs, 'Photometric files' ZIP. No model/order code on the page. Shape after delraylighting.com (WooCommerce). Pages: learned.txt (quadra table, slim pendant, tubs floor, twice wall, aros ceiling, meisy base) from the cached survey sample.",
+ "navigation": {
+  "start": [
+   "https://www.eltorrent.com/en/wp-sitemap-posts-product-1.xml"
+  ],
+  "product_links": {
+   "do": "read",
+   "css": "loc",
+   "attr": "text",
+   "all": true
+  },
+  "instructions": "English WP core sitemap /en/wp-sitemap-posts-product-1.xml = 72 /en/ product pages. Category listings /en/lamps/<ceiling|floor|outdoor|pendant|table|wall>-lamps/ (+ /page/2/) show 71 of them via a.woocommerce-LoopProduct-link (tubs floor only in the sitemap). Root /wp-sitemap*.xml lists the Spanish copies (/lamparas-de-diseno/): out of scope. robots Sitemap: line (sitemap_index.xml) answers 404.",
+  "not_products": [
+   "/lamparas-de-diseno/",
+   "/wp-content/uploads/",
+   "/page/"
+  ]
+ },
+ "variants": [
+  {
+   "name": "product",
+   "match": {
+    "url": "/en/(lamps|new-collections)/",
+    "css": "nav.woocommerce-breadcrumb"
+   },
+   "fields": {
+    "name": {
+     "steps": [
+      {"do": "read", "css": "h1"}
+     ],
+     "instructions": "Page heading h1, e.g. 'Aros suspension', 'Quadra table'; same as the breadcrumb's last item and the title before ' | El Torrent'.",
+     "verify": "product name, not 'Lamps'",
+     "pitfalls": [],
+     "not_available_when": "never seen"
+    },
+    "category": {
+     "steps": [
+      {"do": "read", "css": ".woocommerce-breadcrumb a[href*=\"/en/lamps/\"]", "all": true}
+     ],
+     "instructions": "Breadcrumb 'Home · Lamps · <category> · <product>' (nav.woocommerce-breadcrumb): the /en/lamps/ links, e.g. 'Lamps', 'Pendant lamps'.",
+     "verify": "WooCommerce category name",
+     "pitfalls": ["'Home' is the first link: not a category"],
+     "not_available_when": "never seen"
+    },
+    "image": {
+     "steps": [
+      {"do": "read", "css": ".woocommerce-product-gallery__image > a", "attr": "href", "all": true}
+     ],
+     "instructions": "Product gallery (left column): each slide's anchor links the full-size image under /wp-content/uploads/. Record URLs only; the first is the main image.",
+     "verify": "named after the product, not the logo",
+     "pitfalls": ["no og:image; data-thumb values are 100x100 thumbnails"],
+     "not_available_when": "never seen"
+    },
+    "spec_sheet": {
+     "steps": [
+      {"do": "read", "css": ".et_pb_wc_description a[href]", "attr": "href", "text": "(?i)data ?sheet", "all": true}
+     ],
+     "instructions": "Link list under the description text: 'Data sheet' (most pages) or 'Technical Datasheet' (quadra table): PDF el_torrent_<product>_datasheet_ce_usa.pdf. Record URL only.",
+     "verify": "PDF under /wp-content/uploads/ named after the product",
+     "pitfalls": ["'material' link (MATERIALS-Cataleg-2019-baixa.pdf) is the general materials catalogue, not a sheet"],
+     "not_available_when": "tubs floor: only the materials catalogue link (1/50 survey pages)"
+    },
+    "installation": {
+     "steps": [
+      {"do": "read", "css": ".et_pb_wc_description a[href]", "attr": "href", "text": "(?i)assembly instructions", "all": true}
+     ],
+     "instructions": "Same link list: 'Assembly instructions (EU)' and 'Assembly instructions (USA)' (sometimes one 'Assembly instructions'): PDF or ZIP. Record URLs only.",
+     "verify": "file named assembly-instructions_<product>...",
+     "pitfalls": [],
+     "not_available_when": "15/50 survey pages list none (twice, june, spin, ori, vela, equis, mikado, stick, slim)"
+    },
+    "drawing_cad": {
+     "steps": [
+      {"do": "read", "css": ".et_pb_wc_description a[href]", "attr": "href", "text": "(?i)\\b[23]D files", "all": true}
+     ],
+     "instructions": "Same link list: '3D files' / '3D Files' and '2D files' / '2D Files' (ZIPs). Record URLs only.",
+     "verify": "zip named 3d_<product>... or el_torrent_<product>_2d...",
+     "pitfalls": ["the survey's a[href*=\"/10/\"] route matched the upload month folder: never use folder paths"],
+     "not_available_when": "tubs floor (1/50)"
+    },
+    "photometrics": {
+     "steps": [
+      {"do": "read", "css": ".et_pb_wc_description a[href]", "attr": "href", "text": "(?i)photometric", "all": true}
+     ],
+     "instructions": "Same link list: 'Photometric files' (ZIP), on a few LED pages (e.g. slim pendant). Record URL only.",
+     "verify": "zip named photometric-files_<product>",
+     "pitfalls": [],
+     "not_available_when": "most pages list none"
+    }
+   }
+  }
+ ],
+ "not_published": {
+  "sku": "no model or order code on any page; embedded productId is the WordPress post id; image file names carry series codes (ao-060) but a file name is never proof. Codes live only in the data sheet PDF.",
+  "specs": "prose description only; technical data in the data sheet PDF",
+  "children": "one product per page; finishes/sizes only in the data sheet",
+  "manual": "none beyond assembly instructions",
+  "certificate": "none",
+  "sds": "none",
+  "catalog": "catalogues on /en/catalogues/ (site-wide, not per product)",
+  "lifecycle": "not stated",
+  "etim": "not on site"
+ }
+}

@@ -1,0 +1,2188 @@
+{
+ "report": {
+  "site": "https://www.lutron.com",
+  "pages": 30,
+  "unmatched_pages": [],
+  "variants": {
+   "single_variant": {
+    "pages": 30,
+    "fields": {
+     "sku": "30/30",
+     "name": "28/30",
+     "image": "30/30",
+     "specs": "30/30",
+     "spec_sheet": "30/30",
+     "installation": "19/30",
+     "drawing_cad": "5/30",
+     "catalog": "4/30"
+    }
+   }
+  },
+  "failing": {
+   "single_variant.drawing_cad": [
+    {
+     "page": "https://www.lutron.com/us/en/control/dimmers-switches/ariadni-dimmers?sku=aycl-153p-al",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    },
+    {
+     "page": "https://www.lutron.com/us/en/controls/fan-controls/sunnata-fan-controls?sku=st-fsq-n-bi",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    },
+    {
+     "page": "https://www.lutron.com/us/en/window-treatments/blinds/sivoia-horizontal-sheer-blinds?sku=sivoia-fabric-wrapped-wired-2-horizontal-sheer-blinds",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    }
+   ],
+   "single_variant.catalog": [
+    {
+     "page": "https://www.lutron.com/us/en/control/dimmers-switches/ariadni-dimmers?sku=aycl-153p-al",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    },
+    {
+     "page": "https://www.lutron.com/us/en/controls/fan-controls/sunnata-fan-controls?sku=st-fsq-n-bi",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    },
+    {
+     "page": "https://www.lutron.com/us/en/lighting/downlights/d2-new-construction?sku=d2-fs-ad-rdfb",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    }
+   ],
+   "single_variant.installation": [
+    {
+     "page": "https://www.lutron.com/us/en/controls/fan-controls/sunnata-fan-controls?sku=st-fsq-n-bi",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    },
+    {
+     "page": "https://www.lutron.com/us/en/window-treatments/blinds/sivoia-horizontal-sheer-blinds?sku=sivoia-fabric-wrapped-wired-2-horizontal-sheer-blinds",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    },
+    {
+     "page": "https://www.lutron.com/us/en/lighting/downlights/d3-new-construction?sku=d3-ad-rd",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    }
+   ],
+   "single_variant.name": [
+    {
+     "page": "https://www.lutron.com/us/en/lighting/downlights/lumaris-downlights-4?sku=cd4-wh-tw",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    },
+    {
+     "page": "https://www.lutron.com/us/en/lighting/downlights/lumaris-downlights-retrofit-6?sku=cd6-wh-tw",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    }
+   ]
+  },
+  "missing_instructions": [],
+  "html_only": true,
+  "page_and_robots_requests": 1,
+  "stopped": "HTTP 403 or challenge: https://www.lutron.com/robots.txt",
+  "unattempted": 1,
+  "families": {},
+  "parts_with_parent": 0,
+  "spec_sources": {
+   "linked_spec_sheet_unproven": 30
+  }
+ },
+ "results": [
+  {
+   "url": "https://www.lutron.com/us/en/control/dimmers-switches/ariadni-dimmers?sku=aycl-153p-al",
+   "variant": "single_variant",
+   "children_kind": null,
+   "fields": {
+    "sku": [
+     "AYCL-153P-AL"
+    ],
+    "name": [
+     "Ariadni / Toggler LED+ Dimmer Switch - [AYCL-153P-AL], 150W LED, Single Pole / 3-Way, LED+ | 150W"
+    ],
+    "image": [
+     "https://assets.lutron.com/a/pdp/aycl-153p/aycl-153p-al-ph-fr-w-0f6b-4126.jpg"
+    ],
+    "specs": [
+     "Color/Finish Gloss Almond",
+     "Style & Type Toggle Switch Slide Dimmer",
+     "Overall Dimensions 4.5 in x 2.3 in x 2.3 in (h x w x d)",
+     "Mounting Type In-Wall",
+     "Wiring Type Single pole/3-way",
+     "Wiring Requirements No neutral wire required",
+     "Indoor / Outdoor Indoor",
+     "Warranty 10 year warranty with product registration",
+     "Voltage 120 V~ 50/60 Hz",
+     "Ratings 150W LED 600W Incandescent/Halogen"
+    ],
+    "spec_sheet": [
+     "https://assets.lutron.com/a/documents/369686.pdf"
+    ],
+    "installation": [
+     "https://assets.lutron.com/a/documents/0301870.pdf"
+    ],
+    "drawing_cad": [],
+    "catalog": []
+   },
+   "trace": {
+    "sku": [
+     "read ok"
+    ],
+    "name": [
+     "read ok"
+    ],
+    "image": [
+     "read ok"
+    ],
+    "specs": [
+     "read ok"
+    ],
+    "spec_sheet": [
+     "read ok"
+    ],
+    "installation": [
+     "read ok"
+    ],
+    "drawing_cad": [
+     "read FAIL no matching HTML value"
+    ],
+    "catalog": [
+     "read FAIL no matching HTML value"
+    ]
+   },
+   "spec_source": {
+    "source": "linked_spec_sheet_unproven",
+    "url": "https://assets.lutron.com/a/documents/369686.pdf"
+   }
+  },
+  {
+   "url": "https://www.lutron.com/us/en/controls/fan-controls/sunnata-fan-controls?sku=st-fsq-n-bi",
+   "variant": "single_variant",
+   "children_kind": null,
+   "fields": {
+    "sku": [
+     "ST-FSQ-N-BI"
+    ],
+    "name": [
+     "Sunnata Fan Control - [ST-FSQ-BI], [BISCUIT]"
+    ],
+    "image": [
+     "https://assets.lutron.com/a/pdp/st-fsq/st-fsq-n-bi-ph-fr-w-890f-4296.jpg"
+    ],
+    "specs": [
+     "Color/Finish Satin Biscuit",
+     "Style & Type Decorator-Style Rocker Switch Touch Lightbar Fan Control",
+     "Overall Dimensions 4.6 in x 2.4 in x 2.4 in (h x w x d)",
+     "Mounting Type In-wall",
+     "Wiring Type Single pole",
+     "Wiring Requirements Neutral wire required",
+     "Indoor / Outdoor Indoor",
+     "Warranty 10 years with product registration",
+     "Voltage 120 V~  50/60 Hz",
+     "Ratings 1.5A paddle fan"
+    ],
+    "spec_sheet": [
+     "https://assets.lutron.com/a/documents/3691167_eng.pdf"
+    ],
+    "installation": [],
+    "drawing_cad": [],
+    "catalog": []
+   },
+   "trace": {
+    "sku": [
+     "read ok"
+    ],
+    "name": [
+     "read ok"
+    ],
+    "image": [
+     "read ok"
+    ],
+    "specs": [
+     "read ok"
+    ],
+    "spec_sheet": [
+     "read ok"
+    ],
+    "installation": [
+     "read FAIL no matching HTML value"
+    ],
+    "drawing_cad": [
+     "read FAIL no matching HTML value"
+    ],
+    "catalog": [
+     "read FAIL no matching HTML value"
+    ]
+   },
+   "spec_source": {
+    "source": "linked_spec_sheet_unproven",
+    "url": "https://assets.lutron.com/a/documents/3691167_eng.pdf"
+   }
+  },
+  {
+   "url": "https://www.lutron.com/us/en/lighting/downlights/d2-new-construction?sku=d2-fs-ad-rdfb",
+   "variant": "single_variant",
+   "children_kind": null,
+   "fields": {
+    "sku": [
+     "D2-FS-AD-RDFB"
+    ],
+    "name": [
+     "Ketra D2 Recessed LED Downlight - 2-inch Adjustable"
+    ],
+    "image": [
+     "https://assets.lutron.com/a/pdp/d2-fs-ad/d2-fs-ad-wh-ph-an-de6b-47ca.jpg"
+    ],
+    "specs": [
+     "Light Engine 4-channel natural white light",
+     "CCT Range 1,400K-10,000K",
+     "Saturated Colors 16.7 million fully saturated and pastel colors",
+     "Color Rendering CRI 90+ R9 >90 Vibrancy",
+     "Rated Life 50,000 hours to L70 with Color Lock, which maintains color accuracy over product lifetime",
+     "Dimming Range .1%-100%",
+     "Delivered Lumens Up to 1301 lm",
+     "Beam Angles Spot (15°) Narrow Flood (25°) Flood (40°) Wide Flood (60°)",
+     "Control Protocol Wireless RF/CCX (Lutron Clear Connect-Type X)",
+     "Aperture Size 2 in",
+     "Cut-out Dimensions 3.25 in (82.55 mm) flanged; 4.25 in (108.0 mm) flangeless round mud-in; 4.00 in (101.6 mm) flangeless square mud-in; 2.83 in (71.88 mm) flangeless millwork",
+     "Ceiling Thickness 0.625 - 2 in (15.8 - 50.8 mm)",
+     "Power Consumption 18 W",
+     "Voltage 120 V~ 50/60 Hz",
+     "Current 800 mA, 0.2 mS duration",
+     "Installation Options Flanged, Flangeless Mud-in, Flangeless Millwork",
+     "Environmental Rating IP20 indoor dry/ damp location",
+     "Certifications UL, cUL, 120V~: FCC Class B, IC Rated; T24(JA8)",
+     "Warranty 5 year fixture, LED and dimming warranty"
+    ],
+    "spec_sheet": [
+     "https://assets.lutron.com/a/documents/3663022_d2_ketra_adjustable.pdf"
+    ],
+    "installation": [
+     "https://assets.lutron.com/a/documents/3663029_eng.pdf"
+    ],
+    "drawing_cad": [
+     "https://assets.lutron.com/a/documents/lutron_cad_homeworks_ivalo_by_zentek_v2.zip",
+     "https://assets.lutron.com/a/documents/lighting_fixture-lutron-ketra-d2_downlight.zip"
+    ],
+    "catalog": []
+   },
+   "trace": {
+    "sku": [
+     "read ok"
+    ],
+    "name": [
+     "read ok"
+    ],
+    "image": [
+     "read ok"
+    ],
+    "specs": [
+     "read ok"
+    ],
+    "spec_sheet": [
+     "read ok"
+    ],
+    "installation": [
+     "read ok"
+    ],
+    "drawing_cad": [
+     "read ok"
+    ],
+    "catalog": [
+     "read FAIL no matching HTML value"
+    ]
+   },
+   "spec_source": {
+    "source": "linked_spec_sheet_unproven",
+    "url": "https://assets.lutron.com/a/documents/3663022_d2_ketra_adjustable.pdf"
+   }
+  },
+  {
+   "url": "https://www.lutron.com/us/en/window-treatments/blinds/sivoia-horizontal-sheer-blinds?sku=sivoia-fabric-wrapped-wired-2-horizontal-sheer-blinds",
+   "variant": "single_variant",
+   "children_kind": null,
+   "fields": {
+    "sku": [
+     "sivoia-fabric-wrapped-wired-2-horizontal-sheer-blinds"
+    ],
+    "name": [
+     "Sivoia 2” Horizontal Sheer Blinds – Motorized Lift & Tilt, Fabric Wrapped Fascia"
+    ],
+    "image": [
+     "https://assets.lutron.com/a/pdp/sivoia/sivoia-ap-ae04-42fe.jpg"
+    ],
+    "specs": [
+     "Power Options 35V low-voltage wiring",
+     "Control Communication Compatible with QS wired and wireless protocols for integration with HomeWorks, RadioRA 3, Caséta PRO, and major Lutron control systems",
+     "Top treatment Fabric Frapped Fascia",
+     "Sound Level Blind components are designed for ultra-quiet operation (will not exceed 38 dBa measured 3 ft [1 m] from drive unit)",
+     "Slat / Vane Options Fabric vanes",
+     "Environmental Rating Temperature: 32 F to 104˚ F (0 C to 40˚ C). For indoor use only. Relative Humidity: < 90% non-condensing.",
+     "Fabric Standards / Certification Options Available PVC Free, Fire Rated, Anti-microbial Properties, GREENGUARD Certified, RoHS Compliant, Cradle to Cradle Certified, Lead Free",
+     "Regulatory Approvals CE UL FCC",
+     "Warranty 8 years with registration"
+    ],
+    "spec_sheet": [
+     "https://assets.lutron.com/a/documents/085313.pdf"
+    ],
+    "installation": [],
+    "drawing_cad": [],
+    "catalog": [
+     "https://assets.lutron.com/a/documents/367-2457.pdf",
+     "https://assets.lutron.com/a/documents/horizontal_sheer_blind_selection_guide_form.pdf"
+    ]
+   },
+   "trace": {
+    "sku": [
+     "read ok"
+    ],
+    "name": [
+     "read ok"
+    ],
+    "image": [
+     "read ok"
+    ],
+    "specs": [
+     "read ok"
+    ],
+    "spec_sheet": [
+     "read ok"
+    ],
+    "installation": [
+     "read FAIL no matching HTML value"
+    ],
+    "drawing_cad": [
+     "read FAIL no matching HTML value"
+    ],
+    "catalog": [
+     "read ok"
+    ]
+   },
+   "spec_source": {
+    "source": "linked_spec_sheet_unproven",
+    "url": "https://assets.lutron.com/a/documents/085313.pdf"
+   }
+  },
+  {
+   "url": "https://www.lutron.com/us/en/control/dimmers-switches/claro-switch?sku=ca-1ps-al",
+   "variant": "single_variant",
+   "children_kind": null,
+   "fields": {
+    "sku": [
+     "CA-1PS-AL"
+    ],
+    "name": [
+     "Claro On/Off Rocker Switch - CA-1PS-AL, Single Pole, Fan & Light Switch, Almond"
+    ],
+    "image": [
+     "https://assets.lutron.com/a/pdp/ca-1ps/ca-1ps-al-ph-fr-w-f8ae-4986.jpg"
+    ],
+    "specs": [
+     "Color/Finish Gloss Almond",
+     "Style & Type Paddle Switch",
+     "Overall Dimensions 4.5 in x 2.3 in x 2.3 in (h x w x d)",
+     "Mounting Type In-Wall",
+     "Wiring Type Single pole",
+     "Wiring Requirements No neutral wire required",
+     "Indoor / Outdoor Indoor",
+     "Warranty 10 years with product registration",
+     "Voltage 120 V~ 50/60 Hz",
+     "Ratings 15A"
+    ],
+    "spec_sheet": [
+     "https://assets.lutron.com/a/documents/divasatincolors.pdf"
+    ],
+    "installation": [
+     "https://assets.lutron.com/a/documents/0301637.pdf"
+    ],
+    "drawing_cad": [],
+    "catalog": []
+   },
+   "trace": {
+    "sku": [
+     "read ok"
+    ],
+    "name": [
+     "read ok"
+    ],
+    "image": [
+     "read ok"
+    ],
+    "specs": [
+     "read ok"
+    ],
+    "spec_sheet": [
+     "read ok"
+    ],
+    "installation": [
+     "read ok"
+    ],
+    "drawing_cad": [
+     "read FAIL no matching HTML value"
+    ],
+    "catalog": [
+     "read FAIL no matching HTML value"
+    ]
+   },
+   "spec_source": {
+    "source": "linked_spec_sheet_unproven",
+    "url": "https://assets.lutron.com/a/documents/divasatincolors.pdf"
+   }
+  },
+  {
+   "url": "https://www.lutron.com/us/en/controls/keypads-remotes/alisse?sku=hw-qs-b-r1-ab",
+   "variant": "single_variant",
+   "children_kind": null,
+   "fields": {
+    "sku": [
+     "HW-QS-B-R1-AB"
+    ],
+    "name": [
+     "Alisse Wall Control - Signature Metal Aged Brass, Rectangle"
+    ],
+    "image": [
+     "https://assets.lutron.com/a/pdp/hw-qs-b-s3/hw-qs-b-s3-ph-fr-w-cd40-4963.jpg"
+    ],
+    "specs": [
+     "Keypad Type Wired",
+     "System Compatibility HomeWorks myRoom XC",
+     "Retrofit Compatibility Flanged square or round backboxes may also be used for retrofit applications or to meet local standards",
+     "Colors and Finishes 7 Signature Metal finishes 4 Matte finishes",
+     "Button Configuration & Count 1-3 buttons, 1-3 gang",
+     "Engraving Options Optional custom text or icons",
+     "Status Indicator Indicated through intesity of backlighting",
+     "Connection Type low-voltage wire",
+     "QS Link Wire Specifications QS Link Wire, 1 twisted shielded pair, 22-18 AWG",
+     "RF Frequency & Range QS Link Wire, 1 twisted shielded pair, 22-18 AWG",
+     "H × W × D H 3.55 in x W 4.82 in x D 1.14 in",
+     "Wallbox Type Square, flangeless/Square flanged/Round",
+     "Wallbox Depth Required Greater than 1.4 in",
+     "Operating Voltage 24-36 V (from QS link)",
+     "Environmental Rating Indoor use only, IP20",
+     "Safety (UL, cUL) Lutron Quality Systems registered to ISO 9001:2015. cULus, CE, NOM, FCC, ICES-003, and RoHS Compliant",
+     "ADA Compliance Yes",
+     "Warranty 8 years against defects in materials/workmanship"
+    ],
+    "spec_sheet": [
+     "https://assets.lutron.com/a/documents/3691154_eng.pdf"
+    ],
+    "installation": [
+     "https://assets.lutron.com/a/documents/041824.pdf"
+    ],
+    "drawing_cad": [],
+    "catalog": []
+   },
+   "trace": {
+    "sku": [
+     "read ok"
+    ],
+    "name": [
+     "read ok"
+    ],
+    "image": [
+     "read ok"
+    ],
+    "specs": [
+     "read ok"
+    ],
+    "spec_sheet": [
+     "read ok"
+    ],
+    "installation": [
+     "read ok"
+    ],
+    "drawing_cad": [
+     "read FAIL no matching HTML value"
+    ],
+    "catalog": [
+     "read FAIL no matching HTML value"
+    ]
+   },
+   "spec_source": {
+    "source": "linked_spec_sheet_unproven",
+    "url": "https://assets.lutron.com/a/documents/3691154_eng.pdf"
+   }
+  },
+  {
+   "url": "https://www.lutron.com/us/en/lighting/downlights/d3-new-construction?sku=d3-ad-rd",
+   "variant": "single_variant",
+   "children_kind": null,
+   "fields": {
+    "sku": [
+     "D3-AD-RD"
+    ],
+    "name": [
+     "Ketra D3 Recessed LED Downlight - 3-inch Adjustable"
+    ],
+    "image": [
+     "https://assets.lutron.com/a/pdp/d3-ad/d3-ad-ph-an-1767-46f2.jpg"
+    ],
+    "specs": [
+     "Light Engine 4-channel natural white light",
+     "CCT Range 1,400K-10,000K",
+     "Saturated Colors 16.7 million fully saturated and pastel colors",
+     "Color Rendering CRI 90+ R9 >90 Vibrancy",
+     "Rated Life 50,000 hours to L70",
+     "Dimming Range 0.1% - 100%",
+     "Delivered Lumens Up to 1148 lm",
+     "Beam Angles 15° Spot (SP) 25° Flood (FL) 40° Wide Flood (WFL) 60° Very Wide Flood (VFL)",
+     "Control Protocol Wireless RF/CCX (Lutron Clear Connect-Type X)",
+     "Aperture Size 3 in",
+     "H x L x W Housing Height 3.50 in (88.9 mm) Housing Length 18.38 in (466.8 mm) Housing Width 10 in (254 mm)",
+     "Overall Dimensions Housing Height 3.50 in (88.9 mm) Housing Length 18.38 in (466.8 mm) Housing Width 10 in (254 mm)",
+     "Cut-out Dimensions 4 in (101.6 mm) flanged; 5.5 in (139.70 mm) flangless mud-in; 4 in flangeless millwork;",
+     "Ceiling Thickness 0.625 - 2.5 in (15.8 mm - 63.5 mm)",
+     "Power Consumption 18 W",
+     "Voltage 120 V~ 50/60 Hz",
+     "Current 800 mA, 0.2 mS duration",
+     "Installation Options Flanged, Flangeless Mud-in, Flangeless Millwork",
+     "Environmental Rating IP20 indoor dry/ damp location",
+     "Certifications UL, cUL, 120V~: FCC Class B, IC Rated; T24(JA8)",
+     "Warranty 5 year fixture, LED and dimming warranty"
+    ],
+    "spec_sheet": [
+     "https://assets.lutron.com/a/documents/d3_adrd_spec_3662370.pdf",
+     "https://assets.lutron.com/a/documents/d3_adsq_spec_3662371.pdf"
+    ],
+    "installation": [],
+    "drawing_cad": [
+     "https://assets.lutron.com/a/documents/D3_CAD-1-1.zip"
+    ],
+    "catalog": []
+   },
+   "trace": {
+    "sku": [
+     "read ok"
+    ],
+    "name": [
+     "read ok"
+    ],
+    "image": [
+     "read ok"
+    ],
+    "specs": [
+     "read ok"
+    ],
+    "spec_sheet": [
+     "read ok"
+    ],
+    "installation": [
+     "read FAIL no matching HTML value"
+    ],
+    "drawing_cad": [
+     "read ok"
+    ],
+    "catalog": [
+     "read FAIL no matching HTML value"
+    ]
+   },
+   "spec_source": {
+    "source": "linked_spec_sheet_unproven",
+    "url": "https://assets.lutron.com/a/documents/d3_adrd_spec_3662370.pdf"
+   }
+  },
+  {
+   "url": "https://www.lutron.com/us/en/window-treatments/blinds/wood-blinds?sku=sivoia-no-top-independent-mlt-wood-blinds",
+   "variant": "single_variant",
+   "children_kind": null,
+   "fields": {
+    "sku": [
+     "sivoia-no-top-independent-mlt-wood-blinds"
+    ],
+    "name": [
+     "Sivoia Wood Blinds – Independent Motorized Lift & Tilt, No Top Treatment"
+    ],
+    "image": [
+     "https://assets.lutron.com/a/pdp/triathlon/triathlon-dm-fr-beb6-4a58.png"
+    ],
+    "specs": [
+     "Power Options Power: 35V low-voltage wiring",
+     "Control Communication Compatible with QS wired and wireless protocols for integration with HomeWorks, RadioRA 3, and major Lutron control systems",
+     "Top treatment The drive is housed in the headrail and provides independent control of the lift and tilt.",
+     "Sound Level Wood blind components designed for ultra-quiet operation (will not exceed 44 dBA measured 3 ft (1 m) from drive unit)",
+     "Precision Control Independent lift control adjusts height of blinds and provides access to the window without affecting tilt.  Tilt can be adjusted independent of lift to vary the privacy level at any blind position",
+     "Slat / Vane Options A wide variety of slat finishes are available; paints and stains",
+     "Mounting Options Simple installation for both inside mount and outside mount applications",
+     "Environmental Rating Temperature: 32 F to 104˚ F (0 C to 40˚ C). For indoor use only. Relative Humidity: < 90% non-condensing.",
+     "Fabric Standards / Certification Options Available PVC Free, Fire Rated, Anti-microbial Properties, GREENGUARD Certified, RoHS Compliant, Cradle to Cradle Certified, Lead Free",
+     "Regulatory Approvals CE UL FCC",
+     "Warranty 8 years with registration"
+    ],
+    "spec_sheet": [
+     "https://assets.lutron.com/a/documents/085262.pdf"
+    ],
+    "installation": [],
+    "drawing_cad": [],
+    "catalog": []
+   },
+   "trace": {
+    "sku": [
+     "read ok"
+    ],
+    "name": [
+     "read ok"
+    ],
+    "image": [
+     "read ok"
+    ],
+    "specs": [
+     "read ok"
+    ],
+    "spec_sheet": [
+     "read ok"
+    ],
+    "installation": [
+     "read FAIL no matching HTML value"
+    ],
+    "drawing_cad": [
+     "read FAIL no matching HTML value"
+    ],
+    "catalog": [
+     "read FAIL no matching HTML value"
+    ]
+   },
+   "spec_source": {
+    "source": "linked_spec_sheet_unproven",
+    "url": "https://assets.lutron.com/a/documents/085262.pdf"
+   }
+  },
+  {
+   "url": "https://www.lutron.com/us/en/control/dimmers-switches/diva-dimmers?sku=dv-pro-bl",
+   "variant": "single_variant",
+   "children_kind": null,
+   "fields": {
+    "sku": [
+     "DV-PRO-BL"
+    ],
+    "name": [
+     "Diva LED+ Pro Max Dimmer Switch [DV-PRO-BL] & 250W LED, Single Pole or 3 Way [BLACK]"
+    ],
+    "image": [
+     "https://assets.lutron.com/a/pdp/dvrf-6l/dvrf-6l-bl-ph-fr-w-ecd2-4c22.jpg"
+    ],
+    "specs": [
+     "Color/Finish Gloss Black",
+     "Style & Type Paddle switch Slide dimmer",
+     "Overall Dimensions 4.1 in x 2.1 in x 2.1 in (h x w x d)",
+     "Wiring Type Single Pole / 3 Way",
+     "Wiring Requirements Neutral wire is optional for LED and incandescent/halogen loads and required for ELV and MLV operation",
+     "Indoor / Outdoor Indoor",
+     "Warranty 10 year limited warranty with product registration",
+     "Voltage 120 V~ 50/60 Hz",
+     "Ratings Up to 250W LED, 500W ELV, 400VA MLV, 500W INC/HAL"
+    ],
+    "spec_sheet": [
+     "https://assets.lutron.com/a/documents/3691347.pdf"
+    ],
+    "installation": [
+     "https://assets.lutron.com/a/documents/041966.pdf"
+    ],
+    "drawing_cad": [],
+    "catalog": []
+   },
+   "trace": {
+    "sku": [
+     "read ok"
+    ],
+    "name": [
+     "read ok"
+    ],
+    "image": [
+     "read ok"
+    ],
+    "specs": [
+     "read ok"
+    ],
+    "spec_sheet": [
+     "read ok"
+    ],
+    "installation": [
+     "read ok"
+    ],
+    "drawing_cad": [
+     "read FAIL no matching HTML value"
+    ],
+    "catalog": [
+     "read FAIL no matching HTML value"
+    ]
+   },
+   "spec_source": {
+    "source": "linked_spec_sheet_unproven",
+    "url": "https://assets.lutron.com/a/documents/3691347.pdf"
+   }
+  },
+  {
+   "url": "https://www.lutron.com/us/en/controls/keypads-remotes/architrave?sku=hqwa-kp5-dn-au",
+   "variant": "single_variant",
+   "children_kind": null,
+   "fields": {
+    "sku": [
+     "HQWA-KP5-DN-AU"
+    ],
+    "name": [
+     "Architrave Wired Keypad for HomeWorks - Architectural Metal Gold, Rectangle Narrow"
+    ],
+    "image": [
+     "https://assets.lutron.com/a/pdp/hqwa-kp5-dn/hqwa-kp5-dn-au-ph-fr-w-15b1-4d2f.jpg"
+    ],
+    "specs": [
+     "Keypad Type Wired",
+     "System Compatibility HomeWorks",
+     "Colors and Finishes 12 Signature Metal finishes 1 Architectural Matte finish",
+     "Button Configuration & Count 5 or 7 buttons with optional raise lower; 1 gang",
+     "Engraving Options Optional custom text or icons",
+     "Status Indicator Green status LEDs",
+     "Connection Type low-voltage wire",
+     "QS Link Wire Specifications QS Link Wire, 1 twisted shielded pair, 22-18 AWG",
+     "RF Frequency & Range QS Link Wire, 1 twisted shielded pair, 22-18 AWG",
+     "H × W × D H 4.5 in x W 1.34 in x D 1.65 in",
+     "Wallbox Type Custom architrave backbox",
+     "Wallbox Depth Required 2.75 in (69.85 mm)",
+     "Operating Voltage 24–36 V- 30 mA",
+     "Environmental Rating Indoor use only, IP20",
+     "Warranty Warranty up to 2 years"
+    ],
+    "spec_sheet": [
+     "https://assets.lutron.com/a/documents/369669.pdf"
+    ],
+    "installation": [
+     "https://assets.lutron.com/a/documents/043467.pdf"
+    ],
+    "drawing_cad": [],
+    "catalog": []
+   },
+   "trace": {
+    "sku": [
+     "read ok"
+    ],
+    "name": [
+     "read ok"
+    ],
+    "image": [
+     "read ok"
+    ],
+    "specs": [
+     "read ok"
+    ],
+    "spec_sheet": [
+     "read ok"
+    ],
+    "installation": [
+     "read ok"
+    ],
+    "drawing_cad": [
+     "read FAIL no matching HTML value"
+    ],
+    "catalog": [
+     "read FAIL no matching HTML value"
+    ]
+   },
+   "spec_source": {
+    "source": "linked_spec_sheet_unproven",
+    "url": "https://assets.lutron.com/a/documents/369669.pdf"
+   }
+  },
+  {
+   "url": "https://www.lutron.com/us/en/lighting/downlights/d4r-remodeler?sku=d4r-fx-rd",
+   "variant": "single_variant",
+   "children_kind": null,
+   "fields": {
+    "sku": [
+     "D4R-FX-RD"
+    ],
+    "name": [
+     "Ketra D4 Remodeler Downlight - 4-inch Fixed"
+    ],
+    "image": [
+     "https://assets.lutron.com/a/pdp/d4r-fx/d4r-fx-ph-an-4bf8-45a4.jpg"
+    ],
+    "specs": [
+     "Light Engine 4-channel natural white light",
+     "CCT Range 1,400K-10,000K",
+     "Saturated Colors 16.7 million fully saturated and pastel colors",
+     "Color Rendering CRI 90+ R9 >90 Vibrancy",
+     "Rated Life 50,000 hours to L70 with Color Lock, which maintains color accuracy over product lifetime",
+     "Dimming Range .1%-100%",
+     "Delivered Lumens Up to 800 lm",
+     "Beam Angles 15° Spot (SP) 25° Flood (FL) 40° Wide Flood (WFL) 60° Very Wide Flood (VFL)",
+     "Aperture Size 4 in",
+     "H x L x W Housing Height 5.5 in 138.5 mm) Housing Width 5.2 (130.0mm)",
+     "Overall Dimensions Housing Height 5.5 in 138.5 mm) Housing Width 5.2 (130.0mm)",
+     "Ceiling Thickness Regress Depth .5-2 in (12.7-50.8 mm)",
+     "Power Consumption 18 W",
+     "Voltage 120 V~ 50/60 Hz",
+     "Current 800 mA",
+     "Installation Options Flanged, Flangeless Mud-in, Flangeless Millwork",
+     "Environmental Rating IP20 indoor dry/ damp location",
+     "Certifications UL, cUL, 120V~: FCC Class B, IC Rated; T24(JA8)",
+     "Warranty 5 year fixture, LED and dimming warranty"
+    ],
+    "spec_sheet": [
+     "https://assets.lutron.com/a/documents/d4r_spec_3662374.pdf"
+    ],
+    "installation": [
+     "https://assets.lutron.com/a/documents/d4r_install_3662345b.pdf"
+    ],
+    "drawing_cad": [
+     "https://assets.lutron.com/a/documents/d4r-retrofit-downlight-cad-detail-drawings--(2).zip"
+    ],
+    "catalog": []
+   },
+   "trace": {
+    "sku": [
+     "read ok"
+    ],
+    "name": [
+     "read ok"
+    ],
+    "image": [
+     "read ok"
+    ],
+    "specs": [
+     "read ok"
+    ],
+    "spec_sheet": [
+     "read ok"
+    ],
+    "installation": [
+     "read ok"
+    ],
+    "drawing_cad": [
+     "read ok"
+    ],
+    "catalog": [
+     "read FAIL no matching HTML value"
+    ]
+   },
+   "spec_source": {
+    "source": "linked_spec_sheet_unproven",
+    "url": "https://assets.lutron.com/a/documents/d4r_spec_3662374.pdf"
+   }
+  },
+  {
+   "url": "https://www.lutron.com/us/en/window-treatments/drapery/alena-drapery?sku=alena-pinchpleat-straight-d105-cci-pts-drapery",
+   "variant": "single_variant",
+   "children_kind": null,
+   "fields": {
+    "sku": [
+     "alena-pinchpleat-straight-d105-cci-pts-drapery"
+    ],
+    "name": [
+     "Alena Pull-to-Start Pinch Pleat Drapery - Straight Track, D105 Contact Closure Drive"
+    ],
+    "image": [
+     "https://assets.lutron.com/a/pdp/pull-to-start/pull-to-start-ph-1d19-4b75.jpg"
+    ],
+    "specs": [
+     "Overall Dimensions Up to 18 ft long with no splice",
+     "Power Options Power: 35V low-voltage wiring",
+     "Control Communication QS wired and wireless",
+     "Weight Capacity Operates up to 105 lb (47.6 kg) draperies",
+     "Sound Level Smooth, ultra-quiet operation",
+     "Speed Master carrier speed: 5 in/sec (127 mm/sec)",
+     "Precision Control Draperies start, move, and stop with precision",
+     "Environmental Rating Temperature: 32 F to 104˚ F (0 C to 40˚ C). For indoor use only. Relative Humidity: < 90% non-condensing.",
+     "Fabric Standards / Certification Options Available PVC Free, Fire Rated, Anti-microbial Properties, GREENGUARD Certified, RoHS Compliant, Cradle to Cradle Certified, Lead Free",
+     "Regulatory Approvals CE UL FCC",
+     "Warranty 8 years with registration"
+    ],
+    "spec_sheet": [
+     "https://assets.lutron.com/a/documents/085319.pdf"
+    ],
+    "installation": [],
+    "drawing_cad": [],
+    "catalog": [
+     "https://assets.lutron.com/a/documents/3672560_alena_pull-to-start_drapery_sellsheet.pdf"
+    ]
+   },
+   "trace": {
+    "sku": [
+     "read ok"
+    ],
+    "name": [
+     "read ok"
+    ],
+    "image": [
+     "read ok"
+    ],
+    "specs": [
+     "read ok"
+    ],
+    "spec_sheet": [
+     "read ok"
+    ],
+    "installation": [
+     "read FAIL no matching HTML value"
+    ],
+    "drawing_cad": [
+     "read FAIL no matching HTML value"
+    ],
+    "catalog": [
+     "read ok"
+    ]
+   },
+   "spec_source": {
+    "source": "linked_spec_sheet_unproven",
+    "url": "https://assets.lutron.com/a/documents/085319.pdf"
+   }
+  },
+  {
+   "url": "https://www.lutron.com/us/en/control/dimmers-switches/lumea-dimmers?sku=lecl-153ph-iv",
+   "variant": "single_variant",
+   "children_kind": null,
+   "fields": {
+    "sku": [
+     "LECL-153PH-IV"
+    ],
+    "name": [
+     "Luméa LED+ Slide Dimmer Switch - [LECL-153PH-IV], Single Pole / 3-Way, [Ivory]"
+    ],
+    "image": [
+     "https://assets.lutron.com/a/pdp/lecl-153ph/lecl-153ph-iv-ph-fr-w-efca-4fea.jpg"
+    ],
+    "specs": [
+     "Color/Finish Gloss Ivory",
+     "Style & Type Linear Slide Dimmer Rocker Switch",
+     "Overall Dimensions 5.9 in x 3.7 in x 2.5 in (h x w x d)",
+     "Mounting Type In-wall",
+     "Wiring Type Single pole/3-way",
+     "Wiring Requirements No neutral wire required",
+     "Indoor / Outdoor Indoor",
+     "Warranty 10 years with product registration",
+     "Voltage 120 V~ 50/60 Hz",
+     "Ratings 150W LED 600W Incandescent Minimum load requires 1 compatible LED or 10W Incandescent/Halogen"
+    ],
+    "spec_sheet": [
+     "https://assets.lutron.com/a/documents/3691001.pdf"
+    ],
+    "installation": [
+     "https://assets.lutron.com/a/documents/0301882.pdf"
+    ],
+    "drawing_cad": [],
+    "catalog": []
+   },
+   "trace": {
+    "sku": [
+     "read ok"
+    ],
+    "name": [
+     "read ok"
+    ],
+    "image": [
+     "read ok"
+    ],
+    "specs": [
+     "read ok"
+    ],
+    "spec_sheet": [
+     "read ok"
+    ],
+    "installation": [
+     "read ok"
+    ],
+    "drawing_cad": [
+     "read FAIL no matching HTML value"
+    ],
+    "catalog": [
+     "read FAIL no matching HTML value"
+    ]
+   },
+   "spec_source": {
+    "source": "linked_spec_sheet_unproven",
+    "url": "https://assets.lutron.com/a/documents/3691001.pdf"
+   }
+  },
+  {
+   "url": "https://www.lutron.com/us/en/controls/keypads-remotes/athena-touch-screen?sku=q-touch5-wh",
+   "variant": "single_variant",
+   "children_kind": null,
+   "fields": {
+    "sku": [
+     "Q-TOUCH5-WH"
+    ],
+    "name": [
+     "Athena Touchscreen Control - Glass White, Rectangle"
+    ],
+    "image": [
+     "https://assets.lutron.com/a/pdp/q-touch5/q-touch5-wh-ph-fr-56f0-4d34.jpg"
+    ],
+    "specs": [
+     "Keypad Type Wired use Cat5e minimum cable",
+     "System Compatibility Athena",
+     "Button Configuration & Count 5 in (127 mm) diagonal capacitive touch display",
+     "Connection Type Each touchscreen needs to have a home run Ethernet connection back to a PoE switch.",
+     "QS Link Wire Specifications Communicates with the system through the system Ethernet link to the wired Athena Edge processor.",
+     "H × W × D H 3.82 in W 5.51 in x D 0.64 in",
+     "Wallbox Type 3-4 in backbox",
+     "Environmental Rating Indoor use only; cULus listed",
+     "Safety (UL, cUL) Ambient operating temperature: 32 °F to 104 °F (0 °C to 40 °C), 0% to 90% humidity, non-condensing",
+     "Warranty Limited Warranty"
+    ],
+    "spec_sheet": [
+     "https://assets.lutron.com/a/documents/3691201_eng.pdf"
+    ],
+    "installation": [
+     "https://assets.lutron.com/a/documents/041805.pdf"
+    ],
+    "drawing_cad": [],
+    "catalog": []
+   },
+   "trace": {
+    "sku": [
+     "read ok"
+    ],
+    "name": [
+     "read ok"
+    ],
+    "image": [
+     "read ok"
+    ],
+    "specs": [
+     "read ok"
+    ],
+    "spec_sheet": [
+     "read ok"
+    ],
+    "installation": [
+     "read ok"
+    ],
+    "drawing_cad": [
+     "read FAIL no matching HTML value"
+    ],
+    "catalog": [
+     "read FAIL no matching HTML value"
+    ]
+   },
+   "spec_source": {
+    "source": "linked_spec_sheet_unproven",
+    "url": "https://assets.lutron.com/a/documents/3691201_eng.pdf"
+   }
+  },
+  {
+   "url": "https://www.lutron.com/us/en/lighting/downlights/lumaris-downlights-4?sku=cd4-wh-tw",
+   "variant": "single_variant",
+   "children_kind": null,
+   "fields": {
+    "sku": [
+     "CD4-WH-TW"
+    ],
+    "name": [],
+    "image": [
+     "https://assets.lutron.com/a/pdp/cd4/cd4-tw-pa-an-1.jpg"
+    ],
+    "specs": [
+     "Light Engine 2-channel, tunable white",
+     "CCT Range 1,800K–4,000K",
+     "Color Rendering CRI >90",
+     "Rated Life 50,000 hours to L70",
+     "Dimming Range 0.1%–100%",
+     "Delivered Lumens 800 lm",
+     "Beam Angles N/A",
+     "Control Protocol Wireless RF/CCX (Lutron Clear Connect-Type X)",
+     "Aperture Size 3 in",
+     "H x L x W H 3.9 in (99.1 mm) x L 5.1 in (129.5 mm) x W 5.1 in (129.5 mm)",
+     "Overall Dimensions H 3.9 in (99.1 mm) x L 5.1 in (129.5 mm) x W 5.1 in (129.5 mm)",
+     "Cut-out Dimensions 4.25 - 4.5 in (107.9-114.3 mm)",
+     "Ceiling Thickness 1.25 in to 1.37 in (31.8 mm to 34.9 mm)",
+     "Power Consumption 8.5 W",
+     "Voltage 120 V ~ 60 Hz",
+     "Current 0.07 A",
+     "Installation Options Recessed",
+     "Environmental Rating IP20 indoor dry / damp location",
+     "Certifications cULus listed; FCC approved. Complies with the limits for a Class B digital device, pursuant to Part 15 of the FCC Rules; Industry Canada certified; California Title 24 as detailed in Reference Joint; Appendix JA8 for High Luminous Efficacy Light Sources.",
+     "Warranty 5 year fixture, LED and dimming warranty"
+    ],
+    "spec_sheet": [
+     "https://assets.lutron.com/a/documents/3691346_eng.pdf"
+    ],
+    "installation": [
+     "https://assets.lutron.com/a/documents/041985.pdf"
+    ],
+    "drawing_cad": [],
+    "catalog": []
+   },
+   "trace": {
+    "sku": [
+     "read ok"
+    ],
+    "name": [
+     "read FAIL no matching HTML value"
+    ],
+    "image": [
+     "read ok"
+    ],
+    "specs": [
+     "read ok"
+    ],
+    "spec_sheet": [
+     "read ok"
+    ],
+    "installation": [
+     "read ok"
+    ],
+    "drawing_cad": [
+     "read FAIL no matching HTML value"
+    ],
+    "catalog": [
+     "read FAIL no matching HTML value"
+    ]
+   },
+   "spec_source": {
+    "source": "linked_spec_sheet_unproven",
+    "url": "https://assets.lutron.com/a/documents/3691346_eng.pdf"
+   }
+  },
+  {
+   "url": "https://www.lutron.com/us/en/window-treatments/drapery/palladiom-drapery?sku=palladiom-pinchpleat-straight-d105-nopts-drapery",
+   "variant": "single_variant",
+   "children_kind": null,
+   "fields": {
+    "sku": [
+     "palladiom-pinchpleat-straight-d105-nopts-drapery"
+    ],
+    "name": [
+     "Palladiom Pinchpleat Drapery - Straight Track, D105 Drive"
+    ],
+    "image": [
+     "https://assets.lutron.com/a/pdp/palladiom/palladiom-pa-fr-c4d0-4988.jpg"
+    ],
+    "specs": [
+     "Overall Dimensions Single track length up to 3.6 m (12 ft) with no track splice. Up to 9.1 m (30 ft) with splices",
+     "Power Options Power: 35V low-voltage wiring",
+     "Control Communication QS wired and wireless",
+     "Weight Capacity Weight Capacity: 38.5 kg (85 lbs) max weight capacity. Blocking required for mounting (see spec sheet for details)",
+     "Speed Master carrier speed: 5 in/sec (127mm/sec)",
+     "Precision Control Draperies start, move, and stop with precision",
+     "Fabric Options Compatible with nearly any custom-fabricated drapery material",
+     "Finishes Pure White, Black Anodized, Clear Anodized, Bronze Anodized, and Satin Nickel",
+     "Environmental Rating Temperature O C to 40˚ C. For indoor use only. Relative Humidity: < 90% non-condensing.",
+     "Warranty Eight Year Limited Warranty"
+    ],
+    "spec_sheet": [
+     "https://assets.lutron.com/a/documents/085820.pdf"
+    ],
+    "installation": [],
+    "drawing_cad": [],
+    "catalog": []
+   },
+   "trace": {
+    "sku": [
+     "read ok"
+    ],
+    "name": [
+     "read ok"
+    ],
+    "image": [
+     "read ok"
+    ],
+    "specs": [
+     "read ok"
+    ],
+    "spec_sheet": [
+     "read ok"
+    ],
+    "installation": [
+     "read FAIL no matching HTML value"
+    ],
+    "drawing_cad": [
+     "read FAIL no matching HTML value"
+    ],
+    "catalog": [
+     "read FAIL no matching HTML value"
+    ]
+   },
+   "spec_source": {
+    "source": "linked_spec_sheet_unproven",
+    "url": "https://assets.lutron.com/a/documents/085820.pdf"
+   }
+  },
+  {
+   "url": "https://www.lutron.com/us/en/control/dimmers-switches/maestro-dimmers?sku=hqa-rd-al",
+   "variant": "single_variant",
+   "children_kind": null,
+   "fields": {
+    "sku": [
+     "HQA-RD-AL"
+    ],
+    "name": [
+     "HomeWorks Maestro Companion Dimmer - Architectural - HQA-RD-AL Almond| Lutron"
+    ],
+    "image": [
+     "https://assets.lutron.com/a/pdp/hqa-rd/hqa-rd-al-ph-fr-w-350b-493d.jpg"
+    ],
+    "specs": [
+     "Color/Finish Gloss Almond",
+     "Style & Type Decorator/Rocker Tap Switch",
+     "Overall Dimensions 4.5 in x 2.3 in x 2.3 in (h x w x d)",
+     "Mounting Type In-Wall",
+     "Wiring Requirements No neutral wire required",
+     "Indoor / Outdoor Indoor",
+     "Warranty Warranty up to 2 years",
+     "Voltage 120 V~ 50/60 Hz",
+     "Ratings 150 W LED 600 W incandescent/halogen"
+    ],
+    "spec_sheet": [
+     "https://assets.lutron.com/a/documents/369305_eng.pdf"
+    ],
+    "installation": [
+     "https://assets.lutron.com/a/documents/043497.pdf"
+    ],
+    "drawing_cad": [],
+    "catalog": []
+   },
+   "trace": {
+    "sku": [
+     "read ok"
+    ],
+    "name": [
+     "read ok"
+    ],
+    "image": [
+     "read ok"
+    ],
+    "specs": [
+     "read ok"
+    ],
+    "spec_sheet": [
+     "read ok"
+    ],
+    "installation": [
+     "read ok"
+    ],
+    "drawing_cad": [
+     "read FAIL no matching HTML value"
+    ],
+    "catalog": [
+     "read FAIL no matching HTML value"
+    ]
+   },
+   "spec_source": {
+    "source": "linked_spec_sheet_unproven",
+    "url": "https://assets.lutron.com/a/documents/369305_eng.pdf"
+   }
+  },
+  {
+   "url": "https://www.lutron.com/us/en/controls/keypads-remotes/aviena?sku=hw-av-kp-h-ab",
+   "variant": "single_variant",
+   "children_kind": null,
+   "fields": {
+    "sku": [
+     "HW-AV-KP-H-AB"
+    ],
+    "name": [
+     "Aviena Toggle Keypad Switch - Signature Metal Aged Brass, Horizontal Rectangle"
+    ],
+    "image": [
+     "https://assets.lutron.com/a/pdp/hw-av-kp-h/hw-av-kp-h-ab-ph-fr-w-ac93-4501.jpg"
+    ],
+    "specs": [
+     "Keypad Type Wired",
+     "System Compatibility HomeWorks",
+     "Colors and Finishes 5 Signature Metal finishes",
+     "Button Configuration & Count 1-4 buttons; 1 or 2 gang",
+     "Engraving Options Custom text or icons",
+     "Status Indicator None",
+     "Connection Type low-voltage wire",
+     "QS Link Wire Specifications QS Link Wire, 1 twisted shielded pair, 22-18 AWG",
+     "RF Frequency & Range QS Link Wire, 1 twisted shielded pair, 22-18 AWG",
+     "H × W × D H 3.55 in x W 3.55 in x D 0.8 in",
+     "Wallbox Type Square/Round European",
+     "Wallbox Depth Required 2.36 in (60 mm) recommended",
+     "Operating Voltage 24-36 V (from QS link)",
+     "Environmental Rating Indoor use only, IP20",
+     "Safety (UL, cUL) UL, cUL listed",
+     "ADA Compliance Yes",
+     "Warranty Warranty up to 2 years"
+    ],
+    "spec_sheet": [
+     "https://assets.lutron.com/a/documents/3691310_eng.pdf"
+    ],
+    "installation": [],
+    "drawing_cad": [
+     "https://assets.lutron.com/a/documents/switch-lutron-homeworks-qs_vintage_wired_keypad.rfa"
+    ],
+    "catalog": []
+   },
+   "trace": {
+    "sku": [
+     "read ok"
+    ],
+    "name": [
+     "read ok"
+    ],
+    "image": [
+     "read ok"
+    ],
+    "specs": [
+     "read ok"
+    ],
+    "spec_sheet": [
+     "read ok"
+    ],
+    "installation": [
+     "read FAIL no matching HTML value"
+    ],
+    "drawing_cad": [
+     "read ok"
+    ],
+    "catalog": [
+     "read FAIL no matching HTML value"
+    ]
+   },
+   "spec_source": {
+    "source": "linked_spec_sheet_unproven",
+    "url": "https://assets.lutron.com/a/documents/3691310_eng.pdf"
+   }
+  },
+  {
+   "url": "https://www.lutron.com/us/en/lighting/downlights/lumaris-downlights-retrofit-6?sku=cd6-wh-tw",
+   "variant": "single_variant",
+   "children_kind": null,
+   "fields": {
+    "sku": [
+     "CD6-WH-TW"
+    ],
+    "name": [],
+    "image": [
+     "https://assets.lutron.com/a/pdp/cd6/cd6-tw-pa-an-1.jpg"
+    ],
+    "specs": [
+     "Light Engine 2-channel, tunable white",
+     "CCT Range 1,800K–4,000K",
+     "Color Rendering CRI >90",
+     "Rated Life 50,000 hours to L70",
+     "Dimming Range 0.1%–100%",
+     "Delivered Lumens 800 lm",
+     "Beam Angles N/A",
+     "Control Protocol Wireless RF/CCX (Lutron Clear Connect-Type X)",
+     "Aperture Size 4 in",
+     "H x L x W H 3.9 in (99.1 mm) x L 7.2 in (182.9 mm) x W 7.2 in (182.9 mm)",
+     "Overall Dimensions H 3.9 in (99.1 mm) x L 7.2 in (182.9 mm) x W 7.2 in (182.9 mm)",
+     "Cut-out Dimensions 5.25 in to 5.5 in (133.3 mm to 139.7 mm)",
+     "Ceiling Thickness 1.25 in to 1.37 in (31.8 mm to 34.9 mm)",
+     "Power Consumption 8.5 W",
+     "Voltage 120 V ~ 60 Hz",
+     "Current 0.07 A",
+     "Installation Options Recessed",
+     "Environmental Rating IP20 indoor dry / damp location",
+     "Certifications cULus listed; FCC approved. Complies with the limits for a Class B digital device, pursuant to Part 15 of the FCC Rules; Industry Canada certified; California Title 24 as detailed in Reference Joint; Appendix JA8 for High Luminous Efficacy Light Sources.",
+     "Warranty 5 year fixture, LED and dimming warranty"
+    ],
+    "spec_sheet": [
+     "https://assets.lutron.com/a/documents/3691346_eng.pdf"
+    ],
+    "installation": [
+     "https://assets.lutron.com/a/documents/041968.pdf"
+    ],
+    "drawing_cad": [],
+    "catalog": []
+   },
+   "trace": {
+    "sku": [
+     "read ok"
+    ],
+    "name": [
+     "read FAIL no matching HTML value"
+    ],
+    "image": [
+     "read ok"
+    ],
+    "specs": [
+     "read ok"
+    ],
+    "spec_sheet": [
+     "read ok"
+    ],
+    "installation": [
+     "read ok"
+    ],
+    "drawing_cad": [
+     "read FAIL no matching HTML value"
+    ],
+    "catalog": [
+     "read FAIL no matching HTML value"
+    ]
+   },
+   "spec_source": {
+    "source": "linked_spec_sheet_unproven",
+    "url": "https://assets.lutron.com/a/documents/3691346_eng.pdf"
+   }
+  },
+  {
+   "url": "https://www.lutron.com/us/en/window-treatments/drapery/sivoia-drapery?sku=sivoia-pinchpleat-curved-d105-nopts-drapery",
+   "variant": "single_variant",
+   "children_kind": null,
+   "fields": {
+    "sku": [
+     "sivoia-pinchpleat-curved-d105-nopts-drapery"
+    ],
+    "name": [
+     "Sivoia Pinch Pleat Drapery - Curved Track, D105 Drive"
+    ],
+    "image": [
+     "https://assets.lutron.com/a/pdp/sivoia/sivoia-ap-64ff-4115.jpg"
+    ],
+    "specs": [
+     "Overall Dimensions Up to 18 ft long with no splice",
+     "Power Options Power: 35V low-voltage wiring",
+     "Control Communication QS wired and wireless",
+     "Weight Capacity Operates up to 175 lb (79.4 kg) draperies",
+     "Sound Level Smooth, ultra-quiet operation",
+     "Speed Master carrier speed: 6 in/sec (152 mm/sec)",
+     "Precision Control Draperies start, move, and stop with precision",
+     "Environmental Rating Temperature: 32 F to 104˚ F (0 C to 40˚ C). For indoor use only. Relative Humidity: < 90% non-condensing.",
+     "Fabric Standards / Certification Options Available PVC Free, Fire Rated, Anti-microbial Properties, GREENGUARD Certified, RoHS Compliant, Cradle to Cradle Certified, Lead Free",
+     "Regulatory Approvals CE UL FCC",
+     "Warranty 8 years with registration"
+    ],
+    "spec_sheet": [
+     "https://assets.lutron.com/a/documents/086-123%20drapery%20chassis%20spec%2006_11.pdf"
+    ],
+    "installation": [],
+    "drawing_cad": [],
+    "catalog": []
+   },
+   "trace": {
+    "sku": [
+     "read ok"
+    ],
+    "name": [
+     "read ok"
+    ],
+    "image": [
+     "read ok"
+    ],
+    "specs": [
+     "read ok"
+    ],
+    "spec_sheet": [
+     "read ok"
+    ],
+    "installation": [
+     "read FAIL no matching HTML value"
+    ],
+    "drawing_cad": [
+     "read FAIL no matching HTML value"
+    ],
+    "catalog": [
+     "read FAIL no matching HTML value"
+    ]
+   },
+   "spec_source": {
+    "source": "linked_spec_sheet_unproven",
+    "url": "https://assets.lutron.com/a/documents/086-123%20drapery%20chassis%20spec%2006_11.pdf"
+   }
+  },
+  {
+   "url": "https://www.lutron.com/us/en/control/dimmers-switches/maestro-dual-controls?sku=macl-l3s25-al",
+   "variant": "single_variant",
+   "children_kind": null,
+   "fields": {
+    "sku": [
+     "MACL-L3S25-AL"
+    ],
+    "name": [
+     "Maestro LED+ Dual Dimmer & Switch - [MACL-L3S25-AL], 75W LED, Single-Pole, [Almond]"
+    ],
+    "image": [
+     "https://assets.lutron.com/a/pdp/macl-l3s25/macl-l3s25-al-ph-fr-w-ff20-46d0.jpg"
+    ],
+    "specs": [
+     "Color/Finish Gloss Almond",
+     "Style & Type Decorator/Rocker dimmer Tap switch",
+     "Overall Dimensions 4.5 in x 2.3 in x 2.3 in (h x w x d)",
+     "Mounting Type In-wall",
+     "Wiring Type Single pole",
+     "Wiring Requirements No neutral wire required",
+     "Indoor / Outdoor Indoor",
+     "Warranty 10 years with product registration",
+     "Voltage 120 V~  50/60 Hz",
+     "Ratings 75 W LED 300 W incandescent/halogen 2.5 A fans"
+    ],
+    "spec_sheet": [
+     "https://assets.lutron.com/a/documents/3691216_eng.pdf"
+    ],
+    "installation": [
+     "https://assets.lutron.com/a/documents/0302118.pdf"
+    ],
+    "drawing_cad": [],
+    "catalog": []
+   },
+   "trace": {
+    "sku": [
+     "read ok"
+    ],
+    "name": [
+     "read ok"
+    ],
+    "image": [
+     "read ok"
+    ],
+    "specs": [
+     "read ok"
+    ],
+    "spec_sheet": [
+     "read ok"
+    ],
+    "installation": [
+     "read ok"
+    ],
+    "drawing_cad": [
+     "read FAIL no matching HTML value"
+    ],
+    "catalog": [
+     "read FAIL no matching HTML value"
+    ]
+   },
+   "spec_source": {
+    "source": "linked_spec_sheet_unproven",
+    "url": "https://assets.lutron.com/a/documents/3691216_eng.pdf"
+   }
+  },
+  {
+   "url": "https://www.lutron.com/us/en/controls/keypads-remotes/grafikeye-qs?sku=qsgr-6p-wh",
+   "variant": "single_variant",
+   "children_kind": null,
+   "fields": {
+    "sku": [
+     "QSGR-6P-WH"
+    ],
+    "name": [
+     "GRAFIK Eye QS Wallstation for Athena - Architectural Matte White, Rectangle"
+    ],
+    "image": [
+     "https://assets.lutron.com/a/pdp/qsgr/qsgr-ph-fr-w-8e06-4fdc.jpg"
+    ],
+    "specs": [
+     "Keypad Type Wired",
+     "System Compatibility Athena",
+     "Button Configuration & Count Control up to 6 zones",
+     "Engraving Options Optional General or Non Standard engraving",
+     "Connection Type HomeWorks supports selection of wired or RF communications. A GRAFIK Eye QS main unit that communicates back to a HomeWorks processor through the RF link should not have any QS wired link connections.",
+     "QS Link Wire Specifications Each line voltage terminal can accept one 12 AWG (4.0 mm2 ) wire.",
+     "RF Frequency & Range Each line voltage terminal can accept one 12 AWG (4.0 mm2 ) wire.",
+     "H × W × D H 4.69 in x W 9.38 in x D 2.38 in",
+     "Wallbox Type 3 in backbox is strongly recommended",
+     "Operating Voltage 120 V~ 50/60 Hz",
+     "Environmental Rating Indoor use only; cULus listed",
+     "Safety (UL, cUL) Ambient operating temperature: 32 °F to 104 °F (0 °C to 40 °C), 0% to 90% humidity, non-condensing",
+     "Warranty Limited Warranty"
+    ],
+    "spec_sheet": [
+     "https://assets.lutron.com/a/documents/qsgrj-xp%20sub.pdf"
+    ],
+    "installation": [
+     "https://assets.lutron.com/a/documents/qsgrj-xp_qsgr-xp_english_install.pdf"
+    ],
+    "drawing_cad": [],
+    "catalog": []
+   },
+   "trace": {
+    "sku": [
+     "read ok"
+    ],
+    "name": [
+     "read ok"
+    ],
+    "image": [
+     "read ok"
+    ],
+    "specs": [
+     "read ok"
+    ],
+    "spec_sheet": [
+     "read ok"
+    ],
+    "installation": [
+     "read ok"
+    ],
+    "drawing_cad": [
+     "read FAIL no matching HTML value"
+    ],
+    "catalog": [
+     "read FAIL no matching HTML value"
+    ]
+   },
+   "spec_source": {
+    "source": "linked_spec_sheet_unproven",
+    "url": "https://assets.lutron.com/a/documents/qsgrj-xp%20sub.pdf"
+   }
+  },
+  {
+   "url": "https://www.lutron.com/us/en/lighting/downlights/s30-downlight-trim?sku=s30-fx",
+   "variant": "single_variant",
+   "children_kind": null,
+   "fields": {
+    "sku": [
+     "UN-S30A-TM5K"
+    ],
+    "name": [
+     "Ketra S30 Downlight Trim - 4-inch Fixed"
+    ],
+    "image": [
+     "https://assets.lutron.com/a/pdp/s30-fxtrim/s30-fxtrim-ph-an-1824-43fd.jpg"
+    ],
+    "specs": [
+     "Light Engine 4-channel natural white light",
+     "CCT Range 1,400K–10,000K",
+     "Saturated Colors 16.7 million fully saturated and pastel colors",
+     "Color Rendering CRI 90+ R9 >90 Vibrancy",
+     "Rated Life 50,000 hours to L70 with Color Lock, which maintains color accuracy at a one-step MacAdam ellipse over product lifetime.",
+     "Dimming Range 0.1%–100%",
+     "Delivered Lumens 1100 lm",
+     "Beam Angles 15° Spot 25° Flood (FL) 40° Wide Flood (WFL) 60° Very Wide Flood (VFL) 90° Extra Wide Flood (XFL - BR Style)",
+     "Control Protocol Wireless RF/CCX (Lutron Clear Connect-Type X)",
+     "Aperture Size 4 in",
+     "H x L x W Housing Height 5.6 in (142 mm) Housing Width 6.5 in (165 mm)",
+     "Overall Dimensions Housing Height 5.6 in (142 mm) Housing Width 6.5 in (165 mm)",
+     "Power Consumption S30.10: 14.5 W S30.10 HE: 12 W",
+     "Voltage 120 V ~ 60 Hz",
+     "Current 170 mA Max",
+     "Installation Options Flanged, Flangeless Mud-in, Flangeless Millwork",
+     "Environmental Rating UL Damp Location, IP20 Ambient Temperature: 32 to 122°F (0 to 50°C) Extended Ambient Temperature: -13 to 32°F (-25 to 0°C) Humidity: 0-95%, Non-condensing Outdoor use available for residential enclosed/covered patio applications only",
+     "Certifications UL, cUL, RoHS, FCC Class B",
+     "Warranty 5 year fixture, LED, and dimming warranty"
+    ],
+    "spec_sheet": [
+     "https://assets.lutron.com/a/documents/s30_spec_3662601d-(1).pdf"
+    ],
+    "installation": [
+     "https://assets.lutron.com/a/documents/3662621b_s30-install.pdf"
+    ],
+    "drawing_cad": [],
+    "catalog": []
+   },
+   "trace": {
+    "sku": [
+     "read ok"
+    ],
+    "name": [
+     "read ok"
+    ],
+    "image": [
+     "read ok"
+    ],
+    "specs": [
+     "read ok"
+    ],
+    "spec_sheet": [
+     "read ok"
+    ],
+    "installation": [
+     "read ok"
+    ],
+    "drawing_cad": [
+     "read FAIL no matching HTML value"
+    ],
+    "catalog": [
+     "read FAIL no matching HTML value"
+    ]
+   },
+   "spec_source": {
+    "source": "linked_spec_sheet_unproven",
+    "url": "https://assets.lutron.com/a/documents/s30_spec_3662601d-(1).pdf"
+   }
+  },
+  {
+   "url": "https://www.lutron.com/us/en/window-treatments/shades/palladiom-roller-shades?sku=palladiom-wire-free-roller-shades",
+   "variant": "single_variant",
+   "children_kind": null,
+   "fields": {
+    "sku": [
+     "palladiom-wire-free-roller-shades"
+    ],
+    "name": [
+     "Palladiom Wire-Free Motorized Roller Shades"
+    ],
+    "image": [
+     "https://assets.lutron.com/a/pdp/palladiom-wired/palladiom-wired-ph-fr-843f-414c.jpg"
+    ],
+    "specs": [
+     "Overall Dimensions 21\"-144\" wide x 12\"-144\" high—varies by fabric",
+     "Power Options Battery (3-5 year typical battery life with up to 6 D-Cell alkaline batteries with active energy optimization)",
+     "Control Communication Integrated wireless control using ClearConnect Type A RF technology (30 ft wireless control range)",
+     "Sound Level Operates at less than 35 dBA at 3ft",
+     "Speed Bottom bar speed: 3.6 in/sec",
+     "Precision Control Intelligent Hembar Alignment (IHA): Shades remain within 1⁄8 in (3 mm) alignment when in motion or stopped",
+     "Coupling No",
+     "Natural Light Optimization Yes, available with HomeWorks and RadioRA 3 and Athena Shade Automation Software for Athena.",
+     "Fabric Options Sheer, Translucent, Blackout",
+     "Fabric Collections The Classico Collection, The Gallery Collection, The Atelier Collection, The Commercial Collection",
+     "Mounting Options Wall, Ceiling, or Jamb",
+     "Hembar Options Palladiom Bottom Bar, Designer Bottom Bar, Sealed Bottom Bar, Half-wrap Architectural Bottom Bar",
+     "Finishes Pure White, Clear Anodized, Black Anodized, Satin Nickel, Brass, Satin Graphite, Aged Bronze",
+     "Environmental Rating Temperature: 32 F to 104˚ F (0 C to 40˚ C). For indoor use only. Relative Humidity: < 90% non-condensing.",
+     "Fabric Standards / Certification Options Available PVC Free, Fire Rated, Anti-microbial Properties, GREENGUARD Certified, RoHS Compliant, Cradle to Cradle Certified, Lead Free",
+     "Environmental Standards / Certifications Lutron shading solutions and controls can contribute to achieving certifications such as LEED, WELL, and BREEAM.",
+     "Regulatory Approvals cULus listed (E135084) FCC (USA) IC (Canada) NOM (Mexico) CE UKCA",
+     "Warranty Eight Year Limited Warranty"
+    ],
+    "spec_sheet": [
+     "https://assets.lutron.com/a/documents/085708_eng.pdf"
+    ],
+    "installation": [],
+    "drawing_cad": [],
+    "catalog": [
+     "https://assets.lutron.com/a/documents/palladiom_wire_free_shading_system_sell_sheet.pdf"
+    ]
+   },
+   "trace": {
+    "sku": [
+     "read ok"
+    ],
+    "name": [
+     "read ok"
+    ],
+    "image": [
+     "read ok"
+    ],
+    "specs": [
+     "read ok"
+    ],
+    "spec_sheet": [
+     "read ok"
+    ],
+    "installation": [
+     "read FAIL no matching HTML value"
+    ],
+    "drawing_cad": [
+     "read FAIL no matching HTML value"
+    ],
+    "catalog": [
+     "read ok"
+    ]
+   },
+   "spec_source": {
+    "source": "linked_spec_sheet_unproven",
+    "url": "https://assets.lutron.com/a/documents/085708_eng.pdf"
+   }
+  },
+  {
+   "url": "https://www.lutron.com/us/en/control/dimmers-switches/maestro-switch?sku=hqa-rs-al",
+   "variant": "single_variant",
+   "children_kind": null,
+   "fields": {
+    "sku": [
+     "HQA-RS-AL"
+    ],
+    "name": [
+     "HomeWorks Maestro Companion Switch - Architectural - HQA-RS-AL Almond| Lutron"
+    ],
+    "image": [
+     "https://assets.lutron.com/a/pdp/hqa-rs/hqa-rs-al-ph-fr-w-800b-4867.jpg"
+    ],
+    "specs": [
+     "Color/Finish Architectural Matte Almond",
+     "Style & Type Decorator/Rocker Tap Switch",
+     "Overall Dimensions 4.5 in x 2.3 in x 2.3 in (h x w x d)",
+     "Mounting Type In-Wall",
+     "Wiring Requirements Neutral wire required",
+     "Indoor / Outdoor Indoor",
+     "Warranty Warranty up to 2 years",
+     "Voltage 120 V~ 50/60 Hz",
+     "Ratings 8A"
+    ],
+    "spec_sheet": [
+     "https://assets.lutron.com/a/documents/369694_eng.pdf"
+    ],
+    "installation": [
+     "https://assets.lutron.com/a/documents/043497.pdf"
+    ],
+    "drawing_cad": [],
+    "catalog": []
+   },
+   "trace": {
+    "sku": [
+     "read ok"
+    ],
+    "name": [
+     "read ok"
+    ],
+    "image": [
+     "read ok"
+    ],
+    "specs": [
+     "read ok"
+    ],
+    "spec_sheet": [
+     "read ok"
+    ],
+    "installation": [
+     "read ok"
+    ],
+    "drawing_cad": [
+     "read FAIL no matching HTML value"
+    ],
+    "catalog": [
+     "read FAIL no matching HTML value"
+    ]
+   },
+   "spec_source": {
+    "source": "linked_spec_sheet_unproven",
+    "url": "https://assets.lutron.com/a/documents/369694_eng.pdf"
+   }
+  },
+  {
+   "url": "https://www.lutron.com/us/en/controls/keypads-remotes/hospitality-pico?sku=pj2-2b-tbi-h01",
+   "variant": "single_variant",
+   "children_kind": null,
+   "fields": {
+    "sku": [
+     "PJ2-2B-TBI-H01"
+    ],
+    "name": [
+     "Pico Remote for myRoom XC - 2 Button, Satin Biscuit"
+    ],
+    "image": [
+     "https://assets.lutron.com/a/pdp/pj2-2b/pj2-2b-tsw-ph-fr-w-0db7-40e5.jpg"
+    ],
+    "specs": [
+     "Keypad Type Battery powered with wireless communication",
+     "System Compatibility myRoom XC",
+     "Button Configuration & Count 2 Buttons",
+     "Engraving Options Optional custom engravings",
+     "Connection Type RF Communication",
+     "RF Frequency & Range Communicates using Radio Frequency (RF) at 434 MHz (PJ2- models), 434 MHz Limited (PQ2- models), 865 MHz (PN2- models), 868 MHz (PK2- models), and 868 MHz Limited (PM2- models).",
+     "H × W × D H 2.6 in x W 1.3 in x D .33 in",
+     "Operating Voltage Operating Voltage 3 V",
+     "Environmental Rating Indoor use only",
+     "Safety (UL, cUL) Ambient operating temperature: 32 °F to 140 °F (0 °C to 60 °C)",
+     "Warranty 8 years against defects in materials/workmanship"
+    ],
+    "spec_sheet": [
+     "https://assets.lutron.com/a/documents/3691134_eng.pdf"
+    ],
+    "installation": [],
+    "drawing_cad": [],
+    "catalog": []
+   },
+   "trace": {
+    "sku": [
+     "read ok"
+    ],
+    "name": [
+     "read ok"
+    ],
+    "image": [
+     "read ok"
+    ],
+    "specs": [
+     "read ok"
+    ],
+    "spec_sheet": [
+     "read ok"
+    ],
+    "installation": [
+     "read FAIL no matching HTML value"
+    ],
+    "drawing_cad": [
+     "read FAIL no matching HTML value"
+    ],
+    "catalog": [
+     "read FAIL no matching HTML value"
+    ]
+   },
+   "spec_source": {
+    "source": "linked_spec_sheet_unproven",
+    "url": "https://assets.lutron.com/a/documents/3691134_eng.pdf"
+   }
+  },
+  {
+   "url": "https://www.lutron.com/us/en/lighting/lamps-track-lights/a20-lamp?sku=a20",
+   "variant": "single_variant",
+   "children_kind": null,
+   "fields": {
+    "sku": [
+     "A20"
+    ],
+    "name": [
+     "Ketra A20 Lamp - Full Spectrum Lighting"
+    ],
+    "image": [
+     "https://assets.lutron.com/a/pdp/a20/a20-lamp-ph-fr-1.jpg"
+    ],
+    "specs": [
+     "Light Engine 4-channel, natural light",
+     "CCT Range 1,400K–10,000K",
+     "Saturated Colors 16.7 million fully saturated and pastel colors",
+     "Color Rendering CRI >90 (R9 >90) Vibrancy",
+     "Rated Life 50,000 hours to L70 with Color Lock, which maintains color accuracy at a one-step MacAdam ellipse over product lifetime.",
+     "Dimming Range 0.1%–100%",
+     "Delivered Lumens 600–800 lm/ft",
+     "Beam Angles Omni-Directional (OD) Semi-Directional (SD)",
+     "Equivalent Traditional Lamp 40 W / 60 W Incandescent lamp",
+     "Control Protocol Wireless RF/CCX (Lutron Clear Connect-Type X)",
+     "H x L x W 4.95 in (126 mm) H x 2.52 in (64 mm) diameter",
+     "Overall Dimensions 4.95 in (126 mm) H x 2.52 in (64 mm) diameter",
+     "Power Consumption A20.06-7.6 W (648 lm) A20.08-8.8 W (853 lm) A20.08 HE–8.8 W (853 lm)",
+     "Voltage 120V ~ 60Hz",
+     "Current 100 mA Max",
+     "Installation Options Screw-in lamp for standard fixtures",
+     "Base Type E26 and GU24",
+     "Environmental Rating UL Damp Location, IP20 Ambient Temperature: 32 to 122°F (0 to 50°C) Extended Ambient Temperature: -13 to 32°F  (-25 to 0°C) Humidity: 0-95%, Non-condensing Outdoor use available for residential enclosed/covered patio applications only",
+     "Certifications UL, cUL, RoHS, FCC Class B",
+     "Warranty 5 year fixture, LED, and dimming warranty"
+    ],
+    "spec_sheet": [
+     "https://assets.lutron.com/a/documents/A20_Spec_3662386h.pdf"
+    ],
+    "installation": [
+     "https://assets.lutron.com/a/documents/Lamps_Install_3662359b.pdf"
+    ],
+    "drawing_cad": [
+     "https://assets.lutron.com/a/documents/A20_CAD-(1)-(1).zip"
+    ],
+    "catalog": []
+   },
+   "trace": {
+    "sku": [
+     "read ok"
+    ],
+    "name": [
+     "read ok"
+    ],
+    "image": [
+     "read ok"
+    ],
+    "specs": [
+     "read ok"
+    ],
+    "spec_sheet": [
+     "read ok"
+    ],
+    "installation": [
+     "read ok"
+    ],
+    "drawing_cad": [
+     "read ok"
+    ],
+    "catalog": [
+     "read FAIL no matching HTML value"
+    ]
+   },
+   "spec_source": {
+    "source": "linked_spec_sheet_unproven",
+    "url": "https://assets.lutron.com/a/documents/A20_Spec_3662386h.pdf"
+   }
+  },
+  {
+   "url": "https://www.lutron.com/us/en/window-treatments/shades/roman-shade-kit?sku=sivoia-wired-117-roman-shades",
+   "variant": "single_variant",
+   "children_kind": null,
+   "fields": {
+    "sku": [
+     "sivoia-wired-117-roman-shades"
+    ],
+    "name": [
+     "Sivoia Roman Shade Fabrication Kit – Wired for 11.7 lb"
+    ],
+    "image": [
+     "https://assets.lutron.com/a/pdp/sivoia/sivoia-ap-9edd-4d2f.jpg"
+    ],
+    "specs": [
+     "Overall Dimensions Maximum shade width: 109.5\"",
+     "Power Options 35V low-voltage wiring",
+     "Control Communication QS wired and wireless",
+     "Top treatment Headrail not included",
+     "Weight Capacity Up to 11.4 lb",
+     "Sound Level Ultra-quiet operation below 35 dBA measured 3 feet away creates library-quiet environments",
+     "Fabric Options Customer provided textiles",
+     "Environmental Rating Temperature: 32 F to 104˚ F (0 C to 40˚ C). For indoor use only. Relative Humidity: < 90% non-condensing.",
+     "Fabric Standards / Certification Options Available PVC Free, Fire Rated, Anti-microbial Properties, GREENGUARD Certified, RoHS Compliant, Cradle to Cradle Certified, Lead Free",
+     "Regulatory Approvals CE UL FCC",
+     "Warranty 8 years with registration"
+    ],
+    "spec_sheet": [
+     "https://assets.lutron.com/a/documents/085346.pdf"
+    ],
+    "installation": [],
+    "drawing_cad": [],
+    "catalog": [
+     "https://assets.lutron.com/a/documents/3671319_resi_consumer_brochure_lr_sg.pdf"
+    ]
+   },
+   "trace": {
+    "sku": [
+     "read ok"
+    ],
+    "name": [
+     "read ok"
+    ],
+    "image": [
+     "read ok"
+    ],
+    "specs": [
+     "read ok"
+    ],
+    "spec_sheet": [
+     "read ok"
+    ],
+    "installation": [
+     "read FAIL no matching HTML value"
+    ],
+    "drawing_cad": [
+     "read FAIL no matching HTML value"
+    ],
+    "catalog": [
+     "read ok"
+    ]
+   },
+   "spec_source": {
+    "source": "linked_spec_sheet_unproven",
+    "url": "https://assets.lutron.com/a/documents/085346.pdf"
+   }
+  },
+  {
+   "url": "https://www.lutron.com/us/en/control/dimmers-switches/skylark-contour-dimmers?sku=ctcl-153p-al",
+   "variant": "single_variant",
+   "children_kind": null,
+   "fields": {
+    "sku": [
+     "CTCL-153P-AL"
+    ],
+    "name": [
+     "Skylark Countour LED+ Dimmer Switch - CTCL-153P-AL, Single-Pole or 3-Way, 150W LED, Almond"
+    ],
+    "image": [
+     "https://assets.lutron.com/a/pdp/ct-103p/ct-103p-al-ph-fr-w-68e6-42e2.jpg"
+    ],
+    "specs": [
+     "Color/Finish Gloss Almond",
+     "Style & Type Captive slide dimmer Rocker switch",
+     "Overall Dimensions 4.5 in x 2.3 in x 2.3 in (h x w x d)",
+     "Mounting Type In-Wall",
+     "Wiring Type Single pole/3-way",
+     "Wiring Requirements No neutral wire required",
+     "Warranty 10 years with product registration",
+     "Voltage 120 V~ 50/60 Hz",
+     "Ratings 150W LED 600W Incandescent/Halogen"
+    ],
+    "spec_sheet": [
+     "https://assets.lutron.com/a/documents/369683.pdf"
+    ],
+    "installation": [
+     "https://assets.lutron.com/a/documents/0301882.pdf"
+    ],
+    "drawing_cad": [],
+    "catalog": []
+   },
+   "trace": {
+    "sku": [
+     "read ok"
+    ],
+    "name": [
+     "read ok"
+    ],
+    "image": [
+     "read ok"
+    ],
+    "specs": [
+     "read ok"
+    ],
+    "spec_sheet": [
+     "read ok"
+    ],
+    "installation": [
+     "read ok"
+    ],
+    "drawing_cad": [
+     "read FAIL no matching HTML value"
+    ],
+    "catalog": [
+     "read FAIL no matching HTML value"
+    ]
+   },
+   "spec_source": {
+    "source": "linked_spec_sheet_unproven",
+    "url": "https://assets.lutron.com/a/documents/369683.pdf"
+   }
+  },
+  {
+   "url": "https://www.lutron.com/us/en/controls/keypads-remotes/palladiom?sku=hqwt-s-p4w-al",
+   "variant": "single_variant",
+   "children_kind": null,
+   "fields": {
+    "sku": [
+     "HQWT-S-P4W-AL"
+    ],
+    "name": [
+     "Palladiom Keypad for HomeWorks - Architectural Matte Almond, Square"
+    ],
+    "image": [
+     "https://assets.lutron.com/a/pdp/hqwt-s-p4w/hqwt-s-p4w-al-ph-fr-w-f5a4-4f33.jpg"
+    ],
+    "specs": [
+     "Keypad Type Wired",
+     "System Compatibility HomeWorks",
+     "Colors and Finishes 8 Architectural Metal Finishes 9 Architectural Matte Finishes 2 Signature Metal Finishes",
+     "Button Configuration & Count Up to 4 buttons with optional raise/lower",
+     "Engraving Options Optional custom text or icons",
+     "Status Indicator Status of active button press or scene is indicated through intensity of backlighting",
+     "Connection Type low voltage wire",
+     "QS Link Wire Specifications Each terminal accepts up to two 18 AWG (1.0 mm2) wires.",
+     "H × W × D H 3.8 in x W 3.8 in x D .8 in",
+     "Wallbox Type 2.8 in recommended",
+     "Operating Voltage 24–36 V- 30 mA",
+     "Environmental Rating Indoor use only",
+     "Safety (UL, cUL) Ambient operating temperature: 32 °F to 104 °F (0 °C to 40 °C), 0% to 90% humidity, non-condensing",
+     "Warranty Warranty up to 2 years"
+    ],
+    "spec_sheet": [
+     "https://assets.lutron.com/a/documents/369881_eng.pdf"
+    ],
+    "installation": [
+     "https://assets.lutron.com/a/documents/041634.pdf"
+    ],
+    "drawing_cad": [],
+    "catalog": []
+   },
+   "trace": {
+    "sku": [
+     "read ok"
+    ],
+    "name": [
+     "read ok"
+    ],
+    "image": [
+     "read ok"
+    ],
+    "specs": [
+     "read ok"
+    ],
+    "spec_sheet": [
+     "read ok"
+    ],
+    "installation": [
+     "read ok"
+    ],
+    "drawing_cad": [
+     "read FAIL no matching HTML value"
+    ],
+    "catalog": [
+     "read FAIL no matching HTML value"
+    ]
+   },
+   "spec_source": {
+    "source": "linked_spec_sheet_unproven",
+    "url": "https://assets.lutron.com/a/documents/369881_eng.pdf"
+   }
+  }
+ ]
+}

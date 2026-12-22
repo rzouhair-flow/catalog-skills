@@ -1,0 +1,1 @@
+pass (check-12 res-000 (lines 0-5) + res-001 (405-410): 12/12 200, name/sku/desc/image/specs/spec 12/12, install 6/12 (new 2025 lamps + Kline: none published), IES 0/12, catalog 0/12, cert 0/12 = not published on product pages (rule 3.11.4); 0 blocks)

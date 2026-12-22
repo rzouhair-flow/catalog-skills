@@ -1,0 +1,239 @@
+{
+  "site": "https://www.techlight.com",
+  "surveyed": "2026-12-11",
+  "sample_size": 0,
+  "fetch_failures": {},
+  "product_url_marker": "",
+  "page_kinds": {
+    "other": 30
+  },
+  "not_product_pages": {
+    "https://www.techlight.com/specpage.asp?msi=1539&amenu=1335": "other",
+    "https://www.techlight.com/specpage.asp?msi=1515&amenu=1335": "other",
+    "https://www.techlight.com/specpage.asp?msi=1529&amenu=1335": "other",
+    "https://www.techlight.com/specpage.asp?msi=1714&amenu=1335": "other",
+    "https://www.techlight.com/specpage.asp?msi=1676&amenu=1335": "other",
+    "https://www.techlight.com/specpage.asp?msi=1525&amenu=1335": "other",
+    "https://www.techlight.com/specpage.asp?msi=1674&amenu=1335": "other",
+    "https://www.techlight.com/specpage.asp?msi=1538&amenu=1335": "other",
+    "https://www.techlight.com/specpage.asp?msi=1738&amenu=1335": "other",
+    "https://www.techlight.com/specpage.asp?msi=1522&amenu=1335": "other",
+    "https://www.techlight.com/specpage.asp?msi=1528&amenu=1335": "other",
+    "https://www.techlight.com/specpage.asp?msi=1524&amenu=1335": "other",
+    "https://www.techlight.com/specpage.asp?msi=1531&amenu=1335": "other",
+    "https://www.techlight.com/specpage.asp?msi=1519&amenu=1335": "other",
+    "https://www.techlight.com/specpage.asp?msi=1724&amenu=1335": "other",
+    "https://www.techlight.com/specpage.asp?msi=1517&amenu=1335": "other",
+    "https://www.techlight.com/specpage.asp?msi=1657&amenu=1335": "other",
+    "https://www.techlight.com/specpage.asp?msi=1533&amenu=1335": "other",
+    "https://www.techlight.com/specpage.asp?msi=1516&amenu=1335": "other",
+    "https://www.techlight.com/specpage.asp?msi=1521&amenu=1335": "other",
+    "https://www.techlight.com/specpage.asp?msi=1536&amenu=1335": "other",
+    "https://www.techlight.com/specpage.asp?msi=1658&amenu=1335": "other",
+    "https://www.techlight.com/specpage.asp?msi=1514&amenu=1335": "other",
+    "https://www.techlight.com/specpage.asp?msi=1537&amenu=1335": "other",
+    "https://www.techlight.com/specpage.asp?msi=1526&amenu=1335": "other",
+    "https://www.techlight.com/specpage.asp?msi=1523&amenu=1335": "other",
+    "https://www.techlight.com/specpage.asp?msi=1518&amenu=1335": "other",
+    "https://www.techlight.com/specpage.asp?msi=1520&amenu=1335": "other",
+    "https://www.techlight.com/specpage.asp?msi=1675&amenu=1335": "other",
+    "https://www.techlight.com/specpage.asp?msi=1737&amenu=1335": "other"
+  },
+  "family_pages": {
+    "count": 0,
+    "of": 0,
+    "examples": {}
+  },
+  "page_type": "server_html",
+  "document_sections_seen": [],
+  "site_furniture_documents": [],
+  "site_furniture_routes": [],
+  "fields": {
+    "sku": {
+      "routes": [
+        {
+          "type": "css",
+          "how": ".divspecheaderitem"
+        }
+      ],
+      "coverage": "0/0",
+      "status": "no_product_pages_in_sample",
+      "browser_instructions": "Read the first span in the product header. Ignore msi, which is the page ID.",
+      "verify": "equals the code printed on the page heading or spec table, not a page id",
+      "pitfalls": [],
+      "not_available_when": ""
+    },
+    "name": {
+      "routes": [
+        {
+          "type": "css",
+          "how": ".divspecheaderlongdesc"
+        }
+      ],
+      "coverage": "0/0",
+      "status": "no_product_pages_in_sample",
+      "browser_instructions": "Read the description beside the SKU in the product header.",
+      "verify": "value present and belongs to this product",
+      "pitfalls": [],
+      "not_available_when": ""
+    },
+    "category": {
+      "routes": [],
+      "coverage": "0/0",
+      "status": "no_product_pages_in_sample",
+      "browser_instructions": "",
+      "verify": "the page breadcrumb, without Home/Products",
+      "pitfalls": [],
+      "not_available_when": ""
+    },
+    "image": {
+      "routes": [
+        {
+          "type": "css",
+          "how": "img.specsheetdivshowprodimage@src"
+        }
+      ],
+      "coverage": "0/0",
+      "status": "no_product_pages_in_sample",
+      "browser_instructions": "Read the src of the main detail product image, ignoring navigation artwork.",
+      "verify": "a product photo URL, not a logo or placeholder",
+      "pitfalls": [],
+      "not_available_when": ""
+    },
+    "specs": {
+      "routes": [],
+      "coverage": "0/0",
+      "status": "no_product_pages_in_sample",
+      "browser_instructions": "",
+      "verify": "value present and belongs to this product",
+      "pitfalls": [],
+      "not_available_when": ""
+    },
+    "spec_sheet": {
+      "routes": [],
+      "coverage": "0/0",
+      "status": "no_product_pages_in_sample",
+      "browser_instructions": "",
+      "verify": "the PDF prints this product's code on a row with ratings (spec_resolve matcher); a family sheet must list this code",
+      "pitfalls": [],
+      "not_available_when": ""
+    },
+    "installation": {
+      "routes": [],
+      "coverage": "0/0",
+      "status": "no_product_pages_in_sample",
+      "browser_instructions": "",
+      "verify": "value present and belongs to this product",
+      "pitfalls": [],
+      "not_available_when": ""
+    },
+    "manual": {
+      "routes": [],
+      "coverage": "0/0",
+      "status": "no_product_pages_in_sample",
+      "browser_instructions": "",
+      "verify": "value present and belongs to this product",
+      "pitfalls": [],
+      "not_available_when": ""
+    },
+    "drawing_cad": {
+      "routes": [],
+      "coverage": "0/0",
+      "status": "no_product_pages_in_sample",
+      "browser_instructions": "",
+      "verify": "value present and belongs to this product",
+      "pitfalls": [],
+      "not_available_when": ""
+    },
+    "certificate": {
+      "routes": [],
+      "coverage": "0/0",
+      "status": "no_product_pages_in_sample",
+      "browser_instructions": "",
+      "verify": "value present and belongs to this product",
+      "pitfalls": [],
+      "not_available_when": ""
+    },
+    "sds": {
+      "routes": [],
+      "coverage": "0/0",
+      "status": "no_product_pages_in_sample",
+      "browser_instructions": "",
+      "verify": "value present and belongs to this product",
+      "pitfalls": [],
+      "not_available_when": ""
+    },
+    "catalog": {
+      "routes": [],
+      "coverage": "0/0",
+      "status": "no_product_pages_in_sample",
+      "browser_instructions": "",
+      "verify": "value present and belongs to this product",
+      "pitfalls": [],
+      "not_available_when": ""
+    },
+    "lifecycle": {
+      "routes": [],
+      "coverage": "0/0",
+      "status": "no_product_pages_in_sample",
+      "browser_instructions": "",
+      "verify": "value present and belongs to this product",
+      "pitfalls": [],
+      "not_available_when": ""
+    },
+    "children": {
+      "routes": [],
+      "coverage": "0/0",
+      "status": "no_product_pages_in_sample",
+      "browser_instructions": "",
+      "verify": "every child code has its own row/page (family_explode)",
+      "pitfalls": [],
+      "not_available_when": ""
+    },
+    "etim": {
+      "routes": [],
+      "coverage": "0/0",
+      "status": "no_product_pages_in_sample",
+      "browser_instructions": "",
+      "verify": "value present and belongs to this product",
+      "pitfalls": [],
+      "not_available_when": ""
+    }
+  },
+  "rules": [
+    "Never compose or guess a URL: every value comes from a listed route or the browser instructions.",
+    "A route below 90% of the sample is partial: try the next route, then the browser instructions, then record not_available_when."
+  ],
+  "sample_urls": [
+    "https://www.techlight.com/specpage.asp?msi=1539&amenu=1335",
+    "https://www.techlight.com/specpage.asp?msi=1515&amenu=1335",
+    "https://www.techlight.com/specpage.asp?msi=1529&amenu=1335",
+    "https://www.techlight.com/specpage.asp?msi=1714&amenu=1335",
+    "https://www.techlight.com/specpage.asp?msi=1676&amenu=1335",
+    "https://www.techlight.com/specpage.asp?msi=1525&amenu=1335",
+    "https://www.techlight.com/specpage.asp?msi=1674&amenu=1335",
+    "https://www.techlight.com/specpage.asp?msi=1538&amenu=1335",
+    "https://www.techlight.com/specpage.asp?msi=1738&amenu=1335",
+    "https://www.techlight.com/specpage.asp?msi=1522&amenu=1335",
+    "https://www.techlight.com/specpage.asp?msi=1528&amenu=1335",
+    "https://www.techlight.com/specpage.asp?msi=1524&amenu=1335",
+    "https://www.techlight.com/specpage.asp?msi=1531&amenu=1335",
+    "https://www.techlight.com/specpage.asp?msi=1519&amenu=1335",
+    "https://www.techlight.com/specpage.asp?msi=1724&amenu=1335",
+    "https://www.techlight.com/specpage.asp?msi=1517&amenu=1335",
+    "https://www.techlight.com/specpage.asp?msi=1657&amenu=1335",
+    "https://www.techlight.com/specpage.asp?msi=1533&amenu=1335",
+    "https://www.techlight.com/specpage.asp?msi=1516&amenu=1335",
+    "https://www.techlight.com/specpage.asp?msi=1521&amenu=1335",
+    "https://www.techlight.com/specpage.asp?msi=1536&amenu=1335",
+    "https://www.techlight.com/specpage.asp?msi=1658&amenu=1335",
+    "https://www.techlight.com/specpage.asp?msi=1514&amenu=1335",
+    "https://www.techlight.com/specpage.asp?msi=1537&amenu=1335",
+    "https://www.techlight.com/specpage.asp?msi=1526&amenu=1335",
+    "https://www.techlight.com/specpage.asp?msi=1523&amenu=1335",
+    "https://www.techlight.com/specpage.asp?msi=1518&amenu=1335",
+    "https://www.techlight.com/specpage.asp?msi=1520&amenu=1335",
+    "https://www.techlight.com/specpage.asp?msi=1675&amenu=1335",
+    "https://www.techlight.com/specpage.asp?msi=1737&amenu=1335"
+  ]
+}

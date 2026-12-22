@@ -1,0 +1,289 @@
+{
+  "site": "https://lumenture.com",
+  "surveyed": "2026-12-11",
+  "sample_size": 12,
+  "fetch_failures": {},
+  "product_url_marker": "/products/",
+  "page_kinds": {
+    "product": 12
+  },
+  "not_product_pages": {},
+  "family_pages": {
+    "count": 1,
+    "of": 12,
+    "examples": {
+      "https://lumenture.com/products/track-heads/": {
+        "why": "no single product id; heading names a range",
+        "heading": "T-Series Track Fixtures"
+      }
+    }
+  },
+  "page_type": "server_html",
+  "document_sections_seen": [
+    "Downloads",
+    "SDLA70 Adjustable Downlight Downloads",
+    "Installation Options",
+    "Cylinder Downloads",
+    "Lumenture Specification-Grade Features",
+    "T65M Museum Fixture Downloads",
+    "T-SERIES TRACK HEAD DOWNLOADS",
+    "V-SERIES TRACK HEAD DOWNLOADS"
+  ],
+  "site_furniture_documents": [],
+  "site_furniture_routes": [],
+  "fields": {
+    "sku": {
+      "routes": [],
+      "coverage": "0/12",
+      "status": "not_published",
+      "browser_instructions": "Pages are product-family pages (Downlights, Track Heads, T40 ...): no single orderable code. Model codes (SDLA70, DL35, C70-95 ...) are h4 headings in the Downloads section (children) and in spec-sheet names; ordering grammar is inside the spec sheet PDF.",
+      "verify": "",
+      "pitfalls": [
+        "the h1/h2 title is a family name, not a code"
+      ],
+      "not_available_when": "all 12 pages",
+      "sku_kind": "not_published"
+    },
+    "name": {
+      "routes": [
+        {
+          "type": "css",
+          "how": "meta[property=\"og:title\"]@content",
+          "proof": "12/12",
+          "status": "proven",
+          "examples": [],
+          "hand": true
+        }
+      ],
+      "coverage": "12/12",
+      "status": "proven",
+      "browser_instructions": "Page title (og:title) before the first ' – ' / ' | ' / ' - ': e.g. 'Downlights', 'T40 Track Fixtures', 'K-Beam', 'SDLA70 Sphere Downlight'. The visible hero heading varies (h1 on 5/12, h2 elsewhere).",
+      "verify": "value present and belongs to this product",
+      "pitfalls": [
+        "title tail is marketing text after the separator"
+      ],
+      "not_available_when": ""
+    },
+    "category": {
+      "routes": [
+        {
+          "type": "json_ld",
+          "how": "BreadcrumbList",
+          "proof": "12/12",
+          "status": "proven",
+          "examples": [
+            {
+              "page": "https://lumenture.com/products/track-systems/k-beam/",
+              "value": "Track Lighting Systems > K-Beam"
+            },
+            {
+              "page": "https://lumenture.com/products/downlights/sdla70/",
+              "value": "Downlights > SDLA70"
+            },
+            {
+              "page": "https://lumenture.com/products/cylinders/",
+              "value": "Cylinders"
+            }
+          ]
+        }
+      ],
+      "coverage": "12/12",
+      "status": "partial",
+      "browser_instructions": "Yoast BreadcrumbList (JSON-LD): Home > Products > <category> [> <model>]; category = position 3.",
+      "verify": "the page breadcrumb, without Home/Products",
+      "pitfalls": [],
+      "not_available_when": "top-level category pages (Downlights, Track Heads ...): category = the page name, replay drops it as a duplicate of name"
+    },
+    "image": {
+      "routes": [
+        {
+          "type": "css",
+          "how": "meta[property=\"og:image\"]@content",
+          "proof": "12/12",
+          "status": "proven",
+          "examples": [
+            {
+              "page": "https://lumenture.com/products/track-systems/k-beam/",
+              "value": "https://lumenture.com/wp-content/uploads/2021/02/KBbanner.png"
+            },
+            {
+              "page": "https://lumenture.com/products/downlights/sdla70/",
+              "value": "https://lumenture.com/wp-content/uploads/Sphere-Web-Images-01.png"
+            },
+            {
+              "page": "https://lumenture.com/products/cylinders/",
+              "value": "https://lumenture.com/wp-content/uploads/c70-2-e1717596733134.png"
+            }
+          ]
+        }
+      ],
+      "coverage": "12/12",
+      "status": "proven",
+      "browser_instructions": "",
+      "verify": "a product photo URL, not a logo or placeholder",
+      "pitfalls": [],
+      "not_available_when": ""
+    },
+    "specs": {
+      "routes": [
+        {
+          "type": "css",
+          "how": "<table> th/td pairs",
+          "proof": "1/12",
+          "status": "partial",
+          "examples": [
+            {
+              "page": "https://lumenture.com/products/track-heads/",
+              "value": "≥5 spec values"
+            }
+          ]
+        }
+      ],
+      "coverage": "1/12",
+      "status": "partial",
+      "browser_instructions": "",
+      "verify": "value present and belongs to this product",
+      "pitfalls": [],
+      "not_available_when": ""
+    },
+    "spec_sheet": {
+      "routes": [
+        {
+          "type": "css",
+          "how": "a.eael-creative-button[href$=\".pdf\"]:not([href*=\"nstruction\"])@href",
+          "proof": "12/12",
+          "status": "proven",
+          "examples": [],
+          "hand": true
+        }
+      ],
+      "coverage": "12/12",
+      "status": "proven",
+      "browser_instructions": "Downloads section: per-model row 'Spec Sheet' button (Lumenture-<MODEL>-<Family>.pdf under /wp-content/uploads/). Ignore 'Instructions' (installation) and 'IES' (zip).",
+      "verify": "value present and belongs to this product",
+      "pitfalls": [
+        "family pages list one sheet per model"
+      ],
+      "not_available_when": ""
+    },
+    "installation": {
+      "routes": [
+        {
+          "type": "css",
+          "how": "a[href*=\"nstruction\"]@href",
+          "proof": "12/12",
+          "status": "proven",
+          "examples": [],
+          "hand": true
+        }
+      ],
+      "coverage": "12/12",
+      "status": "proven",
+      "browser_instructions": "Downloads section: 'Instructions' button (…Installation-Instructions.pdf).",
+      "verify": "value present and belongs to this product",
+      "pitfalls": [],
+      "not_available_when": ""
+    },
+    "manual": {
+      "routes": [],
+      "coverage": "0/12",
+      "status": "not_found_on_sample",
+      "browser_instructions": "",
+      "verify": "value present and belongs to this product",
+      "pitfalls": [],
+      "not_available_when": ""
+    },
+    "drawing_cad": {
+      "routes": [],
+      "coverage": "0/12",
+      "status": "not_found_on_sample",
+      "browser_instructions": "",
+      "verify": "value present and belongs to this product",
+      "pitfalls": [],
+      "not_available_when": ""
+    },
+    "certificate": {
+      "routes": [],
+      "coverage": "0/12",
+      "status": "not_found_on_sample",
+      "browser_instructions": "",
+      "verify": "value present and belongs to this product",
+      "pitfalls": [],
+      "not_available_when": ""
+    },
+    "sds": {
+      "routes": [],
+      "coverage": "0/12",
+      "status": "not_found_on_sample",
+      "browser_instructions": "",
+      "verify": "value present and belongs to this product",
+      "pitfalls": [],
+      "not_available_when": ""
+    },
+    "catalog": {
+      "routes": [],
+      "coverage": "0/12",
+      "status": "not_found_on_sample",
+      "browser_instructions": "",
+      "verify": "value present and belongs to this product",
+      "pitfalls": [],
+      "not_available_when": ""
+    },
+    "lifecycle": {
+      "routes": [],
+      "coverage": "0/12",
+      "status": "not_found_on_sample",
+      "browser_instructions": "",
+      "verify": "value present and belongs to this product",
+      "pitfalls": [],
+      "not_available_when": ""
+    },
+    "children": {
+      "routes": [
+        {
+          "type": "css",
+          "how": "#downloads ~ section h4.elementor-heading-title",
+          "proof": "5/12",
+          "status": "partial",
+          "examples": [],
+          "hand": true
+        }
+      ],
+      "coverage": "5/12",
+      "status": "partial",
+      "browser_instructions": "Downloads section ('<Family> Downloads' heading, #downloads): each model row starts with an h4 model code (SDLA70, DL35, DLW100, C70-95 Pendant Mount ...) then a description, then Spec Sheet / Instructions / IES buttons.",
+      "verify": "value present and belongs to this product",
+      "pitfalls": [
+        "track-heads, recessed-multiples, wall-washers, hallway pages have no #downloads section: model codes only in spec-sheet names"
+      ],
+      "not_available_when": "7/12 pages: no #downloads model rows"
+    },
+    "etim": {
+      "routes": [],
+      "coverage": "0/12",
+      "status": "not_found_on_sample",
+      "browser_instructions": "",
+      "verify": "value present and belongs to this product",
+      "pitfalls": [],
+      "not_available_when": ""
+    }
+  },
+  "rules": [
+    "Never compose or guess a URL: every value comes from a listed route or the browser instructions.",
+    "A route below 90% of the sample is partial: try the next route, then the browser instructions, then record not_available_when."
+  ],
+  "sample_urls": [
+    "https://lumenture.com/products/track-systems/k-beam/",
+    "https://lumenture.com/products/downlights/sdla70/",
+    "https://lumenture.com/products/cylinders/",
+    "https://lumenture.com/products/track-heads/t40/",
+    "https://lumenture.com/products/recessed-wallwashers/",
+    "https://lumenture.com/products/track-heads/t65m/",
+    "https://lumenture.com/products/hallway-lights/",
+    "https://lumenture.com/products/track-heads/",
+    "https://lumenture.com/products/recessed-multiples/",
+    "https://lumenture.com/products/downlights/",
+    "https://lumenture.com/products/track-wall-washers/",
+    "https://lumenture.com/products/track-systems/"
+  ]
+}

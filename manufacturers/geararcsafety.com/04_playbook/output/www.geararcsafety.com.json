@@ -1,0 +1,88 @@
+{
+  "site": "https://www.geararcsafety.com",
+  "learned": "2026-12-11, all four scoped legacy ordering tables inspected and checked; see learned.txt.",
+  "navigation": {
+    "instructions": "Follow the Insulated Tools catalog links to the four scoped family pages. The family page is the product URL for each part code in its table."
+  },
+  "variants": [
+    {
+      "name": "ordering_table_family",
+      "match": {
+        "url": "/gear_pubj_(?:026|032|035|037)\\.htm$",
+        "css": "table.ct06"
+      },
+      "children_kind": "listed",
+      "fields": {
+        "name": {
+          "steps": [
+            {
+              "do": "read",
+              "css": "head title",
+              "extract": "/\\s*(.+)"
+            }
+          ],
+          "instructions": "Read the family name in the title after the slash."
+        },
+        "category": {
+          "steps": [
+            {
+              "do": "read",
+              "css": "table.ct06 tr:has(th):not(:has(td)) th:nth-child(2)",
+              "all": true
+            }
+          ],
+          "instructions": "Read each tool group title at the top of its ordering group."
+        },
+        "sku": {
+          "steps": [
+            {
+              "do": "read",
+              "css": "table.ct06 th strong",
+              "all": true
+            }
+          ],
+          "instructions": "Read each exact ordering code in the first column of table.ct06."
+        },
+        "children": {
+          "steps": [
+            {
+              "do": "read",
+              "css": "table.ct06 th strong",
+              "all": true
+            }
+          ],
+          "instructions": "Keep each printed ordering code as a child of this family URL."
+        },
+        "specs": {
+          "steps": [
+            {
+              "do": "read",
+              "css": "table.ct06 tr",
+              "text": "\\b[0-9]{5}\\b",
+              "all": true
+            }
+          ],
+          "instructions": "Read each ordering row with its part code, product description and printed dimensions. Keep descriptions paired with their own code."
+        },
+        "spec_sheet": {
+          "steps": [],
+          "instructions": "No dedicated spec sheet href is present on the inspected family pages. The publisher's full catalog link is a separate needs_file candidate."
+        },
+        "image": {
+          "steps": [],
+          "instructions": "The products are pictured as backgrounds in a linked page stylesheet. Resolve the background-image URL and match the element ID to the nearby printed option or group. Some codes share one family graphic."
+        },
+        "image_stylesheet": {
+          "steps": [
+            {
+              "do": "read",
+              "css": "link[rel='stylesheet'][href$='_p.css']",
+              "attr": "href"
+            }
+          ],
+          "instructions": "Read the page-specific stylesheet href as evidence for the manual image route."
+        }
+      }
+    }
+  ]
+}

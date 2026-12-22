@@ -1,0 +1,172 @@
+{
+ "site": "https://gvalighting.com",
+ "pages": 5,
+ "unmatched_pages": [],
+ "variants": {
+  "product": {
+   "pages": 5,
+   "fields": {
+    "sku": "0/5",
+    "name": "5/5",
+    "description": "5/5",
+    "category": "0/5",
+    "image": "5/5",
+    "specs": "4/5",
+    "spec_sheet": "4/5",
+    "installation": "2/5",
+    "photometry": "2/5",
+    "drawing_cad": "1/5",
+    "catalog": "1/5"
+   }
+  }
+ },
+ "failing": {
+  "product.sku": [
+   {
+    "page": "https://gvalighting.com/products/fl100-gen2-color-changing-om/",
+    "trace": [
+     "read FAIL no matching HTML value"
+    ]
+   },
+   {
+    "page": "https://gvalighting.com/products/str7/",
+    "trace": [
+     "read FAIL no matching HTML value"
+    ]
+   },
+   {
+    "page": "https://gvalighting.com/products/pdc-ac/",
+    "trace": [
+     "read FAIL no matching HTML value"
+    ]
+   }
+  ],
+  "product.category": [
+   {
+    "page": "https://gvalighting.com/products/fl100-gen2-color-changing-om/",
+    "trace": [
+     "read FAIL no matching HTML value"
+    ]
+   },
+   {
+    "page": "https://gvalighting.com/products/str7/",
+    "trace": [
+     "read FAIL no matching HTML value"
+    ]
+   },
+   {
+    "page": "https://gvalighting.com/products/pdc-ac/",
+    "trace": [
+     "read FAIL no matching HTML value"
+    ]
+   }
+  ],
+  "product.catalog": [
+   {
+    "page": "https://gvalighting.com/products/fl100-gen2-color-changing-om/",
+    "trace": [
+     "read FAIL no matching HTML value"
+    ]
+   },
+   {
+    "page": "https://gvalighting.com/products/str7/",
+    "trace": [
+     "read FAIL no matching HTML value"
+    ]
+   },
+   {
+    "page": "https://gvalighting.com/products/pdc-ac/",
+    "trace": [
+     "read FAIL no matching HTML value"
+    ]
+   }
+  ],
+  "product.installation": [
+   {
+    "page": "https://gvalighting.com/products/str7/",
+    "trace": [
+     "read FAIL no matching HTML value"
+    ]
+   },
+   {
+    "page": "https://gvalighting.com/products/pdc-ac/",
+    "trace": [
+     "read FAIL no matching HTML value"
+    ]
+   },
+   {
+    "page": "https://gvalighting.com/products/pharos/",
+    "trace": [
+     "read FAIL no matching HTML value"
+    ]
+   }
+  ],
+  "product.photometry": [
+   {
+    "page": "https://gvalighting.com/products/str7/",
+    "trace": [
+     "read FAIL no matching HTML value"
+    ]
+   },
+   {
+    "page": "https://gvalighting.com/products/pdc-ac/",
+    "trace": [
+     "read FAIL no matching HTML value"
+    ]
+   },
+   {
+    "page": "https://gvalighting.com/products/pharos/",
+    "trace": [
+     "read FAIL no matching HTML value"
+    ]
+   }
+  ],
+  "product.drawing_cad": [
+   {
+    "page": "https://gvalighting.com/products/str7/",
+    "trace": [
+     "read FAIL no matching HTML value"
+    ]
+   },
+   {
+    "page": "https://gvalighting.com/products/pdc-ac/",
+    "trace": [
+     "read FAIL no matching HTML value"
+    ]
+   },
+   {
+    "page": "https://gvalighting.com/products/pharos/",
+    "trace": [
+     "read FAIL no matching HTML value"
+    ]
+   }
+  ],
+  "product.specs": [
+   {
+    "page": "https://gvalighting.com/products/pharos/",
+    "trace": [
+     "read FAIL no matching HTML value"
+    ]
+   }
+  ],
+  "product.spec_sheet": [
+   {
+    "page": "https://gvalighting.com/products/pharos/",
+    "trace": [
+     "read FAIL no matching HTML value"
+    ]
+   }
+  ]
+ },
+ "missing_instructions": [],
+ "html_only": true,
+ "page_and_robots_requests": 0,
+ "stopped": "",
+ "unattempted": 0,
+ "families": {},
+ "parts_with_parent": 0,
+ "spec_sources": {
+  "linked_spec_sheet_unproven": 4,
+  "none": 1
+ }
+}

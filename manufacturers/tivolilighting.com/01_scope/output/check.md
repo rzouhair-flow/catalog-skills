@@ -1,0 +1,1 @@
+pass (lighting lead p3 2026-12-13: tivolilighting.com confirmed (Tivoli LLC Irvine, footer); one brand; bot tier open (Flywheel + Fastly, no challenge, fetch 200 at 2 s); robots blocks only query URLs; sitemap 198 products; no REF -> full site)

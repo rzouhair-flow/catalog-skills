@@ -1,0 +1,779 @@
+{
+ "report": {
+  "site": "https://www.led.com",
+  "pages": 6,
+  "unmatched_pages": [],
+  "variants": {
+   "series": {
+    "pages": 6,
+    "fields": {
+     "name": "6/6",
+     "brand": "4/6",
+     "sku": "6/6",
+     "description": "6/6",
+     "category": "6/6",
+     "image": "6/6",
+     "specs": "6/6",
+     "spec_sheet": "6/6",
+     "installation": "5/6",
+     "catalog": "6/6",
+     "drawing_cad": "0/6",
+     "ies": "5/6",
+     "warranty": "4/6"
+    }
+   }
+  },
+  "failing": {
+   "series.drawing_cad": [
+    {
+     "page": "https://www.led.com/evolve-led-cobra-head-erlc/319616",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    },
+    {
+     "page": "https://www.led.com/embarcadero-pole-emba/319598",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    },
+    {
+     "page": "https://www.led.com/eap1-proline-switchable-area-light/539970",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    }
+   ],
+   "series.brand": [
+    {
+     "page": "https://www.led.com/embarcadero-pole-emba/319598",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    },
+    {
+     "page": "https://www.led.com/eap1-proline-switchable-area-light/539970",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    }
+   ],
+   "series.installation": [
+    {
+     "page": "https://www.led.com/embarcadero-pole-emba/319598",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    }
+   ],
+   "series.ies": [
+    {
+     "page": "https://www.led.com/embarcadero-pole-emba/319598",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    }
+   ],
+   "series.warranty": [
+    {
+     "page": "https://www.led.com/embarcadero-pole-emba/319598",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    },
+    {
+     "page": "https://www.led.com/eap1-proline-switchable-area-light/539970",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    }
+   ]
+  },
+  "missing_instructions": [],
+  "html_only": true,
+  "page_and_robots_requests": 0,
+  "stopped": "",
+  "unattempted": 0,
+  "families": {},
+  "parts_with_parent": 0,
+  "spec_sources": {
+   "linked_spec_sheet_unproven": 6
+  }
+ },
+ "results": [
+  {
+   "url": "https://www.led.com/evolve-led-cobra-head-erlc/319616",
+   "variant": "series",
+   "children_kind": null,
+   "fields": {
+    "name": [
+     "Evolve® ERLC"
+    ],
+    "brand": [
+     "Evolve"
+    ],
+    "sku": [
+     "ERLC"
+    ],
+    "description": [
+     "The Evolve ERLC series Cobra Head is a 30% lighter compact fixture with advanced reflective optics optimized for residential and local roadway solutions."
+    ],
+    "category": [
+     "Roadway & Street"
+    ],
+    "image": [
+     "https://cdn.currentlighting.com/site/prodimage1200/EVO_ERLC_Gen7_PRODIMAGE_PRIMARY_1200.jpg",
+     "https://cdn.currentlighting.com/site/prodimage1200/ERLC-Top-View_1200.jpg",
+     "https://cdn.currentlighting.com/site/prodimage1200/ERLC_Side_View_1_1200.jpg",
+     "https://cdn.currentlighting.com/site/prodimage1200/EVO_ERLC_Gen7_PRODIMAGE_1_1200.jpg",
+     "https://cdn.currentlighting.com/site/prodimage1200/ERLC_Front_View_1_1200.jpg",
+     "https://cdn.currentlighting.com/site/prodimage1200/ERLC-Side-Bottom-View_1200.jpg",
+     "https://cdn.currentlighting.com/site/prodimage1200/ERLC_Bottom_View_1_1200.jpg",
+     "https://cdn.currentlighting.com/site/prodimage1200/Road___Street_Road___Street__2_1200.jpg"
+    ],
+    "specs": [
+     "Voltage Offering 120-277 V",
+     "Lumen Range 1,760 - 7,000lm",
+     "CCT Offering 2700 K, \n                                      3000 K, \n                                      4000 K, \n                                      5000 K",
+     "CRI Offering 70",
+     "Mounting Options Adjustable for 1.25 to 2.0 in. nominal mounting pipe, \n                                      4 Bolt Slipfitter (option)",
+     "Wattage Range 15 - 56 W",
+     "Efficacy Range 110 - 143 LPW",
+     "Color Offering Gray, \n                                      Black, \n                                      Dark Bronze, \n                                      White, \n                                      RAL and custom colors available",
+     "Optics & Distributions Type II Narrow, \n                                      Type II/Type III, \n                                      Type III, \n                                      Type V",
+     "Controls & Sensors 0-10V Dimming, \n                                      7-pin PE Receptacle, \n                                      LightGrid+™ Compatible, \n                                      LL PE available (option)",
+     "Certifications UL, \n                                      cUL, \n                                      IDA, \n                                      DLC Standard, \n                                      FCC",
+     "Ratings Wet, \n                                      BAA, \n                                      RoHS, \n                                      BABA, \n                                      TAA",
+     "Operating Temp -40 to 50 °C",
+     "Lumen Maintenance Rating L93 @ 60,000 hours",
+     "Warranty 5 year limited warranty, \n                                      10 year optional warranty"
+    ],
+    "spec_sheet": [
+     "https://cdn.currentlighting.com/site/specsheet/OLP3253_ERLC_Gen7.pdf",
+     "https://cdn.currentlighting.com/site/specsheet/OLP3247_ERLC_Gen6.pdf"
+    ],
+    "installation": [
+     "https://cdn.currentlighting.com/site/installationmanuals/GEH6074-Evolve-20kV-Surge-Protection-Device-Installation-Guide.pdf",
+     "https://cdn.currentlighting.com/site/installationmanuals/GEH6073-Evolve-FAM-Field-Adjustable-Module-Gen-02-Installation-Guide.pdf",
+     "https://cdn.currentlighting.com/site/installationmanuals/GEH6064-Evolve-LED-ERL-Series-Installation-Guide-EN-FR-ES.pdf"
+    ],
+    "catalog": [
+     "https://cdn.currentlighting.com/site/brochure/EVO_Visual_Comfort_lens_OLP3252.pdf",
+     "https://cdn.currentlighting.com/site/brochure/CTRL046-LightGrid-Brochure.pdf",
+     "https://cdn.currentlighting.com/site/brochure/OLP3186-Current-Evolve-Outdoor-Fixtures-Brochure.pdf"
+    ],
+    "drawing_cad": [],
+    "ies": [
+     "https://cdn.currentlighting.com/raw/upload/site/ies/ERLC_x7_Distribution_with_Shielding.zip",
+     "https://cdn.currentlighting.com/raw/upload/site/ies/ERLC_x7_Distribution.zip",
+     "https://cdn.currentlighting.com/raw/upload/site/ies/ERLC_x6_Distribution_with_Shielding.zip",
+     "https://cdn.currentlighting.com/raw/upload/site/ies/ERLC_x6_Distribution.zip"
+    ],
+    "warranty": [
+     "https://cdn.currentlighting.com/site/warranty/OLP3254-Evolve-Pole-Limited-Warranty.pdf",
+     "https://cdn.currentlighting.com/site/warranty/OLP3110-Evolve-LED-Luminaire-Limited-Warranty.pdf"
+    ]
+   },
+   "trace": {
+    "name": [
+     "read ok"
+    ],
+    "brand": [
+     "read ok"
+    ],
+    "sku": [
+     "read ok"
+    ],
+    "description": [
+     "read ok"
+    ],
+    "category": [
+     "read ok"
+    ],
+    "image": [
+     "read ok"
+    ],
+    "specs": [
+     "read ok"
+    ],
+    "spec_sheet": [
+     "read ok"
+    ],
+    "installation": [
+     "read ok"
+    ],
+    "catalog": [
+     "read ok"
+    ],
+    "drawing_cad": [
+     "read FAIL no matching HTML value"
+    ],
+    "ies": [
+     "read ok"
+    ],
+    "warranty": [
+     "read ok"
+    ]
+   },
+   "spec_source": {
+    "source": "linked_spec_sheet_unproven",
+    "url": "https://cdn.currentlighting.com/site/specsheet/OLP3253_ERLC_Gen7.pdf"
+   }
+  },
+  {
+   "url": "https://www.led.com/embarcadero-pole-emba/319598",
+   "variant": "series",
+   "children_kind": null,
+   "fields": {
+    "name": [
+     "EMBA"
+    ],
+    "brand": [],
+    "sku": [
+     "EMBA"
+    ],
+    "description": [
+     "Embarcadero Pole (EMBA)"
+    ],
+    "category": [
+     "Poles & Brackets"
+    ],
+    "image": [
+     "https://cdn.currentlighting.com/site/prodimage1200/EMBA_Main_1200.jpg"
+    ],
+    "specs": [
+     "Ratings Wet",
+     "Warranty Contact Factory"
+    ],
+    "spec_sheet": [
+     "https://cdn.currentlighting.com/site/specsheet/EMBA.pdf"
+    ],
+    "installation": [],
+    "catalog": [
+     "https://cdn.currentlighting.com/site/brochure/OLP3189-Poles-and-Brackets-Portfolio-Brochure.pdf",
+     "https://cdn.currentlighting.com/site/brochure/OLP3170-LED-Pole-and-Area-Light-Combo-Program-Broc.pdf"
+    ],
+    "drawing_cad": [],
+    "ies": [],
+    "warranty": []
+   },
+   "trace": {
+    "name": [
+     "read ok"
+    ],
+    "brand": [
+     "read FAIL no matching HTML value"
+    ],
+    "sku": [
+     "read ok"
+    ],
+    "description": [
+     "read ok"
+    ],
+    "category": [
+     "read ok"
+    ],
+    "image": [
+     "read ok"
+    ],
+    "specs": [
+     "read ok"
+    ],
+    "spec_sheet": [
+     "read ok"
+    ],
+    "installation": [
+     "read FAIL no matching HTML value"
+    ],
+    "catalog": [
+     "read ok"
+    ],
+    "drawing_cad": [
+     "read FAIL no matching HTML value"
+    ],
+    "ies": [
+     "read FAIL no matching HTML value"
+    ],
+    "warranty": [
+     "read FAIL no matching HTML value"
+    ]
+   },
+   "spec_source": {
+    "source": "linked_spec_sheet_unproven",
+    "url": "https://cdn.currentlighting.com/site/specsheet/EMBA.pdf"
+   }
+  },
+  {
+   "url": "https://www.led.com/eap1-proline-switchable-area-light/539970",
+   "variant": "series",
+   "children_kind": null,
+   "fields": {
+    "name": [
+     "EAP1 Proline Switchable Area Light"
+    ],
+    "brand": [],
+    "sku": [
+     "EAP1"
+    ],
+    "description": [
+     "Commercial grade area light with a compact, sleek design featuring arm or mast arm fitter mounting, switchable wattage and CCT, ships with Type 3, Type 4, and Type 5 optics, which can easily be changed in the field."
+    ],
+    "category": [
+     "Area & Site"
+    ],
+    "image": [
+     "https://cdn.currentlighting.com/site/prodimage1200/EVO_EAP1_PRODIMAGE_PRIMARY_1200.jpg",
+     "https://cdn.currentlighting.com/site/prodimage1200/EVO_EAP1_PRODIMAGE_PCR3_1200.jpg",
+     "https://cdn.currentlighting.com/site/prodimage1200/EVO_EAP1_PRODIMAGE_PCR2_1200.jpg",
+     "https://cdn.currentlighting.com/site/prodimage1200/EVO_EAP1_PRODIMAGE_PCR1_1200.jpg",
+     "https://cdn.currentlighting.com/site/prodimage1200/EVO_EAP1_PRODIMAGE_29_1200.jpg",
+     "https://cdn.currentlighting.com/site/prodimage1200/EVO_EAP1_PRODIMAGE_28_1200.jpg",
+     "https://cdn.currentlighting.com/site/prodimage1200/EVO_EAP1_PRODIMAGE_27_1200.jpg",
+     "https://cdn.currentlighting.com/site/prodimage1200/EVO_EAP1_PRODIMAGE_26_1200.jpg",
+     "https://cdn.currentlighting.com/site/prodimage1200/EVO_EAP1_PRODIMAGE_25_1200.jpg",
+     "https://cdn.currentlighting.com/site/prodimage1200/EVO_EAP1_PRODIMAGE_24_1200.jpg",
+     "https://cdn.currentlighting.com/site/prodimage1200/EVO_EAP1_PRODIMAGE_23_1200.jpg",
+     "https://cdn.currentlighting.com/site/prodimage1200/EVO_EAP1_PRODIMAGE_22_1200.jpg",
+     "https://cdn.currentlighting.com/site/prodimage1200/EVO_EAP1_PRODIMAGE_21_1200.jpg",
+     "https://cdn.currentlighting.com/site/prodimage1200/EVO_EAP1_PRODIMAGE_20_1200.jpg",
+     "https://cdn.currentlighting.com/site/prodimage1200/EVO_EAP1_PRODIMAGE_19_1200.jpg",
+     "https://cdn.currentlighting.com/site/prodimage1200/EVO_EAP1_PRODIMAGE_18_1200.jpg",
+     "https://cdn.currentlighting.com/site/prodimage1200/EVO_EAP1_PRODIMAGE_17_1200.jpg",
+     "https://cdn.currentlighting.com/site/prodimage1200/EVO_EAP1_PRODIMAGE_16_1200.jpg",
+     "https://cdn.currentlighting.com/site/prodimage1200/EVO_EAP1_PRODIMAGE_15_1200.jpg",
+     "https://cdn.currentlighting.com/site/prodimage1200/EVO_EAP1_PRODIMAGE_14_1200.jpg",
+     "https://cdn.currentlighting.com/site/prodimage1200/EVO_EAP1_PRODIMAGE_13_1200.jpg",
+     "https://cdn.currentlighting.com/site/prodimage1200/EVO_EAP1_PRODIMAGE_12_1200.jpg",
+     "https://cdn.currentlighting.com/site/prodimage1200/EVO_EAP1_PRODIMAGE_11_1200.jpg",
+     "https://cdn.currentlighting.com/site/prodimage1200/EVO_EAP1_PRODIMAGE_10_1200.jpg",
+     "https://cdn.currentlighting.com/site/prodimage1200/EVO_EAP1_PRODIMAGE_9_1200.jpg",
+     "https://cdn.currentlighting.com/site/prodimage1200/EVO_EAP1_PRODIMAGE_8_1200.jpg",
+     "https://cdn.currentlighting.com/site/prodimage1200/EVO_EAP1_PRODIMAGE_7_1200.jpg",
+     "https://cdn.currentlighting.com/site/prodimage1200/EVO_EAP1_PRODIMAGE_6_1200.jpg",
+     "https://cdn.currentlighting.com/site/prodimage1200/EVO_EAP1_PRODIMAGE_5_1200.jpg",
+     "https://cdn.currentlighting.com/site/prodimage1200/EVO_EAP1_PRODIMAGE_4_1200.jpg",
+     "https://cdn.currentlighting.com/site/prodimage1200/EVO_EAP1_PRODIMAGE_3_1200.jpg",
+     "https://cdn.currentlighting.com/site/prodimage1200/EVO_EAP1_PRODIMAGE_2_1200.jpg",
+     "https://cdn.currentlighting.com/site/prodimage1200/EVO_EAP1_PRODIMAGE_1_1200.jpg",
+     "https://cdn.currentlighting.com/site/prodimage1200/EAP1_Application_shot_2_1200.jpg",
+     "https://cdn.currentlighting.com/site/prodimage1200/EAP1_Application_shot_1_1200.jpg"
+    ],
+    "specs": [
+     "CCT Offering 3000 K, \n                                      4000 K, \n                                      5000 K",
+     "CRI Offering 70",
+     "Efficacy Range 125 - 163 LPW",
+     "Color Offering Dark Bronze",
+     "Certifications 3G, \n                                      cULus",
+     "Ratings cUL, IP65, 3G",
+     "Warranty 5 year limited"
+    ],
+    "spec_sheet": [
+     "https://cdn.currentlighting.com/site/specsheet/EVO_OLP3241_EAP1_AreaSiteLuminaire.pdf"
+    ],
+    "installation": [
+     "https://cdn.currentlighting.com/site/installationmanuals/EVO_EAP1_instruction_sheet.pdf"
+    ],
+    "catalog": [
+     "https://cdn.currentlighting.com/site/brochure/OLP3231-Current-Poles-Fixtures-Express-Program-Brochure.pdf",
+     "https://cdn.currentlighting.com/site/brochure/EVO_EAP1_brochure.pdf"
+    ],
+    "drawing_cad": [],
+    "ies": [
+     "https://cdn.currentlighting.com/raw/upload/site/ies/EAP1_HSS_IES.zip",
+     "https://cdn.currentlighting.com/raw/upload/site/ies/EVOLVE_EAP1_ZIP_files.zip"
+    ],
+    "warranty": []
+   },
+   "trace": {
+    "name": [
+     "read ok"
+    ],
+    "brand": [
+     "read FAIL no matching HTML value"
+    ],
+    "sku": [
+     "read ok"
+    ],
+    "description": [
+     "read ok"
+    ],
+    "category": [
+     "read ok"
+    ],
+    "image": [
+     "read ok"
+    ],
+    "specs": [
+     "read ok"
+    ],
+    "spec_sheet": [
+     "read ok"
+    ],
+    "installation": [
+     "read ok"
+    ],
+    "catalog": [
+     "read ok"
+    ],
+    "drawing_cad": [
+     "read FAIL no matching HTML value"
+    ],
+    "ies": [
+     "read ok"
+    ],
+    "warranty": [
+     "read FAIL no matching HTML value"
+    ]
+   },
+   "spec_source": {
+    "source": "linked_spec_sheet_unproven",
+    "url": "https://cdn.currentlighting.com/site/specsheet/EVO_OLP3241_EAP1_AreaSiteLuminaire.pdf"
+   }
+  },
+  {
+   "url": "https://www.led.com/evolve-town-country/319409",
+   "variant": "series",
+   "children_kind": null,
+   "fields": {
+    "name": [
+     "Evolve® Town & Country"
+    ],
+    "brand": [
+     "Evolve"
+    ],
+    "sku": [
+     "EPTT"
+    ],
+    "description": [
+     "The Evolve® EPTT Series LED Post Top - Town & Country offers energy efficiency, improved uniformity, and high quality of light with a classic open or refractor style."
+    ],
+    "category": [
+     "Decorative Post Top"
+    ],
+    "image": [
+     "https://cdn.currentlighting.com/site/prodimage1200/EVO_EPTT03_Primary_Traditional_Carriage_1200.jpg",
+     "https://cdn.currentlighting.com/site/prodimage1200/EVO_EPTT03_Traditional_Refractor_1200.jpg",
+     "https://cdn.currentlighting.com/site/prodimage1200/EVO_EPTT03_Traditional_no_Refractor_1200.jpg",
+     "https://cdn.currentlighting.com/site/prodimage1200/EVO_EPTT03_Primary_Carriage_no_Refractor_1200.jpg",
+     "https://cdn.currentlighting.com/site/prodimage1200/EVO_EPTT03_Carriage_Refractor_1200.jpg"
+    ],
+    "specs": [
+     "Voltage Offering 120-277 V",
+     "Lumen Range 2,400 - 10,200lm",
+     "CCT Offering 2700 K, \n                                      3000 K, \n                                      4000 K",
+     "CRI Offering 70",
+     "Mounting Options Post Top: 2-3/8 to 3-inch (60-76mm) OD vertical tenon",
+     "Wattage Range 25 - 80 W",
+     "Efficacy Range 102 - 152 LPW",
+     "Color Offering Black, \n                                      Dark Bronze, \n                                      RAL and custom colors available",
+     "Optics & Distributions Symmetric, \n                                      Symmetric HO, \n                                      Asymmetric, \n                                      Asymmetric HO",
+     "Controls & Sensors Shorting Cap or Photo-electric sensors (PE) available for all voltages, \n                                      LightGrid+™ Compatible, \n                                      Standard (0-10V) dimming with Dali Optional",
+     "Certifications UL, \n                                      cUL, \n                                      IDA, \n                                      DLC Standard, \n                                      FCC",
+     "Ratings Wet, \n                                      BAA, \n                                      RoHS, \n                                      IP65, \n                                      TAA, \n                                      BABA",
+     "Operating Temp -40 to 50 °C",
+     "Warranty 5 year limited warranty"
+    ],
+    "spec_sheet": [
+     "https://cdn.currentlighting.com/site/specsheet/OLP3261_Evolve_EPTT_Gen_03_LED_Town_and_Country.pdf",
+     "https://cdn.currentlighting.com/site/specsheet/OLP3210-Evolve-EPTT-Gen02-LED-Town-and-Country.pdf"
+    ],
+    "installation": [
+     "https://cdn.currentlighting.com/site/installationmanuals/GEH6067-Evolve-EPTT-Town-and-Country-LED-Post-Top-Installation-Guide.pdf"
+    ],
+    "catalog": [
+     "https://cdn.currentlighting.com/site/brochure/EVO_OLP3259_EPTT3_bro.pdf",
+     "https://cdn.currentlighting.com/site/brochure/CTRL046-LightGrid-Brochure.pdf",
+     "https://cdn.currentlighting.com/site/brochure/OLP3189-Poles-and-Brackets-Portfolio-Brochure.pdf",
+     "https://cdn.currentlighting.com/site/brochure/OLP3186-Current-Evolve-Outdoor-Fixtures-Brochure.pdf"
+    ],
+    "drawing_cad": [],
+    "ies": [
+     "https://cdn.currentlighting.com/raw/upload/site/ies/EPTT03-Town_and_Country_with_Shielding.zip",
+     "https://cdn.currentlighting.com/raw/upload/site/ies/EPTT03-Town_and_Country.zip",
+     "https://cdn.currentlighting.com/raw/upload/site/ies/EPTT02_EVOLVE_TOWN_and_COUNTRY.zip",
+     "https://cdn.currentlighting.com/raw/upload/site/ies/EPTT02_EVOLVE_TOWN_and_COUNTRY_with_Shielding.zip"
+    ],
+    "warranty": [
+     "https://cdn.currentlighting.com/site/warranty/OLP3254-Evolve-Pole-Limited-Warranty.pdf",
+     "https://cdn.currentlighting.com/site/warranty/OLP3110-Evolve-LED-Luminaire-Limited-Warranty.pdf"
+    ]
+   },
+   "trace": {
+    "name": [
+     "read ok"
+    ],
+    "brand": [
+     "read ok"
+    ],
+    "sku": [
+     "read ok"
+    ],
+    "description": [
+     "read ok"
+    ],
+    "category": [
+     "read ok"
+    ],
+    "image": [
+     "read ok"
+    ],
+    "specs": [
+     "read ok"
+    ],
+    "spec_sheet": [
+     "read ok"
+    ],
+    "installation": [
+     "read ok"
+    ],
+    "catalog": [
+     "read ok"
+    ],
+    "drawing_cad": [
+     "read FAIL no matching HTML value"
+    ],
+    "ies": [
+     "read ok"
+    ],
+    "warranty": [
+     "read ok"
+    ]
+   },
+   "spec_source": {
+    "source": "linked_spec_sheet_unproven",
+    "url": "https://cdn.currentlighting.com/site/specsheet/OLP3261_Evolve_EPTT_Gen_03_LED_Town_and_Country.pdf"
+   }
+  },
+  {
+   "url": "https://www.led.com/evolve-canopy-led-soffit/319451",
+   "variant": "series",
+   "children_kind": null,
+   "fields": {
+    "name": [
+     "Evolve® ECLS"
+    ],
+    "brand": [
+     "Evolve"
+    ],
+    "sku": [
+     "ECLS"
+    ],
+    "description": [
+     "The ECLS offers energy efficiency and quality of light in a sleek low-profile look and style. Ideal for closed ceiling, drive thru and sidewalk applications."
+    ],
+    "category": [
+     "Canopy & Garage"
+    ],
+    "image": [
+     "https://cdn.currentlighting.com/site/prodimage1200/ECLS_Main_Image_1_1200.jpg",
+     "https://cdn.currentlighting.com/site/prodimage1200/ECLS_Top_View_1_1200.jpg",
+     "https://cdn.currentlighting.com/site/prodimage1200/ECLS_Side_View_1_1200.jpg",
+     "https://cdn.currentlighting.com/site/prodimage1200/ECLS_Bottom_View_3_1200.jpg",
+     "https://cdn.currentlighting.com/site/prodimage1200/ECLS_Bottom_View_1_1200.jpg"
+    ],
+    "specs": [
+     "Product Technology Daintree®",
+     "Voltage Offering 120-277 V, \n                                      347 V",
+     "Lumen Range 3,600 - 7,100lm",
+     "CCT Offering 3000 K, \n                                      4000 K, \n                                      5000 K",
+     "CRI Offering 70",
+     "Mounting Options Surface Mount, \n                                      Ceiling Mount, \n                                      Recessed, \n                                      Pendant Mount, \n                                      J-Box Mount",
+     "Wattage Range 29 - 58 W",
+     "Efficacy Range 119 - 138 LPW",
+     "Color Offering White, \n                                      Black, \n                                      Dark Bronze",
+     "Optics & Distributions Type V",
+     "Controls & Sensors Integral Sensor, \n                                      Daintree Integral Sensor",
+     "Certifications UL, \n                                      cUL, \n                                      DLC Standard, \n                                      Title 24, \n                                      FCC",
+     "Ratings Wet, \n                                      BAA, \n                                      RoHS, \n                                      IP65, \n                                      BABA, \n                                      TAA",
+     "Operating Temp -40 to 50 °C",
+     "Lumen Maintenance Rating L92 @ 60,000 hours",
+     "Warranty 5 year limited warranty"
+    ],
+    "spec_sheet": [
+     "https://cdn.currentlighting.com/site/specsheet/OLP3206-Evolve-Surge-Protection-Device-Spec-Sheet.pdf",
+     "https://cdn.currentlighting.com/site/specsheet/OLP3136-Evolve-ECLS-LED-Canopy-Soffit-Spec-Sheet.pdf"
+    ],
+    "installation": [
+     "https://cdn.currentlighting.com/site/installationmanuals/GEH6068-LED-Evolve-ECLS-CanopyLight-InstallGuide-EN.pdf",
+     "https://cdn.currentlighting.com/site/installationmanuals/GEH6068-LED-Evolve-ECLS-CanopyLight-InstallGuide-EngFrSp.pdf"
+    ],
+    "catalog": [
+     "https://cdn.currentlighting.com/site/brochure/OLP3186-Current-Evolve-Outdoor-Fixtures-Brochure.pdf"
+    ],
+    "drawing_cad": [],
+    "ies": [
+     "https://cdn.currentlighting.com/raw/upload/site/ies/ECLS01-EVOLVE-IES-Files.zip"
+    ],
+    "warranty": [
+     "https://cdn.currentlighting.com/site/warranty/OLP3254-Evolve-Pole-Limited-Warranty.pdf",
+     "https://cdn.currentlighting.com/site/warranty/OLP3110-Evolve-LED-Luminaire-Limited-Warranty.pdf"
+    ]
+   },
+   "trace": {
+    "name": [
+     "read ok"
+    ],
+    "brand": [
+     "read ok"
+    ],
+    "sku": [
+     "read ok"
+    ],
+    "description": [
+     "read ok"
+    ],
+    "category": [
+     "read ok"
+    ],
+    "image": [
+     "read ok"
+    ],
+    "specs": [
+     "read ok"
+    ],
+    "spec_sheet": [
+     "read ok"
+    ],
+    "installation": [
+     "read ok"
+    ],
+    "catalog": [
+     "read ok"
+    ],
+    "drawing_cad": [
+     "read FAIL no matching HTML value"
+    ],
+    "ies": [
+     "read ok"
+    ],
+    "warranty": [
+     "read ok"
+    ]
+   },
+   "spec_source": {
+    "source": "linked_spec_sheet_unproven",
+    "url": "https://cdn.currentlighting.com/site/specsheet/OLP3206-Evolve-Surge-Protection-Device-Spec-Sheet.pdf"
+   }
+  },
+  {
+   "url": "https://www.led.com/evolve-led-series-wall-pack/319287",
+   "variant": "series",
+   "children_kind": null,
+   "fields": {
+    "name": [
+     "Evolve® EWAS"
+    ],
+    "brand": [
+     "Evolve"
+    ],
+    "sku": [
+     "EWAS"
+    ],
+    "description": [
+     "The EWAS offers significant energy savings in a long-life LED wall pack with multiple optic patterns that make it ideal for replacing 50W to 400W HID fixtures."
+    ],
+    "category": [
+     "Wall Mount"
+    ],
+    "image": [
+     "https://cdn.currentlighting.com/site/prodimage1200/EWAS_Main_Image_1_1200.jpg",
+     "https://cdn.currentlighting.com/site/prodimage1200/EWAS_Top2_1200.jpg",
+     "https://cdn.currentlighting.com/site/prodimage1200/EWAS_Side2_1200.jpg",
+     "https://cdn.currentlighting.com/site/prodimage1200/EWAS_Side_1_1200.jpg",
+     "https://cdn.currentlighting.com/site/prodimage1200/EWAS_Side_1200.jpg",
+     "https://cdn.currentlighting.com/site/prodimage1200/EWAS_Top_1200.jpg",
+     "https://cdn.currentlighting.com/site/prodimage1200/EWAS_Front_1200.jpg",
+     "https://cdn.currentlighting.com/site/prodimage1200/EWAS_Main2_1200.jpg",
+     "https://cdn.currentlighting.com/site/prodimage1200/EWAS_Back2_1200.jpg"
+    ],
+    "specs": [
+     "Product Technology Daintree®",
+     "Voltage Offering 120-277 V, \n                                      347-480 V",
+     "Lumen Range 2,900 - 17,300lm",
+     "CCT Offering 3000 K, \n                                      4000 K, \n                                      5000 K",
+     "CRI Offering 70",
+     "Mounting Options Wall Mount, \n                                      Surface Mount, \n                                      J-Box Mount",
+     "Wattage Range 21 - 130 W",
+     "Efficacy Range 126 - 140 LPW",
+     "Color Offering Dark Bronze, \n                                      Black, \n                                      White, \n                                      Gray",
+     "Optics & Distributions Type IV, \n                                      Type III, \n                                      Type II",
+     "Controls & Sensors 0-10V Dimming, \n                                      7-pin PE Receptacle, \n                                      Button PE, \n                                      Integral Sensor, \n                                      Daintree Integral Sensor",
+     "Certifications UL, \n                                      cUL, \n                                      IDA, \n                                      DLC Standard, \n                                      DLC Premium, \n                                      Title 24",
+     "Ratings Wet, \n                                      BAA, \n                                      RoHS, \n                                      IP66, \n                                      TAA, \n                                      BABA",
+     "Operating Temp -40 to 40 °C",
+     "Lumen Maintenance Rating L92 @ 60,000 hours",
+     "Warranty 5 year limited warranty"
+    ],
+    "spec_sheet": [
+     "https://cdn.currentlighting.com/site/specsheet/OLP3206-Evolve-Surge-Protection-Device-Spec-Sheet.pdf",
+     "https://cdn.currentlighting.com/site/specsheet/OLP3165-Evolve-EWAS-LED-Wall-Pack-Specsheet.pdf"
+    ],
+    "installation": [
+     "https://cdn.currentlighting.com/site/installationmanuals/99008195-LED-Evolve-EWAS-Wall-Pack-EN-FR-SP-InstallationGuide.pdf"
+    ],
+    "catalog": [
+     "https://cdn.currentlighting.com/site/brochure/CTRL046-LightGrid-Brochure.pdf",
+     "https://cdn.currentlighting.com/site/brochure/VERT057-Current-Industrial-Lighting-Vertical-eBook.pdf",
+     "https://cdn.currentlighting.com/site/brochure/OLP3186-Current-Evolve-Outdoor-Fixtures-Brochure.pdf",
+     "https://cdn.currentlighting.com/site/brochure/OLP3130-LED-Evolve-Roadway-EAL-EWL-CompanionBrochure.pdf",
+     "https://cdn.currentlighting.com/site/brochure/DT134-Current-Daintree-Wireless-Controls-Fixtures-Brochure.pdf"
+    ],
+    "drawing_cad": [],
+    "ies": [
+     "https://cdn.currentlighting.com/raw/upload/site/ies/EWAS-EVOLVE-LA-Archivos-IES.zip",
+     "https://cdn.currentlighting.com/raw/upload/site/ies/EWAS-EVOLVE-IES-Files.zip",
+     "https://cdn.currentlighting.com/raw/upload/site/ies/EVOLVE-EWAS-WALLPACK-IES-FILES.zip"
+    ],
+    "warranty": [
+     "https://cdn.currentlighting.com/site/warranty/OLP3254-Evolve-Pole-Limited-Warranty.pdf",
+     "https://cdn.currentlighting.com/site/warranty/OLP3110-Evolve-LED-Luminaire-Limited-Warranty.pdf"
+    ]
+   },
+   "trace": {
+    "name": [
+     "read ok"
+    ],
+    "brand": [
+     "read ok"
+    ],
+    "sku": [
+     "read ok"
+    ],
+    "description": [
+     "read ok"
+    ],
+    "category": [
+     "read ok"
+    ],
+    "image": [
+     "read ok"
+    ],
+    "specs": [
+     "read ok"
+    ],
+    "spec_sheet": [
+     "read ok"
+    ],
+    "installation": [
+     "read ok"
+    ],
+    "catalog": [
+     "read ok"
+    ],
+    "drawing_cad": [
+     "read FAIL no matching HTML value"
+    ],
+    "ies": [
+     "read ok"
+    ],
+    "warranty": [
+     "read ok"
+    ]
+   },
+   "spec_source": {
+    "source": "linked_spec_sheet_unproven",
+    "url": "https://cdn.currentlighting.com/site/specsheet/OLP3206-Evolve-Surge-Protection-Device-Spec-Sheet.pdf"
+   }
+  }
+ ]
+}

@@ -1,0 +1,22 @@
+{
+ "recipe": "manufacturers/jescolighting.com/03_survey/output/www.jescolighting.com.json",
+ "sample": 40,
+ "page_type": "server_html",
+ "fields": {
+  "sku": "1/40 partial",
+  "name": "3/40 partial",
+  "category": "40/40 proven",
+  "image": "40/40 proven",
+  "specs": "0/40 not_found_on_sample",
+  "spec_sheet": "26/40 partial",
+  "installation": "17/40 partial",
+  "manual": "0/40 not_found_on_sample",
+  "drawing_cad": "1/40 partial",
+  "certificate": "0/40 not_found_on_sample",
+  "sds": "0/40 not_found_on_sample",
+  "catalog": "6/40 partial",
+  "lifecycle": "0/40 not_found_on_sample",
+  "children": "2/40 partial",
+  "etim": "0/40 not_found_on_sample"
+ }
+}

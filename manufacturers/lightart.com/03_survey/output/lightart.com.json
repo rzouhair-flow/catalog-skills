@@ -1,0 +1,422 @@
+{
+  "site": "https://lightart.com",
+  "surveyed": "2026-12-11",
+  "sample_size": 30,
+  "fetch_failures": {},
+  "product_url_marker": "/product/",
+  "page_kinds": {
+    "product": 30
+  },
+  "not_product_pages": {},
+  "family_pages": {
+    "count": 2,
+    "of": 30,
+    "examples": {
+      "https://lightart.com/product/five-x-pivot-circular-03-lighting": {
+        "why": "children listed on page",
+        "how": "parts table (child_links)"
+      },
+      "https://lightart.com/product/clear-coil-m6": {
+        "why": "children listed on page",
+        "how": "parts table (child_links)"
+      }
+    }
+  },
+  "page_type": "static_html",
+  "document_sections_seen": [
+    "Spectrum Sconce"
+  ],
+  "site_furniture_documents": [
+    "https://s3.us-west-2.amazonaws.com/lightart-web-live/resources/LightArt-Terms-Warranty-9-5-2023.pdf"
+  ],
+  "site_furniture_routes": [
+    {
+      "field": "category",
+      "how": "BreadcrumbList",
+      "value": "Homepage"
+    }
+  ],
+  "fields": {
+    "sku": {
+      "routes": [
+        {
+          "type": "css",
+          "how": "product-action-block@entry-sku",
+          "proof": "5/5 hand",
+          "status": "proven",
+          "examples": [
+            {
+              "page": "https://lightart.com/product/radielle-candlestick",
+              "value": "COL-RAD-CAND"
+            },
+            {
+              "page": "https://lightart.com/product/clear-coil-m6",
+              "value": "COL-COIL-PENM"
+            },
+            {
+              "page": "https://lightart.com/product/ribbon-drum",
+              "value": "ART-RIBB-DRUM"
+            }
+          ],
+          "hand_added": "agent 03, read from page HTML (curl)"
+        }
+      ],
+      "coverage": "0/30",
+      "status": "proven",
+      "browser_instructions": "Attribute entry-sku on the <product-action-block> element (the Configure / quote action block next to the gallery). One series code per configurable product page.",
+      "verify": "equals the code printed on the page heading or spec table, not a page id",
+      "pitfalls": [
+        "Series code of a configurable product (e.g. COL-RAD-CAND), not an orderable part number; orderable codes come only from the /configure page (not opened: quote form).",
+        "Finish codes under Available Stock Materials (OBS, SLA, PEW...) are finish options, not SKUs."
+      ],
+      "not_available_when": "",
+      "sku_kind": "series"
+    },
+    "name": {
+      "routes": [
+        {
+          "type": "css",
+          "how": "h1",
+          "proof": "30/30",
+          "status": "proven",
+          "examples": [
+            {
+              "page": "https://lightart.com/product/la2-essentials-x-fixture-lighting",
+              "value": "LA2 Essentials X"
+            },
+            {
+              "page": "https://lightart.com/product/radielle-candlestick",
+              "value": "Radielle Candlestick"
+            },
+            {
+              "page": "https://lightart.com/product/ribbon-drum",
+              "value": "Ribbon Drum"
+            }
+          ]
+        }
+      ],
+      "coverage": "30/30",
+      "status": "proven",
+      "browser_instructions": "",
+      "verify": "value present and belongs to this product",
+      "pitfalls": [],
+      "not_available_when": ""
+    },
+    "category": {
+      "routes": [
+        {
+          "type": "json_ld",
+          "how": "BreadcrumbList",
+          "proof": "30/30",
+          "status": "site_furniture",
+          "examples": [
+            {
+              "page": "https://lightart.com/product/la2-essentials-x-fixture-lighting",
+              "value": "Homepage > LA2 Essentials X"
+            },
+            {
+              "page": "https://lightart.com/product/radielle-candlestick",
+              "value": "Homepage > Radielle Candlestick"
+            },
+            {
+              "page": "https://lightart.com/product/ribbon-drum",
+              "value": "Homepage > Ribbon Drum"
+            }
+          ],
+          "why": "same value on 30/30 products: Homepage"
+        },
+        {
+          "type": "css",
+          "how": "h2.gallery-subtitle",
+          "proof": "5/5 hand",
+          "status": "proven",
+          "examples": [
+            {
+              "page": "https://lightart.com/product/radielle-candlestick",
+              "value": "Radielle"
+            },
+            {
+              "page": "https://lightart.com/product/somari-stack",
+              "value": "Somari"
+            },
+            {
+              "page": "https://lightart.com/product/ribbon-drum",
+              "value": "Artisan"
+            }
+          ],
+          "hand_added": "agent 03: family subtitle under the h1; JSON-LD breadcrumb is Homepage > name (furniture)"
+        }
+      ],
+      "coverage": "0/30",
+      "status": "proven",
+      "browser_instructions": "",
+      "verify": "family subtitle under the product h1",
+      "pitfalls": [],
+      "not_available_when": ""
+    },
+    "image": {
+      "routes": [
+        {
+          "type": "css",
+          "how": "meta[property=\"og:image\"]@content",
+          "proof": "30/30",
+          "status": "proven",
+          "examples": [
+            {
+              "page": "https://lightart.com/product/la2-essentials-x-fixture-lighting",
+              "value": "https://s3.us-west-2.amazonaws.com/lightart-web-live/products/LA2/_1200x630_crop_center-center_82_none/3form-lightart-essentials-cundari-toronto-ontario_Cropped"
+            },
+            {
+              "page": "https://lightart.com/product/radielle-candlestick",
+              "value": "https://s3.us-west-2.amazonaws.com/lightart-web-live/uncategorized/_1200x630_crop_center-center_82_none/102726-lightart-radielle-product-photography-candlestick"
+            },
+            {
+              "page": "https://lightart.com/product/ribbon-drum",
+              "value": "https://s3.us-west-2.amazonaws.com/lightart-web-live/products/_1200x630_crop_center-center_82_none/3FORM_LIGHTART_DRUMS-2.JPG?mtime=1621888383"
+            }
+          ]
+        }
+      ],
+      "coverage": "30/30",
+      "status": "proven",
+      "browser_instructions": "",
+      "verify": "a product photo URL, not a logo or placeholder",
+      "pitfalls": [],
+      "not_available_when": ""
+    },
+    "specs": {
+      "routes": [],
+      "coverage": "2/30",
+      "status": "not published",
+      "browser_instructions": "",
+      "verify": "value present and belongs to this product",
+      "pitfalls": [],
+      "not_available_when": "No spec table on product pages: Product Details is prose, Available Sizes lists dimensions; technical data lives in the Spec Sheet PDF. The survey route div.wysiwyg.content-grid-text is empty image-caption divs (somari-stack 60 empty divs)."
+    },
+    "spec_sheet": {
+      "routes": [
+        {
+          "type": "css",
+          "how": "a[href] document link",
+          "proof": "26/30",
+          "status": "partial",
+          "examples": [
+            {
+              "page": "https://lightart.com/product/la2-essentials-x-fixture-lighting",
+              "value": "https://s3.us-west-2.amazonaws.com/lightart-web-live/resources/070726-lightart-la2-essentials-x-spec-sheet.pdf"
+            },
+            {
+              "page": "https://lightart.com/product/radielle-candlestick",
+              "value": "https://s3.us-west-2.amazonaws.com/lightart-web-live/resources/102626-lightart-radielle-candlestick-spec-sheet_2026-10-26-193110_rbtn.pdf"
+            },
+            {
+              "page": "https://lightart.com/product/ribbon-drum",
+              "value": "https://s3.us-west-2.amazonaws.com/lightart-web-live/resources/LightArt-Ribbon-Drum-Spec.pdf"
+            }
+          ],
+          "label_variants": [
+            "Download pdf"
+          ]
+        }
+      ],
+      "coverage": "26/30",
+      "status": "partial",
+      "browser_instructions": "Section \"Available Resources\" (h5) under Product Details: list item labelled \"Spec Sheet\" with a \"Download pdf\" link (S3 lightart-web-live/resources/...spec-sheet...pdf).",
+      "verify": "the PDF prints this product's code on a row with ratings (spec_resolve matcher); a family sheet must list this code",
+      "pitfalls": [],
+      "not_available_when": "Some Artisan pages list no Spec Sheet item (winter-pendant, crinoline-drum: 2/20 unseen); no fallback on the page."
+    },
+    "installation": {
+      "routes": [
+        {
+          "type": "css",
+          "how": "a[href] document link",
+          "proof": "21/30",
+          "status": "partial",
+          "examples": [
+            {
+              "page": "https://lightart.com/product/la2-essentials-x-fixture-lighting",
+              "value": "https://s3.us-west-2.amazonaws.com/lightart-web-live/resources/X-Fixture.pdf"
+            },
+            {
+              "page": "https://lightart.com/product/radielle-candlestick",
+              "value": "https://s3.us-west-2.amazonaws.com/lightart-web-live/resources/RADIELLE-INSTALL-INSTRUCTION-GUIDE_10-27-2026.pdf"
+            },
+            {
+              "page": "https://lightart.com/product/contour-chamfer-pendant-lighting",
+              "value": "https://s3.us-west-2.amazonaws.com/lightart-web-live/resources/LIGHTART-SHALLOW-CANOPY-ONE-CABLE.pdf"
+            }
+          ],
+          "label_variants": [
+            "Download pdf",
+            "Download zip",
+            "Download PDF"
+          ]
+        }
+      ],
+      "coverage": "21/30",
+      "status": "partial",
+      "browser_instructions": "Available Resources item labelled \"Installation Instructions\" (Download pdf).",
+      "verify": "value present and belongs to this product",
+      "pitfalls": [],
+      "not_available_when": "Not listed on ~35% of pages (Artisan, Five X); not published there."
+    },
+    "manual": {
+      "routes": [],
+      "coverage": "0/30",
+      "status": "not_found_on_sample",
+      "browser_instructions": "",
+      "verify": "value present and belongs to this product",
+      "pitfalls": [],
+      "not_available_when": ""
+    },
+    "drawing_cad": {
+      "routes": [
+        {
+          "type": "css",
+          "how": "a[href] document link",
+          "proof": "23/30",
+          "status": "partial",
+          "examples": [
+            {
+              "page": "https://lightart.com/product/la2-essentials-x-fixture-lighting",
+              "value": "https://s3.us-west-2.amazonaws.com/lightart-web-live/resources/LA2-X.rfa.zip"
+            },
+            {
+              "page": "https://lightart.com/product/radielle-candlestick",
+              "value": "https://s3.us-west-2.amazonaws.com/lightart-web-live/resources/Candlestick-Revit.zip"
+            },
+            {
+              "page": "https://lightart.com/product/contour-chamfer-pendant-lighting",
+              "value": "https://s3.us-west-2.amazonaws.com/lightart-web-live/resources/Contour-Chamfer.zip"
+            }
+          ],
+          "label_variants": [
+            "Download zip"
+          ]
+        }
+      ],
+      "coverage": "23/30",
+      "status": "partial",
+      "browser_instructions": "Available Resources items labelled \"Revit\" / \"SketchUp\" (Download zip).",
+      "verify": "value present and belongs to this product",
+      "pitfalls": [],
+      "not_available_when": "Not listed on ~25% of pages (Artisan, Somari)."
+    },
+    "certificate": {
+      "routes": [],
+      "coverage": "0/30",
+      "status": "not_found_on_sample",
+      "browser_instructions": "",
+      "verify": "value present and belongs to this product",
+      "pitfalls": [],
+      "not_available_when": ""
+    },
+    "sds": {
+      "routes": [],
+      "coverage": "0/30",
+      "status": "not_found_on_sample",
+      "browser_instructions": "",
+      "verify": "value present and belongs to this product",
+      "pitfalls": [],
+      "not_available_when": ""
+    },
+    "catalog": {
+      "routes": [
+        {
+          "type": "css",
+          "how": "a[href] document link",
+          "proof": "29/30",
+          "status": "proven",
+          "examples": [
+            {
+              "page": "https://lightart.com/product/la2-essentials-x-fixture-lighting",
+              "value": "https://s3.us-west-2.amazonaws.com/lightart-web-live/resources/Essentials-brochure-digitalversion.pdf"
+            },
+            {
+              "page": "https://lightart.com/product/radielle-candlestick",
+              "value": "https://s3.us-west-2.amazonaws.com/lightart-web-live/resources/103026-lightart-radielle-brochure-digita-l.pdf"
+            },
+            {
+              "page": "https://lightart.com/product/ribbon-drum",
+              "value": "https://s3.us-west-2.amazonaws.com/lightart-web-live/resources/LightArt-Artisan_Postcard_digital.pdf"
+            }
+          ],
+          "label_variants": [
+            "Download pdf"
+          ]
+        }
+      ],
+      "coverage": "29/30",
+      "status": "proven",
+      "browser_instructions": "",
+      "verify": "value present and belongs to this product",
+      "pitfalls": [],
+      "not_available_when": ""
+    },
+    "lifecycle": {
+      "routes": [],
+      "coverage": "0/30",
+      "status": "not_found_on_sample",
+      "browser_instructions": "",
+      "verify": "value present and belongs to this product",
+      "pitfalls": [],
+      "not_available_when": ""
+    },
+    "children": {
+      "routes": [],
+      "coverage": "6/30",
+      "status": "not published",
+      "browser_instructions": "",
+      "verify": "every child code has its own row/page (family_explode)",
+      "pitfalls": [],
+      "not_available_when": "Each product page is one configurable product; the child_links the survey saw are the \"Related Products\" cards (sibling products, e.g. clear-coil-m6 -> m2..m5), not children. Sizes are listed as text under Available Sizes."
+    },
+    "etim": {
+      "routes": [],
+      "coverage": "0/30",
+      "status": "not_found_on_sample",
+      "browser_instructions": "",
+      "verify": "value present and belongs to this product",
+      "pitfalls": [],
+      "not_available_when": ""
+    }
+  },
+  "rules": [
+    "Never compose or guess a URL: every value comes from a listed route or the browser instructions.",
+    "A route below 90% of the sample is partial: try the next route, then the browser instructions, then record not_available_when."
+  ],
+  "sample_urls": [
+    "https://lightart.com/product/la2-essentials-x-fixture-lighting",
+    "https://lightart.com/product/radielle-candlestick",
+    "https://lightart.com/product/ribbon-drum",
+    "https://lightart.com/product/dahlia-pendant-artisan-lighting",
+    "https://lightart.com/product/contour-chamfer-pendant-lighting",
+    "https://lightart.com/product/la2-essentials-two-box-lighting",
+    "https://lightart.com/product/cherry-blossom-pendant-artisan-pendant-lighting-fixture",
+    "https://lightart.com/product/five-x-pivot-circular-03-lighting",
+    "https://lightart.com/product/acoustic-ring-lighting",
+    "https://lightart.com/product/acoustic-baffle",
+    "https://lightart.com/product/five-x-plot-table-lamp-lighting",
+    "https://lightart.com/product/rectangle-hollow-lighting-small",
+    "https://lightart.com/product/coil-sea-foam",
+    "https://lightart.com/product/elements-chandelier-lighting",
+    "https://lightart.com/product/trapezoid-ceiling-tile-s",
+    "https://lightart.com/product/static-links",
+    "https://lightart.com/product/square-sconce-lighting",
+    "https://lightart.com/product/rectangle-ceiling-tile-s",
+    "https://lightart.com/product/snowdrop-pendant-artisan-pendant-lighting-fixture",
+    "https://lightart.com/product/circle-hollow-lighting",
+    "https://lightart.com/product/somari-stack",
+    "https://lightart.com/product/autumn-pendant-artisan-pendant-lighting-fixture",
+    "https://lightart.com/product/half-round-sconce-lighting",
+    "https://lightart.com/product/blossom-pendant-artisan-lighting",
+    "https://lightart.com/product/acoustic-trellis-modular-lighting",
+    "https://lightart.com/product/i-o-drum-fixture-lighting",
+    "https://lightart.com/product/foxglove-pendant-artisan-pendant-lighting-fixture",
+    "https://lightart.com/product/clear-coil-m6",
+    "https://lightart.com/product/acoustic-static-lighting-unlit-",
+    "https://lightart.com/product/contour-bevel-pendant-lighting"
+  ],
+  "page_type_note": "survey said js_app_shell; every field route reads from the plain-HTTP HTML (agent 03)"
+}

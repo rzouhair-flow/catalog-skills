@@ -1,0 +1,3 @@
+pass sample 33 pages (probe + batch 000 on fixed proxy): fetch_failures none, server_html (WordPress; fetch of rise/f080, lumium/carbon-0, soraa-vivid-par30l = loaded trov-l50-wash structure: h1, meta description, og:image, labelled /spec-download-files/ links).
+walk-through: name = h1; description = meta description (og:description); image = og:image, else first /assets/uploads/YYYY/MM/ img (OIO pages); sku = not on pages (Soraa LM79 file names are ordering codes -> models); docs = <a href=/spec-download-files/products/<line>/<product>/<type>/...> with the folder giving the type (spec-sheets, installation-guides, ies-files, LM79, energy-labels, cad-drawings, revit, compatibility, marketing-materials).
+OIO Bar and OIO Line: documents "Coming soon" (page_only).

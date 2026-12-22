@@ -1,0 +1,15 @@
+{
+ "checked": 30,
+ "fetch_failures": {},
+ "fields": {
+  "sku": "22/30",
+  "name": "30/30",
+  "image": "30/30",
+  "specs": "30/30",
+  "spec_sheet": "29/30",
+  "installation": "30/30",
+  "drawing_cad": "30/30",
+  "catalog": "12/30",
+  "configurator": "30/30"
+ }
+}

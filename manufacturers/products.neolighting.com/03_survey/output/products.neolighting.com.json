@@ -1,0 +1,308 @@
+{
+  "site": "https://products.neolighting.com",
+  "surveyed": "2026-12-11",
+  "sample_size": 30,
+  "fetch_failures": {},
+  "product_url_marker": "",
+  "page_kinds": {
+    "product": 30
+  },
+  "not_product_pages": {
+    "https://products.neolighting.com/led-luminaire-details?f=PHS_MX-EYP-TA-SH-CSH-MX-EYP-TFR-CG1": "other",
+    "https://products.neolighting.com/led-luminaire-details?f=NUR_3069002": "other",
+    "https://products.neolighting.com/led-luminaire-details?f=PHS_EYP-MTA-R-CCH": "other",
+    "https://products.neolighting.com/led-luminaire-details?f=PHS_NA-EYP-TA-R-CDP-NA-EYP-TFB-CG1": "other",
+    "https://products.neolighting.com/led-luminaire-details?f=PHS_NA-EYP-MTA-SH-CDP": "other",
+    "https://products.neolighting.com/led-luminaire-details?f=PHS_MX-EYP-TA-R-CDCH-MX-EYP-TFR-CG2": "other",
+    "https://products.neolighting.com/led-luminaire-details?f=PHS_EYP-TA-SH-CDP-EYP-TFB-CG1": "other",
+    "https://products.neolighting.com/led-luminaire-details?f=PHS_NA-EYP-MTA-DP-CR": "other",
+    "https://products.neolighting.com/led-luminaire-details?f=PHS_MX-EYP-MCF-DP-CDP": "other",
+    "https://products.neolighting.com/led-luminaire-details?f=PHS_EY-RSQA": "other",
+    "https://products.neolighting.com/led-luminaire-details?f=PHS_NA-EYP-TA-DP-CR-NA-EYP-TFR-CG1": "other",
+    "https://products.neolighting.com/led-luminaire-details?f=NUR_US-3046014": "other",
+    "https://products.neolighting.com/led-luminaire-details?f=PHS_EYP-TA-DP-CCH-EYP-TFR-CG2": "other",
+    "https://products.neolighting.com/led-luminaire-details?f=NUR_US-3046015": "other",
+    "https://products.neolighting.com/led-luminaire-details?f=NUR_US-3031026": "other",
+    "https://products.neolighting.com/led-luminaire-details?f=PHS_EYP-MCF-R-CDP": "other",
+    "https://products.neolighting.com/led-luminaire-details?f=PHS_NA-EYP-TF-DP-CR-NA-EYP-TFB-CG1": "other",
+    "https://products.neolighting.com/led-luminaire-details?f=NUR_US-3046027": "other",
+    "https://products.neolighting.com/led-luminaire-details?f=PHS_EYP-TF-DP-CCH-EYP-TFR-CG2": "other",
+    "https://products.neolighting.com/led-luminaire-details?f=NUR_US-3032002": "other",
+    "https://products.neolighting.com/led-luminaire-details?f=NUR_US-3031004": "other",
+    "https://products.neolighting.com/led-luminaire-details?f=PHS_EYP-TW-LG-EYP-TFB-CG1": "other",
+    "https://products.neolighting.com/led-luminaire-details?f=PHS_NA-EYP-MCF-R-CDP": "other",
+    "https://products.neolighting.com/led-luminaire-details?f=NUR_US-3032004": "other",
+    "https://products.neolighting.com/led-luminaire-details?f=PHS_MX-EYP-MCA-SH-CR": "other",
+    "https://products.neolighting.com/led-luminaire-details?f=PHS_MX-EYP-TF-R-CDCH-MX-EYP-TFR-CG2": "other",
+    "https://products.neolighting.com/led-luminaire-details?f=PHS_EYP-TF-DP-CR-EYP-TFR-CG1": "other",
+    "https://products.neolighting.com/led-luminaire-details?f=PHS_EE-SQA": "other",
+    "https://products.neolighting.com/led-luminaire-details?f=PHS_NA-EYP-TF-R-CR-NA-EYP-TFB-CG1": "other",
+    "https://products.neolighting.com/led-luminaire-details?f=PHS_NA-EE-MTA": "other"
+  },
+  "family_pages": {
+    "count": 0,
+    "of": 0,
+    "examples": {}
+  },
+  "page_type": "js_rendered",
+  "document_sections_seen": [],
+  "site_furniture_documents": [],
+  "site_furniture_routes": [],
+  "fields": {
+    "sku": {
+      "routes": [
+        {
+          "type": "css",
+          "how": "#content li.heading-sku span.heading-sku-txt",
+          "proof": "",
+          "status": "partial",
+          "examples": [],
+          "hand": true
+        }
+      ],
+      "coverage": "27/30",
+      "status": "partial",
+      "browser_instructions": "Configurator box under SPECIFICATIONS: line after \"Product no\" / \"SKU CONFIGURATOR\" heading (li.heading-sku), e.g. US7102 (F-L), US 3013003 (Nuura), EY-RA (PHOS family code). PHOS pages are a configurator: the printed code is the family/series code, full code = selections.",
+      "verify": "value present and belongs to this product",
+      "pitfalls": [
+        "PHOS: series code (EY-RA), not an orderable code",
+        "F-L: page can list several Product no rows; heading shows the first"
+      ],
+      "not_available_when": "PHOS 99/360 and Nuura 26/164 pages print no heading code (configurator with no default selection)",
+      "sku_kind": "mixed: item number (F-L, Nuura, NEO Poles), series (PHOS)"
+    },
+    "name": {
+      "routes": [
+        {
+          "type": "css",
+          "how": "#content .name-p .txt",
+          "proof": "",
+          "status": "proven",
+          "examples": [],
+          "hand": true
+        }
+      ],
+      "coverage": "30/30",
+      "status": "proven",
+      "browser_instructions": "Top-left title block: category line (small) then the product name (and for Nuura a finish line). Name = the text after the category.",
+      "verify": "value present and belongs to this product",
+      "pitfalls": [
+        "the block starts with the category (div.hybrid-sub-group-name): strip it (playbook extract)"
+      ],
+      "not_available_when": ""
+    },
+    "category": {
+      "routes": [
+        {
+          "type": "css",
+          "how": "#content div.hybrid-sub-group-name",
+          "proof": "",
+          "status": "proven",
+          "examples": [],
+          "hand": true
+        }
+      ],
+      "coverage": "30/30",
+      "status": "proven",
+      "browser_instructions": "Small line above the product name in the title block (e.g. Bollards, Pendants, Downlights)",
+      "verify": "value present and belongs to this product",
+      "pitfalls": [],
+      "not_available_when": ""
+    },
+    "image": {
+      "routes": [
+        {
+          "type": "css",
+          "how": "#content #slidermain-track img, #content .fam-ims img@src",
+          "proof": "",
+          "status": "partial",
+          "examples": [],
+          "hand": true
+        }
+      ],
+      "coverage": "16/30",
+      "status": "partial",
+      "browser_instructions": "Main slider (#slidermain-track) on F-L/Nuura pages, .fam-ims image box on PHOS pages; record the src URL only",
+      "verify": "value present and belongs to this product",
+      "pitfalls": [
+        "/assets/no-image.png placeholder on some F-L pages",
+        "related-family thumbnails (.related-fams-c) are other products"
+      ],
+      "not_available_when": "Nuura 149/164 and NEO Poles 10/10 render no main image in the captured DOM"
+    },
+    "specs": {
+      "routes": [
+        {
+          "type": "css",
+          "how": "#content .fam-design-props-wrapper .design-props",
+          "proof": "",
+          "status": "proven",
+          "examples": [],
+          "hand": true
+        }
+      ],
+      "coverage": "30/30",
+      "status": "proven",
+      "browser_instructions": "SPECIFICATIONS block: label (div.fdp-name) / options (div.fdp-opts) rows: Dimensions, Light Source, CCT, CRI, Watt, Lumens, Optics, Dimming, Voltage, Certificates, Environment, Mounting",
+      "verify": "value present and belongs to this product",
+      "pitfalls": [],
+      "not_available_when": ""
+    },
+    "spec_sheet": {
+      "routes": [
+        {
+          "type": "css",
+          "how": "#content .fam-buttons-top-c a.prod-spec-url[href]",
+          "proof": "",
+          "status": "partial",
+          "examples": [],
+          "hand": true
+        }
+      ],
+      "coverage": "26/30",
+      "status": "partial",
+      "browser_instructions": "Button \"GENERAL SPEC SHEET\" under the title block (a.prod-spec-url). Ignore \"SPEC SHEET\" buttons in \"PRODUCTS FROM SAME FAMILY\" (other products). \"DOWNLOAD VARIANT SPEC SHEET\" has no href (built by the configurator).",
+      "verify": "value present and belongs to this product",
+      "pitfalls": [
+        "F-L sheets are generated on product.focus-lighting.dk (specsheet-pdf?id=N)",
+        "Nuura sheets on presscloud.com"
+      ],
+      "not_available_when": "NEO Poles 10/10 and some PHOS/Nuura pages have no general sheet"
+    },
+    "installation": {
+      "routes": [
+        {
+          "type": "css",
+          "how": "#content .fam-downloads-c a[href*=\"installationsheets\"]",
+          "proof": "",
+          "status": "partial",
+          "examples": [],
+          "hand": true
+        }
+      ],
+      "coverage": "9/30",
+      "status": "partial",
+      "browser_instructions": "DOWNLOADS box (\"DOWNLOAD FILES\" button scrolls there): link \"Installation\" (PHOS, phos.co.uk installationsheets)",
+      "verify": "value present and belongs to this product",
+      "pitfalls": [],
+      "not_available_when": "only PHOS pages (360/563) list an installation sheet; F-L lists Instruction/Maintenance on 3 pages"
+    },
+    "manual": {
+      "routes": [],
+      "coverage": "0/0",
+      "status": "not_published",
+      "browser_instructions": "",
+      "verify": "value present and belongs to this product",
+      "pitfalls": [],
+      "not_available_when": "not on product pages (Certificates row in SPECIFICATIONS is a spec, e.g. UL/CUL)"
+    },
+    "drawing_cad": {
+      "routes": [
+        {
+          "type": "css",
+          "how": "#content .fam-downloads-c a[href$=\".rvt\"]",
+          "proof": "",
+          "status": "partial",
+          "examples": [],
+          "hand": true
+        }
+      ],
+      "coverage": "5/30",
+      "status": "partial",
+      "browser_instructions": "DOWNLOADS box: link \"Revit\" (.rvt on presscloud.com), Nuura pages",
+      "verify": "value present and belongs to this product",
+      "pitfalls": [],
+      "not_available_when": "only Nuura pages (111/164)"
+    },
+    "certificate": {
+      "routes": [],
+      "coverage": "0/0",
+      "status": "not_published",
+      "browser_instructions": "",
+      "verify": "value present and belongs to this product",
+      "pitfalls": [],
+      "not_available_when": "not on product pages (Certificates row in SPECIFICATIONS is a spec, e.g. UL/CUL)"
+    },
+    "sds": {
+      "routes": [],
+      "coverage": "0/0",
+      "status": "not_published",
+      "browser_instructions": "",
+      "verify": "value present and belongs to this product",
+      "pitfalls": [],
+      "not_available_when": "not on product pages (Certificates row in SPECIFICATIONS is a spec, e.g. UL/CUL)"
+    },
+    "catalog": {
+      "routes": [],
+      "coverage": "0/0",
+      "status": "not_published",
+      "browser_instructions": "",
+      "verify": "value present and belongs to this product",
+      "pitfalls": [],
+      "not_available_when": "not on product pages (Certificates row in SPECIFICATIONS is a spec, e.g. UL/CUL)"
+    },
+    "lifecycle": {
+      "routes": [],
+      "coverage": "0/0",
+      "status": "not_published",
+      "browser_instructions": "",
+      "verify": "value present and belongs to this product",
+      "pitfalls": [],
+      "not_available_when": "not on product pages (Certificates row in SPECIFICATIONS is a spec, e.g. UL/CUL)"
+    },
+    "children": {
+      "routes": [],
+      "coverage": "0/0",
+      "status": "not_published",
+      "browser_instructions": "",
+      "verify": "every child code has its own row/page (family_explode)",
+      "pitfalls": [],
+      "not_available_when": "configurator options are selectable, not listed part rows"
+    },
+    "etim": {
+      "routes": [],
+      "coverage": "0/0",
+      "status": "not_published",
+      "browser_instructions": "",
+      "verify": "value present and belongs to this product",
+      "pitfalls": [],
+      "not_available_when": "not on product pages (Certificates row in SPECIFICATIONS is a spec, e.g. UL/CUL)"
+    }
+  },
+  "rules": [
+    "Never compose or guess a URL: every value comes from a listed route or the browser instructions.",
+    "A route below 90% of the sample is partial: try the next route, then the browser instructions, then record not_available_when."
+  ],
+  "sample_urls": [
+    "https://products.neolighting.com/led-luminaire-details?f=FCS_NYX-190-W",
+    "https://products.neolighting.com/led-luminaire-details?f=FCS_DUA-BOLLARD",
+    "https://products.neolighting.com/led-luminaire-details?f=FCS_YOYO-LINE-1900",
+    "https://products.neolighting.com/led-luminaire-details?f=FCS_YOYO-535",
+    "https://products.neolighting.com/led-luminaire-details?f=FCS_NYX-330-COMFORT",
+    "https://products.neolighting.com/led-luminaire-details?f=FCS_FOCUS-BOLLARD",
+    "https://products.neolighting.com/led-luminaire-details?f=FCS_FOCUS-WALL",
+    "https://products.neolighting.com/led-luminaire-details?f=FCS_PEAK-320",
+    "https://products.neolighting.com/led-luminaire-details?f=NEO_DRA-5IN-3IN-POLE",
+    "https://products.neolighting.com/led-luminaire-details?f=NEO_TAPER-5IN-2.4IN",
+    "https://products.neolighting.com/led-luminaire-details?f=NEO_DRA-5IN-3.6IN-FOCUS-PARK",
+    "https://products.neolighting.com/led-luminaire-details?f=NEO_RSS",
+    "https://products.neolighting.com/led-luminaire-details?f=NUR_US-3041006",
+    "https://products.neolighting.com/led-luminaire-details?f=NUR_1028003",
+    "https://products.neolighting.com/led-luminaire-details?f=NUR_US-3032010",
+    "https://products.neolighting.com/led-luminaire-details?f=NUR_US-3021003",
+    "https://products.neolighting.com/led-luminaire-details?f=NUR_US-3051012",
+    "https://products.neolighting.com/led-luminaire-details?f=NUR_US-3038002",
+    "https://products.neolighting.com/led-luminaire-details?f=NUR_US-3046019",
+    "https://products.neolighting.com/led-luminaire-details?f=NUR_US-3085002",
+    "https://products.neolighting.com/led-luminaire-details?f=NUR_US-3032012",
+    "https://products.neolighting.com/led-luminaire-details?f=PHS_EYP-TA-SH-CR-EYP-TFR-CG1",
+    "https://products.neolighting.com/led-luminaire-details?f=PHS_EYP-TA-SH-CR-EYP-TFB-CG1",
+    "https://products.neolighting.com/led-luminaire-details?f=PHS_EYP-TF-DP-CDP-EYP-TFR-CG1",
+    "https://products.neolighting.com/led-luminaire-details?f=PHS_MX-EYP-MCW",
+    "https://products.neolighting.com/led-luminaire-details?f=PHS_MX-EYP-TA-DP-CSH-MX-EYP-TFB-CG1",
+    "https://products.neolighting.com/led-luminaire-details?f=PHS_NA-EYP-TA-DP-CDP-NA-EYP-TFB-CG1",
+    "https://products.neolighting.com/led-luminaire-details?f=PHS_EYP-MCA-DP-CDP",
+    "https://products.neolighting.com/led-luminaire-details?f=PHS_EYP-TA-SH-CDCH-EYP-TFR-CG2",
+    "https://products.neolighting.com/led-luminaire-details?f=PHS_EYP-TA-SH-CCH-EYP-TFR-CG2"
+  ]
+}

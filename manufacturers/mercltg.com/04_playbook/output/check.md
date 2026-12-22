@@ -1,0 +1,1 @@
+pass (site = origin, 0 empty instructions, learned 7, check-12 = 12 unseen across linear/shapes/surface-module/surface-wall/highbay/recessed; learn replay 7/7 sku/name/image/spec_sheet; installation/photometrics/drawing_cad/catalog absent where pages list none)

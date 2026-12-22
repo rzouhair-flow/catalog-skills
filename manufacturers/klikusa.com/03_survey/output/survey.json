@@ -1,0 +1,22 @@
+{
+ "recipe": "manufacturers/klikusa.com/03_survey/output/www.klikusa.com.json",
+ "sample": 21,
+ "page_type": "server_html",
+ "fields": {
+  "sku": "0/21 not_found_on_sample",
+  "name": "21/21 proven",
+  "category": "0/21 not_found_on_sample",
+  "image": "0/21 not_found_on_sample",
+  "specs": "21/21 proven",
+  "spec_sheet": "21/21 proven",
+  "installation": "9/21 partial",
+  "manual": "2/21 partial",
+  "drawing_cad": "0/21 not_found_on_sample",
+  "certificate": "0/21 not_found_on_sample",
+  "sds": "0/21 not_found_on_sample",
+  "catalog": "0/21 not_found_on_sample",
+  "lifecycle": "0/21 not_found_on_sample",
+  "children": "0/21 not_found_on_sample",
+  "etim": "0/21 not_found_on_sample"
+ }
+}

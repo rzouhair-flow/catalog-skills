@@ -1,0 +1,2 @@
+pass flagged: sku not published
+Rung 1 (plain HTTP). Survey 30/30 product pages, no fetch failures. Hand fixes (G1-G3): specs route was related-product tiles -> #specifications .lwx-cats; category JSON-LD breadcrumb was furniture -> Product Type spec row; sku not published (ubik, cava-t, shalo-ultra-5 print no code). site_survey check on unseen-20: name/category/image/specs/spec_sheet/catalog 20/20, installation 19/20, drawing_cad 18/20. Proven routes opened on ubik + cava-t: product data (Linear / Arch. Troffer; own SPEC.pdf; own og:image).

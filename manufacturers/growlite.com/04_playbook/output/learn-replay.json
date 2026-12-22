@@ -1,0 +1,613 @@
+{
+ "report": {
+  "site": "https://growlite.com",
+  "pages": 6,
+  "unmatched_pages": [],
+  "variants": {
+   "with_ordering_table": {
+    "pages": 5,
+    "fields": {
+     "sku": "5/5",
+     "name": "5/5",
+     "description": "5/5",
+     "category": "4/5",
+     "image": "5/5",
+     "specs": "5/5",
+     "spec_sheet": "5/5",
+     "installation": "4/5",
+     "catalog": "4/5",
+     "children": "5/5"
+    }
+   },
+   "accessory_no_part_number": {
+    "pages": 1,
+    "fields": {
+     "sku": "0/1",
+     "name": "1/1",
+     "description": "1/1",
+     "category": "1/1",
+     "image": "1/1",
+     "specs": "1/1",
+     "spec_sheet": "1/1",
+     "installation": "0/1",
+     "catalog": "0/1"
+    }
+   }
+  },
+  "failing": {
+   "with_ordering_table.category": [
+    {
+     "page": "https://growlite.com/lamps/315w-mogul-base-ceramic-metal-halide-full-spectrum/",
+     "trace": [
+      "read ok"
+     ]
+    }
+   ],
+   "with_ordering_table.installation": [
+    {
+     "page": "https://growlite.com/lamps/315w-mogul-base-ceramic-metal-halide-full-spectrum/",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    }
+   ],
+   "with_ordering_table.catalog": [
+    {
+     "page": "https://growlite.com/lamps/315w-mogul-base-ceramic-metal-halide-full-spectrum/",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    }
+   ],
+   "accessory_no_part_number.sku": [
+    {
+     "page": "https://growlite.com/8-bar-connector/",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    }
+   ],
+   "accessory_no_part_number.installation": [
+    {
+     "page": "https://growlite.com/8-bar-connector/",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    }
+   ],
+   "accessory_no_part_number.catalog": [
+    {
+     "page": "https://growlite.com/8-bar-connector/",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    }
+   ]
+  },
+  "missing_instructions": [],
+  "html_only": true,
+  "page_and_robots_requests": 0,
+  "stopped": "",
+  "unattempted": 0,
+  "families": {
+   "listed": 5
+  },
+  "parts_with_parent": 0,
+  "spec_sources": {
+   "linked_spec_sheet_unproven": 6
+  }
+ },
+ "results": [
+  {
+   "url": "https://growlite.com/og-315/",
+   "variant": "with_ordering_table",
+   "children_kind": "listed",
+   "fields": {
+    "sku": [
+     "GLH-OG-315-E"
+    ],
+    "name": [
+     "OG-315-E CMH Grow Light Reflector"
+    ],
+    "description": [
+     "Full spectrum Ceramic Metal Halide. Available as a complete system or reflector only."
+    ],
+    "category": [
+     "HID Grow Lights"
+    ],
+    "image": [
+     "https://cdn11.bigcommerce.com/s-240bm0dqez/products/188/images/679/og-315-e_system_1_lg__56601.1556745756.386.513.jpg?c=2"
+    ],
+    "specs": [
+     "Wattage: 315W",
+     "Input Voltage: 120-277VAC",
+     "Amps: 120V - 2.63A @ 315W, 277V - 1.14A @ 315W",
+     "Optimal Coverage Area: 3' x 3'",
+     "Weight: 13.60 LBS",
+     "Dimensions: 16.40 x 13.20 x 16.40\t\t\t\t\t\t\t\t\t\t\t(in)"
+    ],
+    "spec_sheet": [
+     "https://growlite.com/content/pdf/spec/glh-og-315-e-315-csi-120_277.pdf",
+     "https://growlite.com/content/pdf/spec/glh-og-315-e.pdf"
+    ],
+    "installation": [
+     "https://growlite.com/content/pdf/install/og-315-e_inst.pdf"
+    ],
+    "catalog": [
+     "https://growlite.com/content/pdf/sell/og-315-e_system_sell_sheet.pdf"
+    ],
+    "children": [
+     "GLH-OG-315-E",
+     "GLH-OG-315-E-315-CSI-120/277"
+    ]
+   },
+   "trace": {
+    "sku": [
+     "read ok"
+    ],
+    "name": [
+     "read ok"
+    ],
+    "description": [
+     "read ok"
+    ],
+    "category": [
+     "read ok"
+    ],
+    "image": [
+     "read ok"
+    ],
+    "specs": [
+     "read ok"
+    ],
+    "spec_sheet": [
+     "read ok"
+    ],
+    "installation": [
+     "read ok"
+    ],
+    "catalog": [
+     "read ok"
+    ],
+    "children": [
+     "read ok"
+    ]
+   },
+   "spec_source": {
+    "source": "linked_spec_sheet_unproven",
+    "url": "https://growlite.com/content/pdf/spec/glh-og-315-e-315-csi-120_277.pdf"
+   },
+   "family": {
+    "kind": "listed",
+    "children": [
+     {
+      "code": "",
+      "url": "GLH-OG-315-E"
+     },
+     {
+      "code": "",
+      "url": "GLH-OG-315-E-315-CSI-120/277"
+     }
+    ]
+   }
+  },
+  {
+   "url": "https://growlite.com/lamps/315w-mogul-base-ceramic-metal-halide-full-spectrum/",
+   "variant": "with_ordering_table",
+   "children_kind": "listed",
+   "fields": {
+    "sku": [
+     "GLL-315-CSI"
+    ],
+    "name": [
+     "315W Mogul Base Full-Spectrum CMH Lamp"
+    ],
+    "description": [
+     "Full-spectrum CMH lamp for flower and vegetative cycles."
+    ],
+    "category": [],
+    "image": [
+     "https://cdn11.bigcommerce.com/s-240bm0dqez/products/116/images/422/growlite_315cmhselamp_1280x1280__90300.1547831541.386.513.jpg?c=2"
+    ],
+    "specs": [
+     "Wattage: 315W",
+     "Input Voltage: 100V",
+     "Amps: 3.15",
+     "Initial PPF: 521 μmol/s",
+     "Weight: 1.00 LBS",
+     "Dimensions: 12.00 x 5.00 x 5.00\t\t\t\t\t\t\t\t\t\t\t(in)"
+    ],
+    "spec_sheet": [
+     "https://growlite.com/content/pdf/spec/GLL-315-CSI.pdf"
+    ],
+    "installation": [],
+    "catalog": [],
+    "children": [
+     "GLL-315-CSI"
+    ]
+   },
+   "trace": {
+    "sku": [
+     "read ok"
+    ],
+    "name": [
+     "read ok"
+    ],
+    "description": [
+     "read ok"
+    ],
+    "category": [
+     "read ok"
+    ],
+    "image": [
+     "read ok"
+    ],
+    "specs": [
+     "read ok"
+    ],
+    "spec_sheet": [
+     "read ok"
+    ],
+    "installation": [
+     "read FAIL no matching HTML value"
+    ],
+    "catalog": [
+     "read FAIL no matching HTML value"
+    ],
+    "children": [
+     "read ok"
+    ]
+   },
+   "spec_source": {
+    "source": "linked_spec_sheet_unproven",
+    "url": "https://growlite.com/content/pdf/spec/GLL-315-CSI.pdf"
+   },
+   "family": {
+    "kind": "listed",
+    "children": [
+     {
+      "code": "",
+      "url": "GLL-315-CSI"
+     }
+    ]
+   }
+  },
+  {
+   "url": "https://growlite.com/green-exit/",
+   "variant": "with_ordering_table",
+   "children_kind": "listed",
+   "fields": {
+    "sku": [
+     "GLE-S1"
+    ],
+    "name": [
+     "Soft Green Exit Signs and Emergency Lights"
+    ],
+    "description": [
+     "Plant-safe Soft Green egress lighting."
+    ],
+    "category": [
+     "Egress & Task"
+    ],
+    "image": [
+     "https://cdn11.bigcommerce.com/s-240bm0dqez/products/186/images/661/gle-s_1_lg__31740.1574110078.386.513.jpg?c=2"
+    ],
+    "specs": [
+     "Input Voltage: 120-277VAC",
+     "Certifications: UL 924 Listed 90 minute emergency run time, 24 hour recharge time",
+     "Weight: 8.90 LBS",
+     "Dimensions: 12.40 x 8.00 x 2.80\t\t\t\t\t\t\t\t\t\t\t(in)"
+    ],
+    "spec_sheet": [
+     "https://growlite.com/content/pdf/spec/gle-s.pdf"
+    ],
+    "installation": [
+     "https://growlite.com/content/pdf/install/gle-s_inst.pdf"
+    ],
+    "catalog": [
+     "https://growlite.com/content/pdf/sell/softgreen_sell_sheet.pdf"
+    ],
+    "children": [
+     "GLE-S1",
+     "GLE-S2"
+    ]
+   },
+   "trace": {
+    "sku": [
+     "read ok"
+    ],
+    "name": [
+     "read ok"
+    ],
+    "description": [
+     "read ok"
+    ],
+    "category": [
+     "read ok"
+    ],
+    "image": [
+     "read ok"
+    ],
+    "specs": [
+     "read ok"
+    ],
+    "spec_sheet": [
+     "read ok"
+    ],
+    "installation": [
+     "read ok"
+    ],
+    "catalog": [
+     "read ok"
+    ],
+    "children": [
+     "read ok"
+    ]
+   },
+   "spec_source": {
+    "source": "linked_spec_sheet_unproven",
+    "url": "https://growlite.com/content/pdf/spec/gle-s.pdf"
+   },
+   "family": {
+    "kind": "listed",
+    "children": [
+     {
+      "code": "",
+      "url": "GLE-S1"
+     },
+     {
+      "code": "",
+      "url": "GLE-S2"
+     }
+    ]
+   }
+  },
+  {
+   "url": "https://growlite.com/8-bar-connector/",
+   "variant": "accessory_no_part_number",
+   "children_kind": null,
+   "fields": {
+    "sku": [],
+    "name": [
+     "8 Bar Connector"
+    ],
+    "description": [
+     "Multi-port, 16AWG, AC Supply Harness for Linking up to Eight (8) Bars. (For VARIUS fixtures)"
+    ],
+    "category": [
+     "Accessories"
+    ],
+    "image": [
+     "https://cdn11.bigcommerce.com/s-240bm0dqez/products/207/images/757/ag-8-h1__45848.1629592716.386.513.jpg?c=2"
+    ],
+    "specs": [
+     "Weight: 1.00 LBS"
+    ],
+    "spec_sheet": [
+     "https://growlite.com/content/pdf/spec/ag-8-h.pdf"
+    ],
+    "installation": [],
+    "catalog": []
+   },
+   "trace": {
+    "sku": [
+     "read FAIL no matching HTML value"
+    ],
+    "name": [
+     "read ok"
+    ],
+    "description": [
+     "read ok"
+    ],
+    "category": [
+     "read ok"
+    ],
+    "image": [
+     "read ok"
+    ],
+    "specs": [
+     "read ok"
+    ],
+    "spec_sheet": [
+     "read ok"
+    ],
+    "installation": [
+     "read FAIL no matching HTML value"
+    ],
+    "catalog": [
+     "read FAIL no matching HTML value"
+    ]
+   },
+   "spec_source": {
+    "source": "linked_spec_sheet_unproven",
+    "url": "https://growlite.com/content/pdf/spec/ag-8-h.pdf"
+   }
+  },
+  {
+   "url": "https://growlite.com/varius/",
+   "variant": "with_ordering_table",
+   "children_kind": "listed",
+   "fields": {
+    "sku": [
+     "AG90-R-001"
+    ],
+    "name": [
+     "Varius LED Grow Lights"
+    ],
+    "description": [
+     "The ultimate in versatile scalability."
+    ],
+    "category": [
+     "LED Grow Lights"
+    ],
+    "image": [
+     "https://cdn11.bigcommerce.com/s-240bm0dqez/products/192/images/706/varius_1_lg__00356.1700518692.386.513.jpg?c=2"
+    ],
+    "specs": [
+     "Input Voltage: 120-277VAC",
+     "Amps: Single Bar 120V - 0.75A @ 90W, 240V - 0.38A @ 90W, 277V - 0.33A @ 90W, 8 Bars 120V - 6.0A @ 90W, 240V - 3.0A @ 90W, 277V - 2.7A @ 90W",
+     "Optimal Coverage Area: 1' x 4'",
+     "Certifications: ETL Pending",
+     "Wattage: 90W",
+     "Weight: 6.00 LBS",
+     "Dimensions: 46.00 x 4.00 x 6.00\t\t\t\t\t\t\t\t\t\t\t(in)"
+    ],
+    "spec_sheet": [
+     "https://growlite.com/content/pdf/spec/varius-spec-sheets.pdf"
+    ],
+    "installation": [
+     "https://growlite.com/content/pdf/install/varius_inst.pdf"
+    ],
+    "catalog": [
+     "https://growlite.com/content/pdf/sell/varius-sell-sheet.pdf"
+    ],
+    "children": [
+     "AG90-R-001",
+     "AG90-B-001"
+    ]
+   },
+   "trace": {
+    "sku": [
+     "read ok"
+    ],
+    "name": [
+     "read ok"
+    ],
+    "description": [
+     "read ok"
+    ],
+    "category": [
+     "read ok"
+    ],
+    "image": [
+     "read ok"
+    ],
+    "specs": [
+     "read ok"
+    ],
+    "spec_sheet": [
+     "read ok"
+    ],
+    "installation": [
+     "read ok"
+    ],
+    "catalog": [
+     "read ok"
+    ],
+    "children": [
+     "read ok"
+    ]
+   },
+   "spec_source": {
+    "source": "linked_spec_sheet_unproven",
+    "url": "https://growlite.com/content/pdf/spec/varius-spec-sheets.pdf"
+   },
+   "family": {
+    "kind": "listed",
+    "children": [
+     {
+      "code": "",
+      "url": "AG90-R-001"
+     },
+     {
+      "code": "",
+      "url": "AG90-B-001"
+     }
+    ]
+   }
+  },
+  {
+   "url": "https://growlite.com/archon-de/",
+   "variant": "with_ordering_table",
+   "children_kind": "listed",
+   "fields": {
+    "sku": [
+     "GLH-HDE-E-UL"
+    ],
+    "name": [
+     "Archon DE Grow Light Reflector"
+    ],
+    "description": [
+     "Patented SafeDElock socket. Available as a complete system or reflector only."
+    ],
+    "category": [
+     "HDE Kits"
+    ],
+    "image": [
+     "https://cdn11.bigcommerce.com/s-240bm0dqez/products/194/images/718/glh_hde_e_ul_1_lg__98954.1595099966.386.513.jpg?c=2"
+    ],
+    "specs": [
+     "Wattage: 315W / 1000W",
+     "Input Voltage: 120-277VAC",
+     "Amps: 120V - 2.63A @ 315W, 277V -  1.14A @ 315W, 120V - 8.33A @ 1000W, 277V -  3.61A @ 1000W",
+     "Optimal Coverage Area: 4' x 4'",
+     "Weight: 18.60 LBS",
+     "Dimensions: 17.50 x 10.50 x 9.80\t\t\t\t\t\t\t\t\t\t\t(in)"
+    ],
+    "spec_sheet": [
+     "https://growlite.com/content/pdf/spec/glh-hde-e-ul-1000-hps-240_277.pdf",
+     "https://growlite.com/content/pdf/spec/glh-hde-e-ul.pdf"
+    ],
+    "installation": [
+     "https://growlite.com/content/pdf/install/archon_inst.pdf"
+    ],
+    "catalog": [
+     "https://growlite.com/content/pdf/sell/archon-sell-sheet.pdf"
+    ],
+    "children": [
+     "GLH-HDE-E-UL",
+     "GLH-HDE-E-UL-1000-HPS-240_277"
+    ]
+   },
+   "trace": {
+    "sku": [
+     "read ok"
+    ],
+    "name": [
+     "read ok"
+    ],
+    "description": [
+     "read ok"
+    ],
+    "category": [
+     "read ok"
+    ],
+    "image": [
+     "read ok"
+    ],
+    "specs": [
+     "read ok"
+    ],
+    "spec_sheet": [
+     "read ok"
+    ],
+    "installation": [
+     "read ok"
+    ],
+    "catalog": [
+     "read ok"
+    ],
+    "children": [
+     "read ok"
+    ]
+   },
+   "spec_source": {
+    "source": "linked_spec_sheet_unproven",
+    "url": "https://growlite.com/content/pdf/spec/glh-hde-e-ul-1000-hps-240_277.pdf"
+   },
+   "family": {
+    "kind": "listed",
+    "children": [
+     {
+      "code": "",
+      "url": "GLH-HDE-E-UL"
+     },
+     {
+      "code": "",
+      "url": "GLH-HDE-E-UL-1000-HPS-240_277"
+     }
+    ]
+   }
+  }
+ ]
+}

@@ -1,0 +1,1 @@
+pass (lighting lead p2 2026-12-13: host www.crestron.com confirmed (12/12 product pages 200, JSON-LD brand Crestron); bot tier open (Kentico + Azure App Gateway, no bot service, fetch 200 74/74 at 2 s); robots empty; no sitemap; no REF -> full-site L&E)

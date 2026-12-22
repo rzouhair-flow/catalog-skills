@@ -1,0 +1,1 @@
+pass: 2264/2264 lines captured (lead p4 1140 lines 0-1139, split-3 p3 1124 lines 1140-2263), 0 blocks, 0 404; merged by build-results.py into lighting-results.csv (2264 url keys, dupcheck GATE PASS), products.csv 2264, models.csv 28509 SKUs, lighting-summary.json. Fetch-mode capture (no engine chunks); unmatched 0.

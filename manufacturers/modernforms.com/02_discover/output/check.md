@@ -1,0 +1,1 @@
+pass (lighting lead p3: wp-sitemap.xml -> product-sitemap 691 /product/ pages (lines 0-690) + 26 product_cat listing pages appended (lines 691-716) for listing-vs-sitemap check = 717 lines; listings paginate (12 per page, /page/N/) -> follow-up list after the run; site search /?s= not needed (sitemap complete per WP core))

@@ -1,0 +1,1 @@
+pass flagged: sku series code (.productname h2/h3; 12/12; sku/name/description/category/image/specs/spec_sheet 12/12, installation 9/12, drawing_cad 4/12, manual 1/12; 2 rounds: e3max/ layout variant)

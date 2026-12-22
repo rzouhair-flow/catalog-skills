@@ -1,0 +1,132 @@
+{
+ "site": "https://www.brkelectronics.com",
+ "pages": 6,
+ "unmatched_pages": [],
+ "variants": {
+  "product": {
+   "pages": 6,
+   "fields": {
+    "sku": "6/6",
+    "name": "6/6",
+    "image": "6/6",
+    "specs": "6/6",
+    "spec_sheet": "5/6",
+    "installation": "0/6",
+    "manual": "4/6",
+    "sds": "0/6",
+    "certificate": "0/6",
+    "category": "0/6",
+    "description": "6/6"
+   }
+  }
+ },
+ "failing": {
+  "product.installation": [
+   {
+    "page": "https://www.brkelectronics.com/en-ca/products/3120ba-brk-hardwired-photo-ion-with-aa-battery-backup",
+    "trace": [
+     "read FAIL no matching HTML value"
+    ]
+   },
+   {
+    "page": "https://www.brkelectronics.com/en-ca/products/7010ba-brk-hardwired-photoelectric-smoke-alarm-with-battery-backup",
+    "trace": [
+     "read FAIL no matching HTML value"
+    ]
+   },
+   {
+    "page": "https://www.brkelectronics.com/en-ca/products/7010bsla-brk-hardwired-photo-smoke-strobe",
+    "trace": [
+     "read FAIL no matching HTML value"
+    ]
+   }
+  ],
+  "product.manual": [
+   {
+    "page": "https://www.brkelectronics.com/en-ca/products/3120ba-brk-hardwired-photo-ion-with-aa-battery-backup",
+    "trace": [
+     "read FAIL no matching HTML value"
+    ]
+   },
+   {
+    "page": "https://www.brkelectronics.com/en-ca/products/7016btca-brk-hardwired-photo-with-9v-battery-backup-zero-waste",
+    "trace": [
+     "read FAIL no matching HTML value"
+    ]
+   }
+  ],
+  "product.sds": [
+   {
+    "page": "https://www.brkelectronics.com/en-ca/products/3120ba-brk-hardwired-photo-ion-with-aa-battery-backup",
+    "trace": [
+     "read FAIL no matching HTML value"
+    ]
+   },
+   {
+    "page": "https://www.brkelectronics.com/en-ca/products/7010ba-brk-hardwired-photoelectric-smoke-alarm-with-battery-backup",
+    "trace": [
+     "read FAIL no matching HTML value"
+    ]
+   },
+   {
+    "page": "https://www.brkelectronics.com/en-ca/products/7010bsla-brk-hardwired-photo-smoke-strobe",
+    "trace": [
+     "read FAIL no matching HTML value"
+    ]
+   }
+  ],
+  "product.certificate": [
+   {
+    "page": "https://www.brkelectronics.com/en-ca/products/3120ba-brk-hardwired-photo-ion-with-aa-battery-backup",
+    "trace": [
+     "read FAIL no matching HTML value"
+    ]
+   },
+   {
+    "page": "https://www.brkelectronics.com/en-ca/products/7010ba-brk-hardwired-photoelectric-smoke-alarm-with-battery-backup",
+    "trace": [
+     "read FAIL no matching HTML value"
+    ]
+   },
+   {
+    "page": "https://www.brkelectronics.com/en-ca/products/7010bsla-brk-hardwired-photo-smoke-strobe",
+    "trace": [
+     "read FAIL no matching HTML value"
+    ]
+   }
+  ],
+  "product.category": [
+   {
+    "page": "https://www.brkelectronics.com/en-ca/products/3120ba-brk-hardwired-photo-ion-with-aa-battery-backup",
+    "trace": []
+   },
+   {
+    "page": "https://www.brkelectronics.com/en-ca/products/7010ba-brk-hardwired-photoelectric-smoke-alarm-with-battery-backup",
+    "trace": []
+   },
+   {
+    "page": "https://www.brkelectronics.com/en-ca/products/7010bsla-brk-hardwired-photo-smoke-strobe",
+    "trace": []
+   }
+  ],
+  "product.spec_sheet": [
+   {
+    "page": "https://www.brkelectronics.com/en-ca/products/7010bsla-brk-hardwired-photo-smoke-strobe",
+    "trace": [
+     "read FAIL no matching HTML value"
+    ]
+   }
+  ]
+ },
+ "missing_instructions": [],
+ "html_only": true,
+ "page_and_robots_requests": 0,
+ "stopped": "",
+ "unattempted": 0,
+ "families": {},
+ "parts_with_parent": 0,
+ "spec_sources": {
+  "linked_spec_sheet_unproven": 5,
+  "none": 1
+ }
+}

@@ -1,0 +1,246 @@
+{
+ "site": "https://www.southwire.com",
+ "learned": "2026-12-11 sample. Learned from the stage 04 learned.txt URLs captured at 10.2 seconds in visible Playwright. Gap run 2026-12-11 (fixed proxy): added description, install_guide and certificates routes from the Features & Benefits and Resources tabs.",
+ "navigation": {
+  "start": [
+   "https://www.southwire.com/categories"
+  ],
+  "instructions": "Follow published catalog categories, the US sitemap, or labeled More Options links. A family SPEC code and an exact Southwire stock number represent different levels. Avoid robots-disallowed paths and keep 10 seconds between loads."
+ },
+ "variants": [
+  {
+   "name": "Southwire part",
+   "match": {
+    "url": "/p/",
+    "css": ".product-badges__code"
+   },
+   "fields": {
+    "name": {
+     "instructions": "Read the title inside the product information panel.",
+     "steps": [
+      {
+       "do": "read",
+       "css": ".info-panel__name__title"
+      }
+     ]
+    },
+    "category": {
+     "instructions": "Read the product category from the information-panel back link.",
+     "steps": [
+      {
+       "do": "read",
+       "css": ".info-panel a.navigate-back"
+      }
+     ]
+    },
+    "image": {
+     "instructions": "Read the first gallery image URL. On a family page it represents the family.",
+     "steps": [
+      {
+       "do": "read",
+       "css": ".info-panel .slideshow__main img[src]",
+       "attr": "src"
+      }
+     ]
+    },
+    "specs": {
+     "instructions": "Read the construction, voltage and ratings summary when shown.",
+     "steps": [
+      {
+       "do": "read",
+       "css": ".info-panel__description",
+       "optional": true
+      }
+     ]
+    },
+    "spec_sheet": {
+     "instructions": "Use the PDF link labeled PDF in Download Category Specifications. Ignore Excel, registration and general literature.",
+     "steps": [
+      {
+       "do": "read",
+       "css": ".info-panel__downloads a.info-panel__download[href]",
+       "attr": "href",
+       "text": "^PDF$",
+       "optional": true
+      }
+     ]
+    },
+    "sku": {
+     "instructions": "Read the exact identifier printed after Southwire #.",
+     "steps": [
+      {
+       "do": "read",
+       "css": ".product-badges__code",
+       "extract": "Southwire\\s*#:\\s*(\\S+)"
+      }
+     ]
+    },
+    "description": {
+     "instructions": "Read the Features & Benefits tab text; empty when the tab has no content.",
+     "steps": [
+      {
+       "do": "read",
+       "css": "#pdp-features .tab-panel__content",
+       "optional": true
+      }
+     ]
+    },
+    "install_guide": {
+     "instructions": "Resources tab links whose label names installation, instructions, an owner's/operating manual, assembly or how-to. Ignore the generic CableTech 'For technical references' web link, training manuals, selection guides and catalogs.",
+     "steps": [
+      {
+       "do": "read",
+       "css": "#pdp-resources a.resource-tab-panel__resource[href]",
+       "attr": "href",
+       "text": "^(?!\\s*For technical references)(?!.*Training Manual).*(install|instruction|manual|assembly|how to)",
+       "all": true,
+       "optional": true
+      }
+     ]
+    },
+    "certificates": {
+     "instructions": "Resources tab links whose label names a certificate, listing or declaration (UL, CSA, compliance, RoHS, EPD, declaration).",
+     "steps": [
+      {
+       "do": "read",
+       "css": "#pdp-resources a.resource-tab-panel__resource[href]",
+       "attr": "href",
+       "text": "\\bUL\\b|\\bCSA\\b|certif|complian|declaration|RoHS|\\bEPD\\b|REACH",
+       "all": true,
+       "optional": true
+      }
+     ]
+    }
+   }
+  },
+  {
+   "name": "Southwire family",
+   "match": {
+    "url": "/p/",
+    "css": ".info-panel__spec"
+   },
+   "children_kind": "listed",
+   "fields": {
+    "name": {
+     "instructions": "Read the title inside the product information panel.",
+     "steps": [
+      {
+       "do": "read",
+       "css": ".info-panel__name__title"
+      }
+     ]
+    },
+    "category": {
+     "instructions": "Read the product category from the information-panel back link.",
+     "steps": [
+      {
+       "do": "read",
+       "css": ".info-panel a.navigate-back"
+      }
+     ]
+    },
+    "image": {
+     "instructions": "Read the first gallery image URL. On a family page it represents the family.",
+     "steps": [
+      {
+       "do": "read",
+       "css": ".info-panel .slideshow__main img[src]",
+       "attr": "src"
+      }
+     ]
+    },
+    "specs": {
+     "instructions": "Read the construction, voltage and ratings summary when shown.",
+     "steps": [
+      {
+       "do": "read",
+       "css": ".info-panel__description",
+       "optional": true
+      }
+     ]
+    },
+    "spec_sheet": {
+     "instructions": "Use the PDF link labeled PDF in Download Category Specifications. Ignore Excel, registration and general literature.",
+     "steps": [
+      {
+       "do": "read",
+       "css": ".info-panel__downloads a.info-panel__download[href]",
+       "attr": "href",
+       "text": "^PDF$",
+       "optional": true
+      }
+     ]
+    },
+    "sku": {
+     "instructions": "Read the printed SPEC identifier as the family series code.",
+     "steps": [
+      {
+       "do": "read",
+       "css": ".info-panel__spec",
+       "extract": "(SPEC:\\s*\\S+)"
+      }
+     ]
+    },
+    "children": {
+     "instructions": "Record visible More Options href values from the specification rows. These link published options and do not supply every package.",
+     "steps": [
+      {
+       "do": "read",
+       "css": "table.specifications__table a[href*=\"/p/\"]",
+       "attr": "href",
+       "all": true,
+       "optional": true
+      }
+     ]
+    },
+    "spec_rows": {
+     "instructions": "Read the visible imperial technical table rows in order.",
+     "steps": [
+      {
+       "do": "read",
+       "css": "table.specifications__table.imperial tr.specifications__table-row",
+       "all": true,
+       "optional": true
+      }
+     ]
+    },
+    "description": {
+     "instructions": "Read the Features & Benefits tab text; empty when the tab has no content.",
+     "steps": [
+      {
+       "do": "read",
+       "css": "#pdp-features .tab-panel__content",
+       "optional": true
+      }
+     ]
+    },
+    "install_guide": {
+     "instructions": "Resources tab links whose label names installation, instructions, an owner's/operating manual, assembly or how-to. Ignore the generic CableTech 'For technical references' web link, training manuals, selection guides and catalogs.",
+     "steps": [
+      {
+       "do": "read",
+       "css": "#pdp-resources a.resource-tab-panel__resource[href]",
+       "attr": "href",
+       "text": "^(?!\\s*For technical references)(?!.*Training Manual).*(install|instruction|manual|assembly|how to)",
+       "all": true,
+       "optional": true
+      }
+     ]
+    },
+    "certificates": {
+     "instructions": "Resources tab links whose label names a certificate, listing or declaration (UL, CSA, compliance, RoHS, EPD, declaration).",
+     "steps": [
+      {
+       "do": "read",
+       "css": "#pdp-resources a.resource-tab-panel__resource[href]",
+       "attr": "href",
+       "text": "\\bUL\\b|\\bCSA\\b|certif|complian|declaration|RoHS|\\bEPD\\b|REACH",
+       "all": true,
+       "optional": true
+      }
+     ]
+    }
+   }
+  }
+ ]
+}

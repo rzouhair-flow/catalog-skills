@@ -1,0 +1,153 @@
+{
+ "report": {
+  "site": "https://two.parts",
+  "pages": 3,
+  "unmatched_pages": [],
+  "variants": {
+   "product": {
+    "pages": 3,
+    "fields": {
+     "name": "3/3",
+     "spec_sheet": "3/3",
+     "drawing_cad": "1/3",
+     "image": "3/3"
+    }
+   }
+  },
+  "failing": {
+   "product.drawing_cad": [
+    {
+     "page": "https://two.parts/canopy01/",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    },
+    {
+     "page": "https://two.parts/driver/",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    }
+   ]
+  },
+  "missing_instructions": [],
+  "html_only": true,
+  "page_and_robots_requests": 0,
+  "stopped": "",
+  "unattempted": 0,
+  "families": {},
+  "parts_with_parent": 0,
+  "spec_sources": {
+   "linked_spec_sheet_unproven": 3
+  }
+ },
+ "results": [
+  {
+   "url": "https://two.parts/helium/",
+   "variant": "product",
+   "children_kind": null,
+   "fields": {
+    "name": [
+     "Helium Pendant"
+    ],
+    "spec_sheet": [
+     "https://two.parts/wp-content/uploads/2026/04/TwoParts_Helium_260401.pdf"
+    ],
+    "drawing_cad": [
+     "https://two.parts/wp-content/uploads/2018/03/twoparts_helium_cad.zip"
+    ],
+    "image": [
+     "https://two.parts/wp-content/uploads/2019/06/hel-off.webp"
+    ]
+   },
+   "trace": {
+    "name": [
+     "read ok"
+    ],
+    "spec_sheet": [
+     "read ok"
+    ],
+    "drawing_cad": [
+     "read ok"
+    ],
+    "image": [
+     "read ok"
+    ]
+   },
+   "spec_source": {
+    "source": "linked_spec_sheet_unproven",
+    "url": "https://two.parts/wp-content/uploads/2026/04/TwoParts_Helium_260401.pdf"
+   }
+  },
+  {
+   "url": "https://two.parts/canopy01/",
+   "variant": "product",
+   "children_kind": null,
+   "fields": {
+    "name": [
+     "Canopy01"
+    ],
+    "spec_sheet": [
+     "https://two.parts/wp-content/uploads/2026/04/TwoParts_Canopy01_260401.pdf"
+    ],
+    "drawing_cad": [],
+    "image": [
+     "https://two.parts/wp-content/uploads/2018/03/canopy-stack2.webp"
+    ]
+   },
+   "trace": {
+    "name": [
+     "read ok"
+    ],
+    "spec_sheet": [
+     "read ok"
+    ],
+    "drawing_cad": [
+     "read FAIL no matching HTML value"
+    ],
+    "image": [
+     "read ok"
+    ]
+   },
+   "spec_source": {
+    "source": "linked_spec_sheet_unproven",
+    "url": "https://two.parts/wp-content/uploads/2026/04/TwoParts_Canopy01_260401.pdf"
+   }
+  },
+  {
+   "url": "https://two.parts/driver/",
+   "variant": "product",
+   "children_kind": null,
+   "fields": {
+    "name": [
+     "Driver"
+    ],
+    "spec_sheet": [
+     "https://two.parts/wp-content/uploads/2024/03/Two_Parts_Drivers_240305.pdf"
+    ],
+    "drawing_cad": [],
+    "image": [
+     "https://two.parts/wp-content/uploads/2018/03/driver_mb1_hero.webp"
+    ]
+   },
+   "trace": {
+    "name": [
+     "read ok"
+    ],
+    "spec_sheet": [
+     "read ok"
+    ],
+    "drawing_cad": [
+     "read FAIL no matching HTML value"
+    ],
+    "image": [
+     "read ok"
+    ]
+   },
+   "spec_source": {
+    "source": "linked_spec_sheet_unproven",
+    "url": "https://two.parts/wp-content/uploads/2024/03/Two_Parts_Drivers_240305.pdf"
+   }
+  }
+ ]
+}

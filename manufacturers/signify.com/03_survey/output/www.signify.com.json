@@ -1,0 +1,577 @@
+{
+  "site": "https://www.signify.com",
+  "surveyed": "2026-12-11",
+  "sample_size": 30,
+  "fetch_failures": {},
+  "product_url_marker": "/en-us/",
+  "page_kinds": {
+    "product": 30
+  },
+  "not_product_pages": {},
+  "family_pages": {
+    "count": 0,
+    "of": 30,
+    "examples": {}
+  },
+  "page_type": "js_app_shell",
+  "document_sections_seen": [
+    "View all downloads",
+    "Support",
+    "Downloads",
+    "Specifications",
+    "Light Technical"
+  ],
+  "site_furniture_documents": [],
+  "site_furniture_routes": [],
+  "fields": {
+    "sku": {
+      "routes": [
+        {
+          "type": "css",
+          "how": "meta[name=order_code] @content = printed \"Order code: <code>\" under Product Description and spec row \"Order code\"",
+          "proof": "hand-checked 3/3",
+          "status": "proven",
+          "examples": [
+            {
+              "page": "https://www.signify.com/advance/en-us/products/led-drivers/linear-and-compact-led-drivers/advance-compact-0-10v-non-dim-to-off/929002750413_NA/product",
+              "value": "CI015C035V042CDM1"
+            },
+            {
+              "page": "https://www.signify.com/advance/en-us/products/led-modules/linear-and-area-modules/advance-led-strip-1-row/929002759613_NA/product",
+              "value": "929002759613"
+            }
+          ]
+        },
+        {
+          "type": "json_ld",
+          "how": "Product.sku",
+          "proof": "30/30",
+          "status": "proven",
+          "examples": [
+            {
+              "page": "https://www.signify.com/advance/en-us/products/retail-display-lighting/retail-display-lighting-modules/philips-certaflux/929001667806_NA/product",
+              "value": "929001667806"
+            },
+            {
+              "page": "https://www.signify.com/advance/en-us/products/led-modules/outdoor-modules/xitanium-fortimo-fastflex-da-dp-gen-5/929002868306_NA/product",
+              "value": "929002868306"
+            },
+            {
+              "page": "https://www.signify.com/advance/en-us/products/led-drivers/outdoor-and-industrial-led-drivers/advance-outdoor-and-industrial-0-10v/929000725113_NA/product",
+              "value": "929000725113"
+            }
+          ]
+        },
+        {
+          "type": "json_ld",
+          "how": "Product.mpn",
+          "proof": "30/30",
+          "status": "proven",
+          "examples": [
+            {
+              "page": "https://www.signify.com/advance/en-us/products/retail-display-lighting/retail-display-lighting-modules/philips-certaflux/929001667806_NA/product",
+              "value": "929001667806"
+            },
+            {
+              "page": "https://www.signify.com/advance/en-us/products/led-modules/outdoor-modules/xitanium-fortimo-fastflex-da-dp-gen-5/929002868306_NA/product",
+              "value": "929002868306"
+            },
+            {
+              "page": "https://www.signify.com/advance/en-us/products/led-drivers/outdoor-and-industrial-led-drivers/advance-outdoor-and-industrial-0-10v/929000725113_NA/product",
+              "value": "929000725113"
+            }
+          ]
+        },
+        {
+          "type": "page_state",
+          "how": "embedded JSON key \"sku\"",
+          "proof": "30/30",
+          "status": "proven",
+          "examples": [
+            {
+              "page": "https://www.signify.com/advance/en-us/products/retail-display-lighting/retail-display-lighting-modules/philips-certaflux/929001667806_NA/product",
+              "value": "929001667806"
+            },
+            {
+              "page": "https://www.signify.com/advance/en-us/products/led-modules/outdoor-modules/xitanium-fortimo-fastflex-da-dp-gen-5/929002868306_NA/product",
+              "value": "929002868306"
+            },
+            {
+              "page": "https://www.signify.com/advance/en-us/products/led-drivers/outdoor-and-industrial-led-drivers/advance-outdoor-and-industrial-0-10v/929000725113_NA/product",
+              "value": "929000725113"
+            }
+          ]
+        },
+        {
+          "type": "page_state",
+          "how": "embedded JSON key \"mpn\"",
+          "proof": "30/30",
+          "status": "proven",
+          "examples": [
+            {
+              "page": "https://www.signify.com/advance/en-us/products/retail-display-lighting/retail-display-lighting-modules/philips-certaflux/929001667806_NA/product",
+              "value": "929001667806"
+            },
+            {
+              "page": "https://www.signify.com/advance/en-us/products/led-modules/outdoor-modules/xitanium-fortimo-fastflex-da-dp-gen-5/929002868306_NA/product",
+              "value": "929002868306"
+            },
+            {
+              "page": "https://www.signify.com/advance/en-us/products/led-drivers/outdoor-and-industrial-led-drivers/advance-outdoor-and-industrial-0-10v/929000725113_NA/product",
+              "value": "929000725113"
+            }
+          ]
+        }
+      ],
+      "coverage": "30/30",
+      "status": "proven",
+      "browser_instructions": "Under \"Product Description\": \"Order code: <code>\" (e.g. CI015C035V042CDM1); same value in Specifications row \"Order code\". JSON-LD Product.sku/mpn hold the 12NC (spec row \"Material Nr. (12NC)\", e.g. 929002750413): keep that as factory_part_number. For some modules the order code IS the 12NC.",
+      "verify": "equals the code printed on the page heading or spec table, not a page id",
+      "pitfalls": [
+        "JSON-LD Product.sku = 12NC (Material Nr.), not the printed order code, on drivers"
+      ],
+      "not_available_when": ""
+    },
+    "name": {
+      "routes": [
+        {
+          "type": "json_ld",
+          "how": "Product.name",
+          "proof": "30/30",
+          "status": "proven",
+          "examples": [
+            {
+              "page": "https://www.signify.com/advance/en-us/products/retail-display-lighting/retail-display-lighting-modules/philips-certaflux/929001667806_NA/product",
+              "value": "Philips CertaFlux RDL canopy 855mm 835 G1"
+            },
+            {
+              "page": "https://www.signify.com/advance/en-us/products/led-modules/outdoor-modules/xitanium-fortimo-fastflex-da-dp-gen-5/929002868306_NA/product",
+              "value": "Xitanium Fortimo FastFlex LED 2x6/730 DP G5"
+            },
+            {
+              "page": "https://www.signify.com/advance/en-us/products/led-drivers/outdoor-and-industrial-led-drivers/advance-outdoor-and-industrial-0-10v/929000725113_NA/product",
+              "value": "ADVANCE XITANIUM 75W 1.05A 0-10V INT-Y"
+            }
+          ]
+        },
+        {
+          "type": "css",
+          "how": "h1",
+          "proof": "30/30",
+          "status": "proven",
+          "examples": [
+            {
+              "page": "https://www.signify.com/advance/en-us/products/retail-display-lighting/retail-display-lighting-modules/philips-certaflux/929001667806_NA/product",
+              "value": "Philips CertaFlux RDL canopy 855mm 835 G1"
+            },
+            {
+              "page": "https://www.signify.com/advance/en-us/products/led-modules/outdoor-modules/xitanium-fortimo-fastflex-da-dp-gen-5/929002868306_NA/product",
+              "value": "Xitanium Fortimo FastFlex LED 2x6/730 DP G5"
+            },
+            {
+              "page": "https://www.signify.com/advance/en-us/products/led-drivers/outdoor-and-industrial-led-drivers/advance-outdoor-and-industrial-0-10v/929000725113_NA/product",
+              "value": "ADVANCE XITANIUM 75W 1.05A 0-10V INT-Y"
+            }
+          ]
+        }
+      ],
+      "coverage": "30/30",
+      "status": "proven",
+      "browser_instructions": "",
+      "verify": "value present and belongs to this product",
+      "pitfalls": [],
+      "not_available_when": ""
+    },
+    "category": {
+      "routes": [
+        {
+          "type": "css",
+          "how": "nav[class*=breadcrumb]",
+          "proof": "30/30",
+          "status": "proven",
+          "examples": [
+            {
+              "page": "https://www.signify.com/advance/en-us/products/retail-display-lighting/retail-display-lighting-modules/philips-certaflux/929001667806_NA/product",
+              "value": "Retail Display Lighting > Retail display lighting modules > CertaFlux > CertaFlux RDL canopy 855mm 835 G1"
+            },
+            {
+              "page": "https://www.signify.com/advance/en-us/products/led-modules/outdoor-modules/xitanium-fortimo-fastflex-da-dp-gen-5/929002868306_NA/product",
+              "value": "LED Modules > Outdoor modules > Fortimo FastFlex DA & DP gen 5 > Fortimo FastFlex LED 2x6/730 DP G5"
+            },
+            {
+              "page": "https://www.signify.com/advance/en-us/products/led-drivers/outdoor-and-industrial-led-drivers/advance-outdoor-and-industrial-0-10v/929000725113_NA/product",
+              "value": "LED Drivers > Outdoor and industrial LED drivers > Outdoor and Industrial 0-10V > XITANIUM 75W 1.05A 0-10V INT-Y"
+            }
+          ]
+        }
+      ],
+      "coverage": "30/30",
+      "status": "proven",
+      "browser_instructions": "",
+      "verify": "the page breadcrumb, without Home/Products",
+      "pitfalls": [],
+      "not_available_when": ""
+    },
+    "image": {
+      "routes": [
+        {
+          "type": "json_ld",
+          "how": "Product.image",
+          "proof": "30/30",
+          "status": "proven",
+          "examples": [
+            {
+              "page": "https://www.signify.com/advance/en-us/products/retail-display-lighting/retail-display-lighting-modules/philips-certaflux/929001667806_NA/product",
+              "value": "https://www.assets.signify.com/is/image/Signify/CertaFlux-1"
+            },
+            {
+              "page": "https://www.signify.com/advance/en-us/products/led-modules/outdoor-modules/xitanium-fortimo-fastflex-da-dp-gen-5/929002868306_NA/product",
+              "value": "https://www.assets.signify.com/is/image/Signify/Fortimo%20FastFlex%202x6%20DP%20G5_BVA"
+            },
+            {
+              "page": "https://www.signify.com/advance/en-us/products/led-drivers/outdoor-and-industrial-led-drivers/advance-outdoor-and-industrial-0-10v/929000725113_NA/product",
+              "value": "https://www.assets.signify.com/is/image/Signify/929000725113-Advance-Xitanium-XI075C105V070CNY2-RTP"
+            }
+          ]
+        }
+      ],
+      "coverage": "30/30",
+      "status": "proven",
+      "browser_instructions": "",
+      "verify": "a product photo URL, not a logo or placeholder",
+      "pitfalls": [],
+      "not_available_when": ""
+    },
+    "specs": {
+      "routes": [
+        {
+          "type": "css",
+          "how": "dl dt/dd pairs",
+          "proof": "30/30",
+          "status": "proven",
+          "examples": [
+            {
+              "page": "https://www.signify.com/advance/en-us/products/retail-display-lighting/retail-display-lighting-modules/philips-certaflux/929001667806_NA/product",
+              "value": "≥5 spec values"
+            },
+            {
+              "page": "https://www.signify.com/advance/en-us/products/led-modules/outdoor-modules/xitanium-fortimo-fastflex-da-dp-gen-5/929002868306_NA/product",
+              "value": "≥5 spec values"
+            },
+            {
+              "page": "https://www.signify.com/advance/en-us/products/led-drivers/outdoor-and-industrial-led-drivers/advance-outdoor-and-industrial-0-10v/929000725113_NA/product",
+              "value": "≥5 spec values"
+            }
+          ]
+        },
+        {
+          "type": "css",
+          "how": "dl.specification__list-item (label, value)",
+          "proof": "30/30",
+          "status": "proven",
+          "examples": [
+            {
+              "page": "https://www.signify.com/advance/en-us/products/retail-display-lighting/retail-display-lighting-modules/philips-certaflux/929001667806_NA/product",
+              "value": "20 rows"
+            },
+            {
+              "page": "https://www.signify.com/advance/en-us/products/led-modules/outdoor-modules/xitanium-fortimo-fastflex-da-dp-gen-5/929002868306_NA/product",
+              "value": "23 rows"
+            },
+            {
+              "page": "https://www.signify.com/advance/en-us/products/led-drivers/outdoor-and-industrial-led-drivers/advance-outdoor-and-industrial-0-10v/929000725113_NA/product",
+              "value": "36 rows"
+            }
+          ]
+        }
+      ],
+      "coverage": "30/30",
+      "status": "proven",
+      "browser_instructions": "",
+      "verify": "value present and belongs to this product",
+      "pitfalls": [],
+      "not_available_when": ""
+    },
+    "spec_sheet": {
+      "routes": [
+        {
+          "type": "css",
+          "how": "a[href] under heading \"product data sheet\"",
+          "proof": "25/30",
+          "status": "partial",
+          "examples": [
+            {
+              "page": "https://www.signify.com/advance/en-us/products/retail-display-lighting/retail-display-lighting-modules/philips-certaflux/929001667806_NA/product",
+              "value": "https://www.signify.com/api/assets/v1/file/Signify/content/CertaFlux-RDL-Accessories-Datasheet/CertaFlux_Accessories_Data_Sheet.pdf"
+            },
+            {
+              "page": "https://www.signify.com/advance/en-us/products/led-modules/outdoor-modules/xitanium-fortimo-fastflex-da-dp-gen-5/929002868306_NA/product",
+              "value": "https://www.signify.com/api/assets/v1/file/Signify/content/Fortimo-FastFlex-LED-2x6-DP-G5-2026-10-07/Fortimo_FastFlex_LED_2x6_DP_G5__2026_10_07_pdf.pdf"
+            },
+            {
+              "page": "https://www.signify.com/advance/en-us/products/led-drivers/outdoor-and-industrial-led-drivers/advance-outdoor-and-industrial-0-10v/929000725113_NA/product",
+              "value": "https://www.signify.com/api/assets/v1/file/Signify/content/929000725113-Advance-Xitanium-XI075C105V070CNY2-PDS/Datasheet_XITANIUM_75W_1_05A_0_10V_INT_Y.pdf"
+            }
+          ],
+          "label_variants": [
+            "Product Data Sheet pdf 1.6 MB",
+            "View",
+            "Product Data Sheet pdf 1.3 MB",
+            "Product Data Sheet pdf 1.5 MB",
+            "Product Data Sheet pdf 876.8 kB"
+          ]
+        },
+        {
+          "type": "css",
+          "how": "a[href] under heading \"specification sheet\"",
+          "proof": "2/30",
+          "status": "partial",
+          "examples": [
+            {
+              "page": "https://www.signify.com/advance/en-us/products/lighting-controls/sensors-and-accessories/signify-interact-luminaire-integrated-sensors-controllers/913701063113_NA/product",
+              "value": "https://www.signify.com/api/assets/v1/file/Signify/content/LCN41x0-x5-Outdoor-Parking-Sensor-Specification-Sheet/LCN41x0_x5_Outdoor_Parking_Sensor_Specification"
+            },
+            {
+              "page": "https://www.signify.com/advance/en-us/products/lighting-controls/sensors-and-accessories/signify-interact-luminaire-integrated-sensors-controllers/913701069403_NA/product",
+              "value": "https://www.signify.com/api/assets/v1/file/Signify/content/SC200B-SR-Sensor-Specification-Sheet/SC200B_SR_Sensor_Specification_Sheet.pdf"
+            }
+          ],
+          "label_variants": [
+            "View"
+          ]
+        }
+      ],
+      "coverage": "25/30",
+      "status": "partial",
+      "browser_instructions": "Section \"Downloads\": row titled \"Product Data Sheet\" (sometimes \"Specification sheet\"). Record link only.",
+      "verify": "the PDF prints this product's code on a row with ratings (spec_resolve matcher); a family sheet must list this code",
+      "pitfalls": [],
+      "not_available_when": ""
+    },
+    "installation": {
+      "routes": [
+        {
+          "type": "css",
+          "how": "a[href] under heading \"install instruction\"",
+          "proof": "3/30",
+          "status": "partial",
+          "examples": [
+            {
+              "page": "https://www.signify.com/advance/en-us/products/lighting-controls/sensors-and-accessories/advance-masterconnect-luminaire-integrated-sensors-and-accessories/929003918413_NA/product",
+              "value": "https://www.signify.com/api/assets/v1/file/Signify/content/ADVANCE-EasySense-SNM212MC-Installation-ALI/Installation_Instructions___EasySense.pdf"
+            },
+            {
+              "page": "https://www.signify.com/advance/en-us/products/lighting-controls/sensors-and-accessories/signify-interact-luminaire-integrated-sensors-controllers/913701063113_NA/product",
+              "value": "https://www.signify.com/api/assets/v1/file/Signify/content/LCN41x0-Sensor-Installation-Instructions/LCN41x0_Sensor_Installation_Instructions.pdf"
+            },
+            {
+              "page": "https://www.signify.com/advance/en-us/products/lighting-controls/sensors-and-accessories/signify-interact-luminaire-integrated-sensors-controllers/913701069403_NA/product",
+              "value": "https://www.signify.com/api/assets/v1/file/Signify/content/SC200B-Sensor-Installation-Instructions/SC200B_Sensor_Installation_Instructions.pdf"
+            }
+          ],
+          "label_variants": [
+            "View"
+          ]
+        }
+      ],
+      "coverage": "3/30",
+      "status": "partial",
+      "browser_instructions": "Section \"Downloads\": row \"Install instructions\" (few products).",
+      "verify": "value present and belongs to this product",
+      "pitfalls": [],
+      "not_available_when": ""
+    },
+    "manual": {
+      "routes": [],
+      "coverage": "0/30",
+      "status": "not_published",
+      "browser_instructions": "",
+      "verify": "value present and belongs to this product",
+      "pitfalls": [],
+      "not_available_when": "not seen on 30 sampled PDPs (single products; families are separate listing pages in family-urls.txt)"
+    },
+    "drawing_cad": {
+      "routes": [
+        {
+          "type": "css",
+          "how": "a[href] under heading \"cad drawing\"",
+          "proof": "19/30",
+          "status": "partial",
+          "examples": [
+            {
+              "page": "https://www.signify.com/advance/en-us/products/led-modules/outdoor-modules/xitanium-fortimo-fastflex-da-dp-gen-5/929002868306_NA/product",
+              "value": "https://www.signify.com/api/assets/v1/file/Signify/content/CAD-files-Fortimo-FastFlex-DA-DP-G5-1-4-MB-ZIP/CAD_Files.zip"
+            },
+            {
+              "page": "https://www.signify.com/advance/en-us/products/led-drivers/outdoor-and-industrial-led-drivers/advance-outdoor-and-industrial-0-10v/929000725113_NA/product",
+              "value": "https://www.docs.signify.com/assets/APL/929000725113-Advance-Xitanium-XI075C105V070CNY2-APL.stp"
+            },
+            {
+              "page": "https://www.signify.com/advance/en-us/products/led-modules/linear-and-area-modules/advance-led-strip-xu-1-row/929002770713_NA/product",
+              "value": "https://www.docs.signify.com/assets/APL/Advance-Fortimo-Strip-XU-47-5in-4000lm-LV1-APL.stp"
+            }
+          ],
+          "label_variants": [
+            "Download"
+          ]
+        }
+      ],
+      "coverage": "19/30",
+      "status": "partial",
+      "browser_instructions": "Section \"Downloads\": row \"CAD Drawings\".",
+      "verify": "value present and belongs to this product",
+      "pitfalls": [],
+      "not_available_when": ""
+    },
+    "certificate": {
+      "routes": [
+        {
+          "type": "css",
+          "how": "a[href] under heading \"certificate\"",
+          "proof": "7/30",
+          "status": "partial",
+          "examples": [
+            {
+              "page": "https://www.signify.com/advance/en-us/products/retail-display-lighting/retail-display-lighting-modules/philips-certaflux/929001667806_NA/product",
+              "value": "https://www.signify.com/api/assets/v1/file/Signify/content/2021A0313/CE_Certificate.pdf"
+            },
+            {
+              "page": "https://www.signify.com/advance/en-us/products/led-modules/outdoor-modules/xitanium-fortimo-fastflex-da-dp-gen-5/929002868306_NA/product",
+              "value": "https://www.signify.com/api/assets/v1/file/Signify/content/DK-52280-P6-A1-UL/CB_Certificate.pdf"
+            },
+            {
+              "page": "https://www.signify.com/advance/en-us/products/retail-display-lighting/retail-display-lighting-modules/philips-certaflux/929001665506_NA/product",
+              "value": "https://www.signify.com/api/assets/v1/file/Signify/content/2021A0313/CE_Certificate.pdf"
+            }
+          ],
+          "label_variants": [
+            "View",
+            "Download"
+          ]
+        },
+        {
+          "type": "css",
+          "how": "a[href] under heading \"environmental product declaration\"",
+          "proof": "1/30",
+          "status": "partial",
+          "examples": [
+            {
+              "page": "https://www.signify.com/advance/en-us/products/lighting-controls/sensors-and-accessories/signify-interact-luminaire-integrated-sensors-controllers/913701069403_NA/product",
+              "value": "https://www.signify.com/api/assets/v1/file/Signify/content/EPDInteractSC200B02SRSensorWH913701069403/EPD_Interact_SC200B_02_SR_Sensor_WH_913701069403.pdf"
+            }
+          ],
+          "label_variants": [
+            "View"
+          ]
+        }
+      ],
+      "coverage": "7/30",
+      "status": "partial",
+      "browser_instructions": "Section \"Downloads\": rows \"Certificate\" (UL/CSA) / \"Environmental product declaration\".",
+      "verify": "value present and belongs to this product",
+      "pitfalls": [],
+      "not_available_when": ""
+    },
+    "sds": {
+      "routes": [],
+      "coverage": "0/30",
+      "status": "not_published",
+      "browser_instructions": "",
+      "verify": "value present and belongs to this product",
+      "pitfalls": [],
+      "not_available_when": "not seen on 30 sampled PDPs (single products; families are separate listing pages in family-urls.txt)"
+    },
+    "catalog": {
+      "routes": [
+        {
+          "type": "css",
+          "how": "a[href] under heading \"brochure\"",
+          "proof": "2/30",
+          "status": "partial",
+          "examples": [
+            {
+              "page": "https://www.signify.com/advance/en-us/products/lighting-controls/sensors-and-accessories/philips-masterconnect-sensors-and-accessories/929003416513_NA/product",
+              "value": "https://www.signify.com/api/assets/v1/file/Signify/content/EasySense-SNS21x-SNS41x-MC-DIG/EasySense_SNS21x_SNS41x_MC_DIG.pdf"
+            },
+            {
+              "page": "https://www.signify.com/advance/en-us/products/lighting-controls/sensors-and-accessories/philips-masterconnect-sensors-and-accessories/929003416313_NA/product",
+              "value": "https://www.signify.com/api/assets/v1/file/Signify/content/EasySense-SNS21x-SNS41x-MC-DIG/EasySense_SNS21x_SNS41x_MC_DIG.pdf"
+            }
+          ],
+          "label_variants": [
+            "View"
+          ]
+        }
+      ],
+      "coverage": "2/30",
+      "status": "partial",
+      "browser_instructions": "Section \"Downloads\": \"Brochure\" / \"Additional literature\".",
+      "verify": "value present and belongs to this product",
+      "pitfalls": [],
+      "not_available_when": ""
+    },
+    "lifecycle": {
+      "routes": [],
+      "coverage": "0/30",
+      "status": "not_published",
+      "browser_instructions": "",
+      "verify": "value present and belongs to this product",
+      "pitfalls": [],
+      "not_available_when": "not seen on 30 sampled PDPs (single products; families are separate listing pages in family-urls.txt)"
+    },
+    "children": {
+      "routes": [],
+      "coverage": "0/30",
+      "status": "not_published",
+      "browser_instructions": "",
+      "verify": "every child code has its own row/page (family_explode)",
+      "pitfalls": [],
+      "not_available_when": "not seen on 30 sampled PDPs (single products; families are separate listing pages in family-urls.txt)"
+    },
+    "etim": {
+      "routes": [],
+      "coverage": "0/30",
+      "status": "not_published",
+      "browser_instructions": "",
+      "verify": "value present and belongs to this product",
+      "pitfalls": [],
+      "not_available_when": "not seen on 30 sampled PDPs (single products; families are separate listing pages in family-urls.txt)"
+    }
+  },
+  "rules": [
+    "Never compose or guess a URL: every value comes from a listed route or the browser instructions.",
+    "A route below 90% of the sample is partial: try the next route, then the browser instructions, then record not_available_when."
+  ],
+  "sample_urls": [
+    "https://www.signify.com/advance/en-us/products/retail-display-lighting/retail-display-lighting-modules/philips-certaflux/929001667806_NA/product",
+    "https://www.signify.com/advance/en-us/products/led-modules/outdoor-modules/xitanium-fortimo-fastflex-da-dp-gen-5/929002868306_NA/product",
+    "https://www.signify.com/advance/en-us/products/led-drivers/outdoor-and-industrial-led-drivers/advance-outdoor-and-industrial-0-10v/929000725113_NA/product",
+    "https://www.signify.com/advance/en-us/products/lighting-controls/sensors-and-accessories/advance-masterconnect-luminaire-integrated-sensors-and-accessories/929003918413_NA/product",
+    "https://www.signify.com/advance/en-us/products/retail-display-lighting/retail-display-lighting-modules/philips-certaflux/929001665506_NA/product",
+    "https://www.signify.com/advance/en-us/products/led-modules/linear-and-area-modules/advance-led-strip-xu-1-row/929002770713_NA/product",
+    "https://www.signify.com/advance/en-us/products/led-drivers/outdoor-and-industrial-led-drivers/advance-outdoor-and-industrial-0-10v/929000795313_NA/product",
+    "https://www.signify.com/advance/en-us/products/lighting-controls/sensors-and-accessories/philips-masterconnect-sensors-and-accessories/929003416513_NA/product",
+    "https://www.signify.com/advance/en-us/products/led-modules/outdoor-modules/xitanium-fortimo-fastflex-da-dp-gen-5/929002865906_NA/product",
+    "https://www.signify.com/advance/en-us/products/led-drivers/outdoor-and-industrial-led-drivers/advance-outdoor-single-current-and-non-dimmable/929001759513_NA/product",
+    "https://www.signify.com/advance/en-us/products/lighting-controls/sensors-and-accessories/philips-masterconnect-sensors-and-accessories/929003866213_NA/product",
+    "https://www.signify.com/advance/en-us/products/led-modules/linear-and-area-modules/advance-led-strip-1-row/929002751813_NA/product",
+    "https://www.signify.com/advance/en-us/products/led-drivers/linear-and-compact-led-drivers/advance-compact-0-10v-non-dim-to-off/929002750513_NA/product",
+    "https://www.signify.com/advance/en-us/products/lighting-controls/sensors-and-accessories/philips-masterconnect-sensors-and-accessories/929002813706_NA/product",
+    "https://www.signify.com/advance/en-us/products/led-modules/linear-and-area-modules/advance-led-strip-1-row/929002756313_NA/product",
+    "https://www.signify.com/advance/en-us/products/led-drivers/constant-voltage-drivers/philips-constant-voltage-led-transformers/929002105880_NA/product",
+    "https://www.signify.com/advance/en-us/products/lighting-controls/sensors-and-accessories/philips-masterconnect-sensors-and-accessories/929000767013_NA/product",
+    "https://www.signify.com/advance/en-us/products/led-modules/linear-and-area-modules/advance-led-strip-1-row/929002753213_NA/product",
+    "https://www.signify.com/advance/en-us/products/led-drivers/outdoor-and-industrial-led-drivers/advance-outdoor-single-current-and-non-dimmable/929000700302_NA/product",
+    "https://www.signify.com/advance/en-us/products/lighting-controls/sensors-and-accessories/signify-interact-luminaire-integrated-sensors-controllers/913701063113_NA/product",
+    "https://www.signify.com/advance/en-us/products/led-modules/linear-and-area-modules/advance-led-strip-1-row/929002761713_NA/product",
+    "https://www.signify.com/advance/en-us/products/led-drivers/linear-and-compact-led-drivers/advance-linear-0-10v-dim-to-off/929002768413_NA/product",
+    "https://www.signify.com/advance/en-us/products/lighting-controls/sensors-and-accessories/philips-masterconnect-sensors-and-accessories/929003417206_NA/product",
+    "https://www.signify.com/advance/en-us/products/led-modules/outdoor-modules/xitanium-fortimo-fastflex-da-dp-gen-5/929002867506_NA/product",
+    "https://www.signify.com/advance/en-us/products/led-drivers/linear-and-compact-led-drivers/advance-linear-0-10v-non-dim-to-off/929002757613_NA/product",
+    "https://www.signify.com/advance/en-us/products/lighting-controls/sensors-and-accessories/signify-interact-luminaire-integrated-sensors-controllers/913701069403_NA/product",
+    "https://www.signify.com/advance/en-us/products/led-modules/outdoor-modules/xitanium-fortimo-fastflex-da-dp-gen-5/929002868006_NA/product",
+    "https://www.signify.com/advance/en-us/products/led-drivers/linear-and-compact-led-drivers/advance-compact-le-te/929000766013_NA/product",
+    "https://www.signify.com/advance/en-us/products/lighting-controls/sensors-and-accessories/philips-masterconnect-sensors-and-accessories/929003416313_NA/product",
+    "https://www.signify.com/advance/en-us/products/led-modules/linear-and-area-modules/advance-led-line-and-led-line-high-flux/929000797613_NA/product"
+  ]
+}

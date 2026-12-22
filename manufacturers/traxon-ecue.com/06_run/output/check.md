@@ -1,0 +1,1 @@
+pass (lighting 2026-12-13 lead p2 alone (RAM full, no splits): 320/320 lines captured by goto, 2 s gap, tabs 2->6, 0 blocks; 316 URL keys (4 redirect aliases merged), 315 products + 115 models (Models tab), 1 unavailable (na sympl-essential2-node 404); dupcheck GATE PASS)

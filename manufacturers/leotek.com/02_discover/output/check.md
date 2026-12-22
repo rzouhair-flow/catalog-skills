@@ -1,0 +1,1 @@
+pass (lighting lead p4: sitemap_index -> product-sitemap 54 /product/ URLs; 8 product-category listings + product mega menu add 3 menu-only pages (evl2-series-40a-max, ic48a-adv48a-pos, ped-signal-dil-dp-16) -> 57 in lighting-ref-urls.txt; no site search / finder beyond listings; 0 sitemap-only)

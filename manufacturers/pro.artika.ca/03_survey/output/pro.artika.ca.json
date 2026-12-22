@@ -1,0 +1,468 @@
+{
+ "site": "https://pro.artika.ca",
+ "surveyed": "2026-12-10",
+ "sample_size": 30,
+ "fetch_failures": {},
+ "product_url_marker": "/products/",
+ "page_kinds": {
+  "product": 30
+ },
+ "not_product_pages": {},
+ "family_pages": {
+  "count": 1,
+  "of": 30,
+  "examples": {
+   "https://pro.artika.ca/products/skylight-pro-12-5cct-led-wet-rated-6-pack": {
+    "why": "children listed on page",
+    "how": "parts table (child_links)"
+   }
+  }
+ },
+ "page_type": "server_html",
+ "document_sections_seen": [
+  "Specifications",
+  "Technical Documents"
+ ],
+ "site_furniture_documents": [
+  "https://cdn.shopify.com/s/files/1/0725/3858/7372/files/001e43550328e53f386bd3f68894717bf3c650e0_9FLPR_SP35C_WJ_12PKW_Specsheet.pdf",
+  "https://cdn.shopify.com/s/files/1/0725/3858/7372/files/00e1dfd09f09073225f80064e183100cf9ca0bbd_STELLIO_13FM_ST_WH_2PK_Specsheet_d88c1c33-0508-43a1-9609-ab117d325171.pdf",
+  "https://cdn.shopify.com/s/files/1/0725/3858/7372/files/018664b0220b66a40d71e30fc2ce16f9a37d7078_MYLO_16VAN_MY_CH10TE10_J_Specsheet_e14a9f4f-4b21-468a-98cc-a08363f6ec14.pdf",
+  "https://cdn.shopify.com/s/files/1/0725/3858/7372/files/021d52cfb5596a64eac3307f160928eccf842bb3_Skylight_INCH_7FLPR_SP35C_WJ_12PKW_IM.pdf",
+  "https://cdn.shopify.com/s/files/1/0725/3858/7372/files/02bb6e871f413c78295365c861415e013980edb5_OUT_LPC_SSJ_Specsheet.pdf",
+  "https://cdn.shopify.com/s/files/1/0725/3858/7372/files/03f759bfd771721fb58748bb1f48c7105f3e4495_Miko_PDT_MKC_BL17TE10_J_Specsheet_83a52a5b-df08-48d3-8737-1c3d712efb02.pdf",
+  "https://cdn.shopify.com/s/files/1/0725/3858/7372/files/03fa1caaa1acb65b974661eb05129bbe1d9f2289_Mylo_36VAN_MY_BN10TE10_J_IM.pdf",
+  "https://cdn.shopify.com/s/files/1/0725/3858/7372/files/044e7daffb4abd488e05a745da28b6918419928d_Skylight_5FLP_SPY5C_10TE10J_IM.pdf",
+  "https://cdn.shopify.com/s/files/1/0725/3858/7372/files/04e71c84805f15c97b761e5fecbe69548de675ec_PDT_DEC_BLJ_Specsheet.pdf",
+  "https://cdn.shopify.com/s/files/1/0725/3858/7372/files/05379a3894557d6a42899e85ccfae169bdf67406_16VAN_NU_CH10TE10_J_Specsheet.pdf"
+ ],
+ "fields": {
+  "sku": {
+   "routes": [
+    {
+     "type": "json_ld",
+     "how": "Product.sku",
+     "proof": "30/30",
+     "status": "proven",
+     "examples": [
+      {
+       "page": "https://pro.artika.ca/products/halo-planter-led-wall-sconce",
+       "value": "OUP-HPC-BLJ"
+      },
+      {
+       "page": "https://pro.artika.ca/products/delta-led-indoor-outdoor-wall-light-21",
+       "value": "21OUT-DLC-BLJ"
+      },
+      {
+       "page": "https://pro.artika.ca/products/15-led-skylight-with-3-colour-trim-rings",
+       "value": "15FLP-SPY5C-10TE10J"
+      }
+     ]
+    },
+    {
+     "type": "page_state",
+     "how": "embedded JSON key \"sku\"",
+     "proof": "30/30",
+     "status": "proven",
+     "examples": [
+      {
+       "page": "https://pro.artika.ca/products/halo-planter-led-wall-sconce",
+       "value": "FAB-BRLU5C-J"
+      },
+      {
+       "page": "https://pro.artika.ca/products/delta-led-indoor-outdoor-wall-light-21",
+       "value": "FAB-BRLU5C-J"
+      },
+      {
+       "page": "https://pro.artika.ca/products/15-led-skylight-with-3-colour-trim-rings",
+       "value": "FAB-BRLU5C-J"
+      }
+     ]
+    }
+   ],
+   "coverage": "30/30",
+   "status": "proven",
+   "browser_instructions": "",
+   "verify": "equals the code printed on the page heading or spec table, not a page id",
+   "pitfalls": [],
+   "not_available_when": ""
+  },
+  "name": {
+   "routes": [
+    {
+     "type": "json_ld",
+     "how": "Product.name",
+     "proof": "30/30",
+     "status": "proven",
+     "examples": [
+      {
+       "page": "https://pro.artika.ca/products/halo-planter-led-wall-sconce",
+       "value": "Halo Planter LED Wall Sconce"
+      },
+      {
+       "page": "https://pro.artika.ca/products/delta-led-indoor-outdoor-wall-light-21",
+       "value": "Delta LED Indoor/Outdoor Wall Light 21\""
+      },
+      {
+       "page": "https://pro.artika.ca/products/15-led-skylight-with-3-colour-trim-rings",
+       "value": "Skylight 15\" LED with 3 Color Trim Rings"
+      }
+     ]
+    },
+    {
+     "type": "css",
+     "how": "h1",
+     "proof": "30/30",
+     "status": "proven",
+     "examples": [
+      {
+       "page": "https://pro.artika.ca/products/halo-planter-led-wall-sconce",
+       "value": "Store Locator"
+      },
+      {
+       "page": "https://pro.artika.ca/products/delta-led-indoor-outdoor-wall-light-21",
+       "value": "Store Locator"
+      },
+      {
+       "page": "https://pro.artika.ca/products/15-led-skylight-with-3-colour-trim-rings",
+       "value": "Store Locator"
+      }
+     ]
+    }
+   ],
+   "coverage": "30/30",
+   "status": "proven",
+   "browser_instructions": "",
+   "verify": "value present and belongs to this product",
+   "pitfalls": [],
+   "not_available_when": ""
+  },
+  "category": {
+   "routes": [
+    {
+     "type": "json_ld",
+     "how": "BreadcrumbList",
+     "proof": "30/30",
+     "status": "proven",
+     "examples": [
+      {
+       "page": "https://pro.artika.ca/products/halo-planter-led-wall-sconce",
+       "value": "All Products > All Lighting > Wall Sconces > Halo Planter LED Wall Sconce"
+      },
+      {
+       "page": "https://pro.artika.ca/products/delta-led-indoor-outdoor-wall-light-21",
+       "value": "All Products > All Lighting > Wall Sconces > Delta LED Indoor/Outdoor Wall Light 21\""
+      },
+      {
+       "page": "https://pro.artika.ca/products/15-led-skylight-with-3-colour-trim-rings",
+       "value": "All Products > All Lighting > Skylight 15\" LED with 3 Color Trim Rings"
+      }
+     ]
+    }
+   ],
+   "coverage": "30/30",
+   "status": "proven",
+   "browser_instructions": "",
+   "verify": "the page breadcrumb, without Home/Products",
+   "pitfalls": [],
+   "not_available_when": ""
+  },
+  "image": {
+   "routes": [
+    {
+     "type": "json_ld",
+     "how": "Product.image",
+     "proof": "30/30",
+     "status": "proven",
+     "examples": [
+      {
+       "page": "https://pro.artika.ca/products/halo-planter-led-wall-sconce",
+       "value": "…"
+      },
+      {
+       "page": "https://pro.artika.ca/products/delta-led-indoor-outdoor-wall-light-21",
+       "value": "…"
+      },
+      {
+       "page": "https://pro.artika.ca/products/15-led-skylight-with-3-colour-trim-rings",
+       "value": "…"
+      }
+     ]
+    },
+    {
+     "type": "css",
+     "how": "meta[property=\"og:image\"]@content",
+     "proof": "30/30",
+     "status": "proven",
+     "examples": [
+      {
+       "page": "https://pro.artika.ca/products/halo-planter-led-wall-sconce",
+       "value": "…"
+      },
+      {
+       "page": "https://pro.artika.ca/products/delta-led-indoor-outdoor-wall-light-21",
+       "value": "…"
+      },
+      {
+       "page": "https://pro.artika.ca/products/15-led-skylight-with-3-colour-trim-rings",
+       "value": "…"
+      }
+     ]
+    }
+   ],
+   "coverage": "30/30",
+   "status": "proven",
+   "browser_instructions": "",
+   "verify": "a product photo URL, not a logo or placeholder",
+   "pitfalls": [],
+   "not_available_when": ""
+  },
+  "specs": {
+   "routes": [
+    {
+     "type": "css",
+     "how": "li.product-spec (label, value)",
+     "proof": "30/30",
+     "status": "proven",
+     "examples": [
+      {
+       "page": "https://pro.artika.ca/products/halo-planter-led-wall-sconce",
+       "value": "23 rows"
+      },
+      {
+       "page": "https://pro.artika.ca/products/delta-led-indoor-outdoor-wall-light-21",
+       "value": "23 rows"
+      },
+      {
+       "page": "https://pro.artika.ca/products/15-led-skylight-with-3-colour-trim-rings",
+       "value": "23 rows"
+      }
+     ]
+    }
+   ],
+   "coverage": "30/30",
+   "status": "proven",
+   "browser_instructions": "",
+   "verify": "value present and belongs to this product",
+   "pitfalls": [],
+   "not_available_when": ""
+  },
+  "spec_sheet": {
+   "routes": [
+    {
+     "type": "css",
+     "how": "a[href*=\"/files/\"]",
+     "proof": "23/30",
+     "status": "partial",
+     "examples": [
+      {
+       "page": "https://pro.artika.ca/products/delta-led-indoor-outdoor-wall-light-21",
+       "value": "https://pro.artika.ca/cdn/shop/files/e284b8bec2279fdff6e845543a273a385356f4f7_21OUT_DLC_BLJ_Specsheet.pdf?v=14669028835550208502"
+      },
+      {
+       "page": "https://pro.artika.ca/products/rialto-led-indoor-wall-sconce-0-10v-120-277v",
+       "value": "https://pro.artika.ca/cdn/shop/files/141d14fb466511d2df79aaf7288c16844bf3f32a_SCO_RIC_MB1710V_JA_Spe_Sheet_2025.pdf?v=11337876694190542745"
+      },
+      {
+       "page": "https://pro.artika.ca/products/flint-led-pendant",
+       "value": "https://pro.artika.ca/cdn/shop/files/fa6f3a419401fa4ad5dc12d34050ffee19eccb06_PDT_FL_BL10TE10_J_Specsheet.pdf?v=13696126093571600564"
+      }
+     ],
+     "label_variants": [
+      "Open Spec Sheet"
+     ]
+    },
+    {
+     "type": "page_state",
+     "how": "PDF in embedded JSON",
+     "proof": "22/30",
+     "status": "partial",
+     "examples": [
+      {
+       "page": "https://pro.artika.ca/products/delta-led-indoor-outdoor-wall-light-21",
+       "value": "https://pro.artika.ca/cdn/shop/files/e284b8bec2279fdff6e845543a273a385356f4f7_21OUT_DLC_BLJ_Specsheet.pdf"
+      },
+      {
+       "page": "https://pro.artika.ca/products/flint-led-pendant",
+       "value": "https://pro.artika.ca/cdn/shop/files/fa6f3a419401fa4ad5dc12d34050ffee19eccb06_PDT_FL_BL10TE10_J_Specsheet.pdf"
+      },
+      {
+       "page": "https://pro.artika.ca/products/concerto-led-pendant",
+       "value": "https://pro.artika.ca/cdn/shop/files/b4f104cd5154b14f3842a856145b16ad927b4582_Concerto_PDT_COC_BLJ_Specsheet_2795565e-3f39-404e-8198-f34c32c37534.pdf"
+      }
+     ],
+     "label_variants": [
+      "st role= list ><li class= product-files-list__item ><a href=",
+      "></a> </li><li class= product-files-list__item ><a href="
+     ]
+    }
+   ],
+   "coverage": "23/30",
+   "status": "partial",
+   "browser_instructions": "",
+   "verify": "the PDF prints this product's code on a row with ratings (spec_resolve matcher); a family sheet must list this code",
+   "pitfalls": [],
+   "not_available_when": ""
+  },
+  "installation": {
+   "routes": [],
+   "coverage": "0/30",
+   "status": "not_found_on_sample",
+   "browser_instructions": "",
+   "verify": "value present and belongs to this product",
+   "pitfalls": [],
+   "not_available_when": ""
+  },
+  "manual": {
+   "routes": [
+    {
+     "type": "css",
+     "how": "a[href*=\"/files/\"]",
+     "proof": "26/30",
+     "status": "partial",
+     "examples": [
+      {
+       "page": "https://pro.artika.ca/products/halo-planter-led-wall-sconce",
+       "value": "https://pro.artika.ca/cdn/shop/files/3cb6c5b22da41f268d752cc2255054d2b270b889_Halo_OUP_HPC_BLJ_IM.pdf?v=7702709547772286653"
+      },
+      {
+       "page": "https://pro.artika.ca/products/delta-led-indoor-outdoor-wall-light-21",
+       "value": "https://pro.artika.ca/cdn/shop/files/a6657a9938007ee33ef985db97487eefa54f8ff3_Delta_21OUT_DLC_BLJ_IM.pdf?v=18070932480158406792"
+      },
+      {
+       "page": "https://pro.artika.ca/products/15-led-skylight-with-3-colour-trim-rings",
+       "value": "https://pro.artika.ca/cdn/shop/files/84c2f9812e78c3b9f8b96578ca3d636b574adf71_Skylight_15FLP_SPY5C_10TE10J_IM.pdf?v=7105659068596940916"
+      }
+     ],
+     "label_variants": [
+      "Open Product Manual"
+     ]
+    }
+   ],
+   "coverage": "26/30",
+   "status": "partial",
+   "browser_instructions": "",
+   "verify": "value present and belongs to this product",
+   "pitfalls": [],
+   "not_available_when": ""
+  },
+  "drawing_cad": {
+   "routes": [],
+   "coverage": "0/30",
+   "status": "not_found_on_sample",
+   "browser_instructions": "",
+   "verify": "value present and belongs to this product",
+   "pitfalls": [],
+   "not_available_when": ""
+  },
+  "certificate": {
+   "routes": [],
+   "coverage": "0/30",
+   "status": "not_found_on_sample",
+   "browser_instructions": "",
+   "verify": "value present and belongs to this product",
+   "pitfalls": [],
+   "not_available_when": ""
+  },
+  "sds": {
+   "routes": [],
+   "coverage": "0/30",
+   "status": "not_found_on_sample",
+   "browser_instructions": "",
+   "verify": "value present and belongs to this product",
+   "pitfalls": [],
+   "not_available_when": ""
+  },
+  "catalog": {
+   "routes": [],
+   "coverage": "0/30",
+   "status": "not_found_on_sample",
+   "browser_instructions": "",
+   "verify": "value present and belongs to this product",
+   "pitfalls": [],
+   "not_available_when": ""
+  },
+  "lifecycle": {
+   "routes": [],
+   "coverage": "0/30",
+   "status": "not_found_on_sample",
+   "browser_instructions": "",
+   "verify": "value present and belongs to this product",
+   "pitfalls": [],
+   "not_available_when": ""
+  },
+  "children": {
+   "routes": [
+    {
+     "type": "css",
+     "how": "parts table (child_links)",
+     "proof": "3/30",
+     "status": "partial",
+     "examples": [
+      {
+       "page": "https://pro.artika.ca/products/delta-led-indoor-outdoor-wall-light-21",
+       "value": "1 parts"
+      },
+      {
+       "page": "https://pro.artika.ca/products/skylight-pro-12-5cct-led-wet-rated-6-pack",
+       "value": "2 parts"
+      },
+      {
+       "page": "https://pro.artika.ca/products/tivoli-27-vanity-light",
+       "value": "1 parts"
+      }
+     ]
+    }
+   ],
+   "coverage": "3/30",
+   "status": "partial",
+   "browser_instructions": "",
+   "verify": "every child code has its own row/page (family_explode)",
+   "pitfalls": [],
+   "not_available_when": ""
+  }
+ },
+ "rules": [
+  "Never compose or guess a URL: every value comes from a listed route or the browser instructions.",
+  "A route below 90% of the sample is partial: try the next route, then the browser instructions, then record not_available_when."
+ ],
+ "sample_urls": [
+  "https://pro.artika.ca/products/halo-planter-led-wall-sconce",
+  "https://pro.artika.ca/products/delta-led-indoor-outdoor-wall-light-21",
+  "https://pro.artika.ca/products/15-led-skylight-with-3-colour-trim-rings",
+  "https://pro.artika.ca/products/skylight-pro-12-5cct-led-wet-rated-6-pack",
+  "https://pro.artika.ca/products/rialto-led-indoor-wall-sconce-0-10v-120-277v",
+  "https://pro.artika.ca/products/flint-led-pendant",
+  "https://pro.artika.ca/products/concerto-led-pendant",
+  "https://pro.artika.ca/products/stellio-led-flush-mount-13in-2pack",
+  "https://pro.artika.ca/products/swirl-low-voltage-bollards-4-pack",
+  "https://pro.artika.ca/products/32-blake-3l-tracklight",
+  "https://pro.artika.ca/products/skyview-4in-recess-downlight-slim-panel-5cct",
+  "https://pro.artika.ca/products/verner-plug-in-landscape-single-cct-4-pack",
+  "https://pro.artika.ca/products/tivoli-27-vanity-light",
+  "https://pro.artika.ca/products/fritz-pendant-pro-21-5cct",
+  "https://pro.artika.ca/products/miko-3cct-led-mini-pendant",
+  "https://pro.artika.ca/products/skyview-4in-gimbal-round-5cct",
+  "https://pro.artika.ca/products/denali-led-pendant-3cct",
+  "https://pro.artika.ca/products/valor-round-led-indoor-outdoor-wall-light",
+  "https://pro.artika.ca/products/mezzo-led-indoor-outdoor-wall-sconce-light",
+  "https://pro.artika.ca/products/kirby-led-outdoor-0-10v-photocell-wall-sconce",
+  "https://pro.artika.ca/products/lennox-pro-led-outdoor-wall-light",
+  "https://pro.artika.ca/products/ghost-pro-integrated-led-outdoor-wall-light",
+  "https://pro.artika.ca/products/lydel-led-ceiling-light",
+  "https://pro.artika.ca/products/32-rowen-3l-tracklight",
+  "https://pro.artika.ca/products/gemini-low-voltage-bollards-4-pack",
+  "https://pro.artika.ca/products/alpha-led-track-3-light",
+  "https://pro.artika.ca/products/starraker-led-flush-mount-light",
+  "https://pro.artika.ca/products/7-led-skylight-with-3-colour-trim-rings",
+  "https://pro.artika.ca/products/dark-sky-pro-step-integrated-outdoor-light",
+  "https://pro.artika.ca/products/c7-low-voltage-bollards-4-pack",
+  "https://pro.artika.ca/products/manor-27-led-vanity-light-5cct",
+  "https://pro.artika.ca/products/5-led-skylight-with-3-colour-trim-rings",
+  "https://pro.artika.ca/products/beam-pro-6-integrated-led-2-in-1-ceiling-mount-pendant",
+  "https://pro.artika.ca/products/skyview-4in-gimbal-square-5cct",
+  "https://pro.artika.ca/products/kalio-indoor-led-wall-sconce-32in-0-10v-120-277v",
+  "https://pro.artika.ca/products/skyview-4in-regressed-square-5cct",
+  "https://pro.artika.ca/products/skyview-4in-regressed-round-5cct",
+  "https://pro.artika.ca/products/fritz-mini-led-pendant"
+ ]
+}

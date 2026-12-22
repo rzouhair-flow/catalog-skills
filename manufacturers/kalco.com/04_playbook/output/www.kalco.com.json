@@ -1,0 +1,143 @@
+{
+ "site": "https://www.kalco.com",
+ "learned": "2026-12-11, kalco ICM agent (sample gap-fill), plain HTTP rung 1, shape after blackjacklighting.com playbook (WooCommerce). WordPress + WooCommerce + Divi theme builder. Walk-through of HTML: crescent-18-in-pearlized-antique-brass-table, colorways-36in-mirror, fractal-flush-mount, anastasia-outdoor-1-light-small-wall-bracket, somers-2-light-ada-sconce, bradbury-24-inch-pendant, plus the 30-page survey sample.",
+ "navigation": {
+  "start": [
+   "https://www.kalco.com/product-sitemap.xml"
+  ],
+  "product_links": {
+   "do": "read",
+   "css": "loc",
+   "attr": "text",
+   "all": true
+  },
+  "instructions": "robots lists /sitemap.xml (google-sitemap-generator index) -> product-sitemap.xml = 997 /product/<slug> pages (no trailing slash). /wp-sitemap.xml is an empty urlset: ignore it.",
+  "not_products": [
+   "/product-category/",
+   "/product-collection/",
+   "/collection/",
+   "/wp-content/uploads/"
+  ]
+ },
+ "variants": [
+  {
+   "name": "product",
+   "match": {
+    "url": "/product/[^/]+/?$",
+    "css": "h1"
+   },
+   "fields": {
+    "sku": {
+     "steps": [
+      {
+       "do": "read",
+       "css": ".et_pb_heading_0_tb_body h1.et_pb_module_header"
+      }
+     ],
+     "instructions": "Top of the product column: the item code shown as a large heading above the product title (e.g. '312552PN', '9411MB'). Same value as JSON-LD Product.sku.",
+     "verify": "digits + finish letters, equals JSON-LD Product.sku and the image file name",
+     "pitfalls": [
+      "the first h1s on the page are the mega-menu labels 'Hanging' / 'Ceiling' / 'Wall': never plain h1"
+     ],
+     "not_available_when": "never seen"
+    },
+    "name": {
+     "steps": [
+      {
+       "do": "read",
+       "css": ".et_pb_wc_title h1"
+      }
+     ],
+     "instructions": "Heading right under the item code: product title (e.g. 'Bradbury 24-in 4 Light Polished Nickel Pendant'). Same as JSON-LD Product.name.",
+     "verify": "collection name + size + light count + finish + type",
+     "pitfalls": [
+      "plain h1 is the mega menu ('Hanging')"
+     ],
+     "not_available_when": "never seen"
+    },
+    "description": {
+     "steps": [
+      {
+       "do": "read",
+       "css": ".et_pb_wc_description .et_pb_module_inner p",
+       "all": true
+      }
+     ],
+     "instructions": "Prose paragraph(s) above the 'Documents' and 'Specifications' toggles.",
+     "verify": "prose about this collection / product",
+     "pitfalls": [],
+     "not_available_when": "some pages may have no description"
+    },
+    "category": {
+     "steps": [
+      {
+       "do": "read",
+       "css": "ul.product-breadcrumb li",
+       "all": true
+      }
+     ],
+     "instructions": "Line under the title area: 'Category: <type> > Collection: <name>' (e.g. 'Category: Pendant', 'Collection: Bradbury'). Take both items.",
+     "verify": "Category link under /product-category/, Collection link under /collection/",
+     "pitfalls": [],
+     "not_available_when": "never seen"
+    },
+    "image": {
+     "steps": [
+      {
+       "do": "read",
+       "css": "div.woocommerce-product-gallery__image a",
+       "attr": "href",
+       "all": true
+      }
+     ],
+     "instructions": "Product gallery: each thumbnail links a full-size /wp-content/uploads/ image named after the SKU (312552PN-2.jpg). Record URLs; never download.",
+     "verify": "URL under /wp-content/uploads/ containing the SKU",
+     "pitfalls": [
+      "img src are -1000x1000 / -480x480 resized copies: take the a href"
+     ],
+     "not_available_when": "never seen"
+    },
+    "specs": {
+     "steps": [
+      {
+       "do": "read",
+       "css": "table.woocommerce-product-attributes tr",
+       "all": true
+      }
+     ],
+     "instructions": "Toggle 'Specifications': table rows th label / td value (Collection, Fixture Dimensions (in), Canopy Dimensions (in), Finish, Rating, Number of Lights, Light Type, Bulb Info, Voltage, ADA, UL, ETL, Country of Origin ...). Present in the HTML while the toggle is closed.",
+     "verify": "15-21 rows of label value",
+     "pitfalls": [],
+     "not_available_when": "never seen"
+    },
+    "installation": {
+     "steps": [
+      {
+       "do": "read",
+       "css": "script#divi-script-library-link-js-extra",
+       "extract": "icon_list_item_\\d+_tb_body\",\"url\":\"([^\"]+)\""
+      }
+     ],
+     "instructions": "Toggle 'Documents': item 'Assembly Sheet'. It has no <a href>; the link is in the page's script var diviElementLinkData (entry whose class ends et_pb_icon_list_item_N_tb_body), an S3 PDF like https://s3.us-west-2.amazonaws.com/catsy.1153/9411_InstallSheet.pdf. Record the URL; never open.",
+     "verify": "catsy.1153/<base code>_InstallSheet.pdf, base code = SKU without finish letters",
+     "pitfalls": [
+      "other diviElementLinkData entries (et_pb_group_N_tb_header) are mega-menu product links, not documents"
+     ],
+     "not_available_when": "about 1 in 5 pages lists no Assembly Sheet (survey 27/30, check 16/20)"
+    }
+   }
+  }
+ ],
+ "not_published": {
+  "spec_sheet": "'Data Sheet' in the Documents toggle is a JS button (a#generate-pdf href='#') that has admin-ajax build a temporary PDF; no stable URL on the page; never composed",
+  "manual": "none (only Assembly Sheet)",
+  "drawing_cad": "none",
+  "photometrics": "none",
+  "certificate": "UL/ETL stated as Yes/No spec rows only",
+  "sds": "none",
+  "catalog": "Catalogs page is site-level, not per product",
+  "lifecycle": "not stated ('Last Chance' is a site listing, not a page label)",
+  "children": "one SKU per page; the carousel lists related collection members, each with its own page",
+  "etim": "not on site"
+ }
+}

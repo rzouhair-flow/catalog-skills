@@ -1,0 +1,27 @@
+{
+ "checked": 20,
+ "fetch_failures": {},
+ "fields": {
+  "sku": "20/20",
+  "name": "20/20",
+  "image": "20/20",
+  "specs": "19/20",
+  "spec_sheet": "0/20",
+  "installation": "2/20",
+  "manual": "2/20",
+  "drawing_cad": "0/20",
+  "certificate": "0/20",
+  "sds": "0/20",
+  "catalog": "0/20",
+  "children": "19/20",
+  "technical_sku": "19/20",
+  "replacement_sku": "17/20",
+  "submittal_tool": "1/20",
+  "description": "20/20",
+  "part_descriptions": "20/20",
+  "install_guide": "2/20",
+  "certificates": "0/20",
+  "component_skus": "18/20",
+  "part_images": "17/20"
+ }
+}

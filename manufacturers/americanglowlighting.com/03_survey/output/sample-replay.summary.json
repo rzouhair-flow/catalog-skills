@@ -1,0 +1,133 @@
+{
+ "site": "https://americanglowlighting.com",
+ "pages": 30,
+ "unmatched_pages": [],
+ "variants": {
+  "product": {
+   "pages": 30,
+   "fields": {
+    "sku": "26/30",
+    "name": "30/30",
+    "description": "26/30",
+    "category": "30/30",
+    "image": "30/30",
+    "spec_sheet": "15/30",
+    "installation": "6/30",
+    "catalog": "5/30"
+   }
+  }
+ },
+ "failing": {
+  "product.installation": [
+   {
+    "page": "https://americanglowlighting.com/product/fleur-de-lis/",
+    "trace": [
+     "read FAIL no matching HTML value"
+    ]
+   },
+   {
+    "page": "https://americanglowlighting.com/product/gas-connector-cover-304-stainless-steel/",
+    "trace": [
+     "read FAIL no matching HTML value"
+    ]
+   },
+   {
+    "page": "https://americanglowlighting.com/product/fixed-evenglo-heater-with-line-supply/",
+    "trace": [
+     "read FAIL no matching HTML value"
+    ]
+   }
+  ],
+  "product.catalog": [
+   {
+    "page": "https://americanglowlighting.com/product/fleur-de-lis/",
+    "trace": [
+     "read FAIL no matching HTML value"
+    ]
+   },
+   {
+    "page": "https://americanglowlighting.com/product/gas-connector-cover-304-stainless-steel/",
+    "trace": [
+     "read FAIL no matching HTML value"
+    ]
+   },
+   {
+    "page": "https://americanglowlighting.com/product/the-kronberg",
+    "trace": [
+     "read FAIL no matching HTML value"
+    ]
+   }
+  ],
+  "product.spec_sheet": [
+   {
+    "page": "https://americanglowlighting.com/product/gas-connector-cover-304-stainless-steel/",
+    "trace": [
+     "read FAIL no matching HTML value"
+    ]
+   },
+   {
+    "page": "https://americanglowlighting.com/product/fixed-evenglo-heater-with-line-supply/",
+    "trace": [
+     "read FAIL no matching HTML value"
+    ]
+   },
+   {
+    "page": "https://americanglowlighting.com/product/plastic-ladder-rest-balls/",
+    "trace": [
+     "read FAIL no matching HTML value"
+    ]
+   }
+  ],
+  "product.sku": [
+   {
+    "page": "https://americanglowlighting.com/product/copper-chain/",
+    "trace": [
+     "read FAIL no matching HTML value"
+    ]
+   },
+   {
+    "page": "https://americanglowlighting.com/product/gray-classic-fire-glass/",
+    "trace": [
+     "read FAIL no matching HTML value"
+    ]
+   },
+   {
+    "page": "https://americanglowlighting.com/product/starfire-classic-fire-glass/",
+    "trace": [
+     "read FAIL no matching HTML value"
+    ]
+   }
+  ],
+  "product.description": [
+   {
+    "page": "https://americanglowlighting.com/product/copper-chain/",
+    "trace": [
+     "read FAIL no matching HTML value"
+    ]
+   },
+   {
+    "page": "https://americanglowlighting.com/product/gray-classic-fire-glass/",
+    "trace": [
+     "read FAIL no matching HTML value"
+    ]
+   },
+   {
+    "page": "https://americanglowlighting.com/product/starfire-classic-fire-glass/",
+    "trace": [
+     "read FAIL no matching HTML value"
+    ]
+   }
+  ]
+ },
+ "missing_instructions": [],
+ "html_only": true,
+ "page_and_robots_requests": 0,
+ "stopped": "",
+ "unattempted": 0,
+ "families": {},
+ "parts_with_parent": 0,
+ "spec_sources": {
+  "linked_spec_sheet_unproven": 15,
+  "none": 15
+ }
+}

@@ -1,0 +1,1 @@
+pass (lighting lead p4: one template (WooCommerce single product + Elementor + WP File Download); server HTML = rendered for h1, meta, intro, og:image, doc library root files; sub-folders via admin-ajax files.display JSON; 4/4 survey pages same shape)

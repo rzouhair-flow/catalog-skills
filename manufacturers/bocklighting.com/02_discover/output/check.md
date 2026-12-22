@@ -1,0 +1,1 @@
+pass: robots sitemaps -> products.xml 1088 URLs = 427 English product pages (es/fr-CA copies dropped) + 36 /products/<category> listings (static.xml) + 9 collections = 472 lines in lighting-ref-urls.txt. Install hub /install-instructions: 22 PDFs (install-hub.csv). No REF by-host file. Listing vs sitemap comparison runs on captured links at merge.

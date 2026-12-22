@@ -1,0 +1,687 @@
+{
+ "report": {
+  "site": "https://www.afxinc.com",
+  "pages": 6,
+  "unmatched_pages": [],
+  "variants": {
+   "single_item": {
+    "pages": 4,
+    "fields": {
+     "sku": "4/4",
+     "name": "4/4",
+     "description": "4/4",
+     "category": "0/4",
+     "image": "4/4",
+     "specs": "4/4",
+     "spec_sheet": "4/4",
+     "installation": "4/4",
+     "drawing_cad": "0/4",
+     "certificate": "0/4"
+    }
+   },
+   "model_with_items": {
+    "pages": 2,
+    "fields": {
+     "sku": "2/2",
+     "children": "2/2",
+     "name": "2/2",
+     "description": "2/2",
+     "category": "0/2",
+     "image": "2/2",
+     "specs": "2/2",
+     "spec_sheet": "2/2",
+     "installation": "2/2",
+     "drawing_cad": "0/2",
+     "certificate": "0/2"
+    }
+   }
+  },
+  "failing": {
+   "single_item.category": [
+    {
+     "page": "https://www.afxinc.com/products/productDetail.cfm?productID=11",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    },
+    {
+     "page": "https://www.afxinc.com/products/productDetail.cfm?productID=3160",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    },
+    {
+     "page": "https://www.afxinc.com/products/productDetail.cfm?productID=3634",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    }
+   ],
+   "single_item.drawing_cad": [
+    {
+     "page": "https://www.afxinc.com/products/productDetail.cfm?productID=11",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    },
+    {
+     "page": "https://www.afxinc.com/products/productDetail.cfm?productID=3160",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    },
+    {
+     "page": "https://www.afxinc.com/products/productDetail.cfm?productID=3634",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    }
+   ],
+   "single_item.certificate": [
+    {
+     "page": "https://www.afxinc.com/products/productDetail.cfm?productID=11",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    },
+    {
+     "page": "https://www.afxinc.com/products/productDetail.cfm?productID=3160",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    },
+    {
+     "page": "https://www.afxinc.com/products/productDetail.cfm?productID=3634",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    }
+   ],
+   "model_with_items.category": [
+    {
+     "page": "https://www.afxinc.com/products/productDetail.cfm?productID=3692",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    },
+    {
+     "page": "https://www.afxinc.com/products/productDetail.cfm?productID=2044",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    }
+   ],
+   "model_with_items.drawing_cad": [
+    {
+     "page": "https://www.afxinc.com/products/productDetail.cfm?productID=3692",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    },
+    {
+     "page": "https://www.afxinc.com/products/productDetail.cfm?productID=2044",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    }
+   ],
+   "model_with_items.certificate": [
+    {
+     "page": "https://www.afxinc.com/products/productDetail.cfm?productID=3692",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    },
+    {
+     "page": "https://www.afxinc.com/products/productDetail.cfm?productID=2044",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    }
+   ]
+  },
+  "missing_instructions": [],
+  "html_only": true,
+  "page_and_robots_requests": 3,
+  "stopped": "",
+  "unattempted": 0,
+  "families": {
+   "variants": 2
+  },
+  "parts_with_parent": 0,
+  "spec_sources": {
+   "linked_spec_sheet_unproven": 6
+  }
+ },
+ "results": [
+  {
+   "url": "https://www.afxinc.com/products/productDetail.cfm?productID=11",
+   "variant": "single_item",
+   "children_kind": null,
+   "fields": {
+    "sku": [
+     "ACF13BK"
+    ],
+    "name": [
+     "Archer 13'' Med Base Flush Mount"
+    ],
+    "description": [
+     "Industrial style ceiling light with metal trim bands.  Black finish with clear seedy glass. Medium base sockets for use with multiple lamping options."
+    ],
+    "category": [],
+    "image": [
+     "https://www.afxinc.com/media/images/primary/large/ACF13BK_SILO.jpg"
+    ],
+    "specs": [
+     "LIGHT SOURCE: Replaceable Bulb",
+     "DIAMETER: 13''",
+     "HEIGHT: 3.88''",
+     "EXTENDS: 3.88''",
+     "VOLTAGE: 120V",
+     "BULB INCLUDED: No",
+     "# of Bulbs: 2",
+     "SOCKET TYPE: E26",
+     "BULB SHAPE: A19",
+     "DIMMING TYPE: TRIAC/ELV",
+     "WATTAGE: 60W Max.",
+     "FINISH: Black",
+     "SHADE: Clear",
+     "SHADE MATERIAL: Seeded Glass",
+     "WARRANTY: 5 Year Limited"
+    ],
+    "spec_sheet": [
+     "https://www.afxinc.com/media/documents/specSheets/ACF.pdf"
+    ],
+    "installation": [
+     "https://www.afxinc.com/media/documents/instructions/8061302 ACF.pdf"
+    ],
+    "drawing_cad": [],
+    "certificate": []
+   },
+   "trace": {
+    "sku": [
+     "read ok"
+    ],
+    "name": [
+     "read ok"
+    ],
+    "description": [
+     "read ok"
+    ],
+    "category": [
+     "read FAIL no matching HTML value"
+    ],
+    "image": [
+     "read ok"
+    ],
+    "specs": [
+     "read ok"
+    ],
+    "spec_sheet": [
+     "read ok"
+    ],
+    "installation": [
+     "read ok"
+    ],
+    "drawing_cad": [
+     "read FAIL no matching HTML value"
+    ],
+    "certificate": [
+     "read FAIL no matching HTML value"
+    ]
+   },
+   "spec_source": {
+    "source": "linked_spec_sheet_unproven",
+    "url": "https://www.afxinc.com/media/documents/specSheets/ACF.pdf"
+   }
+  },
+  {
+   "url": "https://www.afxinc.com/products/productDetail.cfm?productID=3692",
+   "variant": "model_with_items",
+   "children_kind": "variants",
+   "fields": {
+    "sku": [
+     "LEOP04***RND6"
+    ],
+    "children": [
+     "LEOP04MBBKRND6",
+     "LEOP04MBLBRND6",
+     "LEOP04MBSNRND6"
+    ],
+    "name": [
+     "Leo 04'' Med Base Pendant"
+    ],
+    "description": [
+     "Contemporary glass pendant is suspended with a 9 foot adjustable cord.  White Glass diffuser. Available in mono-point, round or linear multipoint canopy options. Medium base socket. Available in three finishes."
+    ],
+    "category": [],
+    "image": [
+     "https://www.afxinc.com/media/images/primary/large/LEOP04MBLBRND6_SILO.jpg"
+    ],
+    "specs": [
+     "LIGHT SOURCE: Replaceable Bulb",
+     "DIAMETER: 24''",
+     "HEIGHT: 6.5''",
+     "VOLTAGE: 120V",
+     "DIMMING TYPE: TRIAC/ELV",
+     "FINISH: View Ordering Grid",
+     "SHADE: White",
+     "SHADE MATERIAL: Glass",
+     "WARRANTY: 2 Year Limited"
+    ],
+    "spec_sheet": [
+     "https://www.afxinc.com/media/documents/specSheets/LEOP_RND_MB.pdf"
+    ],
+    "installation": [
+     "https://www.afxinc.com/media/documents/instructions/8061430 Multi Pendant.pdf"
+    ],
+    "drawing_cad": [],
+    "certificate": []
+   },
+   "trace": {
+    "sku": [
+     "read ok"
+    ],
+    "children": [
+     "read ok"
+    ],
+    "name": [
+     "read ok"
+    ],
+    "description": [
+     "read ok"
+    ],
+    "category": [
+     "read FAIL no matching HTML value"
+    ],
+    "image": [
+     "read ok"
+    ],
+    "specs": [
+     "read ok"
+    ],
+    "spec_sheet": [
+     "read ok"
+    ],
+    "installation": [
+     "read ok"
+    ],
+    "drawing_cad": [
+     "read FAIL no matching HTML value"
+    ],
+    "certificate": [
+     "read FAIL no matching HTML value"
+    ]
+   },
+   "spec_source": {
+    "source": "linked_spec_sheet_unproven",
+    "url": "https://www.afxinc.com/media/documents/specSheets/LEOP_RND_MB.pdf"
+   },
+   "family": {
+    "kind": "variants",
+    "children": [
+     {
+      "code": "",
+      "url": "LEOP04MBBKRND6"
+     },
+     {
+      "code": "",
+      "url": "LEOP04MBLBRND6"
+     },
+     {
+      "code": "",
+      "url": "LEOP04MBSNRND6"
+     }
+    ]
+   }
+  },
+  {
+   "url": "https://www.afxinc.com/products/productDetail.cfm?productID=3160",
+   "variant": "single_item",
+   "children_kind": null,
+   "fields": {
+    "sku": [
+     "RLEU40WH"
+    ],
+    "name": [
+     "Riley 40'' LED Under Cabinet"
+    ],
+    "description": [
+     "LED undercabinet in extruded aluminum housing. 120-277V operation. Only 1in. depth. Linkable up to 500W. Hi/Low switch. Selectable CCT color changing switch. Rear access plate for easy wiring. Captive mounting screws. Direct wire or plug-in with power cord and connecting cables (sold separately). Available in  five lengths."
+    ],
+    "category": [],
+    "image": [
+     "https://www.afxinc.com/media/images/primary/large/RLEU40WH_SILO.jpg"
+    ],
+    "specs": [
+     "LIGHT SOURCE: Integrated LED",
+     "LENGTH: 4''",
+     "WIDTH: 4''",
+     "HEIGHT: 1''",
+     "VOLTAGE: 120-277V",
+     "WATTAGE: 20",
+     "CRI: 90",
+     "DELIVERED LUMENS: 1300",
+     "COLOR TEMPERATURE: 2700K/3000K/3500K/4000K/5000K",
+     "DIMMING TYPE: 0-10V",
+     "FINISH: White",
+     "DIFFUSER: White",
+     "DIFFUSER MATERIAL: Acrylic",
+     "WARRANTY: 5 Year Limited"
+    ],
+    "spec_sheet": [
+     "https://www.afxinc.com/media/documents/specSheets/RLEU_LED.pdf"
+    ],
+    "installation": [
+     "https://www.afxinc.com/media/documents/instructions/8061846 RLEU.pdf"
+    ],
+    "drawing_cad": [],
+    "certificate": []
+   },
+   "trace": {
+    "sku": [
+     "read ok"
+    ],
+    "name": [
+     "read ok"
+    ],
+    "description": [
+     "read ok"
+    ],
+    "category": [
+     "read FAIL no matching HTML value"
+    ],
+    "image": [
+     "read ok"
+    ],
+    "specs": [
+     "read ok"
+    ],
+    "spec_sheet": [
+     "read ok"
+    ],
+    "installation": [
+     "read ok"
+    ],
+    "drawing_cad": [
+     "read FAIL no matching HTML value"
+    ],
+    "certificate": [
+     "read FAIL no matching HTML value"
+    ]
+   },
+   "spec_source": {
+    "source": "linked_spec_sheet_unproven",
+    "url": "https://www.afxinc.com/media/documents/specSheets/RLEU_LED.pdf"
+   }
+  },
+  {
+   "url": "https://www.afxinc.com/products/productDetail.cfm?productID=3634",
+   "variant": "single_item",
+   "children_kind": null,
+   "fields": {
+    "sku": [
+     "PIDF3217LAJUDSN"
+    ],
+    "name": [
+     "Ideal 32'' Oval LED Flush Mount"
+    ],
+    "description": [
+     "Modern LED oval flush mount with metal trim band. White acrylic diffuser offers an even, wide distribution of light."
+    ],
+    "category": [],
+    "image": [
+     "https://www.afxinc.com/media/images/primary/large/PIDF3217LAJUDSN_SILO.jpg"
+    ],
+    "specs": [
+     "LIGHT SOURCE: Integrated LED",
+     "LENGTH: 32.25''",
+     "WIDTH: 18.25''",
+     "HEIGHT: 4.25''",
+     "EXTENDS: 4''",
+     "VOLTAGE: 120-277V",
+     "WATTAGE: 32",
+     "CRI: 90",
+     "DELIVERED LUMENS: 2400",
+     "COLOR TEMPERATURE: 2700K/3000K/3500K/4000K/5000K",
+     "DIMMING TYPE: 0-10V (120-277V) & TRIAC/ELV (120V)",
+     "FINISH: Satin Nickel",
+     "DIFFUSER: White",
+     "DIFFUSER MATERIAL: Acrylic",
+     "WARRANTY: 5 Year Limited"
+    ],
+    "spec_sheet": [
+     "https://www.afxinc.com/media/documents/specSheets/PIDF_LED_UD.pdf"
+    ],
+    "installation": [
+     "https://www.afxinc.com/media/documents/instructions/8061963 PIDF.pdf"
+    ],
+    "drawing_cad": [],
+    "certificate": []
+   },
+   "trace": {
+    "sku": [
+     "read ok"
+    ],
+    "name": [
+     "read ok"
+    ],
+    "description": [
+     "read ok"
+    ],
+    "category": [
+     "read FAIL no matching HTML value"
+    ],
+    "image": [
+     "read ok"
+    ],
+    "specs": [
+     "read ok"
+    ],
+    "spec_sheet": [
+     "read ok"
+    ],
+    "installation": [
+     "read ok"
+    ],
+    "drawing_cad": [
+     "read FAIL no matching HTML value"
+    ],
+    "certificate": [
+     "read FAIL no matching HTML value"
+    ]
+   },
+   "spec_source": {
+    "source": "linked_spec_sheet_unproven",
+    "url": "https://www.afxinc.com/media/documents/specSheets/PIDF_LED_UD.pdf"
+   }
+  },
+  {
+   "url": "https://www.afxinc.com/products/productDetail.cfm?productID=2044",
+   "variant": "model_with_items",
+   "children_kind": "variants",
+   "fields": {
+    "sku": [
+     "WMMP06"
+    ],
+    "children": [
+     "WMMP06MBBK",
+     "WMMP06MBSB",
+     "WMMP06MBSN"
+    ],
+    "name": [
+     "William 06'' Med Base Pendant"
+    ],
+    "description": [
+     "Classic clear glass monopoint pendant. 5 ft. adjustable rigid stem. Available in two sizes and three finishes. Uses medium-base bulbs (not included)"
+    ],
+    "category": [],
+    "image": [
+     "https://www.afxinc.com/media/images/primary/large/WMMP06MBBK_SILO.jpg"
+    ],
+    "specs": [
+     "LIGHT SOURCE: Replaceable Bulb",
+     "DIAMETER: 5.5''",
+     "HEIGHT: 7.75''",
+     "VOLTAGE: 120V",
+     "BULB INCLUDED: No",
+     "# of Bulbs: 1",
+     "SOCKET TYPE: E26",
+     "DIMMING TYPE: TRIAC/ELV",
+     "WATTAGE: 60W Max.",
+     "FINISH: View Ordering Grid",
+     "SHADE: Clear",
+     "SHADE MATERIAL: Glass",
+     "WARRANTY: 3 Year Limited"
+    ],
+    "spec_sheet": [
+     "https://www.afxinc.com/media/documents/specSheets/WMMP_MB.pdf"
+    ],
+    "installation": [
+     "https://www.afxinc.com/media/documents/instructions/8061598 WMMP.pdf"
+    ],
+    "drawing_cad": [],
+    "certificate": []
+   },
+   "trace": {
+    "sku": [
+     "read ok"
+    ],
+    "children": [
+     "read ok"
+    ],
+    "name": [
+     "read ok"
+    ],
+    "description": [
+     "read ok"
+    ],
+    "category": [
+     "read FAIL no matching HTML value"
+    ],
+    "image": [
+     "read ok"
+    ],
+    "specs": [
+     "read ok"
+    ],
+    "spec_sheet": [
+     "read ok"
+    ],
+    "installation": [
+     "read ok"
+    ],
+    "drawing_cad": [
+     "read FAIL no matching HTML value"
+    ],
+    "certificate": [
+     "read FAIL no matching HTML value"
+    ]
+   },
+   "spec_source": {
+    "source": "linked_spec_sheet_unproven",
+    "url": "https://www.afxinc.com/media/documents/specSheets/WMMP_MB.pdf"
+   },
+   "family": {
+    "kind": "variants",
+    "children": [
+     {
+      "code": "",
+      "url": "WMMP06MBBK"
+     },
+     {
+      "code": "",
+      "url": "WMMP06MBSB"
+     },
+     {
+      "code": "",
+      "url": "WMMP06MBSN"
+     }
+    ]
+   }
+  },
+  {
+   "url": "https://www.afxinc.com/products/productDetail.cfm?productID=279",
+   "variant": "single_item",
+   "children_kind": null,
+   "fields": {
+    "sku": [
+     "BWSW060822L50MVBK"
+    ],
+    "name": [
+     "BWSW 08'' LED Outdoor Sconce"
+    ],
+    "description": [
+     "LED Security light with durable polycarbonate housing. Clear acrylic diffuser. Integrated photo cell for dusk to dawn operation."
+    ],
+    "category": [],
+    "image": [
+     "https://www.afxinc.com/media/images/primary/large/BWSW060822L50MVBK_SILO.jpg"
+    ],
+    "specs": [
+     "LIGHT SOURCE: Integrated LED",
+     "LENGTH: 2.125''",
+     "WIDTH: 5.375''",
+     "HEIGHT: 8''",
+     "EXTENDS: 2.125''",
+     "VOLTAGE: 120-277V",
+     "WATTAGE: 20W",
+     "CRI: 90",
+     "SOURCE LUMENS: 2200",
+     "DELIVERED LUMENS: 1715",
+     "COLOR TEMPERATURE: 5000K",
+     "DIMMING TYPE: Not Dimmable",
+     "FINISH: Black",
+     "DIFFUSER: Clear",
+     "DIFFUSER MATERIAL: Acrylic",
+     "WARRANTY: 5 Year Limited. Restrictions Based on Location.",
+     "LED LIFE: 50,000 hrs."
+    ],
+    "spec_sheet": [
+     "https://www.afxinc.com/media/documents/specSheets/BWSW060822L50MVBK.pdf"
+    ],
+    "installation": [
+     "https://www.afxinc.com/media/documents/instructions/8061404 BWSW060822L.pdf"
+    ],
+    "drawing_cad": [],
+    "certificate": []
+   },
+   "trace": {
+    "sku": [
+     "read ok"
+    ],
+    "name": [
+     "read ok"
+    ],
+    "description": [
+     "read ok"
+    ],
+    "category": [
+     "read FAIL no matching HTML value"
+    ],
+    "image": [
+     "read ok"
+    ],
+    "specs": [
+     "read ok"
+    ],
+    "spec_sheet": [
+     "read ok"
+    ],
+    "installation": [
+     "read ok"
+    ],
+    "drawing_cad": [
+     "read FAIL no matching HTML value"
+    ],
+    "certificate": [
+     "read FAIL no matching HTML value"
+    ]
+   },
+   "spec_source": {
+    "source": "linked_spec_sheet_unproven",
+    "url": "https://www.afxinc.com/media/documents/specSheets/BWSW060822L50MVBK.pdf"
+   }
+  }
+ ]
+}

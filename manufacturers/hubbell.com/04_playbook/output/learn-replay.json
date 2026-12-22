@@ -1,0 +1,583 @@
+{
+ "report": {
+  "site": "https://www.hubbell.com",
+  "pages": 4,
+  "unmatched_pages": [],
+  "variants": {
+   "single_part": {
+    "pages": 3,
+    "fields": {
+     "sku": "3/3",
+     "name": "3/3",
+     "category": "3/3",
+     "image": "3/3",
+     "specs": "3/3",
+     "spec_sheet": "1/3",
+     "installation": "1/3",
+     "drawing_cad": "1/3",
+     "certificate": "0/3",
+     "sds": "0/3",
+     "catalog": "2/3"
+    }
+   },
+   "family": {
+    "pages": 1,
+    "fields": {
+     "name": "1/1",
+     "spec_sheet": "1/1",
+     "children": "0/1",
+     "image": "1/1",
+     "category": "1/1",
+     "specs": "1/1",
+     "installation": "1/1",
+     "drawing_cad": "0/1",
+     "certificate": "1/1",
+     "sds": "0/1",
+     "catalog": "1/1"
+    }
+   }
+  },
+  "failing": {
+   "single_part.certificate": [
+    {
+     "page": "https://www.hubbell.com/hubbell/en/products/recessed-10-series-sub-plate-center-single-gang-1-1-60-opening/p/19450435",
+     "trace": [
+      "read FAIL no matching HTML value",
+      "read FAIL no matching HTML value"
+     ]
+    },
+    {
+     "page": "https://www.hubbell.com/wiringdevice-kellems/en/products/category-6-netselect-series-jack/p/20300672",
+     "trace": [
+      "read FAIL no matching HTML value",
+      "read FAIL no matching HTML value"
+     ]
+    },
+    {
+     "page": "https://www.hubbell.com/acmeelectric/en/products/low-voltage-distribution-transformer-three-phase-480-208y120v-300kva-seismic/p/19653510",
+     "trace": [
+      "read FAIL no matching HTML value",
+      "read FAIL no matching HTML value"
+     ]
+    }
+   ],
+   "single_part.sds": [
+    {
+     "page": "https://www.hubbell.com/hubbell/en/products/recessed-10-series-sub-plate-center-single-gang-1-1-60-opening/p/19450435",
+     "trace": [
+      "read FAIL no matching HTML value",
+      "read FAIL no matching HTML value"
+     ]
+    },
+    {
+     "page": "https://www.hubbell.com/wiringdevice-kellems/en/products/category-6-netselect-series-jack/p/20300672",
+     "trace": [
+      "read FAIL no matching HTML value",
+      "read FAIL no matching HTML value"
+     ]
+    },
+    {
+     "page": "https://www.hubbell.com/acmeelectric/en/products/low-voltage-distribution-transformer-three-phase-480-208y120v-300kva-seismic/p/19653510",
+     "trace": [
+      "read FAIL no matching HTML value",
+      "read FAIL no matching HTML value"
+     ]
+    }
+   ],
+   "single_part.spec_sheet": [
+    {
+     "page": "https://www.hubbell.com/wiringdevice-kellems/en/products/category-6-netselect-series-jack/p/20300672",
+     "trace": [
+      "read FAIL no matching HTML value",
+      "read FAIL no matching HTML value"
+     ]
+    },
+    {
+     "page": "https://www.hubbell.com/acmeelectric/en/products/low-voltage-distribution-transformer-three-phase-480-208y120v-300kva-seismic/p/19653510",
+     "trace": [
+      "read FAIL no matching HTML value",
+      "read FAIL no matching HTML value"
+     ]
+    }
+   ],
+   "single_part.installation": [
+    {
+     "page": "https://www.hubbell.com/wiringdevice-kellems/en/products/category-6-netselect-series-jack/p/20300672",
+     "trace": [
+      "read FAIL no matching HTML value",
+      "read FAIL no matching HTML value"
+     ]
+    },
+    {
+     "page": "https://www.hubbell.com/acmeelectric/en/products/low-voltage-distribution-transformer-three-phase-480-208y120v-300kva-seismic/p/19653510",
+     "trace": [
+      "read FAIL no matching HTML value",
+      "read FAIL no matching HTML value"
+     ]
+    }
+   ],
+   "single_part.drawing_cad": [
+    {
+     "page": "https://www.hubbell.com/wiringdevice-kellems/en/products/category-6-netselect-series-jack/p/20300672",
+     "trace": [
+      "read FAIL no matching HTML value",
+      "read FAIL no matching HTML value"
+     ]
+    },
+    {
+     "page": "https://www.hubbell.com/acmeelectric/en/products/low-voltage-distribution-transformer-three-phase-480-208y120v-300kva-seismic/p/19653510",
+     "trace": [
+      "read FAIL no matching HTML value",
+      "read FAIL no matching HTML value"
+     ]
+    }
+   ],
+   "single_part.catalog": [
+    {
+     "page": "https://www.hubbell.com/acmeelectric/en/products/low-voltage-distribution-transformer-three-phase-480-208y120v-300kva-seismic/p/19653510",
+     "trace": [
+      "read FAIL no matching HTML value",
+      "read FAIL no matching HTML value"
+     ]
+    }
+   ],
+   "family.children": [
+    {
+     "page": "https://www.hubbell.com/hawke/en/products/501453univ-ex-d-ex-e-cable-gland/p/3913696",
+     "trace": []
+    }
+   ],
+   "family.drawing_cad": [
+    {
+     "page": "https://www.hubbell.com/hawke/en/products/501453univ-ex-d-ex-e-cable-gland/p/3913696",
+     "trace": [
+      "read FAIL no matching HTML value",
+      "read FAIL no matching HTML value"
+     ]
+    }
+   ],
+   "family.sds": [
+    {
+     "page": "https://www.hubbell.com/hawke/en/products/501453univ-ex-d-ex-e-cable-gland/p/3913696",
+     "trace": [
+      "read FAIL no matching HTML value",
+      "read FAIL no matching HTML value"
+     ]
+    }
+   ]
+  },
+  "missing_instructions": [],
+  "html_only": true,
+  "page_and_robots_requests": 0,
+  "stopped": "",
+  "unattempted": 0,
+  "families": {},
+  "parts_with_parent": 0,
+  "spec_sources": {
+   "linked_spec_sheet_unproven": 2,
+   "none": 2
+  }
+ },
+ "results": [
+  {
+   "url": "https://www.hubbell.com/hubbell/en/products/recessed-10-series-sub-plate-center-single-gang-1-1-60-opening/p/19450435",
+   "variant": "single_part",
+   "children_kind": null,
+   "fields": {
+    "sku": [
+     "S1R10CSPG"
+    ],
+    "name": [
+     "Recessed 10\" Series, Sub Plate, Center, Single Gang, (1) 1.60\" Opening"
+    ],
+    "category": [
+     "Electrical & Electronic",
+     "Fire-Rated Poke-Throughs",
+     "Recessed",
+     "10 Inch",
+     "Device Sub-Plates"
+    ],
+    "image": [
+     "https://hubbellcdn.com/prodimage515/WBP_S1R10CSPG_PRODIMAGE_515.webp"
+    ],
+    "specs": [
+     "Accessory Type Center Sub Plate",
+     "Application 10\" Fire-Rated Poke-Through Series",
+     "Application - For Use On Concrete",
+     "Catalog Number S1R10CSPG",
+     "Color White",
+     "Construction Fabricated",
+     "Construction Material - Main 10 Meunt",
+     "Finish Type White Paint",
+     "Item Type 10\" Recessed Fire-Rated Poke-Through Components",
+     "Material Steel",
+     "Mounting Type Screw Mount Screw Mount",
+     "Number Of Outlets 1) 1.60\" Opening",
+     "Size Standard Sized Product",
+     "Style Sub-Plates",
+     "Sub Brand SystemOne Recessed",
+     "Type 10\" Recessed Rated Poke Through Sub Plates",
+     "UPC 783585547664",
+     "Weight 0.15 lb",
+     "Cable Entry Through Cover",
+     "Industry Standard(s) cULus Listed",
+     "Carton Quantity 35"
+    ],
+    "spec_sheet": [
+     "https:\\u002F\\u002Fhubbellcdn.com\\u002Fspecsheet\\u002FWIRING_S1R10CSPG_spec.pdf"
+    ],
+    "installation": [
+     "https:\\u002F\\u002Fhubbellcdn.com\\u002Finstallationmanuals\\u002FPD2815.pdf"
+    ],
+    "drawing_cad": [
+     "https:\\u002F\\u002Fhubbellcdn.com\\u002Fsalesdrawings\\u002FWDK_S1R10PT_DRAWING_PDF.pdf"
+    ],
+    "certificate": [],
+    "sds": [],
+    "catalog": [
+     "https:\\u002F\\u002Fhubbellcdn.com\\u002Fcatalogfull\\u002FEP-WDK-CAT-EN-02193.pdf"
+    ]
+   },
+   "trace": {
+    "sku": [
+     "read ok"
+    ],
+    "name": [
+     "read ok"
+    ],
+    "category": [
+     "read ok"
+    ],
+    "image": [
+     "read ok"
+    ],
+    "specs": [
+     "read ok"
+    ],
+    "spec_sheet": [
+     "read FAIL no matching HTML value",
+     "read ok"
+    ],
+    "installation": [
+     "read FAIL no matching HTML value",
+     "read ok"
+    ],
+    "drawing_cad": [
+     "read FAIL no matching HTML value",
+     "read ok"
+    ],
+    "certificate": [
+     "read FAIL no matching HTML value",
+     "read FAIL no matching HTML value"
+    ],
+    "sds": [
+     "read FAIL no matching HTML value",
+     "read FAIL no matching HTML value"
+    ],
+    "catalog": [
+     "read FAIL no matching HTML value",
+     "read ok"
+    ]
+   },
+   "spec_source": {
+    "source": "linked_spec_sheet_unproven",
+    "url": "https:\\u002F\\u002Fhubbellcdn.com\\u002Fspecsheet\\u002FWIRING_S1R10CSPG_spec.pdf"
+   }
+  },
+  {
+   "url": "https://www.hubbell.com/wiringdevice-kellems/en/products/category-6-netselect-series-jack/p/20300672",
+   "variant": "single_part",
+   "children_kind": null,
+   "fields": {
+    "sku": [
+     "NSJ6OR24"
+    ],
+    "name": [
+     "Category 6 netSELECT™ Series Jack"
+    ],
+    "category": [
+     "Data & Communications",
+     "Connectors",
+     "Copper",
+     "Jacks"
+    ],
+    "image": [
+     "https://hubbellcdn.com/prodimage515/WBP_NSJ6OR_PRODIMAGE_515.webp"
+    ],
+    "specs": [
+     "Application Up to 5GBASE-T, 802.3bt POE",
+     "Catalog Number NSJ6OR24",
+     "Color Orange",
+     "Construction Material - Main Thermoplastic",
+     "Contact IDC: Phosphor Bronze with 100 Micro-Inch Tin Over Plating",
+     "Contact Point Material Beryllium Copper with Gold Over Plating",
+     "Environmental Conditions Indoor Dry Unless Protected By Additional Means",
+     "Item Type Modular Jack",
+     "Material - Housing High-impact thermoplastic (UL 94V-0)",
+     "Material - Mounting Hardware Screw Mounting",
+     "Mounting Type Snap-fit Snap-fit",
+     "Operating Cycles 750+ Plug",
+     "Performance TIA Cat 6 Component",
+     "Series netSELECT™ Series",
+     "Size 0.86 (22) x 0.67 (‪17) x 1.29 (‪33)",
+     "Specifications Housing - High impact thermoplastic (UL 94 V-0) IDC Contact - Phosphor bronze with 100 micro-inch tin over nickel under plating Nose Contact - Beryllium copper with precious metal plating with nickel under-plating",
+     "Style RJ-45 Jack",
+     "Sub Brand netSELECT™",
+     "Temperature Rating Max Continuous- 75° C, Minimum- -40° C Without Impact",
+     "Type Modular Jack",
+     "UPC 883778507083",
+     "Display Size Standard Sized Product",
+     "Weight 0.35 lb",
+     "Connectivity RJ45 Jack to IDC Punch Down",
+     "Contact Resistance Per TIA",
+     "Insertion Loss Per TIA",
+     "Withstand Voltage 1,000 Vac @ 60 Hz",
+     "Industry Standard(s) ANSI/TIA/EIA-568 Category 6 UL 1863 - Communications-Circuit Accessory IEC60512-99-002 POE Disconnection Endruance UL 2043 - Suitable for Air-Handling Spaces RoHS Compliant",
+     "Carton Quantity 4",
+     "Number of Pieces in Package 24",
+     "Pallet Quantity 1"
+    ],
+    "spec_sheet": [],
+    "installation": [],
+    "drawing_cad": [],
+    "certificate": [],
+    "sds": [],
+    "catalog": [
+     "https:\\u002F\\u002Fhubbellcdn.com\\u002Fcatalogfull\\u002FEP-WDK-CAT-EN-02193.pdf"
+    ]
+   },
+   "trace": {
+    "sku": [
+     "read ok"
+    ],
+    "name": [
+     "read ok"
+    ],
+    "category": [
+     "read ok"
+    ],
+    "image": [
+     "read ok"
+    ],
+    "specs": [
+     "read ok"
+    ],
+    "spec_sheet": [
+     "read FAIL no matching HTML value",
+     "read FAIL no matching HTML value"
+    ],
+    "installation": [
+     "read FAIL no matching HTML value",
+     "read FAIL no matching HTML value"
+    ],
+    "drawing_cad": [
+     "read FAIL no matching HTML value",
+     "read FAIL no matching HTML value"
+    ],
+    "certificate": [
+     "read FAIL no matching HTML value",
+     "read FAIL no matching HTML value"
+    ],
+    "sds": [
+     "read FAIL no matching HTML value",
+     "read FAIL no matching HTML value"
+    ],
+    "catalog": [
+     "read FAIL no matching HTML value",
+     "read ok"
+    ]
+   }
+  },
+  {
+   "url": "https://www.hubbell.com/acmeelectric/en/products/low-voltage-distribution-transformer-three-phase-480-208y120v-300kva-seismic/p/19653510",
+   "variant": "single_part",
+   "children_kind": null,
+   "fields": {
+    "sku": [
+     "T3300K0013BE"
+    ],
+    "name": [
+     "Low Voltage Distribution Transformer - Three Phase, 480Δ - 208Y/120V, 300kVA - Seismic"
+    ],
+    "category": [
+     "Electrical & Electronic",
+     "Power Quality & Conversion",
+     "Seismic Distribution Transformer"
+    ],
+    "image": [
+     "https://hubbellcdn.com/prodimage515/ACME_T3500K0013B_ 01_PRODIMAGE_515.webp"
+    ],
+    "specs": [
+     "ANFC Taps 2",
+     "BNFC Taps 4",
+     "Catalog Number T3300K0013BE",
+     "CE Compliant No",
+     "Construction Ventilated",
+     "kVA 300",
+     "Max Temperature Rise 150 Degrees Celsius",
+     "Mounting Type Floor",
+     "Primary Voltage - Winding 480Δ",
+     "Product Category Dry Type Distribution Transformer",
+     "Product Family Three Phase Dry Type",
+     "Product Type Dry Type Distribution Transformer",
+     "Secondary Voltage - Winding 208Y/120 V",
+     "Taps % Steps 2.5%",
+     "UL Insulation Class 220°C",
+     "UPC 047503074312",
+     "Winding Material AL",
+     "Dimensions 35.5 in x 39.5 in x 45.6 in",
+     "Height 45.6 in",
+     "Length 35.5 in",
+     "Weight 1938 lb",
+     "Width 39.5 in",
+     "Efficiency 99.02%",
+     "Frequency Rating 60 Hz",
+     "Primary Voltage 480D V",
+     "Dept of Energy Regulation Meets or exceed U.S. DOE 10 CFR Part 431",
+     "Nema Rating NEMA 3R",
+     "UL Standard UL 1561",
+     "Carton Quantity 1",
+     "Pallet Quantity 1"
+    ],
+    "spec_sheet": [],
+    "installation": [],
+    "drawing_cad": [],
+    "certificate": [],
+    "sds": [],
+    "catalog": []
+   },
+   "trace": {
+    "sku": [
+     "read ok"
+    ],
+    "name": [
+     "read ok"
+    ],
+    "category": [
+     "read ok"
+    ],
+    "image": [
+     "read ok"
+    ],
+    "specs": [
+     "read ok"
+    ],
+    "spec_sheet": [
+     "read FAIL no matching HTML value",
+     "read FAIL no matching HTML value"
+    ],
+    "installation": [
+     "read FAIL no matching HTML value",
+     "read FAIL no matching HTML value"
+    ],
+    "drawing_cad": [
+     "read FAIL no matching HTML value",
+     "read FAIL no matching HTML value"
+    ],
+    "certificate": [
+     "read FAIL no matching HTML value",
+     "read FAIL no matching HTML value"
+    ],
+    "sds": [
+     "read FAIL no matching HTML value",
+     "read FAIL no matching HTML value"
+    ],
+    "catalog": [
+     "read FAIL no matching HTML value",
+     "read FAIL no matching HTML value"
+    ]
+   }
+  },
+  {
+   "url": "https://www.hubbell.com/hawke/en/products/501453univ-ex-d-ex-e-cable-gland/p/3913696",
+   "variant": "family",
+   "children_kind": "listed",
+   "fields": {
+    "name": [
+     "501/453/UNIV | Ex d & Ex e | Cable Gland"
+    ],
+    "spec_sheet": [
+     "https:\\u002F\\u002Fhubbellcdn.com\\u002Fspecsheet\\u002FHHI-HKE-SPEC-UK-03959.pdf"
+    ],
+    "children": [],
+    "image": [
+     "https://hubbellcdn.com/prodimage515/501 453 UNIV Full_515.webp"
+    ],
+    "category": [
+     "Electrical & Electronic",
+     "Cable Glands",
+     "Hazardous Location"
+    ],
+    "specs": [
+     "Application Hazardous Areas Zone 1, Zone 21, Zone 2, Zone 22",
+     "Color Bronze Finish",
+     "Ingress Protection IP66, IP67 IP68 (30 metres for 7 days, special conditions may apply) and IP69 to IEC/EN 60529 NEMA 4X Deluge Protection to DTS01",
+     "Material Manufactured in Brass, Nickel Plated Brass or 316L Stainless Steel",
+     "Operating Temperature -60°C to +80 °C",
+     "Series Cable Glands for Group II Hazardous Areas Series",
+     "ATEX File Number CML 18ATEX1268X, CML 19ATEX4507 (Ex nR)",
+     "Certification ATEX: CML 18ATEX1268X / CML 19ATEX4507 (Ex nR) CCC: 2020312313000318 cCSAus: 1015065 DNV: TAE0000BS EAC: KZ 7100841.01.01.03125 EQM: 20-11-27224/Q20-11-000979/NB0007 IECEx: CML 18.0131X / CML 21.0012X (Ex nR) Inmetro: IEx 14.0272X KCs: 17-KA4BO-0631X to 0633X PESO: P450038 SONCAP: LCOGB049552-0500 UKEx: CML 21UKEX1132X / CML 21UKEX4133X (Ex nR)",
+     "CSA File Number 1015065",
+     "Hazardous Rating(s) Ex II 2GD Ex db eb IIC Gb Ex nR IIC Gc Ex tb IIIC Db Class I, Zone I, AEx eb IIC Gb Zone 21, AEx tb IIIC Db Class I Div 2 ABCD Class II Div 2 EFG Class III",
+     "IECEx File Number IECEx CML 18.0131X",
+     "Industry Standard(s) IEC/EN 62444 (Anchorage Type D) IEC/EN 60079-0, 1, 7, 15, 31 CSA 60079-0, 1, 7, 31 CSA C22.2 No. 0-10, CSA C22.2 No. 174-18 UL 60079-0, 7, 31 UL2225 UL1203 UL514B",
+     "Ratings IK10 to IEC 62262"
+    ],
+    "installation": [
+     "https:\\u002F\\u002Fhubbellcdn.com\\u002Finstallationmanuals\\u002FAI2000_501_453_UNIV.pdf"
+    ],
+    "drawing_cad": [],
+    "certificate": [
+     "https:\\u002F\\u002Fhubbellcdn.com\\u002Fcertificationdoc\\u002F23-2419600-PDA.pdf"
+    ],
+    "sds": [],
+    "catalog": [
+     "https:\\u002F\\u002Fhubbellcdn.com\\u002Fcatalogfull\\u002FHHI-HKE-Mult-CABLE-GLANDS-PART-CODE-LOGIC-SUPPLEMENT-BR-2022 STAND ALONE.pdf"
+    ]
+   },
+   "trace": {
+    "name": [
+     "read ok"
+    ],
+    "spec_sheet": [
+     "read FAIL no matching HTML value",
+     "read ok"
+    ],
+    "children": [],
+    "image": [
+     "read ok"
+    ],
+    "category": [
+     "read ok"
+    ],
+    "specs": [
+     "read ok"
+    ],
+    "installation": [
+     "read FAIL no matching HTML value",
+     "read ok"
+    ],
+    "drawing_cad": [
+     "read FAIL no matching HTML value",
+     "read FAIL no matching HTML value"
+    ],
+    "certificate": [
+     "read FAIL no matching HTML value",
+     "read ok"
+    ],
+    "sds": [
+     "read FAIL no matching HTML value",
+     "read FAIL no matching HTML value"
+    ],
+    "catalog": [
+     "read FAIL no matching HTML value",
+     "read ok"
+    ]
+   },
+   "spec_source": {
+    "source": "linked_spec_sheet_unproven",
+    "url": "https:\\u002F\\u002Fhubbellcdn.com\\u002Fspecsheet\\u002FHHI-HKE-SPEC-UK-03959.pdf"
+   }
+  }
+ ]
+}

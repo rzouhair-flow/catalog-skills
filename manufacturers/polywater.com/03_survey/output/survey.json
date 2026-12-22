@@ -1,0 +1,22 @@
+{
+ "recipe": "manufacturers/polywater.com/03_survey/output/www.polywater.com.json",
+ "sample": 39,
+ "page_type": "server_html",
+ "fields": {
+  "sku": "0/39 not_found_on_sample",
+  "name": "39/39 proven",
+  "category": "39/39 proven",
+  "image": "39/39 proven",
+  "specs": "10/39 partial",
+  "spec_sheet": "1/39 partial",
+  "installation": "1/39 partial",
+  "manual": "0/39 not_found_on_sample",
+  "drawing_cad": "0/39 not_found_on_sample",
+  "certificate": "0/39 not_found_on_sample",
+  "sds": "0/39 not_found_on_sample",
+  "catalog": "0/39 not_found_on_sample",
+  "lifecycle": "0/39 not_found_on_sample",
+  "children": "24/39 partial",
+  "etim": "0/39 not_found_on_sample"
+ }
+}

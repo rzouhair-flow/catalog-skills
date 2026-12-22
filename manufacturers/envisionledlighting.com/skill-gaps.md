@@ -1,0 +1,12 @@
+# skill gaps: envisionledlighting.com (sample gap run, fixed proxy lead, 2026-12-11)
+
+| # | stage | issue | fix here | fix proposed for the pack |
+|---|---|---|---|---|
+| G1 | 02 | sample gap brief allows plain HTTP only for robots/sitemaps; site has neither (307 -> /404), so `scrape.py --discover-only` was not run. One plain-HTTP product page was fetched in 01 recon before re-reading the brief (2-up-light). | 02 list = the 59 REF stated URLs; redirects/404s recorded per row in 06 | 02 contract: a "REF list" path for gap scopes (no discovery) |
+| G2 | 03 | survey `spec_sheet` 7/25 "PDF in embedded JSON" counts every PDF in __NEXT_DATA__ (install guides too); real specSheet field 3/25 | playbook reads `script#__NEXT_DATA__` with `json_select` per field (specSheet / installationGuide / certifications) | survey: name the JSON key a page_state PDF route came from |
+| G3 | 03 | survey found no sku route (0/25) though `SKU#` + span is printed | hand route `p.mt-3 strong + span` | survey: label route for `SKU#` |
+| G6 | 03-06 | no `--html-dir`: pages captured in the playwright_proxy browser and imported with `_tools/import_browser_pages.py` | capture.js / drain.sh in 06_run/output/gap-capture (polywater pattern, HTML-only routing) | engine `--html-dir` |
+| G4 | 06 | `__NEXT_DATA__` `number` can carry a leading `*` or trailing space (DISPLAY-RDL, DISPLAY-DLJBX, LED-P20-8W-50K); the printed SKU# does not | playbook sku reads the printed SKU# (matches REF 59/59) | none needed; noted for JSON-only readers |
+| G5 | D9 | 37/59 pages were already cached from 03/05 before the split; ranges 2-4 re-opened 15 of them | merge keeps one record per REF row (first seen) | lead should hand only uncaptured lines to range agents |
+| G6 | gap2 06 | Site search cards (`/products?name=`) list a SKU whose link opens a sibling SKU (shared slug, `product.total` 2, page serves products[0]); no route reaches the second product | marked unavailable with evidence; needs a variant route if the site exposes one |
+| G7 | 09_etim | Luminaire regex rules in `_shared/etim-rules/` matched accessory rows (`Downlight ... Trim`, `Surface Mount Kit ... troffers`, `Wall Pack ... Optic`), causing `rule` (3/5 wrong), `group` (5/5 wrong), `EC002892` (5/5 wrong), and `EC001744` (4/5 wrong) to be marked untrusted | marked untrusted in `09_etim/output/spot-check.md` and `check.md` | add `trim|optic|mount kit|display` exclusions to luminaire rules and skip group propagation on accessory categories (`Trims`, `Optic Lens`, `Components`, `Final Production`) |

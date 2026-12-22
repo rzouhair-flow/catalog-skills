@@ -1,0 +1,2 @@
+pass flagged: sku not published (family pages; model codes are children h4 rows in Downloads and spec-sheet names)
+Small site: all 12 product pages surveyed (sample 12; no 13th page exists). Engine routes: category (BreadcrumbList) 12/12, image og:image 12/12; hand routes: name og:title 12/12, spec_sheet Spec Sheet buttons 12/12, installation 12/12, children 5/12 (partial). Values opened on downlights, k-beam, t40: name/sheets match. No unseen pages remain for a re-check (05 replays the same 12).

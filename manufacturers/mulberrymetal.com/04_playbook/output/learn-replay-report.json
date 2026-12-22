@@ -1,0 +1,96 @@
+{
+ "site": "https://mulberrymetal.com",
+ "pages": 5,
+ "unmatched_pages": [],
+ "variants": {
+  "product": {
+   "pages": 5,
+   "fields": {
+    "name": "5/5",
+    "sku": "5/5",
+    "children": "5/5",
+    "category": "5/5",
+    "image": "5/5",
+    "specs": "5/5",
+    "description": "5/5",
+    "spec_sheet": "0/5",
+    "installation": "0/5",
+    "certificate": "0/5"
+   }
+  }
+ },
+ "failing": {
+  "product.spec_sheet": [
+   {
+    "page": "https://mulberrymetal.com/shop/conduit-bodies/assembled-die-cast-aluminum/2-inch-assembled-die-cast-aluminum/assembled-aluminum-conduit-body-2-inch-tb/",
+    "trace": [
+     "read FAIL no matching HTML value"
+    ]
+   },
+   {
+    "page": "https://mulberrymetal.com/shop/steel-box-covers/fs-covers/2-gang-fs-covers/2-gang-fs-cover-1-toggle-1-duplex/",
+    "trace": [
+     "read FAIL no matching HTML value"
+    ]
+   },
+   {
+    "page": "https://mulberrymetal.com/shop/wallplates/thermoplastic/3-gang/3-gang-blank-standard-size-thermoplastic-wallplate/",
+    "trace": [
+     "read FAIL no matching HTML value"
+    ]
+   }
+  ],
+  "product.installation": [
+   {
+    "page": "https://mulberrymetal.com/shop/conduit-bodies/assembled-die-cast-aluminum/2-inch-assembled-die-cast-aluminum/assembled-aluminum-conduit-body-2-inch-tb/",
+    "trace": [
+     "read FAIL no matching HTML value"
+    ]
+   },
+   {
+    "page": "https://mulberrymetal.com/shop/steel-box-covers/fs-covers/2-gang-fs-covers/2-gang-fs-cover-1-toggle-1-duplex/",
+    "trace": [
+     "read FAIL no matching HTML value"
+    ]
+   },
+   {
+    "page": "https://mulberrymetal.com/shop/wallplates/thermoplastic/3-gang/3-gang-blank-standard-size-thermoplastic-wallplate/",
+    "trace": [
+     "read FAIL no matching HTML value"
+    ]
+   }
+  ],
+  "product.certificate": [
+   {
+    "page": "https://mulberrymetal.com/shop/conduit-bodies/assembled-die-cast-aluminum/2-inch-assembled-die-cast-aluminum/assembled-aluminum-conduit-body-2-inch-tb/",
+    "trace": [
+     "read FAIL no matching HTML value"
+    ]
+   },
+   {
+    "page": "https://mulberrymetal.com/shop/steel-box-covers/fs-covers/2-gang-fs-covers/2-gang-fs-cover-1-toggle-1-duplex/",
+    "trace": [
+     "read FAIL no matching HTML value"
+    ]
+   },
+   {
+    "page": "https://mulberrymetal.com/shop/wallplates/thermoplastic/3-gang/3-gang-blank-standard-size-thermoplastic-wallplate/",
+    "trace": [
+     "read FAIL no matching HTML value"
+    ]
+   }
+  ]
+ },
+ "missing_instructions": [],
+ "html_only": true,
+ "page_and_robots_requests": 0,
+ "stopped": "",
+ "unattempted": 0,
+ "families": {
+  "listed": 5
+ },
+ "parts_with_parent": 0,
+ "spec_sources": {
+  "none": 5
+ }
+}

@@ -1,0 +1,1 @@
+pass (lighting merge 2026-12-13: 829/829 lines captured over lead p5 + split-2/3/4, 0 blocks; 810 url keys in lighting-results.csv (1 redirect duplicate sd300cc -> customizable-vertical dropped, 18 photometric hub pages kept out of product rows); dupcheck GATE PASS)

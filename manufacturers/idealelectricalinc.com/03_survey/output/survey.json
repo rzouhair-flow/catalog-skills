@@ -1,0 +1,22 @@
+{
+ "recipe": "manufacturers/idealelectricalinc.com/03_survey/output/idealelectricalinc.com.json",
+ "sample": 30,
+ "page_type": "server_html",
+ "fields": {
+  "sku": "30/30 proven",
+  "name": "30/30 proven",
+  "category": "30/30 proven",
+  "image": "30/30 proven",
+  "specs": "16/30 partial",
+  "spec_sheet": "0/30 not_found_on_sample",
+  "installation": "3/30 partial",
+  "manual": "0/30 not_found_on_sample",
+  "drawing_cad": "0/30 not_found_on_sample",
+  "certificate": "0/30 not_found_on_sample",
+  "sds": "1/30 partial",
+  "catalog": "3/30 partial",
+  "lifecycle": "0/30 not_found_on_sample",
+  "children": "0/30 not_found_on_sample",
+  "etim": "0/30 not_found_on_sample"
+ }
+}

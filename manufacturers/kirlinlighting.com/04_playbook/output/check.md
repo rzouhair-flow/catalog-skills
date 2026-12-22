@@ -1,0 +1,1 @@
+pass (playbook = 06_run/output/lighting-capture/capture.js: fetch-based; docs from .product-hero-download by label (Spec Sheet, IES Files, Revit File, Installation); cert = not published (Listings/Codes text only); catalog = family literature pages)

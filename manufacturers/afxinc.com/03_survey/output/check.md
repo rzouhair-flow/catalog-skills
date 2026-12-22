@@ -1,0 +1,2 @@
+pass
+rung 1 (HTTP). Engine survey classed all 30 product pages "other" (G2); routes hand-written, proven by site_survey check: sample 30 (cache) sku/name/image/specs/spec_sheet/children 30/30, installation 27/30, drawing_cad 15/30, certificate 2/30; unseen 20: 20/20 core, installation 19/20, drawing_cad 14/20, certificate 3/20. sku = ORDERING INFORMATION Item Number, differs per page (GRCP26CBBK, BWSW060822L50MVBK, SIEP12LAJD1BK). category/manual/sds/catalog/lifecycle/etim not published.

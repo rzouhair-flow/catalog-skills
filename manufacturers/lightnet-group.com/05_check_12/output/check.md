@@ -1,0 +1,4 @@
+pass (12 check pages, lines 0-11 = res-000.json on fixed proxy, 0 blocks, 12 x 200, fetch, 2 tabs, 2 s gap): Basic Superflat Y7/X7, Neo Y5/X5, Déco Y3/X3, Ambient A6, Ambient Y6/X6, Superflat G7/P7, Superflat Acoustic G7, Neo G5/P5, Déco G3/P3, Déco XXL G4/P4, Max G1/P1, Ambient G6/P6.
+fields: name 12/12, description 12/12, specs 12/12 (7-8 keys), image 12/12, spec sheet 12/12 (/us/documents/<id>), articles 12/12 (10 rows page 1), IES 11/12 (Acoustic G7: no IES on page 1), certificate text (cETLus) 12/12.
+not published on 12/12 (rule 3.10): install guide (assembly instructions button absent), certificate document.
+fix during check: article file links matched the svg xlink:href first; capture.js regex now anchors on a.download-results__file-link (html-000.json keeps the HTML; results rebuilt at merge).

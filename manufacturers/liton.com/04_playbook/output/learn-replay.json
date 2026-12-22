@@ -1,0 +1,298 @@
+{
+ "report": {
+  "site": "https://liton.com",
+  "pages": 5,
+  "unmatched_pages": [],
+  "variants": {
+   "product": {
+    "pages": 5,
+    "fields": {
+     "name": "5/5",
+     "sku": "5/5",
+     "spec_sheet": "4/5",
+     "installation": "3/5",
+     "drawing_cad": "4/5",
+     "image": "5/5"
+    }
+   }
+  },
+  "failing": {
+   "product.installation": [
+    {
+     "page": "https://liton.com/ss3-rgbw-3r.html",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    },
+    {
+     "page": "https://liton.com/scc12.html",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    }
+   ],
+   "product.spec_sheet": [
+    {
+     "page": "https://liton.com/scc12.html",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    }
+   ],
+   "product.drawing_cad": [
+    {
+     "page": "https://liton.com/scc12.html",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    }
+   ]
+  },
+  "missing_instructions": [],
+  "html_only": true,
+  "page_and_robots_requests": 0,
+  "stopped": "",
+  "unattempted": 0,
+  "families": {},
+  "parts_with_parent": 0,
+  "spec_sources": {
+   "linked_spec_sheet_unproven": 4,
+   "none": 1
+  }
+ },
+ "results": [
+  {
+   "url": "https://liton.com/4-recessed-rgbw-downlight-bluetooth-dmx-ir.html",
+   "variant": "product",
+   "children_kind": null,
+   "fields": {
+    "name": [
+     "4\" Recessed RGBW Downlight (Bluetooth/DMX/IR)"
+    ],
+    "sku": [
+     "SR4"
+    ],
+    "spec_sheet": [
+     "https://liton.com/media/files/cutsheets/SR4_CS.pdf"
+    ],
+    "installation": [
+     "https://liton.com/media/files/instructions/RGBW_Recessed_Lighting_Manual.pdf"
+    ],
+    "drawing_cad": [
+     "https://liton.com/media/files/ies/SR4_IES.zip"
+    ],
+    "image": [
+     "https://liton.com/media/catalog/product/cache/e63ad26b27534ee7888d14698f3d5c02/c/h/ch4-rgbw-isometric-batwing.jpg"
+    ]
+   },
+   "trace": {
+    "name": [
+     "read ok"
+    ],
+    "sku": [
+     "read ok"
+    ],
+    "spec_sheet": [
+     "read ok"
+    ],
+    "installation": [
+     "read ok"
+    ],
+    "drawing_cad": [
+     "read ok"
+    ],
+    "image": [
+     "read ok"
+    ]
+   },
+   "spec_source": {
+    "source": "linked_spec_sheet_unproven",
+    "url": "https://liton.com/media/files/cutsheets/SR4_CS.pdf"
+   }
+  },
+  {
+   "url": "https://liton.com/ss2-rgbw-8r-04.html",
+   "variant": "product",
+   "children_kind": null,
+   "fields": {
+    "name": [
+     "Adjustable 4-LED RGBW Flood Light"
+    ],
+    "sku": [
+     "SS2-RGBW-8R-04"
+    ],
+    "spec_sheet": [
+     "https://liton.com/media/files/cutsheets/SS2-RGBW-8R-04_CS.pdf"
+    ],
+    "installation": [
+     "https://liton.com/media/files/instructions/Microsoft Word - Coloronix SS2 Direct Power Lighting Manual V.2.0.2.doc.pdf"
+    ],
+    "drawing_cad": [
+     "https://liton.com/media/files/ies/SS2-RGBW-8R-04.zip"
+    ],
+    "image": [
+     "https://liton.com/media/catalog/product/cache/e63ad26b27534ee7888d14698f3d5c02/s/s/ss2-8r-04_front.jpg"
+    ]
+   },
+   "trace": {
+    "name": [
+     "read ok"
+    ],
+    "sku": [
+     "read ok"
+    ],
+    "spec_sheet": [
+     "read ok"
+    ],
+    "installation": [
+     "read ok"
+    ],
+    "drawing_cad": [
+     "read ok"
+    ],
+    "image": [
+     "read ok"
+    ]
+   },
+   "spec_source": {
+    "source": "linked_spec_sheet_unproven",
+    "url": "https://liton.com/media/files/cutsheets/SS2-RGBW-8R-04_CS.pdf"
+   }
+  },
+  {
+   "url": "https://liton.com/ss3-rgbw-3r.html",
+   "variant": "product",
+   "children_kind": null,
+   "fields": {
+    "name": [
+     "4″ RGBW Landscape Light (Bluetooth/DMX/IR)"
+    ],
+    "sku": [
+     "SS3-RGBW-3R"
+    ],
+    "spec_sheet": [
+     "https://liton.com/media/files/cutsheets/SS3-RGBW-3R_CS.pdf"
+    ],
+    "installation": [],
+    "drawing_cad": [
+     "https://liton.com/media/files/ies/SS3-RGBW-3R.zip"
+    ],
+    "image": [
+     "https://liton.com/media/catalog/product/cache/e63ad26b27534ee7888d14698f3d5c02/4/-/4-rgbw-landscape.jpg"
+    ]
+   },
+   "trace": {
+    "name": [
+     "read ok"
+    ],
+    "sku": [
+     "read ok"
+    ],
+    "spec_sheet": [
+     "read ok"
+    ],
+    "installation": [
+     "read FAIL no matching HTML value"
+    ],
+    "drawing_cad": [
+     "read ok"
+    ],
+    "image": [
+     "read ok"
+    ]
+   },
+   "spec_source": {
+    "source": "linked_spec_sheet_unproven",
+    "url": "https://liton.com/media/files/cutsheets/SS3-RGBW-3R_CS.pdf"
+   }
+  },
+  {
+   "url": "https://liton.com/scc12.html",
+   "variant": "product",
+   "children_kind": null,
+   "fields": {
+    "name": [
+     "Dynamic Lighting Controller"
+    ],
+    "sku": [
+     "SCC12"
+    ],
+    "spec_sheet": [],
+    "installation": [],
+    "drawing_cad": [],
+    "image": [
+     "https://liton.com/media/catalog/product/cache/e63ad26b27534ee7888d14698f3d5c02/s/c/scc12.jpg"
+    ]
+   },
+   "trace": {
+    "name": [
+     "read ok"
+    ],
+    "sku": [
+     "read ok"
+    ],
+    "spec_sheet": [
+     "read FAIL no matching HTML value"
+    ],
+    "installation": [
+     "read FAIL no matching HTML value"
+    ],
+    "drawing_cad": [
+     "read FAIL no matching HTML value"
+    ],
+    "image": [
+     "read ok"
+    ]
+   }
+  },
+  {
+   "url": "https://liton.com/featured-collections1/coloronix-rgb-w-lighting/wall-mount/4-round-1-direction/4-round-1-direction-wall-mount-ip65-1000lm-1500lm-10w-15w.html",
+   "variant": "product",
+   "children_kind": null,
+   "fields": {
+    "name": [
+     "4\" Round 1-Direction Wall Mount (IP65) - 1000lm-1500lm (10W-15W)"
+    ],
+    "sku": [
+     "WD1340"
+    ],
+    "spec_sheet": [
+     "https://liton.com/media/files/cutsheets/WD1340_CS.pdf"
+    ],
+    "installation": [
+     "https://liton.com/media/files/instructions/WD1340_WD2340_inst.pdf"
+    ],
+    "drawing_cad": [
+     "https://liton.com/media/files/ies/WD1340_IES.zip"
+    ],
+    "image": [
+     "https://liton.com/media/catalog/product/cache/e63ad26b27534ee7888d14698f3d5c02/w/d/wd1340_2_11_1.jpg"
+    ]
+   },
+   "trace": {
+    "name": [
+     "read ok"
+    ],
+    "sku": [
+     "read ok"
+    ],
+    "spec_sheet": [
+     "read ok"
+    ],
+    "installation": [
+     "read ok"
+    ],
+    "drawing_cad": [
+     "read ok"
+    ],
+    "image": [
+     "read ok"
+    ]
+   },
+   "spec_source": {
+    "source": "linked_spec_sheet_unproven",
+    "url": "https://liton.com/media/files/cutsheets/WD1340_CS.pdf"
+   }
+  }
+ ]
+}

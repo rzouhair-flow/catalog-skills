@@ -1,0 +1,407 @@
+{
+  "site": "https://www.louispoulsen.com",
+  "surveyed": "2026-12-11",
+  "sample_size": 30,
+  "fetch_failures": {},
+  "product_url_marker": "/c/",
+  "page_kinds": {
+    "product": 30
+  },
+  "not_product_pages": {},
+  "family_pages": {
+    "count": 6,
+    "of": 30,
+    "examples": {
+      "https://www.louispoulsen.com/en-us/c/indoor-lighting/floor-lamps/ph-3-2-floor-lamp-centenary-edition": {
+        "why": "children listed on page",
+        "how": "parts table (child_links)"
+      },
+      "https://www.louispoulsen.com/en-us/c/indoor-lighting/wall-lamps/vl-ring-crown-2-wall-lamp": {
+        "why": "children listed on page",
+        "how": "parts table (child_links)"
+      },
+      "https://www.louispoulsen.com/en-us/c/indoor-lighting/table-lamps/ph-21-table-lamp": {
+        "why": "children listed on page",
+        "how": "parts table (child_links)"
+      },
+      "https://www.louispoulsen.com/en-us/c/indoor-lighting/wall-lamps/ph-hat-wall-lamp": {
+        "why": "children listed on page",
+        "how": "parts table (child_links)"
+      },
+      "https://www.louispoulsen.com/en-us/c/indoor-lighting/table-lamps/ph-32-table-lamp": {
+        "why": "children listed on page",
+        "how": "parts table (child_links)"
+      }
+    }
+  },
+  "page_type": "js_app_shell",
+  "document_sections_seen": [
+    "Installation Guide"
+  ],
+  "site_furniture_documents": [],
+  "site_furniture_routes": [],
+  "fields": {
+    "sku": {
+      "routes": [
+        {
+          "type": "css",
+          "how": "a[href*=\"type=CutSheetPdf\"]@href",
+          "proof": "30/30",
+          "status": "proven",
+          "note": "variantId=(\\d+) in the cut-sheet link = the page's default (displayed) variant number (SAP material no.)"
+        },
+        {
+          "type": "css",
+          "how": "tr.variant-data-table__row td:last-child .variant-data-table__cell-value",
+          "proof": "22/30",
+          "status": "partial",
+          "note": "'Product variants - list view' table, column 'Variant number': every orderable variant (family pages only; 1-variant pages show no number column)"
+        }
+      ],
+      "coverage": "30/30",
+      "status": "proven",
+      "browser_instructions": "Family pages: section 'Product variants - list view', last column 'Variant number' (e.g. 5742919069): one 10-11 digit number per variant row. One-variant pages print no number: take variantId=... from the 'Cut sheet' link under the gallery (same number as the first table row on family pages).",
+      "verify": "equals the code printed on the page heading or spec table, not a page id",
+      "pitfalls": [
+        "'Item no:' numbers under 'Spare parts' are spare parts, not the product",
+        "embedded JSON variants[] lists disabled (released:false) variants first: never take the first sapMaterialNumber",
+        "JSON-LD ProductModel.name 91712-5742919069-01 is missing on ~1/3 of pages"
+      ],
+      "not_available_when": "never seen (cut sheet link on 30/30)",
+      "sku_kind": "variant"
+    },
+    "name": {
+      "routes": [
+        {
+          "type": "css",
+          "how": "h1",
+          "proof": "30/30",
+          "status": "proven",
+          "examples": [
+            {
+              "page": "https://www.louispoulsen.com/en-us/c/outdoor-lighting/wall-ceiling-lamps/toldbod-155-outdoor-wall-lamp",
+              "value": "Toldbod 155 Outdoor Wall Lamp"
+            },
+            {
+              "page": "https://www.louispoulsen.com/en-us/c/shop-by-collection/limited-edition-archive/ph-3-2-copper-table-lamp",
+              "value": "PH 3½-2½ Copper Table Lamp"
+            },
+            {
+              "page": "https://www.louispoulsen.com/en-us/c/indoor-lighting/portable-lamps/panthella-250-portable-lamp",
+              "value": "Panthella 250 Portable Lamp"
+            }
+          ]
+        },
+        {
+          "type": "json_ld",
+          "how": "Product.name",
+          "proof": "21/30",
+          "status": "partial",
+          "examples": [
+            {
+              "page": "https://www.louispoulsen.com/en-us/c/outdoor-lighting/wall-ceiling-lamps/toldbod-155-outdoor-wall-lamp",
+              "value": "Toldbod 155 Outdoor Wall Lamp"
+            },
+            {
+              "page": "https://www.louispoulsen.com/en-us/c/indoor-lighting/portable-lamps/panthella-250-portable-lamp",
+              "value": "Panthella 250 Portable Lamp"
+            },
+            {
+              "page": "https://www.louispoulsen.com/en-us/c/indoor-lighting/floor-lamps/ph-3-2-floor-lamp-centenary-edition",
+              "value": "PH 3½-2½ Floor Lamp Centenary Edition"
+            }
+          ]
+        }
+      ],
+      "coverage": "30/30",
+      "status": "proven",
+      "browser_instructions": "h1 product title (first h1; a second h1 'Limited stock' can follow on limited editions).",
+      "verify": "value present and belongs to this product",
+      "pitfalls": [],
+      "not_available_when": ""
+    },
+    "category": {
+      "routes": [
+        {
+          "type": "css",
+          "how": "nav.breadcrumb-container li a",
+          "proof": "30/30",
+          "status": "proven",
+          "examples": [
+            {
+              "page": "https://www.louispoulsen.com/en-us/c/outdoor-lighting/wall-ceiling-lamps/toldbod-155-outdoor-wall-lamp",
+              "value": "Frontpage > Outdoor lighting > Wall & ceiling lamps > Toldbod 155 Outdoor Wall Lamp"
+            },
+            {
+              "page": "https://www.louispoulsen.com/en-us/c/shop-by-collection/limited-edition-archive/ph-3-2-copper-table-lamp",
+              "value": "Frontpage > Collections > Limited Edition Archive > PH 3½-2½ Copper Table Lamp"
+            },
+            {
+              "page": "https://www.louispoulsen.com/en-us/c/indoor-lighting/portable-lamps/panthella-250-portable-lamp",
+              "value": "Frontpage > Indoor lighting > Portable lamps > Panthella 250 Portable Lamp"
+            }
+          ]
+        }
+      ],
+      "coverage": "30/30",
+      "status": "proven",
+      "browser_instructions": "Breadcrumb above the title: Frontpage / Products / <category> / <sub-category> / <name>; take the linked items.",
+      "verify": "the page breadcrumb, without Home/Products",
+      "pitfalls": [],
+      "not_available_when": ""
+    },
+    "image": {
+      "routes": [
+        {
+          "type": "css",
+          "how": "meta[property=\"og:image\"]@content",
+          "proof": "30/30",
+          "status": "proven",
+          "examples": [
+            {
+              "page": "https://www.louispoulsen.com/en-us/c/outdoor-lighting/wall-ceiling-lamps/toldbod-155-outdoor-wall-lamp",
+              "value": "https://dam.louispoulsen.dk/DigizuiteCore/LegacyService/api/assetstream/7290/50422.webp?timestamp=2026-03-17T15%3a06%3a06.3261095"
+            },
+            {
+              "page": "https://www.louispoulsen.com/en-us/c/shop-by-collection/limited-edition-archive/ph-3-2-copper-table-lamp",
+              "value": "https://dam.louispoulsen.dk/DigizuiteCore/LegacyService/api/assetstream/62644/50422.webp?timestamp=2026-03-17T12%3a41%3a28.4756426"
+            },
+            {
+              "page": "https://www.louispoulsen.com/en-us/c/indoor-lighting/portable-lamps/panthella-250-portable-lamp",
+              "value": "https://dam.louispoulsen.dk/DigizuiteCore/LegacyService/api/assetstream/66408/50422.webp?timestamp=2026-03-17T12%3a32%3a14.8860853"
+            }
+          ]
+        },
+        {
+          "type": "json_ld",
+          "how": "Product.image",
+          "proof": "20/30",
+          "status": "partial",
+          "examples": [
+            {
+              "page": "https://www.louispoulsen.com/en-us/c/outdoor-lighting/wall-ceiling-lamps/toldbod-155-outdoor-wall-lamp",
+              "value": "https://dam.louispoulsen.dk/DigizuiteCore/LegacyService/api/assetstream/7290/50422.webp?timestamp=2026-03-17T15%3a06%3a06.3261095"
+            },
+            {
+              "page": "https://www.louispoulsen.com/en-us/c/indoor-lighting/portable-lamps/panthella-250-portable-lamp",
+              "value": "https://dam.louispoulsen.dk/DigizuiteCore/LegacyService/api/assetstream/66408/50422.webp?timestamp=2026-03-17T12%3a32%3a14.8860853"
+            },
+            {
+              "page": "https://www.louispoulsen.com/en-us/c/indoor-lighting/floor-lamps/ph-3-2-floor-lamp-centenary-edition",
+              "value": "https://dam.louispoulsen.dk/DigizuiteCore/LegacyService/api/assetstream/66582/50422.webp?timestamp=2026-03-17T12%3a30%3a04.3632292"
+            }
+          ]
+        }
+      ],
+      "coverage": "30/30",
+      "status": "proven",
+      "browser_instructions": "og:image = first gallery image on dam.louispoulsen.dk (assetstream/<id>/50422.webp); JSON-LD Product.image lists the gallery where present.",
+      "verify": "a product photo URL, not a logo or placeholder",
+      "pitfalls": [],
+      "not_available_when": ""
+    },
+    "specs": {
+      "routes": [
+        {
+          "type": "css",
+          "how": "li#product-details div[role=region]",
+          "proof": "30/30",
+          "status": "proven"
+        },
+        {
+          "type": "css",
+          "how": "li#size-measurements div[role=region]",
+          "proof": "30/30",
+          "status": "proven"
+        },
+        {
+          "type": "css",
+          "how": "li#materials-finish div[role=region]",
+          "proof": "30/30",
+          "status": "proven"
+        }
+      ],
+      "coverage": "30/30",
+      "status": "proven",
+      "browser_instructions": "Accordions under the gallery: 'Product details' (Light source, Lumen, Compliance, Other information), 'Size & measurements' (Size (in.), Weight), 'Materials & finish', 'Mounting'. Content is in the HTML while collapsed.",
+      "verify": "value present and belongs to this product",
+      "pitfalls": [
+        "survey's div.flex.justify-between / div.pdp-tap-to-zoom routes are the 'You might also like' cards and gallery: site furniture, dropped"
+      ],
+      "not_available_when": "never seen"
+    },
+    "spec_sheet": {
+      "routes": [
+        {
+          "type": "css",
+          "how": "a[href*=\"type=CutSheetPdf\"]@href",
+          "proof": "30/30",
+          "status": "proven"
+        },
+        {
+          "type": "page_state",
+          "how": "PDF in embedded JSON",
+          "proof": "30/30",
+          "status": "proven",
+          "examples": [
+            {
+              "page": "https://www.louispoulsen.com/en-us/c/outdoor-lighting/wall-ceiling-lamps/toldbod-155-outdoor-wall-lamp",
+              "value": "https://commerce.louispoulsen.com/api/downloadcenter/download?type=CutSheetPdf&amp;id=Toldbod%20155%20Outdoor%20Wall%20Lamp-91171%20Cut%20Sheet.pdf"
+            },
+            {
+              "page": "https://www.louispoulsen.com/en-us/c/shop-by-collection/limited-edition-archive/ph-3-2-copper-table-lamp",
+              "value": "https://commerce.louispoulsen.com/api/downloadcenter/download?type=CutSheetPdf&amp;id=PH%203%C2%BD-2%C2%BD%20Copper%20Table%20Lamp-91623%20Cut%20Sheet.pdf"
+            },
+            {
+              "page": "https://www.louispoulsen.com/en-us/c/indoor-lighting/portable-lamps/panthella-250-portable-lamp",
+              "value": "https://commerce.louispoulsen.com/api/downloadcenter/download?type=CutSheetPdf&amp;id=Panthella%20250%20Portable%20Lamp-91983%20Cut%20Sheet.pdf"
+            }
+          ],
+          "label_variants": [
+            "pan></div></div></div></div><div class= block mt-2 ><a href="
+          ]
+        }
+      ],
+      "coverage": "30/30",
+      "status": "proven",
+      "browser_instructions": "Under the gallery: link 'Cut sheet' -> https://commerce.louispoulsen.com/api/downloadcenter/download?type=CutSheetPdf&id=<Name>-<productId> Cut Sheet.pdf&language=en-us&variantId=<variant no.>. Record; never download.",
+      "verify": "the PDF prints this product's code on a row with ratings (spec_resolve matcher); a family sheet must list this code",
+      "pitfalls": [],
+      "not_available_when": ""
+    },
+    "installation": {
+      "routes": [
+        {
+          "type": "css",
+          "how": "a[href*=\"type=mountinginstructions\"]@href",
+          "proof": "30/30",
+          "status": "proven"
+        }
+      ],
+      "coverage": "30/30",
+      "status": "proven",
+      "browser_instructions": "Accordion 'Mounting': link 'Mounting instructions' -> /en-us/download-center?type=mountinginstructions&productId=<id> (a download-center page, not a PDF). Record the URL as stated.",
+      "verify": "value present and belongs to this product",
+      "pitfalls": [
+        "the survey's a[href*=\"/aj-garden/\"] route was one project guide on one page"
+      ],
+      "not_available_when": "never seen"
+    },
+    "manual": {
+      "routes": [],
+      "coverage": "0/30",
+      "status": "not_published",
+      "browser_instructions": "no separate manual; 'Installation instructions [PDF]' in the Download picker is a JS combobox over file ids (no href): never composed",
+      "verify": "value present and belongs to this product",
+      "pitfalls": [],
+      "not_available_when": ""
+    },
+    "drawing_cad": {
+      "routes": [],
+      "coverage": "0/30",
+      "status": "not_published",
+      "browser_instructions": "'Revit files [ZIP]', '3D Files', 'Photometric files [IES]' are JS Download picker entries (file ids only, no URL): not composed",
+      "verify": "value present and belongs to this product",
+      "pitfalls": [],
+      "not_available_when": ""
+    },
+    "certificate": {
+      "routes": [],
+      "coverage": "0/30",
+      "status": "not_published",
+      "browser_instructions": "compliance stated as text in 'Product details' (cULus, Damp location)",
+      "verify": "value present and belongs to this product",
+      "pitfalls": [],
+      "not_available_when": ""
+    },
+    "sds": {
+      "routes": [],
+      "coverage": "0/30",
+      "status": "not_published",
+      "browser_instructions": "none",
+      "verify": "value present and belongs to this product",
+      "pitfalls": [],
+      "not_available_when": ""
+    },
+    "catalog": {
+      "routes": [],
+      "coverage": "0/30",
+      "status": "not_published",
+      "browser_instructions": "'Catalog page [PDF]' is a Download picker entry with a file id only (no URL)",
+      "verify": "value present and belongs to this product",
+      "pitfalls": [],
+      "not_available_when": ""
+    },
+    "lifecycle": {
+      "routes": [],
+      "coverage": "0/30",
+      "status": "not_published",
+      "browser_instructions": "not stated ('Limited stock' tag on a few limited editions only)",
+      "verify": "value present and belongs to this product",
+      "pitfalls": [],
+      "not_available_when": ""
+    },
+    "children": {
+      "routes": [
+        {
+          "type": "css",
+          "how": "tr.variant-data-table__row td:last-child .variant-data-table__cell-value",
+          "proof": "22/30",
+          "status": "partial"
+        }
+      ],
+      "coverage": "22/30",
+      "status": "partial",
+      "browser_instructions": "'Product variants - list view' table: one row per orderable variant (Dimension, Color, Light source, Lumen, Voltage ... Variant number). children_kind=variants.",
+      "verify": "every child code has its own row/page (family_explode)",
+      "pitfalls": [],
+      "not_available_when": "one-variant pages (8/30) have no 'Variant number' column"
+    },
+    "etim": {
+      "routes": [],
+      "coverage": "0/30",
+      "status": "not_published",
+      "browser_instructions": "not on site",
+      "verify": "value present and belongs to this product",
+      "pitfalls": [],
+      "not_available_when": ""
+    }
+  },
+  "rules": [
+    "Never compose or guess a URL: every value comes from a listed route or the browser instructions.",
+    "A route below 90% of the sample is partial: try the next route, then the browser instructions, then record not_available_when."
+  ],
+  "sample_urls": [
+    "https://www.louispoulsen.com/en-us/c/outdoor-lighting/wall-ceiling-lamps/toldbod-155-outdoor-wall-lamp",
+    "https://www.louispoulsen.com/en-us/c/shop-by-collection/limited-edition-archive/ph-3-2-copper-table-lamp",
+    "https://www.louispoulsen.com/en-us/c/indoor-lighting/portable-lamps/panthella-250-portable-lamp",
+    "https://www.louispoulsen.com/en-us/c/architectural-lighting/led-kit/kipp-post-led-upgrade-kit",
+    "https://www.louispoulsen.com/en-us/c/indoor-lighting/floor-lamps/ph-3-2-floor-lamp-centenary-edition",
+    "https://www.louispoulsen.com/en-us/c/indoor-lighting/wall-lamps/vl-ring-crown-2-wall-lamp",
+    "https://www.louispoulsen.com/en-us/c/indoor-lighting/table-lamps/ph-21-table-lamp",
+    "https://www.louispoulsen.com/en-us/c/shop-by-collection/anniversary-edition/ph-artichoke-anniversary-edition",
+    "https://www.louispoulsen.com/en-us/c/outdoor-lighting/posts/lp-icon-mini-post-pole",
+    "https://www.louispoulsen.com/en-us/c/architectural-lighting/suspended/silverback-suspended",
+    "https://www.louispoulsen.com/en-us/c/architectural-lighting/surface-mounted/aj-eklipta-ceiling-lamp",
+    "https://www.louispoulsen.com/en-us/c/outdoor-lighting/bollards/kipp-bollard",
+    "https://www.louispoulsen.com/en-us/c/architectural-lighting/recessed/lp-slim-round-semi-recessed",
+    "https://www.louispoulsen.com/en-us/c/indoor-lighting/pendants/toldbod-glass-pendant",
+    "https://www.louispoulsen.com/en-us/c/shop-by-collection/fendi-casa/ph-3-2-aged-brass-floor-lamp",
+    "https://www.louispoulsen.com/en-us/c/outdoor-lighting/garden-lamps/aj-garden-bollard",
+    "https://www.louispoulsen.com/en-us/c/outdoor-lighting/wall-ceiling-lamps/aj-eklipta-outdoor-wall-lamp",
+    "https://www.louispoulsen.com/en-us/c/shop-by-collection/limited-edition-archive/ph-21-dusty-terracotta-table-lamp",
+    "https://www.louispoulsen.com/en-us/c/indoor-lighting/portable-lamps/tomoshi-portable-lamp",
+    "https://www.louispoulsen.com/en-us/c/architectural-lighting/led-kit/albertslund-maxi-led-upgrade-kit",
+    "https://www.louispoulsen.com/en-us/c/indoor-lighting/floor-lamps/ph-80-floor-lamp",
+    "https://www.louispoulsen.com/en-us/c/indoor-lighting/wall-lamps/ph-hat-wall-lamp",
+    "https://www.louispoulsen.com/en-us/c/indoor-lighting/table-lamps/ph-32-table-lamp",
+    "https://www.louispoulsen.com/en-us/c/shop-by-collection/anniversary-edition/aj-mini-anniversary-edition",
+    "https://www.louispoulsen.com/en-us/c/outdoor-lighting/posts/lp-capsule",
+    "https://www.louispoulsen.com/en-us/c/architectural-lighting/suspended/lp-slim-round-suspended",
+    "https://www.louispoulsen.com/en-us/c/architectural-lighting/surface-mounted/aj-munkegaard-ceiling-lamp",
+    "https://www.louispoulsen.com/en-us/c/outdoor-lighting/bollards/bysted-bollard",
+    "https://www.louispoulsen.com/en-us/c/architectural-lighting/recessed/lp-circle-v2",
+    "https://www.louispoulsen.com/en-us/c/indoor-lighting/pendants/ph-32-pendant"
+  ],
+  "locale": "en-us only (scope 01); other locales excluded in 02"
+}

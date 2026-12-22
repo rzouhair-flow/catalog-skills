@@ -1,0 +1,3 @@
+pass flagged: sku series code (h1, e.g. MDI4/PRCD/WSP; configurator grammar only, no orderable code)
+rung 2 host (Crawl-delay 300): 100 pages captured in browser, survey + check on cache. Blind browser-agent check left to 05. site_survey check --cache-only on 20 unseen: sku/name/image/specs/spec_sheet 20/20, category 18/20, lifecycle 1/20; installation/drawing_cad/catalog/photometry 0/20 because those are prose page_state routes (downloads JSON) the check cannot run: proven by the playbook's json_select in 05.
+sku 3-page check: mrga1 -> MRGA1, pusu -> PUSU, vt4a -> VT4A (survey examples): differs per page, printed H1.

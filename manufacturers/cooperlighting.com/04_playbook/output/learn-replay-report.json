@@ -1,0 +1,607 @@
+{
+ "site": "https://www.cooperlighting.com",
+ "pages": 3,
+ "unmatched_pages": [],
+ "variants": {
+  "aem_order_code_detail": {
+   "pages": 2,
+   "fields": {
+    "name": "2/2",
+    "brand": "2/2",
+    "category": "0/2",
+    "category_terms": "0/2",
+    "canonical_url": "2/2",
+    "image": "2/2",
+    "gallery": "2/2",
+    "overview": "2/2",
+    "resource_groups": "2/2",
+    "spec_sheet": "2/2",
+    "installation": "2/2",
+    "ies": "0/2",
+    "bim": "0/2",
+    "other_documents": "2/2",
+    "other_pdf_documents": "2/2",
+    "highlights": "2/2",
+    "heading_code_candidate": "2/2",
+    "sku": "2/2",
+    "brand_url": "2/2",
+    "breadcrumb_links": "2/2",
+    "subcategory": "0/2",
+    "specs": "2/2",
+    "publisher_resources": "2/2",
+    "cad": "0/2",
+    "configurator_url": "0/2",
+    "stock_table_schema": "0/2",
+    "family_parent": "2/2",
+    "upc": "2/2",
+    "pack_size": "2/2",
+    "etim": "0/2",
+    "lifecycle": "0/2",
+    "sheet_generator": "0/2",
+    "children": "0/2",
+    "family_name": "2/2",
+    "spec_lamp_type": "2/2",
+    "spec_amperage_rating": "2/2",
+    "spec_color_temperature_max": "2/2",
+    "spec_mounting": "2/2",
+    "spec_voltage_rating": "2/2",
+    "spec_wattage": "2/2",
+    "spec_product_weight": "1/2",
+    "spec_pallet_quantity": "2/2",
+    "spec_country_of_origin": "2/2",
+    "spec_dimensional_data": "1/2",
+    "spec_asset": "2/2",
+    "spec_download": "2/2",
+    "technical_labels": "2/2",
+    "technical_rows": "2/2",
+    "technical_description": "2/2",
+    "technical_image_note": "0/2"
+   }
+  },
+  "aem_product_detail": {
+   "pages": 1,
+   "fields": {
+    "name": "1/1",
+    "brand": "1/1",
+    "category": "0/1",
+    "category_terms": "0/1",
+    "canonical_url": "1/1",
+    "image": "1/1",
+    "gallery": "1/1",
+    "sku": "0/1",
+    "overview": "1/1",
+    "resource_groups": "1/1",
+    "spec_sheet": "0/1",
+    "installation": "1/1",
+    "ies": "0/1",
+    "bim": "0/1",
+    "other_documents": "1/1",
+    "other_pdf_documents": "1/1",
+    "highlights": "1/1",
+    "brand_url": "1/1",
+    "breadcrumb_links": "1/1",
+    "subcategory": "0/1",
+    "specs": "0/1",
+    "publisher_resources": "1/1",
+    "cad": "0/1",
+    "configurator_url": "0/1",
+    "stock_table_schema": "0/1",
+    "family_parent": "0/1",
+    "upc": "0/1",
+    "pack_size": "0/1",
+    "etim": "0/1",
+    "lifecycle": "0/1",
+    "sheet_generator": "0/1",
+    "children": "0/1",
+    "family_name": "0/1",
+    "spec_lamp_type": "0/1",
+    "spec_amperage_rating": "0/1",
+    "spec_color_temperature_max": "0/1",
+    "spec_mounting": "0/1",
+    "spec_voltage_rating": "0/1",
+    "spec_wattage": "0/1",
+    "spec_product_weight": "0/1",
+    "spec_pallet_quantity": "0/1",
+    "spec_country_of_origin": "0/1",
+    "spec_dimensional_data": "0/1",
+    "spec_asset": "0/1",
+    "spec_download": "0/1",
+    "technical_labels": "0/1",
+    "technical_rows": "0/1",
+    "technical_description": "0/1",
+    "technical_image_note": "0/1"
+   }
+  }
+ },
+ "failing": {
+  "aem_order_code_detail.category": [
+   {
+    "page": "https://www.cooperlighting.com/global/brands/halo/1065154/lcr-series-canless-led-downlighting/lcr615rd9fse020",
+    "trace": [
+     "read FAIL no matching HTML value"
+    ]
+   },
+   {
+    "page": "https://www.cooperlighting.com/global/brands/metalux/11399995/mms-multi-mount-selectable-panel/24mms-l3c3-unv",
+    "trace": [
+     "read FAIL no matching HTML value"
+    ]
+   }
+  ],
+  "aem_order_code_detail.category_terms": [
+   {
+    "page": "https://www.cooperlighting.com/global/brands/halo/1065154/lcr-series-canless-led-downlighting/lcr615rd9fse020",
+    "trace": [
+     "read FAIL no matching HTML value"
+    ]
+   },
+   {
+    "page": "https://www.cooperlighting.com/global/brands/metalux/11399995/mms-multi-mount-selectable-panel/24mms-l3c3-unv",
+    "trace": [
+     "read FAIL no matching HTML value"
+    ]
+   }
+  ],
+  "aem_order_code_detail.ies": [
+   {
+    "page": "https://www.cooperlighting.com/global/brands/halo/1065154/lcr-series-canless-led-downlighting/lcr615rd9fse020",
+    "trace": [
+     "read FAIL no matching JSON value"
+    ]
+   },
+   {
+    "page": "https://www.cooperlighting.com/global/brands/metalux/11399995/mms-multi-mount-selectable-panel/24mms-l3c3-unv",
+    "trace": [
+     "read FAIL no matching JSON value"
+    ]
+   }
+  ],
+  "aem_order_code_detail.bim": [
+   {
+    "page": "https://www.cooperlighting.com/global/brands/halo/1065154/lcr-series-canless-led-downlighting/lcr615rd9fse020",
+    "trace": [
+     "read FAIL no matching JSON value"
+    ]
+   },
+   {
+    "page": "https://www.cooperlighting.com/global/brands/metalux/11399995/mms-multi-mount-selectable-panel/24mms-l3c3-unv",
+    "trace": [
+     "read FAIL no matching JSON value"
+    ]
+   }
+  ],
+  "aem_order_code_detail.subcategory": [
+   {
+    "page": "https://www.cooperlighting.com/global/brands/halo/1065154/lcr-series-canless-led-downlighting/lcr615rd9fse020",
+    "trace": [
+     "read FAIL no matching HTML value"
+    ]
+   },
+   {
+    "page": "https://www.cooperlighting.com/global/brands/metalux/11399995/mms-multi-mount-selectable-panel/24mms-l3c3-unv",
+    "trace": [
+     "read FAIL no matching HTML value"
+    ]
+   }
+  ],
+  "aem_order_code_detail.cad": [
+   {
+    "page": "https://www.cooperlighting.com/global/brands/halo/1065154/lcr-series-canless-led-downlighting/lcr615rd9fse020",
+    "trace": [
+     "read FAIL no matching JSON value"
+    ]
+   },
+   {
+    "page": "https://www.cooperlighting.com/global/brands/metalux/11399995/mms-multi-mount-selectable-panel/24mms-l3c3-unv",
+    "trace": [
+     "read FAIL no matching JSON value"
+    ]
+   }
+  ],
+  "aem_order_code_detail.configurator_url": [
+   {
+    "page": "https://www.cooperlighting.com/global/brands/halo/1065154/lcr-series-canless-led-downlighting/lcr615rd9fse020",
+    "trace": [
+     "read FAIL no matching HTML value"
+    ]
+   },
+   {
+    "page": "https://www.cooperlighting.com/global/brands/metalux/11399995/mms-multi-mount-selectable-panel/24mms-l3c3-unv",
+    "trace": [
+     "read FAIL no matching HTML value"
+    ]
+   }
+  ],
+  "aem_order_code_detail.stock_table_schema": [
+   {
+    "page": "https://www.cooperlighting.com/global/brands/halo/1065154/lcr-series-canless-led-downlighting/lcr615rd9fse020",
+    "trace": [
+     "read FAIL no matching JSON value"
+    ]
+   },
+   {
+    "page": "https://www.cooperlighting.com/global/brands/metalux/11399995/mms-multi-mount-selectable-panel/24mms-l3c3-unv",
+    "trace": [
+     "read FAIL no matching JSON value"
+    ]
+   }
+  ],
+  "aem_order_code_detail.etim": [
+   {
+    "page": "https://www.cooperlighting.com/global/brands/halo/1065154/lcr-series-canless-led-downlighting/lcr615rd9fse020",
+    "trace": [
+     "read FAIL no matching HTML value"
+    ]
+   },
+   {
+    "page": "https://www.cooperlighting.com/global/brands/metalux/11399995/mms-multi-mount-selectable-panel/24mms-l3c3-unv",
+    "trace": [
+     "read FAIL no matching HTML value"
+    ]
+   }
+  ],
+  "aem_order_code_detail.lifecycle": [
+   {
+    "page": "https://www.cooperlighting.com/global/brands/halo/1065154/lcr-series-canless-led-downlighting/lcr615rd9fse020",
+    "trace": [
+     "read FAIL no matching HTML value"
+    ]
+   },
+   {
+    "page": "https://www.cooperlighting.com/global/brands/metalux/11399995/mms-multi-mount-selectable-panel/24mms-l3c3-unv",
+    "trace": [
+     "read FAIL no matching HTML value"
+    ]
+   }
+  ],
+  "aem_order_code_detail.sheet_generator": [
+   {
+    "page": "https://www.cooperlighting.com/global/brands/halo/1065154/lcr-series-canless-led-downlighting/lcr615rd9fse020",
+    "trace": [
+     "read FAIL no matching JSON value"
+    ]
+   },
+   {
+    "page": "https://www.cooperlighting.com/global/brands/metalux/11399995/mms-multi-mount-selectable-panel/24mms-l3c3-unv",
+    "trace": [
+     "read FAIL no matching JSON value"
+    ]
+   }
+  ],
+  "aem_order_code_detail.children": [
+   {
+    "page": "https://www.cooperlighting.com/global/brands/halo/1065154/lcr-series-canless-led-downlighting/lcr615rd9fse020",
+    "trace": [
+     "read FAIL no matching HTML value"
+    ]
+   },
+   {
+    "page": "https://www.cooperlighting.com/global/brands/metalux/11399995/mms-multi-mount-selectable-panel/24mms-l3c3-unv",
+    "trace": [
+     "read FAIL no matching HTML value"
+    ]
+   }
+  ],
+  "aem_order_code_detail.spec_dimensional_data": [
+   {
+    "page": "https://www.cooperlighting.com/global/brands/halo/1065154/lcr-series-canless-led-downlighting/lcr615rd9fse020",
+    "trace": [
+     "read FAIL no matching HTML value"
+    ]
+   }
+  ],
+  "aem_order_code_detail.technical_image_note": [
+   {
+    "page": "https://www.cooperlighting.com/global/brands/halo/1065154/lcr-series-canless-led-downlighting/lcr615rd9fse020",
+    "trace": [
+     "read FAIL no matching HTML value"
+    ]
+   },
+   {
+    "page": "https://www.cooperlighting.com/global/brands/metalux/11399995/mms-multi-mount-selectable-panel/24mms-l3c3-unv",
+    "trace": [
+     "read FAIL no matching HTML value"
+    ]
+   }
+  ],
+  "aem_order_code_detail.spec_product_weight": [
+   {
+    "page": "https://www.cooperlighting.com/global/brands/metalux/11399995/mms-multi-mount-selectable-panel/24mms-l3c3-unv",
+    "trace": [
+     "read FAIL no matching HTML value"
+    ]
+   }
+  ],
+  "aem_product_detail.category": [
+   {
+    "page": "https://www.cooperlighting.com/global/brands/halo/134992/pwt250pc-series",
+    "trace": [
+     "read FAIL no matching HTML value"
+    ]
+   }
+  ],
+  "aem_product_detail.category_terms": [
+   {
+    "page": "https://www.cooperlighting.com/global/brands/halo/134992/pwt250pc-series",
+    "trace": [
+     "read FAIL no matching HTML value"
+    ]
+   }
+  ],
+  "aem_product_detail.sku": [
+   {
+    "page": "https://www.cooperlighting.com/global/brands/halo/134992/pwt250pc-series",
+    "trace": [
+     "read FAIL no matching HTML value"
+    ]
+   }
+  ],
+  "aem_product_detail.spec_sheet": [
+   {
+    "page": "https://www.cooperlighting.com/global/brands/halo/134992/pwt250pc-series",
+    "trace": [
+     "read FAIL no matching JSON value"
+    ]
+   }
+  ],
+  "aem_product_detail.ies": [
+   {
+    "page": "https://www.cooperlighting.com/global/brands/halo/134992/pwt250pc-series",
+    "trace": [
+     "read FAIL no matching JSON value"
+    ]
+   }
+  ],
+  "aem_product_detail.bim": [
+   {
+    "page": "https://www.cooperlighting.com/global/brands/halo/134992/pwt250pc-series",
+    "trace": [
+     "read FAIL no matching JSON value"
+    ]
+   }
+  ],
+  "aem_product_detail.subcategory": [
+   {
+    "page": "https://www.cooperlighting.com/global/brands/halo/134992/pwt250pc-series",
+    "trace": [
+     "read FAIL no matching HTML value"
+    ]
+   }
+  ],
+  "aem_product_detail.specs": [
+   {
+    "page": "https://www.cooperlighting.com/global/brands/halo/134992/pwt250pc-series",
+    "trace": [
+     "read FAIL no matching HTML value"
+    ]
+   }
+  ],
+  "aem_product_detail.cad": [
+   {
+    "page": "https://www.cooperlighting.com/global/brands/halo/134992/pwt250pc-series",
+    "trace": [
+     "read FAIL no matching JSON value"
+    ]
+   }
+  ],
+  "aem_product_detail.configurator_url": [
+   {
+    "page": "https://www.cooperlighting.com/global/brands/halo/134992/pwt250pc-series",
+    "trace": [
+     "read FAIL no matching HTML value"
+    ]
+   }
+  ],
+  "aem_product_detail.stock_table_schema": [
+   {
+    "page": "https://www.cooperlighting.com/global/brands/halo/134992/pwt250pc-series",
+    "trace": [
+     "read FAIL no matching JSON value"
+    ]
+   }
+  ],
+  "aem_product_detail.family_parent": [
+   {
+    "page": "https://www.cooperlighting.com/global/brands/halo/134992/pwt250pc-series",
+    "trace": [
+     "read FAIL no matching HTML value"
+    ]
+   }
+  ],
+  "aem_product_detail.upc": [
+   {
+    "page": "https://www.cooperlighting.com/global/brands/halo/134992/pwt250pc-series",
+    "trace": [
+     "read FAIL no matching HTML value"
+    ]
+   }
+  ],
+  "aem_product_detail.pack_size": [
+   {
+    "page": "https://www.cooperlighting.com/global/brands/halo/134992/pwt250pc-series",
+    "trace": [
+     "read FAIL no matching HTML value"
+    ]
+   }
+  ],
+  "aem_product_detail.etim": [
+   {
+    "page": "https://www.cooperlighting.com/global/brands/halo/134992/pwt250pc-series",
+    "trace": [
+     "read FAIL no matching HTML value"
+    ]
+   }
+  ],
+  "aem_product_detail.lifecycle": [
+   {
+    "page": "https://www.cooperlighting.com/global/brands/halo/134992/pwt250pc-series",
+    "trace": [
+     "read FAIL no matching HTML value"
+    ]
+   }
+  ],
+  "aem_product_detail.sheet_generator": [
+   {
+    "page": "https://www.cooperlighting.com/global/brands/halo/134992/pwt250pc-series",
+    "trace": [
+     "read FAIL no matching JSON value"
+    ]
+   }
+  ],
+  "aem_product_detail.children": [
+   {
+    "page": "https://www.cooperlighting.com/global/brands/halo/134992/pwt250pc-series",
+    "trace": [
+     "read FAIL no matching HTML value"
+    ]
+   }
+  ],
+  "aem_product_detail.family_name": [
+   {
+    "page": "https://www.cooperlighting.com/global/brands/halo/134992/pwt250pc-series",
+    "trace": [
+     "read FAIL no matching HTML value"
+    ]
+   }
+  ],
+  "aem_product_detail.spec_lamp_type": [
+   {
+    "page": "https://www.cooperlighting.com/global/brands/halo/134992/pwt250pc-series",
+    "trace": [
+     "read FAIL no matching HTML value"
+    ]
+   }
+  ],
+  "aem_product_detail.spec_amperage_rating": [
+   {
+    "page": "https://www.cooperlighting.com/global/brands/halo/134992/pwt250pc-series",
+    "trace": [
+     "read FAIL no matching HTML value"
+    ]
+   }
+  ],
+  "aem_product_detail.spec_color_temperature_max": [
+   {
+    "page": "https://www.cooperlighting.com/global/brands/halo/134992/pwt250pc-series",
+    "trace": [
+     "read FAIL no matching HTML value"
+    ]
+   }
+  ],
+  "aem_product_detail.spec_mounting": [
+   {
+    "page": "https://www.cooperlighting.com/global/brands/halo/134992/pwt250pc-series",
+    "trace": [
+     "read FAIL no matching HTML value"
+    ]
+   }
+  ],
+  "aem_product_detail.spec_voltage_rating": [
+   {
+    "page": "https://www.cooperlighting.com/global/brands/halo/134992/pwt250pc-series",
+    "trace": [
+     "read FAIL no matching HTML value"
+    ]
+   }
+  ],
+  "aem_product_detail.spec_wattage": [
+   {
+    "page": "https://www.cooperlighting.com/global/brands/halo/134992/pwt250pc-series",
+    "trace": [
+     "read FAIL no matching HTML value"
+    ]
+   }
+  ],
+  "aem_product_detail.spec_product_weight": [
+   {
+    "page": "https://www.cooperlighting.com/global/brands/halo/134992/pwt250pc-series",
+    "trace": [
+     "read FAIL no matching HTML value"
+    ]
+   }
+  ],
+  "aem_product_detail.spec_pallet_quantity": [
+   {
+    "page": "https://www.cooperlighting.com/global/brands/halo/134992/pwt250pc-series",
+    "trace": [
+     "read FAIL no matching HTML value"
+    ]
+   }
+  ],
+  "aem_product_detail.spec_country_of_origin": [
+   {
+    "page": "https://www.cooperlighting.com/global/brands/halo/134992/pwt250pc-series",
+    "trace": [
+     "read FAIL no matching HTML value"
+    ]
+   }
+  ],
+  "aem_product_detail.spec_dimensional_data": [
+   {
+    "page": "https://www.cooperlighting.com/global/brands/halo/134992/pwt250pc-series",
+    "trace": [
+     "read FAIL no matching HTML value"
+    ]
+   }
+  ],
+  "aem_product_detail.spec_asset": [
+   {
+    "page": "https://www.cooperlighting.com/global/brands/halo/134992/pwt250pc-series",
+    "trace": [
+     "read FAIL no matching JSON value"
+    ]
+   }
+  ],
+  "aem_product_detail.spec_download": [
+   {
+    "page": "https://www.cooperlighting.com/global/brands/halo/134992/pwt250pc-series",
+    "trace": [
+     "read FAIL no matching JSON value"
+    ]
+   }
+  ],
+  "aem_product_detail.technical_labels": [
+   {
+    "page": "https://www.cooperlighting.com/global/brands/halo/134992/pwt250pc-series",
+    "trace": [
+     "read FAIL no matching HTML value"
+    ]
+   }
+  ],
+  "aem_product_detail.technical_rows": [
+   {
+    "page": "https://www.cooperlighting.com/global/brands/halo/134992/pwt250pc-series",
+    "trace": [
+     "read FAIL no matching HTML value"
+    ]
+   }
+  ],
+  "aem_product_detail.technical_description": [
+   {
+    "page": "https://www.cooperlighting.com/global/brands/halo/134992/pwt250pc-series",
+    "trace": [
+     "read FAIL no matching HTML value"
+    ]
+   }
+  ],
+  "aem_product_detail.technical_image_note": [
+   {
+    "page": "https://www.cooperlighting.com/global/brands/halo/134992/pwt250pc-series",
+    "trace": [
+     "read FAIL no matching HTML value"
+    ]
+   }
+  ]
+ },
+ "missing_instructions": [],
+ "html_only": true,
+ "page_and_robots_requests": 4,
+ "stopped": "",
+ "unattempted": 0,
+ "families": {},
+ "parts_with_parent": 0,
+ "spec_sources": {
+  "linked_spec_sheet_unproven": 2,
+  "none": 1
+ }
+}

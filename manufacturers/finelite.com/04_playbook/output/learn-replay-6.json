@@ -1,0 +1,83 @@
+{
+ "site": "https://www.finelite.com",
+ "pages": 6,
+ "unmatched_pages": [],
+ "variants": {
+  "product": {
+   "pages": 4,
+   "fields": {
+    "sku": "0/4",
+    "name": "4/4",
+    "description": "4/4",
+    "category": "0/4",
+    "image": "4/4",
+    "spec_sheet": "4/4",
+    "installation": "4/4",
+    "drawing_cad": "4/4",
+    "catalog": "4/4"
+   }
+  },
+  "collection": {
+   "pages": 2,
+   "fields": {
+    "sku": "0/2",
+    "name": "2/2",
+    "image": "2/2",
+    "children": "2/2"
+   }
+  }
+ },
+ "failing": {
+  "product.sku": [
+   {
+    "page": "https://www.finelite.com/products/hp2/standard/direct",
+    "trace": []
+   },
+   {
+    "page": "https://www.finelite.com/products/hp1/standard/direct",
+    "trace": []
+   },
+   {
+    "page": "https://www.finelite.com/products/hp4/standard/indirect-direct",
+    "trace": []
+   }
+  ],
+  "product.category": [
+   {
+    "page": "https://www.finelite.com/products/hp2/standard/direct",
+    "trace": []
+   },
+   {
+    "page": "https://www.finelite.com/products/hp1/standard/direct",
+    "trace": []
+   },
+   {
+    "page": "https://www.finelite.com/products/hp4/standard/indirect-direct",
+    "trace": []
+   }
+  ],
+  "collection.sku": [
+   {
+    "page": "https://www.finelite.com/products/hp2/standard",
+    "trace": []
+   },
+   {
+    "page": "https://www.finelite.com/products/hp2/wet-location",
+    "trace": []
+   }
+  ]
+ },
+ "missing_instructions": [],
+ "html_only": true,
+ "page_and_robots_requests": 0,
+ "stopped": "",
+ "unattempted": 0,
+ "families": {
+  "listed": 2
+ },
+ "parts_with_parent": 0,
+ "spec_sources": {
+  "linked_spec_sheet_unproven": 4,
+  "none": 2
+ }
+}

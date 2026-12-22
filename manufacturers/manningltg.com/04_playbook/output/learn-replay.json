@@ -1,0 +1,626 @@
+{
+ "report": {
+  "site": "https://manningltg.com",
+  "pages": 6,
+  "unmatched_pages": [],
+  "variants": {
+   "family": {
+    "pages": 4,
+    "fields": {
+     "sku": "4/4",
+     "children": "4/4",
+     "name": "4/4",
+     "description": "4/4",
+     "category": "4/4",
+     "image": "4/4",
+     "specs": "4/4",
+     "spec_sheet": "4/4",
+     "drawing_cad": "2/4"
+    }
+   },
+   "single": {
+    "pages": 2,
+    "fields": {
+     "sku": "2/2",
+     "name": "2/2",
+     "description": "2/2",
+     "category": "2/2",
+     "image": "2/2",
+     "specs": "2/2",
+     "spec_sheet": "2/2",
+     "drawing_cad": "2/2"
+    }
+   }
+  },
+  "failing": {
+   "family.drawing_cad": [
+    {
+     "page": "https://manningltg.com/fixture_show.php?f_desc=Akron%2BPendant",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    },
+    {
+     "page": "https://manningltg.com/fixture_show.php?f_desc=Transitional%2BPendant%2B%28LPI-%2Bseries%29",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    }
+   ]
+  },
+  "missing_instructions": [],
+  "html_only": true,
+  "page_and_robots_requests": 0,
+  "stopped": "",
+  "unattempted": 0,
+  "families": {
+   "listed": 4
+  },
+  "parts_with_parent": 0,
+  "spec_sources": {
+   "linked_spec_sheet_unproven": 6
+  }
+ },
+ "results": [
+  {
+   "url": "https://manningltg.com/fixture_show.php?f_desc=Akron%2BPendant",
+   "variant": "family",
+   "children_kind": "listed",
+   "fields": {
+    "sku": [
+     "DP-800",
+     "DP-802"
+    ],
+    "children": [
+     "DP-800",
+     "DP-802"
+    ],
+    "name": [
+     "Akron Pendant"
+    ],
+    "description": [
+     "A nutty, funky, slightly elongated acorn shape is the Akron's claim to fame. A spun trim ring holds the acrylic diffuser and LED components (including drivers) at top. Several sizes provide a range of performance uplight and downlight options."
+    ],
+    "category": [
+     "classic",
+     "LED"
+    ],
+    "image": [
+     "https://manningltg.com/product_imgs/hi-res/DP-802_1.jpg"
+    ],
+    "specs": [
+     "DP-800 Dia: 12.75\" x  H: 11.75\"     OAH: 36\" LED A32 Akron Lumens: 2676 Initial Wattage: 32 CCT: 27K, 30K, 35K, 40K CRI: >80 L70 @ 50,000 hrs. Dimming options D0 :0-10v D1 :Triac (Leading Edge)* D2 :ELV (Trailing Edge)",
+     "DP-802 Dia: 19.5\" x  H: 18\"     OAH: 48\" LED A48 Akron Lumens: 5514 Initial Wattage: 48 CCT: 27K, 30K, 35K, 40K CRI: >80 L70 @ 50,000 hrs. Dimming options D0 :0-10v D1 :Triac (Leading Edge)* D2 :ELV (Trailing Edge)"
+    ],
+    "spec_sheet": [
+     "https://manningltg.com/spec-sheet/Akron+Pendant/"
+    ],
+    "drawing_cad": []
+   },
+   "trace": {
+    "sku": [
+     "read ok"
+    ],
+    "children": [
+     "read ok"
+    ],
+    "name": [
+     "read ok"
+    ],
+    "description": [
+     "read ok"
+    ],
+    "category": [
+     "read ok"
+    ],
+    "image": [
+     "read ok"
+    ],
+    "specs": [
+     "read ok"
+    ],
+    "spec_sheet": [
+     "read ok"
+    ],
+    "drawing_cad": [
+     "read FAIL no matching HTML value"
+    ]
+   },
+   "spec_source": {
+    "source": "linked_spec_sheet_unproven",
+    "url": "https://manningltg.com/spec-sheet/Akron+Pendant/"
+   },
+   "family": {
+    "kind": "listed",
+    "children": [
+     {
+      "code": "",
+      "url": "DP-800"
+     },
+     {
+      "code": "",
+      "url": "DP-802"
+     }
+    ]
+   }
+  },
+  {
+   "url": "https://manningltg.com/fixture_show.php?f_desc=B-718",
+   "variant": "single",
+   "children_kind": null,
+   "fields": {
+    "sku": [
+     "B-718"
+    ],
+    "name": [
+     "B-718"
+    ],
+    "description": [
+     "This slim wedge is the smallest in a family of three wedge sconce from the Borden Lighting collection. Equally at home in interior or exterior applications, its formed aluminum housing and cast aluminum backplate contribute to its small but sturdy constuction. Full cutoff and low glare also make it dark-sky friendly!"
+    ],
+    "category": [
+     "Borden"
+    ],
+    "image": [
+     "https://manningltg.com/product_imgs/hi-res/B-718_1.jpg"
+    ],
+    "specs": [
+     "B-718 W:    5.5\" x  H: 6\"  Ext: 4\" LED E13 Downlight Lumens: 1550 (initial) Wattage: 13 CCT: 27K, 30K, 35K, 40K CRI: >80 L70 @ 50,000 hrs. Dimming options D0 :0-10v D1 :Triac (Leading Edge)* D2 :ELV (Trailing Edge) IES & BIM Downloads b-718.rfa"
+    ],
+    "spec_sheet": [
+     "https://manningltg.com/spec-sheet/B-718/"
+    ],
+    "drawing_cad": [
+     "https://manningltg.com/sft580/b-718.rfa"
+    ]
+   },
+   "trace": {
+    "sku": [
+     "read ok"
+    ],
+    "name": [
+     "read ok"
+    ],
+    "description": [
+     "read ok"
+    ],
+    "category": [
+     "read ok"
+    ],
+    "image": [
+     "read ok"
+    ],
+    "specs": [
+     "read ok"
+    ],
+    "spec_sheet": [
+     "read ok"
+    ],
+    "drawing_cad": [
+     "read ok"
+    ]
+   },
+   "spec_source": {
+    "source": "linked_spec_sheet_unproven",
+    "url": "https://manningltg.com/spec-sheet/B-718/"
+   }
+  },
+  {
+   "url": "https://manningltg.com/fixture_show.php?f_desc=Nuville%2BSconce",
+   "variant": "single",
+   "children_kind": null,
+   "fields": {
+    "sku": [
+     "DS-850"
+    ],
+    "name": [
+     "Nuville Sconce"
+    ],
+    "description": [
+     "A unique bell shaped bowl with bottom finial lends an elegant touch on the Nuville series. Several sizes and LED, incandescent or compact fluorescent sources provide a range of performance options for any need and budget."
+    ],
+    "category": [
+     "classic",
+     "best seller",
+     "LED"
+    ],
+    "image": [
+     "https://manningltg.com/product_imgs/hi-res/DS-850_1.jpg"
+    ],
+    "specs": [
+     "DS-850 W:    23\" x  H: 7.25\"  Ext: 13.5\" LED S8 Lumens: 1193 (initial) Wattage: 8 CCT: 27K, 30K, 35K, 40K CRI: >80 L70 @ 50,000 hrs. Dimming options D0 :0-10v D1 :Triac (Leading Edge)* D2 :ELV (Trailing Edge) Non-LED Lamps 2N60 (2) 60 watt incandescent IES & BIM Downloads nuvillesconces.rfa Photos for download DS-850-BA-S8-40-D0-120-WH"
+    ],
+    "spec_sheet": [
+     "https://manningltg.com/spec-sheet/Nuville+Sconce/"
+    ],
+    "drawing_cad": [
+     "https://manningltg.com/sft580/nuvillesconces.rfa",
+     "https://manningltg.com/product_imgs/hi-res/DS-850_1.jpg"
+    ]
+   },
+   "trace": {
+    "sku": [
+     "read ok"
+    ],
+    "name": [
+     "read ok"
+    ],
+    "description": [
+     "read ok"
+    ],
+    "category": [
+     "read ok"
+    ],
+    "image": [
+     "read ok"
+    ],
+    "specs": [
+     "read ok"
+    ],
+    "spec_sheet": [
+     "read ok"
+    ],
+    "drawing_cad": [
+     "read ok"
+    ]
+   },
+   "spec_source": {
+    "source": "linked_spec_sheet_unproven",
+    "url": "https://manningltg.com/spec-sheet/Nuville+Sconce/"
+   }
+  },
+  {
+   "url": "https://manningltg.com/fixture_show.php?f_desc=Spatialite%2B%28Surface%2BMount%29",
+   "variant": "family",
+   "children_kind": "listed",
+   "fields": {
+    "sku": [
+     "GS-146",
+     "GS-164",
+     "GS-246",
+     "GS-264",
+     "GS-346",
+     "GS-364",
+     "GS-446",
+     "GS-464"
+    ],
+    "children": [
+     "GS-146",
+     "GS-164",
+     "GS-246",
+     "GS-264",
+     "GS-346",
+     "GS-364",
+     "GS-446",
+     "GS-464"
+    ],
+    "name": [
+     "Spatialite (Surface Mount)"
+    ],
+    "description": [
+     "Manning Lightings spotlights (Spatialites) have been the go-to fixture for lighting altars, pulpits, artwork, religious symbols, and more for decades. Now they can be specified with LED for maximum energy efficiency and nearly maintenance-free operation. Both housing sizes (-x46 or -x64 series) are designed to surface mount to building ceiling or structure. Several reflector beam spread options are available for different lighting tasks, and different reflectors can be combined in the same housing. See retrofit link at bottom of page for an LED upgrade kit available for existing fixtures."
+    ],
+    "category": [
+     "spotlight",
+     "floodlight",
+     "adjustable",
+     "LED"
+    ],
+    "image": [
+     "https://manningltg.com/product_imgs/hi-res/GS-464_1.jpg"
+    ],
+    "specs": [
+     "GS-146 W:    11.5\" x  H: 5\" x  L: 10\" LED G35 (1) 35-watt LED array Lumens: 3657 (delivered) Wattage: 35 Downlight Optic Options B11 - 11-deg. beam reflector B30 - 30-deg. beam reflector B60 - 60-deg. beam reflector CCT: 27K, 30K, 35K, 40K CRI: >80 L70 @ 50,000 hrs. Dimming options D0 :0-10v D1 :Triac (Leading Edge)* D2 :ELV (Trailing Edge) Non-LED Lamps 1PAR200 (1) 200 watt PAR46 incandescent IES & BIM Downloads Photometrics for G35-B11 beam Photometrics for G35-B30 beam Photometrics for G35-B60 beam",
+     "GS-164 W:    14.75\" x  H: 8.75\" x  L: 12.5\" LED 1G56 (1) 56-watt LED array Lumens: 5970 (delivered) Wattage: 56 Downlight Optic Options B11 - 11-deg. beam reflector B30 - 30-deg. beam reflector B60 - 60-deg. beam reflector CCT: 27K, 30K, 35K, 40K CRI: >80 L70 @ 50,000 hrs. Dimming options D0 :0-10v D1 :Triac (Leading Edge)* D2 :ELV (Trailing Edge) Non-LED Lamps 1PAR500 (1) 500 watt PAR64 incandescent IES & BIM Downloads Photometrics for 1G56-B11 beam Photometrics for 1G56-B30 beam Photometrics for 1G56-B60 beam",
+     "GS-246 W:    11.5\" x  H: 8\" x  L: 19\" LED 2G35 (2) 35-watt LED arrays Lumens: 7314 (delivered) Wattage: 70 Downlight Optic Options B11 - 11-deg. beam reflector B30 - 30-deg. beam reflector B60 - 60-deg. beam reflector CCT: 27K, 30K, 35K, 40K CRI: >80 L70 @ 50,000 hrs. Dimming options D0 :0-10v D1 :Triac (Leading Edge)* D2 :ELV (Trailing Edge) Non-LED Lamps 2PAR200 (2) 200 watt PAR46 incandescent IES & BIM Downloads Photometrics for G35-B11 beam Photometrics for G35-B30 beam Photometrics for G35-B60 beam",
+     "GS-264 W:    14.75\" x  H: 8.75\" x  L: 24.5\" LED 2G56 (2) 56-watt LED arrays Lumens: 11940 (delivered) Wattage: 112 Downlight Optic Options B11 - 11-deg. beam reflector B30 - 30-deg. beam reflector B60 - 60-deg. beam reflector CCT: 27K, 30K, 35K, 40K CRI: >80 L70 @ 50,000 hrs. Dimming options D0 :0-10v D1 :Triac (Leading Edge)* D2 :ELV (Trailing Edge) Non-LED Lamps 2PAR500 (2) 500 watt PAR64 incandescent IES & BIM Downloads Photometrics for 1G56-B11 beam Photometrics for 1G56-B30 beam Photometrics for 1G56-B60 beam",
+     "GS-346 W:    11.5\" x  H: 8\" x  L: 28\" LED 3G35 (3) 35-watt LED arrays Lumens: 10971 (delivered) Wattage: 105 Downlight Optic Options B11 - 11-deg. beam reflector B30 - 30-deg. beam reflector B60 - 60-deg. beam reflector CCT: 27K, 30K, 35K, 40K CRI: >80 L70 @ 50,000 hrs. Dimming options D0 :0-10v D1 :Triac (Leading Edge)* D2 :ELV (Trailing Edge) Non-LED Lamps 3PAR200 (3) 200 watt PAR46 incandescent IES & BIM Downloads Photometrics for G35-B11 beam Photometrics for G35-B30 beam Photometrics for G35-B60 beam",
+     "GS-364 W:    14.75\" x  H: 8.75\" x  L: 36.5\" LED 3G56 (3) 56-watt LED arrays Lumens: 17910 (delivered) Wattage: 168 Downlight Optic Options B11 - 11-deg. beam reflector B30 - 30-deg. beam reflector B60 - 60-deg. beam reflector CCT: 27K, 30K, 35K, 40K CRI: >80 L70 @ 50,000 hrs. Dimming options D0 :0-10v D1 :Triac (Leading Edge)* D2 :ELV (Trailing Edge) Non-LED Lamps 3PAR500 (3) 500 watt PAR64 incandescent IES & BIM Downloads Photometrics for 1G56-B11 beam Photometrics for 1G56-B30 beam Photometrics for 1G56-B60 beam",
+     "GS-446 W:    11.5\" x  H: 8\" x  L: 37\" LED 4G35 (4) 35-watt LED arrays Lumens: 14628 (delivered) Wattage: 140 Downlight Optic Options B11 - 11-deg. beam reflector B30 - 30-deg. beam reflector B60 - 60-deg. beam reflector CCT: 27K, 30K, 35K, 40K CRI: >80 L70 @ 50,000 hrs. Dimming options D0 :0-10v D1 :Triac (Leading Edge)* D2 :ELV (Trailing Edge) Non-LED Lamps 4PAR200 (4) 200 watt PAR46 incandescent IES & BIM Downloads Photometrics for G35-B11 beam Photometrics for G35-B30 beam Photometrics for G35-B60 beam",
+     "GS-464 W:    14.75\" x  H: 8.75\" x  L: 48.5\" LED 4G56 (4) 56-watt LED arrays Lumens: 23880 (delivered) Wattage: 224 Downlight Optic Options B11 - 11-deg. beam reflector B30 - 30-deg. beam reflector B60 - 60-deg. beam reflector CCT: 27K, 30K, 35K, 40K CRI: >80 L70 @ 50,000 hrs. Dimming options D0 :0-10v D1 :Triac (Leading Edge)* D2 :ELV (Trailing Edge) Non-LED Lamps 4PAR500 (4) 500 watt PAR64 incandescent IES & BIM Downloads Photometrics for 1G56-B11 beam Photometrics for 1G56-B30 beam Photometrics for 1G56-B60 beam Photos for download GS-464-PT(WHT)-4PAR500"
+    ],
+    "spec_sheet": [
+     "https://manningltg.com/spec-sheet/Spatialite+(Surface+Mount)/"
+    ],
+    "drawing_cad": [
+     "https://manningltg.com/sft580/itl90726.ies",
+     "https://manningltg.com/sft580/itl90727.ies",
+     "https://manningltg.com/sft580/itl90728.ies",
+     "https://manningltg.com/sft580/itl90729.ies",
+     "https://manningltg.com/sft580/itl90730.ies",
+     "https://manningltg.com/sft580/itl90731.ies",
+     "https://manningltg.com/product_imgs/hi-res/GS-464_1.jpg"
+    ]
+   },
+   "trace": {
+    "sku": [
+     "read ok"
+    ],
+    "children": [
+     "read ok"
+    ],
+    "name": [
+     "read ok"
+    ],
+    "description": [
+     "read ok"
+    ],
+    "category": [
+     "read ok"
+    ],
+    "image": [
+     "read ok"
+    ],
+    "specs": [
+     "read ok"
+    ],
+    "spec_sheet": [
+     "read ok"
+    ],
+    "drawing_cad": [
+     "read ok"
+    ]
+   },
+   "spec_source": {
+    "source": "linked_spec_sheet_unproven",
+    "url": "https://manningltg.com/spec-sheet/Spatialite+(Surface+Mount)/"
+   },
+   "family": {
+    "kind": "listed",
+    "children": [
+     {
+      "code": "",
+      "url": "GS-146"
+     },
+     {
+      "code": "",
+      "url": "GS-164"
+     },
+     {
+      "code": "",
+      "url": "GS-246"
+     },
+     {
+      "code": "",
+      "url": "GS-264"
+     },
+     {
+      "code": "",
+      "url": "GS-346"
+     },
+     {
+      "code": "",
+      "url": "GS-364"
+     },
+     {
+      "code": "",
+      "url": "GS-446"
+     },
+     {
+      "code": "",
+      "url": "GS-464"
+     }
+    ]
+   }
+  },
+  {
+   "url": "https://manningltg.com/fixture_show.php?f_desc=Transitional%2BPendant%2B%28LPI-%2Bseries%29",
+   "variant": "family",
+   "children_kind": "listed",
+   "fields": {
+    "sku": [
+     "LPI-430-38",
+     "LPI-430-38A",
+     "LPI-430-48",
+     "LPI-430-48A"
+    ],
+    "children": [
+     "LPI-430-38",
+     "LPI-430-38A",
+     "LPI-430-48",
+     "LPI-430-48A"
+    ],
+    "name": [
+     "Transitional Pendant (LPI- series)"
+    ],
+    "description": [
+     "These large scale fixtures feature cast aluminum panels with subtle gothic ornamentation. The diffuser panels are evenly illuminated by LED arrays, while separately circuited LED COB downlights (and uplights on the \"-A\" versions) provide highly efficient output that can be shaped with your choice of reflectors. Screw-in incandescent or LED lamps are also an option."
+    ],
+    "category": [
+     "traditional",
+     "lots o' light",
+     "large scale",
+     "LED"
+    ],
+    "image": [
+     "https://manningltg.com/product_imgs/hi-res/LPI-430-48_1.jpg"
+    ],
+    "specs": [
+     "LPI-430-38 Dia: 38\" x  H: 44\"     OAH: 188'' LED P285 Body + Downlights Lumens: 35760 (initial) Wattage: 285 Downlight Optic Options B60 - 60-deg. beam reflector B90 - 90-deg. beam reflector CON - Concentric Ring Louver (approx. 50-deg. beam) CCT: 27K, 30K, 35K, 40K CRI: >80 L70 @ 50,000 hrs. Dimming options D0 :0-10v D1 :Triac (Leading Edge)* D2 :ELV (Trailing Edge) Non-LED Lamps 6R300 / 1R500 / 12N100 (6) 300 watt R40 med. base (1) 500 watt R40 med. base (12) 100 watt incandescent",
+     "LPI-430-38A Dia: 38\" x  H: 44\"     OAH: 188'' LED P369 Body+Uplight+Downlight Lumens: 38112 (initial) Wattage: 369 Downlight Optic Options B60 - 60-deg. beam reflector B90 - 90-deg. beam reflector CON - Concentric Ring Louver (approx. 50-deg. beam) CCT: 27K, 30K, 35K, 40K CRI: >80 L70 @ 50,000 hrs. Dimming options D0 :0-10v D1 :Triac (Leading Edge)* D2 :ELV (Trailing Edge) Non-LED Lamps 6R300 / 1R500 / 3R300 / 12N100 (6) 300 watt R40 med. base (1) 500 watt R40 med. base (3) 300 watt R40 med. base (12) 100 watt incandescent",
+     "LPI-430-48 Dia: 48\" x  H: 59\"     OAH: 203'' LED P299 Body + Downlights Lumens: 37824 (initial) Wattage: 299 Downlight Optic Options B60 - 60-deg. beam reflector B90 - 90-deg. beam reflector CON - Concentric Ring Louver (approx. 50-deg. beam) CCT: 27K, 30K, 35K, 40K CRI: >80 L70 @ 50,000 hrs. Dimming options D0 :0-10v D1 :Triac (Leading Edge)* D2 :ELV (Trailing Edge) Non-LED Lamps 6R300 / 1R500 / 12N100 (6) 300 watt R40 med. base (1) 500 watt R40 med. base (12) 100 watt incandescent",
+     "LPI-430-48A Dia: 48\" x  H: 59\"     OAH: 203'' LED P467 Body+Uplight+Downlight Lumens: 56976 (initial) Wattage: 467 Downlight Optic Options B60 - 60-deg. beam reflector B90 - 90-deg. beam reflector CON - Concentric Ring Louver (approx. 50-deg. beam) CCT: 27K, 30K, 35K, 40K CRI: >80 L70 @ 50,000 hrs. Dimming options D0 :0-10v D1 :Triac (Leading Edge)* D2 :ELV (Trailing Edge) Non-LED Lamps 6R300 / 1R500 / 6R300 / 12N100 (6) 300 watt R40 med. base (1) 500 watt R40 med. base (6) 300 watt R40 med. base (12) 100 watt incandescent"
+    ],
+    "spec_sheet": [
+     "https://manningltg.com/spec-sheet/Transitional+Pendant+(LPI-+series)/"
+    ],
+    "drawing_cad": []
+   },
+   "trace": {
+    "sku": [
+     "read ok"
+    ],
+    "children": [
+     "read ok"
+    ],
+    "name": [
+     "read ok"
+    ],
+    "description": [
+     "read ok"
+    ],
+    "category": [
+     "read ok"
+    ],
+    "image": [
+     "read ok"
+    ],
+    "specs": [
+     "read ok"
+    ],
+    "spec_sheet": [
+     "read ok"
+    ],
+    "drawing_cad": [
+     "read FAIL no matching HTML value"
+    ]
+   },
+   "spec_source": {
+    "source": "linked_spec_sheet_unproven",
+    "url": "https://manningltg.com/spec-sheet/Transitional+Pendant+(LPI-+series)/"
+   },
+   "family": {
+    "kind": "listed",
+    "children": [
+     {
+      "code": "",
+      "url": "LPI-430-38"
+     },
+     {
+      "code": "",
+      "url": "LPI-430-38A"
+     },
+     {
+      "code": "",
+      "url": "LPI-430-48"
+     },
+     {
+      "code": "",
+      "url": "LPI-430-48A"
+     }
+    ]
+   }
+  },
+  {
+   "url": "https://manningltg.com/fixture_show.php?f_desc=Tudor%2BGothic%2BPendant",
+   "variant": "family",
+   "children_kind": "listed",
+   "fields": {
+    "sku": [
+     "LPI-660-08",
+     "LPI-660-11",
+     "LPI-660-13",
+     "LPI-660-16",
+     "LPI-660-18"
+    ],
+    "children": [
+     "LPI-660-08",
+     "LPI-660-11",
+     "LPI-660-13",
+     "LPI-660-16",
+     "LPI-660-18"
+    ],
+    "name": [
+     "Tudor Gothic Pendant"
+    ],
+    "description": [
+     "Intricate cast aluminum panels lend this pendant a traditional Tudor gothic style. Choose from several sizes and white or ivory acrylic panels. LED options include diffirent color temperatures and downlight beam spreads. A recessed bottom bezel around the downlight reflector helps reduce glare. The interior sources and downlight are circuited separately."
+    ],
+    "category": [
+     "traditional",
+     "LED"
+    ],
+    "image": [
+     "https://manningltg.com/product_imgs/hi-res/LPI-660-13_1.jpg"
+    ],
+    "specs": [
+     "LPI-660-08 Dia: 8.25\" x  H: 19\"     OAH: 127'' LED P27 Body only w/bottom lens (27W) Lumens: 2730 (delivered) Wattage: 27 CCT: 27K, 30K, 35K, 40K CRI: >80 L70 @ 50,000 hrs. Dimming options D0 :0-10v D1 :Triac (Leading Edge)* D2 :ELV (Trailing Edge) Non-LED Lamps 1N100 (1) 100 watt incandescent IES & BIM Downloads lpi-660-08.rfa Catalog Detail Photometrics for P27",
+     "LPI-660-11 Dia: 11.5\" x  H: 23\"     OAH: 131'' LED P27 Body only w/bottom lens (27W) Lumens: 2730 (delivered) Wattage: 27 P50 Body (14w) + Downlight (36w) Lumens: 5881 (initial) Wattage: 50 Downlight Optic Options B60 - 60-deg. beam reflector B90 - 90-deg. beam reflector CON - Concentric Ring Louver (approx. 50-deg. beam) CCT: 27K, 30K, 35K, 40K CRI: >80 L70 @ 50,000 hrs. Dimming options D0 :0-10v D1 :Triac (Leading Edge)* D2 :ELV (Trailing Edge) Non-LED Lamps 3N60 / 1R300 (3) 60 watt incandescent (1) 300 watt R40 med. base IES & BIM Downloads lpi-660-11.rfa Catalog Detail",
+     "LPI-660-13 Dia: 13.5\" x  H: 27.25\"     OAH: 135'' LED P27 Body only w/bottom lens (27W) Lumens: 2730 (delivered) Wattage: 27 P63 Body (27w) + Downlight (36w) Lumens: 5471 (delivered) Wattage: 63 Downlight Optic Options B60 - 60-deg. beam reflector B90 - 90-deg. beam reflector CON - Concentric Ring Louver (approx. 50-deg. beam) CCT: 27K, 30K, 35K, 40K CRI: >80 L70 @ 50,000 hrs. Dimming options D0 :0-10v D1 :Triac (Leading Edge)* D2 :ELV (Trailing Edge) Non-LED Lamps 3N60 / 3R75 / 1R500 (3) 60 watt incandescent (3) 75 watt R30 med. base (1) 500 watt R40 med. base IES & BIM Downloads lpi-660-13.rfa Catalog Detail Photometrics for P27 Photometrics for P63 w/B60 Photos for download LPI-660-13-PT(MBZ)-P63-35-D0-CON-120-WH",
+     "LPI-660-16 Dia: 16.5\" x  H: 39.75\"     OAH: 148'' LED P54 Body only w/bottom lens (54w) Lumens: 5555 (delivered) Wattage: 54 P109 Body (54w) + Downlight (55w) Lumens: 11760 (delivered) Wattage: 109 P150 Body (54w) + Downlight (96w) Lumens: 14818 (delivered) Wattage: 150 U44 Optional Uplight (44w) Lumens: 4038 (delivered) Wattage: 44 Downlight Optic Options B60 - 60-deg. beam reflector B90 - 90-deg. beam reflector CON - Concentric Ring Louver (approx. 50-deg. beam) CCT: 27K, 30K, 35K, 40K CRI: >80 L70 @ 50,000 hrs. Dimming options D0 :0-10v D1 :Triac (Leading Edge)* D2 :ELV (Trailing Edge) Non-LED Lamps 3N60 / 3R300 / 1R500 (3) 60 watt incandescent (3) 300 watt R40 med. base (1) 500 watt R40 med. base IES & BIM Downloads lpi-660-16.rfa Catalog Detail Photometrics for P40 Photometrics for P88 w/B60 Photometrics for U18",
+     "LPI-660-18 Dia: 18.5\" x  H: 50\"     OAH: 158'' LED P54 Body only w/bottom lens (54w) Lumens: 5555 (delivered) Wattage: 54 P109 Body (54w) + Downlight (55w) Lumens: 11760 (delivered) Wattage: 109 P150 Body (54w) + Downlight (96w) Lumens: 14818 (delivered) Wattage: 150 U44 Optional Uplight (44w) Lumens: 4038 (delivered) Wattage: 44 Downlight Optic Options B60 - 60-deg. beam reflector B90 - 90-deg. beam reflector CON - Concentric Ring Louver (approx. 50-deg. beam) CCT: 27K, 30K, 35K, 40K CRI: >80 L70 @ 50,000 hrs. Dimming options D0 :0-10v D1 :Triac (Leading Edge)* D2 :ELV (Trailing Edge) Non-LED Lamps 3N60 / 3R300 / 1R500 (3) 60 watt incandescent (3) 300 watt R40 med. base (1) 500 watt R40 med. base IES & BIM Downloads lpi-660-18.rfa Catalog Detail Photometrics for P54 Photometrics for P109 w/B60 Photometrics for P109 w/CON louver Photometrics for P150 w/B60 Photometrics for U44"
+    ],
+    "spec_sheet": [
+     "https://manningltg.com/spec-sheet/Tudor+Gothic+Pendant/"
+    ],
+    "drawing_cad": [
+     "https://manningltg.com/sft580/lpi-660-08.rfa",
+     "https://manningltg.com/sft580/tudorgothicpendant",
+     "https://manningltg.com/sft580/itl90754.ies",
+     "https://manningltg.com/sft580/lpi-660-11.rfa",
+     "https://manningltg.com/sft580/lpi-660-13.rfa",
+     "https://manningltg.com/sft580/itl90755.ies",
+     "https://manningltg.com/product_imgs/hi-res/LPI-660-13_1.jpg",
+     "https://manningltg.com/sft580/lpi-660-16.rfa",
+     "https://manningltg.com/sft580/itl90757.ies",
+     "https://manningltg.com/sft580/itl90758.ies",
+     "https://manningltg.com/sft580/itl90756.ies",
+     "https://manningltg.com/sft580/lpi-660-18.rfa",
+     "https://manningltg.com/sft580/itl90760.ies",
+     "https://manningltg.com/sft580/itl90762.ies",
+     "https://manningltg.com/sft580/itl90764.ies",
+     "https://manningltg.com/sft580/itl90761.ies",
+     "https://manningltg.com/sft580/itl90759.ies"
+    ]
+   },
+   "trace": {
+    "sku": [
+     "read ok"
+    ],
+    "children": [
+     "read ok"
+    ],
+    "name": [
+     "read ok"
+    ],
+    "description": [
+     "read ok"
+    ],
+    "category": [
+     "read ok"
+    ],
+    "image": [
+     "read ok"
+    ],
+    "specs": [
+     "read ok"
+    ],
+    "spec_sheet": [
+     "read ok"
+    ],
+    "drawing_cad": [
+     "read ok"
+    ]
+   },
+   "spec_source": {
+    "source": "linked_spec_sheet_unproven",
+    "url": "https://manningltg.com/spec-sheet/Tudor+Gothic+Pendant/"
+   },
+   "family": {
+    "kind": "listed",
+    "children": [
+     {
+      "code": "",
+      "url": "LPI-660-08"
+     },
+     {
+      "code": "",
+      "url": "LPI-660-11"
+     },
+     {
+      "code": "",
+      "url": "LPI-660-13"
+     },
+     {
+      "code": "",
+      "url": "LPI-660-16"
+     },
+     {
+      "code": "",
+      "url": "LPI-660-18"
+     }
+    ]
+   }
+  }
+ ]
+}

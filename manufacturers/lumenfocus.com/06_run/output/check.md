@@ -1,0 +1,1 @@
+pass: 87/87 st 200, 0 404, 0 blocks (p3 alone, 2 s gap, tabs 2-6, fetch). lighting-results.csv 87 url keys (81 found products + 1 variant page NVB-NVC, 2 listings, 4 info pages page_only); spec 81, ies 36, catalog 12, install 7, cert not published. dupcheck GATE PASS.

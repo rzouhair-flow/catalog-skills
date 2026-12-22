@@ -1,0 +1,1 @@
+pass (playbook = 06_run/output/lighting-capture/capture.js: fetch-based; spec = 'Spec Sheet' link (Spec_*.pdf); install = 'Installation Instructions' (Install_*.pdf); specs = dl.tech-specs; IES/catalog/cert not on product pages)

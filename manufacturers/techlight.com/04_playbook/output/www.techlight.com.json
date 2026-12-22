@@ -1,0 +1,65 @@
+{
+  "site": "https://www.techlight.com",
+  "learned": "2026-12-11 sample run. Server-rendered Pole Brackets & Accessories detail pages. The source pages are listed in learned.txt.",
+  "variants": [
+    {
+      "name": "pole-bracket-detail",
+      "match": {
+        "url": "/specpage\\.asp\\?[^#]*\\bamenu=1335(?:&|$)",
+        "css": ".divspecheaderitem"
+      },
+      "fields": {
+        "sku": {
+          "steps": [
+            {
+              "do": "read",
+              "css": ".divspecheaderitem"
+            }
+          ],
+          "instructions": "Read the first span in the product header. The msi query parameter is a site page ID."
+        },
+        "name": {
+          "steps": [
+            {
+              "do": "read",
+              "css": ".divspecheaderlongdesc"
+            }
+          ],
+          "instructions": "Read the description span immediately beside the printed SKU."
+        },
+        "image": {
+          "steps": [
+            {
+              "do": "read",
+              "css": "img.specsheetdivshowprodimage",
+              "attr": "src"
+            }
+          ],
+          "instructions": "Record the main detail photo URL under the product header. Leave the Product Images download control untouched."
+        },
+        "spec_sheet": {
+          "steps": [
+            {
+              "do": "read",
+              "css": "#content a[href$='.pdf' i]",
+              "attr": "href",
+              "label": "spec(ification)?[ -]*sheet|cut[ -]*sheet|data[ -]*sheet|specification",
+              "optional": true
+            }
+          ],
+          "instructions": "Record a linked PDF only when the product content identifies it as a spec, cut, or data sheet. The B15 product detail has no additional product information and the Resources brochure is a shared lead."
+        }
+      }
+    }
+  ],
+  "navigation": {
+    "start": [
+      "https://www.techlight.com/showproducts.asp?amenu=1335"
+    ],
+    "instructions": "Use the manufacturer Pole Brackets & Accessories listing. Keep each detail link and its query parameters.",
+    "not_products": [
+      "/showproducts.asp",
+      "/resources.asp"
+    ]
+  }
+}

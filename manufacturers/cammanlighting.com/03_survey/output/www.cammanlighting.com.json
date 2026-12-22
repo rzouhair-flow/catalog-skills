@@ -1,0 +1,442 @@
+{
+  "site": "https://www.cammanlighting.com",
+  "surveyed": "2026-12-11",
+  "sample_size": 30,
+  "fetch_failures": {},
+  "product_url_marker": "/products/",
+  "page_kinds": {
+    "product": 30
+  },
+  "not_product_pages": {},
+  "family_pages": {
+    "count": 30,
+    "of": 30,
+    "examples": {
+      "https://www.cammanlighting.com/products/w400": {
+        "why": "no single product id; heading names a range",
+        "heading": "W400 | Alexis"
+      },
+      "https://www.cammanlighting.com/products/c7000": {
+        "why": "no single product id; heading names a range",
+        "heading": "C7000 | Fayette"
+      },
+      "https://www.cammanlighting.com/products/p4053": {
+        "why": "no single product id; heading names a range",
+        "heading": "P4053 | Array 8"
+      },
+      "https://www.cammanlighting.com/products/w948": {
+        "why": "no single product id; heading names a range",
+        "heading": "W948 | Nevada"
+      },
+      "https://www.cammanlighting.com/products/w807": {
+        "why": "no single product id; heading names a range",
+        "heading": "W807 | Lamoille"
+      }
+    }
+  },
+  "page_type": "server_html",
+  "document_sections_seen": [],
+  "site_furniture_documents": [],
+  "site_furniture_routes": [],
+  "fields": {
+    "sku": {
+      "routes": [
+        {
+          "type": "css",
+          "how": "h1",
+          "proof": "hand",
+          "status": "partial",
+          "examples": [
+            {
+              "page": "https://www.cammanlighting.com/products/w412",
+              "value": "W412 | Forbes -> W412"
+            }
+          ]
+        }
+      ],
+      "coverage": "0/30",
+      "status": "partial",
+      "browser_instructions": "H1 reads \"<CODE> | <Name>\" (e.g. \"W412 | Forbes\"): sku = the text before \" | \" (series/catalog code). Orderable codes are built from the spec sheet ordering grammar (configurable family); never compose them.",
+      "verify": "equals the code printed on the page heading or spec table, not a page id",
+      "pitfalls": [
+        "Infinilite pages (hexagon-shapes, infinilite-lines, ...) H1 is \"Hexagon | Shapes\": no code, sku not published there"
+      ],
+      "not_available_when": "Infinilite line/shape/wall/pattern pages (~15/134): no series code",
+      "sku_kind": "series"
+    },
+    "name": {
+      "routes": [
+        {
+          "type": "css",
+          "how": "h1",
+          "proof": "30/30",
+          "status": "proven",
+          "examples": [
+            {
+              "page": "https://www.cammanlighting.com/products/w400",
+              "value": "W400 | Alexis"
+            },
+            {
+              "page": "https://www.cammanlighting.com/products/c7000",
+              "value": "C7000 | Fayette"
+            },
+            {
+              "page": "https://www.cammanlighting.com/products/p4053",
+              "value": "P4053 | Array 8"
+            }
+          ]
+        }
+      ],
+      "coverage": "30/30",
+      "status": "proven",
+      "browser_instructions": "",
+      "verify": "value present and belongs to this product",
+      "pitfalls": [],
+      "not_available_when": ""
+    },
+    "category": {
+      "routes": [
+        {
+          "type": "css",
+          "how": ".tags-listing a",
+          "proof": "hand",
+          "status": "partial",
+          "examples": [
+            {
+              "page": "https://www.cammanlighting.com/products/w412",
+              "value": "Plus Customization (collection)"
+            }
+          ]
+        }
+      ],
+      "coverage": "0/30",
+      "status": "not published",
+      "browser_instructions": "breadcrumb is Home > Products Listing > <name>; category (Pendant/Sconce/Ceiling/Infinilite/Exterior) only via listing membership /products?search=1&search_category=1..4. .tags-listing a = collection tag (Plus Customization, Camman NOW, Infinilite)",
+      "verify": "the page breadcrumb, without Home/Products",
+      "pitfalls": [],
+      "not_available_when": ""
+    },
+    "image": {
+      "routes": [
+        {
+          "type": "css",
+          "how": ".product-slider .item a.fancybox@href",
+          "proof": "hand",
+          "status": "proven",
+          "examples": [
+            {
+              "page": "https://www.cammanlighting.com/products/w412",
+              "value": "https://www.cammanlighting.com/files/content/std%2dlanding/r-w412.png"
+            }
+          ]
+        }
+      ],
+      "coverage": "0/30",
+      "status": "proven",
+      "browser_instructions": "right column product slider: first item = Landing photo, second = Detail drawing. Record URLs only (/files/ is robots-disallowed, never fetch).",
+      "verify": "a product photo URL, not a logo or placeholder",
+      "pitfalls": [
+        "megamenu images /files/content/homepage/megamenu-*.png are site furniture"
+      ],
+      "not_available_when": ""
+    },
+    "specs": {
+      "routes": [
+        {
+          "type": "css",
+          "how": "#accordion-tech-specs .products-specs-listing .item (label, value)",
+          "proof": "hand",
+          "status": "proven",
+          "examples": [
+            {
+              "page": "https://www.cammanlighting.com/products/w412",
+              "value": "W412-24: 3\" A x 24\" B x 5\" D x 12\" MC; Weight 7 lbs; LN LED Nominal 15W 900 lm"
+            }
+          ]
+        },
+        {
+          "type": "css",
+          "how": "<table> th/td pairs",
+          "proof": "8/30",
+          "status": "partial",
+          "examples": [
+            {
+              "page": "https://www.cammanlighting.com/products/p4053",
+              "value": "≥5 spec values"
+            },
+            {
+              "page": "https://www.cammanlighting.com/products/p1350",
+              "value": "≥5 spec values"
+            },
+            {
+              "page": "https://www.cammanlighting.com/products/p4031",
+              "value": "≥5 spec values"
+            }
+          ]
+        },
+        {
+          "type": "css",
+          "how": "div.cat-image (label, value)",
+          "proof": "3/30",
+          "status": "partial",
+          "examples": [
+            {
+              "page": "https://www.cammanlighting.com/products/p4053",
+              "value": "5 rows"
+            },
+            {
+              "page": "https://www.cammanlighting.com/products/p4031",
+              "value": "5 rows"
+            },
+            {
+              "page": "https://www.cammanlighting.com/products/p4075",
+              "value": "5 rows"
+            }
+          ]
+        }
+      ],
+      "coverage": "8/30",
+      "status": "proven",
+      "browser_instructions": "accordion \"Dimensions & Lamping\" (open by default): one .item per size: .title code, .main-specs dimensions + weight, .other-specs table lamping rows. Tab \"Details\" holds bullet features.",
+      "verify": "value present and belongs to this product",
+      "pitfalls": [],
+      "not_available_when": ""
+    },
+    "spec_sheet": {
+      "routes": [
+        {
+          "type": "css",
+          "how": "a[href*=\"/std%2dspecsheet/\"]",
+          "proof": "30/30",
+          "status": "proven",
+          "examples": [
+            {
+              "page": "https://www.cammanlighting.com/products/w400",
+              "value": "https://www.cammanlighting.com/files/content/std%2dspecsheet/camman_w400.pdf"
+            },
+            {
+              "page": "https://www.cammanlighting.com/products/c7000",
+              "value": "https://www.cammanlighting.com/files/content/std%2dspecsheet/camman_c7000.pdf"
+            },
+            {
+              "page": "https://www.cammanlighting.com/products/p4053",
+              "value": "https://www.cammanlighting.com/files/content/std%2dspecsheet/camman_p4053.pdf"
+            }
+          ],
+          "label_variants": [
+            "View Spec Sheet"
+          ]
+        },
+        {
+          "type": "css",
+          "how": ".buttons-group a.btn-primary@href",
+          "proof": "hand",
+          "status": "proven",
+          "label_variants": [
+            "View Spec Sheet"
+          ],
+          "examples": [
+            {
+              "page": "https://www.cammanlighting.com/products/hexagon-shapes",
+              "value": "https://www.cammanlighting.com/files/content/infinilite/camman_infinilite_hexagon.pdf"
+            }
+          ]
+        }
+      ],
+      "coverage": "30/30",
+      "status": "proven",
+      "browser_instructions": "",
+      "verify": "the PDF prints this product's code on a row with ratings (spec_resolve matcher); a family sheet must list this code",
+      "pitfalls": [
+        "Infinilite pages link /files/content/infinilite/camman_infinilite_<shape>.pdf, not /std%2dspecsheet/: the button route covers both",
+        "/files/ is robots-disallowed: record, never fetch"
+      ],
+      "not_available_when": ""
+    },
+    "installation": {
+      "routes": [
+        {
+          "type": "css",
+          "how": "a[href*=\"/std%2dinstructions/\"]",
+          "proof": "3/30",
+          "status": "partial",
+          "examples": [
+            {
+              "page": "https://www.cammanlighting.com/products/p4053",
+              "value": "https://www.cammanlighting.com/files/content/std%2dinstructions/array_instructions-cmc6-alc.pdf"
+            },
+            {
+              "page": "https://www.cammanlighting.com/products/p4031",
+              "value": "https://www.cammanlighting.com/files/content/std%2dinstructions/array_instructions-cmc6-alc.pdf"
+            },
+            {
+              "page": "https://www.cammanlighting.com/products/p4075",
+              "value": "https://www.cammanlighting.com/files/content/std%2dinstructions/array_instructions-cmc6-alc.pdf"
+            }
+          ],
+          "label_variants": [
+            "Instructions (Integral Drivers, 6\" Canopy, LumaLine)",
+            "Instructions (Integral Drivers, 6\" Canopy, Stem)",
+            "Instructions (Integral Drivers, 8 & 10\" Canopy, LumaLine)",
+            "Instructions (Integral Drivers, 8 & 10\" Canopy, Stem)",
+            "Instructions (Remote Drivers, 5\" Flat Canopy, LumaLine)"
+          ]
+        }
+      ],
+      "coverage": "3/30",
+      "status": "partial",
+      "browser_instructions": "",
+      "verify": "value present and belongs to this product",
+      "pitfalls": [],
+      "not_available_when": "Array series pages only"
+    },
+    "manual": {
+      "routes": [],
+      "coverage": "0/30",
+      "status": "not published",
+      "browser_instructions": "",
+      "verify": "value present and belongs to this product",
+      "pitfalls": [],
+      "not_available_when": "no manuals on site; installation instructions only on Array pages"
+    },
+    "drawing_cad": {
+      "routes": [
+        {
+          "type": "css",
+          "how": "a[href*=\"/std%2drevit/\"]",
+          "proof": "30/30",
+          "status": "proven",
+          "examples": [
+            {
+              "page": "https://www.cammanlighting.com/products/w400",
+              "value": "https://www.cammanlighting.com/files/content/std%2drevit/revit-w400.zip"
+            },
+            {
+              "page": "https://www.cammanlighting.com/products/c7000",
+              "value": "https://www.cammanlighting.com/files/content/std%2drevit/revit-c7000.zip"
+            },
+            {
+              "page": "https://www.cammanlighting.com/products/p4053",
+              "value": "https://www.cammanlighting.com/files/content/std%2drevit/revit-p4053.zip"
+            }
+          ],
+          "label_variants": [
+            "Revit Files"
+          ]
+        }
+      ],
+      "coverage": "30/30",
+      "status": "proven",
+      "browser_instructions": "Downloads tab: \"Revit Files\" zip. \"IES Files\" zip (photometry) sits beside it: no ies field in the recipe.",
+      "verify": "value present and belongs to this product",
+      "pitfalls": [],
+      "not_available_when": ""
+    },
+    "certificate": {
+      "routes": [],
+      "coverage": "0/30",
+      "status": "not published",
+      "browser_instructions": "",
+      "verify": "value present and belongs to this product",
+      "pitfalls": [],
+      "not_available_when": "not on any of 30 sampled pages (Overview/Details/Downloads tabs + spec button only)"
+    },
+    "sds": {
+      "routes": [],
+      "coverage": "0/30",
+      "status": "not published",
+      "browser_instructions": "",
+      "verify": "value present and belongs to this product",
+      "pitfalls": [],
+      "not_available_when": "not on any of 30 sampled pages (Overview/Details/Downloads tabs + spec button only)"
+    },
+    "catalog": {
+      "routes": [],
+      "coverage": "0/30",
+      "status": "not published",
+      "browser_instructions": "",
+      "verify": "value present and belongs to this product",
+      "pitfalls": [],
+      "not_available_when": "not on any of 30 sampled pages (Overview/Details/Downloads tabs + spec button only)"
+    },
+    "lifecycle": {
+      "routes": [],
+      "coverage": "0/30",
+      "status": "not published",
+      "browser_instructions": "",
+      "verify": "value present and belongs to this product",
+      "pitfalls": [],
+      "not_available_when": "not on any of 30 sampled pages (Overview/Details/Downloads tabs + spec button only)"
+    },
+    "children": {
+      "routes": [
+        {
+          "type": "css",
+          "how": "#accordion-tech-specs .products-specs-listing .item .title",
+          "proof": "hand",
+          "status": "partial",
+          "examples": [
+            {
+              "page": "https://www.cammanlighting.com/products/w412",
+              "value": "W412-24, W412-36, W412-48"
+            }
+          ]
+        }
+      ],
+      "coverage": "0/30",
+      "status": "partial",
+      "browser_instructions": "size codes printed as .title in Dimensions & Lamping; full orderable code adds options from spec sheet",
+      "verify": "every child code has its own row/page (family_explode)",
+      "pitfalls": [
+        "Infinilite pages: .title = output option (LD, LI), not a part code"
+      ],
+      "not_available_when": "",
+      "children_kind": "listed sizes + configurable (finish/lamping options in spec sheet ordering table)"
+    },
+    "etim": {
+      "routes": [],
+      "coverage": "0/30",
+      "status": "not published",
+      "browser_instructions": "",
+      "verify": "value present and belongs to this product",
+      "pitfalls": [],
+      "not_available_when": "not on any of 30 sampled pages (Overview/Details/Downloads tabs + spec button only)"
+    }
+  },
+  "rules": [
+    "Never compose or guess a URL: every value comes from a listed route or the browser instructions.",
+    "A route below 90% of the sample is partial: try the next route, then the browser instructions, then record not_available_when."
+  ],
+  "sample_urls": [
+    "https://www.cammanlighting.com/products/w400",
+    "https://www.cammanlighting.com/products/c7000",
+    "https://www.cammanlighting.com/products/p4053",
+    "https://www.cammanlighting.com/products/w948",
+    "https://www.cammanlighting.com/products/w807",
+    "https://www.cammanlighting.com/products/w218",
+    "https://www.cammanlighting.com/products/p5305",
+    "https://www.cammanlighting.com/products/w750",
+    "https://www.cammanlighting.com/products/p3550",
+    "https://www.cammanlighting.com/products/p1350",
+    "https://www.cammanlighting.com/products/p5000",
+    "https://www.cammanlighting.com/products/w600",
+    "https://www.cammanlighting.com/products/w665",
+    "https://www.cammanlighting.com/products/ow360",
+    "https://www.cammanlighting.com/products/p4031",
+    "https://www.cammanlighting.com/products/ch9400",
+    "https://www.cammanlighting.com/products/ow915",
+    "https://www.cammanlighting.com/products/w705",
+    "https://www.cammanlighting.com/products/rectangle-shapes",
+    "https://www.cammanlighting.com/products/ch3365",
+    "https://www.cammanlighting.com/products/p5750",
+    "https://www.cammanlighting.com/products/w120",
+    "https://www.cammanlighting.com/products/ow515",
+    "https://www.cammanlighting.com/products/p4075",
+    "https://www.cammanlighting.com/products/p807",
+    "https://www.cammanlighting.com/products/w9300",
+    "https://www.cammanlighting.com/products/w8844",
+    "https://www.cammanlighting.com/products/cmm",
+    "https://www.cammanlighting.com/products/p1009",
+    "https://www.cammanlighting.com/products/w730"
+  ]
+}

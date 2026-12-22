@@ -1,0 +1,683 @@
+{
+ "report": {
+  "site": "https://isolite.com",
+  "pages": 7,
+  "unmatched_pages": [],
+  "variants": {
+   "product": {
+    "pages": 7,
+    "fields": {
+     "sku": "7/7",
+     "name": "7/7",
+     "description": "7/7",
+     "category": "7/7",
+     "image": "7/7",
+     "specs": "7/7",
+     "spec_sheet": "7/7",
+     "installation": "6/7",
+     "manual": "1/7",
+     "drawing_cad": "3/7"
+    }
+   }
+  },
+  "failing": {
+   "product.manual": [
+    {
+     "page": "https://isolite.com/products/exp/",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    },
+    {
+     "page": "https://isolite.com/products/ph100/",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    },
+    {
+     "page": "https://isolite.com/products/bal1400td/",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    }
+   ],
+   "product.drawing_cad": [
+    {
+     "page": "https://isolite.com/products/exp/",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    },
+    {
+     "page": "https://isolite.com/products/ph100/",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    },
+    {
+     "page": "https://isolite.com/products/bal1400td/",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    }
+   ],
+   "product.installation": [
+    {
+     "page": "https://isolite.com/products/e3max/",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    }
+   ]
+  },
+  "missing_instructions": [],
+  "html_only": true,
+  "page_and_robots_requests": 0,
+  "stopped": "",
+  "unattempted": 0,
+  "families": {},
+  "parts_with_parent": 0,
+  "spec_sources": {
+   "linked_spec_sheet_unproven": 7
+  }
+ },
+ "results": [
+  {
+   "url": "https://isolite.com/products/exp/",
+   "variant": "product",
+   "children_kind": null,
+   "fields": {
+    "sku": [
+     "EXP"
+    ],
+    "name": [
+     "Explosion Proof LED Exit Sign"
+    ],
+    "description": [
+     "Illumination 4X brighter than UL 924 requirement with super-bright, long-life LEDs that have a 25+ year life expectancy. Premium long-life, high-temperature fused nickel cadmium battery with standard UL listed 3-hour run time. Standard battery diagnostic system monitors battery status, detects cell failure, and issues an alert when there’s reduced capacity, indicating the need to replace the battery.",
+     "Above doors and in hallways around the globe, exit signs typically blend into the scenery in offices, stores, and nearly all public facilities. But in the event of an emergency, clearly illuminated exit signs save lives by communicating the route of safe escape out of a building. These lighted signs also guide first responders as they navigate through unfamiliar structures. Building safety codes require installing reliable illuminated exit signs that are visible at all times. The safety of patrons and employees should be the top priority of every business, company, and landlord. Properly illuminated emergency exit signs are a vital component of any emergency preparedness plan. The EXP Explosion Proof LED Exit Sign is constructed of precision die-cast aluminum and features a line latch preventing the unnecessary discharge of the battery during installation. The flawless, laser-formed acrylic legend is available with red or green illumination and is four times brighter than UL 924 requirements. The EXP contains a UL listed nickel cadmium battery that provides a 3-hour run time and includes brownout detection ensuring emergency operation during periods of low line voltage. The EXP is listed for Class I, II, & III, Division I & II, and Zone 1 & 2 hazardous locations."
+    ],
+    "category": [
+     "Exit Signs"
+    ],
+    "image": [
+     "https://isolite.com/wp-content/uploads/EXP-isolite-image1.jpg"
+    ],
+    "specs": [
+     "Construction",
+     "Precision die-cast aluminum housing with a flawless, laser-formed acrylic legend.",
+     "Input Power",
+     "AC models: Red 1.5 watts; Green 2.3 watts",
+     "EM models: Red 2.5 watts; Green 3.0 watts",
+     "6” high; 0.75” stroke",
+     "Approvals",
+     "Class I, Div 1 Groups C & D",
+     "Class I, Div 2 Groups A, B, C & D",
+     "Class II, Div 1 Groups E, F & G",
+     "Class III, Div 1",
+     "Class I, Zone 1, Groups IIA, IIB",
+     "Class I, Zone 2, Groups IIA, IIB + H2 & IIC",
+     "Temperature Class (T-Rating) - T6",
+     "UL 924",
+     "NFPA 101 Life Safety Code",
+     "NFPA 70-NEC",
+     "OSHA",
+     "IP65",
+     "CEC Title 20 Compliant",
+     "Marine Outside Type",
+     "UL 1598A, 844, 924"
+    ],
+    "spec_sheet": [
+     "https://isolite.com/specsheets/EXP-ISOLITE-Specification.pdf"
+    ],
+    "installation": [
+     "https://isolite.com/downloads/EXP-ISOLITE-Install-AC.pdf",
+     "https://isolite.com/downloads/EXP-ISOLITE-Install-EM.pdf"
+    ],
+    "manual": [],
+    "drawing_cad": []
+   },
+   "trace": {
+    "sku": [
+     "read ok"
+    ],
+    "name": [
+     "read ok"
+    ],
+    "description": [
+     "read ok"
+    ],
+    "category": [
+     "read ok"
+    ],
+    "image": [
+     "read ok"
+    ],
+    "specs": [
+     "read ok"
+    ],
+    "spec_sheet": [
+     "read ok"
+    ],
+    "installation": [
+     "read ok"
+    ],
+    "manual": [
+     "read FAIL no matching HTML value"
+    ],
+    "drawing_cad": [
+     "read FAIL no matching HTML value"
+    ]
+   },
+   "spec_source": {
+    "source": "linked_spec_sheet_unproven",
+    "url": "https://isolite.com/specsheets/EXP-ISOLITE-Specification.pdf"
+   }
+  },
+  {
+   "url": "https://isolite.com/products/ph100/",
+   "variant": "product",
+   "children_kind": null,
+   "fields": {
+    "sku": [
+     "PH100"
+    ],
+    "name": [
+     "Photoluminescent Exit Sign"
+    ],
+    "description": [
+     "Activation requires only 5 foot-candles (54 lux) of unfiltered fluorescent or LED light for 60 minutes (must be externally illuminated during normal building occupation). The photoluminescent material allows for a 100’ viewing distance. Suitable for use in indoor, outdoor, wet, and hazardous locations.",
+     "Above doors and in hallways around the globe, exit signs typically blend into the scenery in offices, stores, and nearly all public facilities. But in an emergency, clearly illuminated exit signs save lives by communicating the route of safe escape out of a building. These lighted signs also guide first responders as they navigate through unfamiliar structures. Reliable illuminated exit signs must be installed in all buildings and be visible at all times to ensure public safety. The top priority of every business, company, and landlord should be the safety of patrons and employees. Properly illuminated emergency exit signs are a vital component of any emergency preparedness plan. The PH100 Photoluminescent Exit Sign features a durable ABS background panel in red, green, or black, with photoluminescent letters. Activation requires only five foot-candles (54 lux) of unfiltered fluorescent or LED light for 60 minutes (must be externally illuminated during regular building occupation). The PH100 features performance and reliability in a compact and attractive unit while offering a 100-foot viewing distance and a 25+ year life expectancy. This non-electrical maintenance-free exit sign is approved for outdoor and wet areas and is suitable for hazardous locations"
+    ],
+    "category": [
+     "Exit Signs"
+    ],
+    "image": [
+     "https://isolite.com/wp-content/uploads/PH100-isolite-image1-1.jpg"
+    ],
+    "specs": [
+     "Construction",
+     "Durable ABS background panel is available in red, green, or black, with standard photoluminescent letters.",
+     "Approvals",
+     "UL 924",
+     "NFPA 101 Life Safety Code",
+     "NFPA 70-NEC",
+     "OSHA"
+    ],
+    "spec_sheet": [
+     "https://isolite.com/specsheets/PH100-ISOLITE-Specification.pdf"
+    ],
+    "installation": [
+     "https://isolite.com/downloads/PH100-ISOLITE-Install.pdf"
+    ],
+    "manual": [],
+    "drawing_cad": []
+   },
+   "trace": {
+    "sku": [
+     "read ok"
+    ],
+    "name": [
+     "read ok"
+    ],
+    "description": [
+     "read ok"
+    ],
+    "category": [
+     "read ok"
+    ],
+    "image": [
+     "read ok"
+    ],
+    "specs": [
+     "read ok"
+    ],
+    "spec_sheet": [
+     "read ok"
+    ],
+    "installation": [
+     "read ok"
+    ],
+    "manual": [
+     "read FAIL no matching HTML value"
+    ],
+    "drawing_cad": [
+     "read FAIL no matching HTML value"
+    ]
+   },
+   "spec_source": {
+    "source": "linked_spec_sheet_unproven",
+    "url": "https://isolite.com/specsheets/PH100-ISOLITE-Specification.pdf"
+   }
+  },
+  {
+   "url": "https://isolite.com/products/bal1400td/",
+   "variant": "product",
+   "children_kind": null,
+   "fields": {
+    "sku": [
+     "BAL-1400TD"
+    ],
+    "name": [
+     "Emergency Fluorescent Ballasts"
+    ],
+    "description": [
+     "Works with or without an AC ballast to convert new or existing fluorescent fixtures into unobtrusive emergency lighting Operates one or two lamps in the emergency mode for a minimum of 90-minutes",
+     "Drivers and Ballasts perform an essential role in electrical lamps' proper starting and operating functions. Drivers are found in LED lights, while ballasts are used in fluorescent lighting systems. Both items limit the amount of current in an electrical circuit and provide sufficient voltage to start the lamp. Without the regulation provided by drivers and ballasts, the electrical current would quickly rise to dangerous levels, causing the power supply to fail. LED emergency drivers regulate the power supply to LED fixtures in the event of a power failure and allow the LED fixture to switch from line voltage to battery when in emergency mode. The Isolite BAL-1400TD Emergency Fluorescent Ballasts work with or without an AC ballast to convert new or existing fluorescent fixtures into unobtrusive emergency lighting. It operates one or two lamps in the emergency mode for a minimum of 90-minutes with a maximum initial lumen output of 1400 lumens. This ballast features dual 120/277 voltage, a charge rate/power \"on\" LED indicator light and a push-to-test switch for mandated code compliance testing, and has a 12V long life, maintenance-free, rechargeable, sealed Ni-Cad battery. The fully automatic solid-state, two rate charger initiates battery charging to recharge a discharged battery in 24 hours. It is compatible with most one, two, three and four lamp electronic standard and dimming AC ballasts, and is compatible with a variety lamps. The ballast is suitable for installation inside, on top, or in the remote of the fixture. It can be sued in both switched and unswitched fixtures and is UL listed for factory and field installation."
+    ],
+    "category": [
+     "Drivers &amp; Ballasts"
+    ],
+    "image": [
+     "https://isolite.com/wp-content/uploads/BAL1400TD-isolite-image1-1.jpg"
+    ],
+    "specs": [
+     "Temperature Rating",
+     "From 32°F to 122°F",
+     "Approvals",
+     "UL 924",
+     "UL Listed for Damp Location",
+     "NFPA 101 Life Safety Code",
+     "NFPA 70-NEC",
+     "OSHA"
+    ],
+    "spec_sheet": [
+     "https://isolite.com/specsheets/BAL1400TD-ISOLITE-Specification.pdf"
+    ],
+    "installation": [
+     "https://isolite.com/downloads/BAL1400TD-ISOLITE-Install.pdf"
+    ],
+    "manual": [],
+    "drawing_cad": []
+   },
+   "trace": {
+    "sku": [
+     "read ok"
+    ],
+    "name": [
+     "read ok"
+    ],
+    "description": [
+     "read ok"
+    ],
+    "category": [
+     "read ok"
+    ],
+    "image": [
+     "read ok"
+    ],
+    "specs": [
+     "read ok"
+    ],
+    "spec_sheet": [
+     "read ok"
+    ],
+    "installation": [
+     "read ok"
+    ],
+    "manual": [
+     "read FAIL no matching HTML value"
+    ],
+    "drawing_cad": [
+     "read FAIL no matching HTML value"
+    ]
+   },
+   "spec_source": {
+    "source": "linked_spec_sheet_unproven",
+    "url": "https://isolite.com/specsheets/BAL1400TD-ISOLITE-Specification.pdf"
+   }
+  },
+  {
+   "url": "https://isolite.com/products/lpdc2-lw-hy/",
+   "variant": "product",
+   "children_kind": null,
+   "fields": {
+    "sku": [
+     "LPDC2-LW-HY"
+    ],
+    "name": [
+     "Wet Location Photoluminescent/LED Die-Cast Aluminum Exit Sign"
+    ],
+    "description": [
+     "100-foot viewing distance. Full gasketed for NEMA 4X protection. This device contains no batteries, expanding the expected lifetime to 25+ maintenance-free years."
+    ],
+    "category": [
+     "Exit Signs"
+    ],
+    "image": [
+     "https://isolite.com/wp-content/uploads/LPDC2-LW-HY-isolite-image3.jpg"
+    ],
+    "specs": [
+     "Construction",
+     "Injection-molded reflector ensures easy installation, maintenance, and even illumination.",
+     "Heavy-duty, three-piece die-cast aluminum housing with a removable front stencil and light seal.",
+     "Sleek 2.5” profile with softened corners and chamfered edges.",
+     "6.0” high; 0.75” stroke",
+     "NFPA type, universal field selectable chevrons.",
+     "Canopy",
+     "Low-profile universal canopy with 0.75” cast nipple and locking nuts.",
+     "Approvals",
+     "UL 924 Listed to 100ft Visibility Distance",
+     "CSA C22.2 No. 141-10",
+     "CEC Title 20 Compliant",
+     "NFPA 101 Life Safety Code",
+     "NFPA 70-NEC",
+     "OSHA",
+     "NEMA 4X",
+     "BAA Compliant"
+    ],
+    "spec_sheet": [
+     "https://isolite.com/specsheets/LPDC2-LW-HY-ISOLITE-Specification.pdf"
+    ],
+    "installation": [
+     "https://isolite.com/downloads/LPDC2-ISOLITE-Install.pdf"
+    ],
+    "manual": [],
+    "drawing_cad": [
+     "https://isolite.com/downloads/LPDC2-ISOLITE-Wet-Location-Drawing.pdf"
+    ]
+   },
+   "trace": {
+    "sku": [
+     "read ok"
+    ],
+    "name": [
+     "read ok"
+    ],
+    "description": [
+     "read ok"
+    ],
+    "category": [
+     "read ok"
+    ],
+    "image": [
+     "read ok"
+    ],
+    "specs": [
+     "read ok"
+    ],
+    "spec_sheet": [
+     "read ok"
+    ],
+    "installation": [
+     "read ok"
+    ],
+    "manual": [
+     "read FAIL no matching HTML value"
+    ],
+    "drawing_cad": [
+     "read ok"
+    ]
+   },
+   "spec_source": {
+    "source": "linked_spec_sheet_unproven",
+    "url": "https://isolite.com/specsheets/LPDC2-LW-HY-ISOLITE-Specification.pdf"
+   }
+  },
+  {
+   "url": "https://isolite.com/products/elcd-924/",
+   "variant": "product",
+   "children_kind": null,
+   "fields": {
+    "sku": [
+     "ELCD-924"
+    ],
+    "name": [
+     "UL 924 Transfer Switches"
+    ],
+    "description": [
+     "Utilize standard light fixtures as emergency light sources UL 924 List and compliant with National Electric Code Article 700 (2017 Ed.) Zero-voltage switching reduces inrush currents, maximizing lifetime and reliability",
+     "Emergency lighting control devices enable general illumination lighting fixtures to act as emergency lighting fixtures when an emergency power source is available. These devices sense normal power and automatically connect the emergency power source to its lighting loads during a power outage. The Isolite ELCD-924, UL 924 Automatic Load Control Relay, utilizes standard light fixtures as an emergency light source. Zero-voltage switching reduces inrush currents and maximizes lifetime and reliability. The ELCD-924 interface features LED indicators for emergency power, utility power, alarm status and test sequencing. Its breakaway tabs, multiple surface mounting methods, and universal input voltage allow for use in any application. It is UL 924 List and compliant with National Electric Code Article 700 (2017 Ed.)."
+    ],
+    "category": [
+     "Emergency Control Devices"
+    ],
+    "image": [
+     "https://isolite.com/wp-content/uploads/ELCD-924-isolite-image1-1.jpg"
+    ],
+    "specs": [
+     "Construction",
+     "Flame Retardant UL 924 5VA injection molded housing",
+     "Breakaway tabs allow for multiple mounting configurations",
+     "Pre-tinned UL1015 wire rated at 600V, 221°F",
+     "Mechanical",
+     "Size: 1.73”W x 1.28”D x 2.72”H",
+     "Weight: 4.5 oz.",
+     "Color: Textured White (RAL 9003)",
+     "Includes matching decorator faceplate",
+     "Approvals",
+     "UL 924",
+     "UL listed to CSA C22.2 No. 14019",
+     "NEMA-410",
+     "NFPA 101 Life Safety Code",
+     "NFPA 70-NEC",
+     "IEC 61000-4-5 surge test, IEC 61000-4-12 ring wave immunity test",
+     "UL 2043"
+    ],
+    "spec_sheet": [
+     "https://isolite.com/specsheets/ELCD-924-ISOLITE-Specification.pdf"
+    ],
+    "installation": [
+     "https://isolite.com/downloads/ELCD924-ISOLITE-Install.pdf",
+     "https://isolite.com/downloads/ELCD924-ISOLITE-Mounting-Surface.pdf"
+    ],
+    "manual": [],
+    "drawing_cad": []
+   },
+   "trace": {
+    "sku": [
+     "read ok"
+    ],
+    "name": [
+     "read ok"
+    ],
+    "description": [
+     "read ok"
+    ],
+    "category": [
+     "read ok"
+    ],
+    "image": [
+     "read ok"
+    ],
+    "specs": [
+     "read ok"
+    ],
+    "spec_sheet": [
+     "read ok"
+    ],
+    "installation": [
+     "read ok"
+    ],
+    "manual": [
+     "read FAIL no matching HTML value"
+    ],
+    "drawing_cad": [
+     "read FAIL no matching HTML value"
+    ]
+   },
+   "spec_source": {
+    "source": "linked_spec_sheet_unproven",
+    "url": "https://isolite.com/specsheets/ELCD-924-ISOLITE-Specification.pdf"
+   }
+  },
+  {
+   "url": "https://isolite.com/products/rlc-led/",
+   "variant": "product",
+   "children_kind": null,
+   "fields": {
+    "sku": [
+     "RLC-LED"
+    ],
+    "name": [
+     "Thermoplastic Exit & Emergency Combo"
+    ],
+    "description": [
+     "Suitable for use in damp locations. Ultra-bright, energy efficient, long-life red or green LED. Two emergency lights with fully adjustable, high performance, premium grade, ultra-bright white LEDs.",
+     "Clearly visible exit signs and emergency lighting help direct people towards safety. In the event of an emergency, lighted exit signs help protect individuals by illuminating the emergency exits and allowing patrons to leave the facility safely. Exit signs and emergency lighting also provide first responder assistance by clearly illuminating doorways as they navigate through a building. Keeping employees and patrons safe is the responsibility of building owners. Properly illuminated emergency exit signs and emergency lighting are vital components of any emergency preparedness plan. The RLC-LED Thermoplastic Exit & Emergency Combo features two fully adjustable, high-performance, premium-grade, ultra-bright white LED emergency lamps. The high-impact, thermoplastic housing protects the maintenance-free nickel cadmium batteries and is UL 924 listed, suitable for damp locations. The internal solid-state transfer switch automatically connects the internal battery to the LED board and LED lamp heads for a minimum of 90-minute emergency illumination. The RLC-LED is compatible with Isolite MVH and MVI remote heads."
+    ],
+    "category": [
+     "Exit &amp; Emergency Combos"
+    ],
+    "image": [
+     "https://isolite.com/wp-content/uploads/RLC-LED-isolite-image1-1.jpg"
+    ],
+    "specs": [
+     "Construction",
+     "High-impact, thermoplastic housing",
+     "Field selectable knockout chevron directional indicators",
+     "From 50°F to 104°F",
+     "Approvals",
+     "UL 924",
+     "UL 924 Damp Location",
+     "NFPA 101 Life Safety Code",
+     "NFPA 70-NEC",
+     "OSHA"
+    ],
+    "spec_sheet": [
+     "https://isolite.com/specsheets/RLC-LED-ISOLITE-Specification.pdf"
+    ],
+    "installation": [
+     "https://isolite.com/downloads/RLCLED-ISOLITE-Install.pdf"
+    ],
+    "manual": [],
+    "drawing_cad": [
+     "https://isolite.com/downloads/RLCLED-ISOLITE-IES.zip"
+    ]
+   },
+   "trace": {
+    "sku": [
+     "read ok"
+    ],
+    "name": [
+     "read ok"
+    ],
+    "description": [
+     "read ok"
+    ],
+    "category": [
+     "read ok"
+    ],
+    "image": [
+     "read ok"
+    ],
+    "specs": [
+     "read ok"
+    ],
+    "spec_sheet": [
+     "read ok"
+    ],
+    "installation": [
+     "read ok"
+    ],
+    "manual": [
+     "read FAIL no matching HTML value"
+    ],
+    "drawing_cad": [
+     "read ok"
+    ]
+   },
+   "spec_source": {
+    "source": "linked_spec_sheet_unproven",
+    "url": "https://isolite.com/specsheets/RLC-LED-ISOLITE-Specification.pdf"
+   }
+  },
+  {
+   "url": "https://isolite.com/products/e3max/",
+   "variant": "product",
+   "children_kind": null,
+   "fields": {
+    "sku": [
+     "E3MAX"
+    ],
+    "name": [
+     "8,500-33,000 VA Modular AC Inverter Systems"
+    ],
+    "description": [
+     "A Versatile Modular Inverter System The Isolite E3MAX is a modular inverter with a user-friendly, password-protected interface and optional web monitoring. It boasts 98% efficiency and a pure sine wave output with less than 3% THD. The transfer time feature can be programmed for standard or fast transfer times, and it has >4 overload protection. The UL-listed system has a 90-minute run-time and works with all light loads. It also has variable time delay, one, two, split or three-phase output, and startup diagnostics.",
+     "Increased capacity, up to 33kVA Decreased floorspace requirements, taller cabinets Additional breaker flexibility, up to 36 breakers Easier in-field wiring with the swing-front door and larger wiring enclosure"
+    ],
+    "category": [
+     "Inverters"
+    ],
+    "image": [
+     "https://isolite.com/wp-content/uploads/E3MAX.jpg"
+    ],
+    "specs": [
+     "Optional Features",
+     "Maintenance bypass switch",
+     "Circuit breakers – supervised or unsupervised",
+     "Maintenance contract/plan",
+     "Remote Annunciator",
+     "Factory startup – increases electronics warranty to 3 years",
+     "Seismic Zone 4 – OSHPD approved",
+     "Circuit breaker protected loads (Switched, Normally On, and Normally Off)",
+     "Fault summary alarm and 2 programmable alarms – Form C dry contacts",
+     "Keyed lockable enclosure",
+     "Approvals",
+     "UL 924",
+     "OSHPD Seismic Certified (with Z4 Option)",
+     "New York City approved, Calendar #51575",
+     "NFPA 101 Life Safety Code",
+     "NFPA 70-NEC",
+     "OSHA",
+     "NEMA Type 1 enclosure"
+    ],
+    "spec_sheet": [
+     "https://isolite.com/specsheets/E3MAX-ISOLITE-Combined-Specification.pdf",
+     "https://isolite.com/specsheets/E3MAX1P-ISOLITE-Specification.pdf",
+     "https://isolite.com/specsheets/E3MAX2P-ISOLITE-Specification.pdf",
+     "https://isolite.com/specsheets/E3MAX3P-ISOLITE-Specification.pdf",
+     "https://isolite.com/specsheets/E3MAXSP-ISOLITE-Specification.pdf"
+    ],
+    "installation": [],
+    "manual": [
+     "https://isolite.com/downloads/E3MAC-E3MAX-SERIES-SINGLE-PHASE-MANUAL.pdf",
+     "https://isolite.com/downloads/E3MAC-E3MAX-SERIES-MULTI-PHASE-MANUAL.pdf"
+    ],
+    "drawing_cad": [
+     "https://isolite.com/downloads/E3MAX-1P-REVIT.zip",
+     "https://isolite.com/downloads/E3MAX-2P-REVIT.zip",
+     "https://isolite.com/downloads/E3MAX-3P-REVIT.zip",
+     "https://isolite.com/downloads/E3MAX-SP-REVIT.zip"
+    ]
+   },
+   "trace": {
+    "sku": [
+     "read ok"
+    ],
+    "name": [
+     "read ok"
+    ],
+    "description": [
+     "read ok"
+    ],
+    "category": [
+     "read ok"
+    ],
+    "image": [
+     "read ok"
+    ],
+    "specs": [
+     "read ok"
+    ],
+    "spec_sheet": [
+     "read ok"
+    ],
+    "installation": [
+     "read FAIL no matching HTML value"
+    ],
+    "manual": [
+     "read ok"
+    ],
+    "drawing_cad": [
+     "read ok"
+    ]
+   },
+   "spec_source": {
+    "source": "linked_spec_sheet_unproven",
+    "url": "https://isolite.com/specsheets/E3MAX-ISOLITE-Combined-Specification.pdf"
+   }
+  }
+ ]
+}

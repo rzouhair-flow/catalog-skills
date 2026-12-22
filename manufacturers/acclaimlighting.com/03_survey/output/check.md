@@ -1,0 +1,4 @@
+pass sample 12 (batch 000: adapt-cove, al-driver-400-c2, aqua-linear, dyna-accent-white, dyna-drum-s3-white, flex-eco-exterior, flex-swivel-channel, linear-one-dmx-exterior, m300l24dc, pharos-expert-repeat, pharos-vlc, xtr-driver-4000) + 3 probes (dyna-drum-so-color-g2 loaded, flex-120, aqua-driver-150 fetched): fetch_failures none, server_html (Shopify; fetch = loaded page incl. downloads table).
+walk-through: name = h1; description, sku, image = JSON-LD Product (sku) or ProductGroup (hasVariant[].sku, configuration-code patterns like DAG-2#1-#A#N-WH-1); image = JSON-LD image / og:image (cdn/shop/files);
+specs = .product-specifications .spec-item (h5 label + text); downloads = #downloads table rows: col1 a[href] filename, col2 document type, col3 file type.
+listing: /collections/* cards give name + link only; every field needs the product page (188, no per-SKU pages: variants are configurator options).

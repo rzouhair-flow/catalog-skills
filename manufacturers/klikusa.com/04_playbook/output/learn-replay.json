@@ -1,0 +1,375 @@
+{
+ "report": {
+  "site": "https://www.klikusa.com",
+  "pages": 4,
+  "unmatched_pages": [],
+  "variants": {
+   "product": {
+    "pages": 4,
+    "fields": {
+     "name": "4/4",
+     "sku": "4/4",
+     "category": "3/4",
+     "image": "4/4",
+     "drawing_cad": "4/4",
+     "specs": "4/4",
+     "spec_sheet": "4/4",
+     "installation": "2/4",
+     "manual": "0/4",
+     "photometry": "2/4"
+    }
+   }
+  },
+  "failing": {
+   "product.manual": [
+    {
+     "page": "https://www.klikusa.com/products/model/ledpod-50/",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    },
+    {
+     "page": "https://www.klikusa.com/products/model/mistik/",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    },
+    {
+     "page": "https://www.klikusa.com/products/model/akwa-v-flex-60/",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    }
+   ],
+   "product.photometry": [
+    {
+     "page": "https://www.klikusa.com/products/model/ledpod-50/",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    },
+    {
+     "page": "https://www.klikusa.com/products/model/ledpod-xl50-r50/",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    }
+   ],
+   "product.installation": [
+    {
+     "page": "https://www.klikusa.com/products/model/mistik/",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    },
+    {
+     "page": "https://www.klikusa.com/products/model/akwa-v-flex-60/",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    }
+   ],
+   "product.category": [
+    {
+     "page": "https://www.klikusa.com/products/model/akwa-v-flex-60/",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    }
+   ]
+  },
+  "missing_instructions": [],
+  "html_only": true,
+  "page_and_robots_requests": 0,
+  "stopped": "",
+  "unattempted": 0,
+  "families": {},
+  "parts_with_parent": 0,
+  "spec_sources": {
+   "linked_spec_sheet_unproven": 4
+  }
+ },
+ "results": [
+  {
+   "url": "https://www.klikusa.com/products/model/ledpod-50/",
+   "variant": "product",
+   "children_kind": null,
+   "fields": {
+    "name": [
+     "LEDpod 50"
+    ],
+    "sku": [
+     "LEDpod 50"
+    ],
+    "category": [
+     "Handrail lighting"
+    ],
+    "image": [
+     "https://www.klikusa.com/wp-content/uploads/LEDpod-50-resized.png"
+    ],
+    "drawing_cad": [
+     "https://www.klikusa.com/wp-content/uploads/ledpod50-dimensions.svg"
+    ],
+    "specs": [
+     "Color 2700K 3000K 3500K 4000K Amber Also available in Blue, Green, Red, and custom color temperature (as special order) CRI 80-85 Binning 3 MacAdam Steps Driver 350 – 500mA Constant Current (provided with fixture) Control DALI 0-10V DMX (for dimming only, not for individually addressed LEDpod) Distribution Symmetrical Asymmetrical Tube Size Ø 1.75” – 2.00” (48-50mm), Max. wall 0.22in (5.5mm) † Cut Out 0.99″ (25mm) Weight 0.16 LBS (0.074kg)"
+    ],
+    "spec_sheet": [
+     "https://www.klikusa.com/wp-content/uploads/LEDpod-50-Spec-Sheet-R2-1.pdf"
+    ],
+    "installation": [
+     "https://www.klikusa.com/wp-content/uploads/LEDpod-50-Installation-Instructions.pdf",
+     "https://www.klikusa.com/wp-content/uploads/KLIK-LEDpod-Installation-Tips-R3.2-20180115.pdf"
+    ],
+    "manual": [],
+    "photometry": []
+   },
+   "trace": {
+    "name": [
+     "read ok"
+    ],
+    "sku": [
+     "read ok"
+    ],
+    "category": [
+     "read ok"
+    ],
+    "image": [
+     "read ok"
+    ],
+    "drawing_cad": [
+     "read ok"
+    ],
+    "specs": [
+     "read ok"
+    ],
+    "spec_sheet": [
+     "read ok"
+    ],
+    "installation": [
+     "read ok"
+    ],
+    "manual": [
+     "read FAIL no matching HTML value"
+    ],
+    "photometry": [
+     "read FAIL no matching HTML value"
+    ]
+   },
+   "spec_source": {
+    "source": "linked_spec_sheet_unproven",
+    "url": "https://www.klikusa.com/wp-content/uploads/LEDpod-50-Spec-Sheet-R2-1.pdf"
+   }
+  },
+  {
+   "url": "https://www.klikusa.com/products/model/mistik/",
+   "variant": "product",
+   "children_kind": null,
+   "fields": {
+    "name": [
+     "Mistik Cylinder"
+    ],
+    "sku": [
+     "Mistik Cylinder"
+    ],
+    "category": [
+     "Handrail lighting"
+    ],
+    "image": [
+     "https://www.klikusa.com/wp-content/uploads/Untitled-1-1.png"
+    ],
+    "drawing_cad": [
+     "https://www.klikusa.com/wp-content/uploads/Asset-2.svg"
+    ],
+    "specs": [
+     "Color 2200K 2700K 3000K 3500K 4000K 5000K Red Green Blue Amber PC Amber CRI 80-85 Binning 2 MacAdam Step Driver 350 – 700mA Constant Current (provided with fixture) Control DALI 0-10V DMX (for dimming only, not for individually addressed LEDpod) Distribution Asymmetrical Symmetrical Mounting 0.26″ hole provided top and bottom for surface mounting Weight 0.1lbs * All IP rated luminaires tested to AS60529-2004 Degrees of protection provided by enclosures (IP Code) † Others sizes available upon request"
+    ],
+    "spec_sheet": [
+     "https://www.klikusa.com/wp-content/uploads/KLIK-MISTIK-CYL-Spec-Sheet-R1-1.pdf"
+    ],
+    "installation": [],
+    "manual": [],
+    "photometry": [
+     "https://www.klikusa.com/wp-content/uploads/LEDPODXL28F-IES.zip"
+    ]
+   },
+   "trace": {
+    "name": [
+     "read ok"
+    ],
+    "sku": [
+     "read ok"
+    ],
+    "category": [
+     "read ok"
+    ],
+    "image": [
+     "read ok"
+    ],
+    "drawing_cad": [
+     "read ok"
+    ],
+    "specs": [
+     "read ok"
+    ],
+    "spec_sheet": [
+     "read ok"
+    ],
+    "installation": [
+     "read FAIL no matching HTML value"
+    ],
+    "manual": [
+     "read FAIL no matching HTML value"
+    ],
+    "photometry": [
+     "read ok"
+    ]
+   },
+   "spec_source": {
+    "source": "linked_spec_sheet_unproven",
+    "url": "https://www.klikusa.com/wp-content/uploads/KLIK-MISTIK-CYL-Spec-Sheet-R1-1.pdf"
+   }
+  },
+  {
+   "url": "https://www.klikusa.com/products/model/akwa-v-flex-60/",
+   "variant": "product",
+   "children_kind": null,
+   "fields": {
+    "name": [
+     "AKWA V Flex 60"
+    ],
+    "sku": [
+     "AKWA V Flex 60"
+    ],
+    "category": [],
+    "image": [
+     "https://www.klikusa.com/wp-content/uploads/v-flex-60@2x.jpg"
+    ],
+    "drawing_cad": [
+     "https://www.klikusa.com/wp-content/uploads/akwa-v-flex-60-cross-section.svg"
+    ],
+    "specs": [
+     "Material: Silicon Weatherproof Rating: IP68 Wet Location Submersible [3.0ft] Bending Direction: Vertical Beam Angle: 120° Bend Radius: >4.72”"
+    ],
+    "spec_sheet": [
+     "https://www.klikusa.com/wp-content/uploads/AF-V60-DTW-Spec-Sheet.pdf",
+     "https://www.klikusa.com/wp-content/uploads/AF-V60-MONO-Spec-Sheet.pdf",
+     "https://www.klikusa.com/wp-content/uploads/AF-V60-RGBW-DYNM-Spec-Sheet.pdf",
+     "https://www.klikusa.com/wp-content/uploads/AF-V60-RGBW-Spec-Sheet.pdf",
+     "https://www.klikusa.com/wp-content/uploads/AF-V60-TUN-Spec-Sheet.pdf",
+     "https://www.klikusa.com/wp-content/uploads/AF-V60S-MONO-Sauna-Spec-Sheet-R1.pdf",
+     "https://www.klikusa.com/wp-content/uploads/AF-V60S-DTW-Sauna-Spec-Sheet.pdf"
+    ],
+    "installation": [],
+    "manual": [],
+    "photometry": [
+     "https://www.klikusa.com/wp-content/uploads/AKWA-Flex-IES-Files.zip"
+    ]
+   },
+   "trace": {
+    "name": [
+     "read ok"
+    ],
+    "sku": [
+     "read ok"
+    ],
+    "category": [
+     "read FAIL no matching HTML value"
+    ],
+    "image": [
+     "read ok"
+    ],
+    "drawing_cad": [
+     "read ok"
+    ],
+    "specs": [
+     "read ok"
+    ],
+    "spec_sheet": [
+     "read ok"
+    ],
+    "installation": [
+     "read FAIL no matching HTML value"
+    ],
+    "manual": [
+     "read FAIL no matching HTML value"
+    ],
+    "photometry": [
+     "read ok"
+    ]
+   },
+   "spec_source": {
+    "source": "linked_spec_sheet_unproven",
+    "url": "https://www.klikusa.com/wp-content/uploads/AF-V60-DTW-Spec-Sheet.pdf"
+   }
+  },
+  {
+   "url": "https://www.klikusa.com/products/model/ledpod-xl50-r50/",
+   "variant": "product",
+   "children_kind": null,
+   "fields": {
+    "name": [
+     "LEDpod XL50 R50"
+    ],
+    "sku": [
+     "LEDpod XL50 R50"
+    ],
+    "category": [
+     "Led downlighting"
+    ],
+    "image": [
+     "https://www.klikusa.com/wp-content/uploads/LPXL50R50.png"
+    ],
+    "drawing_cad": [
+     "https://www.klikusa.com/wp-content/uploads/ledpodxl50r50-dimensions.svg"
+    ],
+    "specs": [
+     "Color 2700K 3000K 3500K 4000K 5000K Red Green Blue Amber PC Amber RGBW CRI 80-85 Binning 3 MacAdam Steps Driver Constant Current (provided with fixture) Control DALI 0-10V DMX ( typically for dimming only; Contact factory for addressable and RGBW options) Distribution Symmetrical Tube Size Ø 3.55-4.34in (90-110mm), Max. wall 0.32in (8mm) † Cut Out 1.90″ (48mm) Weight 6.92oz (0.196kg)"
+    ],
+    "spec_sheet": [
+     "https://www.klikusa.com/wp-content/uploads/LEDpod-XL50R50-Spec-Sheet-R1.pdf"
+    ],
+    "installation": [
+     "https://www.klikusa.com/wp-content/uploads/LEDpod-XL50-Installation-Instrutions-35092-A.2.pdf"
+    ],
+    "manual": [],
+    "photometry": []
+   },
+   "trace": {
+    "name": [
+     "read ok"
+    ],
+    "sku": [
+     "read ok"
+    ],
+    "category": [
+     "read ok"
+    ],
+    "image": [
+     "read ok"
+    ],
+    "drawing_cad": [
+     "read ok"
+    ],
+    "specs": [
+     "read ok"
+    ],
+    "spec_sheet": [
+     "read ok"
+    ],
+    "installation": [
+     "read ok"
+    ],
+    "manual": [
+     "read FAIL no matching HTML value"
+    ],
+    "photometry": [
+     "read FAIL no matching HTML value"
+    ]
+   },
+   "spec_source": {
+    "source": "linked_spec_sheet_unproven",
+    "url": "https://www.klikusa.com/wp-content/uploads/LEDpod-XL50R50-Spec-Sheet-R1.pdf"
+   }
+  }
+ ]
+}

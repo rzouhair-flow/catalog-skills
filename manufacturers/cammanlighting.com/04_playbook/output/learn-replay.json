@@ -1,0 +1,762 @@
+{
+ "report": {
+  "site": "https://www.cammanlighting.com",
+  "pages": 7,
+  "unmatched_pages": [],
+  "variants": {
+   "series": {
+    "pages": 5,
+    "fields": {
+     "name": "5/5",
+     "description": "5/5",
+     "category": "5/5",
+     "image": "5/5",
+     "specs": "5/5",
+     "spec_sheet": "5/5",
+     "drawing_cad": "5/5",
+     "installation": "1/5",
+     "sku": "5/5",
+     "children": "5/5"
+    }
+   },
+   "infinilite": {
+    "pages": 2,
+    "fields": {
+     "name": "2/2",
+     "description": "2/2",
+     "category": "2/2",
+     "image": "2/2",
+     "specs": "2/2",
+     "spec_sheet": "2/2",
+     "drawing_cad": "2/2",
+     "installation": "0/2",
+     "sku": "0/2",
+     "children": "2/2"
+    }
+   }
+  },
+  "failing": {
+   "series.installation": [
+    {
+     "page": "https://www.cammanlighting.com/products/w412",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    },
+    {
+     "page": "https://www.cammanlighting.com/products/cmm",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    },
+    {
+     "page": "https://www.cammanlighting.com/products/ch9400",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    }
+   ],
+   "infinilite.installation": [
+    {
+     "page": "https://www.cammanlighting.com/products/hexagon-shapes",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    },
+    {
+     "page": "https://www.cammanlighting.com/products/infinilite-lines",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    }
+   ],
+   "infinilite.sku": [
+    {
+     "page": "https://www.cammanlighting.com/products/hexagon-shapes",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    },
+    {
+     "page": "https://www.cammanlighting.com/products/infinilite-lines",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    }
+   ]
+  },
+  "missing_instructions": [],
+  "html_only": true,
+  "page_and_robots_requests": 4,
+  "stopped": "",
+  "unattempted": 0,
+  "families": {
+   "listed": 5,
+   "options": 2
+  },
+  "parts_with_parent": 0,
+  "spec_sources": {
+   "linked_spec_sheet_unproven": 7
+  }
+ },
+ "results": [
+  {
+   "url": "https://www.cammanlighting.com/products/w412",
+   "variant": "series",
+   "children_kind": "listed",
+   "fields": {
+    "name": [
+     "W412 | Forbes"
+    ],
+    "description": [
+     "Forbes' elongated white acrylic diffuser emits light all around, and stands proud of a full metal back plate. Simple yet bold, this versatile fixture can be mounted vertically or horizontally."
+    ],
+    "category": [
+     "Plus Customization"
+    ],
+    "image": [
+     "https://www.cammanlighting.com/files/content/std%2dlanding/r-w412.png",
+     "https://www.cammanlighting.com/files/content/std%2ddetail/l-w412.png"
+    ],
+    "specs": [
+     "Dimensions & Lamping W412-24 3\" A x 24\" B x 5\" D x 12\" MC Weight: 7 lbs LN LED: Nominal 15W, 900 Delivered Lumens W412-36 3\" A x 36\" B x 5\" D x 18\" MC Weight: 8.5 lbs LN LED: Nominal 20W, 1600 Delivered Lumens W412-48 3\" A x 48\" B x 5\" D x 24\" MC Weight: 10 lbs LN LED: Nominal 30W, 2300 Delivered Lumens",
+     "Notes Plus Customizations: Bigger or Smaller: Can be made to most custom lengths between 12\" and 60\". Contact Camman or your local Rep for additional information. Additional Notes: Mounting is to a 2 x 4 inch rectangular junction box."
+    ],
+    "spec_sheet": [
+     "https://www.cammanlighting.com/files/content/std%2dspecsheet/camman_w412.pdf"
+    ],
+    "drawing_cad": [
+     "https://www.cammanlighting.com/files/content/std%2drevit/revit-w412.zip"
+    ],
+    "installation": [],
+    "sku": [
+     "W412"
+    ],
+    "children": [
+     "W412-24",
+     "W412-36",
+     "W412-48"
+    ]
+   },
+   "trace": {
+    "name": [
+     "read ok"
+    ],
+    "description": [
+     "read ok"
+    ],
+    "category": [
+     "read ok"
+    ],
+    "image": [
+     "read ok"
+    ],
+    "specs": [
+     "read ok"
+    ],
+    "spec_sheet": [
+     "read ok"
+    ],
+    "drawing_cad": [
+     "read ok"
+    ],
+    "installation": [
+     "read FAIL no matching HTML value"
+    ],
+    "sku": [
+     "read ok"
+    ],
+    "children": [
+     "read ok"
+    ]
+   },
+   "spec_source": {
+    "source": "linked_spec_sheet_unproven",
+    "url": "https://www.cammanlighting.com/files/content/std%2dspecsheet/camman_w412.pdf"
+   },
+   "family": {
+    "kind": "listed",
+    "children": [
+     {
+      "code": "",
+      "url": "W412-24"
+     },
+     {
+      "code": "",
+      "url": "W412-36"
+     },
+     {
+      "code": "",
+      "url": "W412-48"
+     }
+    ]
+   }
+  },
+  {
+   "url": "https://www.cammanlighting.com/products/cmm",
+   "variant": "series",
+   "children_kind": "listed",
+   "fields": {
+    "name": [
+     "CMM | Cornerflood"
+    ],
+    "description": [
+     "Designed to place the light right where it's needed, this Cornerflood fixture has a metal body for durability and independently aimable LED heads. It has knockout on the sides for wiring and it is available in several finishes to pair with any interior style."
+    ],
+    "category": [
+     "Church"
+    ],
+    "image": [
+     "https://www.cammanlighting.com/files/content/std%2dlanding/r-cmm.png",
+     "https://www.cammanlighting.com/files/content/std%2ddetail/l-cmm.png"
+    ],
+    "specs": [
+     "Dimensions & Lamping CMM-12 12\" A x 12\" B x 12\" C Weight: 12 lbs LD LED: Nominal 60W, 6000 Delivered Lumens CMM-24 24\" A x 12\" B x 12\" C Weight: 22 lbs LD LED: Nominal 115W, 12000 Delivered Lumens CMM-36 36\" A x 12\" B x 12\" C Weight: 31 lbs LD LED: Nominal 170W, 18000 Delivered Lumens CMM-48 48\" A x 12\" B x 12\" C Weight: 40 lbs LD LED: Nominal 225W, 24000 Delivered Lumens"
+    ],
+    "spec_sheet": [
+     "https://www.cammanlighting.com/files/content/std%2dspecsheet/camman_cmm.pdf"
+    ],
+    "drawing_cad": [
+     "https://www.cammanlighting.com/files/content/std%2drevit/revit-cmm.zip"
+    ],
+    "installation": [],
+    "sku": [
+     "CMM"
+    ],
+    "children": [
+     "CMM-12",
+     "CMM-24",
+     "CMM-36",
+     "CMM-48"
+    ]
+   },
+   "trace": {
+    "name": [
+     "read ok"
+    ],
+    "description": [
+     "read ok"
+    ],
+    "category": [
+     "read ok"
+    ],
+    "image": [
+     "read ok"
+    ],
+    "specs": [
+     "read ok"
+    ],
+    "spec_sheet": [
+     "read ok"
+    ],
+    "drawing_cad": [
+     "read ok"
+    ],
+    "installation": [
+     "read FAIL no matching HTML value"
+    ],
+    "sku": [
+     "read ok"
+    ],
+    "children": [
+     "read ok"
+    ]
+   },
+   "spec_source": {
+    "source": "linked_spec_sheet_unproven",
+    "url": "https://www.cammanlighting.com/files/content/std%2dspecsheet/camman_cmm.pdf"
+   },
+   "family": {
+    "kind": "listed",
+    "children": [
+     {
+      "code": "",
+      "url": "CMM-12"
+     },
+     {
+      "code": "",
+      "url": "CMM-24"
+     },
+     {
+      "code": "",
+      "url": "CMM-36"
+     },
+     {
+      "code": "",
+      "url": "CMM-48"
+     }
+    ]
+   }
+  },
+  {
+   "url": "https://www.cammanlighting.com/products/ch9400",
+   "variant": "series",
+   "children_kind": "listed",
+   "fields": {
+    "name": [
+     "CH9400 | Stella"
+    ],
+    "description": [
+     "Stella beautifully fuses organic artistry with understated sophistication, embodying the spirit of mid-century modern design. Gently glowing globes appear to float effortlessly along a sculptural metal vine, offering a sense of refined simplicity and enduring elegance."
+    ],
+    "category": [
+     "Mid-Century Modern",
+     "New",
+     "Chandeliers"
+    ],
+    "image": [
+     "https://www.cammanlighting.com/files/content/std%2dlanding/r-ch9400.png",
+     "https://www.cammanlighting.com/files/content/std%2ddetail/l-ch9400-36.png",
+     "https://www.cammanlighting.com/files/content/std%2dapplication/a-ch9400-1.png"
+    ],
+    "specs": [
+     "Dimensions & Lamping CH9400-24 24\" A x 24\" B x 14\" C; 7 Globes Weight: 12 lbs LN LED: Nominal 30W, 3500 Delivered Lumens CH9400-36 36\" A x 36\" B x 12\" C; 12 Globes Weight: 18 lbs LN LED: Nominal 50W, 6000 Delivered Lumens CH9400-48 48\" A x 48\" B x 14\" C; 15 Globes Weight: 22 lbs LN LED: Nominal 60W, 7500 Delivered Lumens",
+     "Notes Mounting is to a 4 inch octagonal junction box."
+    ],
+    "spec_sheet": [
+     "https://www.cammanlighting.com/files/content/std%2dspecsheet/camman_ch9400.pdf"
+    ],
+    "drawing_cad": [
+     "https://www.cammanlighting.com/files/content/std%2drevit/revit-ch9400.zip"
+    ],
+    "installation": [],
+    "sku": [
+     "CH9400"
+    ],
+    "children": [
+     "CH9400-24",
+     "CH9400-36",
+     "CH9400-48"
+    ]
+   },
+   "trace": {
+    "name": [
+     "read ok"
+    ],
+    "description": [
+     "read ok"
+    ],
+    "category": [
+     "read ok"
+    ],
+    "image": [
+     "read ok"
+    ],
+    "specs": [
+     "read ok"
+    ],
+    "spec_sheet": [
+     "read ok"
+    ],
+    "drawing_cad": [
+     "read ok"
+    ],
+    "installation": [
+     "read FAIL no matching HTML value"
+    ],
+    "sku": [
+     "read ok"
+    ],
+    "children": [
+     "read ok"
+    ]
+   },
+   "spec_source": {
+    "source": "linked_spec_sheet_unproven",
+    "url": "https://www.cammanlighting.com/files/content/std%2dspecsheet/camman_ch9400.pdf"
+   },
+   "family": {
+    "kind": "listed",
+    "children": [
+     {
+      "code": "",
+      "url": "CH9400-24"
+     },
+     {
+      "code": "",
+      "url": "CH9400-36"
+     },
+     {
+      "code": "",
+      "url": "CH9400-48"
+     }
+    ]
+   }
+  },
+  {
+   "url": "https://www.cammanlighting.com/products/p4053",
+   "variant": "series",
+   "children_kind": "listed",
+   "fields": {
+    "name": [
+     "P4053 | Array 8"
+    ],
+    "description": [
+     "Clean lines and thoughtful details define the Array cylinder pendant, from its Soft Edge diffuser to its exclusive LumaLine ™ suspension system. The 8\" diameter commands attention in larger spaces, anchoring multi-diameter clusters with presence."
+    ],
+    "category": [
+     "New",
+     "Plus Customization"
+    ],
+    "image": [
+     "https://www.cammanlighting.com/files/content/std%2dlanding/r-p4053.png",
+     "https://www.cammanlighting.com/files/content/std%2ddetail/l-p4053.png",
+     "https://www.cammanlighting.com/files/productcatalog/products/316/images/8%2ejpg"
+    ],
+    "specs": [
+     "Dimensions & Lamping P4053-12 8\" A x 72\" B x 12\" C Weight: 6 lbs LN LED: Nominal 15W, 1480 Delivered Lumens LND LED + Downlight: Nominal 35W, 4480 Delivered Lumens LH LED: Nominal 15W, 1905 Delivered Lumens LHD LED + Downlight: Nominal 40W, 4905 Delivered Lumens P4053-24 8\" A x 84\" B x 24\" C Weight: 7 lbs LN LED: Nominal 25W, 2960 Delivered Lumens LND LED + Downlight: Nominal 50W, 5960 Delivered Lumens LH LED: Nominal 30W, 3810 Delivered Lumens LHD LED + Downlight: Nominal 55W, 6810 Delivered Lumens P4053-36 8\" A x 96\" B x 36\" C Weight: 9 lbs LN LED: Nominal 35W, 4440 Delivered Lumens LND LED + Downlight: Nominal 60W, 7440 Delivered Lumens LH LED: Nominal 45W, 5715 Delivered Lumens LHD LED + Downlight: Nominal 70W, 8715 Delivered Lumens P4053-48 8\" A x 108\" B x 48\" C Weight: 11 lbs LN LED: Nominal 50W, 5920 Delivered Lumens LND LED + Downlight: Nominal 70W, 8920 Delivered Lumens LH LED: Nominal 60W, 7620 Delivered Lumens LHD LED + Downlight: Nominal 85W, 10620 Delivered Lumens P4053-60 8\" A x 120\" B x 60\" C Weight: 11 lbs LN LED: Nominal 60W, 7400 Delivered Lumens LND LED + Downlight: Nominal 85W, 10400 Delivered Lumens LH LED: Nominal 75W, 9525 Delivered Lumens LHD LED + Downlight: Nominal 100W, 12525 Delivered Lumens P4053-72 8\" A x 132\" B x 72\" C Weight: 12 lbs LN LED: Nominal 70W, 8880 Delivered Lumens LND LED + Downlight: Nominal 95W, 11880 Delivered Lumens LH LED: Nominal 90W, 11430 Delivered Lumens LHD LED + Downlight: Nominal 115W, 14430 Delivered Lumens P4053-96 8\" A x 156\" B x 96\" C Weight: 14 lbs LN LED: Nominal 95W, 11840 Delivered Lumens LND LED + Downlight: Nominal 120W, 14840 Delivered Lumens LH LED: Nominal 120W, 15240 Delivered Lumens LHD LED + Downlight: Nominal 145W, 18240 Delivered Lumens",
+     "Notes Plus Customizations: Bigger or Smaller: Can be made to most custom lengths, from 12\" to 96\". Contact Camman or your local Agent for additional information. Camman-exclusive LumaLine ™ — an integrated suspension cable and power cord in one clean line. No loose cord. No zip ties. Just a sleek, neat drop from ceiling to fixture. Additional Notes: Mounting is to a 4 inch octagonal junction box."
+    ],
+    "spec_sheet": [
+     "https://www.cammanlighting.com/files/content/std%2dspecsheet/camman_p4053.pdf"
+    ],
+    "drawing_cad": [
+     "https://www.cammanlighting.com/files/content/std%2drevit/revit-p4053.zip"
+    ],
+    "installation": [
+     "https://www.cammanlighting.com/files/content/std%2dinstructions/array_instructions-cmc6-alc.pdf",
+     "https://www.cammanlighting.com/files/content/std%2dinstructions/array_instructions-cmc6-asc.pdf",
+     "https://www.cammanlighting.com/files/content/std%2dinstructions/array_instructions-cmc8_10-alc.pdf",
+     "https://www.cammanlighting.com/files/content/std%2dinstructions/array_instructions-cmc8_10-asc.pdf",
+     "https://www.cammanlighting.com/files/content/std%2dinstructions/array_instructions-rem-alc.pdf",
+     "https://www.cammanlighting.com/files/content/std%2dinstructions/array_instructions-rem-asc.pdf"
+    ],
+    "sku": [
+     "P4053"
+    ],
+    "children": [
+     "P4053-12",
+     "P4053-24",
+     "P4053-36",
+     "P4053-48",
+     "P4053-60",
+     "P4053-72",
+     "P4053-96"
+    ]
+   },
+   "trace": {
+    "name": [
+     "read ok"
+    ],
+    "description": [
+     "read ok"
+    ],
+    "category": [
+     "read ok"
+    ],
+    "image": [
+     "read ok"
+    ],
+    "specs": [
+     "read ok"
+    ],
+    "spec_sheet": [
+     "read ok"
+    ],
+    "drawing_cad": [
+     "read ok"
+    ],
+    "installation": [
+     "read ok"
+    ],
+    "sku": [
+     "read ok"
+    ],
+    "children": [
+     "read ok"
+    ]
+   },
+   "spec_source": {
+    "source": "linked_spec_sheet_unproven",
+    "url": "https://www.cammanlighting.com/files/content/std%2dspecsheet/camman_p4053.pdf"
+   },
+   "family": {
+    "kind": "listed",
+    "children": [
+     {
+      "code": "",
+      "url": "P4053-12"
+     },
+     {
+      "code": "",
+      "url": "P4053-24"
+     },
+     {
+      "code": "",
+      "url": "P4053-36"
+     },
+     {
+      "code": "",
+      "url": "P4053-48"
+     },
+     {
+      "code": "",
+      "url": "P4053-60"
+     },
+     {
+      "code": "",
+      "url": "P4053-72"
+     },
+     {
+      "code": "",
+      "url": "P4053-96"
+     }
+    ]
+   }
+  },
+  {
+   "url": "https://www.cammanlighting.com/products/ow360",
+   "variant": "series",
+   "children_kind": "listed",
+   "fields": {
+    "name": [
+     "OW360 | Harris"
+    ],
+    "description": [
+     "Classic style gets a contemporary lift with the Harris exterior sconce. It has a traditional metal cap, vertical trim and finial with a modern white acrylic diffuser for soft yet clear light. Perfect for flanking an entryway or lining a walkway this fixture is available in a range of finishes for the perfect finishing touch."
+    ],
+    "category": [
+     "Plus Customization"
+    ],
+    "image": [
+     "https://www.cammanlighting.com/files/content/std%2dlanding/r-ow360.png",
+     "https://www.cammanlighting.com/files/content/std%2ddetail/l-ow360.png"
+    ],
+    "specs": [
+     "Dimensions & Lamping OW360-20 9.75\" A x 20\" B x 11.75\" D x 8.75\" MC Weight: 10 lbs LN LED: Nominal 35W, 1650 Delivered Lumens",
+     "Notes Plus Customizations: Alternate Diffusers: Faux Alabaster and other options available. See Resources . Contact Camman or your local Rep for additional information. Additional Notes: Mounting is to a 4 inch octagonal junction box."
+    ],
+    "spec_sheet": [
+     "https://www.cammanlighting.com/files/content/std%2dspecsheet/camman_ow360.pdf"
+    ],
+    "drawing_cad": [
+     "https://www.cammanlighting.com/files/content/std%2drevit/revit-ow360.zip"
+    ],
+    "installation": [],
+    "sku": [
+     "OW360"
+    ],
+    "children": [
+     "OW360-20"
+    ]
+   },
+   "trace": {
+    "name": [
+     "read ok"
+    ],
+    "description": [
+     "read ok"
+    ],
+    "category": [
+     "read ok"
+    ],
+    "image": [
+     "read ok"
+    ],
+    "specs": [
+     "read ok"
+    ],
+    "spec_sheet": [
+     "read ok"
+    ],
+    "drawing_cad": [
+     "read ok"
+    ],
+    "installation": [
+     "read FAIL no matching HTML value"
+    ],
+    "sku": [
+     "read ok"
+    ],
+    "children": [
+     "read ok"
+    ]
+   },
+   "spec_source": {
+    "source": "linked_spec_sheet_unproven",
+    "url": "https://www.cammanlighting.com/files/content/std%2dspecsheet/camman_ow360.pdf"
+   },
+   "family": {
+    "kind": "listed",
+    "children": [
+     {
+      "code": "",
+      "url": "OW360-20"
+     }
+    ]
+   }
+  },
+  {
+   "url": "https://www.cammanlighting.com/products/hexagon-shapes",
+   "variant": "infinilite",
+   "children_kind": "options",
+   "fields": {
+    "name": [
+     "Hexagon | Shapes"
+    ],
+    "description": [
+     "The Infinilite Shape Series blends architectural sophistication with a sleek, small-profile linear design, offering both Indirect/Direct and Direct-Only distributions. With four distinct output options, this pendant mount shape fixture delivers exceptional flexibility to create the ideal lighting solution for any environment. Shape configurations take full advantage of all available connectors, especially our unique swivel connector which can be set to any angle between 90 and 170 degrees."
+    ],
+    "category": [
+     "Camman NOW",
+     "Infinilite"
+    ],
+    "image": [
+     "https://www.cammanlighting.com/files/productcatalog/products/300/images/camman%5fshapes%5fhexagon%2d600%2epng"
+    ],
+    "specs": [
+     "Dimensions & Lamping LD Direct Output, Performance @ 4ft Section, 3500K LD400 400 Lumens per Foot | Approx. 3.75 Watts per Foot LD500 500 Lumens per Foot | Approx. 4.75 Watts per Foot LD600 600 Lumens per Foot | Approx. 6.00 Watts per Foot LD700 700 Lumens per Foot | Approx. 7.75 Watts per Foot LI Indirect Output, Performance @ 4ft Section, 3500K LI400 400 Lumens per Foot | Approx. 3.75 Watts per Foot LI500 500 Lumens per Foot | Approx. 4.75 Watts per Foot LI600 600 Lumens per Foot | Approx. 6.00 Watts per Foot LI700 700 Lumens per Foot | Approx. 7.75 Watts per Foot",
+     "Notes Construction The housing is comprised of an outer body, and three interchangeable inner components. All housing components are 6063 T5 extruded aluminum. The connectors are machined from 6061 aluminum. At each joint, precise cuts, tight tolerances and our ‘Latch & Lock’ draw-tight latch system ensure a tight, aligned fit without gaps or light leaks. Electrical State-of-the-art pixel-free LED, 90CRI, available from 2700K to 4000K. L70 lumen maintenance > 72,000 hours. Integral drivers are 0-10V Dimming to 1%, 50-60Hz, 120-277V, Power Factor > 0.95, Max THD < 20%. Internal color-coded disconnects at each joint for ease of installation & servicing. Fixtures are provided with (1) or more power feeds, comprised of 18-5 power cord, a 5” canopy and a crossbar for mounting to a 4” octagonal junction box. Lensing / Optics Direct lighting uses a high-efficiency satin lens with excellent uniformity. Indirect lighting uses a secondary batwing optic. Finishes All fixture components are finished in a premium polyester powder coat. A wide range of colors and textures are available. For maximum efficiency, all internal light-affecting components use high reflective white powder coat. Mounting Pendant-mounted using 1/32” aircraft cable, 120\" cable length. Camman provides the following hardware: Hard ceiling: A standoff for attachment to a 1/4-20 stud. Grid (suspended ceiling): A 2 inch canopy and a coupler for attachment to a 1/4-20 stud. Other mounting hardware (studs, caddy clips, etc.) not provided. If necessary, or for special mounting requirements, contact the factory. Maximum weight per 1ft section: 1.2 pounds. Warranty 5 years (electrical components retain the component manufacturer warranty)."
+    ],
+    "spec_sheet": [
+     "https://www.cammanlighting.com/files/content/infinilite/camman_infinilite_hexagon.pdf"
+    ],
+    "drawing_cad": [
+     "https://www.cammanlighting.com/files/content/std%2drevit/revit-infinilite_set.zip"
+    ],
+    "installation": [],
+    "sku": [],
+    "children": [
+     "LD",
+     "LI"
+    ]
+   },
+   "trace": {
+    "name": [
+     "read ok"
+    ],
+    "description": [
+     "read ok"
+    ],
+    "category": [
+     "read ok"
+    ],
+    "image": [
+     "read ok"
+    ],
+    "specs": [
+     "read ok"
+    ],
+    "spec_sheet": [
+     "read ok"
+    ],
+    "drawing_cad": [
+     "read ok"
+    ],
+    "installation": [
+     "read FAIL no matching HTML value"
+    ],
+    "sku": [
+     "read FAIL no matching HTML value"
+    ],
+    "children": [
+     "read ok"
+    ]
+   },
+   "spec_source": {
+    "source": "linked_spec_sheet_unproven",
+    "url": "https://www.cammanlighting.com/files/content/infinilite/camman_infinilite_hexagon.pdf"
+   },
+   "family": {
+    "kind": "options",
+    "children": [
+     {
+      "code": "",
+      "url": "LD"
+     },
+     {
+      "code": "",
+      "url": "LI"
+     }
+    ]
+   }
+  },
+  {
+   "url": "https://www.cammanlighting.com/products/infinilite-lines",
+   "variant": "infinilite",
+   "children_kind": "options",
+   "fields": {
+    "name": [
+     "Lines | Pendant"
+    ],
+    "description": [
+     "Infinilite features a pleasant, small profile linear body, available in uplight/downlight or downlight-only distributions. Four individual uplight and downlight packages make a wide range of distributions possible. Lines are available in standard 2ft, 3ft, 4ft, 6ft and 8ft sizes, and are customizable to almost any size between or in long runs."
+    ],
+    "category": [
+     "Camman NOW",
+     "Infinilite"
+    ],
+    "image": [
+     "https://www.cammanlighting.com/files/content/std%2dlanding/r-inf-lines.png",
+     "https://www.cammanlighting.com/files/content/std%2dapplication/a-inf-lines-1.png",
+     "https://www.cammanlighting.com/files/content/std%2dapplication/a-inf-lines-2.png"
+    ],
+    "specs": [
+     "Dimensions & Lamping LD Direct Output, Performance @ 4ft Section, 3500K LD400 400 Lumens per Foot | Approx. 3.75 Watts per Foot LD500 500 Lumens per Foot | Approx. 4.75 Watts per Foot LD600 600 Lumens per Foot | Approx. 6.00 Watts per Foot LD700 700 Lumens per Foot | Approx. 7.75 Watts per Foot LI Indirect Output, Performance @ 4ft Section, 3500K LI400 400 Lumens per Foot | Approx. 3.75 Watts per Foot LI500 500 Lumens per Foot | Approx. 4.75 Watts per Foot LI600 600 Lumens per Foot | Approx. 6.00 Watts per Foot LI700 700 Lumens per Foot | Approx. 7.75 Watts per Foot",
+     "Features Construction The housing is comprised of an outer body, and three interchangeable inner components. All housing components are 6063 T5 extruded aluminum. The connectors are machined from 6061 aluminum. At each joint, precise cuts, tight tolerances and our ‘Latch & Lock’ draw-tight latch system ensure a tight, aligned fit without gaps or light leaks. Electrical State-of-the-art pixel-free LED, 90CRI, available from 2700K to 4000K. L70 lumen maintenance > 72,000 hours. Integral drivers are 0-10V Dimming to 1%, 50-60Hz, 120-277V, Power Factor > 0.95, Max THD < 20%. Internal color-coded disconnects at each joint for ease of installation & servicing. Fixtures are provided with (1) or more power feeds, comprised of 18-5 power cord, a 5” canopy and a crossbar for mounting to a 4” octagonal junction box. Lensing / Optics Direct lighting uses a high-efficiency satin lens with excellent uniformity. Indirect lighting uses a secondary batwing optic. Finishes All fixture components are finished in a premium polyester powder coat. A wide range of colors and textures are available. For maximum efficiency, all internal light-affecting components use high reflective white powder coat. Mounting Pendant-mounted using 1/32” aircraft cable, 120\" cable length. Camman provides the following hardware: Hard ceiling: A standoff for attachment to a 1/4-20 stud. Grid (suspended ceiling): A 2 inch canopy and a coupler for attachment to a 1/4-20 stud. Other mounting hardware (studs, caddy clips, etc.) not provided. If necessary, or for special mounting requirements, contact the factory. Maximum weight per 1ft section: 1.2 pounds. Warranty 5 years (electrical components retain the component manufacturer warranty)."
+    ],
+    "spec_sheet": [
+     "https://www.cammanlighting.com/files/content/infinilite/camman_infinilite_pendant-line.pdf"
+    ],
+    "drawing_cad": [
+     "https://www.cammanlighting.com/files/content/std%2drevit/revit-infinilite_set.zip"
+    ],
+    "installation": [],
+    "sku": [],
+    "children": [
+     "LD",
+     "LI"
+    ]
+   },
+   "trace": {
+    "name": [
+     "read ok"
+    ],
+    "description": [
+     "read ok"
+    ],
+    "category": [
+     "read ok"
+    ],
+    "image": [
+     "read ok"
+    ],
+    "specs": [
+     "read ok"
+    ],
+    "spec_sheet": [
+     "read ok"
+    ],
+    "drawing_cad": [
+     "read ok"
+    ],
+    "installation": [
+     "read FAIL no matching HTML value"
+    ],
+    "sku": [
+     "read FAIL no matching HTML value"
+    ],
+    "children": [
+     "read ok"
+    ]
+   },
+   "spec_source": {
+    "source": "linked_spec_sheet_unproven",
+    "url": "https://www.cammanlighting.com/files/content/infinilite/camman_infinilite_pendant-line.pdf"
+   },
+   "family": {
+    "kind": "options",
+    "children": [
+     {
+      "code": "",
+      "url": "LD"
+     },
+     {
+      "code": "",
+      "url": "LI"
+     }
+    ]
+   }
+  }
+ ]
+}

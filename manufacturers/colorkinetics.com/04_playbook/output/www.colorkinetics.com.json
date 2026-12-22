@@ -1,0 +1,452 @@
+{
+  "site": "https://www.colorkinetics.com",
+  "learned": "2026-12-11, Claude agent: browser walk (rung 2) of ColorBlast Powercore gen4 RGBA, Antumbra iColor Keypad Effect Manager, Data Receiver IntelliPower; 51 main + 41 iframe pages captured and replayed from cache. Knack field keys: field_1389/2592/3801 luminaire Item Number, field_5604 component/accessory Item Number, field_2038 spec sheet, 7099 summary, 7100 guide, 7107 commissioning, 7110 install, 7047 Revit, 7352-7354 drawings.",
+  "navigation": {
+    "start": [
+      "https://www.colorkinetics.com/global/products"
+    ],
+    "product_links": {
+      "do": "read",
+      "css": "a[href*='/global/products/']",
+      "attr": "href",
+      "all": true
+    },
+    "instructions": "Sitemap https://www.colorkinetics.com/sitemap-color-kinetics-en_AA-web-index.xml lists /global/products/<category>/<item>. Product overview is a JS filter list.",
+    "not_products": [
+      "/product-overview",
+      "/navigator",
+      "/application",
+      "/environment",
+      "/technology",
+      "/discontinued-products",
+      "/accessories",
+      "/system-components"
+    ]
+  },
+  "variants": [
+    {
+      "name": "component",
+      "match": {
+        "url": "/global/products/(controllers|pds)/"
+      },
+      "fields": {
+        "snippet": {
+          "steps": [
+            {
+              "do": "read",
+              "css": "iframe[src*='/snippets/']",
+              "attr": "src"
+            }
+          ],
+          "instructions": "Rendered page only: the iframe under \"Product Summary and Specification Sheets\" loads www.docs.colorkinetics.com/snippets/<item>.html, which holds specs, item numbers and documents. Its host returns 403 to plain HTTP: capture it from the page's frame in the browser.",
+          "not_available_when": "some pages render no iframe (e.g. vaya/flood-hp-g4, pds/cm160-ck2): content-light or discontinued pages"
+        },
+        "name": {
+          "steps": [
+            {
+              "do": "read",
+              "css": "h1"
+            }
+          ],
+          "instructions": "Main page h1 (e.g. \"ColorBlast Powercore gen4, RGBA\"). The iframe's h1 is a section label: ignore it."
+        },
+        "category": {
+          "steps": [
+            {
+              "do": "read",
+              "css": ".n07-generic-breadcrumb a",
+              "all": true
+            }
+          ],
+          "instructions": "Breadcrumb Home > Products > <category>. Each crumb is doubled; drop Home/Products/'...'."
+        },
+        "image": {
+          "steps": [
+            {
+              "do": "read",
+              "css": "meta[property='og:image']",
+              "attr": "content"
+            }
+          ],
+          "instructions": "og:image: product photo under /b-dam/color-kinetics/products/<item>/. Record URL only."
+        },
+        "lifecycle": {
+          "steps": [
+            {
+              "do": "read",
+              "css": "h2",
+              "text": "^DISCONTINUED$",
+              "optional": true
+            }
+          ],
+          "instructions": "h2 \"DISCONTINUED\" right under the h1 = discontinued; absent = current.",
+          "not_available_when": "current products"
+        },
+        "sku": {
+          "steps": [
+            {
+              "do": "read",
+              "css": "meta[name='sku']",
+              "optional": true
+            }
+          ],
+          "instructions": "No single orderable code: the page is a series. Item Numbers (NNN-NNNNNN-NN) are rows in the iframe tables: see children.",
+          "not_available_when": "always: sku_kind series"
+        },
+        "specs": {
+          "steps": [
+            {
+              "do": "goto",
+              "from_field": "snippet"
+            },
+            {
+              "do": "read",
+              "css": ".kn-detail",
+              "all": true
+            }
+          ],
+          "instructions": "Iframe top block: label/value rows (Beam Angles, Lumens, Input Voltage, Power Consumption, Environment, Approbations, Warranty ...)."
+        },
+        "spec_sheet": {
+          "steps": [
+            {
+              "do": "goto",
+              "from_field": "snippet"
+            },
+            {
+              "do": "read",
+              "css": "td[data-field-key='field_2038'] a[href], .field_7394 a[href], td[data-field-key='field_7099'] a[href], td[data-field-key='field_2048'] a[href], td[data-field-key='field_8945'] a[href]",
+              "attr": "href",
+              "all": true
+            }
+          ],
+          "instructions": "Iframe: \"Download Product Summary\" (/prodsummary/<name>.pdf, family sheet) and per-variant \"Specification Sheet\" column links (/specsheets/...pdf, http://). Record only. Also 'White Light Specification Sheets' (field_2048, same row as the Item Number) and keypad 'PDF Download' (field_8945). Controller/PDS own datasheets sit in the 'Accessories' column (field_7033) mixed with accessory sheets: not read.",
+          "not_available_when": "no iframe or no Specification Sheet column (some controllers)"
+        },
+        "installation": {
+          "steps": [
+            {
+              "do": "goto",
+              "from_field": "snippet"
+            },
+            {
+              "do": "read",
+              "css": "td[data-field-key='field_7110'] a[href]",
+              "attr": "href",
+              "all": true
+            }
+          ],
+          "instructions": "Iframe Downloads > Documentation: the bullet list of \"... Installation Instructions\".",
+          "not_available_when": "no Documentation table"
+        },
+        "manual": {
+          "steps": [
+            {
+              "do": "goto",
+              "from_field": "snippet"
+            },
+            {
+              "do": "read",
+              "css": "td[data-field-key='field_7107'] a[href]",
+              "attr": "href",
+              "all": true
+            }
+          ],
+          "instructions": "Iframe Documentation: commissioning / user guide column (often the generic QuickPlay Pro 2 Commissioning Guide).",
+          "not_available_when": "no Documentation table"
+        },
+        "drawing_cad": {
+          "steps": [
+            {
+              "do": "goto",
+              "from_field": "snippet"
+            },
+            {
+              "do": "read",
+              "css": "td[data-field-key='field_7047'] a[href], td[data-field-key='field_7352'] a[href], td[data-field-key='field_7353'] a[href], td[data-field-key='field_7354'] a[href]",
+              "attr": "href",
+              "all": true
+            }
+          ],
+          "instructions": "Iframe: \"Revit Files\" and \"Drawings\" (PDF / DXF / DWG columns). Links only, never open.",
+          "not_available_when": "no Drawings/Revit tables"
+        },
+        "certificate": {
+          "steps": [
+            {
+              "do": "goto",
+              "from_field": "snippet"
+            },
+            {
+              "do": "read",
+              "css": ".kn-detail",
+              "text": "Approbations",
+              "optional": true
+            }
+          ],
+          "instructions": "No certificate files; approvals are the spec row \"Approbations\" (UL/cUL, CE ...).",
+          "not_available_when": "always (no certificate documents)"
+        },
+        "sds": {
+          "steps": [
+            {
+              "do": "read",
+              "css": "a[href*='sds' i]",
+              "attr": "href",
+              "optional": true
+            }
+          ],
+          "instructions": "Not published.",
+          "not_available_when": "not seen on 41 iframe pages"
+        },
+        "catalog": {
+          "steps": [
+            {
+              "do": "goto",
+              "from_field": "snippet"
+            },
+            {
+              "do": "read",
+              "css": "td[data-field-key='field_7100'] a[href]",
+              "attr": "href",
+              "all": true
+            }
+          ],
+          "instructions": "Iframe Documentation: \"Product Guide\" column (brand-wide guide: furniture).",
+          "not_available_when": "no Documentation table"
+        },
+        "children": {
+          "steps": [
+            {
+              "do": "goto",
+              "from_field": "snippet"
+            },
+            {
+              "do": "read",
+              "css": "td[data-field-key='field_5604'] span, td[data-field-key='field_1389'] span",
+              "all": true,
+              "extract": "(\\d{3}-\\d{6}-\\d{2})"
+            }
+          ],
+          "instructions": "Controllers / power-data supplies: iframe table \"Item Number | 12NC\" lists the product's own item numbers (field_5604). Later \"PDF Download\" tables are accessories.",
+          "pitfalls": [
+            "accessory rows use the same field_5604"
+          ],
+          "not_available_when": "software pages (no item number)"
+        }
+      }
+    },
+    {
+      "name": "luminaire",
+      "match": {
+        "url": "/global/products/[^/]+/[^/]+$"
+      },
+      "fields": {
+        "snippet": {
+          "steps": [
+            {
+              "do": "read",
+              "css": "iframe[src*='/snippets/']",
+              "attr": "src"
+            }
+          ],
+          "instructions": "Rendered page only: the iframe under \"Product Summary and Specification Sheets\" loads www.docs.colorkinetics.com/snippets/<item>.html, which holds specs, item numbers and documents. Its host returns 403 to plain HTTP: capture it from the page's frame in the browser.",
+          "not_available_when": "some pages render no iframe (e.g. vaya/flood-hp-g4, pds/cm160-ck2): content-light or discontinued pages"
+        },
+        "name": {
+          "steps": [
+            {
+              "do": "read",
+              "css": "h1"
+            }
+          ],
+          "instructions": "Main page h1 (e.g. \"ColorBlast Powercore gen4, RGBA\"). The iframe's h1 is a section label: ignore it."
+        },
+        "category": {
+          "steps": [
+            {
+              "do": "read",
+              "css": ".n07-generic-breadcrumb a",
+              "all": true
+            }
+          ],
+          "instructions": "Breadcrumb Home > Products > <category>. Each crumb is doubled; drop Home/Products/'...'."
+        },
+        "image": {
+          "steps": [
+            {
+              "do": "read",
+              "css": "meta[property='og:image']",
+              "attr": "content"
+            }
+          ],
+          "instructions": "og:image: product photo under /b-dam/color-kinetics/products/<item>/. Record URL only."
+        },
+        "lifecycle": {
+          "steps": [
+            {
+              "do": "read",
+              "css": "h2",
+              "text": "^DISCONTINUED$",
+              "optional": true
+            }
+          ],
+          "instructions": "h2 \"DISCONTINUED\" right under the h1 = discontinued; absent = current.",
+          "not_available_when": "current products"
+        },
+        "sku": {
+          "steps": [
+            {
+              "do": "read",
+              "css": "meta[name='sku']",
+              "optional": true
+            }
+          ],
+          "instructions": "No single orderable code: the page is a series. Item Numbers (NNN-NNNNNN-NN) are rows in the iframe tables: see children.",
+          "not_available_when": "always: sku_kind series"
+        },
+        "specs": {
+          "steps": [
+            {
+              "do": "goto",
+              "from_field": "snippet"
+            },
+            {
+              "do": "read",
+              "css": ".kn-detail",
+              "all": true
+            }
+          ],
+          "instructions": "Iframe top block: label/value rows (Beam Angles, Lumens, Input Voltage, Power Consumption, Environment, Approbations, Warranty ...)."
+        },
+        "spec_sheet": {
+          "steps": [
+            {
+              "do": "goto",
+              "from_field": "snippet"
+            },
+            {
+              "do": "read",
+              "css": "td[data-field-key='field_2038'] a[href], .field_7394 a[href], td[data-field-key='field_7099'] a[href], td[data-field-key='field_2048'] a[href], td[data-field-key='field_8945'] a[href]",
+              "attr": "href",
+              "all": true
+            }
+          ],
+          "instructions": "Iframe: \"Download Product Summary\" (/prodsummary/<name>.pdf, family sheet) and per-variant \"Specification Sheet\" column links (/specsheets/...pdf, http://). Record only. Also 'White Light Specification Sheets' (field_2048, same row as the Item Number) and keypad 'PDF Download' (field_8945). Controller/PDS own datasheets sit in the 'Accessories' column (field_7033) mixed with accessory sheets: not read.",
+          "not_available_when": "no iframe or no Specification Sheet column (some controllers)"
+        },
+        "installation": {
+          "steps": [
+            {
+              "do": "goto",
+              "from_field": "snippet"
+            },
+            {
+              "do": "read",
+              "css": "td[data-field-key='field_7110'] a[href]",
+              "attr": "href",
+              "all": true
+            }
+          ],
+          "instructions": "Iframe Downloads > Documentation: the bullet list of \"... Installation Instructions\".",
+          "not_available_when": "no Documentation table"
+        },
+        "manual": {
+          "steps": [
+            {
+              "do": "goto",
+              "from_field": "snippet"
+            },
+            {
+              "do": "read",
+              "css": "td[data-field-key='field_7107'] a[href]",
+              "attr": "href",
+              "all": true
+            }
+          ],
+          "instructions": "Iframe Documentation: commissioning / user guide column (often the generic QuickPlay Pro 2 Commissioning Guide).",
+          "not_available_when": "no Documentation table"
+        },
+        "drawing_cad": {
+          "steps": [
+            {
+              "do": "goto",
+              "from_field": "snippet"
+            },
+            {
+              "do": "read",
+              "css": "td[data-field-key='field_7047'] a[href], td[data-field-key='field_7352'] a[href], td[data-field-key='field_7353'] a[href], td[data-field-key='field_7354'] a[href]",
+              "attr": "href",
+              "all": true
+            }
+          ],
+          "instructions": "Iframe: \"Revit Files\" and \"Drawings\" (PDF / DXF / DWG columns). Links only, never open.",
+          "not_available_when": "no Drawings/Revit tables"
+        },
+        "certificate": {
+          "steps": [
+            {
+              "do": "goto",
+              "from_field": "snippet"
+            },
+            {
+              "do": "read",
+              "css": ".kn-detail",
+              "text": "Approbations",
+              "optional": true
+            }
+          ],
+          "instructions": "No certificate files; approvals are the spec row \"Approbations\" (UL/cUL, CE ...).",
+          "not_available_when": "always (no certificate documents)"
+        },
+        "sds": {
+          "steps": [
+            {
+              "do": "read",
+              "css": "a[href*='sds' i]",
+              "attr": "href",
+              "optional": true
+            }
+          ],
+          "instructions": "Not published.",
+          "not_available_when": "not seen on 41 iframe pages"
+        },
+        "catalog": {
+          "steps": [
+            {
+              "do": "goto",
+              "from_field": "snippet"
+            },
+            {
+              "do": "read",
+              "css": "td[data-field-key='field_7100'] a[href]",
+              "attr": "href",
+              "all": true
+            }
+          ],
+          "instructions": "Iframe Documentation: \"Product Guide\" column (brand-wide guide: furniture).",
+          "not_available_when": "no Documentation table"
+        },
+        "children": {
+          "steps": [
+            {
+              "do": "goto",
+              "from_field": "snippet"
+            },
+            {
+              "do": "read",
+              "css": "td[data-field-key='field_1389'] span, td[data-field-key='field_2592'] span, td[data-field-key='field_3801'] span",
+              "all": true,
+              "extract": "(\\d{3}-\\d{6}-\\d{2})"
+            }
+          ],
+          "instructions": "Iframe \"Luminaire Specification Sheets\": table \"Specification Sheet | Item Number | 12NC\" (one row per variant: voltage, beam, housing, approval). Ignore \"Accessory Specification Sheets\" tables (Power/Data Supplies, Accessories).",
+          "pitfalls": [
+            "accessory tables (field_5604) are not children"
+          ],
+          "not_available_when": "no iframe"
+        }
+      }
+    }
+  ]
+}

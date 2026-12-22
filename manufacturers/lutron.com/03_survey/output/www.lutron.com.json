@@ -1,0 +1,484 @@
+{
+  "site": "https://www.lutron.com",
+  "surveyed": "2026-12-10",
+  "sample_size": 30,
+  "fetch_failures": {},
+  "product_url_marker": "/en/",
+  "page_kinds": {
+    "product": 30
+  },
+  "not_product_pages": {},
+  "family_pages": {
+    "count": 0,
+    "of": 30,
+    "examples": {}
+  },
+  "page_type": "server_html",
+  "document_sections_seen": [
+    "Specifications &amp; Documents",
+    "Installation &amp; Tools",
+    "Manual"
+  ],
+  "site_furniture_documents": [],
+  "fields": {
+    "sku": {
+      "routes": [
+        {
+          "type": "json_ld",
+          "how": "Product.sku",
+          "proof": "30/30",
+          "status": "proven",
+          "examples": [
+            {
+              "page": "https://www.lutron.com/us/en/control/dimmers-switches/ariadni-dimmers?sku=aycl-153p-al",
+              "value": "AYCL-153P-AL"
+            },
+            {
+              "page": "https://www.lutron.com/us/en/controls/fan-controls/sunnata-fan-controls?sku=st-fsq-n-bi",
+              "value": "ST-FSQ-N-BI"
+            },
+            {
+              "page": "https://www.lutron.com/us/en/lighting/downlights/d2-new-construction?sku=d2-fs-ad-rdfb",
+              "value": "D2-FS-AD-RDFB"
+            }
+          ]
+        },
+        {
+          "type": "page_state",
+          "how": "embedded JSON key \"sku\"",
+          "proof": "25/30",
+          "status": "partial",
+          "examples": [
+            {
+              "page": "https://www.lutron.com/us/en/control/dimmers-switches/ariadni-dimmers?sku=aycl-153p-al",
+              "value": "AYCL-153P-AL"
+            },
+            {
+              "page": "https://www.lutron.com/us/en/controls/fan-controls/sunnata-fan-controls?sku=st-fsq-n-bi",
+              "value": "ST-FSQ-N-BI"
+            },
+            {
+              "page": "https://www.lutron.com/us/en/lighting/downlights/d2-new-construction?sku=d2-fs-ad-rdfb",
+              "value": "D2-FS-AD-RDFB"
+            }
+          ]
+        }
+      ],
+      "coverage": "30/30",
+      "status": "proven",
+      "browser_instructions": "Under the H1 the page prints \"Model # <code>\" (controls: dimmers, switches, fan controls, e.g. Model # AYCL-153P-AL). Keypads and Ketra/Lumaris fixtures print the code in the page title in [brackets] or only in JSON-LD Product.sku; read JSON-LD Product.sku (uppercase).",
+      "verify": "equals the code printed on the page heading or spec table, not a page id",
+      "pitfalls": [
+        "window-treatments pages (shades, drapery, blinds; 79/2,439 URLs, 7/30 in sample) have no part code: JSON-LD Product.sku is the configuration slug, e.g. sivoia-wired-117-roman-shades; keep it as page id, flag as not a part code",
+        "URL ?sku= slug can differ from the code: s30-downlight-trim?sku=s30-fx has Product.sku UN-S30A-TM5K; the page code wins",
+        "embedded JSON \"sku\" is the lowercase slug (aycl-153p-al), not the printed code; do not use it"
+      ],
+      "not_available_when": "window-treatments (configured, quote-only): no part code on the page"
+    },
+    "name": {
+      "routes": [
+        {
+          "type": "json_ld",
+          "how": "Product.name",
+          "proof": "30/30",
+          "status": "proven",
+          "examples": [
+            {
+              "page": "https://www.lutron.com/us/en/control/dimmers-switches/ariadni-dimmers?sku=aycl-153p-al",
+              "value": "Ariadni / Toggler LED+ Dimmer Switch - [AYCL-153P-AL], 150W LED, Single Pole / 3-Way, LED+ | 150W"
+            },
+            {
+              "page": "https://www.lutron.com/us/en/controls/fan-controls/sunnata-fan-controls?sku=st-fsq-n-bi",
+              "value": "Sunnata Fan Control - [ST-FSQ-BI], [BISCUIT]"
+            },
+            {
+              "page": "https://www.lutron.com/us/en/lighting/downlights/d2-new-construction?sku=d2-fs-ad-rdfb",
+              "value": "Ketra D2 Recessed LED Downlight - 2-inch Adjustable"
+            }
+          ]
+        },
+        {
+          "type": "css",
+          "how": "h1",
+          "proof": "30/30",
+          "status": "proven",
+          "examples": [
+            {
+              "page": "https://www.lutron.com/us/en/control/dimmers-switches/ariadni-dimmers?sku=aycl-153p-al",
+              "value": "Ariadni/Toggler LED+ Dimmer"
+            },
+            {
+              "page": "https://www.lutron.com/us/en/controls/fan-controls/sunnata-fan-controls?sku=st-fsq-n-bi",
+              "value": "Sunnata Touch Fan Control"
+            },
+            {
+              "page": "https://www.lutron.com/us/en/lighting/downlights/d2-new-construction?sku=d2-fs-ad-rdfb",
+              "value": "Ketra D2 Adjustable New Construction Downlight – 2” Aperture"
+            }
+          ]
+        }
+      ],
+      "coverage": "30/30",
+      "status": "proven",
+      "browser_instructions": "",
+      "verify": "value present and belongs to this product",
+      "pitfalls": [
+        "JSON-LD Product.name carries code and options (\"Ariadni / Toggler LED+ Dimmer Switch - [AYCL-153P-AL], 150W LED...\"); h1 is the short family name (\"Ariadni/Toggler LED+ Dimmer\")"
+      ],
+      "not_available_when": ""
+    },
+    "category": {
+      "routes": [],
+      "coverage": "0/30",
+      "status": "not_published",
+      "browser_instructions": "",
+      "verify": "the page breadcrumb, without Home/Products",
+      "pitfalls": [],
+      "not_available_when": "no breadcrumb or JSON-LD category on the page (0/30); the sitemap path segment (e.g. control/dimmers-switches) is the only grouping, an observation not a field"
+    },
+    "image": {
+      "routes": [
+        {
+          "type": "json_ld",
+          "how": "Product.image",
+          "proof": "30/30",
+          "status": "proven",
+          "examples": [
+            {
+              "page": "https://www.lutron.com/us/en/control/dimmers-switches/ariadni-dimmers?sku=aycl-153p-al",
+              "value": "…"
+            },
+            {
+              "page": "https://www.lutron.com/us/en/controls/fan-controls/sunnata-fan-controls?sku=st-fsq-n-bi",
+              "value": "…"
+            },
+            {
+              "page": "https://www.lutron.com/us/en/lighting/downlights/d2-new-construction?sku=d2-fs-ad-rdfb",
+              "value": "…"
+            }
+          ]
+        },
+        {
+          "type": "css",
+          "how": "meta[property=\"og:image\"]@content",
+          "proof": "30/30",
+          "status": "proven",
+          "examples": [
+            {
+              "page": "https://www.lutron.com/us/en/control/dimmers-switches/ariadni-dimmers?sku=aycl-153p-al",
+              "value": "…"
+            },
+            {
+              "page": "https://www.lutron.com/us/en/controls/fan-controls/sunnata-fan-controls?sku=st-fsq-n-bi",
+              "value": "…"
+            },
+            {
+              "page": "https://www.lutron.com/us/en/lighting/downlights/d2-new-construction?sku=d2-fs-ad-rdfb",
+              "value": "…"
+            }
+          ]
+        }
+      ],
+      "coverage": "30/30",
+      "status": "proven",
+      "browser_instructions": "",
+      "verify": "a product photo URL, not a logo or placeholder",
+      "pitfalls": [],
+      "not_available_when": ""
+    },
+    "specs": {
+      "routes": [
+        {
+          "type": "css",
+          "how": "div.tabular-view__value-cell (label, value)",
+          "proof": "23/30",
+          "status": "partial",
+          "examples": [
+            {
+              "page": "https://www.lutron.com/us/en/control/dimmers-switches/ariadni-dimmers?sku=aycl-153p-al",
+              "value": "9 rows"
+            },
+            {
+              "page": "https://www.lutron.com/us/en/controls/fan-controls/sunnata-fan-controls?sku=st-fsq-n-bi",
+              "value": "9 rows"
+            },
+            {
+              "page": "https://www.lutron.com/us/en/lighting/downlights/d2-new-construction?sku=d2-fs-ad-rdfb",
+              "value": "14 rows"
+            }
+          ]
+        },
+        {
+          "type": "css",
+          "how": "div.tabular-view__value (label, value)",
+          "proof": "2/30",
+          "status": "partial",
+          "examples": [
+            {
+              "page": "https://www.lutron.com/us/en/control/dimmers-switches/diva-dimmers?sku=dv-pro-bl",
+              "value": "7 rows"
+            },
+            {
+              "page": "https://www.lutron.com/us/en/control/dimmers-switches/maestro-dual-controls?sku=macl-l3s25-al",
+              "value": "9 rows"
+            }
+          ]
+        },
+        {
+          "type": "css",
+          "how": "div.tabular-view__row (label, value)",
+          "proof": "1/30",
+          "status": "partial",
+          "examples": [
+            {
+              "page": "https://www.lutron.com/us/en/window-treatments/drapery/palladiom-drapery?sku=palladiom-pinchpleat-straight-d105-nopts-drapery",
+              "value": "6 rows"
+            }
+          ]
+        }
+      ],
+      "coverage": "23/30",
+      "status": "partial",
+      "browser_instructions": "Open the \"Specifications & Documents\" tab under \"Product Details\" (static HTML already holds it). Each row is div.tabular-view__row with a label cell and a value cell (div.tabular-view__value-cell); all 30 sample pages have 9-21 rows. The survey split the rows over 3 selectors (23+2+1/30); div.tabular-view__row (label, value) reads every page.",
+      "verify": "value present and belongs to this product",
+      "pitfalls": [],
+      "not_available_when": "none seen in 30"
+    },
+    "spec_sheet": {
+      "routes": [
+        {
+          "type": "css",
+          "how": "a[href*=\"/documents/\"]",
+          "proof": "30/30",
+          "status": "proven",
+          "examples": [
+            {
+              "page": "https://www.lutron.com/us/en/control/dimmers-switches/ariadni-dimmers?sku=aycl-153p-al",
+              "value": "https://assets.lutron.com/a/documents/369686.pdf"
+            },
+            {
+              "page": "https://www.lutron.com/us/en/controls/fan-controls/sunnata-fan-controls?sku=st-fsq-n-bi",
+              "value": "https://assets.lutron.com/a/documents/3691167_eng.pdf"
+            },
+            {
+              "page": "https://www.lutron.com/us/en/lighting/downlights/d2-new-construction?sku=d2-fs-ad-rdfb",
+              "value": "https://assets.lutron.com/a/documents/3663022_d2_ketra_adjustable.pdf"
+            }
+          ],
+          "label_variants": [
+            "Open link for See the Spec Sheet",
+            "Open Spec Sheet document",
+            "Open CSI Spec Non-Gov",
+            "Open CSI Spec Gov",
+            "Open link for Read the Spec Sheet"
+          ]
+        }
+      ],
+      "coverage": "30/30",
+      "status": "proven",
+      "browser_instructions": "",
+      "verify": "the PDF prints this product's code on a row with ratings (spec_resolve matcher); a family sheet must list this code",
+      "pitfalls": [],
+      "not_available_when": ""
+    },
+    "installation": {
+      "routes": [
+        {
+          "type": "css",
+          "how": "a[href*=\"/documents/\"]",
+          "proof": "19/30",
+          "status": "partial",
+          "examples": [
+            {
+              "page": "https://www.lutron.com/us/en/control/dimmers-switches/ariadni-dimmers?sku=aycl-153p-al",
+              "value": "https://assets.lutron.com/a/documents/0301870.pdf"
+            },
+            {
+              "page": "https://www.lutron.com/us/en/lighting/downlights/d2-new-construction?sku=d2-fs-ad-rdfb",
+              "value": "https://assets.lutron.com/a/documents/3663029_eng.pdf"
+            },
+            {
+              "page": "https://www.lutron.com/us/en/control/dimmers-switches/claro-switch?sku=ca-1ps-al",
+              "value": "https://assets.lutron.com/a/documents/0301637.pdf"
+            }
+          ],
+          "label_variants": [
+            "Open link for Find Installation Guide",
+            "Open Install Guide document",
+            "Open link for Read the Installation Guide",
+            "Open link for View the Installation Guide"
+          ]
+        }
+      ],
+      "coverage": "19/30",
+      "status": "partial",
+      "browser_instructions": "Section \"Specifications & Documents\" / \"Installation & Tools\": document links a[href*=\"/documents/\"] with aria-label \"Open Install Guide document\" or card \"Open link for Find Installation Guide\".",
+      "verify": "value present and belongs to this product",
+      "pitfalls": [],
+      "not_available_when": "11/30 pages list no installation document (window treatments, some keypads)"
+    },
+    "manual": {
+      "routes": [],
+      "coverage": "0/30",
+      "status": "not_published",
+      "browser_instructions": "",
+      "verify": "value present and belongs to this product",
+      "pitfalls": [],
+      "not_available_when": "\"Manual\" section heading seen on some pages but holds installation/user guides already routed under installation; no separate manual link proven (0/30)"
+    },
+    "drawing_cad": {
+      "routes": [
+        {
+          "type": "css",
+          "how": "a[href*=\"/documents/\"]",
+          "proof": "7/30",
+          "status": "partial",
+          "examples": [
+            {
+              "page": "https://www.lutron.com/us/en/lighting/downlights/d2-new-construction?sku=d2-fs-ad-rdfb",
+              "value": "https://assets.lutron.com/a/documents/lutron_cad_homeworks_ivalo_by_zentek_v2.zip"
+            },
+            {
+              "page": "https://www.lutron.com/us/en/lighting/downlights/d3-new-construction?sku=d3-ad-rd",
+              "value": "https://assets.lutron.com/a/documents/D3_CAD-1-1.zip"
+            },
+            {
+              "page": "https://www.lutron.com/us/en/lighting/downlights/d4r-remodeler?sku=d4r-fx-rd",
+              "value": "https://assets.lutron.com/a/documents/d4r-retrofit-downlight-cad-detail-drawings--(2).zip"
+            }
+          ],
+          "label_variants": [
+            "Open CAD File document",
+            "Open BIM document",
+            "Open IES File document"
+          ]
+        }
+      ],
+      "coverage": "7/30",
+      "status": "partial",
+      "browser_instructions": "",
+      "verify": "value present and belongs to this product",
+      "pitfalls": [],
+      "not_available_when": "only Ketra/Lumaris fixtures (lighting/*) link CAD ZIPs (7/30); controls and window treatments publish none on the page. Links only, never download the ZIP"
+    },
+    "certificate": {
+      "routes": [],
+      "coverage": "0/30",
+      "status": "not_published",
+      "browser_instructions": "",
+      "verify": "value present and belongs to this product",
+      "pitfalls": [],
+      "not_available_when": "no certificates on product pages (0/30)"
+    },
+    "sds": {
+      "routes": [],
+      "coverage": "0/30",
+      "status": "not_published",
+      "browser_instructions": "",
+      "verify": "value present and belongs to this product",
+      "pitfalls": [],
+      "not_available_when": "no SDS on product pages (0/30)"
+    },
+    "catalog": {
+      "routes": [
+        {
+          "type": "css",
+          "how": "a[href*=\"/documents/\"]",
+          "proof": "4/30",
+          "status": "partial",
+          "examples": [
+            {
+              "page": "https://www.lutron.com/us/en/window-treatments/blinds/sivoia-horizontal-sheer-blinds?sku=sivoia-fabric-wrapped-wired-2-horizontal-sheer-blinds",
+              "value": "https://assets.lutron.com/a/documents/367-2457.pdf"
+            },
+            {
+              "page": "https://www.lutron.com/us/en/window-treatments/drapery/alena-drapery?sku=alena-pinchpleat-straight-d105-cci-pts-drapery",
+              "value": "https://assets.lutron.com/a/documents/3672560_alena_pull-to-start_drapery_sellsheet.pdf"
+            },
+            {
+              "page": "https://www.lutron.com/us/en/window-treatments/shades/palladiom-roller-shades?sku=palladiom-wire-free-roller-shades",
+              "value": "https://assets.lutron.com/a/documents/palladiom_wire_free_shading_system_sell_sheet.pdf"
+            }
+          ],
+          "label_variants": [
+            "Open link for Explore the Brochure",
+            "Open link for Use the Selection Guide",
+            "Open Brochure/Sell Sheet document",
+            "Open link for Explore Residential Shades Brochure"
+          ]
+        }
+      ],
+      "coverage": "4/30",
+      "status": "partial",
+      "browser_instructions": "",
+      "verify": "value present and belongs to this product",
+      "pitfalls": [],
+      "not_available_when": "sell sheets on window-treatments pages only (4/30)"
+    },
+    "lifecycle": {
+      "routes": [],
+      "coverage": "0/30",
+      "status": "not_published",
+      "browser_instructions": "",
+      "verify": "value present and belongs to this product",
+      "pitfalls": [],
+      "not_available_when": "no lifecycle/discontinued marker in sample (0/30); only \"Availability varies by country.\" boilerplate"
+    },
+    "children": {
+      "routes": [],
+      "coverage": "0/30",
+      "status": "not_published",
+      "browser_instructions": "",
+      "verify": "every child code has its own row/page (family_explode)",
+      "pitfalls": [],
+      "not_available_when": "each ?sku= URL is one variant; the family is the URL path without ?sku (56 families). CONFIGURE selectors (Select Finish / Colors, Control Technology) switch to sibling ?sku= URLs that are all in the sitemap: children_kind variants, parent = path. No family table on page"
+    },
+    "etim": {
+      "routes": [],
+      "coverage": "0/30",
+      "status": "not_published",
+      "browser_instructions": "",
+      "verify": "value present and belongs to this product",
+      "pitfalls": [],
+      "not_available_when": "no ETIM code on pages (0/30)"
+    }
+  },
+  "rules": [
+    "Never compose or guess a URL: every value comes from a listed route or the browser instructions.",
+    "A route below 90% of the sample is partial: try the next route, then the browser instructions, then record not_available_when."
+  ],
+  "sample_urls": [
+    "https://www.lutron.com/us/en/control/dimmers-switches/ariadni-dimmers?sku=aycl-153p-al",
+    "https://www.lutron.com/us/en/controls/fan-controls/sunnata-fan-controls?sku=st-fsq-n-bi",
+    "https://www.lutron.com/us/en/lighting/downlights/d2-new-construction?sku=d2-fs-ad-rdfb",
+    "https://www.lutron.com/us/en/window-treatments/blinds/sivoia-horizontal-sheer-blinds?sku=sivoia-fabric-wrapped-wired-2-horizontal-sheer-blinds",
+    "https://www.lutron.com/us/en/control/dimmers-switches/claro-switch?sku=ca-1ps-al",
+    "https://www.lutron.com/us/en/controls/keypads-remotes/alisse?sku=hw-qs-b-r1-ab",
+    "https://www.lutron.com/us/en/lighting/downlights/d3-new-construction?sku=d3-ad-rd",
+    "https://www.lutron.com/us/en/window-treatments/blinds/wood-blinds?sku=sivoia-no-top-independent-mlt-wood-blinds",
+    "https://www.lutron.com/us/en/control/dimmers-switches/diva-dimmers?sku=dv-pro-bl",
+    "https://www.lutron.com/us/en/controls/keypads-remotes/architrave?sku=hqwa-kp5-dn-au",
+    "https://www.lutron.com/us/en/lighting/downlights/d4r-remodeler?sku=d4r-fx-rd",
+    "https://www.lutron.com/us/en/window-treatments/drapery/alena-drapery?sku=alena-pinchpleat-straight-d105-cci-pts-drapery",
+    "https://www.lutron.com/us/en/control/dimmers-switches/lumea-dimmers?sku=lecl-153ph-iv",
+    "https://www.lutron.com/us/en/controls/keypads-remotes/athena-touch-screen?sku=q-touch5-wh",
+    "https://www.lutron.com/us/en/lighting/downlights/lumaris-downlights-4?sku=cd4-wh-tw",
+    "https://www.lutron.com/us/en/window-treatments/drapery/palladiom-drapery?sku=palladiom-pinchpleat-straight-d105-nopts-drapery",
+    "https://www.lutron.com/us/en/control/dimmers-switches/maestro-dimmers?sku=hqa-rd-al",
+    "https://www.lutron.com/us/en/controls/keypads-remotes/aviena?sku=hw-av-kp-h-ab",
+    "https://www.lutron.com/us/en/lighting/downlights/lumaris-downlights-retrofit-6?sku=cd6-wh-tw",
+    "https://www.lutron.com/us/en/window-treatments/drapery/sivoia-drapery?sku=sivoia-pinchpleat-curved-d105-nopts-drapery",
+    "https://www.lutron.com/us/en/control/dimmers-switches/maestro-dual-controls?sku=macl-l3s25-al",
+    "https://www.lutron.com/us/en/controls/keypads-remotes/grafikeye-qs?sku=qsgr-6p-wh",
+    "https://www.lutron.com/us/en/lighting/downlights/s30-downlight-trim?sku=s30-fx",
+    "https://www.lutron.com/us/en/window-treatments/shades/palladiom-roller-shades?sku=palladiom-wire-free-roller-shades",
+    "https://www.lutron.com/us/en/control/dimmers-switches/maestro-switch?sku=hqa-rs-al",
+    "https://www.lutron.com/us/en/controls/keypads-remotes/hospitality-pico?sku=pj2-2b-tbi-h01",
+    "https://www.lutron.com/us/en/lighting/lamps-track-lights/a20-lamp?sku=a20",
+    "https://www.lutron.com/us/en/window-treatments/shades/roman-shade-kit?sku=sivoia-wired-117-roman-shades",
+    "https://www.lutron.com/us/en/control/dimmers-switches/skylark-contour-dimmers?sku=ctcl-153p-al",
+    "https://www.lutron.com/us/en/controls/keypads-remotes/palladiom?sku=hqwt-s-p4w-al"
+  ],
+  "families_note": "family_pages 0/30. Kind: variants (one page per orderable variant, sibling variants listed in the sitemap under the same path). Not listed / pdf_listed / configurable.",
+  "sample_note": "Sample = 30 pages from one-per-family.txt (first URL of each of 56 families, engine stratified pick), captured in the Playwright MCP browser (rung 2, rendered DOM via page.content()) and loaded with _tools/import_browser_pages.py; rung 1 got 403 on all 30 (recipe-rung1-403.json)."
+}

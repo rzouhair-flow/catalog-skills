@@ -1,0 +1,368 @@
+{
+  "site": "https://www.luxxbox.com",
+  "surveyed": "2026-12-11",
+  "sample_size": 30,
+  "fetch_failures": {},
+  "product_url_marker": "/product/",
+  "page_kinds": {
+    "product": 30
+  },
+  "not_product_pages": {},
+  "family_pages": {
+    "count": 0,
+    "of": 30,
+    "examples": {}
+  },
+  "page_type": "server_html",
+  "document_sections_seen": [
+    "External Files",
+    "Download",
+    "Downloadable Files",
+    "Product files - Google Drive",
+    "Designed for Seamless Installation."
+  ],
+  "site_furniture_documents": [
+    "https://www.luxxbox.com/wp-content/uploads/2021/09/Luxxbox-Care-Manual-USA-1.pdf",
+    "https://www.luxxbox.com/wp-content/uploads/2022/10/Luxxbox-Master-Installation-Instructions-Global.pdf",
+    "https://www.luxxbox.com/wp-content/uploads/2022/10/Luxxbox-Master-Installation-Instructions-Universal.pdf"
+  ],
+  "site_furniture_routes": [
+    {
+      "field": "category",
+      "how": "BreadcrumbList",
+      "value": ""
+    }
+  ],
+  "fields": {
+    "sku": {
+      "routes": [],
+      "coverage": "0/30",
+      "status": "not published",
+      "browser_instructions": "No code printed: h1 = family name (Blade, Linea Mesh); codes only in image file names (LX-BL-...), not proof. Never compose.",
+      "verify": "equals the code printed on the page heading or spec table, not a page id",
+      "pitfalls": [],
+      "not_available_when": "all products (30/30 sampled)",
+      "sku_kind": "not published"
+    },
+    "name": {
+      "routes": [
+        {
+          "type": "css",
+          "how": "h1",
+          "proof": "30/30",
+          "status": "proven",
+          "examples": [
+            {
+              "page": "https://www.luxxbox.com/product/linea-mesh/",
+              "value": "Linea Mesh"
+            },
+            {
+              "page": "https://www.luxxbox.com/product/waffle-acoustic-discs/",
+              "value": "Waffle Acoustic Discs"
+            },
+            {
+              "page": "https://www.luxxbox.com/product/wool/",
+              "value": "Wool finish"
+            }
+          ]
+        }
+      ],
+      "coverage": "30/30",
+      "status": "proven",
+      "browser_instructions": "",
+      "verify": "value present and belongs to this product",
+      "pitfalls": [],
+      "not_available_when": ""
+    },
+    "category": {
+      "routes": [
+        {
+          "type": "json_ld",
+          "how": "BreadcrumbList",
+          "proof": "30/30",
+          "status": "site_furniture",
+          "examples": [
+            {
+              "page": "https://www.luxxbox.com/product/linea-mesh/",
+              "value": "Linea Mesh"
+            },
+            {
+              "page": "https://www.luxxbox.com/product/waffle-acoustic-discs/",
+              "value": "Waffle Acoustic Discs"
+            },
+            {
+              "page": "https://www.luxxbox.com/product/wool/",
+              "value": "Wool finish"
+            }
+          ],
+          "why": "same value on 30/30 products: "
+        }
+      ],
+      "coverage": "0/30",
+      "status": "not published",
+      "browser_instructions": "BreadcrumbList = product name only; categories only as /categories/<x>/ listings.",
+      "verify": "the page breadcrumb, without Home/Products",
+      "pitfalls": [],
+      "not_available_when": "all products (30/30 sampled)"
+    },
+    "image": {
+      "routes": [
+        {
+          "type": "css",
+          "how": "meta[property=\"og:image\"]@content",
+          "proof": "14/30",
+          "status": "partial",
+          "examples": [
+            {
+              "page": "https://www.luxxbox.com/product/linea-mesh/",
+              "value": "https://www.luxxbox.com/wp-content/uploads/2020/07/IMG1404_Okta_MMoser_S08_815final.jpg"
+            },
+            {
+              "page": "https://www.luxxbox.com/product/tessell/",
+              "value": "https://www.luxxbox.com/wp-content/uploads/2021/09/LX-TE-02.jpg"
+            },
+            {
+              "page": "https://www.luxxbox.com/product/waffle-pendant-uplit/",
+              "value": "https://www.luxxbox.com/wp-content/uploads/2020/03/Luxxbox-Waffle-Pendant-Uplit-1-1.jpg"
+            }
+          ]
+        }
+      ],
+      "coverage": "14/30",
+      "status": "proven",
+      "browser_instructions": "First slider image img.no-lazy-load @src (/wp-content/uploads/.../LX-<code>-...-768x768.png); og:image only on 14/30.",
+      "verify": "a product photo URL, not a logo or placeholder",
+      "pitfalls": [],
+      "not_available_when": ""
+    },
+    "specs": {
+      "routes": [],
+      "coverage": "0/30",
+      "status": "not published",
+      "browser_instructions": "No spec table; Key Features bullets + Sizes renders; specs in spec sheet.",
+      "verify": "value present and belongs to this product",
+      "pitfalls": [],
+      "not_available_when": "all products (30/30 sampled)"
+    },
+    "spec_sheet": {
+      "routes": [
+        {
+          "type": "css",
+          "how": "a[href*=\"/uploads/\"]",
+          "proof": "26/30",
+          "status": "partial",
+          "examples": [
+            {
+              "page": "https://www.luxxbox.com/product/linea-mesh/",
+              "value": "https://www.luxxbox.com/wp-content/uploads/2025/11/LX-Linea-Mesh-Spec-Sheet_US.pdf"
+            },
+            {
+              "page": "https://www.luxxbox.com/product/tessell/",
+              "value": "https://www.luxxbox.com/wp-content/uploads/2024/09/LX-Tessell-Spec-Sheet.pdf"
+            },
+            {
+              "page": "https://www.luxxbox.com/product/motif-enlace/",
+              "value": "https://www.luxxbox.com/wp-content/uploads/2026/05/LX-Motif-Enlace-Spec-Sheet_A_US.pdf"
+            }
+          ],
+          "label_variants": [
+            "View spec sheet"
+          ]
+        },
+        {
+          "type": "page_state",
+          "how": "PDF in embedded JSON",
+          "proof": "24/30",
+          "status": "partial",
+          "examples": [
+            {
+              "page": "https://www.luxxbox.com/product/linea-mesh/",
+              "value": "https://www.luxxbox.com/wp-content/uploads/2025/12/LX-Linea-Mesh-Spec-Sheet_ITA.pdf"
+            },
+            {
+              "page": "https://www.luxxbox.com/product/waffle-acoustic-discs/",
+              "value": "https://www.luxxbox.com/wp-content/uploads/2020/01/LX-Waffle-Disc-Acoustic-Spec-Sheet_EN.pdf"
+            },
+            {
+              "page": "https://www.luxxbox.com/product/tessell/",
+              "value": "https://www.luxxbox.com/wp-content/uploads/2021/10/LX-Tessell-Spec-Sheet_EN.pdf"
+            }
+          ],
+          "label_variants": [
+            "nload id= 0-checkbox class= checkbox internal-link value=",
+            "nload id= 1-checkbox class= checkbox internal-link value=",
+            "nload id= 2-checkbox class= checkbox internal-link value=",
+            "nload id= 3-checkbox class= checkbox internal-link value=",
+            "nload id= 4-checkbox class= checkbox internal-link value="
+          ]
+        }
+      ],
+      "coverage": "26/30",
+      "status": "partial",
+      "browser_instructions": "Anchor View spec sheet (US sheet; checkbox list also holds _ITA/_FR/_DE/_EN-EU locale sheets, skipped).",
+      "verify": "the PDF prints this product's code on a row with ratings (spec_resolve matcher); a family sheet must list this code",
+      "pitfalls": [],
+      "not_available_when": ""
+    },
+    "installation": {
+      "routes": [
+        {
+          "type": "page_state",
+          "how": "PDF in embedded JSON",
+          "proof": "11/30",
+          "status": "partial",
+          "examples": [
+            {
+              "page": "https://www.luxxbox.com/product/linea-mesh/",
+              "value": "https://www.luxxbox.com/wp-content/uploads/2025/12/LX-Linea-Mesh-Installation-Guidelines.pdf"
+            },
+            {
+              "page": "https://www.luxxbox.com/product/motif-luna/",
+              "value": "https://www.luxxbox.com/wp-content/uploads/2025/05/LX-Motif-Acoustic-Panels_Installation_Instructions_A4.pdf"
+            },
+            {
+              "page": "https://www.luxxbox.com/product/motif-enlace/",
+              "value": "https://www.luxxbox.com/wp-content/uploads/2025/05/LX-Motif-Acoustic-Panels_Installation_Instructions_A4.pdf"
+            }
+          ],
+          "label_variants": [
+            "nload id= 7-checkbox class= checkbox internal-link value=",
+            "load id= 10-checkbox class= checkbox internal-link value=",
+            "nload id= 9-checkbox class= checkbox internal-link value=",
+            "load id= 11-checkbox class= checkbox internal-link value=",
+            "nload id= 2-checkbox class= checkbox internal-link value="
+          ]
+        },
+        {
+          "type": "css",
+          "how": "a[href*=\"/01/\"]",
+          "proof": "1/30",
+          "status": "partial",
+          "examples": [
+            {
+              "page": "https://www.luxxbox.com/product/waffle-acoustic-discs/",
+              "value": "https://www.luxxbox.com/wp-content/uploads/2020/01/LX-Waffle-Disc-Acoustic-Install-2020-v1.4.pdf"
+            }
+          ],
+          "label_variants": [
+            "View spec sheet"
+          ]
+        }
+      ],
+      "coverage": "11/30",
+      "status": "partial",
+      "browser_instructions": "Downloadable Files checkboxes: .content-checkbox input[name=product_resource_download] @value, label Install Guide / Installation Instructions / Electrical Installation.",
+      "verify": "value present and belongs to this product",
+      "pitfalls": [],
+      "not_available_when": ""
+    },
+    "manual": {
+      "routes": [],
+      "coverage": "0/30",
+      "status": "partial",
+      "browser_instructions": "Downloadable Files checkbox label Care Manual.",
+      "verify": "value present and belongs to this product",
+      "pitfalls": [],
+      "not_available_when": ""
+    },
+    "drawing_cad": {
+      "routes": [],
+      "coverage": "0/30",
+      "status": "partial",
+      "browser_instructions": "Downloadable Files checkbox labels Revit File(s), DWG File.",
+      "verify": "value present and belongs to this product",
+      "pitfalls": [],
+      "not_available_when": ""
+    },
+    "certificate": {
+      "routes": [],
+      "coverage": "0/30",
+      "status": "partial",
+      "browser_instructions": "Downloadable Files labels Declare Label, Environmental Profile, Material Sustainability/Circularity.",
+      "verify": "value present and belongs to this product",
+      "pitfalls": [],
+      "not_available_when": ""
+    },
+    "sds": {
+      "routes": [],
+      "coverage": "0/30",
+      "status": "not published",
+      "browser_instructions": "none",
+      "verify": "value present and belongs to this product",
+      "pitfalls": [],
+      "not_available_when": "all products (30/30 sampled)"
+    },
+    "catalog": {
+      "routes": [],
+      "coverage": "0/30",
+      "status": "not published",
+      "browser_instructions": "none on product pages (/catalogues/ page)",
+      "verify": "value present and belongs to this product",
+      "pitfalls": [],
+      "not_available_when": "all products (30/30 sampled)"
+    },
+    "lifecycle": {
+      "routes": [],
+      "coverage": "0/30",
+      "status": "not published",
+      "browser_instructions": "none",
+      "verify": "value present and belongs to this product",
+      "pitfalls": [],
+      "not_available_when": "all products (30/30 sampled)"
+    },
+    "children": {
+      "routes": [],
+      "coverage": "0/30",
+      "status": "not published",
+      "browser_instructions": "none",
+      "verify": "every child code has its own row/page (family_explode)",
+      "pitfalls": [],
+      "not_available_when": "all products (30/30 sampled)"
+    },
+    "etim": {
+      "routes": [],
+      "coverage": "0/30",
+      "status": "not published",
+      "browser_instructions": "none",
+      "verify": "value present and belongs to this product",
+      "pitfalls": [],
+      "not_available_when": "all products (30/30 sampled)"
+    }
+  },
+  "rules": [
+    "Never compose or guess a URL: every value comes from a listed route or the browser instructions.",
+    "A route below 90% of the sample is partial: try the next route, then the browser instructions, then record not_available_when."
+  ],
+  "sample_urls": [
+    "https://www.luxxbox.com/product/linea-mesh/",
+    "https://www.luxxbox.com/product/waffle-acoustic-discs/",
+    "https://www.luxxbox.com/product/wool/",
+    "https://www.luxxbox.com/product/tessell/",
+    "https://www.luxxbox.com/product/motif-luna/",
+    "https://www.luxxbox.com/product/motif-enlace/",
+    "https://www.luxxbox.com/product/waffle-pendant-uplit/",
+    "https://www.luxxbox.com/product/vapor-echo/",
+    "https://www.luxxbox.com/product/motif-shiplap/",
+    "https://www.luxxbox.com/product/birdcage/",
+    "https://www.luxxbox.com/product/frames-blocks/",
+    "https://www.luxxbox.com/product/cono/",
+    "https://www.luxxbox.com/product/motif-smoothie-2/",
+    "https://www.luxxbox.com/product/kurtain/",
+    "https://www.luxxbox.com/product/dasch/",
+    "https://www.luxxbox.com/product/illi-span/",
+    "https://www.luxxbox.com/product/kurtain-stratum/",
+    "https://www.luxxbox.com/product/motif-rill/",
+    "https://www.luxxbox.com/product/stalik/",
+    "https://www.luxxbox.com/product/motif-everloop-2/",
+    "https://www.luxxbox.com/product/adhesive-tape/",
+    "https://www.luxxbox.com/product/matrix/",
+    "https://www.luxxbox.com/product/motif-rill-2/",
+    "https://www.luxxbox.com/product/vapor-echo-rectilinear/",
+    "https://www.luxxbox.com/product/illi-bon/",
+    "https://www.luxxbox.com/product/linea/",
+    "https://www.luxxbox.com/product/blade/",
+    "https://www.luxxbox.com/product/motif-veil/",
+    "https://www.luxxbox.com/product/illi/",
+    "https://www.luxxbox.com/product/frames-wave/"
+  ]
+}

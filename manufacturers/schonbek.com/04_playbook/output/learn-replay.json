@@ -1,0 +1,725 @@
+{
+ "report": {
+  "site": "https://schonbek.com",
+  "pages": 6,
+  "unmatched_pages": [],
+  "variants": {
+   "product": {
+    "pages": 6,
+    "fields": {
+     "sku": "6/6",
+     "name": "6/6",
+     "description": "6/6",
+     "category": "3/6",
+     "image": "6/6",
+     "specs": "6/6",
+     "spec_sheet": "6/6",
+     "installation": "5/6",
+     "drawing_cad": "5/6",
+     "photometry": "2/6",
+     "certificate": "6/6",
+     "catalog": "6/6"
+    }
+   }
+  },
+  "failing": {
+   "product.category": [
+    {
+     "page": "https://schonbek.com/product/abode/",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    },
+    {
+     "page": "https://schonbek.com/product/adley/",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    },
+    {
+     "page": "https://schonbek.com/product/ledzeppa-2/",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    }
+   ],
+   "product.photometry": [
+    {
+     "page": "https://schonbek.com/product/adley/",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    },
+    {
+     "page": "https://schonbek.com/product/san-marco-2/",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    },
+    {
+     "page": "https://schonbek.com/product/baronet-7/",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    }
+   ],
+   "product.drawing_cad": [
+    {
+     "page": "https://schonbek.com/product/baronet-7/",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    }
+   ],
+   "product.installation": [
+    {
+     "page": "https://schonbek.com/product/ledzeppa-2/",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    }
+   ]
+  },
+  "missing_instructions": [],
+  "html_only": true,
+  "page_and_robots_requests": 0,
+  "stopped": "",
+  "unattempted": 0,
+  "families": {},
+  "parts_with_parent": 0,
+  "spec_sources": {
+   "linked_spec_sheet_unproven": 6
+  }
+ },
+ "results": [
+  {
+   "url": "https://schonbek.com/product/aberdeen/",
+   "variant": "product",
+   "children_kind": null,
+   "fields": {
+    "sku": [
+     "BWS78228"
+    ],
+    "name": [
+     "Aberdeen"
+    ],
+    "description": [
+     "Aberdeen BWS78228"
+    ],
+    "category": [
+     "Luxury Crystal Bath"
+    ],
+    "image": [
+     "https://wac-schonbek.s3.amazonaws.com/TOP_PROD_IMAGE/BWS78228-BN_IMRO_1.jpg"
+    ],
+    "specs": [
+     "Product Type:",
+     "Bath Vanity & Wall Light",
+     "Height:",
+     "3.5 in / 8.9 cm",
+     "Length:",
+     "28 in / 71.1 cm",
+     "Width:",
+     "3 in / 7.6 cm",
+     "Hang Weight:",
+     "4 lbs / 1.8 kgs",
+     "Light Source:",
+     "LED",
+     "Voltage:",
+     "120V",
+     "Certifications:",
+     "ETL/cETL, ADA"
+    ],
+    "spec_sheet": [
+     "https://schonbek.com/downloads/specsheet/led-beyond1.php?ppid=2528"
+    ],
+    "installation": [
+     "https://wac-schonbek.s3.amazonaws.com/INST_SHEET/BWS78228_INSSHT.pdf"
+    ],
+    "drawing_cad": [
+     "https://wac-schonbek.s3.amazonaws.com/LINE_DRAWING/BWS78228_LINDR.jpg"
+    ],
+    "photometry": [
+     "https://wac-schonbek.s3.amazonaws.com/IES_FILES/BWS78228_IESF.zip"
+    ],
+    "certificate": [
+     "Bath Vanity & Wall Light",
+     "3.5 in / 8.9 cm",
+     "28 in / 71.1 cm",
+     "3 in / 7.6 cm",
+     "4 lbs / 1.8 kgs",
+     "LED",
+     "120V",
+     "ETL/cETL, ADA"
+    ],
+    "catalog": [
+     "https://schonbek.com/literature/",
+     "https://schonbek.com/literature/schonbek-international-220v-catalog/"
+    ]
+   },
+   "trace": {
+    "sku": [
+     "read ok"
+    ],
+    "name": [
+     "read ok"
+    ],
+    "description": [
+     "read ok"
+    ],
+    "category": [
+     "read ok"
+    ],
+    "image": [
+     "read ok"
+    ],
+    "specs": [
+     "read ok"
+    ],
+    "spec_sheet": [
+     "read ok"
+    ],
+    "installation": [
+     "read ok"
+    ],
+    "drawing_cad": [
+     "read ok"
+    ],
+    "photometry": [
+     "read ok"
+    ],
+    "certificate": [
+     "read ok"
+    ],
+    "catalog": [
+     "read ok"
+    ]
+   },
+   "spec_source": {
+    "source": "linked_spec_sheet_unproven",
+    "url": "https://schonbek.com/downloads/specsheet/led-beyond1.php?ppid=2528"
+   }
+  },
+  {
+   "url": "https://schonbek.com/product/abode/",
+   "variant": "product",
+   "children_kind": null,
+   "fields": {
+    "sku": [
+     "BPD65514"
+    ],
+    "name": [
+     "Abode"
+    ],
+    "description": [
+     "Abode BPD65514"
+    ],
+    "category": [],
+    "image": [
+     "https://wac-schonbek.s3.amazonaws.com/TOP_PROD_IMAGE/BPD65514-AN_IMRO_1.jpg"
+    ],
+    "specs": [
+     "Product Type:",
+     "Mini Pendant",
+     "Height:",
+     "14 in / 35.6 cm",
+     "Length:",
+     "3.5 in / 8.9 cm",
+     "Width:",
+     "Hang Weight:",
+     "9 lbs / 4.1 kgs",
+     "Light Source:",
+     "LED",
+     "Voltage:",
+     "120V-277V",
+     "Certifications:",
+     "ETL/cETL"
+    ],
+    "spec_sheet": [
+     "https://schonbek.com/downloads/specsheet/led-beyond1.php?ppid=3832"
+    ],
+    "installation": [
+     "https://wac-schonbek.s3.amazonaws.com/INST_SHEET/BPD65514_INSSHT.pdf"
+    ],
+    "drawing_cad": [
+     "https://wac-schonbek.s3.amazonaws.com/LINE_DRAWING/BPD65514_LINDR.jpg"
+    ],
+    "photometry": [
+     "https://wac-schonbek.s3.amazonaws.com/IES_FILES/BPD65514_IESF.zip"
+    ],
+    "certificate": [
+     "Mini Pendant",
+     "14 in / 35.6 cm",
+     "3.5 in / 8.9 cm",
+     "9 lbs / 4.1 kgs",
+     "LED",
+     "120V-277V",
+     "ETL/cETL"
+    ],
+    "catalog": [
+     "https://schonbek.com/literature/",
+     "https://schonbek.com/literature/schonbek-international-220v-catalog/"
+    ]
+   },
+   "trace": {
+    "sku": [
+     "read ok"
+    ],
+    "name": [
+     "read ok"
+    ],
+    "description": [
+     "read ok"
+    ],
+    "category": [
+     "read FAIL no matching HTML value"
+    ],
+    "image": [
+     "read ok"
+    ],
+    "specs": [
+     "read ok"
+    ],
+    "spec_sheet": [
+     "read ok"
+    ],
+    "installation": [
+     "read ok"
+    ],
+    "drawing_cad": [
+     "read ok"
+    ],
+    "photometry": [
+     "read ok"
+    ],
+    "certificate": [
+     "read ok"
+    ],
+    "catalog": [
+     "read ok"
+    ]
+   },
+   "spec_source": {
+    "source": "linked_spec_sheet_unproven",
+    "url": "https://schonbek.com/downloads/specsheet/led-beyond1.php?ppid=3832"
+   }
+  },
+  {
+   "url": "https://schonbek.com/product/adley/",
+   "variant": "product",
+   "children_kind": null,
+   "fields": {
+    "sku": [
+     "S77508"
+    ],
+    "name": [
+     "Adley"
+    ],
+    "description": [
+     "Adley S77508"
+    ],
+    "category": [],
+    "image": [
+     "https://wac-schonbek.s3.amazonaws.com/TOP_PROD_IMAGE/S77508-48R_IMRO_1.jpg"
+    ],
+    "specs": [
+     "Product Type:",
+     "Chandelier",
+     "Height:",
+     "32 in / 81.3 cm",
+     "Length:",
+     "30 in / 76.2 cm",
+     "Width:",
+     "Hang Weight:",
+     "27 lbs / 12.2 kgs",
+     "Light Source:",
+     "Incandescent",
+     "Bulb Info:",
+     "B10 (E12 Base), Qty 8, 60W Max.",
+     "Voltage:",
+     "120V",
+     "Certifications:",
+     "UL/cUL"
+    ],
+    "spec_sheet": [
+     "https://schonbek.com/downloads/specsheet/signatureld.php?ppid=3803"
+    ],
+    "installation": [
+     "https://wac-schonbek.s3.amazonaws.com/INST_SHEET/S77508_INSSHT.pdf"
+    ],
+    "drawing_cad": [
+     "https://wac-schonbek.s3.amazonaws.com/LINE_DRAWING/S77508_LINDR.jpg"
+    ],
+    "photometry": [],
+    "certificate": [
+     "Chandelier",
+     "32 in / 81.3 cm",
+     "30 in / 76.2 cm",
+     "27 lbs / 12.2 kgs",
+     "Incandescent",
+     "B10 (E12 Base), Qty 8, 60W Max.",
+     "120V",
+     "UL/cUL"
+    ],
+    "catalog": [
+     "https://schonbek.com/literature/",
+     "https://schonbek.com/literature/schonbek-international-220v-catalog/"
+    ]
+   },
+   "trace": {
+    "sku": [
+     "read ok"
+    ],
+    "name": [
+     "read ok"
+    ],
+    "description": [
+     "read ok"
+    ],
+    "category": [
+     "read FAIL no matching HTML value"
+    ],
+    "image": [
+     "read ok"
+    ],
+    "specs": [
+     "read ok"
+    ],
+    "spec_sheet": [
+     "read ok"
+    ],
+    "installation": [
+     "read ok"
+    ],
+    "drawing_cad": [
+     "read ok"
+    ],
+    "photometry": [
+     "read FAIL no matching HTML value"
+    ],
+    "certificate": [
+     "read ok"
+    ],
+    "catalog": [
+     "read ok"
+    ]
+   },
+   "spec_source": {
+    "source": "linked_spec_sheet_unproven",
+    "url": "https://schonbek.com/downloads/specsheet/signatureld.php?ppid=3803"
+   }
+  },
+  {
+   "url": "https://schonbek.com/product/san-marco-2/",
+   "variant": "product",
+   "children_kind": null,
+   "fields": {
+    "sku": [
+     "S8606"
+    ],
+    "name": [
+     "San marco"
+    ],
+    "description": [
+     "San marco S8606"
+    ],
+    "category": [
+     "Luxury Crystal Chandelier"
+    ],
+    "image": [
+     "https://wac-schonbek.s3.amazonaws.com/TOP_PROD_IMAGE/S8606N-22R_IMRO_1.jpg"
+    ],
+    "specs": [
+     "Product Type:",
+     "Chandelier",
+     "Height:",
+     "24 in / 61.0 cm",
+     "Length:",
+     "28.3 in / 71.9 cm",
+     "Width:",
+     "Hang Weight:",
+     "13 lbs / 5.9 kgs",
+     "Light Source:",
+     "Incandescent",
+     "Bulb Info:",
+     "B10 (E12 Base), Qty 6, 60 Max.",
+     "Voltage:",
+     "120V",
+     "Certifications:",
+     "UL/cUL"
+    ],
+    "spec_sheet": [
+     "https://schonbek.com/downloads/specsheet/signatureld.php?ppid=3110"
+    ],
+    "installation": [
+     "https://wac-schonbek.s3.amazonaws.com/INST_SHEET/S8606_INSSHT.pdf"
+    ],
+    "drawing_cad": [
+     "https://wac-schonbek.s3.amazonaws.com/LINE_DRAWING/S8606_LINDR.jpg"
+    ],
+    "photometry": [],
+    "certificate": [
+     "Chandelier",
+     "24 in / 61.0 cm",
+     "28.3 in / 71.9 cm",
+     "13 lbs / 5.9 kgs",
+     "Incandescent",
+     "B10 (E12 Base), Qty 6, 60 Max.",
+     "120V",
+     "UL/cUL"
+    ],
+    "catalog": [
+     "https://schonbek.com/literature/",
+     "https://schonbek.com/literature/schonbek-international-220v-catalog/"
+    ]
+   },
+   "trace": {
+    "sku": [
+     "read ok"
+    ],
+    "name": [
+     "read ok"
+    ],
+    "description": [
+     "read ok"
+    ],
+    "category": [
+     "read ok"
+    ],
+    "image": [
+     "read ok"
+    ],
+    "specs": [
+     "read ok"
+    ],
+    "spec_sheet": [
+     "read ok"
+    ],
+    "installation": [
+     "read ok"
+    ],
+    "drawing_cad": [
+     "read ok"
+    ],
+    "photometry": [
+     "read FAIL no matching HTML value"
+    ],
+    "certificate": [
+     "read ok"
+    ],
+    "catalog": [
+     "read ok"
+    ]
+   },
+   "spec_source": {
+    "source": "linked_spec_sheet_unproven",
+    "url": "https://schonbek.com/downloads/specsheet/signatureld.php?ppid=3110"
+   }
+  },
+  {
+   "url": "https://schonbek.com/product/baronet-7/",
+   "variant": "product",
+   "children_kind": null,
+   "fields": {
+    "sku": [
+     "BN1424"
+    ],
+    "name": [
+     "Baronet"
+    ],
+    "description": [
+     "Baronet BN1424"
+    ],
+    "category": [
+     "Luxury Crystal Flush Mount Semi flush Mount"
+    ],
+    "image": [
+     "https://wac-schonbek.s3.amazonaws.com/TOP_PROD_IMAGE/BN1424N-401O_IMRO_1.jpg"
+    ],
+    "specs": [
+     "Product Type:",
+     "Flush Mount",
+     "Height:",
+     "12 in / 30.5 cm",
+     "Length:",
+     "24 in / 61.0 cm",
+     "Width:",
+     "Hang Weight:",
+     "32 lbs / 14.5 kgs",
+     "Light Source:",
+     "Incandescent",
+     "Bulb Info:",
+     "B10 (E12 Base), Qty 6, 40 Max.",
+     "Voltage:",
+     "120V",
+     "Certifications:",
+     "UL/cUL"
+    ],
+    "spec_sheet": [
+     "https://schonbek.com/downloads/specsheet/schonbek.php?ppid=2792"
+    ],
+    "installation": [
+     "https://wac-schonbek.s3.amazonaws.com/INST_SHEET/BN1424_INSSHT.pdf"
+    ],
+    "drawing_cad": [],
+    "photometry": [],
+    "certificate": [
+     "Flush Mount",
+     "12 in / 30.5 cm",
+     "24 in / 61.0 cm",
+     "32 lbs / 14.5 kgs",
+     "Incandescent",
+     "B10 (E12 Base), Qty 6, 40 Max.",
+     "120V",
+     "UL/cUL"
+    ],
+    "catalog": [
+     "https://schonbek.com/literature/",
+     "https://schonbek.com/literature/schonbek-international-220v-catalog/"
+    ]
+   },
+   "trace": {
+    "sku": [
+     "read ok"
+    ],
+    "name": [
+     "read ok"
+    ],
+    "description": [
+     "read ok"
+    ],
+    "category": [
+     "read ok"
+    ],
+    "image": [
+     "read ok"
+    ],
+    "specs": [
+     "read ok"
+    ],
+    "spec_sheet": [
+     "read ok"
+    ],
+    "installation": [
+     "read ok"
+    ],
+    "drawing_cad": [
+     "read FAIL no matching HTML value"
+    ],
+    "photometry": [
+     "read FAIL no matching HTML value"
+    ],
+    "certificate": [
+     "read ok"
+    ],
+    "catalog": [
+     "read ok"
+    ]
+   },
+   "spec_source": {
+    "source": "linked_spec_sheet_unproven",
+    "url": "https://schonbek.com/downloads/specsheet/schonbek.php?ppid=2792"
+   }
+  },
+  {
+   "url": "https://schonbek.com/product/ledzeppa-2/",
+   "variant": "product",
+   "children_kind": null,
+   "fields": {
+    "sku": [
+     "S70624"
+    ],
+    "name": [
+     "Ledzeppa"
+    ],
+    "description": [
+     "Ledzeppa S70624"
+    ],
+    "category": [],
+    "image": [
+     "https://wac-schonbek.s3.amazonaws.com/TOP_PROD_IMAGE/S70624-48R_IMRO_1.jpg"
+    ],
+    "specs": [
+     "Product Type:",
+     "Flush Mount",
+     "Height:",
+     "7 in / 17.8 cm",
+     "Length:",
+     "24 in / 61.0 cm",
+     "Width:",
+     "Hang Weight:",
+     "40 lbs / 18.1 kgs",
+     "Light Source:",
+     "LED",
+     "Voltage:",
+     "120V-277V",
+     "Certifications:",
+     "UL/cUL"
+    ],
+    "spec_sheet": [
+     "https://schonbek.com/downloads/specsheet/led-signature.php?ppid=4674"
+    ],
+    "installation": [],
+    "drawing_cad": [
+     "https://wac-schonbek.s3.amazonaws.com/LINE_DRAWING/S70624_LINDR.jpg"
+    ],
+    "photometry": [],
+    "certificate": [
+     "Flush Mount",
+     "7 in / 17.8 cm",
+     "24 in / 61.0 cm",
+     "40 lbs / 18.1 kgs",
+     "LED",
+     "120V-277V",
+     "UL/cUL"
+    ],
+    "catalog": [
+     "https://schonbek.com/literature/",
+     "https://schonbek.com/literature/schonbek-international-220v-catalog/"
+    ]
+   },
+   "trace": {
+    "sku": [
+     "read ok"
+    ],
+    "name": [
+     "read ok"
+    ],
+    "description": [
+     "read ok"
+    ],
+    "category": [
+     "read FAIL no matching HTML value"
+    ],
+    "image": [
+     "read ok"
+    ],
+    "specs": [
+     "read ok"
+    ],
+    "spec_sheet": [
+     "read ok"
+    ],
+    "installation": [
+     "read FAIL no matching HTML value"
+    ],
+    "drawing_cad": [
+     "read ok"
+    ],
+    "photometry": [
+     "read FAIL no matching HTML value"
+    ],
+    "certificate": [
+     "read ok"
+    ],
+    "catalog": [
+     "read ok"
+    ]
+   },
+   "spec_source": {
+    "source": "linked_spec_sheet_unproven",
+    "url": "https://schonbek.com/downloads/specsheet/led-signature.php?ppid=4674"
+   }
+  }
+ ]
+}

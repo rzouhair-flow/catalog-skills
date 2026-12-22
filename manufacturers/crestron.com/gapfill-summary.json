@@ -1,0 +1,19 @@
+{
+ "host": "crestron.com",
+ "gap_urls": 1584,
+ "loaded": 895,
+ "filled_urls": {
+  "image": 27,
+  "spec": 5,
+  "desc": 762,
+  "cls": 0,
+  "feat": 560
+ },
+ "filled_products": {
+  "image": 27,
+  "spec": 5,
+  "desc": 762,
+  "cls": 0,
+  "feat": 560
+ }
+}

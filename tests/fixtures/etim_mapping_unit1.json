@@ -1,0 +1,81 @@
+{
+  "unit": {
+    "id": 2001,
+    "kind": "mapping",
+    "tier": "example",
+    "manufacturer": "Leviton",
+    "lease_minutes": 30
+  },
+  "instructions": "Map each served source_key to one EF feature from features or null. Confidence >= 0.8 required for mappings. Include written unit_in for strict dimensions.",
+  "etim_class": {"id": "EC000125", "description": "Socket outlet"},
+  "sample_products": ["20A 125V Tamper-Resistant Duplex Receptacle White"],
+  "keys": [
+    {"source_key": "Color", "products": 120, "values": [["White", 60], ["Ivory", 40], ["Black", 20]]},
+    {"source_key": "Width (in)", "products": 115, "values": [["1.31 in", 80], ["1.69 in", 35]]},
+    {"source_key": "Catalog Notes", "products": 90, "values": [["Heavy duty commercial", 90]]}
+  ],
+  "features": "EF000007 (A) Colour\n    allowed: EV000202 White; EV000206 Black; EV000215 Ivory\nEF000008 (N) Width of device [ETIM unit: mm]\nEF001438 (N) Nominal voltage [ETIM unit: V]",
+  "response_schema": {
+    "type": "object",
+    "properties": {
+      "decisions": {
+        "type": "array",
+        "items": {
+          "type": "object",
+          "properties": {
+            "source_key": {"type": "string"},
+            "feature_id": {"type": ["string", "null"]},
+            "unit_in": {"type": ["string", "null"]},
+            "confidence": {"type": "number"},
+            "rationale": {"type": "string"},
+            "values": {
+              "type": "array",
+              "items": {
+                "type": "object",
+                "properties": {
+                  "value": {"type": "string"},
+                  "value_code": {"type": ["string", "null"]}
+                },
+                "required": ["value", "value_code"]
+              }
+            }
+          },
+          "required": ["source_key", "feature_id", "confidence", "rationale"]
+        }
+      }
+    },
+    "required": ["decisions"]
+  },
+  "submit_to": "/example/taxonomy/tasks/2001/submit",
+  "release_to": "/example/taxonomy/tasks/2001/release",
+  "_reference_answer": {
+    "decisions": [
+      {
+        "source_key": "Color",
+        "feature_id": "EF000007",
+        "unit_in": null,
+        "confidence": 0.98,
+        "rationale": "All shown values are standard product colors matching ETIM Colour.",
+        "values": [
+          {"value": "White", "value_code": "EV000202"},
+          {"value": "Ivory", "value_code": "EV000215"},
+          {"value": "Black", "value_code": "EV000206"}
+        ]
+      },
+      {
+        "source_key": "Width (in)",
+        "feature_id": "EF000008",
+        "unit_in": "in",
+        "confidence": 0.95,
+        "rationale": "Width key explicitly states inches matching Width of device."
+      },
+      {
+        "source_key": "Catalog Notes",
+        "feature_id": null,
+        "unit_in": null,
+        "confidence": 0.95,
+        "rationale": "Marketing prose does not map to a single ETIM feature."
+      }
+    ]
+  }
+}

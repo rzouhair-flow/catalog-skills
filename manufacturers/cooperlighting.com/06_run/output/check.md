@@ -1,0 +1,2 @@
+pass 2820/2962
+60/60 chunk JSONs, 0 stopped; unmatched 142 (4.8%) = 140 HTTP 302 (sitemap slugs renamed, e.g. `ld4c-4-...` -> `ld4c-4_-...`; 107 portfolio, 20 halo-commercial) + 2 HTTP 404. Recovery: 129 server-published Location targets replayed (redirects/r001.json): 129/129 matched (sku 124/124 variant) -> 2949/2962 with redirects; 11 302s give no Location (dead), 2 404 dead. Rung 1 DELAY=2, 02:06-05:54 UTC, no blocks.

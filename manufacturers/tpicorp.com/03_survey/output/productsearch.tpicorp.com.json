@@ -1,0 +1,323 @@
+{
+  "site": "https://productsearch.tpicorp.com",
+  "surveyed": "2026-12-11",
+  "sample_size": 30,
+  "fetch_failures": {},
+  "product_url_marker": "",
+  "page_kinds": {
+    "product": 30
+  },
+  "not_product_pages": {},
+  "family_pages": {
+    "count": 0,
+    "of": 0,
+    "examples": {}
+  },
+  "page_type": "rendered_catalog",
+  "document_sections_seen": [],
+  "site_furniture_documents": [],
+  "site_furniture_routes": [],
+  "fields": {
+    "name": {
+      "status": "proven",
+      "browser_instructions": "Read the product title above the hero image. The HTML title adds the TPI Product Search suffix.",
+      "verify": "Compare with the labeled section on the rendered detail.",
+      "pitfalls": [],
+      "not_available_when": "The named field does not appear on the rendered product page.",
+      "routes": [
+        {
+          "type": "browser_css",
+          "how": "title",
+          "status": "proven",
+          "requires": "Rendered catalog captured after opening the applicable tabs",
+          "proof": "30/30"
+        }
+      ]
+    },
+    "sku": {
+      "status": "proven",
+      "browser_instructions": "Open the Standard Models tab and any separate model groups, Accessories and Replacement Parts. Read exact strings from Catalog Number, Model Number or Part Number cells. Keep the printed leading zeroes.",
+      "verify": "Compare the exact printed catalog or model number.",
+      "pitfalls": [],
+      "not_available_when": "The named field does not appear on the rendered product page.",
+      "routes": [
+        {
+          "type": "browser_css",
+          "how": "[role=\"tabpanel\"] table:has(th:nth-child(1):-soup-contains(\"Catalog Number\",\"Catalog No\",\"Catalog #\",\"Model Number\",\"Model No\",\"Model #\",\"Part Number\",\"Part No\",\"Part #\")) tbody tr td:nth-child(1), [role=\"tabpanel\"] table:has(th:nth-child(2):-soup-contains(\"Catalog Number\",\"Catalog No\",\"Catalog #\",\"Model Number\",\"Model No\",\"Model #\",\"Part Number\",\"Part No\",\"Part #\")) tbody tr td:nth-child(2), [role=\"tabpanel\"] table:has(th:nth-child(3):-soup-contains(\"Catalog Number\",\"Catalog No\",\"Catalog #\",\"Model Number\",\"Model No\",\"Model #\",\"Part Number\",\"Part No\",\"Part #\")) tbody tr td:nth-child(3), [role=\"tabpanel\"] table:has(th:nth-child(4):-soup-contains(\"Catalog Number\",\"Catalog No\",\"Catalog #\",\"Model Number\",\"Model No\",\"Model #\",\"Part Number\",\"Part No\",\"Part #\")) tbody tr td:nth-child(4), [role=\"tabpanel\"] table:has(th:nth-child(5):-soup-contains(\"Catalog Number\",\"Catalog No\",\"Catalog #\",\"Model Number\",\"Model No\",\"Model #\",\"Part Number\",\"Part No\",\"Part #\")) tbody tr td:nth-child(5)",
+          "status": "proven",
+          "requires": "Rendered catalog captured after opening the applicable tabs",
+          "proof": "30/30"
+        }
+      ]
+    },
+    "technical_sku": {
+      "status": "proven",
+      "browser_instructions": "Read codes from model tables with electrical, airflow or dimensional ratings. Use the exact code in that rated row.",
+      "verify": "Compare with the labeled section on the rendered detail.",
+      "pitfalls": [],
+      "not_available_when": "The named field does not appear on the rendered product page.",
+      "routes": [
+        {
+          "type": "browser_css",
+          "how": "[role=\"tabpanel\"]:not([id*=\"replacement\" i]):not([id*=\"accessor\" i]) table:has(th:nth-child(1):-soup-contains(\"Catalog Number\",\"Catalog No\",\"Catalog #\",\"Model Number\",\"Model No\",\"Model #\",\"Part Number\",\"Part No\",\"Part #\")):has(th:-soup-contains(\"Voltage\",\"Watt\",\"Amp\",\"BTU\",\"CFM\",\"Motor HP\",\"KW\",\"kW\",\"Airflow\",\"Length\",\"Weight\",\"Pressure\",\"Size\",\"Phase\")) tbody tr td:nth-child(1), [role=\"tabpanel\"]:not([id*=\"replacement\" i]):not([id*=\"accessor\" i]) table:has(th:nth-child(2):-soup-contains(\"Catalog Number\",\"Catalog No\",\"Catalog #\",\"Model Number\",\"Model No\",\"Model #\",\"Part Number\",\"Part No\",\"Part #\")):has(th:-soup-contains(\"Voltage\",\"Watt\",\"Amp\",\"BTU\",\"CFM\",\"Motor HP\",\"KW\",\"kW\",\"Airflow\",\"Length\",\"Weight\",\"Pressure\",\"Size\",\"Phase\")) tbody tr td:nth-child(2), [role=\"tabpanel\"]:not([id*=\"replacement\" i]):not([id*=\"accessor\" i]) table:has(th:nth-child(3):-soup-contains(\"Catalog Number\",\"Catalog No\",\"Catalog #\",\"Model Number\",\"Model No\",\"Model #\",\"Part Number\",\"Part No\",\"Part #\")):has(th:-soup-contains(\"Voltage\",\"Watt\",\"Amp\",\"BTU\",\"CFM\",\"Motor HP\",\"KW\",\"kW\",\"Airflow\",\"Length\",\"Weight\",\"Pressure\",\"Size\",\"Phase\")) tbody tr td:nth-child(3), [role=\"tabpanel\"]:not([id*=\"replacement\" i]):not([id*=\"accessor\" i]) table:has(th:nth-child(4):-soup-contains(\"Catalog Number\",\"Catalog No\",\"Catalog #\",\"Model Number\",\"Model No\",\"Model #\",\"Part Number\",\"Part No\",\"Part #\")):has(th:-soup-contains(\"Voltage\",\"Watt\",\"Amp\",\"BTU\",\"CFM\",\"Motor HP\",\"KW\",\"kW\",\"Airflow\",\"Length\",\"Weight\",\"Pressure\",\"Size\",\"Phase\")) tbody tr td:nth-child(4), [role=\"tabpanel\"]:not([id*=\"replacement\" i]):not([id*=\"accessor\" i]) table:has(th:nth-child(5):-soup-contains(\"Catalog Number\",\"Catalog No\",\"Catalog #\",\"Model Number\",\"Model No\",\"Model #\",\"Part Number\",\"Part No\",\"Part #\")):has(th:-soup-contains(\"Voltage\",\"Watt\",\"Amp\",\"BTU\",\"CFM\",\"Motor HP\",\"KW\",\"kW\",\"Airflow\",\"Length\",\"Weight\",\"Pressure\",\"Size\",\"Phase\")) tbody tr td:nth-child(5)",
+          "status": "proven",
+          "requires": "Rendered catalog captured after opening the applicable tabs",
+          "proof": "27/30"
+        }
+      ]
+    },
+    "replacement_sku": {
+      "status": "partial",
+      "browser_instructions": "Open Replacement Parts. Read individual catalog numbers. Check the Description and Use With columns separately.",
+      "verify": "Compare with the labeled section on the rendered detail.",
+      "pitfalls": [],
+      "not_available_when": "The named field does not appear on the rendered product page.",
+      "routes": [
+        {
+          "type": "browser_css",
+          "how": "[role=\"tabpanel\"][id*=\"replacement\" i] table:has(th:nth-child(1):-soup-contains(\"Catalog Number\",\"Catalog No\",\"Catalog #\",\"Model Number\",\"Model No\",\"Model #\",\"Part Number\",\"Part No\",\"Part #\")) tbody tr td:nth-child(1), [role=\"tabpanel\"][id*=\"replacement\" i] table:has(th:nth-child(2):-soup-contains(\"Catalog Number\",\"Catalog No\",\"Catalog #\",\"Model Number\",\"Model No\",\"Model #\",\"Part Number\",\"Part No\",\"Part #\")) tbody tr td:nth-child(2), [role=\"tabpanel\"][id*=\"replacement\" i] table:has(th:nth-child(3):-soup-contains(\"Catalog Number\",\"Catalog No\",\"Catalog #\",\"Model Number\",\"Model No\",\"Model #\",\"Part Number\",\"Part No\",\"Part #\")) tbody tr td:nth-child(3), [role=\"tabpanel\"][id*=\"replacement\" i] table:has(th:nth-child(4):-soup-contains(\"Catalog Number\",\"Catalog No\",\"Catalog #\",\"Model Number\",\"Model No\",\"Model #\",\"Part Number\",\"Part No\",\"Part #\")) tbody tr td:nth-child(4), [role=\"tabpanel\"][id*=\"replacement\" i] table:has(th:nth-child(5):-soup-contains(\"Catalog Number\",\"Catalog No\",\"Catalog #\",\"Model Number\",\"Model No\",\"Model #\",\"Part Number\",\"Part No\",\"Part #\")) tbody tr td:nth-child(5)",
+          "status": "partial",
+          "requires": "Rendered catalog captured after opening the applicable tabs",
+          "proof": "13/30"
+        }
+      ]
+    },
+    "category": {
+      "status": "partial",
+      "browser_instructions": "Use the manufacturer category listing that links the current product. The detailed category names are in the browser listing evidence.",
+      "verify": "Compare with the labeled section on the rendered detail.",
+      "pitfalls": [],
+      "not_available_when": "No dedicated detail-page route was seen in the survey.",
+      "routes": []
+    },
+    "image": {
+      "status": "proven",
+      "browser_instructions": "Record the hero image source URL at 300 px. The header logo and thumbnail gallery are excluded.",
+      "verify": "Compare with the labeled section on the rendered detail.",
+      "pitfalls": [],
+      "not_available_when": "The named field does not appear on the rendered product page.",
+      "routes": [
+        {
+          "type": "browser_css",
+          "how": "img[src*=\"width=300\" i]:not([src*=\"/logos/\" i])@src",
+          "status": "proven",
+          "requires": "Rendered catalog captured after opening the applicable tabs",
+          "proof": "30/30"
+        }
+      ]
+    },
+    "specs": {
+      "status": "proven",
+      "browser_instructions": "Open the model or specification tabs and read the technical table rows next to their printed model numbers.",
+      "verify": "Compare with the labeled section on the rendered detail.",
+      "pitfalls": [],
+      "not_available_when": "The named field does not appear on the rendered product page.",
+      "routes": [
+        {
+          "type": "browser_css",
+          "how": "[role=\"tabpanel\"]:not([id*=\"replacement\" i]):not([id*=\"accessor\" i]) table:has(th:-soup-contains(\"Voltage\",\"Watt\",\"Amp\",\"BTU\",\"CFM\",\"Motor HP\",\"KW\",\"kW\",\"Airflow\",\"Length\",\"Weight\",\"Pressure\",\"Size\",\"Phase\")) tbody tr",
+          "status": "proven",
+          "requires": "Rendered catalog captured after opening the applicable tabs",
+          "proof": "27/30"
+        }
+      ]
+    },
+    "spec_sheet": {
+      "status": "not published",
+      "browser_instructions": "Open Documentation and let it finish loading. Record direct PDFs labeled Specification, Data Sheet or Submittal. Read family-level links as candidates pending exact code proof.",
+      "verify": "Compare with the labeled section on the rendered detail.",
+      "pitfalls": [],
+      "not_available_when": "No direct specification PDF was linked in the 30-page sample. Specification & Submittal opens a blank user-filled form. Exploded drawings and operation manuals have their own routes.",
+      "routes": [
+        {
+          "type": "browser_css",
+          "how": "[role=\"tabpanel\"] a[href*=\".pdf\" i][href*=\"submittal\" i], [role=\"tabpanel\"] a[href*=\".pdf\" i][href*=\"specification\" i], [role=\"tabpanel\"] a[href*=\".pdf\" i][href*=\"spec-sheet\" i], [role=\"tabpanel\"] a[href*=\".pdf\" i]:-soup-contains(\"Spec Sheet\",\"Specification Sheet\",\"Data Sheet\",\"Submittal\")@href",
+          "status": "not published",
+          "requires": "Rendered catalog captured after opening the applicable tabs",
+          "proof": "0/30"
+        }
+      ]
+    },
+    "submittal_tool": {
+      "status": "partial",
+      "browser_instructions": "Open Documentation and record the Specification & Submittal link. It opens an empty form with a Generate PDF action.",
+      "verify": "Compare with the labeled section on the rendered detail.",
+      "pitfalls": [],
+      "not_available_when": "The named field does not appear on the rendered product page.",
+      "routes": [
+        {
+          "type": "browser_css",
+          "how": "[role=\"tabpanel\"] a[href*=\"submittal=true\" i]@href",
+          "status": "partial",
+          "requires": "Rendered catalog captured after opening the applicable tabs",
+          "proof": "8/30"
+        }
+      ]
+    },
+    "installation": {
+      "status": "partial",
+      "browser_instructions": "Open Documentation and record explicit installation document links and instructions.",
+      "verify": "Compare with the labeled section on the rendered detail.",
+      "pitfalls": [],
+      "not_available_when": "The named field does not appear on the rendered product page.",
+      "routes": [
+        {
+          "type": "browser_css",
+          "how": "[role=\"tabpanel\"] a[href*=\".pdf\" i][href*=\"install\" i], [role=\"tabpanel\"] a[href*=\".pdf\" i][href*=\"instruction\" i], [role=\"tabpanel\"] a[href*=\".pdf\" i]:-soup-contains(\"Installation\",\"Instructions\")@href",
+          "status": "partial",
+          "requires": "Rendered catalog captured after opening the applicable tabs",
+          "proof": "6/30"
+        }
+      ]
+    },
+    "manual": {
+      "status": "partial",
+      "browser_instructions": "Open Documentation and record PDFs explicitly labeled as manuals.",
+      "verify": "Compare with the labeled section on the rendered detail.",
+      "pitfalls": [],
+      "not_available_when": "The named field does not appear on the rendered product page.",
+      "routes": [
+        {
+          "type": "browser_css",
+          "how": "[role=\"tabpanel\"] a[href*=\".pdf\" i][href*=\"manual\" i], [role=\"tabpanel\"] a[href*=\".pdf\" i]:-soup-contains(\"Manual\",\"manual\"), [role=\"tabpanel\"] a[href*=\".pdf\" i]:-soup-contains(\"Operation & Maintenance\")@href",
+          "status": "partial",
+          "requires": "Rendered catalog captured after opening the applicable tabs",
+          "proof": "12/30"
+        }
+      ]
+    },
+    "drawing_cad": {
+      "status": "partial",
+      "browser_instructions": "Record document links explicitly labeled for CAD, diagrams, dimensions or drawings. Leave 3D viewers unopened.",
+      "verify": "Compare with the labeled section on the rendered detail.",
+      "pitfalls": [],
+      "not_available_when": "The named field does not appear on the rendered product page.",
+      "routes": [
+        {
+          "type": "browser_css",
+          "how": "[role=\"tabpanel\"] a[href*=\".pdf\" i][href*=\"draw\" i], [role=\"tabpanel\"] a[href*=\".pdf\" i][href*=\"dimensional\" i], [role=\"tabpanel\"] a[href*=\".pdf\" i]:-soup-contains(\"Dimensional Drawing\",\"Wiring Diagram\",\"Drawing\"), section:has(div:-soup-contains(\"Exploded View Drawing\")) a[href*=\".pdf\" i]@href",
+          "status": "partial",
+          "requires": "Rendered catalog captured after opening the applicable tabs",
+          "proof": "5/30"
+        }
+      ]
+    },
+    "certificate": {
+      "status": "not published",
+      "browser_instructions": "Record certificates if Documentation labels a file as certification or compliance evidence.",
+      "verify": "Compare with the labeled section on the rendered detail.",
+      "pitfalls": [],
+      "not_available_when": "The named field does not appear on the rendered product page.",
+      "routes": [
+        {
+          "type": "browser_css",
+          "how": "[role=\"tabpanel\"] a[href*=\".pdf\" i][href*=\"certificate\" i], [role=\"tabpanel\"] a[href*=\".pdf\" i]:-soup-contains(\"Certificate\",\"Certification\")@href",
+          "status": "not published",
+          "requires": "Rendered catalog captured after opening the applicable tabs",
+          "proof": "0/30"
+        }
+      ]
+    },
+    "sds": {
+      "status": "not published",
+      "browser_instructions": "Record a PDF only when Documentation labels it SDS or Safety Data Sheet.",
+      "verify": "Compare with the labeled section on the rendered detail.",
+      "pitfalls": [],
+      "not_available_when": "The named field does not appear on the rendered product page.",
+      "routes": [
+        {
+          "type": "browser_css",
+          "how": "[role=\"tabpanel\"] a[href*=\".pdf\" i][href*=\"sds\" i], [role=\"tabpanel\"] a[href*=\".pdf\" i]:-soup-contains(\"Safety Data Sheet\")@href",
+          "status": "not published",
+          "requires": "Rendered catalog captured after opening the applicable tabs",
+          "proof": "0/30"
+        }
+      ]
+    },
+    "catalog": {
+      "status": "not published",
+      "browser_instructions": "Record catalog PDFs explicitly linked in Documentation.",
+      "verify": "Compare with the labeled section on the rendered detail.",
+      "pitfalls": [],
+      "not_available_when": "The named field does not appear on the rendered product page.",
+      "routes": [
+        {
+          "type": "browser_css",
+          "how": "[role=\"tabpanel\"] a[href*=\".pdf\" i][href*=\"catalog\" i], [role=\"tabpanel\"] a[href*=\".pdf\" i]:-soup-contains(\"Catalog\")@href",
+          "status": "not published",
+          "requires": "Rendered catalog captured after opening the applicable tabs",
+          "proof": "0/30"
+        }
+      ]
+    },
+    "lifecycle": {
+      "status": "not published",
+      "browser_instructions": "Use a publication or availability status only if TPI labels it on the product detail.",
+      "verify": "Compare with the labeled section on the rendered detail.",
+      "pitfalls": [],
+      "not_available_when": "No dedicated detail-page route was seen in the survey.",
+      "routes": []
+    },
+    "children": {
+      "status": "proven",
+      "browser_instructions": "Read listed orderable codes from the published model-number and catalog-number columns. Replacement parts remain under the replacement-parts field.",
+      "verify": "Compare with the labeled section on the rendered detail.",
+      "pitfalls": [],
+      "not_available_when": "The named field does not appear on the rendered product page.",
+      "routes": [
+        {
+          "type": "browser_css",
+          "how": "[role=\"tabpanel\"]:not([id*=\"replacement\" i]):not([id*=\"accessor\" i]) table:has(th:nth-child(1):-soup-contains(\"Catalog Number\",\"Catalog No\",\"Catalog #\",\"Model Number\",\"Model No\",\"Model #\",\"Part Number\",\"Part No\",\"Part #\")) tbody tr td:nth-child(1), [role=\"tabpanel\"]:not([id*=\"replacement\" i]):not([id*=\"accessor\" i]) table:has(th:nth-child(2):-soup-contains(\"Catalog Number\",\"Catalog No\",\"Catalog #\",\"Model Number\",\"Model No\",\"Model #\",\"Part Number\",\"Part No\",\"Part #\")) tbody tr td:nth-child(2), [role=\"tabpanel\"]:not([id*=\"replacement\" i]):not([id*=\"accessor\" i]) table:has(th:nth-child(3):-soup-contains(\"Catalog Number\",\"Catalog No\",\"Catalog #\",\"Model Number\",\"Model No\",\"Model #\",\"Part Number\",\"Part No\",\"Part #\")) tbody tr td:nth-child(3), [role=\"tabpanel\"]:not([id*=\"replacement\" i]):not([id*=\"accessor\" i]) table:has(th:nth-child(4):-soup-contains(\"Catalog Number\",\"Catalog No\",\"Catalog #\",\"Model Number\",\"Model No\",\"Model #\",\"Part Number\",\"Part No\",\"Part #\")) tbody tr td:nth-child(4), [role=\"tabpanel\"]:not([id*=\"replacement\" i]):not([id*=\"accessor\" i]) table:has(th:nth-child(5):-soup-contains(\"Catalog Number\",\"Catalog No\",\"Catalog #\",\"Model Number\",\"Model No\",\"Model #\",\"Part Number\",\"Part No\",\"Part #\")) tbody tr td:nth-child(5)",
+          "status": "proven",
+          "requires": "Rendered catalog captured after opening the applicable tabs",
+          "proof": "30/30"
+        }
+      ]
+    },
+    "etim": {
+      "status": "not published",
+      "browser_instructions": "Record only ETIM class codes explicitly stated by TPI.",
+      "verify": "Compare with the labeled section on the rendered detail.",
+      "pitfalls": [],
+      "not_available_when": "No dedicated detail-page route was seen in the survey.",
+      "routes": []
+    }
+  },
+  "rules": [
+    "Never compose or guess a URL: every value comes from a listed route or the browser instructions.",
+    "A route below 90% of the sample is partial: try the next route, then the browser instructions, then record not_available_when."
+  ],
+  "sample_urls": [
+    "https://productsearch.tpicorp.com/heating/duct-heaters/pd/pd-series-packaged-duct-heater",
+    "https://productsearch.tpicorp.com/thermostats/GuardsAccessories/Guards/TG-Series-Thermostat-Guards",
+    "https://productsearch.tpicorp.com/heating/electric-infrared-heaters/InfraredControls/ICPControlPanels",
+    "https://productsearch.tpicorp.com/Ventilation/Roof-Ventilators/Roof-Ventilator/Direct-Drive-Roof-Ventilators",
+    "https://productsearch.tpicorp.com/heating/air-curtain/cf-c/cfc-series-tpi-commercial-air-curtains",
+    "https://productsearch.tpicorp.com/heating/specialty-heaters/tsh/tsh-series-fan-forced-kickspace-specialty-heater",
+    "https://productsearch.tpicorp.com/heating/portable-heaters/HD-Portables-Infrared/rhg-series-portable-infrared-instant-onoff-heat-gun",
+    "https://productsearch.tpicorp.com/thermostats/line-voltage-thermostats/Line-Voltage-Thermostats/lr-series-bi-metal-outdoor-thermostats",
+    "https://productsearch.tpicorp.com/heating/architectural-sill-line/RadiusFrontBottomIntake-9100-9300/9100DraftBarrier",
+    "https://productsearch.tpicorp.com/heating/wall-convectors/8800/8800-series-institutional-wall-convector",
+    "https://productsearch.tpicorp.com/heating/ceiling-and-cove/3470/3470-series-commercial-fan-forced-surface-mounted-ceiling-heater",
+    "https://productsearch.tpicorp.com/heating/thermal-area-treatment/HR/hr-series-hot-room-heater",
+    "https://productsearch.tpicorp.com/Ventilation/circulators/24-inches-and-30-inches-assembled-heads-and-mounts/industrial-assembled-circulator-heads",
+    "https://productsearch.tpicorp.com/lighting/Lights-Products/StandardMachineTool/StandardDutyMachineToolLights",
+    "https://productsearch.tpicorp.com/Ventilation/Tubeaxial-Duct-Fan/TubeaxialDuctFan/Tubeaxial-Direct-Drive-Duct-Fans-w-1Phase",
+    "https://productsearch.tpicorp.com/Ventilation/exhaust-fans-and-guards/venturi-mounted-direct-drive/venturi-mounted-direct-drive-exhaust-fans",
+    "https://productsearch.tpicorp.com/heating/wall-heaters/4400/4400-series-low-profile-commercial-fan-forced-wall-heater-with-wall-box-Single",
+    "https://productsearch.tpicorp.com/lighting/Loading-Dock-Lights/loading-dock-lights-w-Fully-Assembled-Standard-Duty-Loading-Dock-Arms/Incandescent",
+    "https://productsearch.tpicorp.com/heating/baseboard-heaters/2900C/2900c-series-electric-baseboard-heavy-duty-commercial-convection-heater",
+    "https://productsearch.tpicorp.com/heating/In-Floor-Heat/FH-INfloor/fh-series-in-floor-fan-forced-specialty-heater",
+    "https://productsearch.tpicorp.com/Ventilation/industrial-blowers/36-inches-42-inches-and-48-inches-belt-drive-portable/36-inches-and-42-inches-and-48-inches-tpi-commercial-belt-drive-portable-blowers",
+    "https://productsearch.tpicorp.com/Ventilation/workstation-fans/Commercial-Floor/TPI-commercial-floor-fans",
+    "https://productsearch.tpicorp.com/heating/unit-heaters/5600/5600-series-multiple-wattage-fan-forced-unit-heater",
+    "https://productsearch.tpicorp.com/thermostats/Controls/HumidistatDeHumidistat/Electromechanical-DeHumidistat",
+    "https://productsearch.tpicorp.com/Ventilation/Ceiling-Fans/industrial-ceiling-fans/industrial-ceiling-fans",
+    "https://productsearch.tpicorp.com/heating/hazardous-location-and-washdown/fep/hazardous-location-convector-fep-series-single-phase-hazardous-location-wall-convector",
+    "https://productsearch.tpicorp.com/heating/duct-heaters/HotPod/hotpod-supplemental-duct-mounted-heating-system",
+    "https://productsearch.tpicorp.com/heating/electric-infrared-heaters/mm/mm-series-mitey-midget-electric-infrared-heater",
+    "https://productsearch.tpicorp.com/Ventilation/Roof-Ventilators/Belt-Drive-Hooded-Roof-Ventilator/Belt-Drive-Hooded-Roof-Ventilators",
+    "https://productsearch.tpicorp.com/heating/specialty-heaters/rph/rph-series-pumphouse-convection-specialty-heater"
+  ],
+  "classification": "Visible catalog title and rendered product table, confirmed by the captured sample."
+}

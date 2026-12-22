@@ -1,0 +1,100 @@
+{
+ "report": {
+  "site": "https://www.tpicorp.com",
+  "pages": 1,
+  "unmatched_pages": [],
+  "variants": {
+   "TPI publisher gallery": {
+    "pages": 1,
+    "fields": {
+     "name": "1/1",
+     "description": "1/1",
+     "image": "1/1",
+     "spec_sheet": "0/1",
+     "install_guide": "0/1",
+     "certificates": "0/1"
+    }
+   }
+  },
+  "failing": {
+   "TPI publisher gallery.spec_sheet": [
+    {
+     "page": "https://www.tpicorp.com/baseboard-2900-commercial.html",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    }
+   ],
+   "TPI publisher gallery.install_guide": [
+    {
+     "page": "https://www.tpicorp.com/baseboard-2900-commercial.html",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    }
+   ],
+   "TPI publisher gallery.certificates": [
+    {
+     "page": "https://www.tpicorp.com/baseboard-2900-commercial.html",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    }
+   ]
+  },
+  "missing_instructions": [],
+  "html_only": true,
+  "page_and_robots_requests": 0,
+  "stopped": "",
+  "unattempted": 0,
+  "families": {},
+  "parts_with_parent": 0,
+  "spec_sources": {
+   "none": 1
+  }
+ },
+ "results": [
+  {
+   "url": "https://www.tpicorp.com/baseboard-2900-commercial.html",
+   "variant": "TPI publisher gallery",
+   "children_kind": null,
+   "fields": {
+    "name": [
+     "Baseboard 2900 Commercial"
+    ],
+    "description": [
+     "2900-2C Commercial Baseboard Heater",
+     "2900-3C Commercial Baseboard Heater",
+     "2900-4C Commercial Baseboard Heater",
+     "2900-6C Commercial Baseboard Heater"
+    ],
+    "image": [
+     "https://sionnigh.sirv.com/Spins/BASEBOARDS/2900-Series/2900-2c/2900-2C/2900-2C-01-01.jpg?scale.option=fill&scale.width=500"
+    ],
+    "spec_sheet": [],
+    "install_guide": [],
+    "certificates": []
+   },
+   "trace": {
+    "name": [
+     "read ok"
+    ],
+    "description": [
+     "read ok"
+    ],
+    "image": [
+     "read ok"
+    ],
+    "spec_sheet": [
+     "read FAIL no matching HTML value"
+    ],
+    "install_guide": [
+     "read FAIL no matching HTML value"
+    ],
+    "certificates": [
+     "read FAIL no matching HTML value"
+    ]
+   }
+  }
+ ]
+}

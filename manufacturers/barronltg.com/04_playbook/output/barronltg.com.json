@@ -1,0 +1,99 @@
+{
+ "site": "https://barronltg.com",
+ "learned": "2026-12-11, barron ICM agent (sample gap-fill; shape copied from finelite.com playbook), HTML-only walk-through over plain HTTP (rung 1) of detail pages id=4 (82-1 signage, Exitronix), id=462 (FPR4 downlight, Trace-Lite), id=49 (TRL Triton emergency), id=477 (SSF-LE stairwell), id=427 (WPX-G3 exit), id=302 (Phoenix Plus inverter) plus the 28-page survey sample.",
+ "navigation": {
+  "start": ["https://barronltg.com/sitemap-products.php"],
+  "product_links": {"do": "read", "css": "loc", "attr": "text", "all": true},
+  "instructions": "sitemap-index.xml -> sitemap-products.php lists every public detail page (detail.php?product=<slug>&id=<n>). Growlite detail ids 301 to growlite.com (other host) and are not in this sitemap. A few listed ids answer the site's own 'Forbidden 403' page (unpublished): record, do not retry.",
+  "not_products": ["/category.php", "/brand.php", "/search.php", "/literature.php"]
+ },
+ "variants": [
+  {
+   "name": "series_with_part_numbers",
+   "match": {"css": "#skus div.col-sm-3"},
+   "children_kind": "listed",
+   "fields": {
+    "sku": {
+     "steps": [{"do": "read", "css": "script[type='application/ld+json']", "text": "\"mpn\"", "attr": "text", "extract": "\"mpn\"\\s*:\\s*\"([^\"]+)\""}],
+     "instructions": "Series code: the page data (JSON-LD Product mpn/sku), e.g. 'FPR4', '82-1', 'TRITONLED' (page heading 'TRL Triton'). It is the SERIES, not an orderable part: orderable codes are the children in tab 'Part Numbers'.",
+     "sku_kind": "series",
+     "pitfalls": ["mpn can differ from the heading abbreviation (TRITONLED vs 'TRL Triton')"]
+    },
+    "name": {
+     "steps": [{"do": "read", "css": "h1"}],
+     "instructions": "Banner heading at the top (h1.h3), e.g. 'FPR4 Series 4\" Ultra-Thin Recessed LED Downlight'."
+    },
+    "description": {
+     "steps": [{"do": "read", "css": "meta[name='description']", "attr": "content"}],
+     "instructions": "Paragraph under the heading in tab 'Main' (same text as the meta description and JSON-LD description)."
+    },
+    "category": {
+     "steps": [{"do": "read", "css": "ul.breadcrumb li.breadcrumb-item:nth-child(2) a"}],
+     "instructions": "Breadcrumb top right: 'Home > <Category> > <product>'; take the middle item (e.g. 'Indoor', 'Emergency Lighting', 'Specialty Signage'). Brand is JSON-LD brand.name (Exitronix / Trace-Lite / specialtyLED)."
+    },
+    "image": {
+     "steps": [{"do": "read", "css": "img#pic", "attr": "src"}],
+     "instructions": "Large photo left of the description (img id 'pic', /img/products/<code>_1_lg.jpg); the same URL is JSON-LD mainEntity.image[0]. Record the URL only.",
+     "pitfalls": ["menu thumbnails under /img/home-images/ are on every page"]
+    },
+    "specs": {
+     "steps": [{"do": "read", "css": "#features-main li", "all": true}],
+     "instructions": "Section 'Features' (tab 'Features'): bullets grouped under h4 headings (Construction, Optics/LEDs, Electrical, Listings...). No spec table on the page; full specs are in the spec sheet.",
+     "pitfalls": ["Accessories tab rows (div.row.accessories: 'SW1 Single Switch') are accessories, not specs"],
+     "not_available_when": "a page with no Features section"
+    },
+    "spec_sheet": {
+     "steps": [{"do": "read", "css": ".details a.btn[href*='/pdf/']", "text": "(?i)^\\s*spec sheet\\s*$", "attr": "href"}],
+     "instructions": "Tab 'Documents': first tile, label '<code> Specification' / '... Spec Sheet' / '... Specifications' (barronltg.com/pdf/<code>.pdf). Read from the 'Spec Sheet' button under the description (div.details a.btn, same PDF as the Documents tile; lighting G12: tiles labelled without 'spec', e.g. GUARDS 'Vandal Resistant Polycarbonate Guards', were missed). Links only.",
+     "pitfalls": ["'Download All (.zip)' is a ZIP of all documents"]
+    },
+    "installation": {
+     "steps": [{"do": "read", "css": "#documents .font-weight-bold a", "text": "(?i)install", "attr": "href", "all": true}],
+     "instructions": "Tab 'Documents': tiles labelled '... Install' / 'Install Instructions' / 'Installation Instructions'.",
+     "not_available_when": "no install tile"
+    },
+    "manual": {
+     "steps": [{"do": "read", "css": "#documents .font-weight-bold a", "text": "(?i)manual", "attr": "href", "all": true}],
+     "instructions": "Tab 'Documents': tiles labelled '... Manual' (LiteLogic App Manual, Guardian G3 Software Manual; shared across families).",
+     "not_available_when": "most products"
+    },
+    "drawing_cad": {
+     "steps": [{"do": "read", "css": "#ies-files a[href*='ies/']", "attr": "href", "all": true}],
+     "instructions": "Tab 'IES Files': one link per .IES file (href relative 'ies/<file>.IES'). Record, never open.",
+     "not_available_when": "non-luminaire products (signs, inverters, controls)"
+    },
+    "catalog": {
+     "steps": [{"do": "read", "css": "#documents a[href*='/literature/']", "attr": "href", "all": true}],
+     "instructions": "Tab 'Documents': brochure tiles under /pdf/literature/ (e.g. 'Downlight Brochure').",
+     "pitfalls": ["the site menu also links /pdf/literature/*quick-reference-guide.pdf on every page: read only inside #documents"],
+     "not_available_when": "no brochure tile"
+    },
+    "children": {
+     "steps": [{"do": "read", "css": "#skus div.col-sm-3", "all": true}],
+     "instructions": "Tab 'Part Numbers' (div#skus, in the server HTML): each cell is one orderable part number, e.g. '82-1-1-01-0'. Ignore the note 'Contact us or your sales rep if you need a part number that isn't listed here.' The 'Configure Product' tab shows the segment grammar: never build codes from it."
+    }
+   }
+  },
+  {
+   "name": "series_only",
+   "match": {"css": "script[type='application/ld+json']", "text": "\"mpn\""},
+   "fields": {
+    "sku": {
+     "steps": [{"do": "read", "css": "script[type='application/ld+json']", "text": "\"mpn\"", "attr": "text", "extract": "\"mpn\"\\s*:\\s*\"([^\"]+)\""}],
+     "instructions": "No 'Part Numbers' tab: the series/model code in JSON-LD mpn (e.g. 'PHXCOM', 'SON3') is the only code printed.",
+     "sku_kind": "series"
+    },
+    "name": {"steps": [{"do": "read", "css": "h1"}], "instructions": "Banner heading (h1)."},
+    "description": {"steps": [{"do": "read", "css": "meta[name='description']", "attr": "content"}], "instructions": "Paragraph under the heading in tab 'Main'."},
+    "category": {"steps": [{"do": "read", "css": "ul.breadcrumb li.breadcrumb-item:nth-child(2) a"}], "instructions": "Breadcrumb middle item."},
+    "image": {"steps": [{"do": "read", "css": "img#pic", "attr": "src"}], "instructions": "Large photo (img#pic)."},
+    "specs": {"steps": [{"do": "read", "css": "#features-main li", "all": true}], "instructions": "Section 'Features' bullets.", "not_available_when": "no Features section"},
+    "spec_sheet": {"steps": [{"do": "read", "css": ".details a.btn[href*='/pdf/']", "text": "(?i)^\\s*spec sheet\\s*$", "attr": "href"}], "instructions": "Tab 'Documents': the '... Spec Sheet' / 'Specification' tile."},
+    "installation": {"steps": [{"do": "read", "css": "#documents .font-weight-bold a", "text": "(?i)install", "attr": "href", "all": true}], "instructions": "Tab 'Documents': install tiles.", "not_available_when": "no install tile"},
+    "manual": {"steps": [{"do": "read", "css": "#documents .font-weight-bold a", "text": "(?i)manual", "attr": "href", "all": true}], "instructions": "Tab 'Documents': manual tiles.", "not_available_when": "most products"},
+    "drawing_cad": {"steps": [{"do": "read", "css": "#ies-files a[href*='ies/']", "attr": "href", "all": true}], "instructions": "Tab 'IES Files' links.", "not_available_when": "non-luminaires"},
+    "catalog": {"steps": [{"do": "read", "css": "#documents a[href*='/literature/']", "attr": "href", "all": true}], "instructions": "Tab 'Documents': /pdf/literature/ brochure tiles.", "not_available_when": "no brochure tile"}
+   }
+  }
+ ]
+}

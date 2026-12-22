@@ -1,0 +1,2 @@
+pass flagged: sku mixed (item numbers F-L/Nuura/NEO; PHOS series code)
+exit=0; pages 12, unmatched 0, missing_instructions 0; family 12/12 name, category, specs; sku 11/12 (NUR_US-3032002: Nuura configurator never loaded, 26 Nuura pages); spec_sheet 11/12, image 6/12, installation 4/12, drawing_cad 3/12; values.md 12/12 ok. Round 2: round 1 sku 9/12 (configurator loaded after capture) -> 102 pages recaptured waiting for .configurator-groups ul.conf-props

@@ -1,0 +1,1807 @@
+{
+ "report": {
+  "site": "https://americanglowlighting.com",
+  "pages": 30,
+  "unmatched_pages": [],
+  "variants": {
+   "product": {
+    "pages": 30,
+    "fields": {
+     "sku": "26/30",
+     "name": "30/30",
+     "description": "26/30",
+     "category": "30/30",
+     "image": "30/30",
+     "spec_sheet": "15/30",
+     "installation": "6/30",
+     "catalog": "5/30"
+    }
+   }
+  },
+  "failing": {
+   "product.installation": [
+    {
+     "page": "https://americanglowlighting.com/product/fleur-de-lis/",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    },
+    {
+     "page": "https://americanglowlighting.com/product/gas-connector-cover-304-stainless-steel/",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    },
+    {
+     "page": "https://americanglowlighting.com/product/fixed-evenglo-heater-with-line-supply/",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    }
+   ],
+   "product.catalog": [
+    {
+     "page": "https://americanglowlighting.com/product/fleur-de-lis/",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    },
+    {
+     "page": "https://americanglowlighting.com/product/gas-connector-cover-304-stainless-steel/",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    },
+    {
+     "page": "https://americanglowlighting.com/product/the-kronberg",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    }
+   ],
+   "product.spec_sheet": [
+    {
+     "page": "https://americanglowlighting.com/product/gas-connector-cover-304-stainless-steel/",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    },
+    {
+     "page": "https://americanglowlighting.com/product/fixed-evenglo-heater-with-line-supply/",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    },
+    {
+     "page": "https://americanglowlighting.com/product/plastic-ladder-rest-balls/",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    }
+   ],
+   "product.sku": [
+    {
+     "page": "https://americanglowlighting.com/product/copper-chain/",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    },
+    {
+     "page": "https://americanglowlighting.com/product/gray-classic-fire-glass/",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    },
+    {
+     "page": "https://americanglowlighting.com/product/starfire-classic-fire-glass/",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    }
+   ],
+   "product.description": [
+    {
+     "page": "https://americanglowlighting.com/product/copper-chain/",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    },
+    {
+     "page": "https://americanglowlighting.com/product/gray-classic-fire-glass/",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    },
+    {
+     "page": "https://americanglowlighting.com/product/starfire-classic-fire-glass/",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    }
+   ]
+  },
+  "missing_instructions": [],
+  "html_only": true,
+  "page_and_robots_requests": 0,
+  "stopped": "",
+  "unattempted": 0,
+  "families": {},
+  "parts_with_parent": 0,
+  "spec_sources": {
+   "linked_spec_sheet_unproven": 15,
+   "none": 15
+  }
+ },
+ "results": [
+  {
+   "url": "https://americanglowlighting.com/product/fleur-de-lis/",
+   "variant": "product",
+   "children_kind": null,
+   "fields": {
+    "sku": [
+     "F11"
+    ],
+    "name": [
+     "Fleur De Lis Finial"
+    ],
+    "description": [
+     "Description Spec Sheet Add a touch of Europe to your gas or electric lamp with our sophisticated Fleur de Lis finial. Sand cast aluminum Available in all powder finishes 2.5″W x 4″H"
+    ],
+    "category": [
+     "Accessories & Parts",
+     "Lamp Finials"
+    ],
+    "image": [
+     "https://cdn11.bigcommerce.com/s-ytjtlhb50u/products/289/images/494/fleur__82771__06464.1729521338.386.513.jpg?c=1"
+    ],
+    "spec_sheet": [
+     "https://americanglowlighting.com/content/pdfs/Finials.pdf"
+    ],
+    "installation": [],
+    "catalog": []
+   },
+   "trace": {
+    "sku": [
+     "read ok"
+    ],
+    "name": [
+     "read ok"
+    ],
+    "description": [
+     "read ok"
+    ],
+    "category": [
+     "read ok"
+    ],
+    "image": [
+     "read ok"
+    ],
+    "spec_sheet": [
+     "read ok"
+    ],
+    "installation": [
+     "read FAIL no matching HTML value"
+    ],
+    "catalog": [
+     "read FAIL no matching HTML value"
+    ]
+   },
+   "spec_source": {
+    "source": "linked_spec_sheet_unproven",
+    "url": "https://americanglowlighting.com/content/pdfs/Finials.pdf"
+   }
+  },
+  {
+   "url": "https://americanglowlighting.com/product/gas-connector-cover-304-stainless-steel/",
+   "variant": "product",
+   "children_kind": null,
+   "fields": {
+    "sku": [
+     "ES082"
+    ],
+    "name": [
+     "Gas Connector Cover - 304 Stainless Steel"
+    ],
+    "description": [
+     "Description Gas connection cover - 304 stainless steel"
+    ],
+    "category": [
+     "Heaters",
+     "Heater Accessories"
+    ],
+    "image": [
+     "https://cdn11.bigcommerce.com/s-ytjtlhb50u/products/491/images/799/Gas_Connector_Cover_-_304_Stainless_Steel__36542__28178.1729693289.386.513.jpg?c=1"
+    ],
+    "spec_sheet": [],
+    "installation": [],
+    "catalog": []
+   },
+   "trace": {
+    "sku": [
+     "read ok"
+    ],
+    "name": [
+     "read ok"
+    ],
+    "description": [
+     "read ok"
+    ],
+    "category": [
+     "read ok"
+    ],
+    "image": [
+     "read ok"
+    ],
+    "spec_sheet": [
+     "read FAIL no matching HTML value"
+    ],
+    "installation": [
+     "read FAIL no matching HTML value"
+    ],
+    "catalog": [
+     "read FAIL no matching HTML value"
+    ]
+   }
+  },
+  {
+   "url": "https://americanglowlighting.com/product/the-kronberg",
+   "variant": "product",
+   "children_kind": null,
+   "fields": {
+    "sku": [
+     "9000"
+    ],
+    "name": [
+     "The Kronberg Swiss Gas Lantern"
+    ],
+    "description": [
+     "Description Spec Sheet Kronberg Lamp Installation Instructions (Item #9000) The Kronberg outdoor gas lamp, named after the majestic Kronberg Mountain in the Appenzell Alps of Switzerland, symbolizes elegance and grandeur. It is the largest lamp American Glow Lighting offers, standing just under 4 feet tall on its elegant scrolled supports. With a combination of scale, detail, and craftsmanship, the Kronberg lamp is an exceptional choice for both magisterial residences and historic streetscapes. Just as Swiss lighting is renowned for its quality and durability, so too is the Kronberg lamp. It is constructed from sand-cast aluminum and includes a certified valve, tempered glass, and a crown with a spike finial. The Kronberg lamp offers various installation options, including post, wall, and pier mounting. It also can be illuminated with gas or electric options. The lamp’s GasGlow® technology uses LED light fixtures that mimic the look, color, and intensity of natural gas mantle lighting. Natural gas or propane burners use artificial silk or rayon fabric bags called mantles to create a unique lighting effect. Open Flame Burners are available in a charming variety of shaped flames for those who prefer the original gas lamp look. The Kronberg lamp can be customized to meet specific needs and preferences. It is ideal for estates, country clubs, restaurants, or historic restorations. The traditional detail inspired by Swiss lighting and the solid construction of the Kronberg lamp makes it a standout piece that adds a touch of sophistication and history to any setting."
+    ],
+    "category": [
+     "Lamps",
+     "Signature Lamps",
+     "Estate Size Lamps (35-44\" Tall)"
+    ],
+    "image": [
+     "https://cdn11.bigcommerce.com/s-ytjtlhb50u/products/354/images/590/kronberg-wall__77915__83773.1729537899.386.513.jpg?c=1"
+    ],
+    "spec_sheet": [
+     "https://americanglowlighting.com/content/pdfs/9000-Kronberg.pdf"
+    ],
+    "installation": [
+     "https://americanglowlighting.com/content/pdfs/3000-3100-3200-3701-9000-Lamp-Instructions.pdf"
+    ],
+    "catalog": []
+   },
+   "trace": {
+    "sku": [
+     "read ok"
+    ],
+    "name": [
+     "read ok"
+    ],
+    "description": [
+     "read ok"
+    ],
+    "category": [
+     "read ok"
+    ],
+    "image": [
+     "read ok"
+    ],
+    "spec_sheet": [
+     "read ok"
+    ],
+    "installation": [
+     "read ok"
+    ],
+    "catalog": [
+     "read FAIL no matching HTML value"
+    ]
+   },
+   "spec_source": {
+    "source": "linked_spec_sheet_unproven",
+    "url": "https://americanglowlighting.com/content/pdfs/9000-Kronberg.pdf"
+   }
+  },
+  {
+   "url": "https://americanglowlighting.com/product/fixed-evenglo-heater-with-line-supply/",
+   "variant": "product",
+   "children_kind": null,
+   "fields": {
+    "sku": [
+     "The EvenGlo Heater with Fixed Line Supply"
+    ],
+    "name": [
+     "Fixed EvenGLO Heater with Line Supply"
+    ],
+    "description": [
+     "Description Experience the warmth and elegance of our propane-fueled infrared patio heater, meticulously designed to elevate your outdoor space. The EvenGLO seamlessly blends functionality with sophistication, ensuring your evenings are cozy and inviting. Crafted with precision, it is available in various finishes, including 316 marine-grade stainless steel, bronze, and black, each radiating a distinct charm. The EvenGLO infrared patio heater is equipped with a shut-off tilt switch that ensures peace of mind as you unwind under its gentle glow. The ease of use is accentuated by an innovative latch bolt system, allowing for effortless tank switch-outs, and a comfort control dial that directs an impressive output of up to 46,000 BTUs. To enhance mobility, the EvenGLO includes a durable wheel kit constructed entirely of 304 stainless steel with double stainless ball bearings and polyurethane wheels. With the EvenGLO, transform your patio into a haven of warmth and luxury."
+    ],
+    "category": [
+     "Heaters",
+     "The EvenGLO Series"
+    ],
+    "image": [
+     "https://cdn11.bigcommerce.com/s-ytjtlhb50u/products/439/images/706/fixed__59259__16978.1729619089.386.513.jpg?c=1"
+    ],
+    "spec_sheet": [],
+    "installation": [],
+    "catalog": []
+   },
+   "trace": {
+    "sku": [
+     "read ok"
+    ],
+    "name": [
+     "read ok"
+    ],
+    "description": [
+     "read ok"
+    ],
+    "category": [
+     "read ok"
+    ],
+    "image": [
+     "read ok"
+    ],
+    "spec_sheet": [
+     "read FAIL no matching HTML value"
+    ],
+    "installation": [
+     "read FAIL no matching HTML value"
+    ],
+    "catalog": [
+     "read FAIL no matching HTML value"
+    ]
+   }
+  },
+  {
+   "url": "https://americanglowlighting.com/product/the-beatrice/",
+   "variant": "product",
+   "children_kind": null,
+   "fields": {
+    "sku": [
+     "EMB02"
+    ],
+    "name": [
+     "The Beatrice Post - 3.5\" Outside Diameter"
+    ],
+    "description": [
+     "Description Spec Sheet Beatrice Post Burial Instructions (Model EMB02) The Mayberry Post Series The Beatrice Post from our Mayberry Series features a more streamlined appearance and subtle detailing. It is designed for burial installation, includes a 3.5\" outside diameter reducing collar, and is recommended for use with Estate Series Lamps. Cast aluminum base dimensions: 9\" W x 26\" H. Burial (Beatrice) or Bolt Down (Andrew) installation Cast aluminum construction 3.5\" outside diameter Smooth body type Available in all finishes Anchoring hardware and template included with Bolt Down post Reducing Collar included Cast Aluminum Ladder Rest options available Please note (Beatrice only): The post length you specify will be the total length of the post, NOT the height of the post out of the ground. All posts 9' and longer will ship via freight."
+    ],
+    "category": [
+     "Posts & Mounts",
+     "Posts"
+    ],
+    "image": [
+     "https://cdn11.bigcommerce.com/s-ytjtlhb50u/products/255/images/456/The_Beatrice_1200x1200__91362__92578.1729272217.386.513.jpg?c=1"
+    ],
+    "spec_sheet": [
+     "https://americanglowlighting.com/content/pdfs/Mayberry-Series.pdf"
+    ],
+    "installation": [
+     "https://americanglowlighting.com/content/pdfs/Beatrice-Post-Burial-Instructions.pdf"
+    ],
+    "catalog": []
+   },
+   "trace": {
+    "sku": [
+     "read ok"
+    ],
+    "name": [
+     "read ok"
+    ],
+    "description": [
+     "read ok"
+    ],
+    "category": [
+     "read ok"
+    ],
+    "image": [
+     "read ok"
+    ],
+    "spec_sheet": [
+     "read ok"
+    ],
+    "installation": [
+     "read ok"
+    ],
+    "catalog": [
+     "read FAIL no matching HTML value"
+    ]
+   },
+   "spec_source": {
+    "source": "linked_spec_sheet_unproven",
+    "url": "https://americanglowlighting.com/content/pdfs/Mayberry-Series.pdf"
+   }
+  },
+  {
+   "url": "https://americanglowlighting.com/product/the-tulip/",
+   "variant": "product",
+   "children_kind": null,
+   "fields": {
+    "sku": [
+     "T5000"
+    ],
+    "name": [
+     "The Tulip"
+    ],
+    "description": [
+     "Description Spec Sheet Maui and Tulip Torch Installation Instructions (Models T5000, T6000 & T6100) Add a distinctive flair to outdoor living with our unique Tulip open flame gas torch. Gas torches bring outdoor entertainment spaces to life by infusing drama and romance. Transform your outdoor living area, walkway, or garden with gas torches!"
+    ],
+    "category": [
+     "Lamps",
+     "Gas Torches"
+    ],
+    "image": [
+     "https://cdn11.bigcommerce.com/s-ytjtlhb50u/products/198/images/421/tulip_white__32200__52472.1729265463.386.513.jpg?c=1"
+    ],
+    "spec_sheet": [
+     "https://americanglowlighting.com/content/pdfs/T5000-Tulip.pdf"
+    ],
+    "installation": [
+     "https://americanglowlighting.com/content/pdfs/Maui-and-Tulip-Torch-Installation-Instructions-1.pdf"
+    ],
+    "catalog": []
+   },
+   "trace": {
+    "sku": [
+     "read ok"
+    ],
+    "name": [
+     "read ok"
+    ],
+    "description": [
+     "read ok"
+    ],
+    "category": [
+     "read ok"
+    ],
+    "image": [
+     "read ok"
+    ],
+    "spec_sheet": [
+     "read ok"
+    ],
+    "installation": [
+     "read ok"
+    ],
+    "catalog": [
+     "read FAIL no matching HTML value"
+    ]
+   },
+   "spec_source": {
+    "source": "linked_spec_sheet_unproven",
+    "url": "https://americanglowlighting.com/content/pdfs/T5000-Tulip.pdf"
+   }
+  },
+  {
+   "url": "https://americanglowlighting.com/product/plastic-ladder-rest-balls/",
+   "variant": "product",
+   "children_kind": null,
+   "fields": {
+    "sku": [
+     "GPB; BPB"
+    ],
+    "name": [
+     "Plastic Ladder Rest Balls"
+    ],
+    "description": [
+     "Description The ornamental ladder rest balls adorn the ends of the plastic and steel ladder rest models. Plastic ladder rest balls Available in gold (GPB) or black (BPB) Can be used with plastic ( LR1; LR2 ) and steel ( LR3 ) ladder rests Push on to 3/4″OD ladder rest"
+    ],
+    "category": [
+     "Accessories & Parts",
+     "Ladder Rests & Plaques"
+    ],
+    "image": [
+     "https://cdn11.bigcommerce.com/s-ytjtlhb50u/products/300/images/507/BlackLadderRestBalls__64377__99958.1729522778.386.513.jpg?c=1"
+    ],
+    "spec_sheet": [],
+    "installation": [],
+    "catalog": []
+   },
+   "trace": {
+    "sku": [
+     "read ok"
+    ],
+    "name": [
+     "read ok"
+    ],
+    "description": [
+     "read ok"
+    ],
+    "category": [
+     "read ok"
+    ],
+    "image": [
+     "read ok"
+    ],
+    "spec_sheet": [
+     "read FAIL no matching HTML value"
+    ],
+    "installation": [
+     "read FAIL no matching HTML value"
+    ],
+    "catalog": [
+     "read FAIL no matching HTML value"
+    ]
+   }
+  },
+  {
+   "url": "https://americanglowlighting.com/product/small-six-sided-pier/",
+   "variant": "product",
+   "children_kind": null,
+   "fields": {
+    "sku": [
+     "RM2"
+    ],
+    "name": [
+     "Small Six-Sided Pier"
+    ],
+    "description": [
+     "Description Spec Sheet Our Small Six-Sided Pier Mount offers a classic, traditional look and can be paired with any of our smaller six-sided lamps. 7.75″W x 3″H Can be paired with any of our smaller six-sided lamps (Item #s 1000, 1200, 1400, 1600, 2900) Sand cast aluminum with access door for line connections Available in all finishes"
+    ],
+    "category": [
+     "Posts & Mounts",
+     "Pier Mounts"
+    ],
+    "image": [
+     "https://cdn11.bigcommerce.com/s-ytjtlhb50u/products/268/images/465/12203_GasLightt_6_22_12_113511__10895__80604.1729274746.386.513.jpg?c=1"
+    ],
+    "spec_sheet": [
+     "https://americanglowlighting.com/content/pdfs/RM2-Small-Six-Sided-Pier-Mount.pdf"
+    ],
+    "installation": [],
+    "catalog": []
+   },
+   "trace": {
+    "sku": [
+     "read ok"
+    ],
+    "name": [
+     "read ok"
+    ],
+    "description": [
+     "read ok"
+    ],
+    "category": [
+     "read ok"
+    ],
+    "image": [
+     "read ok"
+    ],
+    "spec_sheet": [
+     "read ok"
+    ],
+    "installation": [
+     "read FAIL no matching HTML value"
+    ],
+    "catalog": [
+     "read FAIL no matching HTML value"
+    ]
+   },
+   "spec_source": {
+    "source": "linked_spec_sheet_unproven",
+    "url": "https://americanglowlighting.com/content/pdfs/RM2-Small-Six-Sided-Pier-Mount.pdf"
+   }
+  },
+  {
+   "url": "https://americanglowlighting.com/product/the-vulcan-copper-gas-lantern-midsize/",
+   "variant": "product",
+   "children_kind": null,
+   "fields": {
+    "sku": [
+     "VN2"
+    ],
+    "name": [
+     "The Vulcan Copper Gas Lantern - Midsize"
+    ],
+    "description": [
+     "Description Spec Sheet The Vulcan is a gas lamp designed to illuminate outdoor spaces. The lamp features a rectangular shape, a unique departure from the traditional rounded or ornate designs commonly found in gas lamps. This rectangular form offers a modern aesthetic, making it a striking centerpiece for any exterior setting. Crafted with meticulous attention to detail, the Vulcan provides both functional lighting and artistic flair. The clear glass panels encasing the flame ensure maximum light dispersion, brightening up patios, walkways, or gardens. The copper finish adds a touch of luxury and durability, while also naturally patina-ing over time, adding character to the lamp. Installation options for the Vulcan are versatile. The lamp can be mounted on walls or used as a post lamp. This adaptability makes it a suitable choice for a variety of outdoor settings, from residential backyards to commercial properties. Its sturdy construction ensures longevity, making it a long-term investment in outdoor lighting. The Vulcan not only serves as a source of light but also as a statement piece. Its rectangular shape and quality craftsmanship make it stand out. For those seeking to elevate their outdoor space with a blend of modern design and traditional utility, the Vulcan is an ideal choice."
+    ],
+    "category": [
+     "Lamps",
+     "Copper Lamps",
+     "Midsize Lamps (21-44\" Tall)"
+    ],
+    "image": [
+     "https://cdn11.bigcommerce.com/s-ytjtlhb50u/products/419/images/680/Vulcan-_-VN1-P-scaled-1-1__14635__56351__86807.1729615101.386.513.jpg?c=1"
+    ],
+    "spec_sheet": [
+     "https://americanglowlighting.com/content/pdfs/Vulcan-Spec-Sheet.pdf"
+    ],
+    "installation": [],
+    "catalog": []
+   },
+   "trace": {
+    "sku": [
+     "read ok"
+    ],
+    "name": [
+     "read ok"
+    ],
+    "description": [
+     "read ok"
+    ],
+    "category": [
+     "read ok"
+    ],
+    "image": [
+     "read ok"
+    ],
+    "spec_sheet": [
+     "read ok"
+    ],
+    "installation": [
+     "read FAIL no matching HTML value"
+    ],
+    "catalog": [
+     "read FAIL no matching HTML value"
+    ]
+   },
+   "spec_source": {
+    "source": "linked_spec_sheet_unproven",
+    "url": "https://americanglowlighting.com/content/pdfs/Vulcan-Spec-Sheet.pdf"
+   }
+  },
+  {
+   "url": "https://americanglowlighting.com/product/the-kyro-copper-gas-lantern-residential-size/",
+   "variant": "product",
+   "children_kind": null,
+   "fields": {
+    "sku": [
+     "KR1"
+    ],
+    "name": [
+     "The Kyro Copper Gas Lantern - Residential Size"
+    ],
+    "description": [
+     "Description Spec Sheet The Kyro Lantern Copper Gas Lighting Series by American Glow Lighting is designed to bring a blend of magnificence and refinement to both residential and commercial spaces. Available in three sizes—residential, mid-size, and estate—the Kyro copper gas lighting fixture offers a range of options to fit various settings. The lantern can be mounted in multiple ways, including on a post, pier, wall, or as a hanging fixture. This adaptability allows it to seamlessly integrate into different architectural styles, making it a versatile choice for lighting solutions. Illumination options for the Kyro copper gas lighting fixtures are diverse and flexible. It can operate on natural gas, propane, or electricity, providing a range of energy choices to suit individual needs. The gas models come equipped with electronic ignition for ease of use. For those who prefer the classic look of a gas lamp, Open Flame Burners are available, offering a variety of charming flame shapes. Alternatively, an electric line of incandescent fixtures is available for those who prefer LED or traditional light bulbs. Natural copper is one of the standout features of the Kyro lantern. This material is not only aesthetically pleasing but also durable, ensuring this copper gas lighting fixture will stand the test of time. Over time, the copper develops a unique patina, adding a rustic charm to the lantern. This natural aging process ensures that each Kyro lantern becomes a distinctive piece, adding a touch of individuality to any setting. The lantern is also UL certified, ensuring it meets safety standards. Tempered glass is included as standard, with additional glass options available for customization. With its blend of elegance, durability, and versatility, the Kyro copper gas lighting fixture is a sophisticated addition to any outdoor space."
+    ],
+    "category": [
+     "Lamps",
+     "Copper Lamps",
+     "Residential Size Lamps (17-39\" Tall)"
+    ],
+    "image": [
+     "https://cdn11.bigcommerce.com/s-ytjtlhb50u/products/359/images/602/Kyro_KR1-CWB-scaled-3-1__39992__32442__39460__89025.1729607125.386.513.jpg?c=1"
+    ],
+    "spec_sheet": [
+     "https://americanglowlighting.com/content/pdfs/Kyro-Spec-Sheet.pdf"
+    ],
+    "installation": [],
+    "catalog": []
+   },
+   "trace": {
+    "sku": [
+     "read ok"
+    ],
+    "name": [
+     "read ok"
+    ],
+    "description": [
+     "read ok"
+    ],
+    "category": [
+     "read ok"
+    ],
+    "image": [
+     "read ok"
+    ],
+    "spec_sheet": [
+     "read ok"
+    ],
+    "installation": [
+     "read FAIL no matching HTML value"
+    ],
+    "catalog": [
+     "read FAIL no matching HTML value"
+    ]
+   },
+   "spec_source": {
+    "source": "linked_spec_sheet_unproven",
+    "url": "https://americanglowlighting.com/content/pdfs/Kyro-Spec-Sheet.pdf"
+   }
+  },
+  {
+   "url": "https://americanglowlighting.com/product/the-essex",
+   "variant": "product",
+   "children_kind": null,
+   "fields": {
+    "sku": [
+     "1900"
+    ],
+    "name": [
+     "The Essex English Country Gas Lantern"
+    ],
+    "description": [
+     "Description Spec Sheet Essex Lamp Installation Instructions (Item #1900) Inspired by the lamps in the English country, on the green by-ways, and in the quaint villages of the Thames, the Essex Lamp from American Glow Lighting benefits from that area of  England’s unique blend of rural tradition and urban elegance. The gently sloping roof of the Essex Lamp complements a wide range of architectural styles such as Country Cottage, Rustic French, Tuscan, or Mediterranean. Illuminate your outdoor area with this timeless Essex-style lamp by mounting it to a post, pier, or using it as a wall sconce. Crafted from durable materials in Timeless Black and Noble Bronze tones, this beautiful English country lamp is designed to weather Mother Nature – keeping its charm intact for years of use."
+    ],
+    "category": [
+     "Lamps",
+     "Signature Lamps",
+     "Residential Size Lamps (19-27\" Tall)"
+    ],
+    "image": [
+     "https://cdn11.bigcommerce.com/s-ytjtlhb50u/products/137/images/382/essex-thumb__01493__73145.1729260630.386.513.jpg?c=1"
+    ],
+    "spec_sheet": [
+     "https://americanglowlighting.com/content/pdfs/1900-Essex.pdf"
+    ],
+    "installation": [
+     "https://americanglowlighting.com/content/pdfs/1800-1900-2000-2300-2301-Instructions.pdf"
+    ],
+    "catalog": []
+   },
+   "trace": {
+    "sku": [
+     "read ok"
+    ],
+    "name": [
+     "read ok"
+    ],
+    "description": [
+     "read ok"
+    ],
+    "category": [
+     "read ok"
+    ],
+    "image": [
+     "read ok"
+    ],
+    "spec_sheet": [
+     "read ok"
+    ],
+    "installation": [
+     "read ok"
+    ],
+    "catalog": [
+     "read FAIL no matching HTML value"
+    ]
+   },
+   "spec_source": {
+    "source": "linked_spec_sheet_unproven",
+    "url": "https://americanglowlighting.com/content/pdfs/1900-Essex.pdf"
+   }
+  },
+  {
+   "url": "https://americanglowlighting.com/product/the-kamet-table-55/",
+   "variant": "product",
+   "children_kind": null,
+   "fields": {
+    "sku": [
+     "FT107-55"
+    ],
+    "name": [
+     "The Kamet Table - 55\""
+    ],
+    "description": [
+     "Description Fire Bowls & Tables Brochure"
+    ],
+    "category": [
+     "Fire Bowls & Tables",
+     "All Fire Tables",
+     "The Kamet - 1 Size Available"
+    ],
+    "image": [
+     "https://cdn11.bigcommerce.com/s-ytjtlhb50u/products/481/images/784/Kamet_Table55__12335__59729.1729692544.386.513.jpg?c=1"
+    ],
+    "spec_sheet": [],
+    "installation": [],
+    "catalog": [
+     "https://example.invalid/document"
+    ]
+   },
+   "trace": {
+    "sku": [
+     "read ok"
+    ],
+    "name": [
+     "read ok"
+    ],
+    "description": [
+     "read ok"
+    ],
+    "category": [
+     "read ok"
+    ],
+    "image": [
+     "read ok"
+    ],
+    "spec_sheet": [
+     "read FAIL no matching HTML value"
+    ],
+    "installation": [
+     "read FAIL no matching HTML value"
+    ],
+    "catalog": [
+     "read ok"
+    ]
+   }
+  },
+  {
+   "url": "https://americanglowlighting.com/product/the-logan-table-48/",
+   "variant": "product",
+   "children_kind": null,
+   "fields": {
+    "sku": [
+     "FT110-48"
+    ],
+    "name": [
+     "The Logan Table - 48\""
+    ],
+    "description": [
+     "Description Fire Bowls & Tables Brochure"
+    ],
+    "category": [
+     "Fire Bowls & Tables",
+     "All Fire Tables",
+     "The Logan - 2 Sizes Available"
+    ],
+    "image": [
+     "https://cdn11.bigcommerce.com/s-ytjtlhb50u/products/480/images/781/Logan_Table_148__54100__46312.1729692492.386.513.jpg?c=1"
+    ],
+    "spec_sheet": [],
+    "installation": [],
+    "catalog": [
+     "https://example.invalid/document"
+    ]
+   },
+   "trace": {
+    "sku": [
+     "read ok"
+    ],
+    "name": [
+     "read ok"
+    ],
+    "description": [
+     "read ok"
+    ],
+    "category": [
+     "read ok"
+    ],
+    "image": [
+     "read ok"
+    ],
+    "spec_sheet": [
+     "read FAIL no matching HTML value"
+    ],
+    "installation": [
+     "read FAIL no matching HTML value"
+    ],
+    "catalog": [
+     "read ok"
+    ]
+   }
+  },
+  {
+   "url": "https://americanglowlighting.com/product/copper-chain/",
+   "variant": "product",
+   "children_kind": null,
+   "fields": {
+    "sku": [],
+    "name": [
+     "Copper Chain"
+    ],
+    "description": [],
+    "category": [
+     "Lamps",
+     "Copper Lamps",
+     "Copper Lamp Accessories"
+    ],
+    "image": [
+     "https://cdn11.bigcommerce.com/s-ytjtlhb50u/products/424/images/691/Copper_Chain__32050__67241.1729616689.386.513.jpg?c=1"
+    ],
+    "spec_sheet": [],
+    "installation": [],
+    "catalog": []
+   },
+   "trace": {
+    "sku": [
+     "read FAIL no matching HTML value"
+    ],
+    "name": [
+     "read ok"
+    ],
+    "description": [
+     "read FAIL no matching HTML value"
+    ],
+    "category": [
+     "read ok"
+    ],
+    "image": [
+     "read ok"
+    ],
+    "spec_sheet": [
+     "read FAIL no matching HTML value"
+    ],
+    "installation": [
+     "read FAIL no matching HTML value"
+    ],
+    "catalog": [
+     "read FAIL no matching HTML value"
+    ]
+   }
+  },
+  {
+   "url": "https://americanglowlighting.com/product/the-andrew/",
+   "variant": "product",
+   "children_kind": null,
+   "fields": {
+    "sku": [
+     "EMB12"
+    ],
+    "name": [
+     "The Andrew Post - 3.5\" Outside Diameter"
+    ],
+    "description": [
+     "Description Spec Sheet Andrew Post Anchoring Instructions (Model EMB12) The Mayberry Post Series The Andrew Post from our Mayberry Series features a substantial base and handsome detailing. It is designed for bolt down installation, includes a 3.5\" outside diameter reducing collar, anchoring kit and template, and is recommended for use with Estate Series Lamps. Cast aluminum base dimensions: 10.25\" W x 44\" H. Burial (Beatrice) or Bolt Down (Andrew) installation Cast aluminum construction 3.5\" outside diameter Smooth body type Available in all finishes Anchoring hardware amd template included with Bolt Down post Reducing Collar included Cast Aluminum Ladder Rest options available Please note (Beatrice only): The post length you specify will be the total length of the post, NOT the height of the post out of the ground. All posts 9' and longer will ship via freight."
+    ],
+    "category": [
+     "Posts & Mounts",
+     "Posts"
+    ],
+    "image": [
+     "https://cdn11.bigcommerce.com/s-ytjtlhb50u/products/254/images/455/The_Andrew_1200x1200__41324__57451.1729271878.386.513.jpg?c=1"
+    ],
+    "spec_sheet": [
+     "https://americanglowlighting.com/content/pdfs/Mayberry-Series.pdf"
+    ],
+    "installation": [
+     "https://americanglowlighting.com/content/pdfs/Andrew-Post-Anchoring-Instructions-Model-EMB12.pdf"
+    ],
+    "catalog": []
+   },
+   "trace": {
+    "sku": [
+     "read ok"
+    ],
+    "name": [
+     "read ok"
+    ],
+    "description": [
+     "read ok"
+    ],
+    "category": [
+     "read ok"
+    ],
+    "image": [
+     "read ok"
+    ],
+    "spec_sheet": [
+     "read ok"
+    ],
+    "installation": [
+     "read ok"
+    ],
+    "catalog": [
+     "read FAIL no matching HTML value"
+    ]
+   },
+   "spec_source": {
+    "source": "linked_spec_sheet_unproven",
+    "url": "https://americanglowlighting.com/content/pdfs/Mayberry-Series.pdf"
+   }
+  },
+  {
+   "url": "https://americanglowlighting.com/product/the-kenya-table-60/",
+   "variant": "product",
+   "children_kind": null,
+   "fields": {
+    "sku": [
+     "FT108-60"
+    ],
+    "name": [
+     "The Kenya Table - 60\""
+    ],
+    "description": [
+     "Description Fire Bowls & Tables Brochure"
+    ],
+    "category": [
+     "Fire Bowls & Tables",
+     "All Fire Tables",
+     "The Kenya - 2 Sizes Available"
+    ],
+    "image": [
+     "https://cdn11.bigcommerce.com/s-ytjtlhb50u/products/484/images/789/Kenya_Table_60-10__07158__58898.1729692854.386.513.jpg?c=1"
+    ],
+    "spec_sheet": [],
+    "installation": [],
+    "catalog": [
+     "https://example.invalid/document"
+    ]
+   },
+   "trace": {
+    "sku": [
+     "read ok"
+    ],
+    "name": [
+     "read ok"
+    ],
+    "description": [
+     "read ok"
+    ],
+    "category": [
+     "read ok"
+    ],
+    "image": [
+     "read ok"
+    ],
+    "spec_sheet": [
+     "read FAIL no matching HTML value"
+    ],
+    "installation": [
+     "read FAIL no matching HTML value"
+    ],
+    "catalog": [
+     "read ok"
+    ]
+   }
+  },
+  {
+   "url": "https://americanglowlighting.com/product/3-corner-bracket/",
+   "variant": "product",
+   "children_kind": null,
+   "fields": {
+    "sku": [
+     "WM3"
+    ],
+    "name": [
+     "Corner Bracket"
+    ],
+    "description": [
+     "Description Spec Sheet Add architectural detail and interest by combining our Corner Bracket with any of our other wall mount brackets. 15″W x 8.125″H Designed to accept our Universal ( WM1 ), Four-Sided ( WM4 ) and Six-Sided ( WM6 ) wall brackets Sand cast aluminum Available in all finishes"
+    ],
+    "category": [
+     "Posts & Mounts",
+     "Wall Mounts"
+    ],
+    "image": [
+     "https://cdn11.bigcommerce.com/s-ytjtlhb50u/products/272/images/470/corner__08908__29419.1729275846.386.513.jpg?c=1"
+    ],
+    "spec_sheet": [
+     "https://americanglowlighting.com/content/pdfs/WM3-Corner-Wall-Bracket.pdf"
+    ],
+    "installation": [],
+    "catalog": []
+   },
+   "trace": {
+    "sku": [
+     "read ok"
+    ],
+    "name": [
+     "read ok"
+    ],
+    "description": [
+     "read ok"
+    ],
+    "category": [
+     "read ok"
+    ],
+    "image": [
+     "read ok"
+    ],
+    "spec_sheet": [
+     "read ok"
+    ],
+    "installation": [
+     "read FAIL no matching HTML value"
+    ],
+    "catalog": [
+     "read FAIL no matching HTML value"
+    ]
+   },
+   "spec_source": {
+    "source": "linked_spec_sheet_unproven",
+    "url": "https://americanglowlighting.com/content/pdfs/WM3-Corner-Wall-Bracket.pdf"
+   }
+  },
+  {
+   "url": "https://americanglowlighting.com/product/the-rainier-bowl-48/",
+   "variant": "product",
+   "children_kind": null,
+   "fields": {
+    "sku": [
+     "FB111-48"
+    ],
+    "name": [
+     "The Rainier Bowl - 48\""
+    ],
+    "description": [
+     "Description Fire Bowls & Tables Brochure The Rainier Bowl is constructed from Glass Fiber Reinforced Concrete (GFRC) and available: For use with natural gas or liquid propane In four sizes (31″, 36″, 48″ and 60″ OD) With lava rock, lava stone or fire glass; upcharges apply In a variety of finishes All bowl kits include pan, burner, AWEIS and safety backup valve."
+    ],
+    "category": [
+     "Fire Bowls & Tables",
+     "All Fire Bowls",
+     "The Rainier - 4 Sizes Available"
+    ],
+    "image": [
+     "https://cdn11.bigcommerce.com/s-ytjtlhb50u/products/459/images/739/The_Rainier_Bowl__48__73543__32364.1729623688.386.513.jpg?c=1"
+    ],
+    "spec_sheet": [],
+    "installation": [],
+    "catalog": [
+     "https://example.invalid/document"
+    ]
+   },
+   "trace": {
+    "sku": [
+     "read ok"
+    ],
+    "name": [
+     "read ok"
+    ],
+    "description": [
+     "read ok"
+    ],
+    "category": [
+     "read ok"
+    ],
+    "image": [
+     "read ok"
+    ],
+    "spec_sheet": [
+     "read FAIL no matching HTML value"
+    ],
+    "installation": [
+     "read FAIL no matching HTML value"
+    ],
+    "catalog": [
+     "read ok"
+    ]
+   }
+  },
+  {
+   "url": "https://americanglowlighting.com/product/triple-upright/",
+   "variant": "product",
+   "children_kind": null,
+   "fields": {
+    "sku": [
+     "ETUS"
+    ],
+    "name": [
+     "Triple Upright"
+    ],
+    "description": [
+     "Description Spec Sheet Our electric Triple Upright Candelabra Base delivers all the convenience and reliability of standard electric fixtures built into our uniquely sturdy and elegant designs. Uses 3 small-socket (E12) candelabra light bulbs Can be used with any of our lamp models Bulbs sold separately Each fixture is powder coated to match the same color as the lamp Click here for more information on Electric Candelabra Illumination Technology ."
+    ],
+    "category": [
+     "Accessories & Parts",
+     "Gas Burners & Electric Assemblies",
+     "Electric Assemblies"
+    ],
+    "image": [
+     "https://cdn11.bigcommerce.com/s-ytjtlhb50u/products/324/images/541/ETUS_thumb__69676__46428.1729529009.386.513.jpg?c=1"
+    ],
+    "spec_sheet": [
+     "https://americanglowlighting.com/content/pdfs/Incandescent-Candelabra-Bases.pdf"
+    ],
+    "installation": [],
+    "catalog": []
+   },
+   "trace": {
+    "sku": [
+     "read ok"
+    ],
+    "name": [
+     "read ok"
+    ],
+    "description": [
+     "read ok"
+    ],
+    "category": [
+     "read ok"
+    ],
+    "image": [
+     "read ok"
+    ],
+    "spec_sheet": [
+     "read ok"
+    ],
+    "installation": [
+     "read FAIL no matching HTML value"
+    ],
+    "catalog": [
+     "read FAIL no matching HTML value"
+    ]
+   },
+   "spec_source": {
+    "source": "linked_spec_sheet_unproven",
+    "url": "https://americanglowlighting.com/content/pdfs/Incandescent-Candelabra-Bases.pdf"
+   }
+  },
+  {
+   "url": "https://americanglowlighting.com/product/the-kyro-copper-gas-lantern-midsize/",
+   "variant": "product",
+   "children_kind": null,
+   "fields": {
+    "sku": [
+     "KR2"
+    ],
+    "name": [
+     "The Kyro Copper Gas Lantern - Midsize"
+    ],
+    "description": [
+     "Description Spec Sheet The Kyro Lantern Copper Gas Lighting Series by American Glow Lighting is designed to bring a blend of magnificence and refinement to both residential and commercial spaces. Available in three sizes—residential, mid-size, and estate—the Kyro copper gas lighting fixture offers a range of options to fit various settings. The lantern can be mounted in multiple ways, including on a post, pier, wall, or as a hanging fixture. This adaptability allows it to seamlessly integrate into different architectural styles, making it a versatile choice for lighting solutions. Illumination options for the Kyro copper gas lighting fixtures are diverse and flexible. It can operate on natural gas, propane, or electricity, providing a range of energy choices to suit individual needs. The gas models come equipped with electronic ignition for ease of use. For those who prefer the classic look of a gas lamp, Open Flame Burners are available, offering a variety of charming flame shapes. Alternatively, an electric line of incandescent fixtures is available for those who prefer LED or traditional light bulbs. Natural copper is one of the standout features of the Kyro lantern. This material is not only aesthetically pleasing but also durable, ensuring this copper gas lighting fixture will stand the test of time. Over time, the copper develops a unique patina, adding a rustic charm to the lantern. This natural aging process ensures that each Kyro lantern becomes a distinctive piece, adding a touch of individuality to any setting. The lantern is also UL certified, ensuring it meets safety standards. Tempered glass is included as standard, with additional glass options available for customization. With its blend of elegance, durability, and versatility, the Kyro copper gas lighting fixture is a sophisticated addition to any outdoor space."
+    ],
+    "category": [
+     "Lamps",
+     "Copper Lamps"
+    ],
+    "image": [
+     "https://cdn11.bigcommerce.com/s-ytjtlhb50u/products/361/images/606/Kyro_KR1-CWB-scaled-3-1__39992__32442__07207__80330.1729607209.386.513.jpg?c=1"
+    ],
+    "spec_sheet": [
+     "https://americanglowlighting.com/content/pdfs/Kyro-Spec-Sheet.pdf"
+    ],
+    "installation": [],
+    "catalog": []
+   },
+   "trace": {
+    "sku": [
+     "read ok"
+    ],
+    "name": [
+     "read ok"
+    ],
+    "description": [
+     "read ok"
+    ],
+    "category": [
+     "read ok"
+    ],
+    "image": [
+     "read ok"
+    ],
+    "spec_sheet": [
+     "read ok"
+    ],
+    "installation": [
+     "read FAIL no matching HTML value"
+    ],
+    "catalog": [
+     "read FAIL no matching HTML value"
+    ]
+   },
+   "spec_source": {
+    "source": "linked_spec_sheet_unproven",
+    "url": "https://americanglowlighting.com/content/pdfs/Kyro-Spec-Sheet.pdf"
+   }
+  },
+  {
+   "url": "https://americanglowlighting.com/product/lr6-ladder-rest/",
+   "variant": "product",
+   "children_kind": null,
+   "fields": {
+    "sku": [
+     "LR6"
+    ],
+    "name": [
+     "LR6 Ladder Rest"
+    ],
+    "description": [
+     "Description Spec Sheet Our contemporary LR6 cast aluminum ladder rest can be used to accessorize any 3″OD smooth or fluted post. Cast aluminum ladder rest Fits 3″ outside diameter post Slides over post Available in all finishes 13.5″W x 1.75″H"
+    ],
+    "category": [
+     "Accessories & Parts",
+     "Ladder Rests & Plaques"
+    ],
+    "image": [
+     "https://cdn11.bigcommerce.com/s-ytjtlhb50u/products/303/images/512/ladderrest2__21745__71037.1729523346.386.513.jpg?c=1"
+    ],
+    "spec_sheet": [
+     "https://americanglowlighting.com/content/pdfs/Ladder-Rests-and-Plaques.pdf"
+    ],
+    "installation": [],
+    "catalog": []
+   },
+   "trace": {
+    "sku": [
+     "read ok"
+    ],
+    "name": [
+     "read ok"
+    ],
+    "description": [
+     "read ok"
+    ],
+    "category": [
+     "read ok"
+    ],
+    "image": [
+     "read ok"
+    ],
+    "spec_sheet": [
+     "read ok"
+    ],
+    "installation": [
+     "read FAIL no matching HTML value"
+    ],
+    "catalog": [
+     "read FAIL no matching HTML value"
+    ]
+   },
+   "spec_source": {
+    "source": "linked_spec_sheet_unproven",
+    "url": "https://americanglowlighting.com/content/pdfs/Ladder-Rests-and-Plaques.pdf"
+   }
+  },
+  {
+   "url": "https://americanglowlighting.com/product/gray-classic-fire-glass/",
+   "variant": "product",
+   "children_kind": null,
+   "fields": {
+    "sku": [],
+    "name": [
+     "Gray Classic Fire Glass"
+    ],
+    "description": [],
+    "category": [
+     "Fire Bowls & Tables",
+     "Fire Bowl & Table Accessories"
+    ],
+    "image": [
+     "https://cdn11.bigcommerce.com/s-ytjtlhb50u/products/497/images/813/Gray_Fire_Glass__86126__42572.1729693764.386.513.jpg?c=1"
+    ],
+    "spec_sheet": [],
+    "installation": [],
+    "catalog": []
+   },
+   "trace": {
+    "sku": [
+     "read FAIL no matching HTML value"
+    ],
+    "name": [
+     "read ok"
+    ],
+    "description": [
+     "read FAIL no matching HTML value"
+    ],
+    "category": [
+     "read ok"
+    ],
+    "image": [
+     "read ok"
+    ],
+    "spec_sheet": [
+     "read FAIL no matching HTML value"
+    ],
+    "installation": [
+     "read FAIL no matching HTML value"
+    ],
+    "catalog": [
+     "read FAIL no matching HTML value"
+    ]
+   }
+  },
+  {
+   "url": "https://americanglowlighting.com/product/globe-gasket/",
+   "variant": "product",
+   "children_kind": null,
+   "fields": {
+    "sku": [
+     "HGG"
+    ],
+    "name": [
+     "Globe Gasket"
+    ],
+    "description": [
+     "Description The rubber globe gasket is used with our Model 1700: Heritage lamp. It sits below the globe, between the globe and the base of the lamp. To be used with our Heritage Lamp ( Model 1700 ) and Heritage Globe (G1C) Included with all Heritage lamps or can be purchased separately .5″ wide 5.5″ outside diameter MSRP: $7.00 when purchased separately"
+    ],
+    "category": [
+     "Accessories & Parts",
+     "Parts",
+     "Replacement Parts"
+    ],
+    "image": [
+     "https://cdn11.bigcommerce.com/s-ytjtlhb50u/products/340/images/560/GlobeGasket__96588__73452.1729533158.386.513.jpg?c=1"
+    ],
+    "spec_sheet": [],
+    "installation": [],
+    "catalog": []
+   },
+   "trace": {
+    "sku": [
+     "read ok"
+    ],
+    "name": [
+     "read ok"
+    ],
+    "description": [
+     "read ok"
+    ],
+    "category": [
+     "read ok"
+    ],
+    "image": [
+     "read ok"
+    ],
+    "spec_sheet": [
+     "read FAIL no matching HTML value"
+    ],
+    "installation": [
+     "read FAIL no matching HTML value"
+    ],
+    "catalog": [
+     "read FAIL no matching HTML value"
+    ]
+   }
+  },
+  {
+   "url": "https://americanglowlighting.com/product/loop/",
+   "variant": "product",
+   "children_kind": null,
+   "fields": {
+    "sku": [
+     "F07; F7P"
+    ],
+    "name": [
+     "Loop Finial"
+    ],
+    "description": [
+     "Description Spec Sheet Add historic charm to your gas or electric lamp with our traditional Loop finial. Solid brass Available in brass or in any of our powder finishes 2″W x 2.25″H"
+    ],
+    "category": [
+     "Accessories & Parts",
+     "Lamp Finials"
+    ],
+    "image": [
+     "https://cdn11.bigcommerce.com/s-ytjtlhb50u/products/290/images/495/loopfinial__62235__81893.1729521386.386.513.jpg?c=1"
+    ],
+    "spec_sheet": [
+     "https://americanglowlighting.com/content/pdfs/Finials.pdf"
+    ],
+    "installation": [],
+    "catalog": []
+   },
+   "trace": {
+    "sku": [
+     "read ok"
+    ],
+    "name": [
+     "read ok"
+    ],
+    "description": [
+     "read ok"
+    ],
+    "category": [
+     "read ok"
+    ],
+    "image": [
+     "read ok"
+    ],
+    "spec_sheet": [
+     "read ok"
+    ],
+    "installation": [
+     "read FAIL no matching HTML value"
+    ],
+    "catalog": [
+     "read FAIL no matching HTML value"
+    ]
+   },
+   "spec_source": {
+    "source": "linked_spec_sheet_unproven",
+    "url": "https://americanglowlighting.com/content/pdfs/Finials.pdf"
+   }
+  },
+  {
+   "url": "https://americanglowlighting.com/product/starfire-classic-fire-glass/",
+   "variant": "product",
+   "children_kind": null,
+   "fields": {
+    "sku": [],
+    "name": [
+     "Starfire Classic Fire Glass"
+    ],
+    "description": [],
+    "category": [
+     "Fire Bowls & Tables",
+     "Fire Bowl & Table Accessories"
+    ],
+    "image": [
+     "https://cdn11.bigcommerce.com/s-ytjtlhb50u/products/499/images/819/StarFire_Fire_Glass__36248__21952.1729694002.386.513.jpg?c=1"
+    ],
+    "spec_sheet": [],
+    "installation": [],
+    "catalog": []
+   },
+   "trace": {
+    "sku": [
+     "read FAIL no matching HTML value"
+    ],
+    "name": [
+     "read ok"
+    ],
+    "description": [
+     "read FAIL no matching HTML value"
+    ],
+    "category": [
+     "read ok"
+    ],
+    "image": [
+     "read ok"
+    ],
+    "spec_sheet": [
+     "read FAIL no matching HTML value"
+    ],
+    "installation": [
+     "read FAIL no matching HTML value"
+    ],
+    "catalog": [
+     "read FAIL no matching HTML value"
+    ]
+   }
+  },
+  {
+   "url": "https://americanglowlighting.com/product/the-denali-bowl-42/",
+   "variant": "product",
+   "children_kind": null,
+   "fields": {
+    "sku": [
+     "FB102-42"
+    ],
+    "name": [
+     "The Denali Bowl - 42\""
+    ],
+    "description": [
+     "Description Fire Bowls & Tables Brochure The Denali Fire Bowl is constructed from Glass Fiber Reinforced Concrete (GFRC) and available: For use with natural gas or liquid propane In three sizes (30″, 36″ and 42″ OD) With lava rock, lava stone or fire glass; upcharges apply In a variety of finishes All bowl kits include pan, burner, AWEIS and safety backup valve."
+    ],
+    "category": [
+     "Fire Bowls & Tables",
+     "All Fire Bowls",
+     "The Denali - 3 Sizes Available"
+    ],
+    "image": [
+     "https://cdn11.bigcommerce.com/s-ytjtlhb50u/products/463/images/747/Denali_Bowl_42__61964__27208.1729625341.386.513.jpg?c=1"
+    ],
+    "spec_sheet": [],
+    "installation": [],
+    "catalog": [
+     "https://example.invalid/document"
+    ]
+   },
+   "trace": {
+    "sku": [
+     "read ok"
+    ],
+    "name": [
+     "read ok"
+    ],
+    "description": [
+     "read ok"
+    ],
+    "category": [
+     "read ok"
+    ],
+    "image": [
+     "read ok"
+    ],
+    "spec_sheet": [
+     "read FAIL no matching HTML value"
+    ],
+    "installation": [
+     "read FAIL no matching HTML value"
+    ],
+    "catalog": [
+     "read ok"
+    ]
+   }
+  },
+  {
+   "url": "https://americanglowlighting.com/product/the-heritage",
+   "variant": "product",
+   "children_kind": null,
+   "fields": {
+    "sku": [
+     "1700"
+    ],
+    "name": [
+     "The Heritage 1920s Style Outdoor Gas Lantern"
+    ],
+    "description": [
+     "Description Spec Sheet Heritage Lamp Installation Instructions (Item #1700) This round globed wonder harkens back to the outdoor lighting in 1920s prohibition era of American history. The Heritage lamp’s cast aluminum roof embeds, scalloped trim, and yolk support arms give off that roaring ‘20s vibrancy and makes an excellent complement to our Boulevard and Coachman estate lamps. Light up your outdoor space in style with the Heritage lantern from American Glow Lighting by mounting it to a post, pier, or wall. Want to use this beautiful 1920s-style exterior light fixture and save money and time, too? Heritage can be easily mounted onto porches, decks, patios or garages. Plus its high-quality finishes – Timeless Black & Noble Bronze – are balanced by an updated clear glass globe, ensuring it is suitable for any wet location area."
+    ],
+    "category": [
+     "Lamps",
+     "Signature Lamps",
+     "Residential Size Lamps (19-27\" Tall)"
+    ],
+    "image": [
+     "https://cdn11.bigcommerce.com/s-ytjtlhb50u/products/146/images/388/heritage__75235__75261.1729261053.386.513.jpg?c=1"
+    ],
+    "spec_sheet": [
+     "https://americanglowlighting.com/content/pdfs/1700-Heritage.pdf"
+    ],
+    "installation": [
+     "https://americanglowlighting.com/content/pdfs/1700-Lamp-Instructions.pdf"
+    ],
+    "catalog": []
+   },
+   "trace": {
+    "sku": [
+     "read ok"
+    ],
+    "name": [
+     "read ok"
+    ],
+    "description": [
+     "read ok"
+    ],
+    "category": [
+     "read ok"
+    ],
+    "image": [
+     "read ok"
+    ],
+    "spec_sheet": [
+     "read ok"
+    ],
+    "installation": [
+     "read ok"
+    ],
+    "catalog": [
+     "read FAIL no matching HTML value"
+    ]
+   },
+   "spec_source": {
+    "source": "linked_spec_sheet_unproven",
+    "url": "https://americanglowlighting.com/content/pdfs/1700-Heritage.pdf"
+   }
+  },
+  {
+   "url": "https://americanglowlighting.com/product/etsv80-80-000-btu-22-eventube-heater-vented-for-enclosed-spaces/",
+   "variant": "product",
+   "children_kind": null,
+   "fields": {
+    "sku": [
+     "ETSV80"
+    ],
+    "name": [
+     "ETSV80 - 80,000 BTU 22' EvenTUBE Heater - Vented for Enclosed Spaces"
+    ],
+    "description": [
+     "Description"
+    ],
+    "category": [
+     "Heaters",
+     "The EvenTUBE Series"
+    ],
+    "image": [
+     "https://cdn11.bigcommerce.com/s-ytjtlhb50u/products/450/images/724/ETSV40_-_40000_BTU_22__09750__61574.1729620683.386.513.jpg?c=1"
+    ],
+    "spec_sheet": [],
+    "installation": [],
+    "catalog": []
+   },
+   "trace": {
+    "sku": [
+     "read ok"
+    ],
+    "name": [
+     "read ok"
+    ],
+    "description": [
+     "read ok"
+    ],
+    "category": [
+     "read ok"
+    ],
+    "image": [
+     "read ok"
+    ],
+    "spec_sheet": [
+     "read FAIL no matching HTML value"
+    ],
+    "installation": [
+     "read FAIL no matching HTML value"
+    ],
+    "catalog": [
+     "read FAIL no matching HTML value"
+    ]
+   }
+  },
+  {
+   "url": "https://americanglowlighting.com/product/copper-classic-fire-glass/",
+   "variant": "product",
+   "children_kind": null,
+   "fields": {
+    "sku": [],
+    "name": [
+     "Copper Classic Fire Glass"
+    ],
+    "description": [],
+    "category": [
+     "Fire Bowls & Tables",
+     "Fire Bowl & Table Accessories"
+    ],
+    "image": [
+     "https://cdn11.bigcommerce.com/s-ytjtlhb50u/products/495/images/807/Copper_Fire_Glass__72853__89484.1729693625.386.513.jpg?c=1"
+    ],
+    "spec_sheet": [],
+    "installation": [],
+    "catalog": []
+   },
+   "trace": {
+    "sku": [
+     "read FAIL no matching HTML value"
+    ],
+    "name": [
+     "read ok"
+    ],
+    "description": [
+     "read FAIL no matching HTML value"
+    ],
+    "category": [
+     "read ok"
+    ],
+    "image": [
+     "read ok"
+    ],
+    "spec_sheet": [
+     "read FAIL no matching HTML value"
+    ],
+    "installation": [
+     "read FAIL no matching HTML value"
+    ],
+    "catalog": [
+     "read FAIL no matching HTML value"
+    ]
+   }
+  },
+  {
+   "url": "https://americanglowlighting.com/product/glass-water/",
+   "variant": "product",
+   "children_kind": null,
+   "fields": {
+    "sku": [
+     "G3W; G9W; G2W; G6W; G11W; G10W"
+    ],
+    "name": [
+     "Glass – Water"
+    ],
+    "description": [
+     "Description Choose water glass to add drama to any of our residential or estate series electric lamps only . MODEL G3W : Models 1800, 1900, 2000, 2300 8 1/4″W (top) x 4 7/16″W (bottom) x 8″H MODEL G9W : Models 1000, 1200, 1400, 1600, 2900 3 7/8″W (top) x 2 3/4″W (bottom) x 9″H MODEL G2W : Models 3000 & 3701 14 1/8″W (top) x 6 1/8″W (bottom) x 15 5/8″H MODEL G6W : Model 9000 7 9/16″W (top) x 5 1/4″W (bottom) x 18″H Model G11W: Model 1100 (A) Sides: 4 1/4″W (top and bottom) x 8 15/16″H (B) Front/Back: 7″W (top and bottom) x 8 15/16″H Model G10W: Models 3100 & 3200 6 3/8″W (top) x 4 5/16″W (bottom) x 13″H Upcharge may apply when purchased with lamp Can also be purchased separately"
+    ],
+    "category": [
+     "Accessories & Parts",
+     "Parts",
+     "Lantern Glass"
+    ],
+    "image": [
+     "https://cdn11.bigcommerce.com/s-ytjtlhb50u/products/339/images/559/G9W-Water-Glass2__65191__83018__04137.1729533122.386.513.jpg?c=1"
+    ],
+    "spec_sheet": [],
+    "installation": [],
+    "catalog": []
+   },
+   "trace": {
+    "sku": [
+     "read ok"
+    ],
+    "name": [
+     "read ok"
+    ],
+    "description": [
+     "read ok"
+    ],
+    "category": [
+     "read ok"
+    ],
+    "image": [
+     "read ok"
+    ],
+    "spec_sheet": [
+     "read FAIL no matching HTML value"
+    ],
+    "installation": [
+     "read FAIL no matching HTML value"
+    ],
+    "catalog": [
+     "read FAIL no matching HTML value"
+    ]
+   }
+  }
+ ]
+}

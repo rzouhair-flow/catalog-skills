@@ -1,0 +1,55 @@
+{
+ "site": "https://www.halcolighting.com",
+ "pages": 4,
+ "unmatched_pages": [],
+ "variants": {
+  "single_part": {
+   "pages": 3,
+   "fields": {
+    "name": "3/3",
+    "category": "3/3",
+    "image": "3/3",
+    "specs": "3/3",
+    "spec_sheet": "3/3",
+    "sku": "3/3"
+   }
+  },
+  "family_page": {
+   "pages": 1,
+   "fields": {
+    "name": "1/1",
+    "category": "1/1",
+    "image": "1/1",
+    "specs": "1/1",
+    "spec_sheet": "0/1",
+    "sku": "1/1",
+    "family_id": "1/1",
+    "family_code": "1/1",
+    "child_sheet_urls": "1/1",
+    "generated_sheet_urls": "1/1",
+    "child_status": "1/1"
+   }
+  }
+ },
+ "failing": {
+  "family_page.spec_sheet": [
+   {
+    "page": "https://www.halcolighting.com/p/halco-led-bulbs-reflectors-led-a19-lamp-9w-2700k-3000k-4000k-5000k-title-20-dimmable-120v-800-lumen-15000-hours-80cri-halco-multiple-skus.html",
+    "trace": [
+     "read FAIL no matching HTML value"
+    ]
+   }
+  ]
+ },
+ "missing_instructions": [],
+ "html_only": true,
+ "page_and_robots_requests": 0,
+ "stopped": "",
+ "unattempted": 0,
+ "families": {},
+ "parts_with_parent": 0,
+ "spec_sources": {
+  "linked_spec_sheet_unproven": 3,
+  "none": 1
+ }
+}

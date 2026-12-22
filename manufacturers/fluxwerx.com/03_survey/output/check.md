@@ -1,0 +1,2 @@
+pass flagged: sku not published
+sample 25/31 (re-run at 25 so 6 pages stay unseen for 05; 30-page run: name/image/specs/spec_sheet/installation 30/30) cached via browser (rung 2, Crawl-delay 300); only 1 unseen page left, so site_survey check on 20 is left to 05 (G: tiny site). 3 pages (inbox, view, splice): no code printed; name h1 = product, image og:image = product tile, specs first table, docs in .js-files-support JSON (LMPG platform like lumenpulse/paco). category/lifecycle not published.

@@ -1,0 +1,356 @@
+{
+ "report": {
+  "site": "https://www.skp-cs.com",
+  "pages": 6,
+  "unmatched_pages": [],
+  "variants": {
+   "pole_type": {
+    "pages": 6,
+    "fields": {
+     "name": "6/6",
+     "children": "1/6",
+     "spec_sheet": "1/6",
+     "catalog": "4/6"
+    }
+   }
+  },
+  "failing": {
+   "pole_type.children": [
+    {
+     "page": "https://www.skp-cs.com/products/lighting-products/hinged-poles",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    },
+    {
+     "page": "https://www.skp-cs.com/products/utility-crossarms/h-frame-arms",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    },
+    {
+     "page": "https://www.skp-cs.com/products/utility-poles-and-accessories/pole-top-extensions",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    }
+   ],
+   "pole_type.spec_sheet": [
+    {
+     "page": "https://www.skp-cs.com/products/lighting-products/hinged-poles",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    },
+    {
+     "page": "https://www.skp-cs.com/products/utility-crossarms/h-frame-arms",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    },
+    {
+     "page": "https://www.skp-cs.com/products/utility-poles-and-accessories/pole-top-extensions",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    }
+   ],
+   "pole_type.catalog": [
+    {
+     "page": "https://www.skp-cs.com/products/lighting-products/accessories",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    },
+    {
+     "page": "https://www.skp-cs.com/products/lighting-products/decorative-product-selector",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    }
+   ]
+  },
+  "missing_instructions": [],
+  "html_only": true,
+  "page_and_robots_requests": 4,
+  "stopped": "",
+  "unattempted": 0,
+  "families": {
+   "listed": 1
+  },
+  "parts_with_parent": 0,
+  "spec_sources": {
+   "linked_spec_sheet_unproven": 1,
+   "none": 5
+  }
+ },
+ "results": [
+  {
+   "url": "https://www.skp-cs.com/products/lighting-products/round-tapered-poles",
+   "variant": "pole_type",
+   "children_kind": "listed",
+   "fields": {
+    "name": [
+     "Round Tapered Poles"
+    ],
+    "children": [
+     "S-Series - Round Tapered, Direct Burial Light Poles",
+     "O-Series - Round Tapered, Direct Burial Light Poles",
+     "H-Series - Round Tapered, Direct Burial Light Poles",
+     "X-Series - Round Tapered, Direct Burial Light Poles",
+     "B-Series - Round Tapered, Direct Burial Light Poles",
+     "C-Series - Round Tapered, Direct Burial Light Poles",
+     "D-Series - Round Tapered, Direct Burial Light Poles",
+     "AS-Series - Round Tapered, Anchor Base Light Poles",
+     "AO-Series - Round Tapered, Anchor Base Light Poles",
+     "AH-Series - Round Tapered, Anchor Base Light Poles",
+     "AX-Series - Round Tapered, Anchor Base Light Poles",
+     "AB-Series - Round Tapered, Anchor Base Light Poles",
+     "AC-Series - Round Tapered, Anchor Base Light Poles",
+     "AD-Series - Round Tapered, Anchor Base Light Poles"
+    ],
+    "spec_sheet": [
+     "https://az276019.vo.msecnd.net/valmontstaging/docs/librariesprovider33/lighting-specification-pages---pdf-files/rt-direct-burial---mar-2016/spc7694-shakespeare-s-series-direct-burial-1115.pdf?sfvrsn=2",
+     "https://az276019.vo.msecnd.net/valmontstaging/docs/librariesprovider33/lighting-specification-pages---pdf-files/rt-direct-burial---mar-2016/spc7695-shakespeare-o-series-direct-burial-1115.pdf?sfvrsn=2",
+     "https://az276019.vo.msecnd.net/valmontstaging/docs/librariesprovider33/lighting-specification-pages---pdf-files/rt-direct-burial---mar-2016/spc7696-shakespeare-h-series-direct-burial-1115.pdf?sfvrsn=2",
+     "https://az276019.vo.msecnd.net/valmontstaging/docs/librariesprovider33/lighting-specification-pages---pdf-files/rt-direct-burial---mar-2016/spc7700-shakespeare-x-series-direct-burial-1115.pdf?sfvrsn=2",
+     "https://az276019.vo.msecnd.net/valmontstaging/docs/librariesprovider33/lighting-specification-pages---pdf-files/rt-direct-burial---mar-2016/spc7697-shakespeare-b-series-direct-burial-1115.pdf?sfvrsn=2",
+     "https://az276019.vo.msecnd.net/valmontstaging/docs/librariesprovider33/lighting-specification-pages---pdf-files/rt-direct-burial---mar-2016/spc7698-shakespeare-c-series-direct-burial-1115.pdf?sfvrsn=2",
+     "https://az276019.vo.msecnd.net/valmontstaging/docs/librariesprovider33/lighting-specification-pages---pdf-files/rt-direct-burial---mar-2016/spc7699-shakespeare-d-series-direct-burial-1115.pdf?sfvrsn=2",
+     "https://az276019.vo.msecnd.net/valmontstaging/docs/librariesprovider33/lighting-specification-pages---pdf-files/rt-anchor-base---mar-2016/spc7705-shakespeare-as-series-anchor-base-0316.pdf?sfvrsn=2",
+     "https://az276019.vo.msecnd.net/valmontstaging/docs/librariesprovider33/lighting-specification-pages---pdf-files/rt-anchor-base---mar-2016/spc7703-shakespeare-ao-series-anchor-base-1215.pdf?sfvrsn=2",
+     "https://az276019.vo.msecnd.net/valmontstaging/docs/librariesprovider33/lighting-specification-pages---pdf-files/rt-anchor-base---mar-2016/spc7706-shakespeare-ah-series-anchor-base-0316.pdf?sfvrsn=2",
+     "https://az276019.vo.msecnd.net/valmontstaging/docs/librariesprovider33/lighting-specification-pages---pdf-files/rt-anchor-base---mar-2016/spc7707-shakespeare-ax-series-anchor-base-0316.pdf?sfvrsn=2",
+     "https://az276019.vo.msecnd.net/valmontstaging/docs/librariesprovider33/lighting-specification-pages---pdf-files/rt-anchor-base---mar-2016/spc7702-shakespeare-ab-series-anchor-base-1215.pdf?sfvrsn=2",
+     "https://az276019.vo.msecnd.net/valmontstaging/docs/librariesprovider33/lighting-specification-pages---pdf-files/rt-anchor-base---mar-2016/spc7704-shakespeare-ac-series-anchor-base-0116.pdf?sfvrsn=2",
+     "https://az276019.vo.msecnd.net/valmontstaging/docs/librariesprovider33/lighting-specification-pages---pdf-files/rt-anchor-base---mar-2016/spc7701-shakespeare-ad-series-anchor-base-1215.pdf?sfvrsn=2"
+    ],
+    "catalog": [
+     "https://az276019.vo.msecnd.net/valmontstaging/docs/librariesprovider33/lighting-product-literature/bro1055-shakespeare-composite-light-poles-brochure.pdf?sfvrsn=2"
+    ]
+   },
+   "trace": {
+    "name": [
+     "read ok"
+    ],
+    "children": [
+     "read ok"
+    ],
+    "spec_sheet": [
+     "read ok"
+    ],
+    "catalog": [
+     "read ok"
+    ]
+   },
+   "spec_source": {
+    "source": "linked_spec_sheet_unproven",
+    "url": "https://az276019.vo.msecnd.net/valmontstaging/docs/librariesprovider33/lighting-specification-pages---pdf-files/rt-direct-burial---mar-2016/spc7694-shakespeare-s-series-direct-burial-1115.pdf?sfvrsn=2"
+   },
+   "family": {
+    "kind": "listed",
+    "children": [
+     {
+      "code": "",
+      "url": "S-Series - Round Tapered, Direct Burial Light Poles"
+     },
+     {
+      "code": "",
+      "url": "O-Series - Round Tapered, Direct Burial Light Poles"
+     },
+     {
+      "code": "",
+      "url": "H-Series - Round Tapered, Direct Burial Light Poles"
+     },
+     {
+      "code": "",
+      "url": "X-Series - Round Tapered, Direct Burial Light Poles"
+     },
+     {
+      "code": "",
+      "url": "B-Series - Round Tapered, Direct Burial Light Poles"
+     },
+     {
+      "code": "",
+      "url": "C-Series - Round Tapered, Direct Burial Light Poles"
+     },
+     {
+      "code": "",
+      "url": "D-Series - Round Tapered, Direct Burial Light Poles"
+     },
+     {
+      "code": "",
+      "url": "AS-Series - Round Tapered, Anchor Base Light Poles"
+     },
+     {
+      "code": "",
+      "url": "AO-Series - Round Tapered, Anchor Base Light Poles"
+     },
+     {
+      "code": "",
+      "url": "AH-Series - Round Tapered, Anchor Base Light Poles"
+     },
+     {
+      "code": "",
+      "url": "AX-Series - Round Tapered, Anchor Base Light Poles"
+     },
+     {
+      "code": "",
+      "url": "AB-Series - Round Tapered, Anchor Base Light Poles"
+     },
+     {
+      "code": "",
+      "url": "AC-Series - Round Tapered, Anchor Base Light Poles"
+     },
+     {
+      "code": "",
+      "url": "AD-Series - Round Tapered, Anchor Base Light Poles"
+     }
+    ]
+   }
+  },
+  {
+   "url": "https://www.skp-cs.com/products/lighting-products/hinged-poles",
+   "variant": "pole_type",
+   "children_kind": "listed",
+   "fields": {
+    "name": [
+     "Hinged poles for easy maintenace"
+    ],
+    "children": [],
+    "spec_sheet": [],
+    "catalog": [
+     "https://az276019.vo.msecnd.net/valmontstaging/docs/librariesprovider33/lighting-product-literature/shakespeare-tuff-hinge-pole-ordering-matrix-edit0316.pdf?sfvrsn=2 title="
+    ]
+   },
+   "trace": {
+    "name": [
+     "read ok"
+    ],
+    "children": [
+     "read FAIL no matching HTML value"
+    ],
+    "spec_sheet": [
+     "read FAIL no matching HTML value"
+    ],
+    "catalog": [
+     "read ok"
+    ]
+   }
+  },
+  {
+   "url": "https://www.skp-cs.com/products/utility-crossarms/h-frame-arms",
+   "variant": "pole_type",
+   "children_kind": "listed",
+   "fields": {
+    "name": [
+     "Shakespeare H-Frame composite arms"
+    ],
+    "children": [],
+    "spec_sheet": [],
+    "catalog": [
+     "https://az276019.vo.msecnd.net/valmontstaging/docs/librariesprovider33/utility-product-literature/utility-crossarms-catalog.pdf?sfvrsn=2",
+     "http://az276019.vo.msecnd.net/valmontstaging/docs/librariesprovider108/crossarms/crossarm-product-ordering-template_06-19_09-19.pdf?sfvrsn=f1491239_2"
+    ]
+   },
+   "trace": {
+    "name": [
+     "read ok"
+    ],
+    "children": [
+     "read FAIL no matching HTML value"
+    ],
+    "spec_sheet": [
+     "read FAIL no matching HTML value"
+    ],
+    "catalog": [
+     "read ok"
+    ]
+   }
+  },
+  {
+   "url": "https://www.skp-cs.com/products/utility-poles-and-accessories/pole-top-extensions",
+   "variant": "pole_type",
+   "children_kind": "listed",
+   "fields": {
+    "name": [
+     "Shakespeare pole top extensions"
+    ],
+    "children": [],
+    "spec_sheet": [],
+    "catalog": [
+     "https://az276019.vo.msecnd.net/valmontstaging/docs/librariesprovider33/utility-product-literature/pole-top-extensions.pdf?sfvrsn=2",
+     "https://az276019.vo.msecnd.net/valmontstaging/docs/librariesprovider33/utility-product-literature/2017-t-d-catalog/shakespeare-utility-catalog-web-lr-bro1066.pdf?sfvrsn=2"
+    ]
+   },
+   "trace": {
+    "name": [
+     "read ok"
+    ],
+    "children": [
+     "read FAIL no matching HTML value"
+    ],
+    "spec_sheet": [
+     "read FAIL no matching HTML value"
+    ],
+    "catalog": [
+     "read ok"
+    ]
+   }
+  },
+  {
+   "url": "https://www.skp-cs.com/products/lighting-products/accessories",
+   "variant": "pole_type",
+   "children_kind": "listed",
+   "fields": {
+    "name": [
+     "Shakespeare lighting project accessories"
+    ],
+    "children": [],
+    "spec_sheet": [],
+    "catalog": []
+   },
+   "trace": {
+    "name": [
+     "read ok"
+    ],
+    "children": [
+     "read FAIL no matching HTML value"
+    ],
+    "spec_sheet": [
+     "read FAIL no matching HTML value"
+    ],
+    "catalog": [
+     "read FAIL no matching HTML value"
+    ]
+   }
+  },
+  {
+   "url": "https://www.skp-cs.com/products/lighting-products/decorative-product-selector",
+   "variant": "pole_type",
+   "children_kind": "listed",
+   "fields": {
+    "name": [
+     "Shakespeare Decorative Product Selector & Decorative Specifications"
+    ],
+    "children": [],
+    "spec_sheet": [],
+    "catalog": []
+   },
+   "trace": {
+    "name": [
+     "read ok"
+    ],
+    "children": [
+     "read FAIL no matching HTML value"
+    ],
+    "spec_sheet": [
+     "read FAIL no matching HTML value"
+    ],
+    "catalog": [
+     "read FAIL no matching HTML value"
+    ]
+   }
+  }
+ ]
+}

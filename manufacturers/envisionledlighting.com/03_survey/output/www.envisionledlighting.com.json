@@ -1,0 +1,331 @@
+{
+ "site": "https://www.envisionledlighting.com",
+ "surveyed": "2026-12-11",
+ "sample_size": 25,
+ "fetch_failures": {},
+ "product_url_marker": "/products/",
+ "page_kinds": {
+  "product": 25
+ },
+ "not_product_pages": {},
+ "family_pages": {
+  "count": 1,
+  "of": 25,
+  "examples": {
+   "https://www.envisionledlighting.com/products/3-gimbal-downlight-snaptrim-line-duplicate1212112": {
+    "why": "no single product id; heading names a range",
+    "heading": "3\" Gimbal Downlight: SnapTrim-Line (duplicate)"
+   }
+  }
+ },
+ "page_type": "js_app_shell",
+ "document_sections_seen": [
+  "Specs"
+ ],
+ "site_furniture_documents": [],
+ "site_furniture_routes": [],
+ "fields": {
+  "sku": {
+   "routes": [
+    {
+     "type": "css",
+     "how": "p.mt-3 strong + span",
+     "proof": "25/25 (hand, 2026-12-11)",
+     "status": "proven",
+     "examples": []
+    }
+   ],
+   "coverage": "0/25",
+   "status": "proven",
+   "browser_instructions": "Printed after 'SKU#' under the H1 (p.mt-3 > strong 'SKU#' + span). Same value as __NEXT_DATA__ props.pageProps.product.products[0].number.",
+   "verify": "equals the code printed on the page heading or spec table, not a page id",
+   "pitfalls": [],
+   "not_available_when": ""
+  },
+  "name": {
+   "routes": [
+    {
+     "type": "css",
+     "how": "h1",
+     "proof": "25/25",
+     "status": "proven",
+     "examples": [
+      {
+       "page": "https://www.envisionledlighting.com/products/60d-optic-led-sqm",
+       "value": "60D Optic: LED-SQM"
+      },
+      {
+       "page": "https://www.envisionledlighting.com/products/4-way-joiner-white",
+       "value": "4-way Joiner"
+      },
+      {
+       "page": "https://www.envisionledlighting.com/products/2-uplight-ledrrr",
+       "value": "4' UpLight LED"
+      }
+     ]
+    }
+   ],
+   "coverage": "25/25",
+   "status": "proven",
+   "browser_instructions": "",
+   "verify": "value present and belongs to this product",
+   "pitfalls": [],
+   "not_available_when": ""
+  },
+  "category": {
+   "routes": [],
+   "coverage": "0/25",
+   "status": "not published",
+   "browser_instructions": "No breadcrumb in server HTML; category is __NEXT_DATA__ products[0].category.name (e.g. 'Components ', trailing space).",
+   "verify": "the page breadcrumb, without Home/Products",
+   "pitfalls": [],
+   "not_available_when": ""
+  },
+  "image": {
+   "routes": [
+    {
+     "type": "css",
+     "how": "meta[property=\"og:image\"]@content",
+     "proof": "25/25",
+     "status": "proven",
+     "examples": [
+      {
+       "page": "https://www.envisionledlighting.com/products/60d-optic-led-sqm",
+       "value": "https://www.datocms-assets.com/65469/1706740459-optic-50x26-60d_01.jpg?auto=format&fit=crop&w=100"
+      },
+      {
+       "page": "https://www.envisionledlighting.com/products/4-way-joiner-white",
+       "value": "https://www.datocms-assets.com/65469/1792769935-udl-4xj-wh_01.jpg?auto=format&fit=crop&w=100"
+      },
+      {
+       "page": "https://www.envisionledlighting.com/products/2-uplight-ledrrr",
+       "value": "https://www.datocms-assets.com/65469/1708466590-alin-4ft-ul-5cct_01.jpg?auto=format&fit=crop&w=100"
+      }
+     ]
+    }
+   ],
+   "coverage": "25/25",
+   "status": "proven",
+   "browser_instructions": "",
+   "verify": "a product photo URL, not a logo or placeholder",
+   "pitfalls": [],
+   "not_available_when": ""
+  },
+  "specs": {
+   "routes": [
+    {
+     "type": "css",
+     "how": "div.flex (label, value)",
+     "proof": "23/25",
+     "status": "proven",
+     "examples": [
+      {
+       "page": "https://www.envisionledlighting.com/products/60d-optic-led-sqm",
+       "value": "9 rows"
+      },
+      {
+       "page": "https://www.envisionledlighting.com/products/2-uplight-ledrrr",
+       "value": "10 rows"
+      },
+      {
+       "page": "https://www.envisionledlighting.com/products/4-clear-spectacle-haze-reflector-white-trim",
+       "value": "11 rows"
+      }
+     ]
+    }
+   ],
+   "coverage": "23/25",
+   "status": "proven",
+   "browser_instructions": "",
+   "verify": "value present and belongs to this product",
+   "pitfalls": [],
+   "not_available_when": ""
+  },
+  "spec_sheet": {
+   "routes": [
+    {
+     "type": "page_state",
+     "how": "PDF in embedded JSON",
+     "proof": "7/25",
+     "status": "partial",
+     "examples": [
+      {
+       "page": "https://www.envisionledlighting.com/products/2-uplight-ledrrr",
+       "value": "https://www.datocms-assets.com/65469/1754411354-led-alin2-2.pdf"
+      },
+      {
+       "page": "https://www.envisionledlighting.com/products/4-regressed-downlight-black-round-trim",
+       "value": "https://www.datocms-assets.com/65469/1727393349-led-mdjbx.pdf"
+      },
+      {
+       "page": "https://www.envisionledlighting.com/products/4-regressed-downlight-white-square-trim",
+       "value": "https://www.datocms-assets.com/65469/1727393349-led-mdjbx.pdf"
+      }
+     ],
+     "label_variants": [
+      "A/9oADAMBAAIRAxEAPwCygNSAAAAAA//Z finish White specSheet url",
+      "81iarcnoJKdWFWAAiTnVAASf/9k= video null finish specSheet url",
+      "EDEQA/ALEApIAAAAAD/9k= video null finish White specSheet url"
+     ]
+    }
+   ],
+   "coverage": "7/25",
+   "status": "partial",
+   "browser_instructions": "__NEXT_DATA__ props.pageProps.product.products[0].specSheet[].url (datocms-assets PDF). 3/25 sample pages have one; the survey's 7/25 'PDF in embedded JSON' also counts installationGuide and other PDFs. The 'Product Attachment' block is client-rendered: not in server HTML.",
+   "verify": "the PDF prints this product's code on a row with ratings (spec_resolve matcher); a family sheet must list this code",
+   "pitfalls": [],
+   "not_available_when": "specSheet [] (22/25 sample: optics, trims, joiners, transformer)"
+  },
+  "installation": {
+   "routes": [
+    {
+     "type": "page_state",
+     "how": "PDF in embedded JSON",
+     "proof": "6/25",
+     "status": "partial",
+     "examples": [
+      {
+       "page": "https://www.envisionledlighting.com/products/2-uplight-ledrrr",
+       "value": "https://www.datocms-assets.com/65469/1780692412-alin2-fl-linear-light-installation-instructions_v3.pdf"
+      },
+      {
+       "page": "https://www.envisionledlighting.com/products/4-regressed-downlight-black-round-trim",
+       "value": "https://www.datocms-assets.com/65469/1695152911-led-mdjbx_3_instructions.pdf"
+      },
+      {
+       "page": "https://www.envisionledlighting.com/products/4-regressed-downlight-white-square-trim",
+       "value": "https://www.datocms-assets.com/65469/1695152911-led-mdjbx_3_instructions.pdf"
+      }
+     ],
+     "label_variants": [
+      "ed-mdjbx-4-15w-5cct-ies.ies installationGuide title null url",
+      "-10w-5cct-wh-r-4000k-90.ies installationGuide title null url",
+      "lin2-2.pdf ies null iesList installationGuide title null url",
+      "specSheet ies null iesList installationGuide title null url"
+     ]
+    }
+   ],
+   "coverage": "6/25",
+   "status": "partial",
+   "browser_instructions": "__NEXT_DATA__ products[0].installationGuide[].url. 2/25 sample pages.",
+   "verify": "value present and belongs to this product",
+   "pitfalls": [],
+   "not_available_when": "installationGuide [] (23/25 sample)"
+  },
+  "manual": {
+   "routes": [],
+   "coverage": "0/25",
+   "status": "not_found_on_sample",
+   "browser_instructions": "",
+   "verify": "value present and belongs to this product",
+   "pitfalls": [],
+   "not_available_when": ""
+  },
+  "drawing_cad": {
+   "routes": [],
+   "coverage": "0/25",
+   "status": "not_found_on_sample",
+   "browser_instructions": "",
+   "verify": "value present and belongs to this product",
+   "pitfalls": [],
+   "not_available_when": ""
+  },
+  "certificate": {
+   "routes": [],
+   "coverage": "0/25",
+   "status": "not published",
+   "browser_instructions": "__NEXT_DATA__ products[0].certifications[] (empty on 25/25). The ETL / feature icons next to the SKU (span[title]) are listing marks, not documents.",
+   "verify": "value present and belongs to this product",
+   "pitfalls": [],
+   "not_available_when": "certifications [] on 25/25 sample"
+  },
+  "sds": {
+   "routes": [],
+   "coverage": "0/25",
+   "status": "not_found_on_sample",
+   "browser_instructions": "",
+   "verify": "value present and belongs to this product",
+   "pitfalls": [],
+   "not_available_when": ""
+  },
+  "catalog": {
+   "routes": [],
+   "coverage": "0/25",
+   "status": "not_found_on_sample",
+   "browser_instructions": "",
+   "verify": "value present and belongs to this product",
+   "pitfalls": [],
+   "not_available_when": ""
+  },
+  "lifecycle": {
+   "routes": [],
+   "coverage": "0/25",
+   "status": "not_found_on_sample",
+   "browser_instructions": "",
+   "verify": "value present and belongs to this product",
+   "pitfalls": [],
+   "not_available_when": ""
+  },
+  "children": {
+   "routes": [],
+   "coverage": "0/25",
+   "status": "not_found_on_sample",
+   "browser_instructions": "",
+   "verify": "every child code has its own row/page (family_explode)",
+   "pitfalls": [],
+   "not_available_when": ""
+  },
+  "etim": {
+   "routes": [],
+   "coverage": "0/25",
+   "status": "not_found_on_sample",
+   "browser_instructions": "",
+   "verify": "value present and belongs to this product",
+   "pitfalls": [],
+   "not_available_when": ""
+  },
+  "description": {
+   "routes": [],
+   "coverage": "0/25",
+   "status": "not published",
+   "browser_instructions": "__NEXT_DATA__ products[0].description is '' on 25/25 sample; the Overview tab has no text; meta description is the site-wide globalSeo fallback (same on every page) = site furniture.",
+   "verify": "text about this product",
+   "pitfalls": [
+    "meta/og description = site-wide fallback"
+   ],
+   "not_available_when": "description '' (25/25 sample)"
+  }
+ },
+ "rules": [
+  "Never compose or guess a URL: every value comes from a listed route or the browser instructions.",
+  "A route below 90% of the sample is partial: try the next route, then the browser instructions, then record not_available_when."
+ ],
+ "sample_urls": [
+  "https://www.envisionledlighting.com/products/60d-optic-led-sqm",
+  "https://www.envisionledlighting.com/products/4-way-joiner-white",
+  "https://www.envisionledlighting.com/products/2-uplight-ledrrr",
+  "https://www.envisionledlighting.com/products/4-clear-spectacle-haze-reflector-white-trim",
+  "https://www.envisionledlighting.com/products/6-white-reflector-white-trim",
+  "https://www.envisionledlighting.com/products/6-clear-spectacle-haze-reflector-white-trim",
+  "https://www.envisionledlighting.com/products/4-way-joiner-black",
+  "https://www.envisionledlighting.com/products/4-regressed-downlight-black-round-trim",
+  "https://www.envisionledlighting.com/products/60d-optic-dljbx-4rg-sl-flt-4r-dljbx-tml-4",
+  "https://www.envisionledlighting.com/products/4-regressed-downlight-white-square-trim",
+  "https://www.envisionledlighting.com/products/60d-optic-dljbx-2",
+  "https://www.envisionledlighting.com/products/24d-optic-led-dljbx-6rg",
+  "https://www.envisionledlighting.com/products/60d-optic-dljbx-adj-4",
+  "https://www.envisionledlighting.com/products/20d-optic-led-sqm",
+  "https://www.envisionledlighting.com/products/24v-electronic-transformer",
+  "https://www.envisionledlighting.com/products/60d-optic-dljbx-adj-3-adj-3rg-slp-adj-4r-tml-gmb-2r-scp-4r",
+  "https://www.envisionledlighting.com/products/60d-optic-dljbx-adj-4333",
+  "https://www.envisionledlighting.com/products/4-regressed-downlight-black-square-trim",
+  "https://www.envisionledlighting.com/products/3-regressed-downlight-black-round-trim",
+  "https://www.envisionledlighting.com/products/2x4-surface-mount-kit-3-height-for-all-panels-and-troffers",
+  "https://www.envisionledlighting.com/products/3-gimbal-downlight-snaptrim-line-duplicate1212112",
+  "https://www.envisionledlighting.com/products/60d-optic-dljbx-22323",
+  "https://www.envisionledlighting.com/products/60d-optic-led-dljbx-6rg",
+  "https://www.envisionledlighting.com/products/2-up-light",
+  "https://www.envisionledlighting.com/products/4-white-reflector-white-trim"
+ ],
+ "hand_edit": "2026-12-11 sample gap lead (fixed proxy): sku hand route; description/certificate/category not published on sample; docs read from __NEXT_DATA__ (see 04 playbook json_select)."
+}

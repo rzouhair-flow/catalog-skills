@@ -1,0 +1,3 @@
+pass sample 11 (probe fetch on fixed proxy: all 12 lines except dt_gallery/gamechanger-q-led): fetch_failures none, server_html (WordPress; fetch = loaded page).
+walk-through: name = h1 (title fallback); description = meta description (Yoast) else entry text; image = og:image else first entry wp-content/uploads image; docs = <a href=*.pdf> in page (sales sheets); no SKUs, no specs tables (features as bullet lists under "STANDARD FEATURES").
+Docs seen: Universal-Series-Sales-Sheet.pdf (universal-series), Q-LED-Control.compressed-.pdf, ReQuest-Sales-Sheet.pdf, QCC-Sales-Sheet.pdf (remote-lighting-controls). Footer privacy-policy PDF on every page = excluded.

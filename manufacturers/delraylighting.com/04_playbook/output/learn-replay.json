@@ -1,0 +1,721 @@
+{
+ "report": {
+  "site": "https://delraylighting.com",
+  "pages": 6,
+  "unmatched_pages": [],
+  "variants": {
+   "product": {
+    "pages": 6,
+    "fields": {
+     "sku": "5/6",
+     "children": "5/6",
+     "specs": "5/6",
+     "name": "6/6",
+     "category": "6/6",
+     "image": "6/6",
+     "spec_sheet": "5/6",
+     "installation": "5/6",
+     "photometrics": "4/6",
+     "drawing_cad": "1/6"
+    }
+   }
+  },
+  "failing": {
+   "product.drawing_cad": [
+    {
+     "page": "https://delraylighting.com/product/dusk-ag950/",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    },
+    {
+     "page": "https://delraylighting.com/product/cylindro-670/",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    },
+    {
+     "page": "https://delraylighting.com/product/dos-grande/",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    }
+   ],
+   "product.sku": [
+    {
+     "page": "https://delraylighting.com/product/dos-grande/",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    }
+   ],
+   "product.children": [
+    {
+     "page": "https://delraylighting.com/product/dos-grande/",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    }
+   ],
+   "product.specs": [
+    {
+     "page": "https://delraylighting.com/product/dos-grande/",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    }
+   ],
+   "product.spec_sheet": [
+    {
+     "page": "https://delraylighting.com/product/luma/",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    }
+   ],
+   "product.installation": [
+    {
+     "page": "https://delraylighting.com/product/luma/",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    }
+   ],
+   "product.photometrics": [
+    {
+     "page": "https://delraylighting.com/product/luma/",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    },
+    {
+     "page": "https://delraylighting.com/product/uno-circular-io-in-out/",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    }
+   ]
+  },
+  "missing_instructions": [],
+  "html_only": true,
+  "page_and_robots_requests": 0,
+  "stopped": "",
+  "unattempted": 0,
+  "families": {
+   "listed": 5
+  },
+  "parts_with_parent": 0,
+  "spec_sources": {
+   "linked_spec_sheet_unproven": 5,
+   "none": 1
+  }
+ },
+ "results": [
+  {
+   "url": "https://delraylighting.com/product/stick-slt7/",
+   "variant": "product",
+   "children_kind": "listed",
+   "fields": {
+    "sku": [
+     "SLT72 LO"
+    ],
+    "children": [
+     "SLT72 LO",
+     "SLT73 LO",
+     "SLT74 LO",
+     "SLT76 LO",
+     "SLT78 LO",
+     "SLT72 HO",
+     "SLT73 HO",
+     "SLT74 HO",
+     "SLT76 HO",
+     "SLT78 HO"
+    ],
+    "specs": [
+     "SLT72 LO 2 ft. 8 722",
+     "SLT73 LO 3 ft. 12 1,082",
+     "SLT74 LO 4 ft. 16 1,445",
+     "SLT76 LO 6 ft. 23 2,165",
+     "SLT78 LO 8 ft. 31 2,886",
+     "SLT72 HO 2 ft. 16 1,443",
+     "SLT73 HO 3 ft. 23 2,165",
+     "SLT74 HO 4 ft. 31 2,886",
+     "SLT76 HO 6 ft. 47 4,330",
+     "SLT78 HO 8 ft. 62 5,772"
+    ],
+    "name": [
+     "Stick SLT7"
+    ],
+    "category": [
+     "Stick System Linear"
+    ],
+    "image": [
+     "https://delraylighting.com/wp-content/uploads/2019/06/slt7_adj_led_linear_bare_delray.jpg"
+    ],
+    "spec_sheet": [
+     "https://delraylighting.com/wp-content/uploads/2023/06/stick_slt7-led_trim_09_delray.pdf",
+     "https://delraylighting.com/wp-content/uploads/2023/06/stick_slt7-led_trim_13_delray.pdf",
+     "https://delraylighting.com/wp-content/uploads/2023/06/stick_slt7-led_trim_18_delray.pdf",
+     "https://delraylighting.com/wp-content/uploads/2023/06/stick_slt7-led_trim_19_delray.pdf",
+     "https://delraylighting.com/wp-content/uploads/2023/06/stick_slt7-led_trim_20_delray.pdf",
+     "https://delraylighting.com/wp-content/uploads/2023/06/stick_slt7-led_bare_delray.pdf",
+     "https://delraylighting.com/wp-content/uploads/2019/08/swing_stick_adj_led_brochure_delray.pdf"
+    ],
+    "installation": [
+     "https://delraylighting.com/wp-content/uploads/2019/07/stick_slt6_slt7_rail_instr_delray.pdf",
+     "https://delraylighting.com/wp-content/uploads/2019/07/swing_stick_led_rail_instr_delray.pdf",
+     "https://delraylighting.com/wp-content/uploads/2019/07/swing_stick_led_rail_system_parts_delray.pdf"
+    ],
+    "photometrics": [
+     "https://delraylighting.com/wp-content/uploads/2019/07/slt4_slt7_slt9_slw5_led_linear_delray_bare.zip"
+    ],
+    "drawing_cad": [
+     "https://delraylighting.com/wp-content/uploads/2019/07/Lighting-Rail_Surface_Mount-Delray_Lighting-SLT7-Bare-2-4.rfa",
+     "https://delraylighting.com/wp-content/uploads/2019/07/Lighting-Rail_Surface_Mount-Delray_Lighting-SLT7-Bare-6-8.rfa"
+    ]
+   },
+   "trace": {
+    "sku": [
+     "read ok"
+    ],
+    "children": [
+     "read ok"
+    ],
+    "specs": [
+     "read ok"
+    ],
+    "name": [
+     "read ok"
+    ],
+    "category": [
+     "read ok"
+    ],
+    "image": [
+     "read ok"
+    ],
+    "spec_sheet": [
+     "read ok"
+    ],
+    "installation": [
+     "read ok"
+    ],
+    "photometrics": [
+     "read ok"
+    ],
+    "drawing_cad": [
+     "read ok"
+    ]
+   },
+   "spec_source": {
+    "source": "linked_spec_sheet_unproven",
+    "url": "https://delraylighting.com/wp-content/uploads/2023/06/stick_slt7-led_trim_09_delray.pdf"
+   },
+   "family": {
+    "kind": "listed",
+    "children": [
+     {
+      "code": "",
+      "url": "SLT72 LO"
+     },
+     {
+      "code": "",
+      "url": "SLT73 LO"
+     },
+     {
+      "code": "",
+      "url": "SLT74 LO"
+     },
+     {
+      "code": "",
+      "url": "SLT76 LO"
+     },
+     {
+      "code": "",
+      "url": "SLT78 LO"
+     },
+     {
+      "code": "",
+      "url": "SLT72 HO"
+     },
+     {
+      "code": "",
+      "url": "SLT73 HO"
+     },
+     {
+      "code": "",
+      "url": "SLT74 HO"
+     },
+     {
+      "code": "",
+      "url": "SLT76 HO"
+     },
+     {
+      "code": "",
+      "url": "SLT78 HO"
+     }
+    ]
+   }
+  },
+  {
+   "url": "https://delraylighting.com/product/dusk-ag950/",
+   "variant": "product",
+   "children_kind": "listed",
+   "fields": {
+    "sku": [
+     "AG950"
+    ],
+    "children": [
+     "AG950"
+    ],
+    "specs": [
+     "AG950 13.5 in. 19 in. 16 900"
+    ],
+    "name": [
+     "Dusk AG950"
+    ],
+    "category": [
+     "Pendants, Glass"
+    ],
+    "image": [
+     "https://delraylighting.com/wp-content/uploads/2019/09/dusk_glass_led_pendant_copper_delray.jpg"
+    ],
+    "spec_sheet": [
+     "https://delraylighting.com/wp-content/uploads/2023/06/Delray_dusk_ag950_led_glass-pendant.pdf",
+     "https://delraylighting.com/wp-content/uploads/2020/12/dusk_ag290_sales_sheet_delray.pdf"
+    ],
+    "installation": [
+     "https://delraylighting.com/wp-content/uploads/2019/09/dusk_AG950_D_canopy_Instr.pdf"
+    ],
+    "photometrics": [
+     "https://delraylighting.com/wp-content/uploads/2019/11/dusk_ag950_led_glass_pendant_w35_delray.zip"
+    ],
+    "drawing_cad": []
+   },
+   "trace": {
+    "sku": [
+     "read ok"
+    ],
+    "children": [
+     "read ok"
+    ],
+    "specs": [
+     "read ok"
+    ],
+    "name": [
+     "read ok"
+    ],
+    "category": [
+     "read ok"
+    ],
+    "image": [
+     "read ok"
+    ],
+    "spec_sheet": [
+     "read ok"
+    ],
+    "installation": [
+     "read ok"
+    ],
+    "photometrics": [
+     "read ok"
+    ],
+    "drawing_cad": [
+     "read FAIL no matching HTML value"
+    ]
+   },
+   "spec_source": {
+    "source": "linked_spec_sheet_unproven",
+    "url": "https://delraylighting.com/wp-content/uploads/2023/06/Delray_dusk_ag950_led_glass-pendant.pdf"
+   },
+   "family": {
+    "kind": "listed",
+    "children": [
+     {
+      "code": "",
+      "url": "AG950"
+     }
+    ]
+   }
+  },
+  {
+   "url": "https://delraylighting.com/product/cylindro-670/",
+   "variant": "product",
+   "children_kind": "listed",
+   "fields": {
+    "sku": [
+     "6713 LO white"
+    ],
+    "children": [
+     "6713 LO white",
+     "6714 LO white",
+     "6715 LO white",
+     "6723 HO white",
+     "6724 HO white",
+     "6725 HO white",
+     "6703 color",
+     "6704 color",
+     "6705 color"
+    ],
+    "specs": [
+     "6713 LO white 3 ft. 57 3,780",
+     "6714 LO white 4 ft. 76 5,040",
+     "6715 LO white 5 ft. 94 6,300",
+     "6723 HO white 3 ft. 81 5,580",
+     "6724 HO white 4 ft. 103 6,895",
+     "6725 HO white 5 ft. 139 9,270",
+     "6703 color 3 ft. N/A N/A",
+     "6704 color 4 ft. N/A N/A",
+     "6705 color 5 ft. N/A N/A"
+    ],
+    "name": [
+     "Cylindro 670"
+    ],
+    "category": [
+     "Circles"
+    ],
+    "image": [
+     "https://delraylighting.com/wp-content/uploads/2019/04/cylindro_2_670_led_circle_delray.png"
+    ],
+    "spec_sheet": [
+     "https://delraylighting.com/wp-content/uploads/2023/06/Cylindro_II_670_circular_led_delray.pdf",
+     "https://delraylighting.com/wp-content/uploads/2021/06/delray_lighting_circles_brochure.pdf",
+     "https://delraylighting.com/wp-content/uploads/2019/08/finishes_textures_delray.pdf"
+    ],
+    "installation": [
+     "https://delraylighting.com/wp-content/uploads/2019/07/cylindro_2_mountg_instr.pdf",
+     "https://delraylighting.com/wp-content/uploads/2019/07/delray_cylindro_2_3_sgl_clr_led.pdf",
+     "https://delraylighting.com/wp-content/uploads/2019/07/delray_cylindro_2_3_traxon.pdf"
+    ],
+    "photometrics": [
+     "https://delraylighting.com/wp-content/uploads/2019/07/cylindro2_670_led_circles_delray.zip"
+    ],
+    "drawing_cad": []
+   },
+   "trace": {
+    "sku": [
+     "read ok"
+    ],
+    "children": [
+     "read ok"
+    ],
+    "specs": [
+     "read ok"
+    ],
+    "name": [
+     "read ok"
+    ],
+    "category": [
+     "read ok"
+    ],
+    "image": [
+     "read ok"
+    ],
+    "spec_sheet": [
+     "read ok"
+    ],
+    "installation": [
+     "read ok"
+    ],
+    "photometrics": [
+     "read ok"
+    ],
+    "drawing_cad": [
+     "read FAIL no matching HTML value"
+    ]
+   },
+   "spec_source": {
+    "source": "linked_spec_sheet_unproven",
+    "url": "https://delraylighting.com/wp-content/uploads/2023/06/Cylindro_II_670_circular_led_delray.pdf"
+   },
+   "family": {
+    "kind": "listed",
+    "children": [
+     {
+      "code": "",
+      "url": "6713 LO white"
+     },
+     {
+      "code": "",
+      "url": "6714 LO white"
+     },
+     {
+      "code": "",
+      "url": "6715 LO white"
+     },
+     {
+      "code": "",
+      "url": "6723 HO white"
+     },
+     {
+      "code": "",
+      "url": "6724 HO white"
+     },
+     {
+      "code": "",
+      "url": "6725 HO white"
+     },
+     {
+      "code": "",
+      "url": "6703 color"
+     },
+     {
+      "code": "",
+      "url": "6704 color"
+     },
+     {
+      "code": "",
+      "url": "6705 color"
+     }
+    ]
+   }
+  },
+  {
+   "url": "https://delraylighting.com/product/dos-grande/",
+   "variant": "product",
+   "children_kind": "listed",
+   "fields": {
+    "sku": [],
+    "children": [],
+    "specs": [],
+    "name": [
+     "Dos Grande Modular"
+    ],
+    "category": [
+     "Circles"
+    ],
+    "image": [
+     "https://delraylighting.com/wp-content/uploads/2022/08/dos_grande_delray.jpg"
+    ],
+    "spec_sheet": [
+     "https://delraylighting.com/wp-content/uploads/2023/06/dos_Grande-ed-curve-circles.pdf"
+    ],
+    "installation": [
+     "https://delraylighting.com/wp-content/uploads/2022/08/Dos-Grande-Stand-Alone-Instr-v2.pdf"
+    ],
+    "photometrics": [
+     "https://delraylighting.com/wp-content/uploads/2022/08/dos_grande_delray.zip"
+    ],
+    "drawing_cad": []
+   },
+   "trace": {
+    "sku": [
+     "read FAIL no matching HTML value"
+    ],
+    "children": [
+     "read FAIL no matching HTML value"
+    ],
+    "specs": [
+     "read FAIL no matching HTML value"
+    ],
+    "name": [
+     "read ok"
+    ],
+    "category": [
+     "read ok"
+    ],
+    "image": [
+     "read ok"
+    ],
+    "spec_sheet": [
+     "read ok"
+    ],
+    "installation": [
+     "read ok"
+    ],
+    "photometrics": [
+     "read ok"
+    ],
+    "drawing_cad": [
+     "read FAIL no matching HTML value"
+    ]
+   },
+   "spec_source": {
+    "source": "linked_spec_sheet_unproven",
+    "url": "https://delraylighting.com/wp-content/uploads/2023/06/dos_Grande-ed-curve-circles.pdf"
+   }
+  },
+  {
+   "url": "https://delraylighting.com/product/luma/",
+   "variant": "product",
+   "children_kind": "listed",
+   "fields": {
+    "sku": [
+     "IL792 Prismatic"
+    ],
+    "children": [
+     "IL792 Prismatic",
+     "IL794 Metal"
+    ],
+    "specs": [
+     "IL792 Prismatic N/A N/A N/A",
+     "IL794 Metal N/A N/A N/A"
+    ],
+    "name": [
+     "Luma"
+    ],
+    "category": [
+     "Pendants, Metal"
+    ],
+    "image": [
+     "https://delraylighting.com/wp-content/uploads/2019/06/delray_new_products_luma_480x340px.jpg"
+    ],
+    "spec_sheet": [],
+    "installation": [],
+    "photometrics": [],
+    "drawing_cad": []
+   },
+   "trace": {
+    "sku": [
+     "read ok"
+    ],
+    "children": [
+     "read ok"
+    ],
+    "specs": [
+     "read ok"
+    ],
+    "name": [
+     "read ok"
+    ],
+    "category": [
+     "read ok"
+    ],
+    "image": [
+     "read ok"
+    ],
+    "spec_sheet": [
+     "read FAIL no matching HTML value"
+    ],
+    "installation": [
+     "read FAIL no matching HTML value"
+    ],
+    "photometrics": [
+     "read FAIL no matching HTML value"
+    ],
+    "drawing_cad": [
+     "read FAIL no matching HTML value"
+    ]
+   },
+   "family": {
+    "kind": "listed",
+    "children": [
+     {
+      "code": "",
+      "url": "IL792 Prismatic"
+     },
+     {
+      "code": "",
+      "url": "IL794 Metal"
+     }
+    ]
+   }
+  },
+  {
+   "url": "https://delraylighting.com/product/uno-circular-io-in-out/",
+   "variant": "product",
+   "children_kind": "listed",
+   "fields": {
+    "sku": [
+     "UCi3"
+    ],
+    "children": [
+     "UCi3",
+     "UCi4",
+     "UCi5",
+     "UCi6",
+     "UCi8"
+    ],
+    "specs": [
+     "UCi3 3 ft. 37 2,720",
+     "UCi4 4 ft. 50 3,620",
+     "UCi5 5 ft. 62 4,530",
+     "UCi6 6 ft. 75 5,440",
+     "UCi8 8 ft. 104 7,560"
+    ],
+    "name": [
+     "Uno Circular: iO (In/Out)"
+    ],
+    "category": [
+     "Circles"
+    ],
+    "image": [
+     "https://delraylighting.com/wp-content/uploads/2021/04/uno_io_both_outer_inner_delray.jpg"
+    ],
+    "spec_sheet": [
+     "https://delraylighting.com/wp-content/uploads/2023/06/uno_io-inner_outer_circular_led_delray.pdf",
+     "https://delraylighting.com/wp-content/uploads/2019/08/finishes_textures_delray.pdf"
+    ],
+    "installation": [
+     "https://delraylighting.com/wp-content/uploads/2019/07/uno_dos_central_mount_instructions_delray.pdf",
+     "https://delraylighting.com/wp-content/uploads/2019/07/uno_dos_central_remote_instructions_delray.pdf",
+     "https://delraylighting.com/wp-content/uploads/2019/07/uno_dos_nexus_central_remote_instructions_delray.pdf",
+     "https://delraylighting.com/wp-content/uploads/2023/06/uno_dos_separate-mount_delray.pdf",
+     "https://delraylighting.com/wp-content/uploads/2019/07/uno_dos_separate_remote_instructions_delray.pdf"
+    ],
+    "photometrics": [],
+    "drawing_cad": []
+   },
+   "trace": {
+    "sku": [
+     "read ok"
+    ],
+    "children": [
+     "read ok"
+    ],
+    "specs": [
+     "read ok"
+    ],
+    "name": [
+     "read ok"
+    ],
+    "category": [
+     "read ok"
+    ],
+    "image": [
+     "read ok"
+    ],
+    "spec_sheet": [
+     "read ok"
+    ],
+    "installation": [
+     "read ok"
+    ],
+    "photometrics": [
+     "read FAIL no matching HTML value"
+    ],
+    "drawing_cad": [
+     "read FAIL no matching HTML value"
+    ]
+   },
+   "spec_source": {
+    "source": "linked_spec_sheet_unproven",
+    "url": "https://delraylighting.com/wp-content/uploads/2023/06/uno_io-inner_outer_circular_led_delray.pdf"
+   },
+   "family": {
+    "kind": "listed",
+    "children": [
+     {
+      "code": "",
+      "url": "UCi3"
+     },
+     {
+      "code": "",
+      "url": "UCi4"
+     },
+     {
+      "code": "",
+      "url": "UCi5"
+     },
+     {
+      "code": "",
+      "url": "UCi6"
+     },
+     {
+      "code": "",
+      "url": "UCi8"
+     }
+    ]
+   }
+  }
+ ]
+}

@@ -1,0 +1,78 @@
+{
+ "site": "https://www.polywater.com",
+ "pages": 6,
+ "unmatched_pages": [],
+ "variants": {
+  "product": {
+   "pages": 5,
+   "fields": {
+    "name": "5/5",
+    "sku": "5/5",
+    "image": "5/5",
+    "description": "5/5",
+    "spec_sheet": "4/5",
+    "installation": "4/5",
+    "certificate": "1/5",
+    "sds": "5/5"
+   }
+  },
+  "category_listing": {
+   "pages": 1,
+   "fields": {
+    "name": "1/1",
+    "children": "1/1"
+   }
+  }
+ },
+ "failing": {
+  "product.certificate": [
+   {
+    "page": "https://www.polywater.com/en/product/polywater-prelube-2000-lubricant/",
+    "trace": [
+     "read FAIL no matching HTML value"
+    ]
+   },
+   {
+    "page": "https://www.polywater.com/en/product/polywater-upr-wood-utility-pole-repair/",
+    "trace": [
+     "read FAIL no matching HTML value"
+    ]
+   },
+   {
+    "page": "https://www.polywater.com/en/product/polywater-zipseal-foam-sealant-system/",
+    "trace": [
+     "read FAIL no matching HTML value"
+    ]
+   }
+  ],
+  "product.spec_sheet": [
+   {
+    "page": "https://www.polywater.com/en/product/polywater-type-s-1-cleaner-and-water-repellent-wipe/",
+    "trace": [
+     "read FAIL no matching HTML value"
+    ]
+   }
+  ],
+  "product.installation": [
+   {
+    "page": "https://www.polywater.com/en/product/polywater-type-s-1-cleaner-and-water-repellent-wipe/",
+    "trace": [
+     "read FAIL no matching HTML value"
+    ]
+   }
+  ]
+ },
+ "missing_instructions": [],
+ "html_only": true,
+ "page_and_robots_requests": 0,
+ "stopped": "",
+ "unattempted": 0,
+ "families": {
+  "listed": 1
+ },
+ "parts_with_parent": 0,
+ "spec_sources": {
+  "linked_spec_sheet_unproven": 4,
+  "none": 2
+ }
+}

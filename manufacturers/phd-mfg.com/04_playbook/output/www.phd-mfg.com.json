@@ -1,0 +1,26 @@
+{
+ "site": "https://www.phd-mfg.com",
+ "learned": "2026-12-11 sample gap run, fixed proxy (playwright_proxy), agent small-hosts. Walk-through: copper-tubing-swivel-ring-hangers, swivel-ring-hangers, welding-lugs, 1-5-8-x-1-x-12-gauge-continuous-concrete-insert. WordPress WooCommerce + Elementor server HTML: one page per figure number (product_meta .sku), FUNCTION/MATERIAL/FINISH shortcode blocks, product content (Approvals/Ordering) and a 'View Data Sheet' PDF under /wp-content/uploads/.",
+ "navigation": {
+  "start": ["https://www.phd-mfg.com/sitemap_index.xml"],
+  "instructions": "Product pages are /products/<category>/<sub>/<slug>/. product-sitemap.xml answers a WordPress error page (2026-12-11): use stated links from category listings or the REF list. Never compose a slug.",
+  "not_products": ["/product-category/", "/product-tag/", "/wp-content/"]
+ },
+ "variants": [
+  {
+   "name": "product",
+   "match": {"css": ".product_meta .sku"},
+   "fields": {
+    "name": {"steps": [{"do": "read", "css": "h1"}], "instructions": "Product title in the h1 (e.g. 'Welding Lugs')."},
+    "sku": {"steps": [{"do": "read", "css": ".product_meta .sku"}], "instructions": "WooCommerce meta 'SKU' = the figure number (e.g. 935, 4201). Product tags list sibling figure numbers (e.g. 4201, 4202) on the same page."},
+    "category": {"steps": [{"do": "read", "css": ".product_meta .posted_in a", "all": true, "optional": true}], "instructions": "Categories line in product_meta (JSON-LD BreadcrumbList also holds it)."},
+    "image": {"steps": [{"do": "read", "css": ".woocommerce-product-gallery img.wp-post-image", "attr": "data-large_image"}], "instructions": "Main gallery image (img.wp-post-image data-large_image, /wp-content/uploads/...-PI.jpg). og:image is missing on some pages (welding-lugs)."},
+    "description": {"steps": [{"do": "read", "css": ".elementor-widget-shortcode .elementor-shortcode:has(b), .elementor-widget-woocommerce-product-content .elementor-widget-container", "all": true, "optional": true}], "instructions": "FUNCTION / MATERIAL / FINISH shortcode blocks plus the product content block (Approvals, Ordering, notes). Join in page order; drop the 'View Data Sheet' link text."},
+    "spec_sheet": {"steps": [{"do": "read", "css": "a[href*=\"/wp-content/uploads/\"][href$=\".pdf\"]", "attr": "href", "all": true, "optional": true}], "instructions": "'View Data Sheet' link or the PDF button shortcode: /wp-content/uploads/<yyyy>/<mm>/<figures>_<date>.pdf. One sheet per page, covering the figure numbers printed on it."},
+    "installation": {"steps": [{"do": "read", "css": "a[href$=\".pdf\"]", "attr": "href", "all": true, "optional": true, "text": "(?i)install"}], "instructions": "not published: no installation link on the 8 REF pages."},
+    "certificate": {"steps": [{"do": "read", "css": "a[href$=\".pdf\"]", "attr": "href", "all": true, "optional": true, "text": "(?i)certif|declaration|conformity|RoHS|\\bUL\\b|\\bCSA\\b|\\bFM\\b"}], "instructions": "not published as links: approvals (UL / cUL / FM, MSS SP-58) are printed as text in the Approvals paragraph only."},
+    "specs": {"steps": [{"do": "read", "css": ".elementor-widget-shortcode .elementor-shortcode:has(b)", "all": true, "optional": true}], "instructions": "MATERIAL and FINISH blocks (label in <b>)."}
+   }
+  }
+ ]
+}

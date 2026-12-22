@@ -1,0 +1,199 @@
+{
+  "site": "https://www.focalpointlights.com",
+  "learned": "2026-12-10, lighting-icm focal agent. Shape copied from creelighting.com (server HTML, document sections). Walk-through of the 30 survey pages captured in the Playwright MCP browser (rung 2; engine httpx gets Pantheon 403) and read from the page cache; list in learned.txt.",
+  "navigation": {
+    "start": [
+      "https://www.focalpointlights.com/products"
+    ],
+    "product_links": {
+      "do": "read",
+      "css": "a[href*='/products/']",
+      "attr": "href",
+      "all": true
+    },
+    "instructions": "No sitemap. The /products page mega-menu links every product: /products/<category-slug>/<product-slug> (two path segments after /products/). One-segment /products/<category> links are category listings; root links like /Aerion, /IDplus/25 are family landing pages. The ?page=N pager adds no new products (checked page=1,2).",
+    "not_products": [
+      "/products/new-releases",
+      "/blog/",
+      "/gallery",
+      "/case-studies",
+      "/healthcare/"
+    ]
+  },
+  "variants": [
+    {
+      "name": "product",
+      "match": {
+        "css": "article.node--type-lighting-product"
+      },
+      "children_kind": "configurable",
+      "fields": {
+        "sku": {
+          "steps": [
+            {
+              "do": "read",
+              "css": "article.node--type-lighting-product p.catalog"
+            }
+          ],
+          "instructions": "The code printed right under the product heading (h1), in the line with class 'catalog', e.g. 'FARL-22', 'FSRO2E', 'DLIA-CLO'. Keep exactly as printed, including two-code forms like 'FLC2W / LC2' (trim / housing). It is a series/order prefix; the full configured part number is built in the cut sheet ordering table (never compose it).",
+          "pitfalls": [
+            "the same code can head two pages (pendant vs surface mount: FLCY2 on id-2-cylinder-flcy2 and id-2-cylinder-surface-mount-flcy2): key rows by URL",
+            "the browser tab title repeats the code after the name: use the page line, not the title"
+          ]
+        },
+        "name": {
+          "steps": [
+            {
+              "do": "read",
+              "css": "article.node--type-lighting-product h1"
+            }
+          ],
+          "instructions": "Page heading (h1), e.g. 'Aerion 2x2 LED'. Ignore the tab title (adds code and '| Focal Point Lights')."
+        },
+        "family": {
+          "steps": [
+            {
+              "do": "read",
+              "css": "article span.eyebrow--family a"
+            }
+          ],
+          "instructions": "Small link above the heading reading '<Family> FAMILY' (case varies: FAMILY / Family / family), linking to the family page (e.g. /Aerion). Record the text without the FAMILY word, and the link.",
+          "pitfalls": [
+            "two products of one family can sit under different URL category slugs"
+          ]
+        },
+        "category": {
+          "steps": [
+            {
+              "do": "read",
+              "css": "article span.eyebrow:not(.eyebrow--family)"
+            }
+          ],
+          "instructions": "No breadcrumb. The top-level line ('Architectural Lighting' or 'Acoustic Solutions') is a hidden span with class 'eyebrow' above the family link; read it from the HTML. The finer type (Pendant, Downlight...) is only the mega-menu grouping.",
+          "pitfalls": [
+            "the span is display:none: visible-text readers will not see it",
+            "URL category slug is not a clean category (acoustic-acoustic-pendants, healthcare, downlight-wet-location)"
+          ]
+        },
+        "image": {
+          "steps": [
+            {
+              "do": "read",
+              "css": "article .field--name-field-main-image img",
+              "attr": "src"
+            }
+          ],
+          "instructions": "Hero photo in the product image slider at the top (style product_image_large). Take the first one only.",
+          "pitfalls": [
+            "Related Products teasers further down also use field-main-image (style product_teaser): not this product",
+            "cert icons (.svg) and gallery install photos (gallery_item) are not product photos"
+          ]
+        },
+        "description": {
+          "steps": [
+            {
+              "do": "read",
+              "css": "article .field--name-field-design p, article .field--name-field-performance p, article .field--name-field-application p",
+              "all": true
+            }
+          ],
+          "instructions": "No prose paragraph on the page. The product copy is the bullet sentences of the 'Design', 'Performance' and 'Application' sections under the heading (each a field-text <p>); read all three, in page order. Added 2026-12-13 (lighting G-lighting1): the field was unmapped.",
+          "pitfalls": [
+            "mega-menu teaser text and the footer contact blocks are not product copy",
+            "Related Products teasers are other products"
+          ],
+          "not_available_when": "a page with none of the three sections"
+        },
+        "specs": {
+          "steps": [
+            {
+              "do": "read",
+              "css": "article .field--name-field-performance p",
+              "all": true
+            }
+          ],
+          "instructions": "There is no spec table. Sections 'Design', 'Performance', 'Application' hold short bullet sentences; read the 'Performance' bullets as the closest thing to specs. Ratings (lumens, watts, CCT) are only in the cut sheet PDF.",
+          "pitfalls": [
+            "the site mega-menu rows and the agent contact dl are not specs"
+          ],
+          "not_available_when": "a page without a Performance section"
+        },
+        "spec_sheet": {
+          "steps": [
+            {
+              "do": "read",
+              "css": ".resources.cut-sheets a.download",
+              "attr": "href",
+              "all": true
+            }
+          ],
+          "instructions": "Section 'Resources' (open by default), sub-list 'Cut sheets': each row has a label, 'View' and 'Download' (same URL). Take every Download link (/sites/default/files/<CODE>__<rev>.pdf). Do not open the files.",
+          "pitfalls": [
+            "'Download selected' button posts a ZIP form: never use it"
+          ]
+        },
+        "installation": {
+          "steps": [
+            {
+              "do": "read",
+              "css": ".resources.installation-instructions a.download",
+              "attr": "href",
+              "all": true
+            }
+          ],
+          "instructions": "Resources > 'Installation instructions' (collapsed, but the links are already in the HTML: no click needed). Take every Download link; often one sheet covers several codes of the family."
+        },
+        "ies": {
+          "steps": [
+            {
+              "do": "read",
+              "css": ".resources.ies-files a.download",
+              "attr": "href",
+              "all": true
+            }
+          ],
+          "instructions": "Resources > 'IES files': one row per photometry (label = optic, lumens, CCT) or one ZIP of all outputs. Record the URLs; never download.",
+          "not_available_when": "about 1 in 10 pages (unlit acoustic, decorative) has no IES section"
+        },
+        "bim": {
+          "steps": [
+            {
+              "do": "read",
+              "css": ".resources.design-files a.download",
+              "attr": "href",
+              "all": true
+            }
+          ],
+          "instructions": "Resources > 'Design Files': Revit / BIM ZIPs (label e.g. 'Revit Files'). Record URLs only.",
+          "not_available_when": "about 1 in 10 pages has no Design Files section"
+        },
+        "catalog": {
+          "steps": [
+            {
+              "do": "read",
+              "css": ".resources.brochures a.download",
+              "attr": "href",
+              "all": true
+            }
+          ],
+          "instructions": "Resources > 'Brochures': family or line brochures, plus technology brochures (PoE). Not the product cut sheet. Renamed from 'brochure' to 'catalog' 2026-12-13 (lighting): the gap queue keys this document type as catalog.",
+          "pitfalls": [
+            "'Reference files' holds the site-wide Limited Warranty PDF on every page: site furniture, not a product document"
+          ]
+        },
+        "acoustic_data": {
+          "steps": [
+            {
+              "do": "read",
+              "css": ".resources.acoustic-data a.download",
+              "attr": "href",
+              "all": true
+            }
+          ],
+          "instructions": "Resources > \"Acoustic data\" (Acoustic Solutions products only): lab sound-absorption test reports (e.g. A19-529.pdf). Record URLs only.",
+          "not_available_when": "all Architectural Lighting pages and some acoustic pages (5/30 in the survey sample have it)"
+        }
+      }
+    }
+  ]
+}

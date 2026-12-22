@@ -1,0 +1,138 @@
+{
+  "Anamet": {
+    "pdfs": [
+      "https://www.anacondasealtite.com/wp-content/uploads/Anamet-Industrial-Solutions-Catalog-2023.pdf"
+    ]
+  },
+  "Gear Arc Safety": {
+    "pdfs": [
+      "https://www.geararcsafety.com/2020_gear_arc_cat.pdf"
+    ]
+  },
+  "Hubbell": {
+    "discover": false,
+    "hold_reason": "example_brand_coverage_unconfirmed",
+    "url_templates": [
+      "https://hubbellcdn.com/specsheet/CPI-{sku}-SPEC-EN.pdf",
+      "https://hubbellcdn.com/specsheet/CH-{sku}-SPEC-EN.pdf",
+      "https://hubbellcdn.com/specsheet/BRDY-{sku}-SPEC-EN.pdf",
+      "https://hubbellcdn.com/specsheet/{sku}_Specsheet.pdf",
+      "https://hubbellcdn.com/specsheet/POLY-{sku}-SPEC-EN.pdf",
+      "https://hubbellcdn.com/specsheet/HU-{sku}-SPEC-EN.pdf",
+      "https://hubbellcdn.com/specsheet/QUAZ-{sku}-SPEC-EN.pdf",
+      "https://hubbellcdn.com/specsheet/AN-{sku}-SPEC-EN.pdf"
+    ]
+  },
+  "Legrand": {
+    "url_templates": [
+      "https://www.legrand.us/p/print/{sku}.pdf"
+    ]
+  },
+  "Linear Solutions Inc.": {
+    "pdfs": [
+      "https://linearsolutionsinc.com/assets/424601_8_27x11_69_catalog_1-DuBbpjSk.pdf"
+    ]
+  },
+  "Milbank": {
+    "pdfs": [
+      "https://www.milbankworks.com/getmedia/066915b1-c211-49f2-b7a3-32055c2c0514/WAC-10-26.pdf",
+      "https://www.milbankworks.com/getmedia/1760d5d2-dff2-49c4-a7e5-377945b3852f/LIPA-catalog.pdf",
+      "https://www.milbankworks.com/getmedia/c69aa1be-d259-4f36-a7f6-33dbd4981bcc/rec-catalog.pdf",
+      "https://www.milbankworks.com/getmedia/23886aa7-30d2-4070-a8da-a9a722f89d20/CuivreRiver-8-2026.pdf",
+      "https://www.milbankworks.com/getmedia/5074501c-db3b-4889-96fb-38342b14bd2e/Milbank_Meter-Disconnect-Combo.pdf"
+    ]
+  },
+  "NSI Industries": {
+    "url_templates": [
+      "https://assets.nsiindustries.com/DAMRoot/Original/0/BPT_{sku}_ProDraw.pdf"
+    ]
+  },
+  "RectorSeal": {
+    "pdfs": [
+      "https://rectorseal.bynder.com/m/55fb6315f84f2e12/original/RectorSeal-MAP-Pricing.pdf"
+    ]
+  },
+  "Rig-A-Lite": {
+    "pdfs": [
+      "https://rigalite.com/wp-content/uploads/2025/02/Avail_industrial_LEDcatalog_2-25.pdf"
+    ]
+  },
+  "Southwire": {
+    "pdfs": [
+      "https://www.southwire.com/medias/13-Grounding-Wire-Accessories-Section-Catalog-WEB.pdf?context=bWFzdGVyfHJvb3R8MzA5OTQwN3xhcHBsaWNhdGlvbi9wZGZ8aDhkL2hhYi85NTY3NTI0MjU3ODIyLzEzX0dyb3VuZGluZ18mX1dpcmVfQWNjZXNzb3JpZXNfU2VjdGlvbl9DYXRhbG9nX1dFQi5wZGZ8ZWZiOGM0Y2E1NWY3NWQ5YWViYTNiYzAzMzI4ZjA4YTFmOTBkZDI5NGVhYTE1ZGQ3MmM4MTMzYjlkZjFiNzllMA",
+      "https://www.southwire.com/medias/2403-MIA-WWP-Catalog-WEB.pdf?context=bWFzdGVyfHJvb3R8NzI0NjI0NHxhcHBsaWNhdGlvbi9wZGZ8aDFkL2gyMi84OTMwNTU2Mzc5MTY2LzI0MDNfTUlBX1dXUF9DYXRhbG9nX1dFQi5wZGZ8OTQ4ZTJhZGUzMDNlNTcyZjA3Mjk0MmQ2MDYyOTZlMGI4ZDAzMDI0ZWFlMDE0NjY4ZGEwMmZhZmIxOTRlNTMxNA",
+      "https://www.southwire.com/medias/2412-Engineered-Solutions-Catalog-WEB.pdf?context=bWFzdGVyfHJvb3R8MTU2MDcxMDV8YXBwbGljYXRpb24vcGRmfGg4Ny9oNzIvOTUyODIwNDcyMjIwNi8yNDEyX0VuZ2luZWVyZWQgU29sdXRpb25zX0NhdGFsb2dfV0VCLnBkZnxmZDRhYjVhMDdkOWZiNjY3MDFmOTg3ZWFkYmU0MDRhMzNhZGNiOTllNGYwOTkyOGNmNGExMGJmODIyMDE3NGI1"
+    ]
+  },
+  "TE Connectivity": {
+    "key_prefixes": [
+      "0-"
+    ],
+    "key_prefixes_note": "TE drawings print 0-338095-4 for part 338095-4 (leading 0- = no prefix)",
+    "url_templates": [
+      "https://www.te.com/commerce/DocumentDelivery/DDEController?Action=srchrtrv&DocNm=Applicators-Partner-Vendors&DocType=Data%20Sheet&DocLang=English&DocFormat=pdf&PartCntxt={sku}",
+      "https://www.te.com/commerce/DocumentDelivery/DDEController?Action=srchrtrv&DocNm=1-1773838-7&DocType=Data%20Sheet&DocLang=English&DocFormat=pdf&PartCntxt={sku}",
+      "https://www.te.com/commerce/DocumentDelivery/DDEController?Action=srchrtrv&DocNm=1-1773950-7&DocType=Data%20Sheet&DocLang=English&DocFormat=pdf&PartCntxt={sku}",
+      "https://www.te.com/commerce/DocumentDelivery/DDEController?Action=srchrtrv&DocNm=1-1773864-9&DocType=Data%20Sheet&DocLang=English&DocFormat=pdf&PartCntxt={sku}",
+      "https://www.te.com/commerce/DocumentDelivery/DDEController?Action=srchrtrv&DocNm=EPP-00038&DocType=Data%20Sheet&DocLang=English&DocFormat=pdf&PartCntxt={sku}",
+      "https://www.te.com/commerce/DocumentDelivery/DDEController?Action=srchrtrv&DocNm=3-1773983-2&DocType=Data%20Sheet&DocLang=English&DocFormat=pdf&PartCntxt={sku}",
+      "https://www.te.com/commerce/DocumentDelivery/DDEController?Action=srchrtrv&DocNm=1-1773974-9&DocType=Data%20Sheet&DocLang=English&DocFormat=pdf&PartCntxt={sku}",
+      "https://www.te.com/commerce/DocumentDelivery/DDEController?Action=srchrtrv&DocNm=1773458-5_POWER_DBL_LOCK&DocType=Data%20Sheet&DocLang=English&DocFormat=pdf&PartCntxt={sku}",
+      "https://www.te.com/commerce/DocumentDelivery/DDEController?Action=srchrtrv&DocNm=7-1773461-6EP2.5&DocType=Data%20Sheet&DocLang=English&DocFormat=pdf&PartCntxt={sku}",
+      "https://www.te.com/commerce/DocumentDelivery/DDEController?Action=srchrtrv&DocNm=1-1773962-8&DocType=Data%20Sheet&DocLang=English&DocFormat=pdf&PartCntxt={sku}",
+      "https://www.te.com/commerce/DocumentDelivery/DDEController?Action=srchrtrv&DocNm=2365082-1&DocType=Data%20Sheet&DocLang=English&DocFormat=pdf&PartCntxt={sku}",
+      "https://www.te.com/commerce/DocumentDelivery/DDEController?Action=srchrtrv&DocNm=1-1773713-7_asmicro&DocType=Data%20Sheet&DocLang=English&DocFormat=pdf&PartCntxt={sku}",
+      "https://www.te.com/commerce/DocumentDelivery/DDEController?Action=srchrtrv&DocNm=7-1773458-5_ECONOMY_POWER_QRG&DocType=Data%20Sheet&DocLang=English&DocFormat=pdf&PartCntxt={sku}",
+      "https://www.te.com/commerce/DocumentDelivery/DDEController?Action=srchrtrv&DocNm=1773464-1_QRG_PIDG&DocType=Data%20Sheet&DocLang=English&DocFormat=pdf&PartCntxt={sku}",
+      "https://www.te.com/commerce/DocumentDelivery/DDEController?Action=srchrtrv&DocNm=1-1773458-1_EURO_STYLE_QRG&DocType=Data%20Sheet&DocLang=English&DocFormat=pdf&PartCntxt={sku}",
+      "https://www.te.com/commerce/DocumentDelivery/DDEController?Action=srchrtrv&DocNm=m12-lcode-ds&DocType=Data%20Sheet&DocLang=English&DocFormat=pdf&PartCntxt={sku}",
+      "https://www.te.com/commerce/DocumentDelivery/DDEController?Action=srchrtrv&DocNm=1-1773922-5_circularbackshells&DocType=Data%20Sheet&DocLang=English&DocFormat=pdf&PartCntxt={sku}",
+      "https://www.te.com/commerce/DocumentDelivery/DDEController?Action=srchrtrv&DocNm=1-1773713-2_HPI_QRG_EN&DocType=Data%20Sheet&DocLang=English&DocFormat=pdf&PartCntxt={sku}",
+      "https://www.te.com/commerce/DocumentDelivery/DDEController?Action=srchrtrv&DocNm=1-1773728-6_110_Positive_Lock_Housings&DocType=Data%20Sheet&DocLang=English&DocFormat=pdf&PartCntxt={sku}",
+      "https://www.te.com/commerce/DocumentDelivery/DDEController?Action=srchrtrv&DocNm=408-121006&DocType=Data%20Sheet&DocLang=English&DocFormat=pdf&PartCntxt={sku}",
+      "https://www.te.com/commerce/DocumentDelivery/DDEController?Action=srchrtrv&DocNm=5-1773463-0_zQSFP_Plus_Connector&DocType=Data%20Sheet&DocLang=English&DocFormat=pdf&PartCntxt={sku}",
+      "https://www.te.com/commerce/DocumentDelivery/DDEController?Action=srchrtrv&DocNm=1-1773883-5_GRACE_INERTIA_QRG&DocType=Data%20Sheet&DocLang=English&DocFormat=pdf&PartCntxt={sku}",
+      "https://www.te.com/commerce/DocumentDelivery/DDEController?Action=srchrtrv&DocNm=adm-microdot-microd-ds-en-0424&DocType=Data%20Sheet&DocLang=English&DocFormat=pdf&PartCntxt={sku}",
+      "https://www.te.com/commerce/DocumentDelivery/DDEController?Action=srchrtrv&DocNm=9-1773984-4&DocType=Data%20Sheet&DocLang=English&DocFormat=pdf&PartCntxt={sku}",
+      "https://www.te.com/commerce/DocumentDelivery/DDEController?Action=srchrtrv&DocNm=1773458-3_SIGNAL_DBL_LOCK&DocType=Data%20Sheet&DocLang=English&DocFormat=pdf&PartCntxt={sku}",
+      "https://www.te.com/commerce/DocumentDelivery/DDEController?Action=srchrtrv&DocNm=EPP-00039&DocType=Data%20Sheet&DocLang=English&DocFormat=pdf&PartCntxt={sku}",
+      "https://www.te.com/commerce/DocumentDelivery/DDEController?Action=srchrtrv&DocNm=1-1773735-6&DocType=Data%20Sheet&DocLang=English&DocFormat=pdf&PartCntxt={sku}",
+      "https://www.te.com/commerce/DocumentDelivery/DDEController?Action=srchrtrv&DocNm=4-1773458-0_AMPMODU_MTE_INTERCONNECT_SYS&DocType=Data%20Sheet&DocLang=English&DocFormat=pdf&PartCntxt={sku}",
+      "https://www.te.com/commerce/DocumentDelivery/DDEController?Action=srchrtrv&DocNm=HIGH_POWER_CHARGING_INLETS&DocType=Data%20Sheet&DocLang=English&DocFormat=pdf&PartCntxt={sku}",
+      "https://www.te.com/commerce/DocumentDelivery/DDEController?Action=srchrtrv&DocNm=2354336-1&DocType=Data%20Sheet&DocLang=English&DocFormat=pdf&PartCntxt={sku}",
+      "https://www.te.com/commerce/DocumentDelivery/DDEController?Action=srchrtrv&DocNm=1-1773458-0_MINI_UNIVERSAL_MNL&DocType=Data%20Sheet&DocLang=English&DocFormat=pdf&PartCntxt={sku}",
+      "https://www.te.com/commerce/DocumentDelivery/DDEController?Action=srchrtrv&DocNm=1-1773732-4_DYNAMIC_SERIES_CATALOG&DocType=Data%20Sheet&DocLang=English&DocFormat=pdf&PartCntxt={sku}",
+      "https://www.te.com/commerce/DocumentDelivery/DDEController?Action=srchrtrv&DocNm=82221_MagnetWire&DocType=Data%20Sheet&DocLang=English&DocFormat=pdf&PartCntxt={sku}",
+      "https://www.te.com/commerce/DocumentDelivery/DDEController?Action=srchrtrv&DocNm=1-1773730-3_VAL-U-LOK_Connector_with_TPA&DocType=Data%20Sheet&DocLang=English&DocFormat=pdf&PartCntxt={sku}",
+      "https://www.te.com/commerce/DocumentDelivery/DDEController?Action=srchrtrv&DocNm=safety-products-training&DocType=Data%20Sheet&DocLang=English&DocFormat=pdf&PartCntxt={sku}",
+      "https://www.te.com/commerce/DocumentDelivery/DDEController?Action=srchrtrv&DocNm=EPP-1836&DocType=Data%20Sheet&DocLang=English&DocFormat=pdf&PartCntxt={sku}",
+      "https://www.te.com/commerce/DocumentDelivery/DDEController?Action=srchrtrv&DocNm=1654012_quadrax&DocType=Data%20Sheet&DocLang=English&DocFormat=pdf&PartCntxt={sku}",
+      "https://www.te.com/commerce/DocumentDelivery/DDEController?Action=srchrtrv&DocNm=9-1773465-1PTLQRG&DocType=Data%20Sheet&DocLang=English&DocFormat=pdf&PartCntxt={sku}",
+      "https://www.te.com/commerce/DocumentDelivery/DDEController?Action=srchrtrv&DocNm=8-1773458-9_arinc600&DocType=Data%20Sheet&DocLang=English&DocFormat=pdf&PartCntxt={sku}",
+      "https://www.te.com/commerce/DocumentDelivery/DDEController?Action=srchrtrv&DocNm=1-1773881-9_POWER_KEY_QRG&DocType=Data%20Sheet&DocLang=English&DocFormat=pdf&PartCntxt={sku}",
+      "https://www.te.com/commerce/DocumentDelivery/DDEController?Action=srchrtrv&DocNm=push-in-pcb-tb-connectors-flyer&DocType=Data%20Sheet&DocLang=English&DocFormat=pdf&PartCntxt={sku}",
+      "https://www.te.com/commerce/DocumentDelivery/DDEController?Action=srchrtrv&DocNm=versafit-tubing&DocType=Data%20Sheet&DocLang=English&DocFormat=pdf&PartCntxt={sku}",
+      "https://www.te.com/commerce/DocumentDelivery/DDEController?Action=srchrtrv&DocNm=PTacc&DocType=Data%20Sheet&DocLang=English&DocFormat=pdf&PartCntxt={sku}",
+      "https://www.te.com/commerce/DocumentDelivery/DDEController?Action=srchrtrv&DocNm=1-1773853-4_moldedparts&DocType=Data%20Sheet&DocLang=English&DocFormat=pdf&PartCntxt={sku}",
+      "https://www.te.com/commerce/DocumentDelivery/DDEController?Action=srchrtrv&DocNm=EPP-0608&DocType=Data%20Sheet&DocLang=English&DocFormat=pdf&PartCntxt={sku}",
+      "https://www.te.com/commerce/DocumentDelivery/DDEController?Action=srchrtrv&DocNm=1-1773721-5_DYNAMIC_SERIES_QRG&DocType=Data%20Sheet&DocLang=English&DocFormat=pdf&PartCntxt={sku}",
+      "https://www.te.com/commerce/DocumentDelivery/DDEController?Action=srchrtrv&DocNm=EPP-2629&DocType=Data%20Sheet&DocLang=English&DocFormat=pdf&PartCntxt={sku}",
+      "https://www.te.com/commerce/DocumentDelivery/DDEController?Action=srchrtrv&DocNm=XP5&DocType=Data%20Sheet&DocLang=English&DocFormat=pdf&PartCntxt={sku}",
+      "https://www.te.com/commerce/DocumentDelivery/DDEController?Action=srchrtrv&DocNm=bio-innovation-splice-sealing&DocType=Data%20Sheet&DocLang=English&DocFormat=pdf&PartCntxt={sku}",
+      "https://www.te.com/commerce/DocumentDelivery/DDEController?Action=srchrtrv&DocNm=CF-DDS-0041-ALUMINUM_CRIMP_LUGS_SPLICE&DocType=Data%20Sheet&DocLang=English&DocFormat=pdf&PartCntxt={sku}",
+      "https://www.te.com/commerce/DocumentDelivery/DDEController?Action=srchrtrv&DocNm=DYNAMIC_D1000_SLIM_WIRE-TO-WIRE_CONNECTO&DocType=Data%20Sheet&DocLang=English&DocFormat=pdf&PartCntxt={sku}",
+      "https://www.te.com/commerce/DocumentDelivery/DDEController?Action=srchrtrv&DocNm=1-1773972-5_EIS_Connectors_Brochure&DocType=Data%20Sheet&DocLang=English&DocFormat=pdf&PartCntxt={sku}",
+      "https://www.te.com/commerce/DocumentDelivery/DDEController?Action=srchrtrv&DocNm=TTDS-277&DocType=Data%20Sheet&DocLang=English&DocFormat=pdf&PartCntxt={sku}",
+      "https://www.te.com/commerce/DocumentDelivery/DDEController?Action=srchrtrv&DocNm=EPP-3210&DocType=Data%20Sheet&DocLang=English&DocFormat=pdf&PartCntxt={sku}"
+    ]
+  },
+  "TPI Corporation": {
+    "identity_api": {
+      "url": "https://productsearch.tpicorp.com/api/catalog/GetSearchResultsGrouped?keyword={sku}&page=1&pagesize=10"
+    },
+    "pdfs": [
+      "https://www.tpicorp.com/uploads/2/2/3/3/22337256/tpi_electric_heat_8-05.pdf",
+      "https://www.tpicorp.com/uploads/2/2/3/3/22337256/6300_t_series_-_9979.pdf"
+    ]
+  }
+}

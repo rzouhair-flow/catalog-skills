@@ -1,0 +1,1 @@
+pass (playbook = capture.js + 02 page fields: name h1, description family API Text, image family ImageLocalFile / og:image, spec sheet 'Family Spec Sheet' + per-part PDF, install family InstallInstructionLocalFile, catalog = active print media PDFs, IES = per-part photometrics, cert = ListingsLocal text (no certificate document published))

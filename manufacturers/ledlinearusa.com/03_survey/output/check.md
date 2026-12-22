@@ -1,0 +1,2 @@
+pass flagged: sku series (no orderable code on pages: breadcrumb/h1 series name, e.g. VAULT, LUNA, HYDRA - Dynamic RGB)
+sample 22 product pages (host has 35; 8 sampled URLs were not-in-US stubs, dropped in 02; gap G3); site_survey check on the 13 unseen: sku/name/specs/spec_sheet/installation 13/13, image 11/13, drawing_cad 5/13, catalog 5/13. Values opened on vault, xoolum, hydra-dynamic-rgb: sku/name = printed series name, spec sheet = page's own "Spec sheet" link (not menu PDFs).

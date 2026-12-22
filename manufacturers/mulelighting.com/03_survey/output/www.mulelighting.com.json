@@ -1,0 +1,368 @@
+{
+ "site": "https://www.mulelighting.com",
+ "surveyed": "2026-12-11",
+ "sample_size": 30,
+ "fetch_failures": {},
+ "product_url_marker": "/mule_products/",
+ "page_kinds": {
+  "product": 30
+ },
+ "not_product_pages": {},
+ "family_pages": {
+  "count": 0,
+  "of": 30,
+  "examples": {}
+ },
+ "page_type": "server_html",
+ "document_sections_seen": [
+  "RESOURCES",
+  "Specification Sheets",
+  "Installation Files"
+ ],
+ "site_furniture_documents": [
+  "https://www.mulelighting.com/wp-content/uploads/2021/02/BUYERS-GUIDE-FINAL-MULE-HQ-ECATALOG-2021-1_compressed.pdf"
+ ],
+ "site_furniture_routes": [],
+ "fields": {
+  "sku": {
+   "routes": [
+    {
+     "type": "css",
+     "how": "h4.xxxlarge",
+     "proof": "30/30",
+     "status": "proven",
+     "examples": [
+      {
+       "page": "https://www.mulelighting.com/mule_products/nywlx/",
+       "value": "NYWLX"
+      },
+      {
+       "page": "https://www.mulelighting.com/mule_products/blemslp-cp/",
+       "value": "BLEMSLP-CP"
+      },
+      {
+       "page": "https://www.mulelighting.com/mule_products/amer-sel/",
+       "value": "AMER-SEL"
+      }
+     ]
+    }
+   ],
+   "coverage": "30/30",
+   "status": "proven",
+   "browser_instructions": "",
+   "verify": "equals the code printed on the page heading or spec table, not a page id",
+   "pitfalls": [
+    "series pages: heading is the series code (BLEMSLP-CP, NYC-900) or a series name ('MX Series', 'EMLED Series – ELD'); orderable codes are built in the spec sheet ordering grid, not printed on the page",
+    "amer-n4el/ heading reads AMER-AEX (site's own heading, kept as printed)"
+   ],
+   "not_available_when": "no orderable part code on any page; sku = printed series heading",
+   "sku_kind": "series"
+  },
+  "name": {
+   "routes": [
+    {
+     "type": "css",
+     "how": "h4.xxxlarge",
+     "proof": "30/30",
+     "status": "proven",
+     "examples": [
+      {
+       "page": "https://www.mulelighting.com/mule_products/mrdr-radius-series/",
+       "value": "MRDR Radius Series"
+      },
+      {
+       "page": "https://www.mulelighting.com/mule_products/amer-n4el/",
+       "value": "AMER-AEX"
+      },
+      {
+       "page": "https://www.mulelighting.com/mule_products/hpem-series/",
+       "value": "HPEM Series"
+      }
+     ]
+    }
+   ],
+   "coverage": "30/30",
+   "status": "proven",
+   "browser_instructions": "",
+   "verify": "value present and belongs to this product",
+   "pitfalls": [
+    "heading is the page title block (h4.xxxlarge), not h1; <title> adds ' | Mule Lighting'"
+   ],
+   "not_available_when": ""
+  },
+  "category": {
+   "routes": [],
+   "coverage": "0/30",
+   "status": "not published",
+   "browser_instructions": "",
+   "verify": "the page breadcrumb, without Home/Products",
+   "pitfalls": [],
+   "not_available_when": "product pages carry no breadcrumb or category label; category only from the /product-category/<slug>/ listing that links the product (02 listing-urls.txt)"
+  },
+  "image": {
+   "routes": [
+    {
+     "type": "css",
+     "how": "img#myImg@src",
+     "proof": "30/30",
+     "status": "proven",
+     "examples": [
+      {
+       "page": "https://www.mulelighting.com/mule_products/mrdr-radius-series/",
+       "value": "https://www.mulelighting.com/wp-content/uploads/2019/02/MRDR-6-12-1.jpg"
+      },
+      {
+       "page": "https://www.mulelighting.com/mule_products/hpem-series/",
+       "value": "https://www.mulelighting.com/wp-content/uploads/2025/07/HPEM.png"
+      },
+      {
+       "page": "https://www.mulelighting.com/mule_products/nywlx/",
+       "value": "https://www.mulelighting.com/wp-content/uploads/2022/06/NYWLX.png"
+      }
+     ]
+    }
+   ],
+   "coverage": "30/30",
+   "status": "proven",
+   "browser_instructions": "",
+   "verify": "a product photo URL, not a logo or placeholder",
+   "pitfalls": [
+    "commented-out <a href='3666, 3666, ...'> gallery markup holds attachment dumps: ignore, read img#myImg only",
+    "body background test.mulelighting.com screenshot is site furniture"
+   ],
+   "not_available_when": ""
+  },
+  "specs": {
+   "routes": [
+    {
+     "type": "css",
+     "how": "div.col-sm-5 p.small",
+     "proof": "30/30",
+     "status": "partial",
+     "examples": [
+      {
+       "page": "https://www.mulelighting.com/mule_products/mrdr-radius-series/",
+       "value": "• Damp location rated • Automatic brownout protection ... • 180 minute emergency run time"
+      }
+     ]
+    }
+   ],
+   "coverage": "30/30",
+   "status": "partial",
+   "browser_instructions": "Under heading '<name> Benefits and Features' (h4.text-green) a bullet list (• lines split by <br>); no label/value spec table on the page; ratings (voltage, run time, battery) are bullets. Full ratings live in the spec sheet PDF.",
+   "verify": "value present and belongs to this product",
+   "pitfalls": [],
+   "not_available_when": "no label/value table on any page; features bullets only"
+  },
+  "spec_sheet": {
+   "routes": [
+    {
+     "type": "css",
+     "how": "a[href] under heading \"specification sheet\"",
+     "proof": "30/30",
+     "status": "proven",
+     "examples": [
+      {
+       "page": "https://www.mulelighting.com/mule_products/ss-cwl/",
+       "value": "https://www.mulelighting.com/wp-content/uploads/2021/04/SS-CWL.pdf"
+      },
+      {
+       "page": "https://www.mulelighting.com/mule_products/xpel-series/",
+       "value": "https://www.mulelighting.com/wp-content/uploads/2021/04/XPEL-LED-Series-UPDATED.pdf"
+      },
+      {
+       "page": "https://www.mulelighting.com/mule_products/indrhled16/",
+       "value": "https://www.mulelighting.com/wp-content/uploads/2020/11/INDRHLED16-SPEC-1.pdf"
+      }
+     ],
+     "label_variants": [
+      "SS-CWL SS-CWL",
+      "XPEL-LED Series XPEL-LED Series",
+      "INDRHLED16-SPEC INDRHLED16-SPEC",
+      "AMER-SEL AMER-SEL",
+      "EDGE-RMT SERIES EDGE-RMT SERIES"
+     ]
+    }
+   ],
+   "coverage": "30/30",
+   "status": "proven",
+   "browser_instructions": "",
+   "verify": "the PDF prints this product's code on a row with ratings (spec_resolve matcher); a family sheet must list this code",
+   "pitfalls": [],
+   "not_available_when": ""
+  },
+  "installation": {
+   "routes": [
+    {
+     "type": "css",
+     "how": "a[href] under heading \"installation file\"",
+     "proof": "12/30",
+     "status": "partial",
+     "examples": [
+      {
+       "page": "https://www.mulelighting.com/mule_products/ml-atx-re/",
+       "value": "https://www.mulelighting.com/wp-content/uploads/2019/09/ML-ATX-INSTRUCTIONS.pdf"
+      },
+      {
+       "page": "https://www.mulelighting.com/mule_products/hpem-series/",
+       "value": "https://www.mulelighting.com/wp-content/uploads/2025/07/HPEM-INSTALLATION.pdf"
+      },
+      {
+       "page": "https://www.mulelighting.com/mule_products/emled-series-eae/",
+       "value": "https://www.mulelighting.com/wp-content/uploads/2019/02/EAE-INSTALLATION.pdf"
+      }
+     ],
+     "label_variants": [
+      "ML-ATX-RE INSTALLATION ML-ATX-RE INSTALLATION",
+      "HPEM INSTALLATION HPEM INSTALLATION",
+      "EAE INSTALLATION EAE INSTALLATION",
+      "EAEBB-20 INSTALLATION EAEBB-20 INSTALLATION",
+      "MFC-Series-Installation MFC-Series-Installation"
+     ]
+    }
+   ],
+   "coverage": "12/30",
+   "status": "partial",
+   "browser_instructions": "",
+   "verify": "value present and belongs to this product",
+   "pitfalls": [],
+   "not_available_when": ""
+  },
+  "manual": {
+   "routes": [],
+   "coverage": "0/30",
+   "status": "not published",
+   "browser_instructions": "",
+   "verify": "value present and belongs to this product",
+   "pitfalls": [],
+   "not_available_when": "not on 30/30 sampled pages (Downloadable Files card lists Specification Sheets, Installation Files, IES only)"
+  },
+  "drawing_cad": {
+   "routes": [
+    {
+     "type": "css",
+     "how": "a[href] under heading \"photometric\"",
+     "proof": "8/30",
+     "status": "partial",
+     "examples": [
+      {
+       "page": "https://www.mulelighting.com/mule_products/edge-rmt/",
+       "value": "https://www.mulelighting.com/wp-content/uploads/2024/04/EDGE-RMT3W_IESNA2002.IES_.zip"
+      },
+      {
+       "page": "https://www.mulelighting.com/mule_products/svxhz/",
+       "value": "https://www.mulelighting.com/wp-content/uploads/2019/02/SVXCOMBO_IES.zip"
+      },
+      {
+       "page": "https://www.mulelighting.com/mule_products/emled-series-eae/",
+       "value": "https://www.mulelighting.com/wp-content/uploads/2019/02/EAE_IES.zip"
+      }
+     ],
+     "label_variants": [
+      "EDGE-RMT(3W)_IESNA2002.IES EDGE-RMT(3W)_IESNA2002.IES",
+      "SVX-COMBO IES SVX-COMBO IES",
+      "EAE IES EAE IES",
+      "MFC IES MFC IES",
+      "EM80LED IES EM80LED IES"
+     ]
+    }
+   ],
+   "coverage": "8/30",
+   "status": "partial",
+   "browser_instructions": "",
+   "verify": "value present and belongs to this product",
+   "pitfalls": [],
+   "not_available_when": ""
+  },
+  "certificate": {
+   "routes": [],
+   "coverage": "0/30",
+   "status": "not published",
+   "browser_instructions": "",
+   "verify": "value present and belongs to this product",
+   "pitfalls": [],
+   "not_available_when": "not on 30/30 sampled pages (Downloadable Files card lists Specification Sheets, Installation Files, IES only)"
+  },
+  "sds": {
+   "routes": [],
+   "coverage": "0/30",
+   "status": "not published",
+   "browser_instructions": "",
+   "verify": "value present and belongs to this product",
+   "pitfalls": [],
+   "not_available_when": "not on 30/30 sampled pages (Downloadable Files card lists Specification Sheets, Installation Files, IES only)"
+  },
+  "catalog": {
+   "routes": [],
+   "coverage": "0/30",
+   "status": "not published",
+   "browser_instructions": "",
+   "verify": "value present and belongs to this product",
+   "pitfalls": [],
+   "not_available_when": "not on 30/30 sampled pages (Downloadable Files card lists Specification Sheets, Installation Files, IES only)"
+  },
+  "lifecycle": {
+   "routes": [],
+   "coverage": "0/30",
+   "status": "not published",
+   "browser_instructions": "",
+   "verify": "value present and belongs to this product",
+   "pitfalls": [],
+   "not_available_when": "not on 30/30 sampled pages (Downloadable Files card lists Specification Sheets, Installation Files, IES only)"
+  },
+  "children": {
+   "routes": [],
+   "coverage": "0/30",
+   "status": "not published",
+   "browser_instructions": "",
+   "verify": "every child code has its own row/page (family_explode)",
+   "pitfalls": [],
+   "not_available_when": "not on 30/30 sampled pages (Downloadable Files card lists Specification Sheets, Installation Files, IES only)"
+  },
+  "etim": {
+   "routes": [],
+   "coverage": "0/30",
+   "status": "not published",
+   "browser_instructions": "",
+   "verify": "value present and belongs to this product",
+   "pitfalls": [],
+   "not_available_when": "not on 30/30 sampled pages (Downloadable Files card lists Specification Sheets, Installation Files, IES only)"
+  }
+ },
+ "rules": [
+  "Never compose or guess a URL: every value comes from a listed route or the browser instructions.",
+  "A route below 90% of the sample is partial: try the next route, then the browser instructions, then record not_available_when."
+ ],
+ "sample_urls": [
+  "https://www.mulelighting.com/mule_products/ss-cwl/",
+  "https://www.mulelighting.com/mule_products/xpel-series/",
+  "https://www.mulelighting.com/mule_products/indrhled16/",
+  "https://www.mulelighting.com/mule_products/amer-sel/",
+  "https://www.mulelighting.com/mule_products/edge-rmt/",
+  "https://www.mulelighting.com/mule_products/mrb-series/",
+  "https://www.mulelighting.com/mule_products/ml-atx-re/",
+  "https://www.mulelighting.com/mule_products/hpem-series/",
+  "https://www.mulelighting.com/mule_products/svxhz/",
+  "https://www.mulelighting.com/mule_products/wg-sti-9641/",
+  "https://www.mulelighting.com/mule_products/emled-series-eae/",
+  "https://www.mulelighting.com/mule_products/mfc-series/",
+  "https://www.mulelighting.com/mule_products/ever-brite-7200-7300/",
+  "https://www.mulelighting.com/mule_products/nyc-900/",
+  "https://www.mulelighting.com/mule_products/ctatx/",
+  "https://www.mulelighting.com/mule_products/mph/",
+  "https://www.mulelighting.com/mule_products/ceps-25w/",
+  "https://www.mulelighting.com/mule_products/em-80-led/",
+  "https://www.mulelighting.com/mule_products/wlmx-series/",
+  "https://www.mulelighting.com/mule_products/ss-cel-special-led-signage/",
+  "https://www.mulelighting.com/mule_products/blemlp-cp/",
+  "https://www.mulelighting.com/mule_products/patriot-hz-series-c1d2/",
+  "https://www.mulelighting.com/mule_products/twx-series/",
+  "https://www.mulelighting.com/mule_products/ec-series/",
+  "https://www.mulelighting.com/mule_products/mx-series/",
+  "https://www.mulelighting.com/mule_products/rmledcxteu/",
+  "https://www.mulelighting.com/mule_products/nywlx/",
+  "https://www.mulelighting.com/mule_products/ceps-e-inverter/",
+  "https://www.mulelighting.com/mule_products/emled-series-eld/",
+  "https://www.mulelighting.com/mule_products/blemslp-cp/"
+ ]
+}

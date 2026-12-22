@@ -1,0 +1,1 @@
+pass (browser source: sitemap/product/1-3.xml 250 unique; /products listing 91 = subset of sitemap; discontinued 36 = 12 sitemap + 18 redirects to sitemap pages + 6 gone; 250 lines in lighting-ref-urls.txt, luminaires first (0-90), accessories 91-249)

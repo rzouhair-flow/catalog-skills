@@ -1,0 +1,437 @@
+{
+  "site": "https://www.kalco.com",
+  "surveyed": "2026-12-11",
+  "sample_size": 30,
+  "fetch_failures": {},
+  "product_url_marker": "/product/",
+  "page_kinds": {
+    "product": 30
+  },
+  "not_product_pages": {},
+  "family_pages": {
+    "count": 11,
+    "of": 30,
+    "examples": {
+      "https://www.kalco.com/product/bradbury-24-inch-pendant": {
+        "why": "children listed on page",
+        "how": "parts table (child_links)"
+      },
+      "https://www.kalco.com/product/pacifica-6-lt-bronze-semi-flush-mount-kalco": {
+        "why": "children listed on page",
+        "how": "parts table (child_links)"
+      },
+      "https://www.kalco.com/product/bexley-3-light-bath": {
+        "why": "children listed on page",
+        "how": "parts table (child_links)"
+      },
+      "https://www.kalco.com/product/milo-5-arm-chandelier-with-10-lights": {
+        "why": "children listed on page",
+        "how": "parts table (child_links)"
+      },
+      "https://www.kalco.com/product/eaton-4-light-bath": {
+        "why": "children listed on page",
+        "how": "parts table (child_links)"
+      }
+    }
+  },
+  "page_type": "server_html",
+  "document_sections_seen": [
+    "Resources"
+  ],
+  "site_furniture_documents": [],
+  "site_furniture_routes": [
+    {
+      "field": "name",
+      "how": "h1",
+      "value": "Hanging"
+    }
+  ],
+  "fields": {
+    "sku": {
+      "routes": [
+        {
+          "type": "json_ld",
+          "how": "Product.sku",
+          "proof": "30/30",
+          "status": "proven",
+          "examples": [
+            {
+              "page": "https://www.kalco.com/product/hudson-1-light-wall-sconce",
+              "value": "501130BZG"
+            },
+            {
+              "page": "https://www.kalco.com/product/bradbury-24-inch-pendant",
+              "value": "312552PN"
+            },
+            {
+              "page": "https://www.kalco.com/product/chico-led-wall-sconce",
+              "value": "518321MB"
+            }
+          ]
+        },
+        {
+          "type": "page_state",
+          "how": "embedded JSON key \"sku\"",
+          "proof": "30/30",
+          "status": "proven",
+          "examples": [
+            {
+              "page": "https://www.kalco.com/product/hudson-1-light-wall-sconce",
+              "value": "501130BZG"
+            },
+            {
+              "page": "https://www.kalco.com/product/bradbury-24-inch-pendant",
+              "value": "312552PN"
+            },
+            {
+              "page": "https://www.kalco.com/product/chico-led-wall-sconce",
+              "value": "518321MB"
+            }
+          ]
+        }
+      ],
+      "coverage": "30/30",
+      "status": "proven",
+      "browser_instructions": "",
+      "verify": "equals the code printed on the page heading or spec table, not a page id",
+      "pitfalls": [
+        "h1 is site furniture (\"Hanging\" menu); the SKU heading is h1.et_pb_module_header inside et_pb_heading_0_tb_body and equals JSON-LD Product.sku (312552PN on bradbury-24-inch-pendant)"
+      ],
+      "not_available_when": ""
+    },
+    "name": {
+      "routes": [
+        {
+          "type": "json_ld",
+          "how": "Product.name",
+          "proof": "30/30",
+          "status": "proven",
+          "examples": [
+            {
+              "page": "https://www.kalco.com/product/hudson-1-light-wall-sconce",
+              "value": "Hudson 13-in 1 Light Antique Bronze w/ Antique Gold Wall Sconce"
+            },
+            {
+              "page": "https://www.kalco.com/product/bradbury-24-inch-pendant",
+              "value": "Bradbury 24-in 4 Light Polished Nickel Pendant"
+            },
+            {
+              "page": "https://www.kalco.com/product/chico-led-wall-sconce",
+              "value": "Chico 22-in 1 Light LED Matte Black Wall Sconce"
+            }
+          ]
+        },
+        {
+          "type": "css",
+          "how": "h1",
+          "proof": "30/30",
+          "status": "site_furniture",
+          "examples": [
+            {
+              "page": "https://www.kalco.com/product/hudson-1-light-wall-sconce",
+              "value": "Hanging"
+            },
+            {
+              "page": "https://www.kalco.com/product/bradbury-24-inch-pendant",
+              "value": "Hanging"
+            },
+            {
+              "page": "https://www.kalco.com/product/chico-led-wall-sconce",
+              "value": "Hanging"
+            }
+          ],
+          "why": "same value on 30/30 products: Hanging"
+        }
+      ],
+      "coverage": "30/30",
+      "status": "proven",
+      "browser_instructions": "",
+      "verify": "value present and belongs to this product",
+      "pitfalls": [],
+      "not_available_when": ""
+    },
+    "category": {
+      "routes": [
+        {
+          "type": "css",
+          "how": "nav[class*=breadcrumb]",
+          "proof": "30/30",
+          "status": "proven",
+          "examples": [
+            {
+              "page": "https://www.kalco.com/product/hudson-1-light-wall-sconce",
+              "value": "Category: Wall Sconce > Collection: Hudson"
+            },
+            {
+              "page": "https://www.kalco.com/product/bradbury-24-inch-pendant",
+              "value": "Category: Pendant > Collection: Bradbury"
+            },
+            {
+              "page": "https://www.kalco.com/product/chico-led-wall-sconce",
+              "value": "Category: Wall Sconce > Collection: Chico"
+            }
+          ]
+        }
+      ],
+      "coverage": "30/30",
+      "status": "proven",
+      "browser_instructions": "",
+      "verify": "the page breadcrumb, without Home/Products",
+      "pitfalls": [],
+      "not_available_when": ""
+    },
+    "image": {
+      "routes": [
+        {
+          "type": "json_ld",
+          "how": "Product.image",
+          "proof": "30/30",
+          "status": "proven",
+          "examples": [
+            {
+              "page": "https://www.kalco.com/product/hudson-1-light-wall-sconce",
+              "value": "https://www.kalco.com/wp-content/uploads/2023/05/501130BZG-2.jpg"
+            },
+            {
+              "page": "https://www.kalco.com/product/bradbury-24-inch-pendant",
+              "value": "https://www.kalco.com/wp-content/uploads/2023/05/312552PN-2.jpg"
+            },
+            {
+              "page": "https://www.kalco.com/product/chico-led-wall-sconce",
+              "value": "https://www.kalco.com/wp-content/uploads/2023/05/518321MB.jpg"
+            }
+          ]
+        }
+      ],
+      "coverage": "30/30",
+      "status": "proven",
+      "browser_instructions": "",
+      "verify": "a product photo URL, not a logo or placeholder",
+      "pitfalls": [],
+      "not_available_when": ""
+    },
+    "specs": {
+      "routes": [
+        {
+          "type": "css",
+          "how": "<table> th/td pairs",
+          "proof": "30/30",
+          "status": "proven",
+          "examples": [
+            {
+              "page": "https://www.kalco.com/product/hudson-1-light-wall-sconce",
+              "value": "≥5 spec values"
+            },
+            {
+              "page": "https://www.kalco.com/product/bradbury-24-inch-pendant",
+              "value": "≥5 spec values"
+            },
+            {
+              "page": "https://www.kalco.com/product/chico-led-wall-sconce",
+              "value": "≥5 spec values"
+            }
+          ]
+        },
+        {
+          "type": "css",
+          "how": "table.woocommerce-product-attributes.shop_attributes tr (label, value)",
+          "proof": "30/30",
+          "status": "proven",
+          "examples": [
+            {
+              "page": "https://www.kalco.com/product/hudson-1-light-wall-sconce",
+              "value": "19 rows"
+            },
+            {
+              "page": "https://www.kalco.com/product/bradbury-24-inch-pendant",
+              "value": "21 rows"
+            },
+            {
+              "page": "https://www.kalco.com/product/chico-led-wall-sconce",
+              "value": "20 rows"
+            }
+          ]
+        }
+      ],
+      "coverage": "30/30",
+      "status": "proven",
+      "browser_instructions": "",
+      "verify": "value present and belongs to this product",
+      "pitfalls": [],
+      "not_available_when": ""
+    },
+    "spec_sheet": {
+      "routes": [],
+      "coverage": "0/30",
+      "status": "not published",
+      "browser_instructions": "Documents toggle: \"Assembly Sheet\" = installation PDF (link only in var diviElementLinkData, class et_pb_icon_list_item_0_tb_body); \"Data Sheet\" = on-demand generator, record nothing",
+      "verify": "the PDF prints this product's code on a row with ratings (spec_resolve matcher); a family sheet must list this code",
+      "pitfalls": [],
+      "not_available_when": "all products: the Documents toggle shows \"Data Sheet\" as <a id=\"generate-pdf\" href=\"#\">, a JS button that asks admin-ajax (action generate_product_pdf) to build a temporary PDF under /wp-content/uploads/temp_pdf/; no stable URL on the page, never composed (rules 1.4, 3.5)"
+    },
+    "installation": {
+      "routes": [
+        {
+          "type": "page_state",
+          "how": "PDF in embedded JSON",
+          "proof": "27/30",
+          "status": "proven",
+          "examples": [
+            {
+              "page": "https://www.kalco.com/product/hudson-1-light-wall-sconce",
+              "value": "https://s3.us-west-2.amazonaws.com/catsy.1153/501130_InstallSheet.pdf"
+            },
+            {
+              "page": "https://www.kalco.com/product/chico-led-wall-sconce",
+              "value": "https://s3.us-west-2.amazonaws.com/catsy.1153/518321_InstallSheet.pdf"
+            },
+            {
+              "page": "https://www.kalco.com/product/embrace-3-lt-pendant",
+              "value": "https://s3.us-west-2.amazonaws.com/catsy.1153/525251_InstallSheet.pdf"
+            }
+          ],
+          "label_variants": [
+            "lass et-db #et-boc .et-l .et_pb_icon_list_item_0_tb_body url"
+          ]
+        }
+      ],
+      "coverage": "53/62 (survey 27/30, unseen 16/20, check-12 10/12)",
+      "status": "partial",
+      "browser_instructions": "Documents toggle: \"Assembly Sheet\" item; URL in script var diviElementLinkData. Absent on ~15% of pages (only \"Data Sheet\" listed), e.g. belmont-florence-gold-table-kalco-2, shelby-1-lt-tarnished-silver-outdoor-post-mount-kalco, bradbury-24-inch-pendant",
+      "verify": "value present and belongs to this product",
+      "pitfalls": [],
+      "not_available_when": "~15% of products list no Assembly Sheet (tables, mirrors, some outdoor)"
+    },
+    "manual": {
+      "routes": [],
+      "coverage": "0/30",
+      "status": "not published",
+      "browser_instructions": "",
+      "verify": "value present and belongs to this product",
+      "pitfalls": [],
+      "not_available_when": "0/30 sample pages; the product Documents toggle holds only \"Assembly Sheet\" and \"Data Sheet\"; no ETIM code or lifecycle label printed"
+    },
+    "drawing_cad": {
+      "routes": [],
+      "coverage": "0/30",
+      "status": "not published",
+      "browser_instructions": "",
+      "verify": "value present and belongs to this product",
+      "pitfalls": [],
+      "not_available_when": "0/30 sample pages; the product Documents toggle holds only \"Assembly Sheet\" and \"Data Sheet\"; no ETIM code or lifecycle label printed"
+    },
+    "certificate": {
+      "routes": [],
+      "coverage": "0/30",
+      "status": "not published",
+      "browser_instructions": "",
+      "verify": "value present and belongs to this product",
+      "pitfalls": [],
+      "not_available_when": "0/30 sample pages; the product Documents toggle holds only \"Assembly Sheet\" and \"Data Sheet\"; no ETIM code or lifecycle label printed"
+    },
+    "sds": {
+      "routes": [],
+      "coverage": "0/30",
+      "status": "not published",
+      "browser_instructions": "",
+      "verify": "value present and belongs to this product",
+      "pitfalls": [],
+      "not_available_when": "0/30 sample pages; the product Documents toggle holds only \"Assembly Sheet\" and \"Data Sheet\"; no ETIM code or lifecycle label printed"
+    },
+    "catalog": {
+      "routes": [],
+      "coverage": "0/30",
+      "status": "not published",
+      "browser_instructions": "",
+      "verify": "value present and belongs to this product",
+      "pitfalls": [],
+      "not_available_when": "0/30 sample pages; the product Documents toggle holds only \"Assembly Sheet\" and \"Data Sheet\"; no ETIM code or lifecycle label printed"
+    },
+    "lifecycle": {
+      "routes": [],
+      "coverage": "0/30",
+      "status": "not published",
+      "browser_instructions": "",
+      "verify": "value present and belongs to this product",
+      "pitfalls": [],
+      "not_available_when": "0/30 sample pages; the product Documents toggle holds only \"Assembly Sheet\" and \"Data Sheet\"; no ETIM code or lifecycle label printed"
+    },
+    "children": {
+      "routes": [
+        {
+          "type": "css",
+          "how": "parts table (child_links)",
+          "proof": "17/30",
+          "status": "partial",
+          "examples": [
+            {
+              "page": "https://www.kalco.com/product/hudson-1-light-wall-sconce",
+              "value": "1 parts"
+            },
+            {
+              "page": "https://www.kalco.com/product/bradbury-24-inch-pendant",
+              "value": "2 parts"
+            },
+            {
+              "page": "https://www.kalco.com/product/pacifica-6-lt-bronze-semi-flush-mount-kalco",
+              "value": "2 parts"
+            }
+          ]
+        }
+      ],
+      "coverage": "17/30",
+      "status": "not published",
+      "browser_instructions": "",
+      "verify": "every child code has its own row/page (family_explode)",
+      "pitfalls": [
+        "bradbury-24-inch-pendant lists bradbury-15-inch-pendant and bradbury-9-inch-mini-pendant: related, each its own SKU/page"
+      ],
+      "not_available_when": "each /product/ page is one SKU (one finish); the child_links route reads the \"related products\" carousel (other collection members with their own pages in product-sitemap.xml), not children"
+    },
+    "etim": {
+      "routes": [],
+      "coverage": "0/30",
+      "status": "not published",
+      "browser_instructions": "",
+      "verify": "value present and belongs to this product",
+      "pitfalls": [],
+      "not_available_when": "0/30 sample pages; the product Documents toggle holds only \"Assembly Sheet\" and \"Data Sheet\"; no ETIM code or lifecycle label printed"
+    }
+  },
+  "rules": [
+    "Never compose or guess a URL: every value comes from a listed route or the browser instructions.",
+    "A route below 90% of the sample is partial: try the next route, then the browser instructions, then record not_available_when."
+  ],
+  "sample_urls": [
+    "https://www.kalco.com/product/hudson-1-light-wall-sconce",
+    "https://www.kalco.com/product/bradbury-24-inch-pendant",
+    "https://www.kalco.com/product/chico-led-wall-sconce",
+    "https://www.kalco.com/product/pacifica-6-lt-bronze-semi-flush-mount-kalco",
+    "https://www.kalco.com/product/embrace-3-lt-pendant",
+    "https://www.kalco.com/product/bexley-3-light-bath",
+    "https://www.kalco.com/product/grace-1-lt-wall-sconce",
+    "https://www.kalco.com/product/damask-28-lt-orb-pendant-2",
+    "https://www.kalco.com/product/verde-6-lt-chandelier",
+    "https://www.kalco.com/product/milo-5-arm-chandelier-with-10-lights",
+    "https://www.kalco.com/product/prescott-large-led-ada-wall-sconce",
+    "https://www.kalco.com/product/eaton-4-light-bath",
+    "https://www.kalco.com/product/gossamer-island-light",
+    "https://www.kalco.com/product/ashington-2-light-bath",
+    "https://www.kalco.com/product/folia-led-floor-lamp",
+    "https://www.kalco.com/product/bruno-6-light-chandelier",
+    "https://www.kalco.com/product/bradbury-9-inch-mini-pendant",
+    "https://www.kalco.com/product/montauk-16-inch-pendant",
+    "https://www.kalco.com/product/camellia-36in-pendant",
+    "https://www.kalco.com/product/cape-led-saddle-wall-sconce",
+    "https://www.kalco.com/product/samal-27-25-in-6-light-40-watt-oxidized-gold-leaf-convertible-semi-flush-chandelier",
+    "https://www.kalco.com/product/spat-3-lt-flush-mount",
+    "https://www.kalco.com/product/samal-19-25-in-3-light-40-watt-oxidized-gold-leaf-tall-wall-sconce",
+    "https://www.kalco.com/product/ambassador-2-light-sconce",
+    "https://www.kalco.com/product/malibu-4-lt-polished-chrome-vanity-light-kalco",
+    "https://www.kalco.com/product/ascher-1-light-wall-sconce",
+    "https://www.kalco.com/product/belmont-large-led-wall-bracket",
+    "https://www.kalco.com/product/naturale-wall-sconce",
+    "https://www.kalco.com/product/montauk-12-inch-pendant",
+    "https://www.kalco.com/product/helia-32-in-pendant"
+  ]
+}

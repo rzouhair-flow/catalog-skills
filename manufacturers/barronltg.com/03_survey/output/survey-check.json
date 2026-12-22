@@ -1,0 +1,20 @@
+{
+ "checked": 19,
+ "fetch_failures": {
+  "https://barronltg.com/detail.php?product=AFM-L-Series-Area-Wallpack-Floodlight&id=582": "HTTP 403"
+ },
+ "fields": {
+  "sku": "19/19",
+  "name": "19/19",
+  "category": "19/19",
+  "image": "19/19",
+  "specs": "19/19",
+  "spec_sheet": "19/19",
+  "installation": "0/19",
+  "manual": "5/19",
+  "drawing_cad": "8/19",
+  "catalog": "11/19",
+  "children": "18/19",
+  "accessories": "10/19"
+ }
+}

@@ -1,0 +1,2 @@
+pass flagged: sku not published
+exit=0, 12 pages, 0 unmatched, 0 missing instructions, 0 live requests on the counted run (rung 1 --html-only; first page warmed first, G3). name/group_code/category/image/specs/spec_sheet 12/12; installation 10/12, ies 10/12, drawing_cad 7/12, catalog 1/12 (sections absent on those pages, checked in the JSON); values.md 12/12 ok. Round 2: installation re-marked partial in 03 (G4).

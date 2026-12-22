@@ -1,0 +1,181 @@
+{
+ "site": "https://www.bega-us.com",
+ "learned": "2026-12-13, lighting TBD lead (fixed proxy), rung 2 (playwright_proxy, same-origin fetch of ASP.NET MVC server HTML, ~1-2 s per page). Walk-through of cached HTML: 71262, 71209-EE, 19602, 71118, 536, 79831 (lines 0-29) and 24515, 24640, 24434, 24733 (lines 1240-1269). One article template for every product: breadcrumb (category), h1 (family name) + .list-title (variant), article table (article no, W, lm, dimensions), Options list, Downloads list (span.info label + a.view-all href for PDFs, onclick downloadFile('<url>') for DXF/IES zip/Revit), Technical Specs tab (.cnt-area p). Family pages state name/description/image/article list too, but documents are only on article pages, so 0 article pages drop out.",
+ "navigation": {
+  "start": [
+   "https://www.bega-us.com/categories"
+  ],
+  "product_links": {
+   "do": "read",
+   "css": "td.fixed-side a.table-link",
+   "attr": "href",
+   "all": true
+  },
+  "instructions": "categories (45 category/collection pages) -> family pages /categories/<area>/<type>/<family> (512 live) -> article pages <family>/<article no> linked from each family page's article table (td.fixed-side a.table-link). Sitemap is capped at 500 URLs and holds 1 article page.",
+  "not_products": [
+   "/projects",
+   "/news/",
+   "/collections/",
+   "/searchnew",
+   "/resources"
+  ]
+ },
+ "variants": [
+  {
+   "name": "article",
+   "match": {
+    "url": "/categories/[^/]+/[^/]+/[^/]+/[^/]+$",
+    "css": "table.table-with-link td.fixed-side"
+   },
+   "fields": {
+    "sku": {
+     "steps": [
+      {
+       "do": "read",
+       "css": "table.table-with-link tbody td.fixed-side strong"
+      }
+     ],
+     "instructions": "Article no in the first cell of the article table, printed with a space ('24 640', '71 209-EE'); the URL tail is the same without the space. Store without the space (24640).",
+     "verify": "digits (+ suffix) equal to the URL tail, case-insensitive, spaces removed",
+     "pitfalls": [
+      "family pages list several article rows; the article page lists only its own"
+     ],
+     "not_available_when": "never seen"
+    },
+    "name": {
+     "steps": [
+      {
+       "do": "read",
+       "css": ".product-title h1"
+      }
+     ],
+     "instructions": "h1 = family name ('Wall luminaire'); the variant line ('.product-title .list-title span', e.g. 'Light emission on one side · asymmetrical') is added in 06 from the capture. Name = 'BEGA <article no> <h1> - <variant>'.",
+     "verify": "product type words, not the menu",
+     "pitfalls": [],
+     "not_available_when": "variant line absent on some accessories (h1 only)"
+    },
+    "category": {
+     "steps": [
+      {
+       "do": "read",
+       "css": "ul.breadcrumb li a",
+       "all": true
+      }
+     ],
+     "instructions": "Breadcrumb BEGA > Products > Exterior|Interior|Furniture|Controls > <type> > <family>; category = items 3-4.",
+     "verify": "area + type",
+     "pitfalls": [],
+     "not_available_when": "never seen"
+    },
+    "description": {
+     "steps": [
+      {
+       "do": "read",
+       "css": ".tech-spaces .cnt-area p",
+       "all": true
+      }
+     ],
+     "instructions": "Technical Specs tab paragraphs: first = product description; next = CCT options, finish, listing (NRTL, wet location, BABA), IP rating.",
+     "verify": "prose about this product",
+     "pitfalls": [
+      "finish paragraph is the same on every page: description = first paragraph"
+     ],
+     "not_available_when": "never seen"
+    },
+    "image": {
+     "steps": [
+      {
+       "do": "read",
+       "css": ".primary-slider .product-img img",
+       "attr": "src"
+      }
+     ],
+     "instructions": "First slider image: bega-cencloud.s3.us-east-2.amazonaws.com/userfiles/images/PR_<article>_S_01.jpg (or PR_<family>_S_01.jpg). .img-part img = PR_<article>_Tech.jpg; .dim-img-h img = dimension drawing. Record URL, never download.",
+     "verify": "URL under /userfiles/images/",
+     "pitfalls": [
+      "pj_*.png at page foot is a project banner, not the product"
+     ],
+     "not_available_when": "never seen"
+    },
+    "specs": {
+     "steps": [
+      {
+       "do": "read",
+       "css": "#amountOptions span.info",
+       "all": true
+      }
+     ],
+     "instructions": "Options list (code - text). Article table row (W, lm, A/B/C inches) is read in 06 from the capture.",
+     "verify": "values for this article",
+     "pitfalls": [],
+     "not_available_when": "accessories have dimensions only"
+    },
+    "spec_sheet": {
+     "steps": [
+      {
+       "do": "read",
+       "css": ".download-list a.view-all[href*='_Spec.pdf']",
+       "attr": "href",
+       "all": true
+      }
+     ],
+     "instructions": "Downloads 'Spec sheet': userfiles/files/<article>_BEGA_Spec.pdf. Record href; never open.",
+     "verify": "PDF named <article>_BEGA_Spec.pdf",
+     "pitfalls": [],
+     "not_available_when": "some accessories (glare shields, louvres) have no Spec sheet row"
+    },
+    "installation": {
+     "steps": [
+      {
+       "do": "read",
+       "css": ".download-list a.view-all[href*='_Install']",
+       "attr": "href",
+       "all": true
+      }
+     ],
+     "instructions": "Downloads 'Installation instructions': <article>_BEGA_Install.pdf.",
+     "verify": "PDF named *_Install*",
+     "pitfalls": [],
+     "not_available_when": "base covers and some accessories have no Installation row"
+    },
+    "drawing_cad": {
+     "steps": [
+      {
+       "do": "read",
+       "css": ".download-list a[onclick*='_IES' i], .download-list a[onclick*='.rfa'], .download-list a[onclick*='.dxf' i]",
+       "attr": "onclick",
+       "all": true,
+       "extract": "'(https://[^']+)'"
+      }
+     ],
+     "instructions": "IES files (<article>_BEGA_IES.zip or .ies/.IES), Photometric summary PDF, Submittal drawing DXF + PDF, Revit .rfa: links sit in onclick downloadFile('<url>', ...) (view links also in href). Record URLs. Photometric summary and Submittal PDF have no onclick-only link: their href (a.view-all) is read in 06.",
+     "verify": "file named <article>_BEGA_*",
+     "pitfalls": [],
+     "not_available_when": "IES/Photometric/Revit only on luminaires"
+    },
+    "certificate": {
+     "steps": [
+      {
+       "do": "read",
+       "css": ".download-list a.view-all[href*='EPD']",
+       "attr": "href",
+       "all": true
+      }
+     ],
+     "instructions": "EPD (environmental product declaration) PDFs on a few articles (e.g. 536). NRTL listing is text in the description, not a document.",
+     "verify": "PDF named EPD*",
+     "pitfalls": [],
+     "not_available_when": "most articles"
+    }
+   }
+  }
+ ],
+ "not_published": {
+  "catalog": "no brochure per article (collections pages are content pages)",
+  "manual": "none beyond installation instructions",
+  "sds": "none",
+  "lifecycle": "not stated; discontinued articles/families return 404",
+  "children": "one article per page; options are codes in #amountOptions",
+  "etim": "not on site"
+ }
+}

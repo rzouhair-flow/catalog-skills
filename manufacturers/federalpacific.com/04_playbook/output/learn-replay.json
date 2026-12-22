@@ -1,0 +1,552 @@
+{
+ "report": {
+  "site": "https://federalpacific.com",
+  "pages": 6,
+  "unmatched_pages": [],
+  "variants": {
+   "product_line": {
+    "pages": 6,
+    "fields": {
+     "name": "6/6",
+     "sku": "3/6",
+     "category": "6/6",
+     "image": "6/6",
+     "description": "6/6",
+     "spec_sheet": "2/6",
+     "installation": "4/6",
+     "certificate": "0/6",
+     "catalog": "2/6",
+     "drawing_cad": "1/6"
+    }
+   }
+  },
+  "failing": {
+   "product_line.certificate": [
+    {
+     "page": "https://federalpacific.com/products/power-distribution-switchgear/pad-mounted-switchgear/pse-dead-front/",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    },
+    {
+     "page": "https://federalpacific.com/products/power-distribution-switchgear/pad-mounted-switchgear/psi-live-front/",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    },
+    {
+     "page": "https://federalpacific.com/products/power-distribution-switchgear/metal-enclosed/powercon/",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    }
+   ],
+   "product_line.catalog": [
+    {
+     "page": "https://federalpacific.com/products/power-distribution-switchgear/pad-mounted-switchgear/pse-dead-front/",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    },
+    {
+     "page": "https://federalpacific.com/products/power-distribution-switchgear/pad-mounted-switchgear/psi-live-front/",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    },
+    {
+     "page": "https://federalpacific.com/products/power-quality-solutions/passive-harmonic-filters/lineator-auhf/",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    }
+   ],
+   "product_line.drawing_cad": [
+    {
+     "page": "https://federalpacific.com/products/power-distribution-switchgear/pad-mounted-switchgear/pse-dead-front/",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    },
+    {
+     "page": "https://federalpacific.com/products/power-distribution-switchgear/pad-mounted-switchgear/psi-live-front/",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    },
+    {
+     "page": "https://federalpacific.com/products/power-distribution-switchgear/metal-enclosed/powercon/",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    }
+   ],
+   "product_line.spec_sheet": [
+    {
+     "page": "https://federalpacific.com/products/power-distribution-switchgear/pad-mounted-switchgear/psi-live-front/",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    },
+    {
+     "page": "https://federalpacific.com/products/power-distribution-switchgear/metal-enclosed/powercon/",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    },
+    {
+     "page": "https://federalpacific.com/products/power-quality-solutions/passive-harmonic-filters/lineator-auhf/",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    }
+   ],
+   "product_line.sku": [
+    {
+     "page": "https://federalpacific.com/products/power-distribution-switchgear/metal-enclosed/powercon/",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    },
+    {
+     "page": "https://federalpacific.com/products/mining/parts-components/",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    },
+    {
+     "page": "https://federalpacific.com/products/dry-type/low-voltage-transformers/",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    }
+   ],
+   "product_line.installation": [
+    {
+     "page": "https://federalpacific.com/products/power-quality-solutions/passive-harmonic-filters/lineator-auhf/",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    },
+    {
+     "page": "https://federalpacific.com/products/mining/parts-components/",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    }
+   ]
+  },
+  "missing_instructions": [],
+  "html_only": true,
+  "page_and_robots_requests": 0,
+  "stopped": "",
+  "unattempted": 0,
+  "families": {},
+  "parts_with_parent": 0,
+  "spec_sources": {
+   "linked_spec_sheet_unproven": 2,
+   "none": 4
+  }
+ },
+ "results": [
+  {
+   "url": "https://federalpacific.com/products/power-distribution-switchgear/pad-mounted-switchgear/pse-dead-front/",
+   "variant": "product_line",
+   "children_kind": null,
+   "fields": {
+    "name": [
+     "PSE Dead-Front Pad-Mounted Switchgear"
+    ],
+    "sku": [
+     "PSE"
+    ],
+    "category": [
+     "Medium-Voltage Power Distribution Switchgear"
+    ],
+    "image": [
+     "https://federalpacific.com/wp-content/uploads/2026/04/PSE-Dead-Front-Pad-Mounted-Switchgear-.jpeg"
+    ],
+    "description": [
+     "Federal Pacific PSE dead-front pad-mounted switchgear at 15kV, 25kV, and 35kV for reliable manual underground medium-voltage distribution. UL Listed at 15kV and 25kV."
+    ],
+    "spec_sheet": [
+     "https://federalpacific.com/wp-content/uploads/2026/04/Dead-Front-Automatic-Transfer-Pad-Mounted-Switchgear.pdf"
+    ],
+    "installation": [
+     "https://federalpacific.com/wp-content/uploads/2026/04/09-Type-PSE-Deadfront-Pad-Mount-Switchgear-IB2A210.pdf",
+     "https://federalpacific.com/wp-content/uploads/2026/04/12-Type-PSE-Deadfront-Fuse-Panel-IB2A220.pdf",
+     "https://federalpacific.com/wp-content/uploads/2026/04/15-Removal-and-Reinstallation-of-Type-PSE-Dead-Front-Pad-Mounted-Switchgear-Roof-IB2A810.pdf",
+     "https://federalpacific.com/wp-content/uploads/2026/04/16-Re-Installation-of-Switch-Barriers-iIn-Type-PSE-Dead-Front-Pad-Mounted-Switchgear-IB2A811.pdf",
+     "https://federalpacific.com/wp-content/uploads/2026/04/13-Type-PSE-Deadfront-Pad-Mount-Switchgear-Enclosure-Door-Operation-IB2A815.pdf"
+    ],
+    "certificate": [],
+    "catalog": [],
+    "drawing_cad": []
+   },
+   "trace": {
+    "name": [
+     "read ok"
+    ],
+    "sku": [
+     "read ok"
+    ],
+    "category": [
+     "read ok"
+    ],
+    "image": [
+     "read ok"
+    ],
+    "description": [
+     "read ok"
+    ],
+    "spec_sheet": [
+     "read ok"
+    ],
+    "installation": [
+     "read ok"
+    ],
+    "certificate": [
+     "read FAIL no matching HTML value"
+    ],
+    "catalog": [
+     "read FAIL no matching HTML value"
+    ],
+    "drawing_cad": [
+     "read FAIL no matching HTML value"
+    ]
+   },
+   "spec_source": {
+    "source": "linked_spec_sheet_unproven",
+    "url": "https://federalpacific.com/wp-content/uploads/2026/04/Dead-Front-Automatic-Transfer-Pad-Mounted-Switchgear.pdf"
+   }
+  },
+  {
+   "url": "https://federalpacific.com/products/power-distribution-switchgear/pad-mounted-switchgear/psi-live-front/",
+   "variant": "product_line",
+   "children_kind": null,
+   "fields": {
+    "name": [
+     "PSI/II Live-Front Pad-Mounted Switchgear"
+    ],
+    "sku": [
+     "PSI/II"
+    ],
+    "category": [
+     "Medium-Voltage Power Distribution Switchgear"
+    ],
+    "image": [
+     "https://federalpacific.com/wp-content/uploads/2026/04/PSI-Fuse-Door-1024x548.png"
+    ],
+    "description": [
+     "Federal Pacific PSI/II live-front pad-mounted switchgear at 15kV and 25kV. UL Listed with Auto-Jet switching and15 pre-engineered configurations for underground distribution."
+    ],
+    "spec_sheet": [],
+    "installation": [
+     "https://federalpacific.com/wp-content/uploads/2026/04/02-Type-PSI_II-Padmount-Switchgear-15kV_25kV-IB1A110.pdf",
+     "https://federalpacific.com/wp-content/uploads/2026/04/03-Type-PSI_II-Padmounted-Switchgear-Inspection_Maintenance-Recommendations-15kV_25kV_IB1A800.pdf",
+     "https://federalpacific.com/wp-content/uploads/2026/04/04-Restoring-Type-PSIII-Pad-Mounted-Switchgear-Following-Immersion-In-Flood-Waters-IB1A800A.pdf",
+     "https://federalpacific.com/wp-content/uploads/2026/04/08-Removal-and-Reinstalltion-of-Type-PSIII-Live-Front-Pad-Mounted-Switchgear-Roof-IB1A810.pdf",
+     "https://federalpacific.com/wp-content/uploads/2026/04/06-Type-PSI-Pad-Mount-Switchgear-IB1G500.pdf",
+     "https://federalpacific.com/wp-content/uploads/2026/04/05-Type-PSIII-with-Non-Loadbreak-Fuse-Mountings-IB1G505.pdf"
+    ],
+    "certificate": [],
+    "catalog": [],
+    "drawing_cad": []
+   },
+   "trace": {
+    "name": [
+     "read ok"
+    ],
+    "sku": [
+     "read ok"
+    ],
+    "category": [
+     "read ok"
+    ],
+    "image": [
+     "read ok"
+    ],
+    "description": [
+     "read ok"
+    ],
+    "spec_sheet": [
+     "read FAIL no matching HTML value"
+    ],
+    "installation": [
+     "read ok"
+    ],
+    "certificate": [
+     "read FAIL no matching HTML value"
+    ],
+    "catalog": [
+     "read FAIL no matching HTML value"
+    ],
+    "drawing_cad": [
+     "read FAIL no matching HTML value"
+    ]
+   }
+  },
+  {
+   "url": "https://federalpacific.com/products/power-distribution-switchgear/metal-enclosed/powercon/",
+   "variant": "product_line",
+   "children_kind": null,
+   "fields": {
+    "name": [
+     "Metal-Enclosed Load Interrupter Switchgear by Powercon"
+    ],
+    "sku": [],
+    "category": [
+     "Medium-Voltage Power Distribution Switchgear"
+    ],
+    "image": [
+     "https://federalpacific.com/wp-content/uploads/2026/04/metal-enclosed-switchgear.jpg"
+    ],
+    "description": [
+     "Powercon by Federal Pacific | Powercon metal-enclosed switchgear: 5kV–38kV, up to 4000A continuous and 100kA momentary. Fused or unfused with automatic transfer schemes."
+    ],
+    "spec_sheet": [],
+    "installation": [
+     "https://federalpacific.com/wp-content/uploads/2026/04/PCIB-1002B.pdf"
+    ],
+    "certificate": [],
+    "catalog": [
+     "https://federalpacific.com/wp-content/uploads/2026/04/Powercon-34.5-kV-LOAD-BREAK-INTERRUPTER-SWITCHGEAR.pdf",
+     "https://federalpacific.com/wp-content/uploads/2026/04/Powercon-PC-003D_-_5__15kV_Metal-Enclosed_Switchgear.pdf",
+     "https://federalpacific.com/wp-content/uploads/2026/04/Powercon-5-to-38kV-Load-Break-Interrupter-Switches.pdf",
+     "https://federalpacific.com/wp-content/uploads/2026/04/PC-020.pdf"
+    ],
+    "drawing_cad": []
+   },
+   "trace": {
+    "name": [
+     "read ok"
+    ],
+    "sku": [
+     "read FAIL no matching HTML value"
+    ],
+    "category": [
+     "read ok"
+    ],
+    "image": [
+     "read ok"
+    ],
+    "description": [
+     "read ok"
+    ],
+    "spec_sheet": [
+     "read FAIL no matching HTML value"
+    ],
+    "installation": [
+     "read ok"
+    ],
+    "certificate": [
+     "read FAIL no matching HTML value"
+    ],
+    "catalog": [
+     "read ok"
+    ],
+    "drawing_cad": [
+     "read FAIL no matching HTML value"
+    ]
+   }
+  },
+  {
+   "url": "https://federalpacific.com/products/power-quality-solutions/passive-harmonic-filters/lineator-auhf/",
+   "variant": "product_line",
+   "children_kind": null,
+   "fields": {
+    "name": [
+     "Lineator™ AUHF"
+    ],
+    "sku": [
+     "AUHF"
+    ],
+    "category": [
+     "Power Quality Solutions"
+    ],
+    "image": [
+     "https://federalpacific.com/wp-content/uploads/2026/03/Screenshot-2026-04-24-at-1-compressed-2-e1777050936798.jpg"
+    ],
+    "description": [
+     "Explore the Mirus Lineator AUHF passive harmonic filter. Features up to 690V ratings, guaranteed IEEE 519 compliance, and specialized models for harsh environments."
+    ],
+    "spec_sheet": [],
+    "installation": [],
+    "certificate": [],
+    "catalog": [],
+    "drawing_cad": [
+     "https://federalpacific.com/wp-content/uploads/2026/04/AUHF-100-480-60-D-E0-R0.pdf",
+     "https://federalpacific.com/wp-content/uploads/2026/04/AUHF-100-480-60-D-E1-R0.pdf",
+     "https://federalpacific.com/wp-content/uploads/2026/04/AUHF-100-600-60-D-E0-A14.pdf",
+     "https://federalpacific.com/wp-content/uploads/2026/04/AUHF-100-600-60-D-E1-A14.pdf",
+     "https://federalpacific.com/wp-content/uploads/2026/04/AUHF-1000-480-60-D-E1-R0.pdf"
+    ]
+   },
+   "trace": {
+    "name": [
+     "read ok"
+    ],
+    "sku": [
+     "read ok"
+    ],
+    "category": [
+     "read ok"
+    ],
+    "image": [
+     "read ok"
+    ],
+    "description": [
+     "read ok"
+    ],
+    "spec_sheet": [
+     "read FAIL no matching HTML value"
+    ],
+    "installation": [
+     "read FAIL no matching HTML value"
+    ],
+    "certificate": [
+     "read FAIL no matching HTML value"
+    ],
+    "catalog": [
+     "read FAIL no matching HTML value"
+    ],
+    "drawing_cad": [
+     "read ok"
+    ]
+   }
+  },
+  {
+   "url": "https://federalpacific.com/products/mining/parts-components/",
+   "variant": "product_line",
+   "children_kind": null,
+   "fields": {
+    "name": [
+     "Component Parts"
+    ],
+    "sku": [],
+    "category": [
+     "Mining, Tunneling &#038; Dredging Power Systems"
+    ],
+    "image": [
+     "https://federalpacific.com/wp-content/uploads/2026/04/Screenshot-2026-04-22-at-5.11.56-PM.png"
+    ],
+    "description": [
+     "Explore Federal Pacific’s high-quality replacement parts, featuring switchgear insulators, breaker contacts, and mining-duty accessories for 600V–38kV systems."
+    ],
+    "spec_sheet": [
+     "https://federalpacific.com/wp-content/uploads/2026/11/LP-DS044-15.5-kV-1200-Amp-Vacuum-Circuit-Breaker.pdf",
+     "https://federalpacific.com/wp-content/uploads/2026/11/LP-DS042-15.5-kV-600-Amp-Front-Operated-Vacuum-Circuit-Breaker.pdf",
+     "https://federalpacific.com/wp-content/uploads/2026/11/LP-DS041-15.5-kV-600-Amp-Vacuum-Circuit-Breaker.pdf",
+     "https://federalpacific.com/wp-content/uploads/2026/11/LP-DS043-15.5-kV-600-Amp-Vacuum-Circuit-Breaker-Left-Hand-Version.pdf",
+     "https://federalpacific.com/wp-content/uploads/2026/11/LP-DS045-27-kV-600-Amp-Vacuum-Circuit-Breaker.pdf",
+     "https://federalpacific.com/wp-content/uploads/2026/11/LP-DS050-5kV-15kV-and-27kV-600-Amp-Auto-Jet-II-Mining-Duty-Air-Break-Switch.pdf"
+    ],
+    "installation": [],
+    "certificate": [],
+    "catalog": [],
+    "drawing_cad": []
+   },
+   "trace": {
+    "name": [
+     "read ok"
+    ],
+    "sku": [
+     "read FAIL no matching HTML value"
+    ],
+    "category": [
+     "read ok"
+    ],
+    "image": [
+     "read ok"
+    ],
+    "description": [
+     "read ok"
+    ],
+    "spec_sheet": [
+     "read ok"
+    ],
+    "installation": [
+     "read FAIL no matching HTML value"
+    ],
+    "certificate": [
+     "read FAIL no matching HTML value"
+    ],
+    "catalog": [
+     "read FAIL no matching HTML value"
+    ],
+    "drawing_cad": [
+     "read FAIL no matching HTML value"
+    ]
+   },
+   "spec_source": {
+    "source": "linked_spec_sheet_unproven",
+    "url": "https://federalpacific.com/wp-content/uploads/2026/11/LP-DS044-15.5-kV-1200-Amp-Vacuum-Circuit-Breaker.pdf"
+   }
+  },
+  {
+   "url": "https://federalpacific.com/products/dry-type/low-voltage-transformers/",
+   "variant": "product_line",
+   "children_kind": null,
+   "fields": {
+    "name": [
+     "Low-Voltage Transformers"
+    ],
+    "sku": [],
+    "category": [
+     "Dry-Type Transformers"
+    ],
+    "image": [
+     "https://federalpacific.com/wp-content/uploads/2026/04/Gemini_Generated_Image_5ue7oe5ue7oe5ue7-1-compressed-1-e1777047220689.jpg"
+    ],
+    "description": [
+     "Federal Pacific low-voltage dry-type transformers from 5 kVA to 2,500 kVA for industrial, commercial, and data center applications. Air-cooled, fire-safe, and UL Listed."
+    ],
+    "spec_sheet": [],
+    "installation": [
+     "https://federalpacific.com/wp-content/uploads/2026/04/600-Voltios-y-menos-IN-7700.pdf"
+    ],
+    "certificate": [],
+    "catalog": [
+     "https://federalpacific.com/wp-content/uploads/2026/04/2016-FP-Understanding-Transformer-Noise.pdf",
+     "https://federalpacific.com/wp-content/uploads/2026/04/2016-FP-Quick-Reference-Guide.pdf",
+     "https://federalpacific.com/wp-content/uploads/2026/04/FP-Stock-Transformer-Technical-Data.pdf",
+     "https://federalpacific.com/wp-content/uploads/2026/04/FP-High-Rise-Specification-Guide.pdf",
+     "https://federalpacific.com/wp-content/uploads/2026/04/FP-600V-Transformer-Catalog.pdf"
+    ],
+    "drawing_cad": []
+   },
+   "trace": {
+    "name": [
+     "read ok"
+    ],
+    "sku": [
+     "read FAIL no matching HTML value"
+    ],
+    "category": [
+     "read ok"
+    ],
+    "image": [
+     "read ok"
+    ],
+    "description": [
+     "read ok"
+    ],
+    "spec_sheet": [
+     "read FAIL no matching HTML value"
+    ],
+    "installation": [
+     "read ok"
+    ],
+    "certificate": [
+     "read FAIL no matching HTML value"
+    ],
+    "catalog": [
+     "read ok"
+    ],
+    "drawing_cad": [
+     "read FAIL no matching HTML value"
+    ]
+   }
+  }
+ ]
+}

@@ -1,0 +1,935 @@
+{
+ "report": {
+  "site": "https://www.basor.com",
+  "pages": 6,
+  "unmatched_pages": [],
+  "variants": {
+   "family": {
+    "pages": 6,
+    "fields": {
+     "name": "6/6",
+     "sku": "6/6",
+     "children": "6/6",
+     "category": "5/6",
+     "image": "6/6",
+     "specs": "5/6",
+     "spec_sheet": "3/6",
+     "drawing_cad": "4/6",
+     "catalog": "0/6",
+     "installation": "0/6",
+     "certificate": "0/6",
+     "description": "0/6"
+    }
+   }
+  },
+  "failing": {
+   "family.spec_sheet": [
+    {
+     "page": "https://www.basor.com/ecatalogo/en/view/products/basorcanal_-_watertight/ct_gsp/accessories_ct_gsp/buprene_tape_jbp",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    },
+    {
+     "page": "https://www.basor.com/ecatalogo/en/view/products/basorfil_-_wire_mesh_cable_trays/accesories_basorfil/conduits_exit_stb2",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    },
+    {
+     "page": "https://www.basor.com/ecatalogo/en/view/results/mml",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    }
+   ],
+   "family.catalog": [
+    {
+     "page": "https://www.basor.com/ecatalogo/en/view/products/basorcanal_-_watertight/ct_gsp/accessories_ct_gsp/buprene_tape_jbp",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    },
+    {
+     "page": "https://www.basor.com/ecatalogo/en/view/products/basorfil_-_wire_mesh_cable_trays/accesories_basorfil/conduits_exit_stb2",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    },
+    {
+     "page": "https://www.basor.com/ecatalogo/en/view/products/basorfil_-_wire_mesh_cable_trays/accesories_basorfil/foot_ground_pbf",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    }
+   ],
+   "family.installation": [
+    {
+     "page": "https://www.basor.com/ecatalogo/en/view/products/basorcanal_-_watertight/ct_gsp/accessories_ct_gsp/buprene_tape_jbp",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    },
+    {
+     "page": "https://www.basor.com/ecatalogo/en/view/products/basorfil_-_wire_mesh_cable_trays/accesories_basorfil/conduits_exit_stb2",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    },
+    {
+     "page": "https://www.basor.com/ecatalogo/en/view/products/basorfil_-_wire_mesh_cable_trays/accesories_basorfil/foot_ground_pbf",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    }
+   ],
+   "family.certificate": [
+    {
+     "page": "https://www.basor.com/ecatalogo/en/view/products/basorcanal_-_watertight/ct_gsp/accessories_ct_gsp/buprene_tape_jbp",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    },
+    {
+     "page": "https://www.basor.com/ecatalogo/en/view/products/basorfil_-_wire_mesh_cable_trays/accesories_basorfil/conduits_exit_stb2",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    },
+    {
+     "page": "https://www.basor.com/ecatalogo/en/view/products/basorfil_-_wire_mesh_cable_trays/accesories_basorfil/foot_ground_pbf",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    }
+   ],
+   "family.description": [
+    {
+     "page": "https://www.basor.com/ecatalogo/en/view/products/basorcanal_-_watertight/ct_gsp/accessories_ct_gsp/buprene_tape_jbp",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    },
+    {
+     "page": "https://www.basor.com/ecatalogo/en/view/products/basorfil_-_wire_mesh_cable_trays/accesories_basorfil/conduits_exit_stb2",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    },
+    {
+     "page": "https://www.basor.com/ecatalogo/en/view/products/basorfil_-_wire_mesh_cable_trays/accesories_basorfil/foot_ground_pbf",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    }
+   ],
+   "family.specs": [
+    {
+     "page": "https://www.basor.com/ecatalogo/en/view/products/basorfil_-_wire_mesh_cable_trays/accesories_basorfil/conduits_exit_stb2",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    }
+   ],
+   "family.drawing_cad": [
+    {
+     "page": "https://www.basor.com/ecatalogo/en/view/products/basorfil_-_wire_mesh_cable_trays/accesories_basorfil/conduits_exit_stb2",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    },
+    {
+     "page": "https://www.basor.com/ecatalogo/en/view/results/mml",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    }
+   ],
+   "family.category": [
+    {
+     "page": "https://www.basor.com/ecatalogo/en/view/results/mml",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    }
+   ]
+  },
+  "missing_instructions": [],
+  "html_only": true,
+  "page_and_robots_requests": 0,
+  "stopped": "",
+  "unattempted": 0,
+  "families": {
+   "listed": 6
+  },
+  "parts_with_parent": 0,
+  "spec_sources": {
+   "none": 3,
+   "linked_spec_sheet_unproven": 3
+  }
+ },
+ "results": [
+  {
+   "url": "https://www.basor.com/ecatalogo/en/view/products/basorcanal_-_watertight/ct_gsp/accessories_ct_gsp/buprene_tape_jbp",
+   "variant": "family",
+   "children_kind": "listed",
+   "fields": {
+    "name": [
+     "Buprene tape JBP"
+    ],
+    "sku": [
+     "200227"
+    ],
+    "children": [
+     "BP",
+     "Reference Weight",
+     "JBP 0 0 1000 200227 0.03"
+    ],
+    "category": [
+     "BASORCANAL - Watertight",
+     "CT GSP",
+     "Accessories CT GSP"
+    ],
+    "image": [
+     "https://www.basor.com/ecatalogo/img/productos/foto_principal_340.jpg"
+    ],
+    "specs": [
+     "1000 mm",
+     "0.03 kg/m",
+     "B06 Detail"
+    ],
+    "spec_sheet": [],
+    "drawing_cad": [
+     "https://www.basor.com/ecatalogo/docs/BASORCANAL B06_9.pdf"
+    ],
+    "catalog": [],
+    "installation": [],
+    "certificate": [],
+    "description": []
+   },
+   "trace": {
+    "name": [
+     "read ok"
+    ],
+    "sku": [
+     "read ok"
+    ],
+    "children": [
+     "read ok"
+    ],
+    "category": [
+     "read ok"
+    ],
+    "image": [
+     "read ok"
+    ],
+    "specs": [
+     "read ok"
+    ],
+    "spec_sheet": [
+     "read FAIL no matching HTML value"
+    ],
+    "drawing_cad": [
+     "read ok"
+    ],
+    "catalog": [
+     "read FAIL no matching HTML value"
+    ],
+    "installation": [
+     "read FAIL no matching HTML value"
+    ],
+    "certificate": [
+     "read FAIL no matching HTML value"
+    ],
+    "description": [
+     "read FAIL no matching HTML value"
+    ]
+   },
+   "family": {
+    "kind": "listed",
+    "children": [
+     {
+      "code": "",
+      "url": "BP"
+     },
+     {
+      "code": "",
+      "url": "Reference Weight"
+     },
+     {
+      "code": "",
+      "url": "JBP 0 0 1000 200227 0.03"
+     }
+    ]
+   }
+  },
+  {
+   "url": "https://www.basor.com/ecatalogo/en/view/products/basorfil_-_wire_mesh_cable_trays/accesories_basorfil/conduits_exit_stb2",
+   "variant": "family",
+   "children_kind": "listed",
+   "fields": {
+    "name": [
+     "Conduits exit STB2"
+    ],
+    "sku": [
+     "218798",
+     "218799",
+     "218800",
+     "218801"
+    ],
+    "children": [
+     "GS GC i304 i316",
+     "Reference Weight Reference Weight Reference Weight Reference Weight",
+     "STB2 12-32 218798 0,08 218799 0,08 218800 0,08 218801 0,08"
+    ],
+    "category": [
+     "BASORFIL - Wire mesh cable trays",
+     "Accesories BASORFIL"
+    ],
+    "image": [
+     "https://www.basor.com/ecatalogo/img/productos/foto_principal_1678.jpg"
+    ],
+    "specs": [],
+    "spec_sheet": [],
+    "drawing_cad": [],
+    "catalog": [],
+    "installation": [],
+    "certificate": [],
+    "description": []
+   },
+   "trace": {
+    "name": [
+     "read ok"
+    ],
+    "sku": [
+     "read ok"
+    ],
+    "children": [
+     "read ok"
+    ],
+    "category": [
+     "read ok"
+    ],
+    "image": [
+     "read ok"
+    ],
+    "specs": [
+     "read FAIL no matching HTML value"
+    ],
+    "spec_sheet": [
+     "read FAIL no matching HTML value"
+    ],
+    "drawing_cad": [
+     "read FAIL no matching HTML value"
+    ],
+    "catalog": [
+     "read FAIL no matching HTML value"
+    ],
+    "installation": [
+     "read FAIL no matching HTML value"
+    ],
+    "certificate": [
+     "read FAIL no matching HTML value"
+    ],
+    "description": [
+     "read FAIL no matching HTML value"
+    ]
+   },
+   "family": {
+    "kind": "listed",
+    "children": [
+     {
+      "code": "",
+      "url": "GS GC i304 i316"
+     },
+     {
+      "code": "",
+      "url": "Reference Weight Reference Weight Reference Weight Reference Weight"
+     },
+     {
+      "code": "",
+      "url": "STB2 12-32 218798 0,08 218799 0,08 218800 0,08 218801 0,08"
+     }
+    ]
+   }
+  },
+  {
+   "url": "https://www.basor.com/ecatalogo/en/view/products/basorfil_-_wire_mesh_cable_trays/accesories_basorfil/foot_ground_pbf",
+   "variant": "family",
+   "children_kind": "listed",
+   "fields": {
+    "name": [
+     "Foot ground PBF"
+    ],
+    "sku": [
+     "205590",
+     "204397",
+     "208777",
+     "218565"
+    ],
+    "children": [
+     "GS GC i304 i316",
+     "Reference Weight Reference Weight Reference Weight Reference Weight",
+     "PBF 60 50 85 205590 0.13 204397 0.14 208777 0.13 218565 0.13"
+    ],
+    "category": [
+     "BASORFIL - Wire mesh cable trays",
+     "Accesories BASORFIL"
+    ],
+    "image": [
+     "https://www.basor.com/ecatalogo/img/productos/foto_principal_132.jpg"
+    ],
+    "specs": [
+     "60 mm",
+     "50 mm",
+     "85 mm",
+     "0.13 - 0.14 kg/m",
+     "B06 Detail Data Sheet"
+    ],
+    "spec_sheet": [
+     "https://www.basor.com/ecatalogo/docs/BASORFIL_PBF_Data_sheet.pdf"
+    ],
+    "drawing_cad": [
+     "https://www.basor.com/ecatalogo/docs/BASORFIL B06_17.pdf"
+    ],
+    "catalog": [],
+    "installation": [],
+    "certificate": [],
+    "description": []
+   },
+   "trace": {
+    "name": [
+     "read ok"
+    ],
+    "sku": [
+     "read ok"
+    ],
+    "children": [
+     "read ok"
+    ],
+    "category": [
+     "read ok"
+    ],
+    "image": [
+     "read ok"
+    ],
+    "specs": [
+     "read ok"
+    ],
+    "spec_sheet": [
+     "read ok"
+    ],
+    "drawing_cad": [
+     "read ok"
+    ],
+    "catalog": [
+     "read FAIL no matching HTML value"
+    ],
+    "installation": [
+     "read FAIL no matching HTML value"
+    ],
+    "certificate": [
+     "read FAIL no matching HTML value"
+    ],
+    "description": [
+     "read FAIL no matching HTML value"
+    ]
+   },
+   "spec_source": {
+    "source": "linked_spec_sheet_unproven",
+    "url": "https://www.basor.com/ecatalogo/docs/BASORFIL_PBF_Data_sheet.pdf"
+   },
+   "family": {
+    "kind": "listed",
+    "children": [
+     {
+      "code": "",
+      "url": "GS GC i304 i316"
+     },
+     {
+      "code": "",
+      "url": "Reference Weight Reference Weight Reference Weight Reference Weight"
+     },
+     {
+      "code": "",
+      "url": "PBF 60 50 85 205590 0.13 204397 0.14 208777 0.13 218565 0.13"
+     }
+    ]
+   }
+  },
+  {
+   "url": "https://www.basor.com/ecatalogo/en/view/products/basorsupport_-_supporting_systems/wall/support_sp4",
+   "variant": "family",
+   "children_kind": "listed",
+   "fields": {
+    "name": [
+     "Support SP4"
+    ],
+    "sku": [
+     "205627",
+     "207325",
+     "206495",
+     "225374",
+     "218128",
+     "218462",
+     "204939",
+     "206829",
+     "218129",
+     "218463",
+     "204733",
+     "206830",
+     "218130",
+     "218464",
+     "204734",
+     "206831",
+     "218131",
+     "218465",
+     "201036",
+     "206832",
+     "218132",
+     "218466",
+     "201037",
+     "206833",
+     "218666",
+     "218668",
+     "204938",
+     "206834",
+     "218667",
+     "218669",
+     "201038",
+     "205086"
+    ],
+    "children": [
+     "GC EZ i304 i316 PVC",
+     "Reference Weight Reference Weight Reference Weight Reference Weight Reference Weight",
+     "TF41 PVC 0 0 0 - - - - - - - - 205627 0.007",
+     "R450 50 0 450 207325 1.68 - - - - - - - -",
+     "SP4 100 150 41 41 206495 0.45 225374 0.44 218128 0.48 218462 0.48 - -",
+     "SP4 150 200 41 41 204939 0.53 206829 0.51 218129 0.58 218463 0.58 - -",
+     "SP4 200 250 41 41 204733 0.62 206830 0.60 218130 0.68 218464 0.68 - -",
+     "SP4 300 350 41 41 204734 0.99 206831 0.95 218131 0.87 218465 0.87 - -",
+     "SP4 400 450 41 41 201036 1.21 206832 1.19 218132 1.08 218466 1.08 - -",
+     "SP4 500 550 41 41 201037 1.67 206833 1.48 218666 1.58 218668 1.58 - -",
+     "SP4 600 650 41 41 204938 2.04 206834 2.07 218667 1.84 218669 1.84 - -",
+     "SP4 800 850 41 41 201038 2.53 - - - - - - - -",
+     "SP4 1000 1050 41 41 205086 3.05 - - - - - - - -"
+    ],
+    "category": [
+     "BASORSUPPORT - Supporting systems",
+     "Wall"
+    ],
+    "image": [
+     "https://www.basor.com/ecatalogo/img/productos/foto_principal_227.jpg"
+    ],
+    "specs": [
+     "0 - 1050 mm",
+     "0 - 41 mm",
+     "0 - 450 mm",
+     "0.007 - 3.05 kg/m",
+     "Data Sheet SP4 + REINFORCEMENT R450 (EN IEC 61537) Data Sheet SP4 SS304 / SS316 (EN IEC 61537) Detail Data sheet SP4 (UNE-EN IEC 61537)"
+    ],
+    "spec_sheet": [
+     "https://www.basor.com/ecatalogo/docs/BASORSUPPORT_SP4+R450_Data_sheet.pdf",
+     "https://www.basor.com/ecatalogo/docs/BASORSUPPORT_SP4_i304-i316_Data_sheet.pdf",
+     "https://www.basor.com/ecatalogo/docs/BASORSUPPORT_SP4_Data_sheet.pdf"
+    ],
+    "drawing_cad": [
+     "https://www.basor.com/ecatalogo/docs/SP2_SP4_DETAIL.pdf"
+    ],
+    "catalog": [],
+    "installation": [],
+    "certificate": [],
+    "description": []
+   },
+   "trace": {
+    "name": [
+     "read ok"
+    ],
+    "sku": [
+     "read ok"
+    ],
+    "children": [
+     "read ok"
+    ],
+    "category": [
+     "read ok"
+    ],
+    "image": [
+     "read ok"
+    ],
+    "specs": [
+     "read ok"
+    ],
+    "spec_sheet": [
+     "read ok"
+    ],
+    "drawing_cad": [
+     "read ok"
+    ],
+    "catalog": [
+     "read FAIL no matching HTML value"
+    ],
+    "installation": [
+     "read FAIL no matching HTML value"
+    ],
+    "certificate": [
+     "read FAIL no matching HTML value"
+    ],
+    "description": [
+     "read FAIL no matching HTML value"
+    ]
+   },
+   "spec_source": {
+    "source": "linked_spec_sheet_unproven",
+    "url": "https://www.basor.com/ecatalogo/docs/BASORSUPPORT_SP4+R450_Data_sheet.pdf"
+   },
+   "family": {
+    "kind": "listed",
+    "children": [
+     {
+      "code": "",
+      "url": "GC EZ i304 i316 PVC"
+     },
+     {
+      "code": "",
+      "url": "Reference Weight Reference Weight Reference Weight Reference Weight Reference Weight"
+     },
+     {
+      "code": "",
+      "url": "TF41 PVC 0 0 0 - - - - - - - - 205627 0.007"
+     },
+     {
+      "code": "",
+      "url": "R450 50 0 450 207325 1.68 - - - - - - - -"
+     },
+     {
+      "code": "",
+      "url": "SP4 100 150 41 41 206495 0.45 225374 0.44 218128 0.48 218462 0.48 - -"
+     },
+     {
+      "code": "",
+      "url": "SP4 150 200 41 41 204939 0.53 206829 0.51 218129 0.58 218463 0.58 - -"
+     },
+     {
+      "code": "",
+      "url": "SP4 200 250 41 41 204733 0.62 206830 0.60 218130 0.68 218464 0.68 - -"
+     },
+     {
+      "code": "",
+      "url": "SP4 300 350 41 41 204734 0.99 206831 0.95 218131 0.87 218465 0.87 - -"
+     },
+     {
+      "code": "",
+      "url": "SP4 400 450 41 41 201036 1.21 206832 1.19 218132 1.08 218466 1.08 - -"
+     },
+     {
+      "code": "",
+      "url": "SP4 500 550 41 41 201037 1.67 206833 1.48 218666 1.58 218668 1.58 - -"
+     },
+     {
+      "code": "",
+      "url": "SP4 600 650 41 41 204938 2.04 206834 2.07 218667 1.84 218669 1.84 - -"
+     },
+     {
+      "code": "",
+      "url": "SP4 800 850 41 41 201038 2.53 - - - - - - - -"
+     },
+     {
+      "code": "",
+      "url": "SP4 1000 1050 41 41 205086 3.05 - - - - - - - -"
+     }
+    ]
+   }
+  },
+  {
+   "url": "https://www.basor.com/ecatalogo/en/view/products/basortrav_-_cable_ladders/british_standard_bsl_serie/bsl/cable_tray_bsl_h125",
+   "variant": "family",
+   "children_kind": "listed",
+   "fields": {
+    "name": [
+     "Cable tray BSL H125"
+    ],
+    "sku": [
+     "215149",
+     "214624",
+     "215172",
+     "215150",
+     "214626",
+     "215173",
+     "215151",
+     "214628",
+     "215174",
+     "215152",
+     "214630",
+     "215175",
+     "215153",
+     "214631",
+     "215176",
+     "215154",
+     "214632",
+     "215177"
+    ],
+    "children": [
+     "GC i304 i316",
+     "Reference Weight Reference Weight Reference Weight",
+     "BSL 150X125X2-300 3M 150 125 3000 215149 6.79 214624 6.28 215172 6.28",
+     "BSL 300X125X2-300 3M 300 125 3000 215150 7.37 214626 6.82 215173 6.82",
+     "BSL 450X125X2-300 3M 450 125 3000 215151 7.95 214628 7.36 215174 7.36",
+     "BSL 600X125X2-300 3M 600 125 3000 215152 8.54 214630 7.9 215175 7.9",
+     "BSL 750X125X2-300 3M 750 125 3000 215153 9.93 214631 9.18 215176 9.18",
+     "BSL 900X125X2-300 3M 900 125 3000 215154 10.67 214632 9.87 215177 9.87"
+    ],
+    "category": [
+     "BASORTRAV - Cable ladders",
+     "British Standard BSL serie",
+     "BSL"
+    ],
+    "image": [
+     "https://www.basor.com/ecatalogo/img/productos/foto_principal_1464.jpg"
+    ],
+    "specs": [
+     "150 - 900 mm",
+     "125 mm",
+     "3000 mm",
+     "6.28 - 10.67 kg/m",
+     "B06 Detail Data sheet BSL (UNE-EN IEC 61537) Data sheet BSL (NEMA VE1) Basortrav BSL-BSLR BIM Models (Autodesk REVIT)"
+    ],
+    "spec_sheet": [
+     "https://www.basor.com/ecatalogo/docs/Data_sheet_BSL.pdf",
+     "https://www.basor.com/ecatalogo/docs/Data_sheet_BSL_NEMA.pdf"
+    ],
+    "drawing_cad": [
+     "https://www.basor.com/ecatalogo/docs/BASORTRAV_B06_59.pdf",
+     "https://www.basor.com/ecatalogo/docs/2015 - Basor Electric BASORTRAV BSL-BSLR.rar"
+    ],
+    "catalog": [],
+    "installation": [],
+    "certificate": [],
+    "description": []
+   },
+   "trace": {
+    "name": [
+     "read ok"
+    ],
+    "sku": [
+     "read ok"
+    ],
+    "children": [
+     "read ok"
+    ],
+    "category": [
+     "read ok"
+    ],
+    "image": [
+     "read ok"
+    ],
+    "specs": [
+     "read ok"
+    ],
+    "spec_sheet": [
+     "read ok"
+    ],
+    "drawing_cad": [
+     "read ok"
+    ],
+    "catalog": [
+     "read FAIL no matching HTML value"
+    ],
+    "installation": [
+     "read FAIL no matching HTML value"
+    ],
+    "certificate": [
+     "read FAIL no matching HTML value"
+    ],
+    "description": [
+     "read FAIL no matching HTML value"
+    ]
+   },
+   "spec_source": {
+    "source": "linked_spec_sheet_unproven",
+    "url": "https://www.basor.com/ecatalogo/docs/Data_sheet_BSL.pdf"
+   },
+   "family": {
+    "kind": "listed",
+    "children": [
+     {
+      "code": "",
+      "url": "GC i304 i316"
+     },
+     {
+      "code": "",
+      "url": "Reference Weight Reference Weight Reference Weight"
+     },
+     {
+      "code": "",
+      "url": "BSL 150X125X2-300 3M 150 125 3000 215149 6.79 214624 6.28 215172 6.28"
+     },
+     {
+      "code": "",
+      "url": "BSL 300X125X2-300 3M 300 125 3000 215150 7.37 214626 6.82 215173 6.82"
+     },
+     {
+      "code": "",
+      "url": "BSL 450X125X2-300 3M 450 125 3000 215151 7.95 214628 7.36 215174 7.36"
+     },
+     {
+      "code": "",
+      "url": "BSL 600X125X2-300 3M 600 125 3000 215152 8.54 214630 7.9 215175 7.9"
+     },
+     {
+      "code": "",
+      "url": "BSL 750X125X2-300 3M 750 125 3000 215153 9.93 214631 9.18 215176 9.18"
+     },
+     {
+      "code": "",
+      "url": "BSL 900X125X2-300 3M 900 125 3000 215154 10.67 214632 9.87 215177 9.87"
+     }
+    ]
+   }
+  },
+  {
+   "url": "https://www.basor.com/ecatalogo/en/view/results/mml",
+   "variant": "family",
+   "children_kind": "listed",
+   "fields": {
+    "name": [
+     "MML"
+    ],
+    "sku": [
+     "225817",
+     "225803",
+     "226369",
+     "226342",
+     "225818",
+     "225804",
+     "226370",
+     "226343",
+     "225819",
+     "225805",
+     "226371",
+     "226344",
+     "225820",
+     "225806",
+     "226372",
+     "226345",
+     "225821",
+     "225807",
+     "226373",
+     "226346",
+     "225822",
+     "225808",
+     "226374",
+     "226347",
+     "225823",
+     "225809",
+     "226348"
+    ],
+    "children": [
+     "GC EZ i316 AL",
+     "Reference Weight Reference Weight Reference Weight Reference Weight",
+     "MML 16 16 16 45 225817 0.02 kg/u 225803 0.02 kg/u 226369 0.02 kg/u 226342 0.003 kg/u",
+     "MML 20 20 20 50 225818 0.03 kg/u 225804 0.02 kg/u 226370 0.04 kg/u 226343 0.004 kg/u",
+     "MML 25 25 25 55 225819 0.04 kg/u 225805 0.04 kg/u 226371 0.04 kg/u 226344 0.01 kg/u",
+     "MML 32 32 32 65 225820 0.09 kg/u 225806 0.09 kg/u 226372 0.07 kg/u 226345 0.01 kg/u",
+     "MML 40 40 40 70 225821 0.12 kg/u 225807 0.12 kg/u 226373 0.07 kg/u 226346 0.02 kg/u",
+     "MML 50 50 50 90 225822 0.19 kg/u 225808 0.19 kg/u 226374 0.19 kg/u 226347 0.03 kg/u",
+     "MML 63 63 63 105 225823 0.28 kg/u 225809 0.28 kg/u - - 226348 0.05 kg/u"
+    ],
+    "category": [],
+    "image": [
+     "https://www.basor.com/ecatalogo/img/productos/foto_principal_1809.jpg"
+    ],
+    "specs": [
+     "16 - 63",
+     "45 - 105",
+     "0.003 kg/u - 0.28 kg/u"
+    ],
+    "spec_sheet": [],
+    "drawing_cad": [],
+    "catalog": [],
+    "installation": [],
+    "certificate": [],
+    "description": []
+   },
+   "trace": {
+    "name": [
+     "read ok"
+    ],
+    "sku": [
+     "read ok"
+    ],
+    "children": [
+     "read ok"
+    ],
+    "category": [
+     "read FAIL no matching HTML value"
+    ],
+    "image": [
+     "read ok"
+    ],
+    "specs": [
+     "read ok"
+    ],
+    "spec_sheet": [
+     "read FAIL no matching HTML value"
+    ],
+    "drawing_cad": [
+     "read FAIL no matching HTML value"
+    ],
+    "catalog": [
+     "read FAIL no matching HTML value"
+    ],
+    "installation": [
+     "read FAIL no matching HTML value"
+    ],
+    "certificate": [
+     "read FAIL no matching HTML value"
+    ],
+    "description": [
+     "read FAIL no matching HTML value"
+    ]
+   },
+   "family": {
+    "kind": "listed",
+    "children": [
+     {
+      "code": "",
+      "url": "GC EZ i316 AL"
+     },
+     {
+      "code": "",
+      "url": "Reference Weight Reference Weight Reference Weight Reference Weight"
+     },
+     {
+      "code": "",
+      "url": "MML 16 16 16 45 225817 0.02 kg/u 225803 0.02 kg/u 226369 0.02 kg/u 226342 0.003 kg/u"
+     },
+     {
+      "code": "",
+      "url": "MML 20 20 20 50 225818 0.03 kg/u 225804 0.02 kg/u 226370 0.04 kg/u 226343 0.004 kg/u"
+     },
+     {
+      "code": "",
+      "url": "MML 25 25 25 55 225819 0.04 kg/u 225805 0.04 kg/u 226371 0.04 kg/u 226344 0.01 kg/u"
+     },
+     {
+      "code": "",
+      "url": "MML 32 32 32 65 225820 0.09 kg/u 225806 0.09 kg/u 226372 0.07 kg/u 226345 0.01 kg/u"
+     },
+     {
+      "code": "",
+      "url": "MML 40 40 40 70 225821 0.12 kg/u 225807 0.12 kg/u 226373 0.07 kg/u 226346 0.02 kg/u"
+     },
+     {
+      "code": "",
+      "url": "MML 50 50 50 90 225822 0.19 kg/u 225808 0.19 kg/u 226374 0.19 kg/u 226347 0.03 kg/u"
+     },
+     {
+      "code": "",
+      "url": "MML 63 63 63 105 225823 0.28 kg/u 225809 0.28 kg/u - - 226348 0.05 kg/u"
+     }
+    ]
+   }
+  }
+ ]
+}

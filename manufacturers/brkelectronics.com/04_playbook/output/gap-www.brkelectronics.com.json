@@ -1,0 +1,140 @@
+{
+ "site": "https://www.brkelectronics.com",
+ "learned": "2026-12-11, sample lane C. Server-rendered product details. Walk-through URLs: https://www.brkelectronics.com/products/smco210v-10-year-battery-2-in-1-smoke-carbon-monoxide-alarm-with-voice-alerts, https://www.brkelectronics.com/products/pc1210-brk-low-profile-10-year-tamperproof-sealed-lithium-photoelectric-smoke-co-combo-alarm, https://www.brkelectronics.com/products/fe10gr-rechargeable-garage-fire-extinguisher-ul-rated-10-b-c, https://www.brkelectronics.com/products/sc6w01a-hardwire-smoke-co-alarm-with-aa-battery-backup | 2026-12-11 sample gap run (fixed proxy): description route added; install guide labels added; en-ca product pages (Canada-only REF products) use the same template.",
+ "variants": [
+  {
+   "name": "product",
+   "match": {
+    "url": "/products/[^/?#]+/?$",
+    "css": "h1.product-title"
+   },
+   "fields": {
+    "sku": {
+     "steps": [
+      {
+       "do": "read",
+       "css": ".product-sku__value:not(.product-sku__value--second)",
+       "attr": "text",
+       "all": false
+      }
+     ],
+     "instructions": "Read the visible SKU beside the product title. Check the model against the product options when the page has multiple variant SKUs."
+    },
+    "name": {
+     "steps": [
+      {
+       "do": "read",
+       "css": "h1.product-title",
+       "attr": "text",
+       "all": false
+      }
+     ],
+     "instructions": "Read the heading immediately above the product SKU."
+    },
+    "image": {
+     "steps": [
+      {
+       "do": "read",
+       "css": "meta[property=\"og:image:secure_url\"]",
+       "attr": "content",
+       "all": false
+      }
+     ],
+     "instructions": "Read the secure social image URL and compare it with the main product gallery image. Record the URL."
+    },
+    "specs": {
+     "steps": [
+      {
+       "do": "read",
+       "css": ".spec-item",
+       "attr": "text",
+       "all": true
+      }
+     ],
+     "instructions": "Read the label and value from each visible Specifications row."
+    },
+    "spec_sheet": {
+     "steps": [
+      {
+       "do": "read",
+       "css": ".brk-row.item[data-name*=\"spec sheet\"][data-lang*=\"English\"] .file a[href], .brk-row.item[data-name*=\"specification sheet\"][data-lang*=\"English\"] .file a[href], .brk-row.item[data-name=\"\"] .file a[href*=\"Spec_Sheet\"][href*=\"ENG\"], .brk-row.item[data-name=\"\"] .file a[href*=\"SpecSheet\"][href*=\"_EN\"]",
+       "attr": "href",
+       "all": false
+      }
+     ],
+     "instructions": "Select the English Downloads row labeled Spec Sheet or Specification Sheet. Keep the linked URL and check that its title corresponds to this product. Some en-ca pages keep the English sheet in a hidden unlabeled row (data-name=\"\") whose file name says Spec_Sheet ... ENG; take it and note it. Hrefs may use backslashes: normalise to '/'."
+    },
+    "installation": {
+     "steps": [
+      {
+       "do": "read",
+       "css": ".brk-row.item[data-name*=\"install instructions\"][data-lang*=\"English\"] .file a[href], .brk-row.item[data-name*=\"installation instructions\"][data-lang*=\"English\"] .file a[href], .brk-row.item[data-name*=\"install guide\"][data-lang*=\"English\"] .file a[href], .brk-row.item[data-name*=\"installation guide\"][data-lang*=\"English\"] .file a[href], .brk-row.item[data-name*=\"installation and reference manual\"][data-lang*=\"English\"] .file a[href]",
+       "attr": "href",
+       "all": false
+      }
+     ],
+     "instructions": "Select the English Downloads row named Install Instructions or Installation Instructions. Also the 'Installation and Reference Manual' row. Not the 'Installation of ADK adapter plug' row (accessory sheet) and not videos."
+    },
+    "manual": {
+     "steps": [
+      {
+       "do": "read",
+       "css": ".brk-row.item[data-name*=\"manual\"][data-lang*=\"English\"] .file a[href]",
+       "attr": "href",
+       "all": false
+      }
+     ],
+     "instructions": "Select the English Downloads row named User Manual or Owner Manual."
+    },
+    "sds": {
+     "steps": [
+      {
+       "do": "read",
+       "css": ".brk-row.item[data-name*=\"safety data sheet\"][data-lang*=\"English\"] .file a[href]",
+       "attr": "href",
+       "all": false
+      }
+     ],
+     "instructions": "Select the English Safety Data Sheet row for the product."
+    },
+    "certificate": {
+     "steps": [
+      {
+       "do": "read",
+       "css": ".brk-row.item[data-name*=\"certificate\"][data-lang*=\"English\"] .file a[href], .brk-row.item[data-name*=\"certification\"][data-lang*=\"English\"] .file a[href]",
+       "attr": "href",
+       "all": false
+      }
+     ],
+     "instructions": "Select the English certificate or certification download row when the product publishes one."
+    },
+    "category": {
+     "steps": [],
+     "instructions": "The surveyed HTML has no consistent product-level category route. Check the product breadcrumb and use a category only when the product page names it."
+    },
+    "description": {
+     "steps": [
+      {
+       "do": "read",
+       "css": ".product-custom-description",
+       "attr": "text",
+       "all": false
+      }
+     ],
+     "instructions": "Read the product description block under the title (div.product-custom-description). It may start with a market note such as 'Available in Canada Only'; keep the text as printed."
+    }
+   }
+  }
+ ],
+ "navigation": {
+  "start": [
+   "https://www.brkelectronics.com/sitemap.xml"
+  ],
+  "product_links": {
+   "do": "read",
+   "css": "loc",
+   "all": true
+  },
+  "instructions": "Start with the official Shopify sitemap or product collections. Use published product URLs inside sample families and the US English scope. Legacy entries may return HTTP 404."
+ }
+}

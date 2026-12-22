@@ -1,0 +1,370 @@
+{
+ "site": "https://visalighting.com",
+ "surveyed": "2026-12-13",
+ "sample_size": 8,
+ "fetch_failures": {},
+ "product_url_marker": "",
+ "page_kinds": {
+  "product": 8,
+  "other": 22
+ },
+ "not_product_pages": {
+  "https://visalighting.com/healthcare-lighting/wall/serenity-headwall-light": "other",
+  "https://visalighting.com/architectural-lighting/accessories/low-voltage-controller-with-dimming": "other",
+  "https://visalighting.com/architectural-lighting/indoor/ceiling/anna-shortshort": "other",
+  "https://visalighting.com/architectural-lighting/outdoor/wall/scope-outdoor-fixture": "other",
+  "https://visalighting.com/healthcare-lighting/wall/serenity": "other",
+  "https://visalighting.com/architectural-lighting/accessories/ps24-remote-led-driver": "other",
+  "https://visalighting.com/architectural-lighting/indoor/ceiling/avatar": "other",
+  "https://visalighting.com/architectural-lighting/outdoor/wall/sass-sconce": "other",
+  "https://visalighting.com/healthcare-lighting/ceiling/symmetry-overbed-lights": "other",
+  "https://visalighting.com/architectural-lighting/indoor/ceiling/air-foil": "other",
+  "https://visalighting.com/architectural-lighting/outdoor/wall/plural-sconce": "other",
+  "https://visalighting.com/healthcare-lighting/ceiling/unity-ceiling-slot-lights": "other",
+  "https://visalighting.com/architectural-lighting/indoor/ceiling/anna-widewide": "other",
+  "https://visalighting.com/architectural-lighting/outdoor/wall/sequence-outdoor-sconce": "other",
+  "https://visalighting.com/healthcare-lighting/ceiling/lenga-overbed-lights": "other",
+  "https://visalighting.com/architectural-lighting/outdoor/wall/shine": "other",
+  "https://visalighting.com/architectural-lighting/indoor/ceiling/anna-shortwide": "other",
+  "https://visalighting.com/architectural-lighting/outdoor/wall/pla-accent-lighting": "other",
+  "https://visalighting.com/architectural-lighting/indoor/ceiling/anna-shorttall": "other",
+  "https://visalighting.com/architectural-lighting/outdoor/wall/northridge": "other",
+  "https://visalighting.com/architectural-lighting/outdoor/wall/southridge": "other",
+  "https://visalighting.com/architectural-lighting/outdoor/wall/passage-wall-mount": "other"
+ },
+ "family_pages": {
+  "count": 0,
+  "of": 8,
+  "examples": {}
+ },
+ "page_type": "server_html",
+ "document_sections_seen": [
+  "Downloads",
+  "Product Specifications &amp; Documents",
+  "Revit Tech Support"
+ ],
+ "site_furniture_documents": [],
+ "site_furniture_routes": [],
+ "fields": {
+  "sku": {
+   "routes": [],
+   "coverage": "0/8",
+   "status": "not_found_on_sample",
+   "browser_instructions": "",
+   "verify": "equals the code printed on the page heading or spec table, not a page id",
+   "pitfalls": [],
+   "not_available_when": ""
+  },
+  "name": {
+   "routes": [
+    {
+     "type": "json_ld",
+     "how": "Product.name",
+     "proof": "8/8",
+     "status": "proven",
+     "examples": [
+      {
+       "page": "https://visalighting.com/healthcare-lighting/ceiling/visage",
+       "value": "VISAGE  Indoor Linear Slot Lights"
+      },
+      {
+       "page": "https://visalighting.com/healthcare-lighting/portable/unity-table-lamps",
+       "value": "UNITY  Table Lamps"
+      },
+      {
+       "page": "https://visalighting.com/healthcare-lighting/ceiling/serenity",
+       "value": "SERENITY  Overbed Lights"
+      }
+     ]
+    },
+    {
+     "type": "css",
+     "how": "h1",
+     "proof": "8/8",
+     "status": "proven",
+     "examples": [
+      {
+       "page": "https://visalighting.com/healthcare-lighting/ceiling/visage",
+       "value": "VISAGE \n       \n         \n            Dual Overbed Slots"
+      },
+      {
+       "page": "https://visalighting.com/healthcare-lighting/portable/unity-table-lamps",
+       "value": "UNITY \n       \n         \n            Table Lamps"
+      },
+      {
+       "page": "https://visalighting.com/healthcare-lighting/ceiling/serenity",
+       "value": "SERENITY \n       \n         \n            Overbed Lights"
+      }
+     ]
+    }
+   ],
+   "coverage": "8/8",
+   "status": "proven",
+   "browser_instructions": "",
+   "verify": "value present and belongs to this product",
+   "pitfalls": [],
+   "not_available_when": ""
+  },
+  "category": {
+   "routes": [],
+   "coverage": "0/8",
+   "status": "not_found_on_sample",
+   "browser_instructions": "",
+   "verify": "the page breadcrumb, without Home/Products",
+   "pitfalls": [],
+   "not_available_when": ""
+  },
+  "image": {
+   "routes": [
+    {
+     "type": "json_ld",
+     "how": "Product.image",
+     "proof": "8/8",
+     "status": "proven",
+     "examples": [
+      {
+       "page": "https://visalighting.com/healthcare-lighting/ceiling/visage",
+       "value": "https://visalighting.com/sites/default/files/2022-06/OW1604-Visage-outdoor-wall.jpg"
+      },
+      {
+       "page": "https://visalighting.com/healthcare-lighting/portable/unity-table-lamps",
+       "value": "https://visalighting.com/sites/default/files/2023-08/tf1908-unity.jpg"
+      },
+      {
+       "page": "https://visalighting.com/healthcare-lighting/ceiling/serenity",
+       "value": "https://visalighting.com/sites/default/files/2022-06/CM1946-Serenity-ceiling.jpg"
+      }
+     ]
+    }
+   ],
+   "coverage": "8/8",
+   "status": "proven",
+   "browser_instructions": "",
+   "verify": "a product photo URL, not a logo or placeholder",
+   "pitfalls": [],
+   "not_available_when": ""
+  },
+  "specs": {
+   "routes": [
+    {
+     "type": "css",
+     "how": "div.spec-block (label, value)",
+     "proof": "1/8",
+     "status": "partial",
+     "examples": [
+      {
+       "page": "https://visalighting.com/healthcare-lighting/portable/unity-table-lamps",
+       "value": "12 rows"
+      }
+     ]
+    }
+   ],
+   "coverage": "1/8",
+   "status": "partial",
+   "browser_instructions": "",
+   "verify": "value present and belongs to this product",
+   "pitfalls": [],
+   "not_available_when": ""
+  },
+  "spec_sheet": {
+   "routes": [
+    {
+     "type": "css",
+     "how": "a[href] document link",
+     "proof": "8/8",
+     "status": "proven",
+     "examples": [
+      {
+       "page": "https://visalighting.com/healthcare-lighting/ceiling/visage",
+       "value": "https://visalighting.com/sites/default/files/2026-10/CM2050_Visage_SPEC.pdf"
+      },
+      {
+       "page": "https://visalighting.com/healthcare-lighting/portable/unity-table-lamps",
+       "value": "https://visalighting.com/sites/default/files/2026-03/TF1904%20Unity_SPEC.pdf"
+      },
+      {
+       "page": "https://visalighting.com/healthcare-lighting/ceiling/serenity",
+       "value": "https://visalighting.com/sites/default/files/2026-07/cm1930-serenity-spec_0.pdf"
+      }
+     ],
+     "label_variants": [
+      "Spec Sheet"
+     ]
+    }
+   ],
+   "coverage": "8/8",
+   "status": "proven",
+   "browser_instructions": "",
+   "verify": "the PDF prints this product's code on a row with ratings (spec_resolve matcher); a family sheet must list this code",
+   "pitfalls": [],
+   "not_available_when": ""
+  },
+  "installation": {
+   "routes": [
+    {
+     "type": "css",
+     "how": "a[href] document link",
+     "proof": "8/8",
+     "status": "proven",
+     "examples": [
+      {
+       "page": "https://visalighting.com/healthcare-lighting/ceiling/visage",
+       "value": "https://visalighting.com/sites/default/files/2026-10/762397XX_Install.pdf"
+      },
+      {
+       "page": "https://visalighting.com/healthcare-lighting/portable/unity-table-lamps",
+       "value": "https://visalighting.com/sites/default/files/2024-01/761969xx-revc.pdf"
+      },
+      {
+       "page": "https://visalighting.com/healthcare-lighting/ceiling/serenity",
+       "value": "https://visalighting.com/sites/default/files/2023-05/762060xx-reva.pdf"
+      }
+     ],
+     "label_variants": [
+      "IES",
+      "Install",
+      "Product Overview"
+     ]
+    }
+   ],
+   "coverage": "8/8",
+   "status": "proven",
+   "browser_instructions": "",
+   "verify": "value present and belongs to this product",
+   "pitfalls": [],
+   "not_available_when": ""
+  },
+  "manual": {
+   "routes": [],
+   "coverage": "0/8",
+   "status": "not_found_on_sample",
+   "browser_instructions": "",
+   "verify": "value present and belongs to this product",
+   "pitfalls": [],
+   "not_available_when": ""
+  },
+  "drawing_cad": {
+   "routes": [
+    {
+     "type": "css",
+     "how": "a[href] document link",
+     "proof": "6/8",
+     "status": "partial",
+     "examples": [
+      {
+       "page": "https://visalighting.com/healthcare-lighting/ceiling/visage",
+       "value": "https://visalighting.com/sites/default/files/2026-11/CM2050-Visage_rfa_files.zip"
+      },
+      {
+       "page": "https://visalighting.com/healthcare-lighting/ceiling/serenity",
+       "value": "https://visalighting.com/sites/default/files/2022-06/CM1930_RFA%2520files_Unzip%2520items%2520to%2520same%2520folder.zip"
+      },
+      {
+       "page": "https://visalighting.com/healthcare-lighting/ceiling/unity",
+       "value": "https://visalighting.com/sites/default/files/2022-06/CM1900_RFA%2520files_Unzip%2520items%2520to%2520same%2520folder_0.zip"
+      }
+     ],
+     "label_variants": [
+      "Revit"
+     ]
+    }
+   ],
+   "coverage": "6/8",
+   "status": "partial",
+   "browser_instructions": "",
+   "verify": "value present and belongs to this product",
+   "pitfalls": [],
+   "not_available_when": ""
+  },
+  "certificate": {
+   "routes": [],
+   "coverage": "0/8",
+   "status": "not_found_on_sample",
+   "browser_instructions": "",
+   "verify": "value present and belongs to this product",
+   "pitfalls": [],
+   "not_available_when": ""
+  },
+  "sds": {
+   "routes": [],
+   "coverage": "0/8",
+   "status": "not_found_on_sample",
+   "browser_instructions": "",
+   "verify": "value present and belongs to this product",
+   "pitfalls": [],
+   "not_available_when": ""
+  },
+  "catalog": {
+   "routes": [],
+   "coverage": "0/8",
+   "status": "not_found_on_sample",
+   "browser_instructions": "",
+   "verify": "value present and belongs to this product",
+   "pitfalls": [],
+   "not_available_when": ""
+  },
+  "lifecycle": {
+   "routes": [],
+   "coverage": "0/8",
+   "status": "not_found_on_sample",
+   "browser_instructions": "",
+   "verify": "value present and belongs to this product",
+   "pitfalls": [],
+   "not_available_when": ""
+  },
+  "children": {
+   "routes": [],
+   "coverage": "0/8",
+   "status": "not_found_on_sample",
+   "browser_instructions": "",
+   "verify": "every child code has its own row/page (family_explode)",
+   "pitfalls": [],
+   "not_available_when": ""
+  },
+  "etim": {
+   "routes": [],
+   "coverage": "0/8",
+   "status": "not_found_on_sample",
+   "browser_instructions": "",
+   "verify": "value present and belongs to this product",
+   "pitfalls": [],
+   "not_available_when": ""
+  }
+ },
+ "rules": [
+  "Never compose or guess a URL: every value comes from a listed route or the browser instructions.",
+  "A route below 90% of the sample is partial: try the next route, then the browser instructions, then record not_available_when."
+ ],
+ "sample_urls": [
+  "https://visalighting.com/healthcare-lighting/ceiling/visage",
+  "https://visalighting.com/healthcare-lighting/wall/serenity-headwall-light",
+  "https://visalighting.com/architectural-lighting/accessories/low-voltage-controller-with-dimming",
+  "https://visalighting.com/architectural-lighting/indoor/ceiling/anna-shortshort",
+  "https://visalighting.com/architectural-lighting/outdoor/wall/scope-outdoor-fixture",
+  "https://visalighting.com/healthcare-lighting/portable/unity-table-lamps",
+  "https://visalighting.com/healthcare-lighting/ceiling/serenity",
+  "https://visalighting.com/healthcare-lighting/wall/serenity",
+  "https://visalighting.com/architectural-lighting/accessories/ps24-remote-led-driver",
+  "https://visalighting.com/architectural-lighting/indoor/ceiling/avatar",
+  "https://visalighting.com/architectural-lighting/outdoor/wall/sass-sconce",
+  "https://visalighting.com/healthcare-lighting/ceiling/symmetry-overbed-lights",
+  "https://visalighting.com/architectural-lighting/indoor/ceiling/air-foil",
+  "https://visalighting.com/architectural-lighting/outdoor/wall/plural-sconce",
+  "https://visalighting.com/healthcare-lighting/ceiling/unity-ceiling-slot-lights",
+  "https://visalighting.com/architectural-lighting/indoor/ceiling/anna-widewide",
+  "https://visalighting.com/architectural-lighting/outdoor/wall/sanibel",
+  "https://visalighting.com/healthcare-lighting/ceiling/unity",
+  "https://visalighting.com/architectural-lighting/indoor/ceiling/aries",
+  "https://visalighting.com/architectural-lighting/outdoor/wall/sequence-outdoor-sconce",
+  "https://visalighting.com/healthcare-lighting/ceiling/lenga-overbed-lights",
+  "https://visalighting.com/architectural-lighting/indoor/ceiling/allegro",
+  "https://visalighting.com/architectural-lighting/outdoor/wall/shine",
+  "https://visalighting.com/healthcare-lighting/ceiling/repose",
+  "https://visalighting.com/architectural-lighting/indoor/ceiling/anna-shortwide",
+  "https://visalighting.com/architectural-lighting/outdoor/wall/pla-accent-lighting",
+  "https://visalighting.com/architectural-lighting/indoor/ceiling/anna-shorttall",
+  "https://visalighting.com/architectural-lighting/outdoor/wall/northridge",
+  "https://visalighting.com/architectural-lighting/outdoor/wall/southridge",
+  "https://visalighting.com/architectural-lighting/outdoor/wall/passage-wall-mount"
+ ]
+}

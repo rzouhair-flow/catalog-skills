@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Catalog coverage</title>
+<style>
+  :root { --bg:#fafaf9; --fg:#1c1917; --mute:#78716c; --line:#e7e5e4; --card:#fff; --accent:#2563eb; }
+  @media (prefers-color-scheme: dark) { :root { --bg:#0c0a09; --fg:#f5f5f4; --mute:#a8a29e; --line:#292524; --card:#1c1917; --accent:#60a5fa; } }
+  * { box-sizing: border-box; }
+  body { margin:0; font:14px/1.45 system-ui, -apple-system, Segoe UI, sans-serif; background:var(--bg); color:var(--fg); }
+  header { padding:16px 24px 0; }
+  h1 { font-size:20px; margin:0 0 2px; }
+  .sub { color:var(--mute); font-size:13px; }
+  nav { display:flex; gap:4px; padding:12px 24px 0; border-bottom:1px solid var(--line); flex-wrap:wrap; }
+  nav button { border:0; background:none; color:var(--mute); padding:8px 12px; font:inherit; cursor:pointer; border-bottom:2px solid transparent; }
+  nav button[aria-selected="true"] { color:var(--fg); border-bottom-color:var(--accent); font-weight:600; }
+  main { padding:16px 24px 48px; }
+  .bar { display:flex; gap:8px; align-items:center; flex-wrap:wrap; margin-bottom:12px; }
+  input, select, .btn { font:inherit; padding:6px 10px; border:1px solid var(--line); border-radius:6px; background:var(--card); color:var(--fg); }
+  .btn { cursor:pointer; }
+  .btn[aria-pressed="true"] { border-color:var(--accent); color:var(--accent); }
+  .cards { display:grid; grid-template-columns:repeat(auto-fill,minmax(180px,1fr)); gap:12px; margin-bottom:20px; }
+  .card { background:var(--card); border:1px solid var(--line); border-radius:8px; padding:12px; }
+  .card .v { font-size:22px; font-weight:650; font-variant-numeric:tabular-nums; }
+  .card .k { color:var(--mute); font-size:12px; }
+  .fieldrow { display:grid; grid-template-columns:140px 1fr 70px 150px; gap:10px; align-items:center; padding:4px 0; }
+  .track { height:10px; background:var(--line); border-radius:5px; overflow:hidden; }
+  .fill { height:100%; }
+  .num { text-align:right; font-variant-numeric:tabular-nums; }
+  .up { color:#16a34a; } .down { color:#dc2626; }
+  .wrap { overflow:auto; max-height:72vh; border:1px solid var(--line); border-radius:8px; background:var(--card); }
+  table { border-collapse:collapse; width:100%; font-variant-numeric:tabular-nums; }
+  th, td { padding:5px 8px; border-bottom:1px solid var(--line); white-space:nowrap; }
+  th { position:sticky; top:0; background:var(--card); text-align:left; font-size:12px; color:var(--mute); cursor:pointer; user-select:none; z-index:1; }
+  th[aria-sort="ascending"]::after { content:" ▲"; } th[aria-sort="descending"]::after { content:" ▼"; }
+  td.heat { text-align:right; min-width:58px; color:#111; }
+  tr.click { cursor:pointer; } tr.click:hover td { outline:1px solid var(--accent); outline-offset:-1px; }
+  .tag { font-size:11px; padding:1px 6px; border-radius:9px; border:1px solid var(--line); color:var(--mute); }
+  .legend { display:flex; gap:4px; align-items:center; color:var(--mute); font-size:12px; }
+  .legend span { width:28px; height:12px; display:inline-block; border-radius:2px; }
+  [hidden] { display:none !important; }
+</style>
+</head>
+<body>
+<header>
+  <h1>Catalog coverage by rep firm</h1>
+  <div class="sub" id="sub"></div>
+</header>
+<nav role="tablist" id="tabs"></nav>
+<main id="main"></main>
+<script>
+const D = /*DATA*/null;
+const F = D.fields;
+const fmt = n => Number(n).toLocaleString("en-US");
+const heat = p => `hsl(${Math.round(p * 1.2)} 75% ${p >= 0 ? 78 : 90}%)`;
+const esc = s => String(s ?? "").replace(/[&<>"]/g, c => ({ "&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;" }[c]));
+const state = { tab: "overview", mode: "pct", fieldset: "dash", firm: D.firms[0]?.name, hideJunk: true };
+document.getElementById("sub").textContent =
+  `Snapshot ${D.snapshot} · ${fmt(D.total_products)} live products · ${fmt(D.total_makers)} manufacturers · ` +
+  `${D.firms.length} rep firms · read-only export` + (D.previous ? ` · compared with ${D.previous.label}` : "");
+
+// Showcase fields have exact counts; dashboard fields are % of products.
+const missingOf = (row, k) => row.have && k in row.have ? row.sc_products - row.have[k] : Math.round(row.products * (100 - row.pct[k]) / 100);
+const priority = m => Math.round(m.products * (100 - m.score) / 100 * (1 + m.firms.length));
+
+/* ---------- generic sortable table ---------- */
+function table(el, cols, data, opts = {}) {
+  let sortKey = opts.sort || cols[0].key, dir = opts.dir || -1, q = "";
+  const bar = document.createElement("div"); bar.className = "bar";
+  bar.innerHTML = `<input type="search" placeholder="Search…" aria-label="Search">
+    <span class="sub" data-count></span><button class="btn" data-csv>Export CSV</button>`;
+  const wrap = document.createElement("div"); wrap.className = "wrap";
+  el.append(bar, wrap);
+  // A heat column sorts by what its cells show: % filled, or products missing.
+  const value = (c, r) => c.heat ? (state.mode === "pct" ? c.pct(r) : c.miss(r)) : c.get ? c.get(r) : r[c.key];
+  function visible() {
+    const s = q.toLowerCase();
+    const col = cols.find(c => c.key === sortKey);
+    return data.filter(r => !s || cols.some(c => !c.heat && String(value(c, r)).toLowerCase().includes(s)))
+      .sort((a, b) => { const x = value(col, a), y = value(col, b);
+        return (typeof x === "number" ? x - y : String(x).localeCompare(String(y))) * dir; });
+  }
+  function render() {
+    const rows = visible();
+    bar.querySelector("[data-count]").textContent = `${fmt(rows.length)} rows`;
+    wrap.innerHTML = `<table><thead><tr>${cols.map(c =>
+      `<th scope="col" data-k="${c.key}" aria-sort="${c.key === sortKey ? (dir > 0 ? "ascending" : "descending") : "none"}" title="${esc(c.title || "")}">${esc(c.heat && state.mode === "miss" ? "Missing: " + c.label.replace(/^With an? /, "") : c.label)}</th>`).join("")}</tr></thead>
+      <tbody>${rows.map((r, i) => `<tr data-i="${data.indexOf(r)}" class="${opts.onRow ? "click" : ""}">${cols.map(c => {
+        const v = value(c, r);
+        if (c.heat) { const p = c.pct(r); return `<td class="heat" style="background:${heat(p)}" title="${p}% filled · ${fmt(c.miss(r))} missing">${state.mode === "pct" ? p.toFixed(0) + "%" : fmt(c.miss(r))}</td>`; }
+        return `<td class="${typeof v === "number" ? "num" : ""}">${c.html ? c.html(r) : esc(typeof v === "number" ? fmt(v) : v)}</td>`;
+      }).join("")}</tr>`).join("")}</tbody></table>`;
+  }
+  wrap.addEventListener("click", e => {
+    const th = e.target.closest("th");
+    if (th) { const k = th.dataset.k; dir = k === sortKey ? -dir : -1; sortKey = k; return render(); }
+    const tr = e.target.closest("tr[data-i]");
+    if (tr && opts.onRow) opts.onRow(data[+tr.dataset.i]);
+  });
+  bar.querySelector("input").addEventListener("input", e => { q = e.target.value; render(); });
+  bar.querySelector("[data-csv]").addEventListener("click", () => {
+    const rows = visible();
+    const head = cols.flatMap(c => c.heat ? [`${c.label} %`, `${c.label} missing`] : [c.label]);
+    const body = rows.map(r => cols.flatMap(c => c.heat ? [c.pct(r), c.miss(r)] : [value(c, r)]));
+    const csv = [head, ...body].map(l => l.map(v => `"${String(v).replace(/"/g, '""')}"`).join(",")).join("\n");
+    const a = document.createElement("a");
+    a.href = URL.createObjectURL(new Blob([csv], { type: "text/csv" }));
+    a.download = `${opts.name || "coverage"}-${D.snapshot}.csv`; a.click();
+  });
+  render();
+  return render;
+}
+const heatCols = () => (state.fieldset === "sc" ? D.sc_fields : F).map(f => ({ key: "f_" + f.key, label: f.label, heat: true, title: f.col ? `showcase: ${f.col} (IS NOT NULL)` : `weight ${f.weight}`,
+  get: r => r.pct[f.key], pct: r => r.pct[f.key], miss: r => missingOf(r, f.key) }));
+
+function modeBar(el, rerender) {
+  const b = document.createElement("div"); b.className = "bar";
+  b.innerHTML = `<span class="sub">Cells show</span>
+    <button class="btn" data-m="pct" aria-pressed="${state.mode === "pct"}">% filled</button>
+    <button class="btn" data-m="miss" aria-pressed="${state.mode === "miss"}">products missing</button>
+    ${D.sc_fields.length ? `<span class="sub" style="margin-left:12px">Fields</span>
+    <button class="btn" data-f="dash" aria-pressed="${state.fieldset === "dash"}">Dashboard</button>
+    <button class="btn" data-f="sc" aria-pressed="${state.fieldset === "sc"}">Showcase counters</button>` : ""}
+    <span class="legend">colour = % filled: 0%<span style="background:${heat(0)}"></span><span style="background:${heat(50)}"></span><span style="background:${heat(100)}"></span>100%</span>`;
+  b.addEventListener("click", e => {
+    const { m, f } = e.target.dataset;
+    if (m) { state.mode = m; b.querySelectorAll("[data-m]").forEach(x => x.setAttribute("aria-pressed", x.dataset.m === m)); rerender(); }
+    if (f) { state.fieldset = f; go(state.tab); } // columns change: rebuild the view
+  });
+  el.append(b);
+}
+
+/* ---------- views ---------- */
+const views = {
+  overview(el) {
+    const p = D.previous;
+    const worst = [...F].sort((a, b) => D.overall[a.key] - D.overall[b.key]);
+    el.innerHTML = `<div class="cards">
+      <div class="card"><div class="v">${fmt(D.total_products)}</div><div class="k">live products${p ? ` (${D.total_products - p.total_products >= 0 ? "+" : ""}${fmt(D.total_products - p.total_products)})` : ""}</div></div>
+      <div class="card"><div class="v">${fmt(D.total_makers)}</div><div class="k">manufacturers with products</div></div>
+      <div class="card"><div class="v">${D.firms.length}</div><div class="k">rep firms tracked</div></div>
+      <div class="card"><div class="v">${fmt(D.firms.reduce((s, f) => s + f.not_in_catalog, 0))}</div><div class="k">line-card rows not in catalog, all firms (junk removed)</div></div>
+    </div>
+    ${D.showcase ? (() => { const t = D.showcase, n = t.products;
+      const rows = D.sc_fields.map(f => [f.label, t[f.col]]);
+      return `<h2 style="font-size:15px">Showcase counters (same counts as the Catalog showcase page)</h2>
+      <div class="wrap" style="max-height:none;margin-bottom:20px"><table><thead><tr><th>Counter</th><th class="num">Have</th><th class="num">Missing</th><th class="num">% have</th></tr></thead><tbody>
+      <tr><td>Products</td><td class="num">${fmt(n)}</td><td class="num">-</td><td class="num">${fmt(t.manufacturers)} manufacturers</td></tr>
+      ${rows.map(([l, v]) => `<tr><td>${esc(l)}</td><td class="num">${fmt(v)}</td><td class="num"><b>${fmt(n - v)}</b></td>
+        <td class="heat" style="background:${heat(100 * v / n)}">${(100 * v / n).toFixed(1)}%</td></tr>`).join("")}
+      </tbody></table></div>
+      <p class="sub">Showcase also shows: ${fmt(t.spec_sheets_stored)} spec documents stored (includes page captures), ${fmt(t.images_stored)} images stored,
+        ${fmt(t.pdf_pages)} PDF pages, ${fmt(t.etim_classes_used)} ETIM classes used. Counted ${esc(t.counted_at_utc || "")}.
+        "With a spec sheet" counts the link column only; the Dashboard "Spec sheet" field also counts stored documents.</p>`; })() : ""}
+    <h2 style="font-size:15px">Completeness per field, all products${p ? " (change since previous snapshot)" : ""}</h2>
+    ${worst.map(f => { const v = D.overall[f.key], d = p ? +(v - p.overall[f.key]).toFixed(1) : null;
+      return `<div class="fieldrow"><div>${esc(f.label)}</div>
+        <div class="track" role="img" aria-label="${v}% filled"><div class="fill" style="width:${v}%;background:${heat(v)}"></div></div>
+        <div class="num">${v}%</div><div class="num ${d > 0 ? "up" : d < 0 ? "down" : ""}">${d === null ? fmt(Math.round(D.total_products * (100 - v) / 100)) + " missing" : (d > 0 ? "+" : "") + d + " pts"}</div></div>`; }).join("")}`;
+  },
+  firms(el) {
+    let render;
+    modeBar(el, () => render());
+    const cols = [
+      { key: "name", label: "Rep firm" }, { key: "score", label: "Score", title: "weighted % complete" },
+      { key: "products", label: "Products" }, { key: "line_card", label: "Line card" },
+      { key: "in_catalog", label: "In catalog" }, { key: "not_in_catalog", label: "Not in catalog" },
+      ...heatCols(),
+    ];
+    render = table(el, cols, D.firms.map(f => ({ ...f, products: f.products })), { sort: "products", name: "rep-firms",
+      onRow: f => { state.firm = f.name; go("firm"); } });
+  },
+  firm(el) {
+    const sel = document.createElement("div"); sel.className = "bar";
+    sel.innerHTML = `<label class="sub" for="fs">Rep firm</label><select id="fs">${D.firms.map(f =>
+      `<option ${f.name === state.firm ? "selected" : ""}>${esc(f.name)}</option>`).join("")}</select>`;
+    sel.querySelector("select").addEventListener("change", e => { state.firm = e.target.value; go("firm"); });
+    el.append(sel);
+    const f = D.firms.find(x => x.name === state.firm);
+    const info = document.createElement("div"); info.className = "cards";
+    info.innerHTML = [[fmt(f.products), "products of its makers"], [f.in_catalog, "makers in catalog"],
+      [f.not_in_catalog, "makers not in catalog"], [f.score + "%", "weighted completeness"]]
+      .map(([v, k]) => `<div class="card"><div class="v">${v}</div><div class="k">${k}</div></div>`).join("");
+    el.append(info);
+    let render;
+    modeBar(el, () => render());
+    render = table(el, [
+      { key: "name", label: "Manufacturer", get: r => [r.name, ...r.aliases].join(" "), html: r => esc(r.name) +
+          (r.aliases.length ? `<div class="sub" title="${esc(r.aliases.join(", "))}">also listed as: ${esc(r.aliases.slice(0, 4).join(", "))}${r.aliases.length > 4 ? ` +${r.aliases.length - 4}` : ""}</div>` : "") },
+      { key: "products", label: "Products" },
+      { key: "score", label: "Score" }, { key: "match", label: "Matched by", html: r => `<span class="tag">${esc(r.match)}</span>` },
+      ...heatCols(),
+    ], D.firm_makers[f.name] || [], { sort: "products", name: "firm-" + f.name.replace(/\W+/g, "-") });
+  },
+  fix(el) {
+    el.insertAdjacentHTML("beforeend", `<p class="sub">Priority = products × (100 − score)% × (1 + rep firms carrying it).
+      Biggest gaps at manufacturers many firms sell come first. This is the work queue for filling gaps.</p>`);
+    let render;
+    modeBar(el, () => render());
+    render = table(el, [
+      { key: "priority", label: "Priority", get: priority }, { key: "name", label: "Manufacturer" },
+      { key: "products", label: "Products" }, { key: "score", label: "Score" },
+      { key: "nfirms", label: "Firms", get: m => m.firms.length, html: m => `<span title="${esc(m.firms.join(", "))}">${m.firms.length}</span>` },
+      ...heatCols(),
+    ], D.makers, { sort: "priority", name: "fix-next" });
+  },
+  missing(el) {
+    const bar = document.createElement("div"); bar.className = "bar";
+    bar.innerHTML = `<label class="sub" for="ms">Rep firm</label><select id="ms"><option value="">All firms</option>${D.firms.map(f =>
+      `<option ${f.name === state.firm ? "selected" : ""}>${esc(f.name)}</option>`).join("")}</select>
+      <label class="sub"><input type="checkbox" id="mj" ${state.hideJunk ? "checked" : ""}> hide junk rows</label>`;
+    el.append(bar);
+    const host = document.createElement("div"); el.append(host);
+    function draw() {
+      host.innerHTML = "";
+      const firm = bar.querySelector("#ms").value; state.hideJunk = bar.querySelector("#mj").checked;
+      const rows = Object.entries(D.missing).filter(([n]) => !firm || n === firm)
+        .flatMap(([n, list]) => list.map(x => ({ firm: n, ...x }))).filter(x => !state.hideJunk || !x.junk);
+      table(host, [{ key: "firm", label: "Rep firm" }, { key: "name", label: "Line-card manufacturer" },
+        { key: "domain", label: "Domain" }, { key: "why", label: "Why missing" },
+        { key: "junk", label: "Junk?", get: r => r.junk ? "yes" : "" }], rows, { sort: "firm", dir: 1, name: "not-in-catalog" });
+    }
+    bar.addEventListener("change", draw); draw();
+  },
+};
+const TABS = [["overview", "Overview"], ["firms", "Rep firms"], ["firm", "Firm drill-down"], ["fix", "Fix next"], ["missing", "Not in catalog"]];
+const tabs = document.getElementById("tabs");
+tabs.innerHTML = TABS.map(([k, l]) => `<button role="tab" data-t="${k}">${l}</button>`).join("");
+tabs.addEventListener("click", e => e.target.dataset.t && go(e.target.dataset.t));
+function go(t) {
+  state.tab = t;
+  tabs.querySelectorAll("button").forEach(b => b.setAttribute("aria-selected", b.dataset.t === t));
+  const main = document.getElementById("main"); main.innerHTML = ""; views[t](main);
+}
+go("overview");
+</script>
+</body>
+</html>

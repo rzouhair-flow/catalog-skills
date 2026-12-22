@@ -1,0 +1,370 @@
+{
+ "report": {
+  "site": "https://www.modalight.com",
+  "pages": 5,
+  "unmatched_pages": [],
+  "variants": {
+   "product": {
+    "pages": 5,
+    "fields": {
+     "name": "5/5",
+     "image": "5/5",
+     "specs": "4/5",
+     "spec_sheet": "5/5",
+     "installation": "5/5",
+     "catalog": "1/5",
+     "drawing_cad": "2/5"
+    }
+   }
+  },
+  "failing": {
+   "product.catalog": [
+    {
+     "page": "https://www.modalight.com/starflex",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    },
+    {
+     "page": "https://www.modalight.com/starflexrgb",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    },
+    {
+     "page": "https://www.modalight.com/edge",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    }
+   ],
+   "product.drawing_cad": [
+    {
+     "page": "https://www.modalight.com/starflex",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    },
+    {
+     "page": "https://www.modalight.com/starflexrgb",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    },
+    {
+     "page": "https://www.modalight.com/edge",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    }
+   ],
+   "product.specs": [
+    {
+     "page": "https://www.modalight.com/graze-ext-white",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    }
+   ]
+  },
+  "missing_instructions": [],
+  "html_only": true,
+  "page_and_robots_requests": 0,
+  "stopped": "",
+  "unattempted": 0,
+  "families": {},
+  "parts_with_parent": 0,
+  "spec_sources": {
+   "linked_spec_sheet_unproven": 5
+  }
+ },
+ "results": [
+  {
+   "url": "https://www.modalight.com/minicovewhitelight",
+   "variant": "product",
+   "children_kind": null,
+   "fields": {
+    "name": [
+     "MINI COVE WHITE LIGHT"
+    ],
+    "image": [
+     "https://static.wixstatic.com/media/8ff53c_474dfd2a46834f0182cc134e377aaa3e~mv2.png/v1/fill/w_563,h_100,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/mini_cove_graze_white_light.png"
+    ],
+    "specs": [
+     "• 2700K, 3000K, 3500K & 4000K models ship in 48 hours • No bins - every fixture is the same! ​ • Smooth dimming down to 0% ​ • MODA Specifier Designed LEDs ​• 2.5W/ft (0-10V) up to 222 lm/ft ​ • 5W/ft up to 502 lm/ft ​ •  7.5W/ft (0-10V) up to 666 lm/ft ​ • 10W/ft up to 1400 lm/ft ​ • Up to 125 lm/W ​ • CRI 95 - 2200, 2400, 2700, 3000, 3500 and 4000K ​ • Can be used in the same area as New Powerflex as LEDs are the same ​ • Universal 100-277V Input ​ • 0-10V or ELV Dimming ​ • Rotates 170 degrees ​ • Interior Damp Location Rated ​ • JA8"
+    ],
+    "spec_sheet": [
+     "https://www.modalight.com/_files/ugd/8ff53c_f30b5f4fe2ce49b18eff978e44c17a3c.pdf",
+     "https://www.modalight.com/_files/ugd/8ff53c_6aa1d47393514f45b801b934eb1f23e0.pdf"
+    ],
+    "installation": [
+     "https://www.modalight.com/_files/ugd/8ff53c_571520b44629406fb7adf902716cc8ed.pdf",
+     "https://www.modalight.com/_files/ugd/8ff53c_32deab74304d4044bd5a4e00e8ae1f15.pdf"
+    ],
+    "catalog": [
+     "https://www.modalight.com/_files/ugd/8ff53c_f91133e6197245a4837a9eb98aba9bf5.pdf",
+     "https://www.modalight.com/_files/ugd/8ff53c_e8d726599e234e1097e389496a9411c5.pdf"
+    ],
+    "drawing_cad": [
+     "https://www.modalight.com/_files/archives/8ff53c_6daa4b3878a44b1993d024c869954fbd.zip?dn=MMCG%203pin%206in.zip",
+     "https://www.modalight.com/_files/archives/8ff53c_db29213480ca4a7eb9faaccddaf4f428.zip?dn=MMCG%203pin%201ft.zip",
+     "https://www.modalight.com/_files/archives/8ff53c_94270520aaa743e1bf51a90a6e9a71db.zip?dn=MMCG%205%20pin%201ft.zip",
+     "https://www.modalight.com/_files/archives/8ff53c_affd6bffbf6c444ab29280555cdbd378.zip?dn=MMCG%205pin%204ft.zip",
+     "https://www.modalight.com/_files/archives/8ff53c_2cfa82e8f3474890acbe113108c0a981.zip?dn=MMCG%203pin%204ft.zip",
+     "https://abce3cef-a387-4b43-9ae1-98e5aea154a9.filesusr.com/ugd/8ff53c_a503ca0e79b542cab817c7bad41f141d.dwg?dn=Moda_Mini_Cove_3PIN_6in.dwg",
+     "https://abce3cef-a387-4b43-9ae1-98e5aea154a9.filesusr.com/ugd/8ff53c_5866985ccdcb46629efe604ba81d4b97.dwg?dn=Moda_Mini_Cove_3PIN_1ft.dwg",
+     "https://abce3cef-a387-4b43-9ae1-98e5aea154a9.filesusr.com/ugd/8ff53c_88c1ad384c0446e899cb742644536b6b.dwg?dn=Moda_Mini_Cove_5PIN_1ft.dwg",
+     "https://abce3cef-a387-4b43-9ae1-98e5aea154a9.filesusr.com/ugd/8ff53c_0725813af59e45c8943762a73b24a716.dwg?dn=Moda_Mini_Cove_5PIN_4ft.dwg",
+     "https://abce3cef-a387-4b43-9ae1-98e5aea154a9.filesusr.com/ugd/8ff53c_1fcf1f5048ad481d9a46c99b44948ce7.dwg?dn=Moda_Mini_Cove_3PIN_4ft.dwg",
+     "https://abce3cef-a387-4b43-9ae1-98e5aea154a9.filesusr.com/ugd/8ff53c_018d732bee3742b183ae434ece11ecad.dwg?dn=Nano%20Track%201.0%20Mini%20Track%2010.0%20(5).dwg",
+     "https://abce3cef-a387-4b43-9ae1-98e5aea154a9.filesusr.com/ugd/8ff53c_2d6914841d3b489396228dfae07402e1.dwg?dn=Track%20Connector%20(6).dwg"
+    ]
+   },
+   "trace": {
+    "name": [
+     "read ok"
+    ],
+    "image": [
+     "read ok"
+    ],
+    "specs": [
+     "read ok"
+    ],
+    "spec_sheet": [
+     "read ok"
+    ],
+    "installation": [
+     "read ok"
+    ],
+    "catalog": [
+     "read ok"
+    ],
+    "drawing_cad": [
+     "read ok"
+    ]
+   },
+   "spec_source": {
+    "source": "linked_spec_sheet_unproven",
+    "url": "https://www.modalight.com/_files/ugd/8ff53c_f30b5f4fe2ce49b18eff978e44c17a3c.pdf"
+   }
+  },
+  {
+   "url": "https://www.modalight.com/starflex",
+   "variant": "product",
+   "children_kind": null,
+   "fields": {
+    "name": [
+     "Starflex"
+    ],
+    "image": [
+     "https://static.wixstatic.com/media/8ff53c_43007ef842ba46f1a6cdca730ad90321~mv2.png/v1/fill/w_274,h_330,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/starflex-wl.png"
+    ],
+    "specs": [
+     "• 139 lm/ft (4000K) ​ • CRI 90+ ​ • Dimmable ​ • Cost effective lighting system ​ • Cuttable every 2\" ​ • 3M self adhesive backing ​ • 12V ​ • Interior"
+    ],
+    "spec_sheet": [
+     "https://www.modalight.com/_files/ugd/8ff53c_2804adc1e4e545e29541fd29f41c169a.pdf",
+     "https://www.modalight.com/_files/ugd/8ff53c_70fe77ba7ec34cb79e30feb3a9f89b24.pdf",
+     "https://www.modalight.com/_files/ugd/8ff53c_bd6f33e3dca14a37a55cc929235729d8.pdf",
+     "https://www.modalight.com/_files/ugd/8ff53c_848a8f87cf49406dacf05557f617cfbf.pdf"
+    ],
+    "installation": [
+     "https://www.modalight.com/_files/ugd/8ff53c_66f9f452a2d7400eb9546b32d64265a0.pdf"
+    ],
+    "catalog": [],
+    "drawing_cad": []
+   },
+   "trace": {
+    "name": [
+     "read ok"
+    ],
+    "image": [
+     "read ok"
+    ],
+    "specs": [
+     "read ok"
+    ],
+    "spec_sheet": [
+     "read ok"
+    ],
+    "installation": [
+     "read ok"
+    ],
+    "catalog": [
+     "read FAIL no matching HTML value"
+    ],
+    "drawing_cad": [
+     "read FAIL no matching HTML value"
+    ]
+   },
+   "spec_source": {
+    "source": "linked_spec_sheet_unproven",
+    "url": "https://www.modalight.com/_files/ugd/8ff53c_2804adc1e4e545e29541fd29f41c169a.pdf"
+   }
+  },
+  {
+   "url": "https://www.modalight.com/starflexrgb",
+   "variant": "product",
+   "children_kind": null,
+   "fields": {
+    "name": [
+     "Starflex RGB"
+    ],
+    "image": [
+     "https://static.wixstatic.com/media/8ff53c_aa7745e960ef421b9adeb32fae2db233~mv2.png/v1/fill/w_274,h_330,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/starflex-rgb.png"
+    ],
+    "specs": [
+     "• 4m per reel ​ • 95 CRI ​ • MODA LEDs ​ • 24V DC ​ • 77 Lumens per ft ​ • Plug & Play installation ​ • 5 year warranty ​ • Dimming- DMX ​ ​"
+    ],
+    "spec_sheet": [
+     "https://www.modalight.com/_files/ugd/8ff53c_411159e133aa4b54b6e8ff919875b748.pdf"
+    ],
+    "installation": [
+     "https://www.modalight.com/_files/ugd/8ff53c_028bd43ee21e497e8180ff2f48adef1f.pdf"
+    ],
+    "catalog": [],
+    "drawing_cad": []
+   },
+   "trace": {
+    "name": [
+     "read ok"
+    ],
+    "image": [
+     "read ok"
+    ],
+    "specs": [
+     "read ok"
+    ],
+    "spec_sheet": [
+     "read ok"
+    ],
+    "installation": [
+     "read ok"
+    ],
+    "catalog": [
+     "read FAIL no matching HTML value"
+    ],
+    "drawing_cad": [
+     "read FAIL no matching HTML value"
+    ]
+   },
+   "spec_source": {
+    "source": "linked_spec_sheet_unproven",
+    "url": "https://www.modalight.com/_files/ugd/8ff53c_411159e133aa4b54b6e8ff919875b748.pdf"
+   }
+  },
+  {
+   "url": "https://www.modalight.com/edge",
+   "variant": "product",
+   "children_kind": null,
+   "fields": {
+    "name": [
+     "Edge"
+    ],
+    "image": [
+     "https://static.wixstatic.com/media/8ff53c_2a51faf373974594874811d976611472~mv2.png/v1/fill/w_247,h_300,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/Edge-WL.png"
+    ],
+    "specs": [
+     "• 303 lm/ft (4000K) ​ • CRI 80 ​ • Dimmable ​ • Cost effective lighting system ​ • Cuttable every 1 1/4\" ​ • 3M self adhesive backing ​ • 24V ​ • Interior"
+    ],
+    "spec_sheet": [
+     "https://www.modalight.com/_files/ugd/8ff53c_0bdf3e8a6f3e4efcbb4e18a79c8522e9.pdf",
+     "https://www.modalight.com/_files/ugd/8ff53c_d6fb27ae1c9a49268aa111e20b35267c.pdf",
+     "https://www.modalight.com/_files/ugd/8ff53c_08c94935508841768c2515365cc786dd.pdf",
+     "https://www.modalight.com/_files/ugd/8ff53c_0d34020b155a473aaeaddd46cf08db68.pdf"
+    ],
+    "installation": [
+     "https://www.modalight.com/_files/ugd/8ff53c_2b43c836e56a4f5988a65bd9f06e3c7a.pdf"
+    ],
+    "catalog": [],
+    "drawing_cad": []
+   },
+   "trace": {
+    "name": [
+     "read ok"
+    ],
+    "image": [
+     "read ok"
+    ],
+    "specs": [
+     "read ok"
+    ],
+    "spec_sheet": [
+     "read ok"
+    ],
+    "installation": [
+     "read ok"
+    ],
+    "catalog": [
+     "read FAIL no matching HTML value"
+    ],
+    "drawing_cad": [
+     "read FAIL no matching HTML value"
+    ]
+   },
+   "spec_source": {
+    "source": "linked_spec_sheet_unproven",
+    "url": "https://www.modalight.com/_files/ugd/8ff53c_0bdf3e8a6f3e4efcbb4e18a79c8522e9.pdf"
+   }
+  },
+  {
+   "url": "https://www.modalight.com/graze-ext-white",
+   "variant": "product",
+   "children_kind": null,
+   "fields": {
+    "name": [
+     "NEW GRAZE EXT"
+    ],
+    "image": [
+     "https://static.wixstatic.com/media/8ff53c_19780410975247ad84d9c16495d191ea~mv2.png/v1/fill/w_766,h_265,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/6615.png"
+    ],
+    "specs": [],
+    "spec_sheet": [
+     "https://www.modalight.com/_files/ugd/8ff53c_531f5e050d134243878772899a399060.pdf",
+     "https://www.modalight.com/_files/ugd/8ff53c_9025ce00c3e242abb13e004bdf9958e5.pdf",
+     "https://www.modalight.com/_files/ugd/8ff53c_5b1571a7a2b1497685aa4f447e2d3e2e.pdf",
+     "https://www.modalight.com/_files/ugd/8ff53c_4a7c12209f6943f6be9b48e1f12e5142.pdf",
+     "https://www.modalight.com/_files/ugd/8ff53c_28fccd0baa1b40b4bb19a193fddcbaf3.pdf",
+     "https://www.modalight.com/_files/ugd/8ff53c_92f2b66f1fb44d96bf5181d2509e80fd.pdf"
+    ],
+    "installation": [
+     "https://www.modalight.com/_files/ugd/8ff53c_300be5b5144942188b3d5cea308ce6f2.pdf"
+    ],
+    "catalog": [],
+    "drawing_cad": [
+     "https://www.modalight.com/_files/archives/8ff53c_32b1565067f94392acc357408b1ce934.zip?dn=moda_exterior_1ft_revit%20(2).zip",
+     "https://www.modalight.com/_files/archives/8ff53c_d35cee4614ed436f9681c476dcf7842a.zip?dn=moda_exterior_4ft_revit%20(2).zip",
+     "https://www.modalight.com/_files/archives/8ff53c_55343b70541743b0be79593e55e9f205.zip?dn=moda_exterior_1ft_cad_drawing_20260508.zip",
+     "https://www.modalight.com/_files/archives/8ff53c_d5bb131d58da4a30bc01d7574e570603.zip?dn=moda_exterior_4ft_cad_drawing_20260508.zip"
+    ]
+   },
+   "trace": {
+    "name": [
+     "read ok"
+    ],
+    "image": [
+     "read ok"
+    ],
+    "specs": [
+     "read FAIL no matching HTML value"
+    ],
+    "spec_sheet": [
+     "read ok"
+    ],
+    "installation": [
+     "read ok"
+    ],
+    "catalog": [
+     "read FAIL no matching HTML value"
+    ],
+    "drawing_cad": [
+     "read ok"
+    ]
+   },
+   "spec_source": {
+    "source": "linked_spec_sheet_unproven",
+    "url": "https://www.modalight.com/_files/ugd/8ff53c_531f5e050d134243878772899a399060.pdf"
+   }
+  }
+ ]
+}

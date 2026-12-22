@@ -1,0 +1,678 @@
+{
+ "report": {
+  "site": "https://kenall.com",
+  "pages": 7,
+  "unmatched_pages": [],
+  "variants": {
+   "product": {
+    "pages": 7,
+    "fields": {
+     "sku": "7/7",
+     "name": "7/7",
+     "description": "7/7",
+     "image": "7/7",
+     "specs": "7/7",
+     "spec_sheet": "7/7",
+     "installation": "5/7",
+     "catalog": "3/7",
+     "certificate": "1/7",
+     "drawing_cad": "5/7"
+    }
+   }
+  },
+  "failing": {
+   "product.certificate": [
+    {
+     "page": "https://kenall.com/Products/BHSD.htm",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    },
+    {
+     "page": "https://kenall.com/Products/AMB-BIOS.htm",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    },
+    {
+     "page": "https://kenall.com/Products/AUCLED.htm",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    }
+   ],
+   "product.catalog": [
+    {
+     "page": "https://kenall.com/Products/CSEDI.htm",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    },
+    {
+     "page": "https://kenall.com/Products/CSEA3I.htm",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    },
+    {
+     "page": "https://kenall.com/Products/DFK.htm",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    }
+   ],
+   "product.installation": [
+    {
+     "page": "https://kenall.com/Products/CSEA3I.htm",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    },
+    {
+     "page": "https://kenall.com/Products/DFK.htm",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    }
+   ],
+   "product.drawing_cad": [
+    {
+     "page": "https://kenall.com/Products/DFK.htm",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    },
+    {
+     "page": "https://kenall.com/Products/BHWHS.htm",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    }
+   ]
+  },
+  "missing_instructions": [],
+  "html_only": true,
+  "page_and_robots_requests": 0,
+  "stopped": "",
+  "unattempted": 0,
+  "families": {},
+  "parts_with_parent": 0,
+  "spec_sources": {
+   "linked_spec_sheet_unproven": 7
+  }
+ },
+ "results": [
+  {
+   "url": "https://kenall.com/Products/BHSD.htm",
+   "variant": "product",
+   "children_kind": null,
+   "fields": {
+    "sku": [
+     "BHSD"
+    ],
+    "name": [
+     "MedMaster Saturn"
+    ],
+    "description": [
+     "Center and perimeter light engines with independent illumination and control",
+     "Center light engine with static white LED",
+     "Perimeter light engine with static white, static color, RGB or switchable (white and color)",
+     "Surface wall or ceiling installation",
+     "14” or 18” nominal diameter with 2” overall depth",
+     "IK10 impact rating and Peace of Mind Guarantee® against breakage",
+     "NSF2 Rating for product cleanability"
+    ],
+    "image": [
+     "https://kenall.com/Kenall-Files/Product-Files/Images/BHSD_HS01.png"
+    ],
+    "specs": [
+     "Controls (18” Model) Optional embedded microwave motion sensor (MS) mounted behind center diffuser. Factory default is 30% dimming and 20min. timeout. Custom settings available upon request. Sensor operates at 5.8 GHz (continuous-wave radar) and provides 360° coverage. Switchable perimeter lamping utilizes Kenall-developed internal device to switch between white or colored sources based on voltage of sensing input (10V = white, ≤5V = color). When MS option is ordered in conjunction with switchable perimeter, the product is factory wired to have both lamp functions operate in white output state during occupancy. In periods of unoccupancy, the center lamp turns off and the perimeter changes to the specified color.",
+     "Electrical 120-277VAC, 50/60Hz electrical input with serviceable high-power factor electronic, constant-current drivers (<20% THD, >0.90 PF). 347VAC input available in DIM1 driver configurations. DIM1: Standard 0-10V dimming with 1-100% range and dim-to-dark capabilities; independent dimming control of center and perimeter lamping functions. 0.2mA source current per luminaire, per dimming line. DALI: Optional DALI-2 DT6 driver with 1-100% dimming range without dim-to-dark capabilities. Independent addressing and control of lamping functions. DMX: DMXRDM compatible driver with 0.1-100% dimming range and dim-to-dark. (14” model) One four-channel driver powers both the static white center and the RGB perimeter lamp functions; four total DMX network addresses. (18” model) One driver powers the static white center and another driver powers the RGBW perimeter; five total DMX network addresses.",
+     "Housing Die-cast aluminum baseplate and frontal heat sink trim. Standard TGIC polyester powder coat finish on aluminum components with five-step pre-treatment to withstand 1,000-hour salt spray test per ASTM B117. See Ordering Information for available finishes.",
+     "Installation Suitable for surface wall or ceiling installations over recessed junction box. 0°C to 40°C ambient environments, unless otherwise noted. Anchored four-point mounting required. Trim assembly secured to baseplate with three (3) concealed, tamper-resistant Torx® fasteners.",
+     "Lamping Center : 360° edge-lit illumination. Available 3000K, 3500K and 4000K white color temperatures with 3-step MacAdam variation allowance. Standard 80 CRI min, optional 90 CRI min. Perimeter : Circumferential back-lit lamping. Available matching color temperature source to center white light engine. Available static color source in 630 nm native red, 590 nm native amber, phosphor-converted mint or 500 nm cyan; inquire with factory on other available static color options. Available Switchable engine on 18” model provides white light and native amber or native red, controlled by internal device based on signal input; see Control for further description. Available RGB (red-green-blue) in 14” model for dynamic and mixed lighting scenes. 18” model features RGBW perimeter lamping which includes a 2500K, 70 CRI white LED for the broadest color gamut and white color matching; a 90 CRI center lamp color is recommended in  conjunction. The RGB(W) package uses phosphor-converted red, phosphor-converted green and native blue source for longevity.",
+     "Listings Luminaire is certified to UL Standards by Intertek Testing Laboratory for Damp Locations; listing includes Emergency Battery Pack “LEL” option. NSF2 Splash/Non-Food Zone rated. Luminaire tested to an IK10 impact protection rating per IEC 60068-2-75:1997-08.",
+     "Optics Injection-molded diffused UV-stabilized polycarbonate outer lenses for center and perimeter light engines. Center light engine utilizes inner acrylic light guide to provide uniformity from edge-lit light source.",
+     "Photometrics Photometry tested to the IESNA LM-79-08 standard by an ILAC/ISO17025 accredited laboratory.",
+     "Warranty Limited five (5) year LED warranty. Peace of Mind Guarantee against breakage."
+    ],
+    "spec_sheet": [
+     "https://kenall.com/Kenall-Files/Product-Files/SpecificationSheets/BHSD.pdf"
+    ],
+    "installation": [
+     "https://kenall.com/Kenall-Files/Product-Files/InstallationInstructions/BHSS_BHSD_F-10364_install.pdf",
+     "https://kenall.com/Kenall-Files/Product-Files/InstallationInstructions/Kenall_MedMaster_Saturn_BHSS-BHSD_Install-Video_v12.2005.mp4"
+    ],
+    "catalog": [
+     "https://kenall.com/Kenall-Files/Product-Files/AdditionalResources/Saturn_sellsheet.pdf"
+    ],
+    "certificate": [],
+    "drawing_cad": [
+     "https://kenall.com/Kenall-Files/Product-Files/IESData/BHSD_ies.zip"
+    ]
+   },
+   "trace": {
+    "sku": [
+     "read ok"
+    ],
+    "name": [
+     "read ok"
+    ],
+    "description": [
+     "read ok"
+    ],
+    "image": [
+     "read ok"
+    ],
+    "specs": [
+     "read ok"
+    ],
+    "spec_sheet": [
+     "read ok"
+    ],
+    "installation": [
+     "read ok"
+    ],
+    "catalog": [
+     "read ok"
+    ],
+    "certificate": [
+     "read FAIL no matching HTML value"
+    ],
+    "drawing_cad": [
+     "read ok"
+    ]
+   },
+   "spec_source": {
+    "source": "linked_spec_sheet_unproven",
+    "url": "https://kenall.com/Kenall-Files/Product-Files/SpecificationSheets/BHSD.pdf"
+   }
+  },
+  {
+   "url": "https://kenall.com/Products/AMB-BIOS.htm",
+   "variant": "product",
+   "children_kind": null,
+   "fields": {
+    "sku": [
+     "AMB-BIOS"
+    ],
+    "name": [
+     "MedMaster General Ambient"
+    ],
+    "description": [
+     "Recessed mount – Flange or Grid; 2'×2', 2'×4'",
+     "High R9 value and High CRI provide biologically optimized LED spectrum for early detection of cyanosis.",
+     "Features BIOS SkyBlue Technology to benefit daytime alertness, cognition, mood and circadian rhythms",
+     "Tool-less access for servicing",
+     "Wipe-down cleanability with NSF2 rating"
+    ],
+    "image": [
+     "https://kenall.com/Kenall-Files/Product-Files/Images/AMB-BIOS_HS01.png"
+    ],
+    "specs": [
+     "Driver/Controls 120-277VAC, 50/60Hz electrical input (PF ≥ 0.9, THD < 20%).  Biological Static: Serviceable, constant-current single channel driver with single analog (0-10V) control input for intensity. 1-100% range with dim to dark capabilities and a linear dimming curve. Biological Dynamic: Serviceable constant-current driver with the BIOS Dynamic Bio-Dimming™ module keeps light output constant while reducing melanopic lux. Single analog (0-10V) control input. 1-100% dimming range with dim-to-dark capabilities and a linear dimming curve. Dimming from 100-75% reduces CCT by 500K, dimming below 75% reduces light level. Biological Tunable: Serviceable, constant-current multi-channel programmable driver with dual analog (0-10V) control inputs for intensity and CCT. Optional DALI (Type 8) driver. Logarithmic intensity profile with 0.1-100% range, with dim-to-dark capabilities. Linear profile on CCT adjustment.",
+     "Flange 18-gauge CRS, standard 4-piece construction, spot-welded to hanger bars and secured to housing. Mitered and welded corners. Black TGIC polyester powder coat – 5-stage pre-treatment. Salt spray test: 1,000 hours.",
+     "Housing 20-gauge CRS. One-piece construction. White TGIC polyester powder coat – 5-stage pre-treatment. Salt spray test: 1,000 hours.",
+     "Installation Grid Mount: Designed for 1\" and Slot-T grid. Includes hardware to secure hanger wire. Flange Mount: Includes Frame Kit.",
+     "Lamp Shielding Fully gasketed, sealed luminous shield of impact resistant DR acrylic.",
+     "LED Module Serviceable static, dynamic or tunable mid-power Gen 2 BIOS Biological LED modules. Biological Static, Biological Dynamic, and Biological Tunable LED source with blue spectrum peak at 490nm and higher melanopic ratio. CRI 80+ with R9 > 90. Dynamic features 500K downward CCT shift when dimmed for evening applications requiring lower melanopic ratio. Tunable features 2700K CCT for evening applications. Refer to table for specific melanopic values.",
+     "Listings UL and CUL Listed for Damp Location. NSF2 Splash/Non-Food Zone.",
+     "Optics Extruded high-efficiency frosted DR acrylic diffuser.",
+     "Reflector/Lens Assembly 20-gauge CRS. One-piece seam-welded construction.  Tool-free lamp access. White High (92%) Reflectance Low Gloss TGIC polyester powder coat – 5-stage pre-treatment. Salt spray test: 1,000 hours.",
+     "Warranty Limited five (5) year warranty."
+    ],
+    "spec_sheet": [
+     "https://kenall.com/Kenall-Files/Product-Files/SpecificationSheets/AMB_22_24-B.pdf"
+    ],
+    "installation": [
+     "https://kenall.com/Kenall-Files/Product-Files/InstallationInstructions/AMB_f-4088_install.pdf",
+     "https://kenall.com/Kenall-Files/Product-Files/InstallationInstructions/FlangeFrame_F-4167_Install.pdf"
+    ],
+    "catalog": [
+     "https://kenall.com/Kenall-Files/Product-Files/AdditionalResources/BIOS.KenallDecision-Tree_FINAL.pdf"
+    ],
+    "certificate": [],
+    "drawing_cad": [
+     "https://kenall.com/Kenall-Files/Product-Files/IESData/AMB_ies.zip"
+    ]
+   },
+   "trace": {
+    "sku": [
+     "read ok"
+    ],
+    "name": [
+     "read ok"
+    ],
+    "description": [
+     "read ok"
+    ],
+    "image": [
+     "read ok"
+    ],
+    "specs": [
+     "read ok"
+    ],
+    "spec_sheet": [
+     "read ok"
+    ],
+    "installation": [
+     "read ok"
+    ],
+    "catalog": [
+     "read ok"
+    ],
+    "certificate": [
+     "read FAIL no matching HTML value"
+    ],
+    "drawing_cad": [
+     "read ok"
+    ]
+   },
+   "spec_source": {
+    "source": "linked_spec_sheet_unproven",
+    "url": "https://kenall.com/Kenall-Files/Product-Files/SpecificationSheets/AMB_22_24-B.pdf"
+   }
+  },
+  {
+   "url": "https://kenall.com/Products/AUCLED.htm",
+   "variant": "product",
+   "children_kind": null,
+   "fields": {
+    "sku": [
+     "AUCLED"
+    ],
+    "name": [
+     "Stratalume Connects Undercabinet Lighting"
+    ],
+    "description": [
+     "Available in 4 lengths to fit any application",
+     "External mounting feet allow for easy installation",
+     "Antimicrobial finish standard when used in Healthcare applications"
+    ],
+    "image": [
+     "https://kenall.com/Kenall-Files/Product-Files/Images/AUCLED_HC001.png"
+    ],
+    "specs": [
+     "Electrical Replaceable high-brightness ANSI 3000K, 3500K, or 4000K white LED array. High power factor dimmable driver; <20% THD. Male and female grounded connectors provided at ends of series-mount fixtures. See Options and Accessories for additional electrical capabilities.",
+     "Electrical Accessories Wiring modules available with 15 amp hospital grade outlet or master switch. Construction and installation match fixtures. Cordsets: Custom-molded plugs, SVT cord, snap-together design. Power cordsets connect to left side of fixture series; 120V wall outlet powered, 6 amps max. Interconnect cordsets electrically connect fixtures. Available in white or black finish.",
+     "End Caps/Covers UV-stabilized, high-impact resistant, injection-molded white or black opaque polycarbonate. Black end caps/covers provided when silver finish (SL) is ordered. Light leak-preventing interlocking design.",
+     "Gasket Closed-cell extruded EPDM gasket seals lens to end caps.",
+     "Housing Extruded marine-grade aluminum. Nominal thickness: 0.06\". Antimicrobial finish standard on housing and driver cover with MAUC series only.",
+     "Installation External mounting feet allow installation without accessing internal compartments. Four-point mounting required for individual fixtures and initial fixture in series-mount run. Two-point mounting required for subsequent series-mount fixtures. UL fitting for 3/8\" flexible conduit or NM wire supplied. Direct wire in rear of fixture uses push-in connectors behind quick-access cover. Direct wire into sides of fixture uses included adapter plate. Maximum current of series-runs 6 amps per circuit (see table at right).",
+     "Lens UV-stabilized, high-impact resistant, extruded frost 100% DR acrylic. Smooth exterior, linear prism interior. Snap-in tool-less entry design.",
+     "Listings UL and CUL listed for Damp Location. Cord-equipped models listed as Portable Luminaires. NSF2 Splash/Non-Food Zone for MAUC series only. Photometry tested to the IESNA LM-79-08 standard by an ILAC/ISO17025 accredited laboratory. Build America, Buy America Act compliant.",
+     "Lumen Data AUCLED Lumen Data",
+     "Warranty Lifetime Guarantee against defects in workmanship and materials (LED’s and Drivers excluded) for the product life of the original installation. Five (5) year warranty on LED lamps and driver for defects resulting in a fixture lumen depreciation of 30% or greater."
+    ],
+    "spec_sheet": [
+     "https://kenall.com/Kenall-Files/Product-Files/SpecificationSheets/AUC_MAUC_LED.pdf"
+    ],
+    "installation": [
+     "https://kenall.com/Kenall-Files/Product-Files/InstallationInstructions/AUC_MAUC_F-2252_install.pdf"
+    ],
+    "catalog": [
+     "https://kenall.com/Kenall-Files/Product-Files/AdditionalResources/Kenall_Stratalume.pdf"
+    ],
+    "certificate": [],
+    "drawing_cad": [
+     "https://kenall.com/Kenall-Files/Product-Files/IESData/AUCLED_ies.zip",
+     "https://kenall.com/Kenall-Files/Product-Files/Revit/AUCLED-MAUCLED_rev.zip",
+     "https://kenall.com/Kenall-Files/Product-Files/Revit/REVITS_master.zip"
+    ]
+   },
+   "trace": {
+    "sku": [
+     "read ok"
+    ],
+    "name": [
+     "read ok"
+    ],
+    "description": [
+     "read ok"
+    ],
+    "image": [
+     "read ok"
+    ],
+    "specs": [
+     "read ok"
+    ],
+    "spec_sheet": [
+     "read ok"
+    ],
+    "installation": [
+     "read ok"
+    ],
+    "catalog": [
+     "read ok"
+    ],
+    "certificate": [
+     "read FAIL no matching HTML value"
+    ],
+    "drawing_cad": [
+     "read ok"
+    ]
+   },
+   "spec_source": {
+    "source": "linked_spec_sheet_unproven",
+    "url": "https://kenall.com/Kenall-Files/Product-Files/SpecificationSheets/AUC_MAUC_LED.pdf"
+   }
+  },
+  {
+   "url": "https://kenall.com/Products/CSEDI.htm",
+   "variant": "product",
+   "children_kind": null,
+   "fields": {
+    "sku": [
+     "CSEDI"
+    ],
+    "name": [
+     "SimpleSeal"
+    ],
+    "description": [
+     "Recessed ceiling mount; grid or flange - 1'×4', 2'×2', 2'×4'",
+     "Delivers greater than 90 CRI without sacrificing efficacy",
+     "Evenly illuminated diffuser provides reduced glare and surface brightness",
+     "Low-profile housing fits in tight spaces — only 2.5” deep",
+     "One piece inset doorframe, secured to housing with aircraft cables"
+    ],
+    "image": [
+     "https://kenall.com/Kenall-Files/Product-Files/Images/CSEDI_HS01.png"
+    ],
+    "specs": [
+     "Controls Optional embedded microwave sensor (MS) mounted behind diffuser. Factory default is 30% dimming and 20min. timeout. Custom settings available upon request.  Sensor operates at 5.8GHz (continuous wave radar) and provides 360° coverage.  Other Wattstopper or third-party control options available upon request.",
+     "Doorframe Standard one-piece, 20-gauge cold-rolled steel with inset-style construction and seam-welded corners. Optional Type 304 stainless steel in 4B brushed finish or painted aluminum. Gloss white TGIC polyester powder coat finish with 5-stage pre-treatment. Doorframe secured to housing with galvanized steel aircraft cables and captive, flush-mounted Phillips-head fasteners. Closed-cell silicone gasket seals doorframe to housing.",
+     "Driver 120-277VAC or 347VAC, 50/60Hz electrical input with serviceable constant-current drivers (<20% THD, >0.90 PF).  Minimum 85% driver efficiency.  Standard 0-10V dimming with 1-100% range and dim-to-dark capabilities. 0.4mA maximum driver source current. Optional 0.1-100% range with dim-to-dark capabilities.  Consult factory for DALI availability.",
+     "Housing Constructed of die-formed, fully seam-welded 24-gauge cold rolled steel as standard. Optional 20-gauge CRS, 304 stainless or .050\" aluminum.  18-gauge housing flange with mitered and welded-corners in matching material type. White TGIC polyester powder coat finish – 5-step pre-treatment. Salt spray test: 1,000 hours; Reflectance: 92%.",
+     "Installation Suitable for recessed ceiling installation in specified grid or drywall (flange) ceiling types. Grid installation suitable for 15/16\", 1\" and 1.5\" wide T-bar ceilings. Includes integral grid brackets designed for lay‑in applications with nominal T‑bar heights of 1.5\", 1-11/16\", and 2\". Refer to installation instructions for additional details. The construction can accommodate other T‑bar heights when means of attachment to the structure are provided by others. Flange constructions shall be specified for total ceiling thicknesses (including structure) of 1.30\"-2.20\" (F1) or 2.10\"-3.00\" (F2). See Options for continuous row mounting and install frames. Gasketed wire access panel on rear of housing allows electrical connections without door removal; includes one 7/8\" hole and one 7/8\" knockout. Suitable for -30°C to 40°C ambient environments, unless otherwise noted.",
+     "LED Module Serviceable back-lit LED array.  Standard 90 CRI min. (R9 > 50).  See Ordering Information for available color temperature options.  3 SDCM color variation max.",
+     "Listings Luminaire is certified to UL standards by Intertek Testing Laboratories for recessed ceiling insulation contact (IC-rated) and Indoor Wet Location installations.. Certified IP65 per IEC 60598. Certified NSF2 Splash Zone. CCEA Approved. Suitable for biosafety labs rated BSL 1 and 2. Meets FED-STD-209E/Class 1 (ISO 3) Cleanrooms. Suitable for EU GMP Grade A cleanrooms. CSEDI is participating in Declare. Build America, Buy America Act compliant.",
+     "Lumen Data CSEDI22 Lumen Data",
+     "Optics High-impact diffuse acrylic lens, nominal .125\" thick.  Continuous seal to perimeter of door aperture with RTV silicone and mechanical retention bracketry.",
+     "Photometrics Photometry tested to the IESNA LM-79-08 standard. For additional photometric data, please go to www.kenall.com.",
+     "Warranty Limited five (5) year warranty."
+    ],
+    "spec_sheet": [
+     "https://kenall.com/Kenall-Files/Product-Files/SpecificationSheets/CSEDI_14_22_24.pdf"
+    ],
+    "installation": [
+     "https://kenall.com/Kenall-Files/Product-Files/InstallationInstructions/CSEDI_F-10876_install.pdf",
+     "https://kenall.com/Kenall-Files/Product-Files/InstallationInstructions/InstallFrame_1x4_F-5331.pdf",
+     "https://kenall.com/Kenall-Files/Product-Files/InstallationInstructions/InstallFrame_2x2_F-5212.pdf",
+     "https://kenall.com/Kenall-Files/Product-Files/InstallationInstructions/InstallFrame_2x4_F-5213.pdf"
+    ],
+    "catalog": [],
+    "certificate": [
+     "https://kenall.com/Kenall-Files/Product-Files/AdditionalResources/SimpleSeal_declare.pdf"
+    ],
+    "drawing_cad": [
+     "https://kenall.com/Kenall-Files/Product-Files/IESData/CSEDI_ies.zip",
+     "https://kenall.com/Kenall-Files/Product-Files/Revit/CSEDI_rev.zip",
+     "https://kenall.com/Kenall-Files/Product-Files/Revit/REVITS_master.zip"
+    ]
+   },
+   "trace": {
+    "sku": [
+     "read ok"
+    ],
+    "name": [
+     "read ok"
+    ],
+    "description": [
+     "read ok"
+    ],
+    "image": [
+     "read ok"
+    ],
+    "specs": [
+     "read ok"
+    ],
+    "spec_sheet": [
+     "read ok"
+    ],
+    "installation": [
+     "read ok"
+    ],
+    "catalog": [
+     "read FAIL no matching HTML value"
+    ],
+    "certificate": [
+     "read ok"
+    ],
+    "drawing_cad": [
+     "read ok"
+    ]
+   },
+   "spec_source": {
+    "source": "linked_spec_sheet_unproven",
+    "url": "https://kenall.com/Kenall-Files/Product-Files/SpecificationSheets/CSEDI_14_22_24.pdf"
+   }
+  },
+  {
+   "url": "https://kenall.com/Products/CSEA3I.htm",
+   "variant": "product",
+   "children_kind": null,
+   "fields": {
+    "sku": [
+     "CSEA3I"
+    ],
+    "name": [
+     "SimpleSeal Architectural for Cleanroom & Containment"
+    ],
+    "description": [
+     "Ceiling mount – surface, grid, or flange; 2'×2' & 2'×4'",
+     "Indirect ambient lighting",
+     "Ingress Barrier Door provides consistent surface for cleanability"
+    ],
+    "image": [
+     "https://kenall.com/Kenall-Files/Product-Files/Images/CSEA3I_HS01.png"
+    ],
+    "specs": [
+     "Doorframe Heavy duty extruded aluminum with clear satin anodized finish. Doorframe supported to housing with aircraft cables. Phillips head stainless steel fasteners secure door to housing – eight (8) with (2×2), ten (10) with (2×4). Extruded closed cell gasket seals doorframe to housing.",
+     "Electrical Available 3000K, 3500K, 4000K and 5000K color temperatures, 82 CRI. 120-277VAC and 347V, 50/60Hz electrical input with serviceable high power factor electronic, constant-current driver (<20% THD, >0.95 PF). Standard 0-10V dimming with 1-100% range and dim-to-dark capabilities (non dim-to-dark with 347V); 330µA maximum source current.",
+     "Housing 20-gauge CRS (18-gauge with Surface Mounting). Hole-free, one-piece, seam-welded construction. 18-gauge housing flange with mitered and welded corners (Grid and Flange Mounting). White TGIC polyester powder coat with 5-stage pre-treatment. Salt spray test 1,000 hours. Reflectance 92%. See Ordering Options for Antimicrobial Finish.",
+     "Installation SURFACE MOUNT: Four .312\" diameter holes. GRID MOUNT: Designed for 1\" and 1.5\" grid. (Housing includes hanging brackets to secure housing with wire to super structure). FLANGE MOUNT: Yoke mounting hardware & brackets included. Install Frame and Plaster Frames both positively locates yoke brackets within ceiling opening assures alignment of fixture. Install frame has no need for drywall backing; backing is supplied on the frame brackets.",
+     "Listings Luminaire is certified to UL Standards by Intertek Testing Laboratory for Wet Locations and non-IC recessed installations.  ETL certified IP65 per IEC 60598. NSF2 Splash/Non-Food Zone. Suitable for FED-STD-209E/Class 100 (ISO 5) Cleanrooms.  Build America, Buy America Act compliant.",
+     "Optics Interior perforated white aluminum basket with frost-acrylic diffuser. Clear impact-resistant acrylic external lens is sealed to doorframe with vinyl gasketing.",
+     "Warranty Limited five (5) year LED warranty."
+    ],
+    "spec_sheet": [
+     "https://kenall.com/Kenall-Files/Product-Files/SpecificationSheets/CSEA3I-22_24.pdf"
+    ],
+    "installation": [],
+    "catalog": [],
+    "certificate": [],
+    "drawing_cad": [
+     "https://kenall.com/Kenall-Files/Product-Files/IESData/CSEA3I_ies.zip"
+    ]
+   },
+   "trace": {
+    "sku": [
+     "read ok"
+    ],
+    "name": [
+     "read ok"
+    ],
+    "description": [
+     "read ok"
+    ],
+    "image": [
+     "read ok"
+    ],
+    "specs": [
+     "read ok"
+    ],
+    "spec_sheet": [
+     "read ok"
+    ],
+    "installation": [
+     "read FAIL no matching HTML value"
+    ],
+    "catalog": [
+     "read FAIL no matching HTML value"
+    ],
+    "certificate": [
+     "read FAIL no matching HTML value"
+    ],
+    "drawing_cad": [
+     "read ok"
+    ]
+   },
+   "spec_source": {
+    "source": "linked_spec_sheet_unproven",
+    "url": "https://kenall.com/Kenall-Files/Product-Files/SpecificationSheets/CSEA3I-22_24.pdf"
+   }
+  },
+  {
+   "url": "https://kenall.com/Products/DFK.htm",
+   "variant": "product",
+   "children_kind": null,
+   "fields": {
+    "sku": [
+     "DFK"
+    ],
+    "name": [
+     "Mighty Mac"
+    ],
+    "description": [
+     "Designed to fit directly into existing legacy Kenall fixtures without modifications",
+     "Updates fixtures with long-lasting specification grade components",
+     "Easily connects to existing wiring",
+     "Warm 2700K or amber night light options",
+     "5 Year Warranty"
+    ],
+    "image": [
+     "https://kenall.com/Kenall-Files/Product-Files/Images/DFK_HS01.png"
+    ],
+    "specs": [
+     "Driver/Controls 120-277VAC or 347VAC, 50/60Hz electrical input with serviceable constant-current driver (0.90 PF). Minimum 85% driver efficiency. Standard 0-10V dimming with 1-100% range and dim-to-dark capabilities; 0.4mA maximum source current.",
+     "Installation Simple hand tools required for removal and replacement. No modifications required.",
+     "LED Module Commercially available and serviceable mid-power LED array(s). Minimum 80 CRI standard (R9>0), consult factory for optional 90CRI (R9>50). Available 3000K, 3500K, 4000K and 5000K color temperatures with maximum 3-step MacAdam variation allowance.",
+     "Listings Luminaire retrofit kits are classified to the UL1598C standard by Intertek Testing Services for Damp Locations. Build America, Buy America Act compliant.",
+     "Reflector Prime grade aluminum material finished in high reflectance gloss white. Die-formed to match existing distribution and mounting locations.",
+     "Warranty Limited five (5) year warranty."
+    ],
+    "spec_sheet": [
+     "https://kenall.com/Kenall-Files/Product-Files/SpecificationSheets/DFK.pdf"
+    ],
+    "installation": [],
+    "catalog": [],
+    "certificate": [],
+    "drawing_cad": []
+   },
+   "trace": {
+    "sku": [
+     "read ok"
+    ],
+    "name": [
+     "read ok"
+    ],
+    "description": [
+     "read ok"
+    ],
+    "image": [
+     "read ok"
+    ],
+    "specs": [
+     "read ok"
+    ],
+    "spec_sheet": [
+     "read ok"
+    ],
+    "installation": [
+     "read FAIL no matching HTML value"
+    ],
+    "catalog": [
+     "read FAIL no matching HTML value"
+    ],
+    "certificate": [
+     "read FAIL no matching HTML value"
+    ],
+    "drawing_cad": [
+     "read FAIL no matching HTML value"
+    ]
+   },
+   "spec_source": {
+    "source": "linked_spec_sheet_unproven",
+    "url": "https://kenall.com/Kenall-Files/Product-Files/SpecificationSheets/DFK.pdf"
+   }
+  },
+  {
+   "url": "https://kenall.com/Products/BHWHS.htm",
+   "variant": "product",
+   "children_kind": null,
+   "fields": {
+    "sku": [
+     "BHWHS"
+    ],
+    "name": [
+     "MedMaster for Behavioral Health"
+    ],
+    "description": [
+     "Wall-mounted luminaire with downward distribution",
+     "Bullnose profile with sloped sides for reduced patient injury risk",
+     "One-piece, TIG-welded outer housing with reinforced, continuous lens retention",
+     "High-output, high-CRI LED lamp sources",
+     "Available integral low-voltage controllers for wall- and bed-mounted patient control"
+    ],
+    "image": [
+     "https://kenall.com/Kenall-Files/Product-Files/Images/BHWHS_HS01.png"
+    ],
+    "specs": [
+     "Controls Optional integral low-voltage controller with (LVCD) and without (LVC) dimming capability through a compatible wall, bed or pillow speaker controller. Refer to hyperlinks within Ordering Information for further details.  See 'Accessories' for available low-voltage wall control switches.",
+     "Driver/Controls 120-277VAC or 347VAC, 50/60Hz electrical input with serviceable constant-current driver (<20% THD, >0.90 PF). Minimum 85% driver efficiency. Standard 0-10V dimming with 1-100% range and dim-to-dark capabilities (non dim-to-dark with 347V); maximum 165µA maximum source current.  Optional eldoLED ECOdrive DALI drivers with 1-100% range.",
+     "Housing One-piece, clamshell design using die-formed prime grade material as specified – see Ordering Information. Finished with a matte white TGIC polyester powder coat finish with 5-stage pre-treatment.  Continuous seam-welded and smoothed corners with no post grinding (TIG).  Housing resistant to penetration and contraband concealment. One-piece concealed lens retention bracket.",
+     "Installation Wall-mount installation via internal mounting holes using six (6) high-security bolts (provided by others). Tamper-resistant center-pin Torx or Allen-head fasteners secure housing to mounting baseplate.",
+     "LED Module Serviceable mid-power LED array. 3500K, 4000K and 5000K color temperature options with maximum 3-step MacAdam variation allowance. Minimum 82CRI standard (R9>20) with 90CRI (R9>50) optional.",
+     "Listings Luminaire is certified to UL Standards by Intertek Testing Laboratory for Damp Location.",
+     "Optics High-efficiency diffused, impact-resistant acrylic inner lens with clear polycarbonate or tempered glass outer lens.  See Ordering Information for selection options.  Maximum 0.375\" overall thickness.",
+     "Warranty Limited five (5) year LED and driver warranty."
+    ],
+    "spec_sheet": [
+     "https://kenall.com/Kenall-Files/Product-Files/SpecificationSheets/BHWHS.pdf"
+    ],
+    "installation": [
+     "https://kenall.com/Kenall-Files/Product-Files/InstallationInstructions/BHW_F-7886_install.pdf"
+    ],
+    "catalog": [],
+    "certificate": [],
+    "drawing_cad": []
+   },
+   "trace": {
+    "sku": [
+     "read ok"
+    ],
+    "name": [
+     "read ok"
+    ],
+    "description": [
+     "read ok"
+    ],
+    "image": [
+     "read ok"
+    ],
+    "specs": [
+     "read ok"
+    ],
+    "spec_sheet": [
+     "read ok"
+    ],
+    "installation": [
+     "read ok"
+    ],
+    "catalog": [
+     "read FAIL no matching HTML value"
+    ],
+    "certificate": [
+     "read FAIL no matching HTML value"
+    ],
+    "drawing_cad": [
+     "read FAIL no matching HTML value"
+    ]
+   },
+   "spec_source": {
+    "source": "linked_spec_sheet_unproven",
+    "url": "https://kenall.com/Kenall-Files/Product-Files/SpecificationSheets/BHWHS.pdf"
+   }
+  }
+ ]
+}

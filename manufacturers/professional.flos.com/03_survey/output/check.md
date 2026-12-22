@@ -1,0 +1,2 @@
+pass flagged: sku not published
+model page = listed family (no own code; codes in td.sku-col = children). site_survey check on 20 unseen: name 20/20, category 20/20, image 20/20, spec_sheet 19/20, children 19/20, specs 19/20. Values opened on 5 cached pages (clessidra-model291, caule-bollard-model411, johnny-80-semi-recessed-model817, kap-80-non-ic-model790, spot-module-model141): name/category/image/codes/sheet differ per page and match the page. Fields partial: specs, installation, catalog; not found: manual, drawing_cad, certificate, sds, lifecycle, etim.

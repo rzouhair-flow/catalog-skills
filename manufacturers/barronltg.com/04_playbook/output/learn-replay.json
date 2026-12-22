@@ -1,0 +1,1585 @@
+{
+ "report": {
+  "site": "https://barronltg.com",
+  "pages": 7,
+  "unmatched_pages": [],
+  "variants": {
+   "series_with_part_numbers": {
+    "pages": 7,
+    "fields": {
+     "sku": "7/7",
+     "name": "7/7",
+     "description": "7/7",
+     "category": "7/7",
+     "image": "7/7",
+     "specs": "7/7",
+     "spec_sheet": "7/7",
+     "installation": "7/7",
+     "manual": "1/7",
+     "drawing_cad": "3/7",
+     "catalog": "5/7",
+     "children": "7/7"
+    }
+   }
+  },
+  "failing": {
+   "series_with_part_numbers.manual": [
+    {
+     "page": "https://barronltg.com/detail.php?product=82-1-Series-Weatherproof-LED-Directional-Signage&id=4",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    },
+    {
+     "page": "https://barronltg.com/detail.php?product=PHXCOM&id=1",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    },
+    {
+     "page": "https://barronltg.com/detail.php?product=TRITONLED-Series-TRL-Triton-Weatherproof-Die-cast&id=49",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    }
+   ],
+   "series_with_part_numbers.drawing_cad": [
+    {
+     "page": "https://barronltg.com/detail.php?product=82-1-Series-Weatherproof-LED-Directional-Signage&id=4",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    },
+    {
+     "page": "https://barronltg.com/detail.php?product=PHXCOM&id=1",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    },
+    {
+     "page": "https://barronltg.com/detail.php?product=PHOENIX-PLUS-4-7-21&id=302",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    }
+   ],
+   "series_with_part_numbers.catalog": [
+    {
+     "page": "https://barronltg.com/detail.php?product=82-1-Series-Weatherproof-LED-Directional-Signage&id=4",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    },
+    {
+     "page": "https://barronltg.com/detail.php?product=TRITONLED-Series-TRL-Triton-Weatherproof-Die-cast&id=49",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    }
+   ]
+  },
+  "missing_instructions": [],
+  "html_only": true,
+  "page_and_robots_requests": 0,
+  "stopped": "",
+  "unattempted": 0,
+  "families": {
+   "listed": 7
+  },
+  "parts_with_parent": 0,
+  "spec_sources": {
+   "linked_spec_sheet_unproven": 7
+  }
+ },
+ "results": [
+  {
+   "url": "https://barronltg.com/detail.php?product=82-1-Series-Weatherproof-LED-Directional-Signage&id=4",
+   "variant": "series_with_part_numbers",
+   "children_kind": "listed",
+   "fields": {
+    "sku": [
+     "82-1"
+    ],
+    "name": [
+     "82-1 Series Weatherproof LED Directional Signage"
+    ],
+    "description": [
+     "The 82-1 Series weatherproof, LED directional signage informs, directs and maintains traffic moving smoothly in congested areas, effectively guiding..."
+    ],
+    "category": [
+     "Specialty Signage"
+    ],
+    "image": [
+     "https://barronltg.com/img/products/82-1_1_lg.jpg"
+    ],
+    "specs": [
+     "Suitable for Outdoor Locations",
+     "Energy consumption is less than 10 Watts",
+     "Installs in minutes with only a screwdriver",
+     "High-grade weather-resistant aluminum frame",
+     "Impact-resistant, tinted polycarbonate cover",
+     "Assembled in the USA"
+    ],
+    "spec_sheet": [
+     "https://barronltg.com/pdf/82-1.pdf"
+    ],
+    "installation": [
+     "https://barronltg.com/pdf/82_inst.pdf"
+    ],
+    "manual": [],
+    "drawing_cad": [],
+    "catalog": [],
+    "children": [
+     "82-1-1-01-0",
+     "82-1-1-01-1",
+     "82-1-1-01-1-2",
+     "82-1-1-01-1-3",
+     "82-1-1-01-2",
+     "82-1-1-01-3",
+     "82-1-1-02-0",
+     "82-1-1-02-1",
+     "82-1-1-02-1-3",
+     "82-1-1-02-2",
+     "82-1-1-02-3",
+     "82-1-1-03-0",
+     "82-1-1-03-1",
+     "82-1-1-03-2",
+     "82-1-1-03-3",
+     "82-1-1-09-0",
+     "82-1-1-09-1",
+     "82-1-1-09-2",
+     "82-1-1-09-3",
+     "82-1-1-13-0",
+     "82-1-1-13-1",
+     "82-1-1-13-3",
+     "82-1-2-01-0",
+     "82-1-2-01-1",
+     "82-1-2-01-1-3",
+     "82-1-2-01-2",
+     "82-1-2-01-3",
+     "82-1-2-02-0",
+     "82-1-2-02-1",
+     "82-1-2-02-1-2",
+     "82-1-2-02-1-3",
+     "82-1-2-02-2",
+     "82-1-2-02-3",
+     "82-1-2-03-0",
+     "82-1-2-03-1",
+     "82-1-2-03-2",
+     "82-1-2-09-0",
+     "82-1-2-09-2",
+     "82-1-2-13-0",
+     "82-1-2-13-3",
+     "82-1-3-01-0",
+     "82-1-3-01-1",
+     "82-1-3-01-1-2",
+     "82-1-3-01-2",
+     "82-1-3-01-3",
+     "82-1-3-02-0",
+     "82-1-3-02-3",
+     "82-1-3-03-0",
+     "82-1-3-03-1",
+     "82-1-3-03-2",
+     "82-1-3-03-3",
+     "82-1-3-09-0",
+     "82-1-3-09-1",
+     "82-1-3-09-2",
+     "82-1-3-09-3",
+     "82-1-3-13-1"
+    ]
+   },
+   "trace": {
+    "sku": [
+     "read ok"
+    ],
+    "name": [
+     "read ok"
+    ],
+    "description": [
+     "read ok"
+    ],
+    "category": [
+     "read ok"
+    ],
+    "image": [
+     "read ok"
+    ],
+    "specs": [
+     "read ok"
+    ],
+    "spec_sheet": [
+     "read ok",
+     "read ok"
+    ],
+    "installation": [
+     "read ok"
+    ],
+    "manual": [
+     "read FAIL no matching HTML value"
+    ],
+    "drawing_cad": [
+     "read FAIL no matching HTML value"
+    ],
+    "catalog": [
+     "read FAIL no matching HTML value"
+    ],
+    "children": [
+     "read ok"
+    ]
+   },
+   "spec_source": {
+    "source": "linked_spec_sheet_unproven",
+    "url": "https://barronltg.com/pdf/82-1.pdf"
+   },
+   "family": {
+    "kind": "listed",
+    "children": [
+     {
+      "code": "",
+      "url": "82-1-1-01-0"
+     },
+     {
+      "code": "",
+      "url": "82-1-1-01-1"
+     },
+     {
+      "code": "",
+      "url": "82-1-1-01-1-2"
+     },
+     {
+      "code": "",
+      "url": "82-1-1-01-1-3"
+     },
+     {
+      "code": "",
+      "url": "82-1-1-01-2"
+     },
+     {
+      "code": "",
+      "url": "82-1-1-01-3"
+     },
+     {
+      "code": "",
+      "url": "82-1-1-02-0"
+     },
+     {
+      "code": "",
+      "url": "82-1-1-02-1"
+     },
+     {
+      "code": "",
+      "url": "82-1-1-02-1-3"
+     },
+     {
+      "code": "",
+      "url": "82-1-1-02-2"
+     },
+     {
+      "code": "",
+      "url": "82-1-1-02-3"
+     },
+     {
+      "code": "",
+      "url": "82-1-1-03-0"
+     },
+     {
+      "code": "",
+      "url": "82-1-1-03-1"
+     },
+     {
+      "code": "",
+      "url": "82-1-1-03-2"
+     },
+     {
+      "code": "",
+      "url": "82-1-1-03-3"
+     },
+     {
+      "code": "",
+      "url": "82-1-1-09-0"
+     },
+     {
+      "code": "",
+      "url": "82-1-1-09-1"
+     },
+     {
+      "code": "",
+      "url": "82-1-1-09-2"
+     },
+     {
+      "code": "",
+      "url": "82-1-1-09-3"
+     },
+     {
+      "code": "",
+      "url": "82-1-1-13-0"
+     },
+     {
+      "code": "",
+      "url": "82-1-1-13-1"
+     },
+     {
+      "code": "",
+      "url": "82-1-1-13-3"
+     },
+     {
+      "code": "",
+      "url": "82-1-2-01-0"
+     },
+     {
+      "code": "",
+      "url": "82-1-2-01-1"
+     },
+     {
+      "code": "",
+      "url": "82-1-2-01-1-3"
+     },
+     {
+      "code": "",
+      "url": "82-1-2-01-2"
+     },
+     {
+      "code": "",
+      "url": "82-1-2-01-3"
+     },
+     {
+      "code": "",
+      "url": "82-1-2-02-0"
+     },
+     {
+      "code": "",
+      "url": "82-1-2-02-1"
+     },
+     {
+      "code": "",
+      "url": "82-1-2-02-1-2"
+     },
+     {
+      "code": "",
+      "url": "82-1-2-02-1-3"
+     },
+     {
+      "code": "",
+      "url": "82-1-2-02-2"
+     },
+     {
+      "code": "",
+      "url": "82-1-2-02-3"
+     },
+     {
+      "code": "",
+      "url": "82-1-2-03-0"
+     },
+     {
+      "code": "",
+      "url": "82-1-2-03-1"
+     },
+     {
+      "code": "",
+      "url": "82-1-2-03-2"
+     },
+     {
+      "code": "",
+      "url": "82-1-2-09-0"
+     },
+     {
+      "code": "",
+      "url": "82-1-2-09-2"
+     },
+     {
+      "code": "",
+      "url": "82-1-2-13-0"
+     },
+     {
+      "code": "",
+      "url": "82-1-2-13-3"
+     },
+     {
+      "code": "",
+      "url": "82-1-3-01-0"
+     },
+     {
+      "code": "",
+      "url": "82-1-3-01-1"
+     },
+     {
+      "code": "",
+      "url": "82-1-3-01-1-2"
+     },
+     {
+      "code": "",
+      "url": "82-1-3-01-2"
+     },
+     {
+      "code": "",
+      "url": "82-1-3-01-3"
+     },
+     {
+      "code": "",
+      "url": "82-1-3-02-0"
+     },
+     {
+      "code": "",
+      "url": "82-1-3-02-3"
+     },
+     {
+      "code": "",
+      "url": "82-1-3-03-0"
+     },
+     {
+      "code": "",
+      "url": "82-1-3-03-1"
+     },
+     {
+      "code": "",
+      "url": "82-1-3-03-2"
+     },
+     {
+      "code": "",
+      "url": "82-1-3-03-3"
+     },
+     {
+      "code": "",
+      "url": "82-1-3-09-0"
+     },
+     {
+      "code": "",
+      "url": "82-1-3-09-1"
+     },
+     {
+      "code": "",
+      "url": "82-1-3-09-2"
+     },
+     {
+      "code": "",
+      "url": "82-1-3-09-3"
+     },
+     {
+      "code": "",
+      "url": "82-1-3-13-1"
+     }
+    ]
+   }
+  },
+  {
+   "url": "https://barronltg.com/detail.php?product=PHXCOM&id=1",
+   "variant": "series_with_part_numbers",
+   "children_kind": "listed",
+   "fields": {
+    "sku": [
+     "PHXCOM"
+    ],
+    "name": [
+     "PHXCOM Series Phoenix Compact Single Phase, Indoor Online Emergency Lighting Inverter 350 to 2000 Watt"
+    ],
+    "description": [
+     "The Phoenix Compact Series is a freestanding, single-phase, online, solid-state inverter system utilizing patented DSP/PWM technology. The Phoenix..."
+    ],
+    "category": [
+     "Inverters"
+    ],
+    "image": [
+     "https://barronltg.com/img/products/phx_com_1_lg.jpg"
+    ],
+    "specs": [
+     "Standard Power Level: 350, 525, 700, 750, 875, 1050, 1400 & 2000 Watts",
+     "Input Voltage: 120, 208, 277 or 480 VAC",
+     "Output Voltage: 120, 277, 480, 120/240 or 120/277 VAC",
+     "Complies with the Buy American Act (Level 3) and Build America Buy America requirements"
+    ],
+    "spec_sheet": [
+     "https://barronltg.com/pdf/phoenix_compact.pdf"
+    ],
+    "installation": [
+     "https://barronltg.com/pdf/inverter_factory_installed_accessories.pdf"
+    ],
+    "manual": [],
+    "drawing_cad": [],
+    "catalog": [
+     "https://barronltg.com/pdf/literature/inverter_sell_sheet.pdf"
+    ],
+    "children": [
+     "PHXCOM-350-120-120-90",
+     "PHXCOM-350-277-277-90",
+     "PHXCOM-525-120-120-90",
+     "PHXCOM-525-120-120-120",
+     "PHXCOM-525-208-120-90",
+     "PHXCOM-525-277-277-90",
+     "PHXCOM-700-120-120-90",
+     "PHXCOM-700-208-120-90",
+     "PHXCOM-700-208-120-120",
+     "PHXCOM-700-277-277-90",
+     "PHXCOM-750-120-120-90",
+     "PHXCOM-750-120-120-120",
+     "PHXCOM-750-277-120-90",
+     "PHXCOM-750-277-120/277-90",
+     "PHXCOM-750-277-277-90",
+     "PHXCOM-875-120-120-90",
+     "PHXCOM-875-277-277-90",
+     "PHXCOM-1050-120-120-90",
+     "PHXCOM-1050-120-120/277-90",
+     "PHXCOM-1050-120-277-90",
+     "PHXCOM-1050-208-120-90",
+     "PHXCOM-1050-277-120/277-90",
+     "PHXCOM-1050-277-277-90",
+     "PHXCOM-1400-120-120-90",
+     "PHXCOM-1400-120-120-120",
+     "PHXCOM-1400-120-120/277-90",
+     "PHXCOM-1400-208-120-90",
+     "PHXCOM-1400-277-120-90",
+     "PHXCOM-1400-277-277-90",
+     "PHXCOM-2000-120-120-90",
+     "PHXCOM-2000-208-120-90",
+     "PHXCOM-2000-208-120-180",
+     "PHXCOM-2000-208-120/240-90",
+     "PHXCOM-2000-277-120-90",
+     "PHXCOM-2000-277-120/277-90",
+     "PHXCOM-2000-277-277-90",
+     "PHXCOM-2000-277-277-120",
+     "PHXCOM-2000-480-480-90"
+    ]
+   },
+   "trace": {
+    "sku": [
+     "read ok"
+    ],
+    "name": [
+     "read ok"
+    ],
+    "description": [
+     "read ok"
+    ],
+    "category": [
+     "read ok"
+    ],
+    "image": [
+     "read ok"
+    ],
+    "specs": [
+     "read ok"
+    ],
+    "spec_sheet": [
+     "read ok",
+     "read ok"
+    ],
+    "installation": [
+     "read ok"
+    ],
+    "manual": [
+     "read FAIL no matching HTML value"
+    ],
+    "drawing_cad": [
+     "read FAIL no matching HTML value"
+    ],
+    "catalog": [
+     "read ok"
+    ],
+    "children": [
+     "read ok"
+    ]
+   },
+   "spec_source": {
+    "source": "linked_spec_sheet_unproven",
+    "url": "https://barronltg.com/pdf/phoenix_compact.pdf"
+   },
+   "family": {
+    "kind": "listed",
+    "children": [
+     {
+      "code": "",
+      "url": "PHXCOM-350-120-120-90"
+     },
+     {
+      "code": "",
+      "url": "PHXCOM-350-277-277-90"
+     },
+     {
+      "code": "",
+      "url": "PHXCOM-525-120-120-90"
+     },
+     {
+      "code": "",
+      "url": "PHXCOM-525-120-120-120"
+     },
+     {
+      "code": "",
+      "url": "PHXCOM-525-208-120-90"
+     },
+     {
+      "code": "",
+      "url": "PHXCOM-525-277-277-90"
+     },
+     {
+      "code": "",
+      "url": "PHXCOM-700-120-120-90"
+     },
+     {
+      "code": "",
+      "url": "PHXCOM-700-208-120-90"
+     },
+     {
+      "code": "",
+      "url": "PHXCOM-700-208-120-120"
+     },
+     {
+      "code": "",
+      "url": "PHXCOM-700-277-277-90"
+     },
+     {
+      "code": "",
+      "url": "PHXCOM-750-120-120-90"
+     },
+     {
+      "code": "",
+      "url": "PHXCOM-750-120-120-120"
+     },
+     {
+      "code": "",
+      "url": "PHXCOM-750-277-120-90"
+     },
+     {
+      "code": "",
+      "url": "PHXCOM-750-277-120/277-90"
+     },
+     {
+      "code": "",
+      "url": "PHXCOM-750-277-277-90"
+     },
+     {
+      "code": "",
+      "url": "PHXCOM-875-120-120-90"
+     },
+     {
+      "code": "",
+      "url": "PHXCOM-875-277-277-90"
+     },
+     {
+      "code": "",
+      "url": "PHXCOM-1050-120-120-90"
+     },
+     {
+      "code": "",
+      "url": "PHXCOM-1050-120-120/277-90"
+     },
+     {
+      "code": "",
+      "url": "PHXCOM-1050-120-277-90"
+     },
+     {
+      "code": "",
+      "url": "PHXCOM-1050-208-120-90"
+     },
+     {
+      "code": "",
+      "url": "PHXCOM-1050-277-120/277-90"
+     },
+     {
+      "code": "",
+      "url": "PHXCOM-1050-277-277-90"
+     },
+     {
+      "code": "",
+      "url": "PHXCOM-1400-120-120-90"
+     },
+     {
+      "code": "",
+      "url": "PHXCOM-1400-120-120-120"
+     },
+     {
+      "code": "",
+      "url": "PHXCOM-1400-120-120/277-90"
+     },
+     {
+      "code": "",
+      "url": "PHXCOM-1400-208-120-90"
+     },
+     {
+      "code": "",
+      "url": "PHXCOM-1400-277-120-90"
+     },
+     {
+      "code": "",
+      "url": "PHXCOM-1400-277-277-90"
+     },
+     {
+      "code": "",
+      "url": "PHXCOM-2000-120-120-90"
+     },
+     {
+      "code": "",
+      "url": "PHXCOM-2000-208-120-90"
+     },
+     {
+      "code": "",
+      "url": "PHXCOM-2000-208-120-180"
+     },
+     {
+      "code": "",
+      "url": "PHXCOM-2000-208-120/240-90"
+     },
+     {
+      "code": "",
+      "url": "PHXCOM-2000-277-120-90"
+     },
+     {
+      "code": "",
+      "url": "PHXCOM-2000-277-120/277-90"
+     },
+     {
+      "code": "",
+      "url": "PHXCOM-2000-277-277-90"
+     },
+     {
+      "code": "",
+      "url": "PHXCOM-2000-277-277-120"
+     },
+     {
+      "code": "",
+      "url": "PHXCOM-2000-480-480-90"
+     }
+    ]
+   }
+  },
+  {
+   "url": "https://barronltg.com/detail.php?product=TRITONLED-Series-TRL-Triton-Weatherproof-Die-cast&id=49",
+   "variant": "series_with_part_numbers",
+   "children_kind": "listed",
+   "fields": {
+    "sku": [
+     "TRITONLED"
+    ],
+    "name": [
+     "TRL Triton Weatherproof Die-cast Series"
+    ],
+    "description": [
+     "The Triton LED Series is an indoor or outdoor, die-cast, architectural, high-performance LED fixture designed to work in emergency lighting and..."
+    ],
+    "category": [
+     "Emergency Lighting"
+    ],
+    "image": [
+     "https://barronltg.com/img/products/TRITONLED_1_lg.jpg"
+    ],
+    "specs": [
+     "Contemporary, low-profile, streamlined, die-cast aluminum housing",
+     "UL 94 5VA flame-retardant polycarbonate components",
+     "UV-stabilized, vandal-resistant, polycarbonate lens",
+     "UL Listed 90 minute emergency run time, 24 hour recharge time",
+     "Standard finishes: bronze, silver, white, black",
+     "120/277V Dual primary, 60Hz input"
+    ],
+    "spec_sheet": [
+     "https://barronltg.com/pdf/triton_led.pdf"
+    ],
+    "installation": [
+     "https://barronltg.com/pdf/trl_inst.pdf"
+    ],
+    "manual": [],
+    "drawing_cad": [
+     "https://barronltg.com/ies/TRL-ACEM.IES "
+    ],
+    "catalog": [],
+    "children": [
+     "TRL-ACEM-BL",
+     "TRL-ACEM-BL-CL",
+     "TRL-ACEM-BR",
+     "TRL-ACEM-BR-CL",
+     "TRL-ACEM-SA",
+     "TRL-ACEM-SA-CL",
+     "TRL-ACEM-WH",
+     "TRL-ACEM-WH-CL"
+    ]
+   },
+   "trace": {
+    "sku": [
+     "read ok"
+    ],
+    "name": [
+     "read ok"
+    ],
+    "description": [
+     "read ok"
+    ],
+    "category": [
+     "read ok"
+    ],
+    "image": [
+     "read ok"
+    ],
+    "specs": [
+     "read ok"
+    ],
+    "spec_sheet": [
+     "read ok",
+     "read ok"
+    ],
+    "installation": [
+     "read ok"
+    ],
+    "manual": [
+     "read FAIL no matching HTML value"
+    ],
+    "drawing_cad": [
+     "read ok"
+    ],
+    "catalog": [
+     "read FAIL no matching HTML value"
+    ],
+    "children": [
+     "read ok"
+    ]
+   },
+   "spec_source": {
+    "source": "linked_spec_sheet_unproven",
+    "url": "https://barronltg.com/pdf/triton_led.pdf"
+   },
+   "family": {
+    "kind": "listed",
+    "children": [
+     {
+      "code": "",
+      "url": "TRL-ACEM-BL"
+     },
+     {
+      "code": "",
+      "url": "TRL-ACEM-BL-CL"
+     },
+     {
+      "code": "",
+      "url": "TRL-ACEM-BR"
+     },
+     {
+      "code": "",
+      "url": "TRL-ACEM-BR-CL"
+     },
+     {
+      "code": "",
+      "url": "TRL-ACEM-SA"
+     },
+     {
+      "code": "",
+      "url": "TRL-ACEM-SA-CL"
+     },
+     {
+      "code": "",
+      "url": "TRL-ACEM-WH"
+     },
+     {
+      "code": "",
+      "url": "TRL-ACEM-WH-CL"
+     }
+    ]
+   }
+  },
+  {
+   "url": "https://barronltg.com/detail.php?product=PHOENIX-PLUS-4-7-21&id=302",
+   "variant": "series_with_part_numbers",
+   "children_kind": "listed",
+   "fields": {
+    "sku": [
+     "PHOENIX_PLUS_4.7-21"
+    ],
+    "name": [
+     "Phoenix Plus Series Single Phase, Indoor Online Emergency Lighting Inverter 4.7 to 21.0KW"
+    ],
+    "description": [
+     "The Phoenix Plus is a freestanding, single-phase, online, double-conversion, Solid-state inverter system utilizing patented DSP/PWM technology. The..."
+    ],
+    "category": [
+     "Inverters"
+    ],
+    "image": [
+     "https://barronltg.com/img/products/phx_plus_1_lg.jpg"
+    ],
+    "specs": [
+     "Input Voltage: 120, 208, 240, 277 or 480VAC",
+     "Output Voltage: 120, 277, 480, 120/240 or 120/277VAC",
+     "Recharge Current: Conforms to UL 924 standards",
+     "External Battery: Provision for hardware connection of external battery cabinets or DC source",
+     "Efficiency: ≥92% at 100% linear load",
+     "Complies with the Buy American Act (Level 3) and Build America Buy America requirements"
+    ],
+    "spec_sheet": [
+     "https://barronltg.com/pdf/phoenix_plus.pdf"
+    ],
+    "installation": [
+     "https://barronltg.com/pdf/inverter_factory_installed_accessories.pdf"
+    ],
+    "manual": [],
+    "drawing_cad": [],
+    "catalog": [
+     "https://barronltg.com/pdf/literature/inverter_sell_sheet.pdf"
+    ],
+    "children": [
+     "PHXPLUS-4.7-120-120-90",
+     "PHXPLUS-4.7-208-120-90",
+     "PHXPLUS-4.7-277-277-90",
+     "PHXPLUS-5.25-120-120-90",
+     "PHXPLUS-5.25-208-120-90",
+     "PHXPLUS-5.25-277-277-90",
+     "PHXPLUS-5.25-480-277-90",
+     "PHXPLUS-7.0-120-120-90",
+     "PHXPLUS-7.0-208-120-90",
+     "PHXPLUS-7.0-277-277-90",
+     "PHXPLUS-8.0-120-120-90",
+     "PHXPLUS-8.0-208-120-90",
+     "PHXPLUS-8.0-277-277-90",
+     "PHXPLUS-8.0-480-277-90",
+     "PHXPLUS-10.0-120-120-90",
+     "PHXPLUS-10.0-208-120-90",
+     "PHXPLUS-10.0-277-120-90",
+     "PHXPLUS-10.0-277-277-90",
+     "PHXPLUS-10.0-277-277-120",
+     "PHXPLUS-10.0-480-277-90",
+     "PHXPLUS-12.0-120-120-90",
+     "PHXPLUS-12.0-277-277-90",
+     "PHXPLUS-14.0-277-277-90",
+     "PHXPLUS-18.0-277-120-90"
+    ]
+   },
+   "trace": {
+    "sku": [
+     "read ok"
+    ],
+    "name": [
+     "read ok"
+    ],
+    "description": [
+     "read ok"
+    ],
+    "category": [
+     "read ok"
+    ],
+    "image": [
+     "read ok"
+    ],
+    "specs": [
+     "read ok"
+    ],
+    "spec_sheet": [
+     "read ok",
+     "read ok"
+    ],
+    "installation": [
+     "read ok"
+    ],
+    "manual": [
+     "read FAIL no matching HTML value"
+    ],
+    "drawing_cad": [
+     "read FAIL no matching HTML value"
+    ],
+    "catalog": [
+     "read ok"
+    ],
+    "children": [
+     "read ok"
+    ]
+   },
+   "spec_source": {
+    "source": "linked_spec_sheet_unproven",
+    "url": "https://barronltg.com/pdf/phoenix_plus.pdf"
+   },
+   "family": {
+    "kind": "listed",
+    "children": [
+     {
+      "code": "",
+      "url": "PHXPLUS-4.7-120-120-90"
+     },
+     {
+      "code": "",
+      "url": "PHXPLUS-4.7-208-120-90"
+     },
+     {
+      "code": "",
+      "url": "PHXPLUS-4.7-277-277-90"
+     },
+     {
+      "code": "",
+      "url": "PHXPLUS-5.25-120-120-90"
+     },
+     {
+      "code": "",
+      "url": "PHXPLUS-5.25-208-120-90"
+     },
+     {
+      "code": "",
+      "url": "PHXPLUS-5.25-277-277-90"
+     },
+     {
+      "code": "",
+      "url": "PHXPLUS-5.25-480-277-90"
+     },
+     {
+      "code": "",
+      "url": "PHXPLUS-7.0-120-120-90"
+     },
+     {
+      "code": "",
+      "url": "PHXPLUS-7.0-208-120-90"
+     },
+     {
+      "code": "",
+      "url": "PHXPLUS-7.0-277-277-90"
+     },
+     {
+      "code": "",
+      "url": "PHXPLUS-8.0-120-120-90"
+     },
+     {
+      "code": "",
+      "url": "PHXPLUS-8.0-208-120-90"
+     },
+     {
+      "code": "",
+      "url": "PHXPLUS-8.0-277-277-90"
+     },
+     {
+      "code": "",
+      "url": "PHXPLUS-8.0-480-277-90"
+     },
+     {
+      "code": "",
+      "url": "PHXPLUS-10.0-120-120-90"
+     },
+     {
+      "code": "",
+      "url": "PHXPLUS-10.0-208-120-90"
+     },
+     {
+      "code": "",
+      "url": "PHXPLUS-10.0-277-120-90"
+     },
+     {
+      "code": "",
+      "url": "PHXPLUS-10.0-277-277-90"
+     },
+     {
+      "code": "",
+      "url": "PHXPLUS-10.0-277-277-120"
+     },
+     {
+      "code": "",
+      "url": "PHXPLUS-10.0-480-277-90"
+     },
+     {
+      "code": "",
+      "url": "PHXPLUS-12.0-120-120-90"
+     },
+     {
+      "code": "",
+      "url": "PHXPLUS-12.0-277-277-90"
+     },
+     {
+      "code": "",
+      "url": "PHXPLUS-14.0-277-277-90"
+     },
+     {
+      "code": "",
+      "url": "PHXPLUS-18.0-277-120-90"
+     }
+    ]
+   }
+  },
+  {
+   "url": "https://barronltg.com/detail.php?product=SSF-LE-Series-LED-Linear-Stairwell-Fixture-with-Integral-Bluetooth-Controls&id=477",
+   "variant": "series_with_part_numbers",
+   "children_kind": "listed",
+   "fields": {
+    "sku": [
+     "SSF-LE"
+    ],
+    "name": [
+     "SSF-LE Series  LED Linear Stairwell Fixture with Integral Bluetooth Controls"
+    ],
+    "description": [
+     "The SSF-LE LED Linear Stairwell Series features a sleek yet robust construction with an IK08 impact-tested steel housing, vandal-proof hardware and..."
+    ],
+    "category": [
+     "Indoor"
+    ],
+    "image": [
+     "https://barronltg.com/img/products/ssf-le_1_1_lg.jpg"
+    ],
+    "specs": [
+     "Durable 4-3/8” width, 22-gauge steel enclosure in a white powder coated finish, IK08 impact tested, 4’ length",
+     "Vandal-resistant Pin-In Torx hardware",
+     "Flanged housing ends secure the lens in place",
+     "Several knockouts across the bottom of the housing and the two ends",
+     "All visible hardware in a white finish to match enclosure",
+     "UV-stabilized frosted polycarbonate lens offering an even, diffused light",
+     "Provides a range of lumen packages by simply selecting the wattage desired for your application; 4’ unit – wattage tunable up to 40W (up to 5,320 lumens) through the LiteLogic app",
+     "Significant energy savings compared to traditional light sources with up to 130 LPW",
+     "Color tunable between 3000K and 4000K CCT via the LiteLogic app",
+     "L70 >100,000 hours",
+     "CRI ≥80",
+     "For ceiling or wall surface mount installation",
+     "Several knockouts behind the enclosure and on both ends for flexibility in mounting",
+     "Remove one end cap to slide and snap out the lens for easy access to inside the fixture",
+     "Clips inside the fixture provide simple access for wiring and installation",
+     "Not suitable for installation in T-bar ceilings without field mounting modifications to be determined by installer",
+     "Includes security cable to hold led tray in place during installation",
+     "Includes quick connect on leads for easy easy wiring",
+     "Class 2 power supply, 120 to 277VAC, 50/60Hz",
+     "0-10V dimming driver, 1-100% flicker-free dimming",
+     "12V auxiliary output from the driver",
+     "4KV driver protection",
+     "All units are provided with an integral bluetooth microwave sensor, centered behind the lens. Sensor allows for 2 or 3 step - level dimming and has optional daylight harvesting capabilities. Settings can be adjusted via the LiteLogic app. See sensor details for default sensor settings.",
+     "Sensor can easily be disabled for on/off fixture operation",
+     "Integral battery Backup (BB option) offers 875 lumens and over 90 minutes of emergency powered illumination for path of egress. Rated for ambient temperatures of 0°C to 40°C (32°F to 104°F)",
+     "cETLus Listed for Damp Locations",
+     "Operating temperatures: -20°C to 40°C (-40°F to 104°F)",
+     "DesignLights Consortium® (DLC) Qualified (consult QPL for qualified models)",
+     "Five Year Warranty (Terms and Conditions Apply)"
+    ],
+    "spec_sheet": [
+     "https://barronltg.com/pdf/ssf-le.pdf"
+    ],
+    "installation": [
+     "https://barronltg.com/pdf/ssf_inst.pdf"
+    ],
+    "manual": [],
+    "drawing_cad": [
+     "https://barronltg.com/ies/SSF-4-CP-3K-40W.IES ",
+     "https://barronltg.com/ies/SSF-4-CP-4K-40W.IES "
+    ],
+    "catalog": [
+     "https://barronltg.com/pdf/literature/ssf-le-sell-sheet.pdf"
+    ],
+    "children": [
+     "SSF-4-CP-BB-LE",
+     "SSF-4-CP-LE"
+    ]
+   },
+   "trace": {
+    "sku": [
+     "read ok"
+    ],
+    "name": [
+     "read ok"
+    ],
+    "description": [
+     "read ok"
+    ],
+    "category": [
+     "read ok"
+    ],
+    "image": [
+     "read ok"
+    ],
+    "specs": [
+     "read ok"
+    ],
+    "spec_sheet": [
+     "read ok",
+     "read ok"
+    ],
+    "installation": [
+     "read ok"
+    ],
+    "manual": [
+     "read FAIL no matching HTML value"
+    ],
+    "drawing_cad": [
+     "read ok"
+    ],
+    "catalog": [
+     "read ok"
+    ],
+    "children": [
+     "read ok"
+    ]
+   },
+   "spec_source": {
+    "source": "linked_spec_sheet_unproven",
+    "url": "https://barronltg.com/pdf/ssf-le.pdf"
+   },
+   "family": {
+    "kind": "listed",
+    "children": [
+     {
+      "code": "",
+      "url": "SSF-4-CP-BB-LE"
+     },
+     {
+      "code": "",
+      "url": "SSF-4-CP-LE"
+     }
+    ]
+   }
+  },
+  {
+   "url": "https://barronltg.com/detail.php?product=WPX-G3-Series-Weatherproof-Thermoplastic-LED-Exit-with-GUARDIAN-G3&id=427",
+   "variant": "series_with_part_numbers",
+   "children_kind": "listed",
+   "fields": {
+    "sku": [
+     "WPX-G3"
+    ],
+    "name": [
+     "WPX-G3 Series  Weatherproof Thermoplastic LED Exit with GUARDIAN G3"
+    ],
+    "description": [
+     "The WPX-G3 is an exceptional blend of style and economy for any application. A fully-gasketed lens and housing enable the WPX-G3 to perform well in..."
+    ],
+    "category": [
+     "Specification"
+    ],
+    "image": [
+     "https://barronltg.com/img/products/wpx-g3_1_lg.jpg"
+    ],
+    "specs": [
+     "Includes GUARDIAN G3 self-test/self-diagnostics with remote monitoring and reporting",
+     "UL 924 Listed for Wet Location applications in extreme conditions",
+     "Impact-resistant, polycarbonate shield offers extreme protection",
+     "One piece molded weatherproof silicone gasket",
+     "Cold Locations allows for temperatures ranging from -25°C to 50°C (-13°F to 122°F)",
+     "California Energy Commission (CEC) Compliant",
+     "Constant, uniform illumination by long-life, high intensity, red or green LEDs",
+     "Rugged, injection-molded UL 94 5VA flame retardant, high-temperature thermoplastic housing",
+     "120/277VAC Dual primary, 60Hz input",
+     "Maintenance-free NiCad battery",
+     "Ceiling, wall or end mount"
+    ],
+    "spec_sheet": [
+     "https://barronltg.com/pdf/wpx-g3.pdf"
+    ],
+    "installation": [
+     "https://barronltg.com/pdf/wpx-g3_inst.pdf"
+    ],
+    "manual": [
+     "https://barronltg.com/pdf/guardian-g3_software_manual.pdf"
+    ],
+    "drawing_cad": [],
+    "catalog": [
+     "https://barronltg.com/pdf/literature/guardian-g3_brochure.pdf"
+    ],
+    "children": [
+     "WPX-G-1-WB-BL-G3",
+     "WPX-G-1-WB-BL-G3-IH",
+     "WPX-G-1-WB-BL-G3PRO",
+     "WPX-G-1-WB-BL-G3PRO-IH",
+     "WPX-G-1-WB-WH-G3",
+     "WPX-G-1-WB-WH-G3-IH",
+     "WPX-G-1-WB-WH-G3PRO",
+     "WPX-G-1-WB-WH-G3PRO-IH",
+     "WPX-G-U-WB-BL-G3",
+     "WPX-G-U-WB-BL-G3-IH",
+     "WPX-G-U-WB-BL-G3PRO",
+     "WPX-G-U-WB-BL-G3PRO-IH",
+     "WPX-G-U-WB-WH-G3",
+     "WPX-G-U-WB-WH-G3-IH",
+     "WPX-G-U-WB-WH-G3PRO",
+     "WPX-G-U-WB-WH-G3PRO-IH",
+     "WPX-R-1-WB-BL-G3",
+     "WPX-R-1-WB-BL-G3-IH",
+     "WPX-R-1-WB-BL-G3PRO",
+     "WPX-R-1-WB-BL-G3PRO-IH",
+     "WPX-R-1-WB-WH-G3",
+     "WPX-R-1-WB-WH-G3-IH",
+     "WPX-R-1-WB-WH-G3PRO",
+     "WPX-R-1-WB-WH-G3PRO-IH",
+     "WPX-R-U-WB-BL-G3",
+     "WPX-R-U-WB-BL-G3-IH",
+     "WPX-R-U-WB-BL-G3PRO",
+     "WPX-R-U-WB-BL-G3PRO-IH",
+     "WPX-R-U-WB-WH-G3",
+     "WPX-R-U-WB-WH-G3-IH",
+     "WPX-R-U-WB-WH-G3PRO",
+     "WPX-R-U-WB-WH-G3PRO-IH"
+    ]
+   },
+   "trace": {
+    "sku": [
+     "read ok"
+    ],
+    "name": [
+     "read ok"
+    ],
+    "description": [
+     "read ok"
+    ],
+    "category": [
+     "read ok"
+    ],
+    "image": [
+     "read ok"
+    ],
+    "specs": [
+     "read ok"
+    ],
+    "spec_sheet": [
+     "read ok",
+     "read ok"
+    ],
+    "installation": [
+     "read ok"
+    ],
+    "manual": [
+     "read ok"
+    ],
+    "drawing_cad": [
+     "read FAIL no matching HTML value"
+    ],
+    "catalog": [
+     "read ok"
+    ],
+    "children": [
+     "read ok"
+    ]
+   },
+   "spec_source": {
+    "source": "linked_spec_sheet_unproven",
+    "url": "https://barronltg.com/pdf/wpx-g3.pdf"
+   },
+   "family": {
+    "kind": "listed",
+    "children": [
+     {
+      "code": "",
+      "url": "WPX-G-1-WB-BL-G3"
+     },
+     {
+      "code": "",
+      "url": "WPX-G-1-WB-BL-G3-IH"
+     },
+     {
+      "code": "",
+      "url": "WPX-G-1-WB-BL-G3PRO"
+     },
+     {
+      "code": "",
+      "url": "WPX-G-1-WB-BL-G3PRO-IH"
+     },
+     {
+      "code": "",
+      "url": "WPX-G-1-WB-WH-G3"
+     },
+     {
+      "code": "",
+      "url": "WPX-G-1-WB-WH-G3-IH"
+     },
+     {
+      "code": "",
+      "url": "WPX-G-1-WB-WH-G3PRO"
+     },
+     {
+      "code": "",
+      "url": "WPX-G-1-WB-WH-G3PRO-IH"
+     },
+     {
+      "code": "",
+      "url": "WPX-G-U-WB-BL-G3"
+     },
+     {
+      "code": "",
+      "url": "WPX-G-U-WB-BL-G3-IH"
+     },
+     {
+      "code": "",
+      "url": "WPX-G-U-WB-BL-G3PRO"
+     },
+     {
+      "code": "",
+      "url": "WPX-G-U-WB-BL-G3PRO-IH"
+     },
+     {
+      "code": "",
+      "url": "WPX-G-U-WB-WH-G3"
+     },
+     {
+      "code": "",
+      "url": "WPX-G-U-WB-WH-G3-IH"
+     },
+     {
+      "code": "",
+      "url": "WPX-G-U-WB-WH-G3PRO"
+     },
+     {
+      "code": "",
+      "url": "WPX-G-U-WB-WH-G3PRO-IH"
+     },
+     {
+      "code": "",
+      "url": "WPX-R-1-WB-BL-G3"
+     },
+     {
+      "code": "",
+      "url": "WPX-R-1-WB-BL-G3-IH"
+     },
+     {
+      "code": "",
+      "url": "WPX-R-1-WB-BL-G3PRO"
+     },
+     {
+      "code": "",
+      "url": "WPX-R-1-WB-BL-G3PRO-IH"
+     },
+     {
+      "code": "",
+      "url": "WPX-R-1-WB-WH-G3"
+     },
+     {
+      "code": "",
+      "url": "WPX-R-1-WB-WH-G3-IH"
+     },
+     {
+      "code": "",
+      "url": "WPX-R-1-WB-WH-G3PRO"
+     },
+     {
+      "code": "",
+      "url": "WPX-R-1-WB-WH-G3PRO-IH"
+     },
+     {
+      "code": "",
+      "url": "WPX-R-U-WB-BL-G3"
+     },
+     {
+      "code": "",
+      "url": "WPX-R-U-WB-BL-G3-IH"
+     },
+     {
+      "code": "",
+      "url": "WPX-R-U-WB-BL-G3PRO"
+     },
+     {
+      "code": "",
+      "url": "WPX-R-U-WB-BL-G3PRO-IH"
+     },
+     {
+      "code": "",
+      "url": "WPX-R-U-WB-WH-G3"
+     },
+     {
+      "code": "",
+      "url": "WPX-R-U-WB-WH-G3-IH"
+     },
+     {
+      "code": "",
+      "url": "WPX-R-U-WB-WH-G3PRO"
+     },
+     {
+      "code": "",
+      "url": "WPX-R-U-WB-WH-G3PRO-IH"
+     }
+    ]
+   }
+  },
+  {
+   "url": "https://barronltg.com/detail.php?product=FPR4-Series-4-Ultra-Thin-Recessed-LED-Downlight&id=462",
+   "variant": "series_with_part_numbers",
+   "children_kind": "listed",
+   "fields": {
+    "sku": [
+     "FPR4"
+    ],
+    "name": [
+     "FPR4 Series 4\" Ultra-Thin Recessed LED Downlight"
+    ],
+    "description": [
+     "The FPR4 Series 4” Ultra-Thin Recessed LED Downlight is a sleek and slim, canless downlight solution that is a perfect fit for both new..."
+    ],
+    "category": [
+     "Indoor"
+    ],
+    "image": [
+     "https://barronltg.com/img/products/fpr4_1_lg.jpg"
+    ],
+    "specs": [
+     "Easy installation with spring-action housing clips",
+     "Compatible with 4.30” ceiling cut-outs",
+     "Slim, canless design, lamp is only .39” thick",
+     "Can be placed horizontally or vertically",
+     "Aluminum housing",
+     "7W Produces up to 600 lumens",
+     "Field-switchable color temperature between 2700K, 3000K, 3500K, 4000K and 5000K CCT",
+     "CRI > 90",
+     "120° Beam angle",
+     "L70 > 100,000hrs",
+     "Triac Dimming",
+     "Saves up to 75% energy compared to incandescent sources",
+     "EN61000-4-5 surge protection (0.5kV)",
+     "Power factor ≥ 0.90 with input",
+     "120VAC, 60Hz",
+     "Operating temperature: -20°C to 45°C (-4°F to 113°F)",
+     "cETLus Listed for Wet Locations",
+     "IC Rated, access above ceiling required (covered ceiling mount only)",
+     "Energy Star certified",
+     "Title 24 JA8 compliant",
+     "Complies with FCC Part 15, class B",
+     "Five year warranty (terms and conditions apply)"
+    ],
+    "spec_sheet": [
+     "https://barronltg.com/pdf/fpr4.pdf"
+    ],
+    "installation": [
+     "https://barronltg.com/pdf/fpr4-6_inst.pdf"
+    ],
+    "manual": [],
+    "drawing_cad": [
+     "https://barronltg.com/ies/FPR4-6L-KFS.IES "
+    ],
+    "catalog": [
+     "https://barronltg.com/pdf/literature/barron_downlight_brochure.pdf"
+    ],
+    "children": [
+     "FPR4-6L-KFS"
+    ]
+   },
+   "trace": {
+    "sku": [
+     "read ok"
+    ],
+    "name": [
+     "read ok"
+    ],
+    "description": [
+     "read ok"
+    ],
+    "category": [
+     "read ok"
+    ],
+    "image": [
+     "read ok"
+    ],
+    "specs": [
+     "read ok"
+    ],
+    "spec_sheet": [
+     "read ok",
+     "read ok"
+    ],
+    "installation": [
+     "read ok"
+    ],
+    "manual": [
+     "read FAIL no matching HTML value"
+    ],
+    "drawing_cad": [
+     "read ok"
+    ],
+    "catalog": [
+     "read ok"
+    ],
+    "children": [
+     "read ok"
+    ]
+   },
+   "spec_source": {
+    "source": "linked_spec_sheet_unproven",
+    "url": "https://barronltg.com/pdf/fpr4.pdf"
+   },
+   "family": {
+    "kind": "listed",
+    "children": [
+     {
+      "code": "",
+      "url": "FPR4-6L-KFS"
+     }
+    ]
+   }
+  }
+ ]
+}

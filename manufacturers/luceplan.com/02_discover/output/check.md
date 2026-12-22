@@ -1,0 +1,1 @@
+pass (product-sitemap 269 = 102 intl + 65 /us/ + 102 /it/ (out); listing /products/ 102 and /us/products/ 65 links = sitemap exactly; /download/ = site-wide catalog form, no product links; 167 lines in lighting-ref-urls.txt)

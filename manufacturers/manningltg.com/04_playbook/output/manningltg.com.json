@@ -1,0 +1,307 @@
+{
+ "site": "https://manningltg.com",
+ "learned": "2026-12-11, manning ICM agent (sample gap-fill), plain HTTP rung 1, shape after barronltg.com playbook. Walk-through of cached HTML: Akron Pendant (DP-800/802), B-718 (Borden), Nuville Sconce (DS-850), Spatialite (Surface Mount) (GS-*), Transitional Pendant (LPI- series), Tudor Gothic Pendant (LPI-660-*), plus the 30-page survey sample.",
+ "navigation": {
+  "start": [
+   "https://manningltg.com/sitemap.xml"
+  ],
+  "product_links": {
+   "do": "read",
+   "css": "loc",
+   "attr": "text",
+   "all": true
+  },
+  "instructions": "sitemap.xml lists every product page as /fixture_show.php?f_desc=<name>. Other links on the site use /show-lighting/fixture/<code>/<name>/ which 301s to fixture_show.php?f_id=<code>&f_desc=<name> (same page). Literature PDFs /sft482/ and project/news .html pages are not products.",
+  "not_products": [
+   "/sft482/",
+   ".html",
+   "/find-lighting/"
+  ]
+ },
+ "variants": [
+  {
+   "name": "family",
+   "match": {
+    "css": ".fixture-accordions > div.col-sm-4 ~ div.col-sm-4 .accordion-hero h2"
+   },
+   "children_kind": "listed",
+   "fields": {
+    "sku": {
+     "steps": [
+      {
+       "do": "read",
+       "css": ".fixture-accordions .accordion-hero h2",
+       "all": true
+      }
+     ],
+     "sku_kind": "model",
+     "instructions": "Section 'Fixtures' lists 2+ model cards; each h2 is a base model code (e.g. Kiosk Round Pendant: 'LP-550', 'LP-552', 'LP-554'). The page has no series code of its own; sku = the listed model codes (children).",
+     "verify": "each code equals a card h2 and appears in the <title> list",
+     "pitfalls": [
+      "image caption code is one configured example"
+     ],
+     "not_available_when": "dead page"
+    },
+    "children": {
+     "steps": [
+      {
+       "do": "read",
+       "css": ".fixture-accordions .accordion-hero h2",
+       "all": true
+      }
+     ],
+     "instructions": "Each model card h2 under 'Fixtures' is one orderable base model sharing this page's spec sheet (e.g. Tudor Gothic Pendant: LPI-660-08, -11, -13, -16, -18). Never build codes from option lists.",
+     "verify": "count equals the number of cards",
+     "pitfalls": [],
+     "not_available_when": "single-model pages (other variant)"
+    },
+    "name": {
+     "steps": [
+      {
+       "do": "read",
+       "css": "h1"
+      }
+     ],
+     "instructions": "Page heading h1 right of the main photo (e.g. 'Akron Pendant', 'Romanesque Sconce (LBI-318)', 'B-718'). Borden collection pages use the model code as the name.",
+     "verify": "equals the h1 and the name in the <title> after 'Manning Lighting'",
+     "pitfalls": [
+      "some names carry a code or series in parentheses: keep as printed"
+     ],
+     "not_available_when": "dead page: empty shell with no h1 (e.g. Orbx DP-770)"
+    },
+    "description": {
+     "steps": [
+      {
+       "do": "read",
+       "css": "p.fixtureDesc"
+      }
+     ],
+     "instructions": "Paragraph under the 'Tags:' line (p.fixtureDesc).",
+     "verify": "prose about this fixture",
+     "pitfalls": [],
+     "not_available_when": "never seen"
+    },
+    "category": {
+     "steps": [
+      {
+       "do": "read",
+       "css": "h4 a[href*='/category-tag/']",
+       "all": true
+      }
+     ],
+     "instructions": "Line 'Tags:' under the h1: links to /find-lighting/category-tag/... (e.g. 'classic', 'LED', 'Borden'). These are style/collection tags; the site has no category breadcrumb (breadcrumb is 'Home » Find Lighting » <name>'). Product type (Pendant, Sconce, Ceiling) is only in the name.",
+     "verify": "tag links under the h1, not the Find Lighting menu",
+     "pitfalls": [
+      "the 'Find Lighting' mega-menu (By type/environment/shape) is on every page: site furniture",
+      "breadcrumb has no category level"
+     ],
+     "not_available_when": "page without Tags line"
+    },
+    "image": {
+     "steps": [
+      {
+       "do": "read",
+       "css": "figure figcaption a[href*='/product_imgs/hi-res/']",
+       "attr": "href"
+      }
+     ],
+     "instructions": "Under the main photo the caption '<example code> — download hi-res image' links /product_imgs/hi-res/<code>_1.jpg. Take that link (do not open it).",
+     "verify": "URL under /product_imgs/hi-res/",
+     "pitfalls": [
+      "/product_imgs/WebFinishes/*.jpg are finish swatches",
+      "/image_resize.php?...img=... are resized copies of the same file",
+      "/product_imgs/icon/*.svg are model outline icons"
+     ],
+     "not_available_when": "never seen on live pages"
+    },
+    "specs": {
+     "steps": [
+      {
+       "do": "read",
+       "css": ".fixture-accordions .accordion-hero",
+       "all": true
+      }
+     ],
+     "instructions": "Section 'Fixtures': one card per model: h2 code, dimensions line (Dia/W x H, OAH or Ext), accordion panels 'LED' and/or 'Non-LED Lamps' (lumens, wattage, CCT, CRI, L70, dimming options D0/D1/D2) and 'IES & BIM Downloads'. Read each card's text. Below the cards: 'Finishes' (finish codes) and construction notes (MOUNTING, CIRCUITS, 'ETL listed to UL standards ...').",
+     "verify": "each card starts with a model code and has dimensions",
+     "pitfalls": [
+      "panels are collapsed in the browser but present in HTML"
+     ],
+     "not_available_when": "never seen"
+    },
+    "spec_sheet": {
+     "steps": [
+      {
+       "do": "read",
+       "css": "a[href^='/spec-sheet/']",
+       "attr": "href",
+       "text": "(?i)spec sheet"
+      }
+     ],
+     "instructions": "Green button 'Spec Sheet (PDF)' under the description: href /spec-sheet/<name>/ (the site 301-redirects it to /gen_pdf/spec.php?fixture=<name>, a generated PDF). One sheet per page covering every model card. Record the href; never open it.",
+     "verify": "href starts /spec-sheet/ and names this page's fixture",
+     "pitfalls": [
+      "no .pdf suffix",
+      "one family sheet for all models on the page"
+     ],
+     "not_available_when": "never seen"
+    },
+    "drawing_cad": {
+     "steps": [
+      {
+       "do": "read",
+       "css": ".downloads-panel a[href]",
+       "attr": "href",
+       "all": true
+      }
+     ],
+     "instructions": "Per model card, panel 'IES & BIM Downloads': links under /sft580/ to .ies photometric files ('Photometrics for P30 - Use .9 LLF') and .rfa/.zip Revit files. Record links only.",
+     "verify": "URLs end .ies/.rfa/.zip under /sft580/",
+     "pitfalls": [
+      "relative hrefs 'sft580/x.rfa': resolve against the page"
+     ],
+     "not_available_when": "about 28% of pages have no 'IES & BIM Downloads' panel"
+    }
+   }
+  },
+  {
+   "name": "single",
+   "match": {
+    "css": ".fixture-accordions .accordion-hero h2"
+   },
+   "fields": {
+    "sku": {
+     "steps": [
+      {
+       "do": "read",
+       "css": ".fixture-accordions .accordion-hero h2"
+      }
+     ],
+     "sku_kind": "model",
+     "instructions": "Section 'Fixtures': the single model card's h2 is the base model code (e.g. 'DS-850', 'B-718', 'LBI-318'). Full order codes add finish/lamp/CCT/voltage options (image caption shows one example, e.g. 'DP-802-PT(MSV)-A48-35-UNV-WH'): never build them.",
+     "verify": "equals the h2 in the model card and appears in the <title>",
+     "pitfalls": [
+      "image caption is one configured example, not the sku"
+     ],
+     "not_available_when": "dead page (no Fixtures section)"
+    },
+    "name": {
+     "steps": [
+      {
+       "do": "read",
+       "css": "h1"
+      }
+     ],
+     "instructions": "Page heading h1 right of the main photo (e.g. 'Akron Pendant', 'Romanesque Sconce (LBI-318)', 'B-718'). Borden collection pages use the model code as the name.",
+     "verify": "equals the h1 and the name in the <title> after 'Manning Lighting'",
+     "pitfalls": [
+      "some names carry a code or series in parentheses: keep as printed"
+     ],
+     "not_available_when": "dead page: empty shell with no h1 (e.g. Orbx DP-770)"
+    },
+    "description": {
+     "steps": [
+      {
+       "do": "read",
+       "css": "p.fixtureDesc"
+      }
+     ],
+     "instructions": "Paragraph under the 'Tags:' line (p.fixtureDesc).",
+     "verify": "prose about this fixture",
+     "pitfalls": [],
+     "not_available_when": "never seen"
+    },
+    "category": {
+     "steps": [
+      {
+       "do": "read",
+       "css": "h4 a[href*='/category-tag/']",
+       "all": true
+      }
+     ],
+     "instructions": "Line 'Tags:' under the h1: links to /find-lighting/category-tag/... (e.g. 'classic', 'LED', 'Borden'). These are style/collection tags; the site has no category breadcrumb (breadcrumb is 'Home » Find Lighting » <name>'). Product type (Pendant, Sconce, Ceiling) is only in the name.",
+     "verify": "tag links under the h1, not the Find Lighting menu",
+     "pitfalls": [
+      "the 'Find Lighting' mega-menu (By type/environment/shape) is on every page: site furniture",
+      "breadcrumb has no category level"
+     ],
+     "not_available_when": "page without Tags line"
+    },
+    "image": {
+     "steps": [
+      {
+       "do": "read",
+       "css": "figure figcaption a[href*='/product_imgs/hi-res/']",
+       "attr": "href"
+      }
+     ],
+     "instructions": "Under the main photo the caption '<example code> — download hi-res image' links /product_imgs/hi-res/<code>_1.jpg. Take that link (do not open it).",
+     "verify": "URL under /product_imgs/hi-res/",
+     "pitfalls": [
+      "/product_imgs/WebFinishes/*.jpg are finish swatches",
+      "/image_resize.php?...img=... are resized copies of the same file",
+      "/product_imgs/icon/*.svg are model outline icons"
+     ],
+     "not_available_when": "never seen on live pages"
+    },
+    "specs": {
+     "steps": [
+      {
+       "do": "read",
+       "css": ".fixture-accordions .accordion-hero",
+       "all": true
+      }
+     ],
+     "instructions": "Section 'Fixtures': one card per model: h2 code, dimensions line (Dia/W x H, OAH or Ext), accordion panels 'LED' and/or 'Non-LED Lamps' (lumens, wattage, CCT, CRI, L70, dimming options D0/D1/D2) and 'IES & BIM Downloads'. Read each card's text. Below the cards: 'Finishes' (finish codes) and construction notes (MOUNTING, CIRCUITS, 'ETL listed to UL standards ...').",
+     "verify": "each card starts with a model code and has dimensions",
+     "pitfalls": [
+      "panels are collapsed in the browser but present in HTML"
+     ],
+     "not_available_when": "never seen"
+    },
+    "spec_sheet": {
+     "steps": [
+      {
+       "do": "read",
+       "css": "a[href^='/spec-sheet/']",
+       "attr": "href",
+       "text": "(?i)spec sheet"
+      }
+     ],
+     "instructions": "Green button 'Spec Sheet (PDF)' under the description: href /spec-sheet/<name>/ (the site 301-redirects it to /gen_pdf/spec.php?fixture=<name>, a generated PDF). One sheet per page covering every model card. Record the href; never open it.",
+     "verify": "href starts /spec-sheet/ and names this page's fixture",
+     "pitfalls": [
+      "no .pdf suffix",
+      "one family sheet for all models on the page"
+     ],
+     "not_available_when": "never seen"
+    },
+    "drawing_cad": {
+     "steps": [
+      {
+       "do": "read",
+       "css": ".downloads-panel a[href]",
+       "attr": "href",
+       "all": true
+      }
+     ],
+     "instructions": "Per model card, panel 'IES & BIM Downloads': links under /sft580/ to .ies photometric files ('Photometrics for P30 - Use .9 LLF') and .rfa/.zip Revit files. Record links only.",
+     "verify": "URLs end .ies/.rfa/.zip under /sft580/",
+     "pitfalls": [
+      "relative hrefs 'sft580/x.rfa': resolve against the page"
+     ],
+     "not_available_when": "about 28% of pages have no 'IES & BIM Downloads' panel"
+    }
+   }
+  }
+ ],
+ "not_published": {
+  "installation": "no installation documents on product pages (0/50 surveyed)",
+  "catalog": "full catalogs only on Literature Rack (/sft482/), not per product",
+  "manual": "none",
+  "certificate": "text only: 'ETL listed to UL standards ...'",
+  "sds": "none",
+  "lifecycle": "not stated",
+  "etim": "not on site"
+ }
+}

@@ -1,0 +1,357 @@
+{
+ "site": "https://www.creelighting.com",
+ "pages": 10,
+ "unmatched_pages": [],
+ "variants": {
+  "family": {
+   "pages": 3,
+   "fields": {
+    "sku": "3/3",
+    "name": "3/3",
+    "description": "3/3",
+    "category": "3/3",
+    "image": "3/3",
+    "ordering_matrix": "3/3",
+    "spec_sheet": "3/3",
+    "installation": "0/3",
+    "ies_design": "0/3",
+    "technical": "0/3",
+    "warranty": "0/3",
+    "literature": "0/3",
+    "certifications": "0/3"
+   }
+  },
+  "single_part": {
+   "pages": 6,
+   "fields": {
+    "sku": "6/6",
+    "name": "6/6",
+    "description": "6/6",
+    "category": "6/6",
+    "image": "4/6",
+    "spec_sheet": "3/6",
+    "installation": "4/6",
+    "ies_design": "0/6",
+    "technical": "0/6",
+    "warranty": "0/6",
+    "literature": "0/6"
+   }
+  },
+  "luminaire_no_matrix": {
+   "pages": 1,
+   "fields": {
+    "name": "1/1",
+    "description": "1/1",
+    "category": "1/1",
+    "image": "1/1",
+    "spec_sheet": "1/1",
+    "installation": "0/1",
+    "ies_design": "0/1",
+    "technical": "0/1",
+    "warranty": "0/1",
+    "literature": "0/1"
+   }
+  }
+ },
+ "failing": {
+  "family.installation": [
+   {
+    "page": "https://www.creelighting.com/products/indoor/high-bay-low-bay/kbl-series/",
+    "trace": [
+     "read FAIL no matching HTML value"
+    ]
+   },
+   {
+    "page": "https://www.creelighting.com/products/outdoor/bollards-and-pathway/osq-series-3/",
+    "trace": [
+     "read FAIL no matching HTML value"
+    ]
+   },
+   {
+    "page": "https://www.creelighting.com/products/indoor/retrofit-downlights/crt-series/",
+    "trace": [
+     "read FAIL no matching HTML value"
+    ]
+   }
+  ],
+  "family.ies_design": [
+   {
+    "page": "https://www.creelighting.com/products/indoor/high-bay-low-bay/kbl-series/",
+    "trace": [
+     "read FAIL no matching HTML value"
+    ]
+   },
+   {
+    "page": "https://www.creelighting.com/products/outdoor/bollards-and-pathway/osq-series-3/",
+    "trace": [
+     "read FAIL no matching HTML value"
+    ]
+   },
+   {
+    "page": "https://www.creelighting.com/products/indoor/retrofit-downlights/crt-series/",
+    "trace": [
+     "read FAIL no matching HTML value"
+    ]
+   }
+  ],
+  "family.technical": [
+   {
+    "page": "https://www.creelighting.com/products/indoor/high-bay-low-bay/kbl-series/",
+    "trace": [
+     "read FAIL no matching HTML value"
+    ]
+   },
+   {
+    "page": "https://www.creelighting.com/products/outdoor/bollards-and-pathway/osq-series-3/",
+    "trace": [
+     "read FAIL no matching HTML value"
+    ]
+   },
+   {
+    "page": "https://www.creelighting.com/products/indoor/retrofit-downlights/crt-series/",
+    "trace": [
+     "read FAIL no matching HTML value"
+    ]
+   }
+  ],
+  "family.warranty": [
+   {
+    "page": "https://www.creelighting.com/products/indoor/high-bay-low-bay/kbl-series/",
+    "trace": [
+     "read FAIL no matching HTML value"
+    ]
+   },
+   {
+    "page": "https://www.creelighting.com/products/outdoor/bollards-and-pathway/osq-series-3/",
+    "trace": [
+     "read FAIL no matching HTML value"
+    ]
+   },
+   {
+    "page": "https://www.creelighting.com/products/indoor/retrofit-downlights/crt-series/",
+    "trace": [
+     "read FAIL no matching HTML value"
+    ]
+   }
+  ],
+  "family.literature": [
+   {
+    "page": "https://www.creelighting.com/products/indoor/high-bay-low-bay/kbl-series/",
+    "trace": [
+     "read FAIL no matching HTML value"
+    ]
+   },
+   {
+    "page": "https://www.creelighting.com/products/outdoor/bollards-and-pathway/osq-series-3/",
+    "trace": [
+     "read FAIL no matching HTML value"
+    ]
+   },
+   {
+    "page": "https://www.creelighting.com/products/indoor/retrofit-downlights/crt-series/",
+    "trace": [
+     "read FAIL no matching HTML value"
+    ]
+   }
+  ],
+  "family.certifications": [
+   {
+    "page": "https://www.creelighting.com/products/indoor/high-bay-low-bay/kbl-series/",
+    "trace": [
+     "read FAIL no matching HTML value"
+    ]
+   },
+   {
+    "page": "https://www.creelighting.com/products/outdoor/bollards-and-pathway/osq-series-3/",
+    "trace": [
+     "read FAIL no matching HTML value"
+    ]
+   },
+   {
+    "page": "https://www.creelighting.com/products/indoor/retrofit-downlights/crt-series/",
+    "trace": [
+     "read FAIL no matching HTML value"
+    ]
+   }
+  ],
+  "single_part.installation": [
+   {
+    "page": "https://www.creelighting.com/products/outdoor/accessories-outdoor/pt-2h-180/",
+    "trace": [
+     "read FAIL no matching HTML value"
+    ]
+   },
+   {
+    "page": "https://www.creelighting.com/products/indoor/accessories/wg-ap/",
+    "trace": [
+     "read FAIL no matching HTML value"
+    ]
+   }
+  ],
+  "single_part.ies_design": [
+   {
+    "page": "https://www.creelighting.com/products/outdoor/accessories-outdoor/pt-2h-180/",
+    "trace": [
+     "read FAIL no matching HTML value"
+    ]
+   },
+   {
+    "page": "https://www.creelighting.com/products/indoor/accessories/wg-ap/",
+    "trace": [
+     "read FAIL no matching HTML value"
+    ]
+   },
+   {
+    "page": "https://www.creelighting.com/products/indoor/accessories/kr6ts/",
+    "trace": [
+     "read FAIL no matching HTML value"
+    ]
+   }
+  ],
+  "single_part.technical": [
+   {
+    "page": "https://www.creelighting.com/products/outdoor/accessories-outdoor/pt-2h-180/",
+    "trace": [
+     "read FAIL no matching HTML value"
+    ]
+   },
+   {
+    "page": "https://www.creelighting.com/products/indoor/accessories/wg-ap/",
+    "trace": [
+     "read FAIL no matching HTML value"
+    ]
+   },
+   {
+    "page": "https://www.creelighting.com/products/indoor/accessories/kr6ts/",
+    "trace": [
+     "read FAIL no matching HTML value"
+    ]
+   }
+  ],
+  "single_part.warranty": [
+   {
+    "page": "https://www.creelighting.com/products/outdoor/accessories-outdoor/pt-2h-180/",
+    "trace": [
+     "read FAIL no matching HTML value"
+    ]
+   },
+   {
+    "page": "https://www.creelighting.com/products/indoor/accessories/wg-ap/",
+    "trace": [
+     "read FAIL no matching HTML value"
+    ]
+   },
+   {
+    "page": "https://www.creelighting.com/products/indoor/accessories/kr6ts/",
+    "trace": [
+     "read FAIL no matching HTML value"
+    ]
+   }
+  ],
+  "single_part.literature": [
+   {
+    "page": "https://www.creelighting.com/products/outdoor/accessories-outdoor/pt-2h-180/",
+    "trace": [
+     "read FAIL no matching HTML value"
+    ]
+   },
+   {
+    "page": "https://www.creelighting.com/products/indoor/accessories/wg-ap/",
+    "trace": [
+     "read FAIL no matching HTML value"
+    ]
+   },
+   {
+    "page": "https://www.creelighting.com/products/indoor/accessories/kr6ts/",
+    "trace": [
+     "read FAIL no matching HTML value"
+    ]
+   }
+  ],
+  "single_part.spec_sheet": [
+   {
+    "page": "https://www.creelighting.com/products/indoor/accessories/wg-ap/",
+    "trace": [
+     "read FAIL no matching HTML value"
+    ]
+   },
+   {
+    "page": "https://www.creelighting.com/products/indoor/accessories/kr6ts/",
+    "trace": [
+     "read FAIL no matching HTML value"
+    ]
+   },
+   {
+    "page": "https://www.creelighting.com/products/outdoor/accessories-outdoor/xa-ps22kit/",
+    "trace": [
+     "read FAIL no matching HTML value"
+    ]
+   }
+  ],
+  "single_part.image": [
+   {
+    "page": "https://www.creelighting.com/products/indoor/accessories/kr6ts/",
+    "trace": [
+     "read FAIL no matching HTML value"
+    ]
+   },
+   {
+    "page": "https://www.creelighting.com/products/indoor/accessories/s-ct-cb-12a-bk/",
+    "trace": [
+     "read FAIL no matching HTML value"
+    ]
+   }
+  ],
+  "luminaire_no_matrix.installation": [
+   {
+    "page": "https://www.creelighting.com/products/indoor/troffers/c-lite-selectable-basket-troffer/",
+    "trace": [
+     "read FAIL no matching HTML value"
+    ]
+   }
+  ],
+  "luminaire_no_matrix.ies_design": [
+   {
+    "page": "https://www.creelighting.com/products/indoor/troffers/c-lite-selectable-basket-troffer/",
+    "trace": [
+     "read FAIL no matching HTML value"
+    ]
+   }
+  ],
+  "luminaire_no_matrix.technical": [
+   {
+    "page": "https://www.creelighting.com/products/indoor/troffers/c-lite-selectable-basket-troffer/",
+    "trace": [
+     "read FAIL no matching HTML value"
+    ]
+   }
+  ],
+  "luminaire_no_matrix.warranty": [
+   {
+    "page": "https://www.creelighting.com/products/indoor/troffers/c-lite-selectable-basket-troffer/",
+    "trace": [
+     "read FAIL no matching HTML value"
+    ]
+   }
+  ],
+  "luminaire_no_matrix.literature": [
+   {
+    "page": "https://www.creelighting.com/products/indoor/troffers/c-lite-selectable-basket-troffer/",
+    "trace": [
+     "read FAIL no matching HTML value"
+    ]
+   }
+  ]
+ },
+ "missing_instructions": [],
+ "html_only": true,
+ "page_and_robots_requests": 0,
+ "stopped": "",
+ "unattempted": 0,
+ "families": {},
+ "parts_with_parent": 0,
+ "spec_sources": {
+  "linked_spec_sheet_unproven": 7,
+  "none": 3
+ }
+}

@@ -1,0 +1,1275 @@
+{
+  "site": "https://www.cooperlighting.com",
+  "navigation": {
+    "start": [
+      "https://www.cooperlighting.com/global/brands",
+      "https://www.cooperlighting.com/global/products"
+    ],
+    "instructions": "Open the publisher's Brands or Products page. Follow links to the brand listing and publisher product cards, or start from an observed catalog product URL. The numeric path segment is a page ID. Never synthesize product URLs, open a document, or click login, consent, purchasing, or quoting controls.",
+    "product_url_pattern": "/global/brands/[a-z0-9-]+/[0-9]+/[a-z0-9_-]+(/[a-z0-9_-]+)?/?"
+  },
+  "variants": [
+    {
+      "name": "aem_order_code_detail",
+      "match": {
+        "css": ".product-detail h1.product-detail__title",
+        "url": "^https://www[.]cooperlighting[.]com/global/brands/[^/]+/[0-9]+/[^/]+/[^/]+/?$"
+      },
+      "fields": {
+        "name": {
+          "steps": [
+            {
+              "do": "read",
+              "css": ".product-detail h1.product-detail__title"
+            }
+          ],
+          "instructions": "Read the H1 beside the main product gallery."
+        },
+        "brand": {
+          "steps": [
+            {
+              "do": "read",
+              "css": ".product-detail__brand img[alt]",
+              "attr": "alt"
+            }
+          ],
+          "instructions": "Use the brand logo alt text beside the product heading."
+        },
+        "category": {
+          "steps": [
+            {
+              "do": "read",
+              "css": "meta[property=\"product:category\"], meta[name=\"product-category\"]",
+              "attr": "content"
+            }
+          ],
+          "instructions": "Record an explicitly labeled product category. Product breadcrumbs identify the brand or family."
+        },
+        "category_terms": {
+          "steps": [
+            {
+              "do": "read",
+              "css": "meta[property='product:category'], meta[name='product-category']",
+              "attr": "content"
+            }
+          ],
+          "instructions": "Read publisher category metadata only when it is present."
+        },
+        "canonical_url": {
+          "steps": [
+            {
+              "do": "read",
+              "css": "link[rel='canonical']",
+              "attr": "href"
+            }
+          ],
+          "instructions": "Compare the canonical URL with the observed product URL and its article identity."
+        },
+        "image": {
+          "steps": [
+            {
+              "do": "read",
+              "css": "meta[property='og:image']",
+              "attr": "content"
+            }
+          ],
+          "instructions": "Record the Open Graph image URL. Check it against the product carousel and exclude a site logo or placeholder."
+        },
+        "gallery": {
+          "steps": [
+            {
+              "do": "read",
+              "css": ".product-detail product-carousel",
+              "attr": ":assets",
+              "json_select": {
+                "values": "assetUrl",
+                "label_key": "video",
+                "label": "^False$"
+              }
+            }
+          ],
+          "instructions": "Read the publisher gallery asset URLs from the product-carousel data. Leave images unopened."
+        },
+        "overview": {
+          "steps": [
+            {
+              "do": "read",
+              "css": ".product-specifications__table tr > td:nth-of-type(2)",
+              "label": "^Description(?:\\s|$)"
+            }
+          ],
+          "instructions": "Read the Description row in the orderable product’s Specifications panel.",
+          "publisher_label": "Description"
+        },
+        "resource_groups": {
+          "steps": [
+            {
+              "do": "read",
+              "css": ".product-resources-component resources",
+              "attr": ":info",
+              "json_select": {
+                "groups": "items",
+                "values": "title"
+              }
+            }
+          ],
+          "instructions": "Read the publisher's named groups under Resources and Documents from the embedded resources data."
+        },
+        "spec_sheet": {
+          "steps": [
+            {
+              "do": "read",
+              "css": ".product-resources-component resources",
+              "attr": ":info",
+              "json_select": {
+                "groups": "items",
+                "label_key": "title",
+                "label": "^Spec Sheets?$",
+                "values": "url",
+                "items": "list",
+                "item_key": "fileName",
+                "item_label": "\\.pdf$"
+              }
+            }
+          ],
+          "instructions": "Read PDF entries in the Spec Sheets group in Resources. Leave configurable sheet generators unopened. Preserve opaque URLs exactly and verify exact part identity separately."
+        },
+        "installation": {
+          "steps": [
+            {
+              "do": "read",
+              "css": ".product-resources-component resources",
+              "attr": ":info",
+              "json_select": {
+                "groups": "items",
+                "label_key": "title",
+                "label": "install|instruction|manual",
+                "values": "list.url"
+              }
+            }
+          ],
+          "instructions": "Record URLs of the Installation and Instruction groups under Resources and Documents."
+        },
+        "ies": {
+          "steps": [
+            {
+              "do": "read",
+              "css": ".product-resources-component resources",
+              "attr": ":info",
+              "json_select": {
+                "groups": "items",
+                "label_key": "title",
+                "label": "photometric|\\bIES\\b",
+                "values": "list.url"
+              }
+            }
+          ],
+          "instructions": "Record Photometrics or IES URLs. A ZIP can contain multiple files."
+        },
+        "bim": {
+          "steps": [
+            {
+              "do": "read",
+              "css": ".product-resources-component resources",
+              "attr": ":info",
+              "json_select": {
+                "groups": "items",
+                "label_key": "title",
+                "label": "bim|revit",
+                "values": "list.url"
+              }
+            }
+          ],
+          "instructions": "Read the BIM or Revit group URLs. Keep CAD files separate."
+        },
+        "other_documents": {
+          "steps": [
+            {
+              "do": "read",
+              "css": ".product-resources-component resources",
+              "attr": ":info",
+              "json_select": {
+                "groups": "items",
+                "label_key": "title",
+                "label": "^(?!Spec Sheets?$).*",
+                "values": "list.url"
+              }
+            }
+          ],
+          "instructions": "Record auxiliary document URLs from the product's resource groups. The installation, photometrics and BIM fields supply more specific labels."
+        },
+        "other_pdf_documents": {
+          "steps": [
+            {
+              "do": "read",
+              "css": ".product-resources-component resources",
+              "attr": ":info",
+              "json_select": {
+                "groups": "items",
+                "label_key": "title",
+                "label": "^(?!Spec Sheets?$).*",
+                "items": "list",
+                "item_key": "fileName",
+                "item_label": "\\.pdf$",
+                "values": "url"
+              }
+            }
+          ],
+          "instructions": "Use publisher asset records with a PDF filename in the non-spec-sheet groups. Copy the observed URL even when opaque. Do not count images, videos, Revit or an HTML locator as an auxiliary PDF."
+        },
+        "highlights": {
+          "steps": [
+            {
+              "do": "read",
+              "css": ".product-detail__content .rich-text-content li",
+              "all": true
+            }
+          ],
+          "instructions": "Read the feature bullets beside the heading and retain their exact text as descriptive highlights."
+        },
+        "heading_code_candidate": {
+          "steps": [
+            {
+              "do": "read",
+              "css": ".product-detail h1.product-detail__title",
+              "extract": "^([A-Za-z0-9][A-Za-z0-9./()_+\\-]*)$"
+            }
+          ],
+          "instructions": "Read the complete heading verbatim when it is an order code. Check it against the matching printed technical row before verifying it."
+        },
+        "sku": {
+          "steps": [
+            {
+              "do": "read",
+              "css": ".product-detail h1.product-detail__title",
+              "extract": "^([A-Za-z0-9][A-Za-z0-9./()_+\\-]*)$"
+            }
+          ],
+          "instructions": "Variant page (/brands/<b>/<id>/<family>/<code>): the H1 beside the gallery is the stock catalog number, printed verbatim (e.g. 24MMS-L3C3-UNV); Product Details prints its UPC. The same code and UPC appear on one row of the parent family page Stock catalog numbers list (rendered). No page prints a Catalog Number row: do not look for one.",
+          "publisher_label": "product heading (stock catalog number)",
+          "sku_kind": "heading"
+        },
+        "brand_url": {
+          "steps": [
+            {
+              "do": "read",
+              "css": ".product-detail__brand-link[href]",
+              "attr": "href"
+            }
+          ],
+          "instructions": "Read the publisher’s brand link below the heading."
+        },
+        "breadcrumb_links": {
+          "steps": [
+            {
+              "do": "read",
+              "css": ".product-breadcrumbs-component a[href]",
+              "attr": "href",
+              "all": true
+            }
+          ],
+          "instructions": "Record the clickable breadcrumb URLs. A named family breadcrumb can identify the child’s family when distinct from the brand."
+        },
+        "subcategory": {
+          "steps": [
+            {
+              "do": "read",
+              "css": "meta[name=\"product-subcategory\"], meta[property=\"product:subcategory\"]",
+              "attr": "content"
+            }
+          ],
+          "instructions": "Record an explicitly named product subcategory if published. The brand in the breadcrumb is not a product subcategory."
+        },
+        "specs": {
+          "steps": [
+            {
+              "do": "read",
+              "css": ".product-specifications__table tr",
+              "all": true
+            }
+          ],
+          "instructions": "Read Product Details within Specifications and preserve the labels and printed units. The full row evidence also includes Product Description and Stocking Details."
+        },
+        "publisher_resources": {
+          "steps": [
+            {
+              "do": "read",
+              "css": ".product-resources-component resources",
+              "attr": ":info",
+              "all": true
+            }
+          ],
+          "instructions": "Read the named groups in Resources and preserve the group and asset label alongside each observed URL. Leave files unopened."
+        },
+        "cad": {
+          "steps": [
+            {
+              "do": "read",
+              "css": ".product-resources-component resources",
+              "attr": ":info",
+              "json_select": {
+                "groups": "items",
+                "label_key": "title",
+                "label": "\\bCAD\\b|drawings?|\\bDWG\\b|\\bDXF\\b",
+                "values": "list.url"
+              }
+            }
+          ],
+          "instructions": "Use the CAD or drawing section within Resources. Check the publisher’s asset type before assigning a drawing."
+        },
+        "configurator_url": {
+          "steps": [
+            {
+              "do": "read",
+              "css": ".dynamic-banner-component a[href*=\"config.cooperlighting.com\"], .story-banner a[href*=\"config.cooperlighting.com\"]",
+              "attr": "href"
+            }
+          ],
+          "instructions": "Read the published Use Our Configurator Tool URL under Find product variations. Leave the controls unopened during the link-only pass."
+        },
+        "stock_table_schema": {
+          "steps": [
+            {
+              "do": "read",
+              "css": "[data-cmp-name=\"product-table-component\"]",
+              "attr": "data-cmp-config",
+              "json_select": {
+                "values": "config.tableHeader.ALL"
+              }
+            }
+          ],
+          "instructions": "Use the stock table after the page renders. The initial HTML supplies column labels and table configuration. Follow only the published rendered page."
+        },
+        "family_parent": {
+          "steps": [
+            {
+              "do": "read",
+              "css": ".product-breadcrumbs-component a.product-breadcrumbs-component__item__link[href*=\"/global/brands/\"]",
+              "attr": "href",
+              "all": true
+            }
+          ],
+          "instructions": "On a child detail use the distinct product-family breadcrumb or a published Series row. Compare the named family link with the current location. The raw links are evidence candidates pending verification.",
+          "status": "evidence_candidate"
+        },
+        "upc": {
+          "steps": [
+            {
+              "do": "read",
+              "css": ".product-specifications__table tr > td:nth-of-type(2)",
+              "label": "^UPC(?:\\s|$)"
+            }
+          ],
+          "instructions": "Read the UPC under Product Details. Preserve leading zeroes.",
+          "publisher_label": "UPC"
+        },
+        "pack_size": {
+          "steps": [
+            {
+              "do": "read",
+              "css": ".product-specifications__table tr > td:nth-of-type(2)",
+              "label": "^Case\\ Quantity(?:\\s|$)"
+            }
+          ],
+          "instructions": "Read Case Quantity under Product Details. Preserve its label.",
+          "publisher_label": "Case Quantity"
+        },
+        "etim": {
+          "steps": [
+            {
+              "do": "read",
+              "css": ".product-specifications__table tr > td:nth-of-type(2)",
+              "label": "^ETIM(?:\\s|$)",
+              "extract": "\\b((?:EC|EF)\\d{6})\\b"
+            }
+          ],
+          "instructions": "Read an explicit ETIM code from the item’s technical panel if published.",
+          "publisher_label": "ETIM"
+        },
+        "lifecycle": {
+          "steps": [
+            {
+              "do": "read",
+              "css": ".page-notification__title",
+              "text": "^Discontinued\\b|^Obsolete\\b|^Retired\\b",
+              "all": true
+            }
+          ],
+          "instructions": "Record product notices such as Discontinued on with the date if printed. Ignore the general browser support notice."
+        },
+        "sheet_generator": {
+          "steps": [
+            {
+              "do": "read",
+              "css": ".product-resources-component resources",
+              "attr": ":info",
+              "json_select": {
+                "groups": "items",
+                "label_key": "title",
+                "label": "^Spec Sheets?$",
+                "items": "list",
+                "item_key": "type",
+                "item_label": "^configurable$",
+                "values": "url"
+              }
+            }
+          ],
+          "instructions": "Record the publisher’s configurable sheet tool link in Resources when present."
+        },
+        "children": {
+          "steps": [
+            {
+              "do": "read",
+              "css": ".product-table-list__product-main h3",
+              "all": true
+            }
+          ],
+          "instructions": "Family page, rendered only: each Stock catalog numbers row (.product-table-list__product-main) shows the code in its h3, description, UPC and Lamp type/Mounting/Voltage/Wattage grid; 8 per page, paginated (Products per page 8/16/32/64). The sitemap lists each row as a child URL under the family path (84/84 on HCD468). Static HTML has only the empty shell."
+        },
+        "family_name": {
+          "steps": [
+            {
+              "do": "read",
+              "css": ".product-specifications__table tr > td:nth-of-type(2)",
+              "label": "^Family(?:\\s|$)"
+            }
+          ],
+          "instructions": "Read the publisher’s Family row under Product Description.",
+          "publisher_label": "Family"
+        },
+        "spec_lamp_type": {
+          "steps": [
+            {
+              "do": "read",
+              "css": ".product-specifications__table tr > td:nth-of-type(2)",
+              "label": "^Lamp\\ Type(?:\\s|$)"
+            }
+          ],
+          "instructions": "Read the Lamp Type value under Product Details. Preserve the printed unit.",
+          "publisher_label": "Lamp Type"
+        },
+        "spec_amperage_rating": {
+          "steps": [
+            {
+              "do": "read",
+              "css": ".product-specifications__table tr > td:nth-of-type(2)",
+              "label": "^Amperage\\ Rating(?:\\s|$)"
+            }
+          ],
+          "instructions": "Read the Amperage Rating value under Product Details. Preserve the printed unit.",
+          "publisher_label": "Amperage Rating"
+        },
+        "spec_color_temperature_max": {
+          "steps": [
+            {
+              "do": "read",
+              "css": ".product-specifications__table tr > td:nth-of-type(2)",
+              "label": "^Color\\ Temperature\\ Max(?:\\s|$)"
+            }
+          ],
+          "instructions": "Read the Color Temperature Max value under Product Details. Preserve the printed unit.",
+          "publisher_label": "Color Temperature Max"
+        },
+        "spec_mounting": {
+          "steps": [
+            {
+              "do": "read",
+              "css": ".product-specifications__table tr > td:nth-of-type(2)",
+              "label": "^Mounting(?:\\s|$)"
+            }
+          ],
+          "instructions": "Read the Mounting value under Product Details. Preserve the printed unit.",
+          "publisher_label": "Mounting"
+        },
+        "spec_voltage_rating": {
+          "steps": [
+            {
+              "do": "read",
+              "css": ".product-specifications__table tr > td:nth-of-type(2)",
+              "label": "^Voltage\\ Rating(?:\\s|$)"
+            }
+          ],
+          "instructions": "Read the Voltage Rating value under Product Details. Preserve the printed unit.",
+          "publisher_label": "Voltage Rating"
+        },
+        "spec_wattage": {
+          "steps": [
+            {
+              "do": "read",
+              "css": ".product-specifications__table tr > td:nth-of-type(2)",
+              "label": "^Wattage(?:\\s|$)"
+            }
+          ],
+          "instructions": "Read the Wattage value under Product Details. Preserve the printed unit.",
+          "publisher_label": "Wattage"
+        },
+        "spec_product_weight": {
+          "steps": [
+            {
+              "do": "read",
+              "css": ".product-specifications__table tr > td:nth-of-type(2)",
+              "label": "^Product\\ Weight(?:\\s|$)"
+            }
+          ],
+          "instructions": "Read the Product Weight value under Product Details. Preserve the printed unit.",
+          "publisher_label": "Product Weight"
+        },
+        "spec_pallet_quantity": {
+          "steps": [
+            {
+              "do": "read",
+              "css": ".product-specifications__table tr > td:nth-of-type(2)",
+              "label": "^Pallet\\ Quantity(?:\\s|$)"
+            }
+          ],
+          "instructions": "Read the Pallet Quantity value under Product Details. Preserve the printed unit.",
+          "publisher_label": "Pallet Quantity"
+        },
+        "spec_country_of_origin": {
+          "steps": [
+            {
+              "do": "read",
+              "css": ".product-specifications__table tr > td:nth-of-type(2)",
+              "label": "^Country\\ of\\ Origin(?:\\s|$)"
+            }
+          ],
+          "instructions": "Read the Country of Origin value under Product Details. Preserve the printed unit.",
+          "publisher_label": "Country of Origin"
+        },
+        "spec_dimensional_data": {
+          "steps": [
+            {
+              "do": "read",
+              "css": ".product-specifications__table tr > td:nth-of-type(2)",
+              "label": "^Dimensional\\ Data(?:\\s|$)"
+            }
+          ],
+          "instructions": "Read the Dimensional Data value under Product Details. Preserve the printed unit.",
+          "publisher_label": "Dimensional Data"
+        },
+        "spec_asset": {
+          "instructions": "Read labeled Spec Sheet records whose publisher filename identifies a PDF. Preserve the observed, potentially opaque viewer URL.",
+          "steps": [
+            {
+              "do": "read",
+              "css": ".product-resources-component resources",
+              "attr": ":info",
+              "json_select": {
+                "groups": "items",
+                "label_key": "title",
+                "label": "^Spec Sheets?$",
+                "items": "list",
+                "item_key": "fileName",
+                "item_label": "\\.pdf$",
+                "values": "url"
+              }
+            }
+          ]
+        },
+        "spec_download": {
+          "instructions": "Record the paired download address when the publisher labels the same Spec Sheet item as a PDF. Copy the URL only.",
+          "steps": [
+            {
+              "do": "read",
+              "css": ".product-resources-component resources",
+              "attr": ":info",
+              "json_select": {
+                "groups": "items",
+                "label_key": "title",
+                "label": "^Spec Sheets?$",
+                "items": "list",
+                "item_key": "fileName",
+                "item_label": "\\.pdf$",
+                "values": "downloadUrl"
+              }
+            }
+          ]
+        },
+        "technical_labels": {
+          "instructions": "Read the published product-specific technical table labels.",
+          "steps": [
+            {
+              "do": "read",
+              "css": ".product-specifications__table tr > td:nth-of-type(1)",
+              "all": true
+            }
+          ]
+        },
+        "technical_rows": {
+          "instructions": "Read the exact label and value as printed in Product Details.",
+          "steps": [
+            {
+              "do": "read",
+              "css": ".product-specifications__table tr",
+              "all": true
+            }
+          ]
+        },
+        "technical_description": {
+          "instructions": "Read the Description cell in the exact order-code technical table.",
+          "steps": [
+            {
+              "do": "read",
+              "css": ".product-specifications__table tr > td:nth-of-type(2)",
+              "label": "^Description(?:\\s|$)"
+            }
+          ]
+        },
+        "technical_image_note": {
+          "instructions": "Read the publisher note about whether an image represents the family.",
+          "steps": [
+            {
+              "do": "read",
+              "css": ".product-specifications__table tr > td:nth-of-type(2)",
+              "label": "^Note(?:\\s|$)"
+            }
+          ]
+        },
+        "catalog": {
+          "steps": [
+            {
+              "do": "read",
+              "css": ".product-resources-component resources",
+              "attr": ":info",
+              "json_select": {
+                "groups": "items",
+                "label_key": "title",
+                "label": "^(Brochures|Product Selection Guides|Sell Sheets)$",
+                "values": "list.url"
+              },
+              "optional": true
+            }
+          ],
+          "instructions": "Record URLs of the Brochures, Product Selection Guides and Sell Sheets groups under Resources and Documents (embedded resources data). Leave files unopened. Not published when the page has none of these groups.",
+          "publisher_label": "Resources: Brochures / Product Selection Guides / Sell Sheets"
+        }
+      }
+    },
+    {
+      "name": "aem_product_detail",
+      "match": {
+        "css": ".product-detail h1.product-detail__title"
+      },
+      "fields": {
+        "name": {
+          "steps": [
+            {
+              "do": "read",
+              "css": ".product-detail h1.product-detail__title"
+            }
+          ],
+          "instructions": "Read the H1 beside the main product gallery."
+        },
+        "brand": {
+          "steps": [
+            {
+              "do": "read",
+              "css": ".product-detail__brand img[alt]",
+              "attr": "alt"
+            }
+          ],
+          "instructions": "Use the brand logo alt text beside the product heading."
+        },
+        "category": {
+          "steps": [
+            {
+              "do": "read",
+              "css": "meta[property=\"product:category\"], meta[name=\"product-category\"]",
+              "attr": "content"
+            }
+          ],
+          "instructions": "Record an explicitly labeled product category. Product breadcrumbs identify the brand or family."
+        },
+        "category_terms": {
+          "steps": [
+            {
+              "do": "read",
+              "css": "meta[property='product:category'], meta[name='product-category']",
+              "attr": "content"
+            }
+          ],
+          "instructions": "Read publisher category metadata only when it is present."
+        },
+        "canonical_url": {
+          "steps": [
+            {
+              "do": "read",
+              "css": "link[rel='canonical']",
+              "attr": "href"
+            }
+          ],
+          "instructions": "Compare the canonical URL with the observed product URL and its article identity."
+        },
+        "image": {
+          "steps": [
+            {
+              "do": "read",
+              "css": "meta[property='og:image']",
+              "attr": "content"
+            }
+          ],
+          "instructions": "Record the Open Graph image URL. Check it against the product carousel and exclude a site logo or placeholder."
+        },
+        "gallery": {
+          "steps": [
+            {
+              "do": "read",
+              "css": ".product-detail product-carousel",
+              "attr": ":assets",
+              "json_select": {
+                "values": "assetUrl",
+                "label_key": "video",
+                "label": "^False$"
+              }
+            }
+          ],
+          "instructions": "Read the publisher gallery asset URLs from the product-carousel data. Leave images unopened."
+        },
+        "sku": {
+          "steps": [
+            {
+              "do": "read",
+              "css": ".product-detail h1.product-detail__title",
+              "extract": "^([A-Z0-9][A-Z0-9./_+\\-]*\\d[A-Z0-9./_+\\-]*)$",
+              "optional": true
+            }
+          ],
+          "instructions": "Standalone or family page: the H1 is a series or product name (PWT250 Series, L942 Two Circuit Flexible Connector). Record a code only when the whole heading is one order-code token; otherwise not published on this page (family stock codes are its child pages).",
+          "publisher_label": "product heading",
+          "sku_kind": "heading"
+        },
+        "overview": {
+          "steps": [
+            {
+              "do": "read",
+              "css": ".product-description-component .product-detail__description-text"
+            }
+          ],
+          "instructions": "Read the product-specific Overview description."
+        },
+        "resource_groups": {
+          "steps": [
+            {
+              "do": "read",
+              "css": ".product-resources-component resources",
+              "attr": ":info",
+              "json_select": {
+                "groups": "items",
+                "values": "title"
+              }
+            }
+          ],
+          "instructions": "Read the publisher's named groups under Resources and Documents from the embedded resources data."
+        },
+        "spec_sheet": {
+          "steps": [
+            {
+              "do": "read",
+              "css": ".product-resources-component resources",
+              "attr": ":info",
+              "json_select": {
+                "groups": "items",
+                "label_key": "title",
+                "label": "^Spec Sheets?$",
+                "values": "url",
+                "items": "list",
+                "item_key": "fileName",
+                "item_label": "\\.pdf$"
+              }
+            }
+          ],
+          "instructions": "Read PDF entries in the Spec Sheets group in Resources. Leave configurable sheet generators unopened. Preserve opaque URLs exactly and verify exact part identity separately."
+        },
+        "installation": {
+          "steps": [
+            {
+              "do": "read",
+              "css": ".product-resources-component resources",
+              "attr": ":info",
+              "json_select": {
+                "groups": "items",
+                "label_key": "title",
+                "label": "install|instruction|manual",
+                "values": "list.url"
+              }
+            }
+          ],
+          "instructions": "Record URLs of the Installation and Instruction groups under Resources and Documents."
+        },
+        "ies": {
+          "steps": [
+            {
+              "do": "read",
+              "css": ".product-resources-component resources",
+              "attr": ":info",
+              "json_select": {
+                "groups": "items",
+                "label_key": "title",
+                "label": "photometric|\\bIES\\b",
+                "values": "list.url"
+              }
+            }
+          ],
+          "instructions": "Record Photometrics or IES URLs. A ZIP can contain multiple files."
+        },
+        "bim": {
+          "steps": [
+            {
+              "do": "read",
+              "css": ".product-resources-component resources",
+              "attr": ":info",
+              "json_select": {
+                "groups": "items",
+                "label_key": "title",
+                "label": "bim|revit",
+                "values": "list.url"
+              }
+            }
+          ],
+          "instructions": "Read the BIM or Revit group URLs. Keep CAD files separate."
+        },
+        "other_documents": {
+          "steps": [
+            {
+              "do": "read",
+              "css": ".product-resources-component resources",
+              "attr": ":info",
+              "json_select": {
+                "groups": "items",
+                "label_key": "title",
+                "label": "^(?!Spec Sheets?$).*",
+                "values": "list.url"
+              }
+            }
+          ],
+          "instructions": "Record auxiliary document URLs from the product's resource groups. The installation, photometrics and BIM fields supply more specific labels."
+        },
+        "other_pdf_documents": {
+          "steps": [
+            {
+              "do": "read",
+              "css": ".product-resources-component resources",
+              "attr": ":info",
+              "json_select": {
+                "groups": "items",
+                "label_key": "title",
+                "label": "^(?!Spec Sheets?$).*",
+                "items": "list",
+                "item_key": "fileName",
+                "item_label": "\\.pdf$",
+                "values": "url"
+              }
+            }
+          ],
+          "instructions": "Use publisher asset records with a PDF filename in the non-spec-sheet groups. Copy the observed URL even when opaque. Do not count images, videos, Revit or an HTML locator as an auxiliary PDF."
+        },
+        "highlights": {
+          "steps": [
+            {
+              "do": "read",
+              "css": ".product-detail__content .rich-text-content li",
+              "all": true
+            }
+          ],
+          "instructions": "Read the feature bullets beside the heading and retain their exact text as descriptive highlights."
+        },
+        "brand_url": {
+          "steps": [
+            {
+              "do": "read",
+              "css": ".product-detail__brand-link[href]",
+              "attr": "href"
+            }
+          ],
+          "instructions": "Read the publisher’s brand link below the heading."
+        },
+        "breadcrumb_links": {
+          "steps": [
+            {
+              "do": "read",
+              "css": ".product-breadcrumbs-component a[href]",
+              "attr": "href",
+              "all": true
+            }
+          ],
+          "instructions": "Record the clickable breadcrumb URLs. A named family breadcrumb can identify the child’s family when distinct from the brand."
+        },
+        "subcategory": {
+          "steps": [
+            {
+              "do": "read",
+              "css": "meta[name=\"product-subcategory\"], meta[property=\"product:subcategory\"]",
+              "attr": "content"
+            }
+          ],
+          "instructions": "Record an explicitly named product subcategory if published. The brand in the breadcrumb is not a product subcategory."
+        },
+        "specs": {
+          "steps": [
+            {
+              "do": "read",
+              "css": ".product-specifications__table tr",
+              "all": true
+            }
+          ],
+          "instructions": "Read Product Details within Specifications and preserve the labels and printed units. The full row evidence also includes Product Description and Stocking Details."
+        },
+        "publisher_resources": {
+          "steps": [
+            {
+              "do": "read",
+              "css": ".product-resources-component resources",
+              "attr": ":info",
+              "all": true
+            }
+          ],
+          "instructions": "Read the named groups in Resources and preserve the group and asset label alongside each observed URL. Leave files unopened."
+        },
+        "cad": {
+          "steps": [
+            {
+              "do": "read",
+              "css": ".product-resources-component resources",
+              "attr": ":info",
+              "json_select": {
+                "groups": "items",
+                "label_key": "title",
+                "label": "\\bCAD\\b|drawings?|\\bDWG\\b|\\bDXF\\b",
+                "values": "list.url"
+              }
+            }
+          ],
+          "instructions": "Use the CAD or drawing section within Resources. Check the publisher’s asset type before assigning a drawing."
+        },
+        "configurator_url": {
+          "steps": [
+            {
+              "do": "read",
+              "css": ".dynamic-banner-component a[href*=\"config.cooperlighting.com\"], .story-banner a[href*=\"config.cooperlighting.com\"]",
+              "attr": "href"
+            }
+          ],
+          "instructions": "Read the published Use Our Configurator Tool URL under Find product variations. Leave the controls unopened during the link-only pass."
+        },
+        "stock_table_schema": {
+          "steps": [
+            {
+              "do": "read",
+              "css": "[data-cmp-name=\"product-table-component\"]",
+              "attr": "data-cmp-config",
+              "json_select": {
+                "values": "config.tableHeader.ALL"
+              }
+            }
+          ],
+          "instructions": "Use the stock table after the page renders. The initial HTML supplies column labels and table configuration. Follow only the published rendered page."
+        },
+        "family_parent": {
+          "steps": [
+            {
+              "do": "read",
+              "css": ".product-breadcrumbs-component a.product-breadcrumbs-component__item__link[href*=\"/global/brands/\"]",
+              "attr": "href",
+              "all": true
+            }
+          ],
+          "instructions": "On a child detail use the distinct product-family breadcrumb or a published Series row. Compare the named family link with the current location. The raw links are evidence candidates pending verification.",
+          "status": "evidence_candidate"
+        },
+        "upc": {
+          "steps": [
+            {
+              "do": "read",
+              "css": ".product-specifications__table tr > td:nth-of-type(2)",
+              "label": "^UPC(?:\\s|$)"
+            }
+          ],
+          "instructions": "Read the UPC under Product Details. Preserve leading zeroes.",
+          "publisher_label": "UPC"
+        },
+        "pack_size": {
+          "steps": [
+            {
+              "do": "read",
+              "css": ".product-specifications__table tr > td:nth-of-type(2)",
+              "label": "^Case\\ Quantity(?:\\s|$)"
+            }
+          ],
+          "instructions": "Read Case Quantity under Product Details. Preserve its label.",
+          "publisher_label": "Case Quantity"
+        },
+        "etim": {
+          "steps": [
+            {
+              "do": "read",
+              "css": ".product-specifications__table tr > td:nth-of-type(2)",
+              "label": "^ETIM(?:\\s|$)",
+              "extract": "\\b((?:EC|EF)\\d{6})\\b"
+            }
+          ],
+          "instructions": "Read an explicit ETIM code from the item’s technical panel if published.",
+          "publisher_label": "ETIM"
+        },
+        "lifecycle": {
+          "steps": [
+            {
+              "do": "read",
+              "css": ".page-notification__title",
+              "text": "^Discontinued\\b|^Obsolete\\b|^Retired\\b",
+              "all": true
+            }
+          ],
+          "instructions": "Record product notices such as Discontinued on with the date if printed. Ignore the general browser support notice."
+        },
+        "sheet_generator": {
+          "steps": [
+            {
+              "do": "read",
+              "css": ".product-resources-component resources",
+              "attr": ":info",
+              "json_select": {
+                "groups": "items",
+                "label_key": "title",
+                "label": "^Spec Sheets?$",
+                "items": "list",
+                "item_key": "type",
+                "item_label": "^configurable$",
+                "values": "url"
+              }
+            }
+          ],
+          "instructions": "Record the publisher’s configurable sheet tool link in Resources when present."
+        },
+        "children": {
+          "steps": [
+            {
+              "do": "read",
+              "css": ".product-table-list__product-main h3",
+              "all": true
+            }
+          ],
+          "instructions": "Family page, rendered only: each Stock catalog numbers row (.product-table-list__product-main) shows the code in its h3, description, UPC and Lamp type/Mounting/Voltage/Wattage grid; 8 per page, paginated (Products per page 8/16/32/64). The sitemap lists each row as a child URL under the family path (84/84 on HCD468). Static HTML has only the empty shell."
+        },
+        "family_name": {
+          "steps": [
+            {
+              "do": "read",
+              "css": ".product-specifications__table tr > td:nth-of-type(2)",
+              "label": "^Family(?:\\s|$)"
+            }
+          ],
+          "instructions": "Read the publisher’s Family row under Product Description.",
+          "publisher_label": "Family"
+        },
+        "spec_lamp_type": {
+          "steps": [
+            {
+              "do": "read",
+              "css": ".product-specifications__table tr > td:nth-of-type(2)",
+              "label": "^Lamp\\ Type(?:\\s|$)"
+            }
+          ],
+          "instructions": "Read the Lamp Type value under Product Details. Preserve the printed unit.",
+          "publisher_label": "Lamp Type"
+        },
+        "spec_amperage_rating": {
+          "steps": [
+            {
+              "do": "read",
+              "css": ".product-specifications__table tr > td:nth-of-type(2)",
+              "label": "^Amperage\\ Rating(?:\\s|$)"
+            }
+          ],
+          "instructions": "Read the Amperage Rating value under Product Details. Preserve the printed unit.",
+          "publisher_label": "Amperage Rating"
+        },
+        "spec_color_temperature_max": {
+          "steps": [
+            {
+              "do": "read",
+              "css": ".product-specifications__table tr > td:nth-of-type(2)",
+              "label": "^Color\\ Temperature\\ Max(?:\\s|$)"
+            }
+          ],
+          "instructions": "Read the Color Temperature Max value under Product Details. Preserve the printed unit.",
+          "publisher_label": "Color Temperature Max"
+        },
+        "spec_mounting": {
+          "steps": [
+            {
+              "do": "read",
+              "css": ".product-specifications__table tr > td:nth-of-type(2)",
+              "label": "^Mounting(?:\\s|$)"
+            }
+          ],
+          "instructions": "Read the Mounting value under Product Details. Preserve the printed unit.",
+          "publisher_label": "Mounting"
+        },
+        "spec_voltage_rating": {
+          "steps": [
+            {
+              "do": "read",
+              "css": ".product-specifications__table tr > td:nth-of-type(2)",
+              "label": "^Voltage\\ Rating(?:\\s|$)"
+            }
+          ],
+          "instructions": "Read the Voltage Rating value under Product Details. Preserve the printed unit.",
+          "publisher_label": "Voltage Rating"
+        },
+        "spec_wattage": {
+          "steps": [
+            {
+              "do": "read",
+              "css": ".product-specifications__table tr > td:nth-of-type(2)",
+              "label": "^Wattage(?:\\s|$)"
+            }
+          ],
+          "instructions": "Read the Wattage value under Product Details. Preserve the printed unit.",
+          "publisher_label": "Wattage"
+        },
+        "spec_product_weight": {
+          "steps": [
+            {
+              "do": "read",
+              "css": ".product-specifications__table tr > td:nth-of-type(2)",
+              "label": "^Product\\ Weight(?:\\s|$)"
+            }
+          ],
+          "instructions": "Read the Product Weight value under Product Details. Preserve the printed unit.",
+          "publisher_label": "Product Weight"
+        },
+        "spec_pallet_quantity": {
+          "steps": [
+            {
+              "do": "read",
+              "css": ".product-specifications__table tr > td:nth-of-type(2)",
+              "label": "^Pallet\\ Quantity(?:\\s|$)"
+            }
+          ],
+          "instructions": "Read the Pallet Quantity value under Product Details. Preserve the printed unit.",
+          "publisher_label": "Pallet Quantity"
+        },
+        "spec_country_of_origin": {
+          "steps": [
+            {
+              "do": "read",
+              "css": ".product-specifications__table tr > td:nth-of-type(2)",
+              "label": "^Country\\ of\\ Origin(?:\\s|$)"
+            }
+          ],
+          "instructions": "Read the Country of Origin value under Product Details. Preserve the printed unit.",
+          "publisher_label": "Country of Origin"
+        },
+        "spec_dimensional_data": {
+          "steps": [
+            {
+              "do": "read",
+              "css": ".product-specifications__table tr > td:nth-of-type(2)",
+              "label": "^Dimensional\\ Data(?:\\s|$)"
+            }
+          ],
+          "instructions": "Read the Dimensional Data value under Product Details. Preserve the printed unit.",
+          "publisher_label": "Dimensional Data"
+        },
+        "spec_asset": {
+          "instructions": "Read labeled Spec Sheet records whose publisher filename identifies a PDF. Preserve the observed, potentially opaque viewer URL.",
+          "steps": [
+            {
+              "do": "read",
+              "css": ".product-resources-component resources",
+              "attr": ":info",
+              "json_select": {
+                "groups": "items",
+                "label_key": "title",
+                "label": "^Spec Sheets?$",
+                "items": "list",
+                "item_key": "fileName",
+                "item_label": "\\.pdf$",
+                "values": "url"
+              }
+            }
+          ]
+        },
+        "spec_download": {
+          "instructions": "Record the paired download address when the publisher labels the same Spec Sheet item as a PDF. Copy the URL only.",
+          "steps": [
+            {
+              "do": "read",
+              "css": ".product-resources-component resources",
+              "attr": ":info",
+              "json_select": {
+                "groups": "items",
+                "label_key": "title",
+                "label": "^Spec Sheets?$",
+                "items": "list",
+                "item_key": "fileName",
+                "item_label": "\\.pdf$",
+                "values": "downloadUrl"
+              }
+            }
+          ]
+        },
+        "technical_labels": {
+          "instructions": "Read the published product-specific technical table labels.",
+          "steps": [
+            {
+              "do": "read",
+              "css": ".product-specifications__table tr > td:nth-of-type(1)",
+              "all": true
+            }
+          ]
+        },
+        "technical_rows": {
+          "instructions": "Read the exact label and value as printed in Product Details.",
+          "steps": [
+            {
+              "do": "read",
+              "css": ".product-specifications__table tr",
+              "all": true
+            }
+          ]
+        },
+        "technical_description": {
+          "instructions": "Read the Description cell in the exact order-code technical table.",
+          "steps": [
+            {
+              "do": "read",
+              "css": ".product-specifications__table tr > td:nth-of-type(2)",
+              "label": "^Description(?:\\s|$)"
+            }
+          ]
+        },
+        "technical_image_note": {
+          "instructions": "Read the publisher note about whether an image represents the family.",
+          "steps": [
+            {
+              "do": "read",
+              "css": ".product-specifications__table tr > td:nth-of-type(2)",
+              "label": "^Note(?:\\s|$)"
+            }
+          ]
+        },
+        "catalog": {
+          "steps": [
+            {
+              "do": "read",
+              "css": ".product-resources-component resources",
+              "attr": ":info",
+              "json_select": {
+                "groups": "items",
+                "label_key": "title",
+                "label": "^(Brochures|Product Selection Guides|Sell Sheets)$",
+                "values": "list.url"
+              },
+              "optional": true
+            }
+          ],
+          "instructions": "Record URLs of the Brochures, Product Selection Guides and Sell Sheets groups under Resources and Documents (embedded resources data). Leave files unopened. Not published when the page has none of these groups.",
+          "publisher_label": "Resources: Brochures / Product Selection Guides / Sell Sheets"
+        }
+      }
+    }
+  ],
+  "scope_note": "HTML-only and asset-link-only replay. Technical rows loaded by JavaScript are held. The four slugs following global/brands differentiate the two detail variants by path shape only; order-code headings require technical row evidence.",
+  "learned": "seeded from ref-cooper (runs/lighting-icm-2026-12-10/ref-cooper/site-playbooks, Codex 2026-12-10, its 33 survey pages). Edited 2026-12-11 by cooper ICM agent: sku = H1 order code on variant pages (no Catalog Number row exists on the site; code+UPC corroborated on rendered family Stock catalog list), standalone pages sku = single-token code heading only; children = rendered .product-table-list__product-main h3. Pages: halo/1065154/lcr-series-canless-led-downlighting (+/lcr615rd9fse020), halo-commercial/11378451/hcd468-..., metalux/11399995/.../24mms-l3c3-unv, halo/134992/pwt250pc-series. Round 2 05: sku extract accepts codes without digits (RSP-C-ZR)."
+}

@@ -1,0 +1,6 @@
+pass 149 urls (lighting-ref-urls.txt = product-urls.txt). Sources: robots.txt -> /sitemap.xml (flat urlset, 566: 149 product pages, 135 case studies, ~270 news/blog, listings).
+By line: TROV 15 (14 + trov-l60-asym-cove-kicker-reflector), RISE 8, OIO 5, Lumium 35, Soraa 22, accessories 64 (TROV 39, RISE 22, Soraa 2, EcoSpec 1).
+Sitemap vs listing: /product-search/ (= /products/ and /products/accessories/ redirect target) links 144 product pages, all in the sitemap; the sitemap adds 5 OIO pages (oio-bar/line/plane products + oio-grid 2x2/2x4 linked only from /oio/ menu). Line listings /products/{trov,rise,lumium,soraa}/ = same pages. No other finder; site search = WordPress search.
+Docs index: /resources/ lists 860 unique doc links by product (spec-sheets 165, cad-drawings 134, LM79 131, energy-labels 99, ies-files 91, installation-guides 70, revit 50, marketing 34, compatibility 21); saved in lighting-index-pages.json and imported into the cache. Product pages carry the same per-product links with labels, so capture uses the pages.
+/products/discontinued/: 64 doc links (old Lumium Hafnium/Magnesium-1/2/Neutron, EcoSpec) with no product pages: not products.
+Under 300 urls; split over 5 browsers per user decision 2026-12-13.

@@ -1,0 +1,162 @@
+{
+ "site": "https://www.atkore.com",
+ "pages": 17,
+ "unmatched_pages": [
+  "https://www.atkore.com/products/water-plumbing-and-gas-pipe",
+  "https://www.atkore.com/products/strut-and-fittings/P1003",
+  "https://www.atkore.com/Products/Water-Plumbing-and-Gas-Pipe",
+  "https://www.atkore.com/Products/Strut-and-Fittings",
+  "https://www.atkore.com/Products/Cable-Tray-Systems",
+  "https://www.atkore.com/Products/Pre-Wired-and-Modular-Devices"
+ ],
+ "variants": {
+  "Atkore product family page": {
+   "pages": 11,
+   "fields": {
+    "name": "11/11",
+    "sku": "7/11",
+    "child_description": "7/11",
+    "specs": "7/11",
+    "image": "11/11",
+    "spec_sheet": "0/11",
+    "catalog": "11/11",
+    "category": "11/11",
+    "description": "11/11",
+    "install_guide": "0/11",
+    "certificates": "5/11"
+   }
+  }
+ },
+ "failing": {
+  "Atkore product family page.sku": [
+   {
+    "page": "https://www.atkore.com/de-eu/products/cable-management-systems/d",
+    "trace": [
+     "read FAIL no matching HTML value"
+    ]
+   },
+   {
+    "page": "https://www.atkore.com/en-gb/products/cable-management-systems/cover-clip",
+    "trace": [
+     "read FAIL no matching HTML value"
+    ]
+   },
+   {
+    "page": "https://www.atkore.com/en-gb/products/cable-management-systems/hsp",
+    "trace": [
+     "read FAIL no matching HTML value"
+    ]
+   }
+  ],
+  "Atkore product family page.child_description": [
+   {
+    "page": "https://www.atkore.com/de-eu/products/cable-management-systems/d",
+    "trace": [
+     "read FAIL no matching HTML value"
+    ]
+   },
+   {
+    "page": "https://www.atkore.com/en-gb/products/cable-management-systems/cover-clip",
+    "trace": [
+     "read FAIL no matching HTML value"
+    ]
+   },
+   {
+    "page": "https://www.atkore.com/en-gb/products/cable-management-systems/hsp",
+    "trace": [
+     "read FAIL no matching HTML value"
+    ]
+   }
+  ],
+  "Atkore product family page.specs": [
+   {
+    "page": "https://www.atkore.com/de-eu/products/cable-management-systems/d",
+    "trace": [
+     "read FAIL no matching HTML value"
+    ]
+   },
+   {
+    "page": "https://www.atkore.com/en-gb/products/cable-management-systems/cover-clip",
+    "trace": [
+     "read FAIL no matching HTML value"
+    ]
+   },
+   {
+    "page": "https://www.atkore.com/en-gb/products/cable-management-systems/hsp",
+    "trace": [
+     "read FAIL no matching HTML value"
+    ]
+   }
+  ],
+  "Atkore product family page.spec_sheet": [
+   {
+    "page": "https://www.atkore.com/de-eu/products/cable-management-systems/d",
+    "trace": [
+     "read FAIL no matching HTML value"
+    ]
+   },
+   {
+    "page": "https://www.atkore.com/de-eu/products/cable-management-systems/dkbs",
+    "trace": [
+     "read FAIL no matching HTML value"
+    ]
+   },
+   {
+    "page": "https://www.atkore.com/de-eu/products/cable-management-systems/dkg",
+    "trace": [
+     "read FAIL no matching HTML value"
+    ]
+   }
+  ],
+  "Atkore product family page.install_guide": [
+   {
+    "page": "https://www.atkore.com/de-eu/products/cable-management-systems/d",
+    "trace": [
+     "read FAIL no matching HTML value"
+    ]
+   },
+   {
+    "page": "https://www.atkore.com/de-eu/products/cable-management-systems/dkbs",
+    "trace": [
+     "read FAIL no matching HTML value"
+    ]
+   },
+   {
+    "page": "https://www.atkore.com/de-eu/products/cable-management-systems/dkg",
+    "trace": [
+     "read FAIL no matching HTML value"
+    ]
+   }
+  ],
+  "Atkore product family page.certificates": [
+   {
+    "page": "https://www.atkore.com/en-gb/products/cable-management-systems/cover-clip",
+    "trace": [
+     "read FAIL no matching HTML value"
+    ]
+   },
+   {
+    "page": "https://www.atkore.com/en-gb/products/cable-management-systems/hdb-ladder",
+    "trace": [
+     "read FAIL no matching HTML value"
+    ]
+   },
+   {
+    "page": "https://www.atkore.com/en-gb/products/cable-management-systems/hsp",
+    "trace": [
+     "read FAIL no matching HTML value"
+    ]
+   }
+  ]
+ },
+ "missing_instructions": [],
+ "html_only": true,
+ "page_and_robots_requests": 2,
+ "stopped": "",
+ "unattempted": 0,
+ "families": {},
+ "parts_with_parent": 0,
+ "spec_sources": {
+  "none": 17
+ }
+}

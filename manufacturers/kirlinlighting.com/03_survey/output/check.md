@@ -1,0 +1,1 @@
+pass (WordPress product template: title = sku before ' - Kirlin Lighting', h1 name, hero subtitle = description, og:image, li/strong spec list, .product-hero-download docs; fetch HTML = goto HTML on lrr-04105)

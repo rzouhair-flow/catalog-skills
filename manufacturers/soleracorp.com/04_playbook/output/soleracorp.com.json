@@ -1,0 +1,296 @@
+{
+ "site": "https://soleracorp.com",
+ "learned": "2026-12-11, solera ICM agent (sample gap-fill), plain HTTP rung 1, shape after mulelighting.com playbook. Walk-through of cached HTML: cedro, tic-tac-toe, bc (Brochures popup), zilla (Installation popup), aurora (empty h2), embassy (no IES), plus the 30-page survey sample. 05 round 2: split variant 'system' (pages with no General Spec Sheet: delta-rail, bases-and-poles-options); specs not_available_when widened.",
+ "navigation": {
+  "start": [
+   "https://soleracorp.com/luminaires.html"
+  ],
+  "product_links": {
+   "do": "read",
+   "css": "a[href$='.html']",
+   "attr": "href",
+   "all": true
+  },
+  "instructions": "No sitemap, no robots. Luminaires menu: Interior (Pendant, Surface, Recessed, Delta Rail) and Exterior (Bollard, Surface, Post Top/Pole Mount, Light Column, Recessed, Bases and Poles) listing pages (02 listing-urls.txt), no pagers; each lists products as root /<slug>.html links. Menu/info pages (about-us, contact-us, ral, downloads, applications, agent-locator) and application case-study lists (interior-122, exterior-157) are not products. http://soleracorp.com/<slug>.html 302s to a generic index.php page: use https. Unknown slugs return the same generic 200 page (soft 404: no .ip-r).",
+  "not_products": [
+   "/luminaires.html",
+   "/interior.html",
+   "/exterior.html",
+   "/applications.html",
+   "/downloads.html",
+   "/interior-122.html",
+   "/exterior-157.html",
+   "/files/",
+   "/images/"
+  ]
+ },
+ "variants": [
+  {
+   "name": "series",
+   "match": {
+    "css": ".ipr-files a[href$='.pdf']"
+   },
+   "fields": {
+    "sku": {
+     "steps": [
+      {
+       "do": "read",
+       "css": ".ip-r > h1"
+      }
+     ],
+     "sku_kind": "series",
+     "instructions": "Heading right of the photo (.ip-r > h1; the same text is in the top banner h1). It prints the series code (e.g. 'SRB-3-F', 'WND-1', 'AXD-S') or a series name ('ROCK BOLLARD', 'OUTDOOR GLOBES'). No orderable part code is printed on the page; full codes are built in the spec sheet ordering grid: never build them.",
+     "verify": "equals the last breadcrumb item and the .ip-r h1",
+     "pitfalls": [
+      "IES file names (CEDRO-8W-LED-3000K-OPL.ies) look like part codes: file names, never proof",
+      "slug suffixes (-463, -464, -612) are page ids, not part of the code"
+     ],
+     "not_available_when": "never seen"
+    },
+    "name": {
+     "steps": [
+      {
+       "do": "read",
+       "css": ".ip-r > h1"
+      }
+     ],
+     "instructions": "Same heading as sku (.ip-r > h1). The h2 under it is the mount type (Wall Mount, Bollard, Pendant).",
+     "verify": "equals the last breadcrumb item",
+     "pitfalls": [
+      "<title> is 'Solera Corp' on every page: site furniture"
+     ],
+     "not_available_when": "never seen"
+    },
+    "category": {
+     "steps": [
+      {
+       "do": "read",
+       "css": ".breadcrumbs a:not(:first-child):not(:last-child) span",
+       "all": true
+      }
+     ],
+     "instructions": "Breadcrumb under the banner: Luminaires > Interior|Exterior > <type> > <product>. Category = the middle items (e.g. Exterior > Surface).",
+     "verify": "Interior or Exterior followed by a menu type",
+     "pitfalls": [
+      "first item Luminaires and last item (the product) are not category"
+     ],
+     "not_available_when": "never seen"
+    },
+    "description": {
+     "steps": [
+      {
+       "do": "read",
+       "css": ".ip-r .ipr-descr p",
+       "all": true
+      }
+     ],
+     "instructions": "Text block right of the photo (.ipr-descr): prose paragraphs, then 'Specifiable highlights and options include:' and a bullet list.",
+     "verify": "prose about this product",
+     "pitfalls": [
+      "a second empty .ipr-descr sits below the product block"
+     ],
+     "not_available_when": "never seen"
+    },
+    "image": {
+     "steps": [
+      {
+       "do": "read",
+       "css": ".ip-gallery a.ipg-main",
+       "attr": "href"
+      }
+     ],
+     "instructions": "Main photo left (.ip-gallery a.ipg-main href, same as its img src), /images/luminaires/<file>.jpg|png. Record the URL; never download.",
+     "verify": "URL under /images/luminaires/",
+     "pitfalls": [
+      "menu thumbnails /images/luminaires/interior.png, bollard.png etc. are site furniture",
+      "some products use a shared placeholder (sds.html -> discuss.png)"
+     ],
+     "not_available_when": "never seen"
+    },
+    "specs": {
+     "steps": [
+      {
+       "do": "read",
+       "css": ".ip-r .ipr-descr li",
+       "all": true
+      }
+     ],
+     "instructions": "Bullets under 'Specifiable highlights and options include:' in .ipr-descr (options such as Dimming, Tamperproof Hardware, Remote Driver). No label/value table on the site; full specs are in the spec sheet.",
+     "verify": "bullets about this product",
+     "pitfalls": [
+      "not label/value pairs"
+     ],
+     "not_available_when": "about 1 in 6 pages has prose only, no bullets (wedge-wm, mill, sox-bld, gm-bollard, jupiter-495)"
+    },
+    "spec_sheet": {
+     "steps": [
+      {
+       "do": "read",
+       "css": ".ipr-files a[href$='.pdf']",
+       "attr": "href",
+       "all": true
+      }
+     ],
+     "instructions": "Button row under the text: 'General Spec Sheet' links /files/luminaires/<slug>-<n>.pdf (title attr = '<NAME>.pdf'). Record href; never open.",
+     "verify": "PDF under /files/luminaires/ with link text 'General Spec Sheet'",
+     "pitfalls": [
+      "'IES Files', 'Installation instructions', 'Brochures' buttons are popup anchors (#ies-popup...), not sheets",
+      "footer Terms & Conditions /files/common/ PDF is site furniture"
+     ],
+     "not_available_when": "never seen in sample"
+    },
+    "installation": {
+     "steps": [
+      {
+       "do": "read",
+       "css": "#instruct-popup a[href]",
+       "attr": "href",
+       "all": true
+      }
+     ],
+     "instructions": "Button 'Installation instructions' opens a popup; its PDF links are in the static HTML div#instruct-popup (a.data-pdf). Record hrefs.",
+     "verify": "PDF in #instruct-popup",
+     "pitfalls": [],
+     "not_available_when": "most pages have no Installation instructions button (2/30 sample)"
+    },
+    "drawing_cad": {
+     "steps": [
+      {
+       "do": "read",
+       "css": "#ies-popup a[href]",
+       "attr": "href",
+       "all": true
+      }
+     ],
+     "instructions": "Button 'IES Files' opens a popup; IES photometry links are in the static HTML div#ies-popup (a.data-ies, file name in the span). Record hrefs; never download.",
+     "verify": ".ies under /files/luminaires/",
+     "pitfalls": [
+      "IES only; no CAD/BIM on the site"
+     ],
+     "not_available_when": "about 1 in 10 pages has no IES Files button (embassy, vela-bld, outdoor-globes)"
+    },
+    "catalog": {
+     "steps": [
+      {
+       "do": "read",
+       "css": "#brochure-popup a[href]",
+       "attr": "href",
+       "all": true
+      }
+     ],
+     "instructions": "Button 'Brochures' opens a popup; brochure PDFs are in div#brochure-popup. Record hrefs.",
+     "verify": "PDF in #brochure-popup",
+     "pitfalls": [],
+     "not_available_when": "few pages (bc, delta-rail, bases-and-poles-options)"
+    }
+   }
+  },
+  {
+   "name": "system",
+   "match": {
+    "css": ".ip-r > h1"
+   },
+   "fields": {
+    "sku": {
+     "steps": [
+      {
+       "do": "read",
+       "css": ".ip-r > h1"
+      }
+     ],
+     "sku_kind": "series",
+     "instructions": "System/options pages: heading .ip-r > h1 is the system name ('DELTA RAIL', 'BASES AND POLES OPTIONS'), no code; keep as printed (sku_kind series).",
+     "verify": "equals the last breadcrumb item and the .ip-r h1",
+     "pitfalls": [
+      "IES file names (CEDRO-8W-LED-3000K-OPL.ies) look like part codes: file names, never proof",
+      "slug suffixes (-463, -464, -612) are page ids, not part of the code"
+     ],
+     "not_available_when": "never seen"
+    },
+    "name": {
+     "steps": [
+      {
+       "do": "read",
+       "css": ".ip-r > h1"
+      }
+     ],
+     "instructions": "Same heading as sku (.ip-r > h1). The h2 under it is the mount type (Wall Mount, Bollard, Pendant).",
+     "verify": "equals the last breadcrumb item",
+     "pitfalls": [
+      "<title> is 'Solera Corp' on every page: site furniture"
+     ],
+     "not_available_when": "never seen"
+    },
+    "category": {
+     "steps": [
+      {
+       "do": "read",
+       "css": ".breadcrumbs a:not(:first-child):not(:last-child) span",
+       "all": true
+      }
+     ],
+     "instructions": "Breadcrumb under the banner: Luminaires > Interior|Exterior > <type> > <product>. Category = the middle items (e.g. Exterior > Surface).",
+     "verify": "Interior or Exterior followed by a menu type",
+     "pitfalls": [
+      "first item Luminaires and last item (the product) are not category"
+     ],
+     "not_available_when": "never seen"
+    },
+    "description": {
+     "steps": [
+      {
+       "do": "read",
+       "css": ".ip-r .ipr-descr p",
+       "all": true
+      }
+     ],
+     "instructions": "Text block right of the photo (.ipr-descr): prose paragraphs, then 'Specifiable highlights and options include:' and a bullet list.",
+     "verify": "prose about this product",
+     "pitfalls": [
+      "a second empty .ipr-descr sits below the product block"
+     ],
+     "not_available_when": "never seen"
+    },
+    "image": {
+     "steps": [
+      {
+       "do": "read",
+       "css": ".ip-gallery a.ipg-main",
+       "attr": "href"
+      }
+     ],
+     "instructions": "Main photo left (.ip-gallery a.ipg-main href, same as its img src), /images/luminaires/<file>.jpg|png. Record the URL; never download.",
+     "verify": "URL under /images/luminaires/",
+     "pitfalls": [
+      "menu thumbnails /images/luminaires/interior.png, bollard.png etc. are site furniture",
+      "some products use a shared placeholder (sds.html -> discuss.png)"
+     ],
+     "not_available_when": "never seen"
+    },
+    "catalog": {
+     "steps": [
+      {
+       "do": "read",
+       "css": "#brochure-popup a[href]",
+       "attr": "href",
+       "all": true
+      }
+     ],
+     "instructions": "System/options pages (Delta Rail pool rail system, Bases and Poles Options) have no 'General Spec Sheet' button; their only document is under 'Brochures' (div#brochure-popup). Record hrefs.",
+     "verify": "PDF in #brochure-popup",
+     "pitfalls": [],
+     "not_available_when": "never seen on system pages"
+    }
+   }
+  }
+ ],
+ "not_published": {
+  "manual": "none",
+  "certificate": "none on product pages",
+  "sds": "none",
+  "lifecycle": "not stated",
+  "children": "series pages; no part list on page; orderable codes only in spec sheet ordering grid",
+  "etim": "not on site",
+  "spec_sheet_on_system_pages": "delta-rail.html and bases-and-poles-options.html carry a Brochures PDF only, no General Spec Sheet"
+ }
+}

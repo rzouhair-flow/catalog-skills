@@ -1,0 +1,37 @@
+{
+  "unit": {
+    "id": 1002,
+    "kind": "classify",
+    "tier": "example",
+    "manufacturer": "Leviton",
+    "lease_minutes": 30
+  },
+  "instructions": "Same as the first classify unit of this run: use those instructions.",
+  "clusters": [
+    {
+      "cluster_id": 44,
+      "category": "Wallplates",
+      "product_count": 9,
+      "samples": [
+        {"name": "1-Gang Midway Duplex Wallplate Nylon White", "sku": "PJ8-W"}
+      ],
+      "candidates": [
+        "EC000007 Cover frame for domestic switching devices [Wallplates]",
+        "EC000125 Socket outlet [Socket outlets]"
+      ]
+    }
+  ],
+  "response_schema": "Same as the first classify unit of this run: use those response schema.",
+  "submit_to": "/example/taxonomy/tasks/1002/submit",
+  "release_to": "/example/taxonomy/tasks/1002/release",
+  "_reference_answer": {
+    "decisions": [
+      {
+        "cluster_id": 44,
+        "class_id": "EC000007",
+        "confidence": 0.92,
+        "rationale": "1-gang duplex wallplate matches cover frame for domestic switching devices."
+      }
+    ]
+  }
+}

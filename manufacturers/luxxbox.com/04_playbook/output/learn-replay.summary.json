@@ -1,0 +1,135 @@
+{
+ "site": "https://www.luxxbox.com",
+ "pages": 6,
+ "unmatched_pages": [],
+ "variants": {
+  "product": {
+   "pages": 6,
+   "fields": {
+    "sku": "0/6",
+    "name": "6/6",
+    "category": "0/6",
+    "image": "6/6",
+    "spec_sheet": "5/6",
+    "installation": "5/6",
+    "manual": "5/6",
+    "photometry": "5/6",
+    "drawing_cad": "3/6",
+    "certificate": "5/6"
+   }
+  }
+ },
+ "failing": {
+  "product.sku": [
+   {
+    "page": "https://www.luxxbox.com/product/blade/",
+    "trace": [
+     "read FAIL no matching HTML value"
+    ]
+   },
+   {
+    "page": "https://www.luxxbox.com/product/linea-mesh/",
+    "trace": [
+     "read FAIL no matching HTML value"
+    ]
+   },
+   {
+    "page": "https://www.luxxbox.com/product/kurtain/",
+    "trace": [
+     "read FAIL no matching HTML value"
+    ]
+   }
+  ],
+  "product.category": [
+   {
+    "page": "https://www.luxxbox.com/product/blade/",
+    "trace": [
+     "read FAIL no matching HTML value"
+    ]
+   },
+   {
+    "page": "https://www.luxxbox.com/product/linea-mesh/",
+    "trace": [
+     "read FAIL no matching HTML value"
+    ]
+   },
+   {
+    "page": "https://www.luxxbox.com/product/kurtain/",
+    "trace": [
+     "read FAIL no matching HTML value"
+    ]
+   }
+  ],
+  "product.drawing_cad": [
+   {
+    "page": "https://www.luxxbox.com/product/blade/",
+    "trace": [
+     "read FAIL no matching HTML value"
+    ]
+   },
+   {
+    "page": "https://www.luxxbox.com/product/linea-mesh/",
+    "trace": [
+     "read FAIL no matching HTML value"
+    ]
+   },
+   {
+    "page": "https://www.luxxbox.com/product/adhesive-tape/",
+    "trace": [
+     "read FAIL no matching HTML value"
+    ]
+   }
+  ],
+  "product.spec_sheet": [
+   {
+    "page": "https://www.luxxbox.com/product/adhesive-tape/",
+    "trace": [
+     "read FAIL no matching HTML value"
+    ]
+   }
+  ],
+  "product.installation": [
+   {
+    "page": "https://www.luxxbox.com/product/adhesive-tape/",
+    "trace": [
+     "read FAIL no matching HTML value"
+    ]
+   }
+  ],
+  "product.manual": [
+   {
+    "page": "https://www.luxxbox.com/product/adhesive-tape/",
+    "trace": [
+     "read FAIL no matching HTML value"
+    ]
+   }
+  ],
+  "product.photometry": [
+   {
+    "page": "https://www.luxxbox.com/product/adhesive-tape/",
+    "trace": [
+     "read FAIL no matching HTML value"
+    ]
+   }
+  ],
+  "product.certificate": [
+   {
+    "page": "https://www.luxxbox.com/product/adhesive-tape/",
+    "trace": [
+     "read FAIL no matching HTML value"
+    ]
+   }
+  ]
+ },
+ "missing_instructions": [],
+ "html_only": true,
+ "page_and_robots_requests": 0,
+ "stopped": "",
+ "unattempted": 0,
+ "families": {},
+ "parts_with_parent": 0,
+ "spec_sources": {
+  "linked_spec_sheet_unproven": 5,
+  "none": 1
+ }
+}

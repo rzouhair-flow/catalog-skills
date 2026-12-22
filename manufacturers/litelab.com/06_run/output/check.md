@@ -1,0 +1,1 @@
+pass 163/163 product pages captured (lead p3 93 in res-000..005, split-5 p5 70 in split-5/res-500..502), 0 blocks, 0 errors; merged by lighting-capture/build-results.py into lighting-results.csv (163 lines, one per URL key), products.csv, lighting-summary.json; dupcheck GATE PASS.

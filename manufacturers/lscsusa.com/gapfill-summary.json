@@ -1,0 +1,11 @@
+{
+ "host": "lscsusa.com",
+ "gap_urls": 676,
+ "mapped": 267,
+ "filled_urls": {
+  "image": 267,
+  "desc": 0,
+  "feat": 0
+ },
+ "fill_scope": "page_only (family level)"
+}

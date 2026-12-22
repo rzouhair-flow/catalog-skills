@@ -1,0 +1,472 @@
+{
+ "report": {
+  "site": "https://www.polywater.com",
+  "pages": 6,
+  "unmatched_pages": [],
+  "variants": {
+   "product": {
+    "pages": 5,
+    "fields": {
+     "name": "5/5",
+     "sku": "5/5",
+     "image": "5/5",
+     "description": "5/5",
+     "spec_sheet": "4/5",
+     "installation": "4/5",
+     "certificate": "1/5",
+     "sds": "5/5"
+    }
+   },
+   "category_listing": {
+    "pages": 1,
+    "fields": {
+     "name": "1/1",
+     "children": "1/1"
+    }
+   }
+  },
+  "failing": {
+   "product.certificate": [
+    {
+     "page": "https://www.polywater.com/en/product/polywater-prelube-2000-lubricant/",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    },
+    {
+     "page": "https://www.polywater.com/en/product/polywater-upr-wood-utility-pole-repair/",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    },
+    {
+     "page": "https://www.polywater.com/en/product/polywater-zipseal-foam-sealant-system/",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    }
+   ],
+   "product.spec_sheet": [
+    {
+     "page": "https://www.polywater.com/en/product/polywater-type-s-1-cleaner-and-water-repellent-wipe/",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    }
+   ],
+   "product.installation": [
+    {
+     "page": "https://www.polywater.com/en/product/polywater-type-s-1-cleaner-and-water-repellent-wipe/",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    }
+   ]
+  },
+  "missing_instructions": [],
+  "html_only": true,
+  "page_and_robots_requests": 0,
+  "stopped": "",
+  "unattempted": 0,
+  "families": {
+   "listed": 1
+  },
+  "parts_with_parent": 0,
+  "spec_sources": {
+   "linked_spec_sheet_unproven": 4,
+   "none": 2
+  }
+ },
+ "results": [
+  {
+   "url": "https://www.polywater.com/en/product/polywater-prelube-2000-lubricant/",
+   "variant": "product",
+   "children_kind": null,
+   "fields": {
+    "name": [
+     "Polywater ® Prelube 2000™ Cable Blowing Lubricant"
+    ],
+    "sku": [
+     "Prelube 2000"
+    ],
+    "image": [
+     "https://www.polywater.com/wp-content/uploads/2020/09/P-35-Condux-Blowing-Machine-ACR.jpg"
+    ],
+    "description": [
+     "Increases installation distance when blowing fiber optic cable.",
+     "Polywater® Prelube 2000™ lubricant is developed for conduit pre-lubrication during cable blowing. It reduces frictional drag and increases the distance cable can be installed in a continuous length through its efficient coating thickness.",
+     "Request a Quote"
+    ],
+    "spec_sheet": [
+     "https://www.polywater.com/en/technical-data-sheet/polywater-prelube-2000-tds-en/"
+    ],
+    "installation": [
+     "https://www.polywater.com/en/resource/lubricant-installation-guide-communication-cable-pulling-and-blowing/"
+    ],
+    "certificate": [],
+    "sds": [
+     "https://www.polywater.com/en/sds/prelube-2000-cable-blowing-lubricant-p-nam-english/",
+     "https://www.polywater.com/en/sds/prelube-2000-cable-blowing-lubricant-winter-grade-wp-nam-english/"
+    ]
+   },
+   "trace": {
+    "name": [
+     "read ok"
+    ],
+    "sku": [
+     "read ok"
+    ],
+    "image": [
+     "read ok"
+    ],
+    "description": [
+     "read ok"
+    ],
+    "spec_sheet": [
+     "read ok"
+    ],
+    "installation": [
+     "read ok"
+    ],
+    "certificate": [
+     "read FAIL no matching HTML value"
+    ],
+    "sds": [
+     "read ok"
+    ]
+   },
+   "spec_source": {
+    "source": "linked_spec_sheet_unproven",
+    "url": "https://www.polywater.com/en/technical-data-sheet/polywater-prelube-2000-tds-en/"
+   }
+  },
+  {
+   "url": "https://www.polywater.com/en/product/polywater-upr-wood-utility-pole-repair/",
+   "variant": "product",
+   "children_kind": null,
+   "fields": {
+    "name": [
+     "Polywater ® UPR™ Wood Utility Pole Repair"
+    ],
+    "sku": [
+     "UPR"
+    ],
+    "image": [
+     "https://www.polywater.com/wp-content/uploads/2020/09/DSC_7391.jpg"
+    ],
+    "description": [
+     "Restore the integrity of damaged wood utility poles to maximize their life expectancy with woodpecker hole filler.",
+     "Polywater UPR-PR and UPR-NF (no flow) woodpecker hole repair kits make it easy to repair woodpecker damage, cracks, and pole line hardware holes on wood utility poles and cross arms, including sealing the pole top barrier. The resin and hardener of Polywater’s utility pole foam are specially formulated to expand and fill irregular-shaped cavities protecting poles from rot and returning them to a secure condition. UPR-NF woodpecker hole filler is formulated to thicken immediately and increase in viscosity as it expands, which decreases leaking out of cracks and crevices while speeding up application.",
+     "Request a Quote"
+    ],
+    "spec_sheet": [
+     "https://www.polywater.com/wp-content/uploads/2022/01/UPR_NF_TDS.pdf",
+     "https://www.polywater.com/wp-content/uploads/2022/01/UPR_PR_TDS.pdf"
+    ],
+    "installation": [
+     "https://www.polywater.com/wp-content/uploads/2021/07/87951-004-UPR-PR250-1.pdf",
+     "https://www.polywater.com/wp-content/uploads/2021/07/87955-005-UPR-NF-Pole-Repair-Sealant.pdf"
+    ],
+    "certificate": [],
+    "sds": [
+     "https://www.polywater.com/en/sds/upr-pole-repair-compound-type-upr-pr-kit-nam-english/",
+     "https://www.polywater.com/en/sds/upr-pole-repair-no-flow-type-upr-nf-kit-nam-english/"
+    ]
+   },
+   "trace": {
+    "name": [
+     "read ok"
+    ],
+    "sku": [
+     "read ok"
+    ],
+    "image": [
+     "read ok"
+    ],
+    "description": [
+     "read ok"
+    ],
+    "spec_sheet": [
+     "read ok"
+    ],
+    "installation": [
+     "read ok"
+    ],
+    "certificate": [
+     "read FAIL no matching HTML value"
+    ],
+    "sds": [
+     "read ok"
+    ]
+   },
+   "spec_source": {
+    "source": "linked_spec_sheet_unproven",
+    "url": "https://www.polywater.com/wp-content/uploads/2022/01/UPR_NF_TDS.pdf"
+   }
+  },
+  {
+   "url": "https://www.polywater.com/it/product/polywater-bonduit-adesivo-per-condotti/",
+   "variant": "product",
+   "children_kind": null,
+   "fields": {
+    "name": [
+     "Adesivo per condotti Polywater ® BonDuit ®"
+    ],
+    "sku": [
+     "BonDuit"
+    ],
+    "image": [
+     "https://www.polywater.com/wp-content/uploads/2020/09/DSC_7529.jpg"
+    ],
+    "description": [
+     "Crea legami resistenti, impermeabili e a tenuta stagna con la colla per condotti in HDPE.",
+     "La colla per condotti Polywater® BonDuit™ unisce condotti in polietilene (tubi in PE) a condotti in PVC, vetroresina o metallo. Questo adesivo per HDPE offre un’alternativa di qualità superiore e facile da applicare all’unione di condotti mediante giunti meccanici.  L’adesivo in resina bicomponente a polimerizzazione rapida crea una tenuta ermetica e resistente all’acqua e all’aria. Polywater BonDuit® XL rappresenta un’eccellente soluzione per condotti da 3 in. (75 mm) e più grandi e consente di soddisfare il codice NEC per la transizione fuori terra e verso PVC o acciaio rigido zincato. Questa colla per condotti è utilizzabile in progetti sia interni che esterni. Entrambi i tipi di kit di adesivo per HDPE si legano in modo durevole, resistono ai movimenti e alle vibrazioni, sono quindi l’ideale per le applicazioni lungo i bordi delle strade o in prossimità di apparecchiature elettriche quali trasformatori o quadri elettrici.",
+     "Richiedi un preventivo"
+    ],
+    "spec_sheet": [
+     "https://www.polywater.com/it/technical-data-sheet/bonduit-bt-tds-it-a4/"
+    ],
+    "installation": [
+     "https://www.polywater.com/it/resource/istruzioni-per-lapplicazione-polywater-bonduit/",
+     "https://www.polywater.com/it/resource/istruzioni-per-lapplicazione-polywater-bonduit-btxl-250/"
+    ],
+    "certificate": [
+     "https://www.polywater.com/en/resource/ul-746a-recognition-test-report-2/"
+    ],
+    "sds": [
+     "https://www.polywater.com/en/knowledge-hub/sds/bonduit-conduit-adhesive-kit-bt-nam-english/",
+     "https://www.polywater.com/en/knowledge-hub/sds/bonduit-conduit-adhesive-kit-btxl-nam-english/"
+    ]
+   },
+   "trace": {
+    "name": [
+     "read ok"
+    ],
+    "sku": [
+     "read ok"
+    ],
+    "image": [
+     "read ok"
+    ],
+    "description": [
+     "read ok"
+    ],
+    "spec_sheet": [
+     "read ok"
+    ],
+    "installation": [
+     "read ok"
+    ],
+    "certificate": [
+     "read ok"
+    ],
+    "sds": [
+     "read ok"
+    ]
+   },
+   "spec_source": {
+    "source": "linked_spec_sheet_unproven",
+    "url": "https://www.polywater.com/it/technical-data-sheet/bonduit-bt-tds-it-a4/"
+   }
+  },
+  {
+   "url": "https://www.polywater.com/en/product/polywater-zipseal-foam-sealant-system/",
+   "variant": "product",
+   "children_kind": null,
+   "fields": {
+    "name": [
+     "Polywater ® ZipSeal™ Foam Sealant System"
+    ],
+    "sku": [
+     "ZipSeal"
+    ],
+    "image": [
+     "https://www.polywater.com/wp-content/uploads/2025/02/ZipSeal-Syringe-blck-cable-clear-conduit-ACR.png"
+    ],
+    "description": [
+     "Fast and efficient way to seal communication ducts, small conduits, and thin annular spaces.",
+     "Polywater ZipSeal Duct Sealant protects mission-critical communication, electrical, and utility infrastructure from water, gases, and other unwelcome intrusions. This two-part, expanding foam is quick to install and easy to remove. It is packaged in a syringe for a toolless installation.",
+     "Request a Quote"
+    ],
+    "spec_sheet": [
+     "https://www.polywater.com/en/technical-data-sheet/zipseal-foam-sealant-system-tds/"
+    ],
+    "installation": [
+     "https://www.polywater.com/en/resource/application-instructions-polywater-zipseal/"
+    ],
+    "certificate": [],
+    "sds": [
+     "https://www.polywater.com/en/sds/zipseal-duct-block-kit-zip-nam-english/"
+    ]
+   },
+   "trace": {
+    "name": [
+     "read ok"
+    ],
+    "sku": [
+     "read ok"
+    ],
+    "image": [
+     "read ok"
+    ],
+    "description": [
+     "read ok"
+    ],
+    "spec_sheet": [
+     "read ok"
+    ],
+    "installation": [
+     "read ok"
+    ],
+    "certificate": [
+     "read FAIL no matching HTML value"
+    ],
+    "sds": [
+     "read ok"
+    ]
+   },
+   "spec_source": {
+    "source": "linked_spec_sheet_unproven",
+    "url": "https://www.polywater.com/en/technical-data-sheet/zipseal-foam-sealant-system-tds/"
+   }
+  },
+  {
+   "url": "https://www.polywater.com/en/product/polywater-type-s-1-cleaner-and-water-repellent-wipe/",
+   "variant": "product",
+   "children_kind": null,
+   "fields": {
+    "name": [
+     "Polywater ® Type S-1™ Cleaner and Water-Repellent Wipe"
+    ],
+    "sku": [
+     "S-1"
+    ],
+    "image": [
+     "https://www.polywater.com/wp-content/uploads/2020/10/DSC_7220.jpg"
+    ],
+    "description": [
+     "For the maintenance and protection of live-line hot sticks and fiberglass tools.",
+     "Polywater® Type S-1™ Wipes help meet the daily requirement to inspect and clean hot sticks prior to each use. The wipes safely remove contaminants that contribute to tracking hazards, and then leave hot sticks with a protective silicone coating. Polywater Type S-1 is also effective at cleaning and coating telescoping sticks and fiberglass rodders so they glide into conduits without sticking.",
+     "Request a Quote"
+    ],
+    "spec_sheet": [],
+    "installation": [],
+    "certificate": [],
+    "sds": [
+     "https://www.polywater.com/en/sds/type-s-hotstick-cleaner-water-repellent-wipe-s-nam-english/"
+    ]
+   },
+   "trace": {
+    "name": [
+     "read ok"
+    ],
+    "sku": [
+     "read ok"
+    ],
+    "image": [
+     "read ok"
+    ],
+    "description": [
+     "read ok"
+    ],
+    "spec_sheet": [
+     "read FAIL no matching HTML value"
+    ],
+    "installation": [
+     "read FAIL no matching HTML value"
+    ],
+    "certificate": [
+     "read FAIL no matching HTML value"
+    ],
+    "sds": [
+     "read ok"
+    ]
+   }
+  },
+  {
+   "url": "https://www.polywater.com/en/products/lubricants/?industry=lubricants",
+   "variant": "category_listing",
+   "children_kind": "listed",
+   "fields": {
+    "name": [
+     "Cable and Wire Pulling Lubricants"
+    ],
+    "children": [
+     "https://www.polywater.com/en/product/polywater-j-lubricant/",
+     "https://www.polywater.com/en/product/polywater-lz-lubricant/",
+     "https://www.polywater.com/en/product/polywater-pj-lubricant/",
+     "https://www.polywater.com/en/product/polywater-nn-lubricant/",
+     "https://www.polywater.com/en/product/polywater-prelube-2000-lubricant/",
+     "https://www.polywater.com/en/product/polywater-f-lubricant/",
+     "https://www.polywater.com/en/product/polywater-fttx-lubricant/",
+     "https://www.polywater.com/en/product/polywater-spy-sprayable-cable-pulling-lubricant/",
+     "https://www.polywater.com/en/product/polywater-clr-lubricant/",
+     "https://www.polywater.com/en/product/polywater-cablefree-loosener/",
+     "https://www.polywater.com/en/product/polywater-cgl-lubricant/",
+     "https://www.polywater.com/en/product/polywater-cipp-lubricant/"
+    ]
+   },
+   "trace": {
+    "name": [
+     "read ok"
+    ],
+    "children": [
+     "read ok"
+    ]
+   },
+   "family": {
+    "kind": "listed",
+    "children": [
+     {
+      "code": "",
+      "url": "https://www.polywater.com/en/product/polywater-j-lubricant/"
+     },
+     {
+      "code": "",
+      "url": "https://www.polywater.com/en/product/polywater-lz-lubricant/"
+     },
+     {
+      "code": "",
+      "url": "https://www.polywater.com/en/product/polywater-pj-lubricant/"
+     },
+     {
+      "code": "",
+      "url": "https://www.polywater.com/en/product/polywater-nn-lubricant/"
+     },
+     {
+      "code": "",
+      "url": "https://www.polywater.com/en/product/polywater-prelube-2000-lubricant/"
+     },
+     {
+      "code": "",
+      "url": "https://www.polywater.com/en/product/polywater-f-lubricant/"
+     },
+     {
+      "code": "",
+      "url": "https://www.polywater.com/en/product/polywater-fttx-lubricant/"
+     },
+     {
+      "code": "",
+      "url": "https://www.polywater.com/en/product/polywater-spy-sprayable-cable-pulling-lubricant/"
+     },
+     {
+      "code": "",
+      "url": "https://www.polywater.com/en/product/polywater-clr-lubricant/"
+     },
+     {
+      "code": "",
+      "url": "https://www.polywater.com/en/product/polywater-cablefree-loosener/"
+     },
+     {
+      "code": "",
+      "url": "https://www.polywater.com/en/product/polywater-cgl-lubricant/"
+     },
+     {
+      "code": "",
+      "url": "https://www.polywater.com/en/product/polywater-cipp-lubricant/"
+     }
+    ]
+   }
+  }
+ ]
+}

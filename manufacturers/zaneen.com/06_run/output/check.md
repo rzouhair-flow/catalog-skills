@@ -1,0 +1,1 @@
+pass: 7778/7778 lines captured (lead p3 2544, split-1 p1 1244, split-2 p2 1270, split-4 p4 1690, split-5 p5 1030), 0 blocks, 0 404; merged by build-results.py into lighting-results.csv (7778 url keys, dupcheck GATE PASS), products.csv 7778, models.csv 7236, lighting-summary.json.

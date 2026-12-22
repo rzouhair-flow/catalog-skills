@@ -1,0 +1,136 @@
+{
+  "site": "https://www.magbit.com",
+  "learned": "2026-12-11 sample gap run, fixed proxy (playwright_proxy, server HTML via the browser). WooCommerce + Elementor single product pages, one page per SKU. Walk-through: 1-1-16-x-13-single-spur-auger-bit-704-series, 1-1-2-x-6-ship-auger-bit-715-series, 1-1-16-x-18-single-spur-auger-bit-710-series. Pages captured in the browser (plain HTTP = 406 Mod_Security) and replayed from the cache. 2026-12-12: series pages (861, 909, 624, 732) checked in 05; doc census of all REF pages: no PDF/document links in the product block.",
+  "navigation": {
+    "start": [
+      "https://www.magbit.com/product/"
+    ],
+    "instructions": "WooCommerce shop: /product-category/<cat>/ listings link to /product/<cat>/<sub>/<slug>/ pages (one SKU each). Follow stated links only; never compose a slug. Never open ?add-to-cart= links (robots Disallow) or the Request a Quote / Ask a Question buttons.",
+    "not_products": [
+      "/product-category/",
+      "add-to-cart=",
+      "/request-a-quote/",
+      "/contact-us/"
+    ]
+  },
+  "variants": [
+    {
+      "name": "product",
+      "match": {
+        "css": "div.product.type-product h1.product_title"
+      },
+      "fields": {
+        "name": {
+          "steps": [
+            {
+              "do": "read",
+              "css": "h1.product_title"
+            }
+          ],
+          "instructions": "Read the H1 product title (e.g. '1-1/16″ x 13″ Single SPUR Auger Bit (704 series)')."
+        },
+        "sku": {
+          "steps": [
+            {
+              "do": "read",
+              "css": ".product_meta .sku"
+            }
+          ],
+          "instructions": "Product meta 'SKU <code>' under the title block. Auger and LONG BOY pages: one orderable part number (e.g. 704.1716, 911.0716). Series pages (851/861 step drills, 909 kits, 624/629 hole saws, 732 blades, 425 hacksaws) print a series stub ('861-', '624.', '732.', '909.Kit'): the orderable codes are the PART NUMBER cells of the Description-tab table (children)."
+        },
+        "children": {
+          "steps": [
+            {
+              "do": "read",
+              "css": "#tab-description table tr",
+              "all": true,
+              "optional": true
+            }
+          ],
+          "instructions": "Description tab table: 'Product Variations' (SIZE, SHANK SIZE, PART NUMBER, UPC) on auger pages = sibling sizes with their own pages; on series pages it is the ordering table (PART NUMBER, UPC) of this page's codes."
+        },
+        "category": {
+          "steps": [
+            {
+              "do": "read",
+              "css": ".product_meta .posted_in a",
+              "all": true,
+              "optional": true
+            }
+          ],
+          "instructions": "Product meta 'Categories' links (e.g. Auger Bits, Drill Bits)."
+        },
+        "image": {
+          "steps": [
+            {
+              "do": "read",
+              "css": ".woocommerce-product-gallery__image a",
+              "attr": "href"
+            }
+          ],
+          "instructions": "First WooCommerce gallery image link (full-size /wp-content/uploads/<file>.jpg). A gallery 'woocommerce-product-gallery--without-images' shows only woocommerce-placeholder.png ('Awaiting product image', e.g. 732 saw blades): image not published there; the route reads nothing (correct)."
+        },
+        "specs": {
+          "steps": [
+            {
+              "do": "read",
+              "css": "table.shop_attributes tr",
+              "all": true,
+              "optional": true
+            }
+          ],
+          "instructions": "'Additional information' tab attribute rows (Application, Bit Size, Length): auger pages only; series pages (step drills, kits, hole saws) have no attributes tab, their data is in the Description table (children)."
+        },
+        "description": {
+          "steps": [
+            {
+              "do": "read",
+              "css": ".woocommerce-product-details__short-description",
+              "optional": true
+            }
+          ],
+          "instructions": "Short description under the H1 (a paragraph on auger pages, a bullet list on series pages). The Prop65 toggle is a warning, not a description."
+        },
+        "spec_sheet": {
+          "steps": [
+            {
+              "do": "read",
+              "css": "div.product.type-product a[href*='.pdf']",
+              "text": "(?i)spec|data|sheet|technical|sds|catalog",
+              "attr": "href",
+              "all": true,
+              "optional": true
+            }
+          ],
+          "instructions": "A PDF link inside the product block labelled spec / data / technical sheet. Census of REF pages 2026-12-11: see REPORT; record the URL, never open it."
+        },
+        "installation": {
+          "steps": [
+            {
+              "do": "read",
+              "css": "div.product.type-product a[href*='.pdf']",
+              "text": "(?i)install|instruction|manual|guide",
+              "attr": "href",
+              "all": true,
+              "optional": true
+            }
+          ],
+          "instructions": "A PDF link inside the product block labelled installation / instructions / manual. Record the URL only."
+        },
+        "certificate": {
+          "steps": [
+            {
+              "do": "read",
+              "css": "div.product.type-product a[href*='.pdf']",
+              "text": "(?i)certif|declaration|conformity|RoHS|\\bUL\\b|\\bCSA\\b",
+              "attr": "href",
+              "all": true,
+              "optional": true
+            }
+          ],
+          "instructions": "A PDF link inside the product block labelled certificate / declaration / RoHS / UL / CSA. Prop65 warning text is not a certificate."
+        }
+      }
+    }
+  ]
+}

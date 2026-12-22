@@ -1,0 +1,525 @@
+{
+ "site": "https://www.lumentruss.com",
+ "learned": "2026-12-10 from server HTML of 113 sitemap product pages, 5 ordering PDFs; selectors for the rendered Vue DOM verified by check runs",
+ "navigation": {
+  "start": [
+   "https://www.lumentruss.com/products/"
+  ],
+  "product_links": {
+   "do": "read",
+   "css": ".breadcrumb-item a[href*='/products/?'], a[href^='/products/?']",
+   "attr": "href",
+   "all": true
+  },
+  "instructions": "Open 'Products' in the site menu (/products/). The type tiles (LED CHANNELS / profiles, LED TAPE, FLEXIBLE NEON, GYPSUM, LUMINAIRE, POWER SUPPLY, COMPONENTS ...) open a category list of product cards rendered by the page; each card links to /products/?<type>/<slug>. The whole query string is the identity: never strip or rebuild it. Open every type, then every card. The sitemap lists the same links (about 113). Ignore /fr/ twin pages, /store/ dealer pages, FAQ and portfolio pages. Product cards under 'SIMILAR PRODUCTS' are neighbours, not new types.",
+  "not_products": [
+   "/store/",
+   "/fr/",
+   "/faq",
+   "/portfolio"
+  ]
+ },
+ "variants": [
+  {
+   "name": "series_profile",
+   "match": {
+    "css": ".breadcrumb .breadcrumb-item",
+    "text": "^LED PROFILES$"
+   },
+   "children_kind": "listed",
+   "fields": {
+    "sku": {
+     "steps": [
+      {
+       "do": "wait",
+       "css": "h3.product-title",
+       "timeout": 15000
+      },
+      {
+       "do": "read",
+       "css": "h3.product-title"
+      }
+     ],
+     "instructions": "Large heading at the top right of the gallery (class product-title). For LED profiles it is the series number (e.g. '1100', '8550' ...) which is also the last breadcrumb item and the number in the Spec Sheet / Installation Sheet file names. For other types it is the product code or name (power supplies 'E-LTPS-CV-120-24-...', sensors 'Motion Detector'); LED strip tape has a short prefix then the code ('LP1 B3528-24V-120-8MM-4.8W-NDA': code = text after the prefix). Never use the page id or the URL slug.",
+     "pitfalls": [
+      "the first h1 is the empty template '{{ selectedFilterTitle }}': never read h1",
+      "tape headings carry a model prefix (LP1, TW1, RGB2...) before the code",
+      "profile pages also show 'WEB CODE: ...' for the configured build: that is a configuration, not the page sku",
+      "LED tape headings carry a model prefix ('RGB2 B3535-...'): the code is the text after it; series pages (1200) give the series, not an orderable SKU"
+     ],
+     "not_available_when": "page shows no product-title (skeleton only, 9/113 sitemap pages in a static fetch); report not available",
+     "verify": "equals the last breadcrumb item (case aside)"
+    },
+    "name": {
+     "steps": [
+      {
+       "do": "wait",
+       "css": "h3.product-title",
+       "timeout": 15000
+      },
+      {
+       "do": "read",
+       "css": "h3.product-title"
+      }
+     ],
+     "instructions": "Same heading as sku. The category label is shown in the breadcrumb, so the product name for a profile is '<category> <number>' e.g. 'LED Profiles - 1100' (the Share panel title).",
+     "pitfalls": [
+      "h1 is a template placeholder"
+     ],
+     "not_available_when": "same as sku"
+    },
+    "category": {
+     "steps": [
+      {
+       "do": "wait",
+       "css": "h3.product-title",
+       "timeout": 15000
+      },
+      {
+       "do": "read",
+       "css": ".breadcrumb .breadcrumb-item",
+       "all": true
+      }
+     ],
+     "instructions": "Breadcrumb under the site menu: PRODUCTS > <category, e.g. LED PROFILES, LED STRIP TAPE 5MM, POWER SUPPLIES, LUMINAIRE, GYPSUM, WOOD, SENSORS, FLEXIBLE SILICONE, TRACK LIGHT SYSTEM, CONTROLLERS> > <product>. The category is the middle level.",
+     "pitfalls": [
+      "'PRODUCTS' and the product itself come back too; strip them",
+      "category is the website's product type, not a taxonomy"
+     ],
+     "not_available_when": "never seen"
+    },
+    "image": {
+     "steps": [
+      {
+       "do": "wait",
+       "css": "h3.product-title",
+       "timeout": 15000
+      },
+      {
+       "do": "read",
+       "css": "#carousel-img img",
+       "attr": "src"
+      }
+     ],
+     "instructions": "First photo in the carousel at the left of the title (thumbnails below). Take its image address.",
+     "pitfalls": [
+      "og:image is always the site logo (lumentruss-logo-horizontal2x.png): never use it",
+      "dimension drawing and certification icons under /custom-app/public/img/ are not the product photo",
+      "on profiles the first carousel image can be the dimension drawing (*_Dimensions*): prefer a non-Dimensions image; the drawing belongs to drawing_cad"
+     ],
+     "not_available_when": "page shows only a loading skeleton in the carousel"
+    },
+    "specs": {
+     "steps": [
+      {
+       "do": "wait",
+       "css": "h3.product-title",
+       "timeout": 15000
+      },
+      {
+       "do": "read",
+       "css": "div.product-description, div.product-features",
+       "all": true
+      }
+     ],
+     "instructions": "No spec table. Under the title: a description paragraph and a 'Features' list ('– Extra shallow depth of 1/4 inch (6mm) ...'), then 'Dimension' (a drawing image). Take the Features text lines. Real technical data (dimensions, LED counts, electrical ratings) is only inside the Spec Sheet PDF.",
+     "pitfalls": [
+      "text blocks, not label/value rows",
+      "the 'Features' label and the description are different elements",
+      "discontinued pages (gypsum Arcus, wood Silo) show only 'This product is no longer available. Thank you for your understanding.' as the description"
+     ],
+     "not_available_when": "no 'Features' block (power supplies, controllers often)"
+    },
+    "spec_sheet": {
+     "steps": [
+      {
+       "do": "wait",
+       "css": "h3.product-title",
+       "timeout": 15000
+      },
+      {
+       "do": "read",
+       "css": "a[id^='files-'][href*='_OS.pdf']:not([href*='HER-Pro']), a[id^='files-'][href*='_TS.pdf']",
+       "attr": "href",
+       "all": true,
+       "optional": false
+      }
+     ],
+     "instructions": "Section 'DOWNLOADS' (right column under CERTIFICATIONS / OPTIONS): the icon link labelled 'Spec Sheet' is the ordering sheet (file name ends _OS.pdf, for profiles LT_<series>_OS.pdf). For LED strip tape and power supplies the same slot is 'Spec Sheet' or 'Technical Sheet' (_TS.pdf). Take its link.",
+     "pitfalls": [
+      "profile OS files can be a low-voltage sheet and a separate LuxLine 120V page (LT_1450-LOW_OS vs LT_1450-HIGH_OS)",
+      "sensors share one LT_Sensors_OS.pdf across four products",
+      "'HER Pro' and 'Parts List' are extra documents, not the spec sheet",
+      "links carry ?ver<date> cache-busting; keep or strip, same file",
+      "steps match by file name (_OS.pdf / _TS.pdf) because label matching sees the whole downloads row"
+     ],
+     "not_available_when": "no DOWNLOADS 'Spec Sheet'/'Technical Sheet' (controllers, accessories, 5000, 8900 had none)",
+     "verify": "the PDF prints this series number / code"
+    },
+    "installation": {
+     "steps": [
+      {
+       "do": "wait",
+       "css": "h3.product-title",
+       "timeout": 15000
+      },
+      {
+       "do": "read",
+       "css": "a[id^='files-'][href*='_IS.pdf']",
+       "attr": "href",
+       "all": true,
+       "optional": true
+      }
+     ],
+     "instructions": "Section 'DOWNLOADS': links labelled 'Installation Sheet' (file ends _IS.pdf). Some products have several: 'Installation Sheet - Surface', '- Suspension', '- Insert'. Take all.",
+     "pitfalls": [
+      "LED tape and wood share one sheet for every product (LT_led-engine_IS.pdf, LT_Wood_IS.pdf): shared, not number-specific",
+      "3100/3150/3200 share LT_3100-3150-3200_IS.pdf",
+      "power supplies and some luminaires have none"
+     ],
+     "not_available_when": "no 'Installation Sheet' link (power supplies, sensors, light-task)"
+    },
+    "manual": {
+     "steps": [
+      {
+       "do": "wait",
+       "css": "h3.product-title",
+       "timeout": 15000
+      },
+      {
+       "do": "read",
+       "css": "a[id^='files-']",
+       "label": "manual",
+       "attr": "href",
+       "all": true,
+       "optional": true
+      }
+     ],
+     "instructions": "Nothing is labelled 'Manual'. The installation sheet is the only instruction document; see installation.",
+     "pitfalls": [],
+     "not_available_when": "always (0/113 labelled manual)"
+    },
+    "drawing_cad": {
+     "steps": [
+      {
+       "do": "wait",
+       "css": "h3.product-title",
+       "timeout": 15000
+      },
+      {
+       "do": "read",
+       "css": "a[id^='files-'][href*='IES_'], a[id^='files-'][href*='ies.zip'], a[id^='files-'][href*='revit_'], a[id^='files-'][href*='REVIT'], a[id^='files-'][href*='.rfa'], a[id^='files-'][href*='hotometric']",
+       "attr": "href",
+       "all": true,
+       "optional": true
+      }
+     ],
+     "instructions": "Section 'DOWNLOADS': 'IES File(s)' (.zip photometry), 'Revit File' (.rfa / .zip) and 'Photometric Analysis' (PDF). The 'Dimension' drawing image on the page is only a picture. A 'shopdrawing.lumentruss.com' link exists but is an external tool, ignore.",
+     "pitfalls": [
+      "IES is photometry, not a drawing; included as the only CAD-like downloads",
+      "Revit for gypsum and wood is one shared file"
+     ],
+     "not_available_when": "no IES/Revit link (power supplies, controllers, sensors)"
+    },
+    "certificate": {
+     "steps": [
+      {
+       "do": "wait",
+       "css": "h3.product-title",
+       "timeout": 15000
+      },
+      {
+       "do": "read",
+       "css": "a[id^='files-'][href*='TJ6781']",
+       "attr": "href",
+       "all": true,
+       "optional": true
+      }
+     ],
+     "instructions": "Section 'DOWNLOADS': 'Fire-test response report' (gypsum). The CERTIFICATIONS block above it is only logo images (cULus, 5-years ...): no certificate files. 'Compatibility Chart' and 'Voltage Drop Chart' are site-wide charts, not certificates (the label here is excluded below).",
+     "pitfalls": [
+      "the fire-test report file is TJ6781-1-Lumentruss-120219.pdf, matched by file name because the engine's label filter also tests the whole row text (see engine gaps)"
+     ],
+     "not_available_when": "no fire-test report link (everything except gypsum)"
+    },
+    "catalog": {
+     "steps": [
+      {
+       "do": "wait",
+       "css": "h3.product-title",
+       "timeout": 15000
+      },
+      {
+       "do": "read",
+       "css": "a[id^='files-']",
+       "label": "catalog|brochure",
+       "attr": "href",
+       "all": true,
+       "optional": true
+      }
+     ],
+     "instructions": "No product catalog or brochure on product pages.",
+     "pitfalls": [],
+     "not_available_when": "always"
+    },
+    "children": {
+     "steps": [
+      {
+       "do": "read",
+       "css": "[data-children]",
+       "optional": true
+      }
+     ],
+     "instructions": "No children are listed on the page. The profile number is a SERIES: its ordering sheet ('Spec Sheet' download, LT_<n>_OS.pdf, first page titled '<n> PROFILE' then 'STATIC WHITE / WARM DIM ORDERING SHEET' and often 'TUNABLE WHITE / RGB / RGBW ORDERING SHEET') prints an 11-segment part-code grammar. Record kind configurable; never build codes. Real codes come from the catalog export (--codes).",
+     "pitfalls": [
+      "families.ordering_grammar does not parse this layout; only listed_codes returns noise ('1100','110X')",
+      "grammar differs per ordering sheet table (static white / tunable white); read both"
+     ],
+     "not_available_when": "single parts have no children"
+    }
+   }
+  },
+  {
+   "name": "single_part",
+   "match": {
+    "css": "h3.product-title"
+   },
+   "fields": {
+    "sku": {
+     "steps": [
+      {
+       "do": "wait",
+       "css": "h3.product-title",
+       "timeout": 15000
+      },
+      {
+       "do": "read",
+       "css": "h3.product-title"
+      }
+     ],
+     "instructions": "Large heading at the top right of the gallery (class product-title). For LED profiles it is the series number (e.g. '1100', '8550' ...) which is also the last breadcrumb item and the number in the Spec Sheet / Installation Sheet file names. For other types it is the product code or name (power supplies 'E-LTPS-CV-120-24-...', sensors 'Motion Detector'); LED strip tape has a short prefix then the code ('LP1 B3528-24V-120-8MM-4.8W-NDA': code = text after the prefix). Never use the page id or the URL slug.",
+     "pitfalls": [
+      "the first h1 is the empty template '{{ selectedFilterTitle }}': never read h1",
+      "tape headings carry a model prefix (LP1, TW1, RGB2...) before the code",
+      "profile pages also show 'WEB CODE: ...' for the configured build: that is a configuration, not the page sku",
+      "LED tape headings carry a model prefix ('RGB2 B3535-...'): the code is the text after it; series pages (1200) give the series, not an orderable SKU"
+     ],
+     "not_available_when": "page shows no product-title (skeleton only, 9/113 sitemap pages in a static fetch); report not available",
+     "verify": "equals the last breadcrumb item (case aside)"
+    },
+    "name": {
+     "steps": [
+      {
+       "do": "wait",
+       "css": "h3.product-title",
+       "timeout": 15000
+      },
+      {
+       "do": "read",
+       "css": "h3.product-title"
+      }
+     ],
+     "instructions": "Same heading as sku. The category label is shown in the breadcrumb, so the product name for a profile is '<category> <number>' e.g. 'LED Profiles - 1100' (the Share panel title).",
+     "pitfalls": [
+      "h1 is a template placeholder"
+     ],
+     "not_available_when": "same as sku"
+    },
+    "category": {
+     "steps": [
+      {
+       "do": "wait",
+       "css": "h3.product-title",
+       "timeout": 15000
+      },
+      {
+       "do": "read",
+       "css": ".breadcrumb .breadcrumb-item",
+       "all": true
+      }
+     ],
+     "instructions": "Breadcrumb under the site menu: PRODUCTS > <category, e.g. LED PROFILES, LED STRIP TAPE 5MM, POWER SUPPLIES, LUMINAIRE, GYPSUM, WOOD, SENSORS, FLEXIBLE SILICONE, TRACK LIGHT SYSTEM, CONTROLLERS> > <product>. The category is the middle level.",
+     "pitfalls": [
+      "'PRODUCTS' and the product itself come back too; strip them",
+      "category is the website's product type, not a taxonomy"
+     ],
+     "not_available_when": "never seen"
+    },
+    "image": {
+     "steps": [
+      {
+       "do": "wait",
+       "css": "h3.product-title",
+       "timeout": 15000
+      },
+      {
+       "do": "read",
+       "css": "#carousel-img img",
+       "attr": "src"
+      }
+     ],
+     "instructions": "First photo in the carousel at the left of the title (thumbnails below). Take its image address.",
+     "pitfalls": [
+      "og:image is always the site logo (lumentruss-logo-horizontal2x.png): never use it",
+      "dimension drawing and certification icons under /custom-app/public/img/ are not the product photo",
+      "on profiles the first carousel image can be the dimension drawing (*_Dimensions*): prefer a non-Dimensions image; the drawing belongs to drawing_cad"
+     ],
+     "not_available_when": "page shows only a loading skeleton in the carousel"
+    },
+    "specs": {
+     "steps": [
+      {
+       "do": "wait",
+       "css": "h3.product-title",
+       "timeout": 15000
+      },
+      {
+       "do": "read",
+       "css": "div.product-description, div.product-features",
+       "all": true
+      }
+     ],
+     "instructions": "No spec table. Under the title: a description paragraph and a 'Features' list ('– Extra shallow depth of 1/4 inch (6mm) ...'), then 'Dimension' (a drawing image). Take the Features text lines. Real technical data (dimensions, LED counts, electrical ratings) is only inside the Spec Sheet PDF.",
+     "pitfalls": [
+      "text blocks, not label/value rows",
+      "the 'Features' label and the description are different elements",
+      "discontinued pages (gypsum Arcus, wood Silo) show only 'This product is no longer available. Thank you for your understanding.' as the description"
+     ],
+     "not_available_when": "no 'Features' block (power supplies, controllers often)"
+    },
+    "spec_sheet": {
+     "steps": [
+      {
+       "do": "wait",
+       "css": "h3.product-title",
+       "timeout": 15000
+      },
+      {
+       "do": "read",
+       "css": "a[id^='files-'][href*='_OS.pdf']:not([href*='HER-Pro']), a[id^='files-'][href*='_TS.pdf']",
+       "attr": "href",
+       "all": true,
+       "optional": false
+      }
+     ],
+     "instructions": "Section 'DOWNLOADS' (right column under CERTIFICATIONS / OPTIONS): the icon link labelled 'Spec Sheet' is the ordering sheet (file name ends _OS.pdf, for profiles LT_<series>_OS.pdf). For LED strip tape and power supplies the same slot is 'Spec Sheet' or 'Technical Sheet' (_TS.pdf). Take its link.",
+     "pitfalls": [
+      "profile OS files can be a low-voltage sheet and a separate LuxLine 120V page (LT_1450-LOW_OS vs LT_1450-HIGH_OS)",
+      "sensors share one LT_Sensors_OS.pdf across four products",
+      "'HER Pro' and 'Parts List' are extra documents, not the spec sheet",
+      "links carry ?ver<date> cache-busting; keep or strip, same file",
+      "steps match by file name (_OS.pdf / _TS.pdf) because label matching sees the whole downloads row"
+     ],
+     "not_available_when": "no DOWNLOADS 'Spec Sheet'/'Technical Sheet' (controllers, accessories, 5000, 8900 had none)",
+     "verify": "the PDF prints this series number / code"
+    },
+    "installation": {
+     "steps": [
+      {
+       "do": "wait",
+       "css": "h3.product-title",
+       "timeout": 15000
+      },
+      {
+       "do": "read",
+       "css": "a[id^='files-'][href*='_IS.pdf']",
+       "attr": "href",
+       "all": true,
+       "optional": true
+      }
+     ],
+     "instructions": "Section 'DOWNLOADS': links labelled 'Installation Sheet' (file ends _IS.pdf). Some products have several: 'Installation Sheet - Surface', '- Suspension', '- Insert'. Take all.",
+     "pitfalls": [
+      "LED tape and wood share one sheet for every product (LT_led-engine_IS.pdf, LT_Wood_IS.pdf): shared, not number-specific",
+      "3100/3150/3200 share LT_3100-3150-3200_IS.pdf",
+      "power supplies and some luminaires have none"
+     ],
+     "not_available_when": "no 'Installation Sheet' link (power supplies, sensors, light-task)"
+    },
+    "manual": {
+     "steps": [
+      {
+       "do": "wait",
+       "css": "h3.product-title",
+       "timeout": 15000
+      },
+      {
+       "do": "read",
+       "css": "a[id^='files-']",
+       "label": "manual",
+       "attr": "href",
+       "all": true,
+       "optional": true
+      }
+     ],
+     "instructions": "Nothing is labelled 'Manual'. The installation sheet is the only instruction document; see installation.",
+     "pitfalls": [],
+     "not_available_when": "always (0/113 labelled manual)"
+    },
+    "drawing_cad": {
+     "steps": [
+      {
+       "do": "wait",
+       "css": "h3.product-title",
+       "timeout": 15000
+      },
+      {
+       "do": "read",
+       "css": "a[id^='files-'][href*='IES_'], a[id^='files-'][href*='ies.zip'], a[id^='files-'][href*='revit_'], a[id^='files-'][href*='REVIT'], a[id^='files-'][href*='.rfa'], a[id^='files-'][href*='hotometric']",
+       "attr": "href",
+       "all": true,
+       "optional": true
+      }
+     ],
+     "instructions": "Section 'DOWNLOADS': 'IES File(s)' (.zip photometry), 'Revit File' (.rfa / .zip) and 'Photometric Analysis' (PDF). The 'Dimension' drawing image on the page is only a picture. A 'shopdrawing.lumentruss.com' link exists but is an external tool, ignore.",
+     "pitfalls": [
+      "IES is photometry, not a drawing; included as the only CAD-like downloads",
+      "Revit for gypsum and wood is one shared file"
+     ],
+     "not_available_when": "no IES/Revit link (power supplies, controllers, sensors)"
+    },
+    "certificate": {
+     "steps": [
+      {
+       "do": "wait",
+       "css": "h3.product-title",
+       "timeout": 15000
+      },
+      {
+       "do": "read",
+       "css": "a[id^='files-'][href*='TJ6781']",
+       "attr": "href",
+       "all": true,
+       "optional": true
+      }
+     ],
+     "instructions": "Section 'DOWNLOADS': 'Fire-test response report' (gypsum). The CERTIFICATIONS block above it is only logo images (cULus, 5-years ...): no certificate files. 'Compatibility Chart' and 'Voltage Drop Chart' are site-wide charts, not certificates (the label here is excluded below).",
+     "pitfalls": [
+      "the fire-test report file is TJ6781-1-Lumentruss-120219.pdf, matched by file name because the engine's label filter also tests the whole row text (see engine gaps)"
+     ],
+     "not_available_when": "no fire-test report link (everything except gypsum)"
+    },
+    "catalog": {
+     "steps": [
+      {
+       "do": "wait",
+       "css": "h3.product-title",
+       "timeout": 15000
+      },
+      {
+       "do": "read",
+       "css": "a[id^='files-']",
+       "label": "catalog|brochure",
+       "attr": "href",
+       "all": true,
+       "optional": true
+      }
+     ],
+     "instructions": "No product catalog or brochure on product pages.",
+     "pitfalls": [],
+     "not_available_when": "always"
+    }
+   }
+  }
+ ]
+}

@@ -1,0 +1,1 @@
+pass (lighting 2026-12-13: 1082/1082 lines captured (lead p2 0-549, split-4 p4 550-1081), all 200 + ResourceHandler 200, 0 blocks; lighting-results.csv 1082 lines, dupcheck GATE PASS (0 repeated, 0 shared); filled: sku/name/image/spec 1082, long desc 984, specs table 300, install 599 (82 from product manual), cert 167, catalog 42, ies 0 (not published))

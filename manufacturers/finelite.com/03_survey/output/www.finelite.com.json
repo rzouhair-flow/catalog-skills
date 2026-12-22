@@ -1,0 +1,385 @@
+{
+  "site": "https://www.finelite.com",
+  "surveyed": "2026-12-10",
+  "sample_size": 30,
+  "fetch_failures": {},
+  "product_url_marker": "/products/",
+  "page_kinds": {
+    "product": 30
+  },
+  "not_product_pages": {},
+  "family_pages": {
+    "count": 1,
+    "of": 30,
+    "examples": {
+      "https://www.finelite.com/products/series-11/micro-profile": {
+        "why": "no single product id; heading names a range",
+        "heading": "Series 11 Micro Profile"
+      }
+    }
+  },
+  "page_type": "server_html",
+  "document_sections_seen": [
+    "Installation"
+  ],
+  "site_furniture_documents": [
+    "https://test-finelite.pantheonsite.io/sites/default/files/2024-07/LNCA-SUP-LegrandComplianceProgram.pdf",
+    "https://www.finelite.com/sites/default/files/2020-08/FL_10-year_LED_Warranty_Sheet.pdf"
+  ],
+  "fields": {
+    "sku": {
+      "routes": [],
+      "coverage": "0/30",
+      "status": "not_published",
+      "browser_instructions": "Do not take a SKU from the page: none is printed. Use the product page URL as the row identity; the h1 (e.g. HP-2 Direct) is the family name, not a SKU.",
+      "verify": "equals the code printed on the page heading or spec table, not a page id",
+      "pitfalls": [
+        "Product names like HP-2 D / HP-4 WW-R in menus are model-family abbreviations, not orderable codes",
+        "Never build a code from the tech-sheet ordering grammar"
+      ],
+      "not_available_when": "all products: Finelite sells configurable families; no SKU, catalog number or ordering code is printed on any product page (0/30 pages carry Catalog Number/Ordering/Part/SKU text). Ordering grammar lives only in the Tech Sheet PDF (not downloaded: links only)."
+    },
+    "name": {
+      "routes": [
+        {
+          "type": "css",
+          "how": "h1",
+          "proof": "27/30",
+          "status": "proven",
+          "examples": [
+            {
+              "page": "https://www.finelite.com/products/lv3",
+              "value": "Linear Versa 3"
+            },
+            {
+              "page": "https://www.finelite.com/products/hp2/wet-location",
+              "value": "HP-2 Wet Location Collection"
+            },
+            {
+              "page": "https://www.finelite.com/products/hp2/standard/indirect-direct",
+              "value": "HP-2 Indirect Direct"
+            }
+          ]
+        }
+      ],
+      "coverage": "27/30",
+      "status": "proven",
+      "browser_instructions": "Take the page h1 (e.g. HP-2 Direct, HP-4 Circle Indirect Direct). HP-1 pages have no h1: take the <title> text before \" | Finelite\" (e.g. HP-1 Direct).",
+      "verify": "value present and belongs to this product",
+      "pitfalls": [
+        "Collection pages read \"<Family> Standard Collection\": a family landing page, not a product"
+      ],
+      "not_available_when": "3/30 (HP-1 pages: no h1) -> <title> before \" | Finelite\""
+    },
+    "category": {
+      "routes": [],
+      "coverage": "0/30",
+      "status": "not_published",
+      "browser_instructions": "No category on the product page. Do not derive one from the URL path.",
+      "verify": "the page breadcrumb, without Home/Products",
+      "pitfalls": [],
+      "not_available_when": "no breadcrumb on any product page; categories exist only as Product Finder filters (/products?filterby=...)"
+    },
+    "image": {
+      "routes": [
+        {
+          "type": "css",
+          "how": "main img[src*=\"banner_with_grey_field\"] (first)",
+          "proof": "30/30 (walk-through on cached browser pages)",
+          "status": "proven",
+          "examples": [
+            {
+              "page": "https://www.finelite.com/products/hp2/standard/direct",
+              "value": "https://www.finelite.com/sites/default/files/styles/banner_with_grey_field_1440x540_/public/2020-11/HP2_D_Hero_Banners_0.jpg"
+            },
+            {
+              "page": "https://www.finelite.com/products/hpr/2x4",
+              "value": "https://www.finelite.com/sites/default/files/styles/banner_with_grey_field_1440x540_/public/2020-10/HPR_2x4_Hero_Banners.jpg"
+            }
+          ]
+        }
+      ],
+      "coverage": "30/30",
+      "status": "proven",
+      "browser_instructions": "Take the hero banner image at the top of the product content (first image, src contains banner_with_grey_field_1440x540). Record the URL only.",
+      "verify": "a product photo URL, not a logo or placeholder",
+      "pitfalls": [
+        "Megamenu images (nav_carousel_*, *_primary.jpg) appear on every page: not this product",
+        "Badges (badge-10-yr-warranty.png, badge-baa.png) are not product photos",
+        "The hero is a wide 1440x540 lifestyle crop, not a white-background photo"
+      ],
+      "not_available_when": ""
+    },
+    "specs": {
+      "routes": [
+        {
+          "type": "css",
+          "how": "div.tbm-column-inner (label, value)",
+          "proof": "30/30",
+          "status": "proven",
+          "examples": [
+            {
+              "page": "https://www.finelite.com/products/lv3",
+              "value": "49 rows"
+            },
+            {
+              "page": "https://www.finelite.com/products/hp2/wet-location",
+              "value": "49 rows"
+            },
+            {
+              "page": "https://www.finelite.com/products/hp1/standard",
+              "value": "49 rows"
+            }
+          ]
+        }
+      ],
+      "coverage": "30/30",
+      "status": "not_published",
+      "browser_instructions": "No specification table on the page. Do not read div.tbm-column-inner.",
+      "verify": "value present and belongs to this product",
+      "pitfalls": [
+        "Survey route div.tbm-column-inner 30/30 \"49 rows\" is the TB Megamenu (identical on every page), not specs"
+      ],
+      "not_available_when": "no spec table on product pages; ratings live in the Tech Sheet PDF"
+    },
+    "spec_sheet": {
+      "routes": [
+        {
+          "type": "css",
+          "how": "first a[href$=\".pdf\"] in the accordion section whose button text matches /^Tech Sheets?\\s*\\*?$/i",
+          "proof": "24/30 (all 24 non-collection pages)",
+          "status": "partial",
+          "examples": [
+            {
+              "page": "https://www.finelite.com/products/hp2/standard/direct",
+              "value": "https://www.finelite.com/sites/default/files/2020-11/FL_HP2_Pendant_TS.pdf"
+            },
+            {
+              "page": "https://www.finelite.com/products/series-12",
+              "value": "https://www.finelite.com/sites/default/files/2020-10/FL_S12LED_Pendant_TS.pdf"
+            },
+            {
+              "page": "https://www.finelite.com/products/lv3",
+              "value": "https://www.finelite.com/sites/default/files/2026-11/FL_LV3_TS.pdf"
+            }
+          ]
+        }
+      ],
+      "coverage": "24/30",
+      "status": "partial",
+      "browser_instructions": "1. Scroll to the Downloads accordion under the description. 2. Open the section titled \"Tech Sheets\" (variants: \"Tech Sheet\", \"Tech sheets\", \"TECH SHEETS\", \"Tech Sheets *\"). 3. Each row is a span.filename label + a \"Download\" link. Take the FIRST row (label \"<family> Tech Sheet\", e.g. \"HP-2 Pendant Tech Sheet\"). 4. Record its href (/sites/default/files/<yyyy-mm>/FL_*_TS.pdf). Some families list two own sheets (e.g. \"S11 MP Tech Sheet\" + \"S11 MP Tunable White Tech Sheet\", \"HPR Tech Sheet\" + \"HPR EP Tech Sheet\"): first one is the spec sheet, keep others as extra documents.",
+      "verify": "the PDF prints this product's code on a row with ratings (spec_resolve matcher); a family sheet must list this code",
+      "pitfalls": [
+        "Rows after the first are accessory sheets shared by many families: \"10W Battery Backup Tech Sheet\", \"18W Battery Backup Tech Sheet\", \"Automatic Load Control Relay (ALCR) Tech Sheet\", \"Daylight Sensor Tech Sheet\", \"Occupancy Sensor Tech Sheet\"",
+        "All links say \"Download\": the section title types the document, not the link text"
+      ],
+      "not_available_when": "6/30 collection landing pages (hp1/standard, hp2/standard, hp3/standard, hp4/standard, hp6/standard, hp2/wet-location) have no Downloads accordion: sheets are on their child pages"
+    },
+    "installation": {
+      "routes": [
+        {
+          "type": "css",
+          "how": "a[href*=\"/files/\"]",
+          "proof": "13/30",
+          "status": "partial",
+          "examples": [
+            {
+              "page": "https://www.finelite.com/products/hp2/standard/indirect-direct",
+              "value": "https://www.finelite.com/sites/default/files/2020-11/FL_HP2_Pendant_Mounting_FeedGuide_0.pdf"
+            },
+            {
+              "page": "https://www.finelite.com/products/acoustic/hp2-indirect-direct-baffle",
+              "value": "https://www.finelite.com/sites/default/files/2020-09/FL_Acoustic_Mounting_Guide.pdf"
+            },
+            {
+              "page": "https://www.finelite.com/products/hp2/circle/direct",
+              "value": "https://www.finelite.com/sites/default/files/2021-07/FL_Circle_Mounting_Feed_Guide.pdf"
+            }
+          ],
+          "label_variants": [
+            "Download"
+          ]
+        }
+      ],
+      "coverage": "13/30",
+      "status": "partial",
+      "browser_instructions": "Downloads accordion, section titled \"Instructions\" (variant \"Installation\", \"INSTRUCTIONS\"): every row whose label names this family or mounting (e.g. \"HP-2/6 Direct Installation\"); ignore shared rows \"Fixture ID Label\", \"GridBox\", \"Caddy 512 Installation\".",
+      "verify": "value present and belongs to this product",
+      "pitfalls": [],
+      "not_available_when": "collection pages (no accordion)"
+    },
+    "manual": {
+      "routes": [],
+      "coverage": "0/30",
+      "status": "not_published",
+      "browser_instructions": "",
+      "verify": "value present and belongs to this product",
+      "pitfalls": [],
+      "not_available_when": "no separate manual; installation instructions are the only how-to documents"
+    },
+    "drawing_cad": {
+      "routes": [
+        {
+          "type": "css",
+          "how": "a[href*=\"/files/\"]",
+          "proof": "23/30",
+          "status": "partial",
+          "examples": [
+            {
+              "page": "https://www.finelite.com/products/hp1/standard/indirect-direct",
+              "value": "https://www.finelite.com/sites/default/files/2026-01/FL_Photometry_HP1-ID.zip"
+            },
+            {
+              "page": "https://www.finelite.com/products/hp2/standard/indirect-direct",
+              "value": "https://www.finelite.com/sites/default/files/2020-11/FL_Photometry_HP2_ID.zip"
+            },
+            {
+              "page": "https://www.finelite.com/products/acoustic/hp2-indirect-direct-baffle",
+              "value": "https://www.finelite.com/sites/default/files/2021-06/FL_Photometry_Acoustic-HP2-ID.zip"
+            }
+          ],
+          "label_variants": [
+            "Download"
+          ]
+        }
+      ],
+      "coverage": "23/30",
+      "status": "partial",
+      "browser_instructions": "Downloads accordion: sections \"Cross Sections\"/\"Cross Section\" (ZIP) and \"Revit\" (ZIP). IES/photometry ZIPs are in \"IES & Photometry\" (variants with *, \"Photometry & IES *\"). Record links only.",
+      "verify": "value present and belongs to this product",
+      "pitfalls": [],
+      "not_available_when": "collection pages; wet-location pages have no Revit section"
+    },
+    "certificate": {
+      "routes": [],
+      "coverage": "0/30",
+      "status": "not_published",
+      "browser_instructions": "",
+      "verify": "value present and belongs to this product",
+      "pitfalls": [],
+      "not_available_when": "no certificate documents on product pages; BAA/BABA flyers are site furniture"
+    },
+    "sds": {
+      "routes": [],
+      "coverage": "0/30",
+      "status": "not_published",
+      "browser_instructions": "",
+      "verify": "value present and belongs to this product",
+      "pitfalls": [],
+      "not_available_when": "luminaires: no SDS published"
+    },
+    "catalog": {
+      "routes": [
+        {
+          "type": "css",
+          "how": "a[href*=\"/files/\"]",
+          "proof": "30/30",
+          "status": "proven",
+          "examples": [
+            {
+              "page": "https://www.finelite.com/products/lv3",
+              "value": "https://www.finelite.com/sites/default/files/2026-11/FL_LV3_Brochure.pdf"
+            },
+            {
+              "page": "https://www.finelite.com/products/hp2/wet-location",
+              "value": "https://www.finelite.com/sites/default/files/2026-11/FL_HP2_WL_Brochure.pdf"
+            },
+            {
+              "page": "https://www.finelite.com/products/hp1/standard",
+              "value": "https://www.finelite.com/sites/default/files/2026-01/FL_HP1_Brochure.pdf"
+            }
+          ],
+          "label_variants": [
+            "Download"
+          ]
+        }
+      ],
+      "coverage": "30/30",
+      "status": "proven",
+      "browser_instructions": "Downloads accordion, section \"Collateral\": brochure row (FL_*_Brochure.pdf); on collection pages the brochure link sits in the page body.",
+      "verify": "value present and belongs to this product",
+      "pitfalls": [],
+      "not_available_when": ""
+    },
+    "lifecycle": {
+      "routes": [],
+      "coverage": "0/30",
+      "status": "not_published",
+      "browser_instructions": "",
+      "verify": "value present and belongs to this product",
+      "pitfalls": [],
+      "not_available_when": "no lifecycle/discontinued marker; \"(NEW)\" appears only in menu labels"
+    },
+    "children": {
+      "routes": [
+        {
+          "type": "css",
+          "how": "main a[href^=\"/products/<this path>/\"] on collection pages",
+          "proof": "6/30",
+          "status": "partial",
+          "examples": [
+            {
+              "page": "https://www.finelite.com/products/hp2/standard",
+              "value": "12 child pages: /products/hp2/standard/direct ... /wall-wash-surface-mount"
+            }
+          ]
+        }
+      ],
+      "coverage": "6/30",
+      "status": "partial",
+      "browser_instructions": "Only collection pages (h1 ends in \"Collection\", no Downloads accordion) have children: their tiles link to child product pages one level deeper. Child product pages are configurable families; their SKUs are never on the page (see sku).",
+      "verify": "every child code has its own row/page (family_explode)",
+      "pitfalls": [
+        "\"Related Products\" tiles on product pages are siblings, not children"
+      ],
+      "not_available_when": "",
+      "kind": "listed (collection pages) + configurable (ordering grammar in tech sheet PDF only)"
+    },
+    "etim": {
+      "routes": [],
+      "coverage": "0/30",
+      "status": "not_published",
+      "browser_instructions": "",
+      "verify": "value present and belongs to this product",
+      "pitfalls": [],
+      "not_available_when": "no ETIM class or feature code on pages"
+    }
+  },
+  "rules": [
+    "Never compose or guess a URL: every value comes from a listed route or the browser instructions.",
+    "A route below 90% of the sample is partial: try the next route, then the browser instructions, then record not_available_when."
+  ],
+  "sample_urls": [
+    "https://www.finelite.com/products/lv3",
+    "https://www.finelite.com/products/hp2/wet-location",
+    "https://www.finelite.com/products/hp1/standard",
+    "https://www.finelite.com/products/hp1/standard/indirect-direct",
+    "https://www.finelite.com/products/hp2/standard/indirect-direct",
+    "https://www.finelite.com/products/acoustic/hp2-indirect-direct-baffle",
+    "https://www.finelite.com/products/hp2/circle/direct",
+    "https://www.finelite.com/products/hp2/wet-location/direct",
+    "https://www.finelite.com/products/perimeter/hp2-ws",
+    "https://www.finelite.com/products/hp3/standard/indirect-direct",
+    "https://www.finelite.com/products/hp4/standard",
+    "https://www.finelite.com/products/hp4/standard/indirect-direct",
+    "https://www.finelite.com/products/hp4/circle/indirect-direct",
+    "https://www.finelite.com/products/hp4/wet-location/direct",
+    "https://www.finelite.com/products/hp6/standard",
+    "https://www.finelite.com/products/hp6/standard/direct",
+    "https://www.finelite.com/products/ho4/indirect-direct",
+    "https://www.finelite.com/products/hpo/round-indirect-direct",
+    "https://www.finelite.com/products/hpx/indirect-direct",
+    "https://www.finelite.com/products/series-11/micro-profile",
+    "https://www.finelite.com/products/hpr/2x4",
+    "https://www.finelite.com/products/hp3/standard",
+    "https://www.finelite.com/products/linear-trio-3",
+    "https://www.finelite.com/products/hp2/standard",
+    "https://www.finelite.com/products/hp1/standard/direct",
+    "https://www.finelite.com/products/hp2/standard/direct",
+    "https://www.finelite.com/products/acoustic/hp2-direct-baffle",
+    "https://www.finelite.com/products/hp2/circle/recessed",
+    "https://www.finelite.com/products/hp2/wet-location/wall-mount-direct",
+    "https://www.finelite.com/products/perimeter/hp-ws"
+  ],
+  "surveyed_via": "rung 2: 30 sample pages captured in the Playwright MCP browser (isolated context), imported to runs/_cache/spec-resolve with _tools/import_browser_pages.py, then site_survey survey read them from cache (engine httpx gets 403)"
+}

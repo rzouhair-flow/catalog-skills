@@ -1,0 +1,2 @@
+pass sample 30, fetch_failures none, server_html; walk-through adds: sku = 2nd segment of <title> ("Kindjal | BPD13214 | Beyond | ...") and the <section> right after the aside h1; image = first wac-schonbek.s3 TOP_PROD_IMAGE/<SKU>-*_IMRO_* in the gallery; IES = IES_FILES/*_IESF.zip; drawing = LINE_DRAWING/*_LINDR.jpg; dimming report DIM_REPORT/*.pdf; certificate = spec text "Certifications: UL/cUL" (no document); catalog = generic literature pages only (not per product).
+listing: none (all-products/<category>/ cards give name + link only; every field needs the product page).

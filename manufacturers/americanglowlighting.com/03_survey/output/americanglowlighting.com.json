@@ -1,0 +1,251 @@
+{
+ "site": "https://americanglowlighting.com",
+ "surveyed": "2026-12-11",
+ "sample_size": 30,
+ "fetch_failures": {},
+ "product_url_marker": "",
+ "page_kinds": {
+  "product": 30
+ },
+ "not_product_pages": {},
+ "family_pages": {
+  "count": 0,
+  "of": 0,
+  "examples": {}
+ },
+ "page_type": "server_html",
+ "document_sections_seen": [],
+ "site_furniture_documents": [],
+ "site_furniture_routes": [],
+ "fields": {
+  "sku": {
+   "routes": [
+    {
+     "type": "css",
+     "how": "[data-product-sku] (SKU: row)",
+     "proof": "26/30 (site_playbook replay on cache)",
+     "status": "partial",
+     "examples": []
+    }
+   ],
+   "coverage": "26/30",
+   "status": "partial",
+   "browser_instructions": "SKU: row of the info list; empty on option-driven products (set by JS when an option is chosen).",
+   "verify": "",
+   "pitfalls": [],
+   "not_available_when": "~14% option products",
+   "sku_kind": "part"
+  },
+  "name": {
+   "routes": [
+    {
+     "type": "css",
+     "how": "h1.productView-title",
+     "proof": "30/30 (site_playbook replay on cache)",
+     "status": "proven",
+     "examples": []
+    }
+   ],
+   "coverage": "30/30",
+   "status": "proven",
+   "browser_instructions": "H1 title",
+   "verify": "",
+   "pitfalls": [],
+   "not_available_when": ""
+  },
+  "category": {
+   "routes": [
+    {
+     "type": "css",
+     "how": "breadcrumbs between Home and product",
+     "proof": "30/30 (site_playbook replay on cache)",
+     "status": "proven",
+     "examples": []
+    }
+   ],
+   "coverage": "30/30",
+   "status": "proven",
+   "browser_instructions": "BigCommerce breadcrumb path",
+   "verify": "",
+   "pitfalls": [],
+   "not_available_when": ""
+  },
+  "image": {
+   "routes": [
+    {
+     "type": "css",
+     "how": "meta[property=og:image]@content",
+     "proof": "30/30 (site_playbook replay on cache)",
+     "status": "proven",
+     "examples": []
+    }
+   ],
+   "coverage": "30/30",
+   "status": "proven",
+   "browser_instructions": "cdn11.bigcommerce.com product image",
+   "verify": "",
+   "pitfalls": [],
+   "not_available_when": ""
+  },
+  "specs": {
+   "routes": [],
+   "coverage": "0/30",
+   "status": "not published",
+   "browser_instructions": "No spec table; dimensions only in description prose and spec sheet PDFs.",
+   "verify": "",
+   "pitfalls": [],
+   "not_available_when": "all"
+  },
+  "spec_sheet": {
+   "routes": [
+    {
+     "type": "css",
+     "how": ".productView-description a text 'Spec Sheet'",
+     "proof": "15/30 (site_playbook replay on cache)",
+     "status": "partial",
+     "examples": []
+    }
+   ],
+   "coverage": "15/30",
+   "status": "partial",
+   "browser_instructions": "../content/pdfs/<name>.pdf",
+   "verify": "",
+   "pitfalls": [],
+   "not_available_when": "accessories, fire glass, parts"
+  },
+  "installation": {
+   "routes": [
+    {
+     "type": "css",
+     "how": ".productView-description a text Installation/Instructions",
+     "proof": "6/30 (site_playbook replay on cache)",
+     "status": "partial",
+     "examples": []
+    }
+   ],
+   "coverage": "6/30",
+   "status": "partial",
+   "browser_instructions": "../content/pdfs/... instructions",
+   "verify": "",
+   "pitfalls": [],
+   "not_available_when": "most products"
+  },
+  "catalog": {
+   "routes": [
+    {
+     "type": "css",
+     "how": ".productView-description a text Brochure",
+     "proof": "5/30 (site_playbook replay on cache)",
+     "status": "partial",
+     "examples": []
+    }
+   ],
+   "coverage": "5/30",
+   "status": "partial",
+   "browser_instructions": "Fire Bowls & Tables Brochure (dropbox)",
+   "verify": "",
+   "pitfalls": [],
+   "not_available_when": "non fire-bowl products"
+  },
+  "manual": {
+   "routes": [],
+   "coverage": "0/30",
+   "status": "not published",
+   "browser_instructions": "none seen on 229 pages (doc anchor tally)",
+   "verify": "",
+   "pitfalls": [],
+   "not_available_when": "all"
+  },
+  "drawing_cad": {
+   "routes": [],
+   "coverage": "0/30",
+   "status": "not published",
+   "browser_instructions": "none seen on 229 pages (doc anchor tally)",
+   "verify": "",
+   "pitfalls": [],
+   "not_available_when": "all"
+  },
+  "certificate": {
+   "routes": [],
+   "coverage": "0/30",
+   "status": "not published",
+   "browser_instructions": "none seen on 229 pages (doc anchor tally)",
+   "verify": "",
+   "pitfalls": [],
+   "not_available_when": "all"
+  },
+  "sds": {
+   "routes": [],
+   "coverage": "0/30",
+   "status": "not published",
+   "browser_instructions": "none seen on 229 pages (doc anchor tally)",
+   "verify": "",
+   "pitfalls": [],
+   "not_available_when": "all"
+  },
+  "lifecycle": {
+   "routes": [],
+   "coverage": "0/30",
+   "status": "not published",
+   "browser_instructions": "none seen on 229 pages (doc anchor tally)",
+   "verify": "",
+   "pitfalls": [],
+   "not_available_when": "all"
+  },
+  "children": {
+   "routes": [],
+   "coverage": "0/30",
+   "status": "not published",
+   "browser_instructions": "none seen on 229 pages (doc anchor tally)",
+   "verify": "",
+   "pitfalls": [],
+   "not_available_when": "all"
+  },
+  "etim": {
+   "routes": [],
+   "coverage": "0/30",
+   "status": "not published",
+   "browser_instructions": "none seen on 229 pages (doc anchor tally)",
+   "verify": "",
+   "pitfalls": [],
+   "not_available_when": "all"
+  }
+ },
+ "rules": [
+  "Never compose or guess a URL: every value comes from a listed route or the browser instructions.",
+  "A route below 90% of the sample is partial: try the next route, then the browser instructions, then record not_available_when."
+ ],
+ "sample_urls": [
+  "https://americanglowlighting.com/product/fleur-de-lis/",
+  "https://americanglowlighting.com/product/gas-connector-cover-304-stainless-steel/",
+  "https://americanglowlighting.com/product/the-kronberg",
+  "https://americanglowlighting.com/product/fixed-evenglo-heater-with-line-supply/",
+  "https://americanglowlighting.com/product/the-beatrice/",
+  "https://americanglowlighting.com/product/the-tulip/",
+  "https://americanglowlighting.com/product/plastic-ladder-rest-balls/",
+  "https://americanglowlighting.com/product/small-six-sided-pier/",
+  "https://americanglowlighting.com/product/the-vulcan-copper-gas-lantern-midsize/",
+  "https://americanglowlighting.com/product/the-kyro-copper-gas-lantern-residential-size/",
+  "https://americanglowlighting.com/product/the-essex",
+  "https://americanglowlighting.com/product/the-kamet-table-55/",
+  "https://americanglowlighting.com/product/the-logan-table-48/",
+  "https://americanglowlighting.com/product/copper-chain/",
+  "https://americanglowlighting.com/product/the-andrew/",
+  "https://americanglowlighting.com/product/the-kenya-table-60/",
+  "https://americanglowlighting.com/product/3-corner-bracket/",
+  "https://americanglowlighting.com/product/the-rainier-bowl-48/",
+  "https://americanglowlighting.com/product/triple-upright/",
+  "https://americanglowlighting.com/product/the-kyro-copper-gas-lantern-midsize/",
+  "https://americanglowlighting.com/product/lr6-ladder-rest/",
+  "https://americanglowlighting.com/product/gray-classic-fire-glass/",
+  "https://americanglowlighting.com/product/globe-gasket/",
+  "https://americanglowlighting.com/product/loop/",
+  "https://americanglowlighting.com/product/starfire-classic-fire-glass/",
+  "https://americanglowlighting.com/product/the-denali-bowl-42/",
+  "https://americanglowlighting.com/product/the-heritage",
+  "https://americanglowlighting.com/product/etsv80-80-000-btu-22-eventube-heater-vented-for-enclosed-spaces/",
+  "https://americanglowlighting.com/product/copper-classic-fire-glass/",
+  "https://americanglowlighting.com/product/glass-water/"
+ ],
+ "note": "Hand-written 2026-12-11: site_survey survey flagged every cached page 'bot screen' (is_cloudflare_or_waf_html matches the Cloudflare /cdn-cgi/challenge-platform/ precursor script present on normal pages). Routes proved by site_playbook check --html-only on 30 sampled cached pages (sample-replay.summary.json). Original survey output: survey-falsebot.json.bak."
+}

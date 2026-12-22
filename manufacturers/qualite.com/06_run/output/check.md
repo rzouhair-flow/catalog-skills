@@ -1,0 +1,1 @@
+pass 12/12 captured (res-000, 1 batch, 2 tabs, 2 s, fetch), 0 blocks; lighting-results 12 rows (found 12), name 12, description 10, image 5, spec sheet 5 (4 unique PDFs), install/IES/cert/catalog/sku 0 = not published; models.csv 7; dupcheck GATE PASS

@@ -1,0 +1,1 @@
+pass 227 urls (rung 2: Playwright MCP isolated context, /products mega-menu; engine discovery 0 urls because httpx gets Pantheon 403, gap G1). Sample pages opened: aerion-2x2-led-farl-22 (FARL-22), saros-duo-fsro2e: both product pages. Same 227 URLs as REF listing.csv (comm diff empty).

@@ -1,0 +1,588 @@
+{
+ "report": {
+  "site": "https://www.louispoulsen.com",
+  "pages": 5,
+  "unmatched_pages": [],
+  "variants": {
+   "family": {
+    "pages": 1,
+    "fields": {
+     "sku": "1/1",
+     "name": "1/1",
+     "description": "1/1",
+     "category": "1/1",
+     "image": "1/1",
+     "specs": "1/1",
+     "spec_sheet": "1/1",
+     "installation": "1/1",
+     "children": "1/1"
+    }
+   },
+   "single": {
+    "pages": 4,
+    "fields": {
+     "sku": "4/4",
+     "name": "4/4",
+     "description": "3/4",
+     "category": "4/4",
+     "image": "4/4",
+     "specs": "4/4",
+     "spec_sheet": "4/4",
+     "installation": "4/4"
+    }
+   }
+  },
+  "failing": {
+   "single.description": [
+    {
+     "page": "https://www.louispoulsen.com/en-us/c/shop-by-collection/limited-edition-archive/ph-3-2-copper-table-lamp",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    }
+   ]
+  },
+  "missing_instructions": [],
+  "html_only": true,
+  "page_and_robots_requests": 0,
+  "stopped": "",
+  "unattempted": 0,
+  "families": {
+   "variants": 1
+  },
+  "parts_with_parent": 0,
+  "spec_sources": {
+   "linked_spec_sheet_unproven": 5
+  }
+ },
+ "results": [
+  {
+   "url": "https://www.louispoulsen.com/en-us/c/architectural-lighting/suspended/lp-slim-round-suspended",
+   "variant": "family",
+   "children_kind": "variants",
+   "fields": {
+    "sku": [
+     "5742919069"
+    ],
+    "name": [
+     "LP Slim Round Suspended"
+    ],
+    "description": [
+     "The slim housing encircles a high-efficient acrylic diffuser emitting diffused primarily downward directed light. The slim body has a slight curvature and an inner curve which reduces contrast. The product family comes in a range of sizes and mounting options for a wide range of applications. Surface mounted and suspended versions have an indirect light component."
+    ],
+    "category": [
+     "Architectural lighting",
+     "Suspended"
+    ],
+    "image": [
+     "https://dam.louispoulsen.dk/DigizuiteCore/LegacyService/api/assetstream/7907/50422.webp?timestamp=2026-03-17T15%3a05%3a29.6483700"
+    ],
+    "specs": [
+     "Light source Light source LED 3500K Lumen: 5861 Compliance cULus, Damp location. Other information Electrical: \nSystem Wattage: 13W, 25W or 54W\nLED Wattage: 12W, 23W, or 50 W\nDelivered lumens: 1,092 - 6,262\nEfficacy: 84.0 lm/W - 116.0 lm/W\n\nCertifications: \ncULus, Damp Location\nProtection class IP20\nControllability: 0-10V Dimming\nColor Rendering: Ra≥90",
+     "Materials Reflector: Die cast aluminium. Diffuser: Acrylic, opal. Installation lock: Aluminium. Finish White, black, powder coated or clear lacquered, pickled aluminum.",
+     "Size ( in. ): 26.7 (width) x 6.1 (Height) x 26.7 (Length) Weight : 21.4 lbs",
+     "Suspension length: 12 ft. Canopy: White. Cord type: 2 conductor, 18 AWG, white PVC power cord. Mounting instructions"
+    ],
+    "spec_sheet": [
+     "https://commerce.louispoulsen.com/api/downloadcenter/download?type=CutSheetPdf&id=LP%20Slim%20Round%20Suspended-91712%20Cut%20Sheet.pdf&language=en-us&variantId=5742919069"
+    ],
+    "installation": [
+     "https://www.louispoulsen.com/en-us/download-center?type=mountinginstructions&productId=91712"
+    ],
+    "children": [
+     "5742919069",
+     "5742919072",
+     "5742919085",
+     "5742919098",
+     "5742919108",
+     "5742919111",
+     "5742919124",
+     "5742919137",
+     "5742919140",
+     "5742919153",
+     "5742919166",
+     "5742919179",
+     "5742919182",
+     "5742919263",
+     "5742919276",
+     "5742919289",
+     "5742919292",
+     "5742919302",
+     "5742919315",
+     "5742919328",
+     "5742919331",
+     "5742919344",
+     "5742919357",
+     "5742919360",
+     "5742919373",
+     "5742919386",
+     "5742919399",
+     "5742919409",
+     "5742919412",
+     "5742919425",
+     "5742919506",
+     "5742919519",
+     "5742919522",
+     "5742919535",
+     "5742919548",
+     "5742919551",
+     "5742919564",
+     "5742919577",
+     "5742919580"
+    ]
+   },
+   "trace": {
+    "sku": [
+     "read ok"
+    ],
+    "name": [
+     "read ok"
+    ],
+    "description": [
+     "read ok"
+    ],
+    "category": [
+     "read ok"
+    ],
+    "image": [
+     "read ok"
+    ],
+    "specs": [
+     "read ok"
+    ],
+    "spec_sheet": [
+     "read ok"
+    ],
+    "installation": [
+     "read ok"
+    ],
+    "children": [
+     "read ok"
+    ]
+   },
+   "spec_source": {
+    "source": "linked_spec_sheet_unproven",
+    "url": "https://commerce.louispoulsen.com/api/downloadcenter/download?type=CutSheetPdf&id=LP%20Slim%20Round%20Suspended-91712%20Cut%20Sheet.pdf&language=en-us&variantId=5742919069"
+   },
+   "family": {
+    "kind": "variants",
+    "children": [
+     {
+      "code": "",
+      "url": "5742919069"
+     },
+     {
+      "code": "",
+      "url": "5742919072"
+     },
+     {
+      "code": "",
+      "url": "5742919085"
+     },
+     {
+      "code": "",
+      "url": "5742919098"
+     },
+     {
+      "code": "",
+      "url": "5742919108"
+     },
+     {
+      "code": "",
+      "url": "5742919111"
+     },
+     {
+      "code": "",
+      "url": "5742919124"
+     },
+     {
+      "code": "",
+      "url": "5742919137"
+     },
+     {
+      "code": "",
+      "url": "5742919140"
+     },
+     {
+      "code": "",
+      "url": "5742919153"
+     },
+     {
+      "code": "",
+      "url": "5742919166"
+     },
+     {
+      "code": "",
+      "url": "5742919179"
+     },
+     {
+      "code": "",
+      "url": "5742919182"
+     },
+     {
+      "code": "",
+      "url": "5742919263"
+     },
+     {
+      "code": "",
+      "url": "5742919276"
+     },
+     {
+      "code": "",
+      "url": "5742919289"
+     },
+     {
+      "code": "",
+      "url": "5742919292"
+     },
+     {
+      "code": "",
+      "url": "5742919302"
+     },
+     {
+      "code": "",
+      "url": "5742919315"
+     },
+     {
+      "code": "",
+      "url": "5742919328"
+     },
+     {
+      "code": "",
+      "url": "5742919331"
+     },
+     {
+      "code": "",
+      "url": "5742919344"
+     },
+     {
+      "code": "",
+      "url": "5742919357"
+     },
+     {
+      "code": "",
+      "url": "5742919360"
+     },
+     {
+      "code": "",
+      "url": "5742919373"
+     },
+     {
+      "code": "",
+      "url": "5742919386"
+     },
+     {
+      "code": "",
+      "url": "5742919399"
+     },
+     {
+      "code": "",
+      "url": "5742919409"
+     },
+     {
+      "code": "",
+      "url": "5742919412"
+     },
+     {
+      "code": "",
+      "url": "5742919425"
+     },
+     {
+      "code": "",
+      "url": "5742919506"
+     },
+     {
+      "code": "",
+      "url": "5742919519"
+     },
+     {
+      "code": "",
+      "url": "5742919522"
+     },
+     {
+      "code": "",
+      "url": "5742919535"
+     },
+     {
+      "code": "",
+      "url": "5742919548"
+     },
+     {
+      "code": "",
+      "url": "5742919551"
+     },
+     {
+      "code": "",
+      "url": "5742919564"
+     },
+     {
+      "code": "",
+      "url": "5742919577"
+     },
+     {
+      "code": "",
+      "url": "5742919580"
+     }
+    ]
+   }
+  },
+  {
+   "url": "https://www.louispoulsen.com/en-us/c/indoor-lighting/wall-lamps/ph-hat-wall-lamp",
+   "variant": "single",
+   "children_kind": null,
+   "fields": {
+    "sku": [
+     "5743914940"
+    ],
+    "name": [
+     "PH Hat Wall Lamp"
+    ],
+    "description": [
+     "The fixture emits indirect 100% glare-free light.  The light emission depends on the angle of the screen, which can be tilted from 0° to about 67°. The shade is rose coloured on the inside, giving the light a warm tone."
+    ],
+    "category": [
+     "Indoor lighting",
+     "Wall lamps"
+    ],
+    "image": [
+     "https://dam.louispoulsen.dk/DigizuiteCore/LegacyService/api/assetstream/10755/50422.webp?timestamp=2026-03-17T15%3a02%3a11.7590995"
+    ],
+    "specs": [
+     "Light source Light source E12 Lumen: 174 Compliance cULus, Dry location. Other information Electrical:\nSystem Wattage: 10W\nDelivered lumens: 174 lm\nEfficacy: 17.4 lm/W\nCertifications:\ncULus, Dry Location\nProtection class IP20\nControllability: Phase Dimming\nColor Rendering: Ra≥90\nActual performance dependent upon screw-base lamp used.",
+     "Materials Shade: Spun steel. Wall box: Spun steel. Finish White outer shade with rose coloured inner shade, wet painted.",
+     "Size ( in. ): 8.7 (width) x 8.7 (Height) x 6 (Length) Weight : 3.6 lbs",
+     "Mounted directly to finished surface over a 4\" octagonal junction-box. On/off switch on the wall plate. Mounting instructions"
+    ],
+    "spec_sheet": [
+     "https://commerce.louispoulsen.com/api/downloadcenter/download?type=CutSheetPdf&id=PH%20Hat%20Wall%20Lamp-90355%20Cut%20Sheet.pdf&language=en-us&variantId=5743914940"
+    ],
+    "installation": [
+     "https://www.louispoulsen.com/en-us/download-center?type=mountinginstructions&productId=90355"
+    ]
+   },
+   "trace": {
+    "sku": [
+     "read ok"
+    ],
+    "name": [
+     "read ok"
+    ],
+    "description": [
+     "read ok"
+    ],
+    "category": [
+     "read ok"
+    ],
+    "image": [
+     "read ok"
+    ],
+    "specs": [
+     "read ok"
+    ],
+    "spec_sheet": [
+     "read ok"
+    ],
+    "installation": [
+     "read ok"
+    ]
+   },
+   "spec_source": {
+    "source": "linked_spec_sheet_unproven",
+    "url": "https://commerce.louispoulsen.com/api/downloadcenter/download?type=CutSheetPdf&id=PH%20Hat%20Wall%20Lamp-90355%20Cut%20Sheet.pdf&language=en-us&variantId=5743914940"
+   }
+  },
+  {
+   "url": "https://www.louispoulsen.com/en-us/c/shop-by-collection/limited-edition-archive/ph-3-2-copper-table-lamp",
+   "variant": "single",
+   "children_kind": null,
+   "fields": {
+    "sku": [
+     "5744164375"
+    ],
+    "name": [
+     "PH 3½-2½ Copper Table Lamp"
+    ],
+    "description": [],
+    "category": [
+     "Collections",
+     "Limited Edition Archive"
+    ],
+    "image": [
+     "https://dam.louispoulsen.dk/DigizuiteCore/LegacyService/api/assetstream/62644/50422.webp?timestamp=2026-03-17T12%3a41%3a28.4756426"
+    ],
+    "specs": [
+     "Light source Light source 1x60W E14",
+     "Materials Shades: Hand-blown three-layered opal glass with white sandblasted inner side. Body: Polished copper, untreated. The untreated surface is not lacquered and will develop a patina over time. Finish Hand-blown three-layered opal glass with white sandblasted inner side. Polished copper, untreated. The untreated surface is not lacquered and will develop a patina over time.",
+     "Weight : 10.1 lbs",
+     "8'. Cord with plug. On/off switch provided. Mounting instructions"
+    ],
+    "spec_sheet": [
+     "https://commerce.louispoulsen.com/api/downloadcenter/download?type=CutSheetPdf&id=PH%203%C2%BD-2%C2%BD%20Copper%20Table%20Lamp-91623%20Cut%20Sheet.pdf&language=en-us&variantId=5744164375"
+    ],
+    "installation": [
+     "https://www.louispoulsen.com/en-us/download-center?type=mountinginstructions&productId=91623"
+    ]
+   },
+   "trace": {
+    "sku": [
+     "read ok"
+    ],
+    "name": [
+     "read ok"
+    ],
+    "description": [
+     "read FAIL no matching HTML value"
+    ],
+    "category": [
+     "read ok"
+    ],
+    "image": [
+     "read ok"
+    ],
+    "specs": [
+     "read ok"
+    ],
+    "spec_sheet": [
+     "read ok"
+    ],
+    "installation": [
+     "read ok"
+    ]
+   },
+   "spec_source": {
+    "source": "linked_spec_sheet_unproven",
+    "url": "https://commerce.louispoulsen.com/api/downloadcenter/download?type=CutSheetPdf&id=PH%203%C2%BD-2%C2%BD%20Copper%20Table%20Lamp-91623%20Cut%20Sheet.pdf&language=en-us&variantId=5744164375"
+   }
+  },
+  {
+   "url": "https://www.louispoulsen.com/en-us/c/shop-by-collection/anniversary-edition/aj-mini-anniversary-edition",
+   "variant": "single",
+   "children_kind": null,
+   "fields": {
+    "sku": [
+     "5744904027"
+    ],
+    "name": [
+     "AJ Mini Anniversary Edition"
+    ],
+    "description": [
+     "The fixture emits downward directed light. The angle of the shade can be adjusted to optimize light distribution. The shade is painted pale rose on the inside to ensure a soft comfortable light."
+    ],
+    "category": [
+     "Collections",
+     "Anniversary Edition"
+    ],
+    "image": [
+     "https://dam.louispoulsen.dk/DigizuiteCore/LegacyService/api/assetstream/60060/50422.webp?timestamp=2026-03-17T14%3a10%3a12.8987273"
+    ],
+    "specs": [
+     "Light source Light source E12 Lumen: 308 Compliance cULus, Dry location. Other information Please note that the brass surface is untreated. This means that the surface will change over time and develop a patina.",
+     "Materials Shade: Spun steel. Injection moulded zinc base. \nStem: Polished brass. \nSwitch: Polished brass on lamp base. Finish White wet painted outside and pale rose powder coated inner side. Polished brass, untreated.",
+     "Weight : 3.3 lbs",
+     "White fabric cord with plug. Cable length: 7 ft. Light control: Switch on lamp stand. Mounting instructions"
+    ],
+    "spec_sheet": [
+     "https://commerce.louispoulsen.com/api/downloadcenter/download?type=CutSheetPdf&id=AJ%20Mini%20Anniversary%20Edition-91906%20Cut%20Sheet.pdf&language=en-us&variantId=5744904027"
+    ],
+    "installation": [
+     "https://www.louispoulsen.com/en-us/download-center?type=mountinginstructions&productId=91906"
+    ]
+   },
+   "trace": {
+    "sku": [
+     "read ok"
+    ],
+    "name": [
+     "read ok"
+    ],
+    "description": [
+     "read ok"
+    ],
+    "category": [
+     "read ok"
+    ],
+    "image": [
+     "read ok"
+    ],
+    "specs": [
+     "read ok"
+    ],
+    "spec_sheet": [
+     "read ok"
+    ],
+    "installation": [
+     "read ok"
+    ]
+   },
+   "spec_source": {
+    "source": "linked_spec_sheet_unproven",
+    "url": "https://commerce.louispoulsen.com/api/downloadcenter/download?type=CutSheetPdf&id=AJ%20Mini%20Anniversary%20Edition-91906%20Cut%20Sheet.pdf&language=en-us&variantId=5744904027"
+   }
+  },
+  {
+   "url": "https://www.louispoulsen.com/en-us/c/shop-by-collection/limited-edition-archive/ph-21-dusty-terracotta-table-lamp",
+   "variant": "single",
+   "children_kind": null,
+   "fields": {
+    "sku": [
+     "5744918343"
+    ],
+    "name": [
+     "PH 2/1 Dusty Terracotta Table lamp"
+    ],
+    "description": [
+     "Based on Poul Henningsen’s reflective three-shade system, this petite table lamp provides a soft downward directed light, while emitting a wonderful glow. The four-layered dusty terracotta coloured mouth-blown opal glass shades are glossy on top, and in combination with a sandblasted matt opal white lower side, it yields a soft and poetic light."
+    ],
+    "category": [
+     "Collections",
+     "Limited Edition Archive"
+    ],
+    "image": [
+     "https://dam.louispoulsen.dk/DigizuiteCore/LegacyService/api/assetstream/61011/50422.webp?timestamp=2026-03-17T12%3a44%3a34.8144211"
+    ],
+    "specs": [
+     "Light source Light source 30W G9 Lumen: 93 Compliance cULus, Dry location.",
+     "Materials Shades: Hand-blown four-layered dusty terracotta-coloured glass with white sandblasted inner side. Top plate and body: Aged brass, brushed with fine hairlines and lacquered. The surface is lacquered to preserve finish. Finish Hand-blown four-layered dusty terracotta coloured glass with a white sandblasted underside. Aged brass, brushed with fine hairlines and lacquered. The surface is lacquered to preserve finish.",
+     "Size ( in. ): 7.9 (width) x 14 (Height) x 7.9 (Length) Weight : 3.2 lbs",
+     "9’. Brown fabric-covered cord. Through-switch. Mounting instructions"
+    ],
+    "spec_sheet": [
+     "https://commerce.louispoulsen.com/api/downloadcenter/download?type=CutSheetPdf&id=PH%202%2F1%20Dusty%20Terracotta%20Table%20Lamp-91926%20Cut%20Sheet.pdf&language=en-us&variantId=5744918343"
+    ],
+    "installation": [
+     "https://www.louispoulsen.com/en-us/download-center?type=mountinginstructions&productId=91926"
+    ]
+   },
+   "trace": {
+    "sku": [
+     "read ok"
+    ],
+    "name": [
+     "read ok"
+    ],
+    "description": [
+     "read ok"
+    ],
+    "category": [
+     "read ok"
+    ],
+    "image": [
+     "read ok"
+    ],
+    "specs": [
+     "read ok"
+    ],
+    "spec_sheet": [
+     "read ok"
+    ],
+    "installation": [
+     "read ok"
+    ]
+   },
+   "spec_source": {
+    "source": "linked_spec_sheet_unproven",
+    "url": "https://commerce.louispoulsen.com/api/downloadcenter/download?type=CutSheetPdf&id=PH%202%2F1%20Dusty%20Terracotta%20Table%20Lamp-91926%20Cut%20Sheet.pdf&language=en-us&variantId=5744918343"
+   }
+  }
+ ]
+}

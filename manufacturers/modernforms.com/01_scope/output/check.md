@@ -1,0 +1,1 @@
+pass (lighting lead p3 2026-12-13: modernforms.com confirmed (Modern Forms, powered by WAC); one brand; bot tier guarded (Cloudflare, no challenge, fetch 200 at 2-2.5 s); robots blocks only /wp-admin/; sitemap 691 products; no REF -> full site)

@@ -1,0 +1,1 @@
+pass: 185 lines in lighting-ref-urls.txt (8 family + 4 category + 173 product, 0 repeated URL keys) from sitemap-products.xml + sitemap.xml; listing pages are JS-built (0 model links in HTML), so sitemap = full list; family by model prefix

@@ -1,0 +1,290 @@
+{
+  "site": "https://www.atkore.com",
+  "surveyed": "2026-12-11",
+  "sample_size": 32,
+  "fetch_failures": {},
+  "product_url_marker": "/strut-and-fittings/",
+  "page_kinds": {
+    "product": 32
+  },
+  "not_product_pages": {
+    "https://www.atkore.com/products/conduit-and-cable-fittings/fpa-90": "other",
+    "https://www.atkore.com/products/security-products/QuickKore-Bollards": "other",
+    "https://www.atkore.com/Products/Cable-Tray-Systems/Swage-Ladder-Tray": "other",
+    "https://www.atkore.com/products/cable-tray-systems/low-profile-expansion-splice-plates": "other",
+    "https://www.atkore.com/products/conduit/ltp-conduit": "other",
+    "https://www.atkore.com/products/pre-wired-and-modular-devices/custom-cut-whips": "other",
+    "https://www.atkore.com/products/conduit-and-cable-fittings/ltp-e": "other",
+    "https://www.atkore.com/products/security-products/Razor-Spikes": "other",
+    "https://www.atkore.com/Products/Cable-Tray-Systems/I-Beam-Ladder-Tray": "other",
+    "https://www.atkore.com/products/cable-tray-systems/aluminum-channel-inside-vertical-elbow-divider-dfc": "other",
+    "https://www.atkore.com/products/conduit/fsu-conduit": "other",
+    "https://www.atkore.com/products/conduit-and-cable-fittings/fb-m": "other",
+    "https://www.atkore.com/products/cable-tray-systems/fnv-flat-non-flanged-ventilated-i-beam-straight-cover": "other",
+    "https://www.atkore.com/products/conduit/fpiss-conduit": "other",
+    "https://www.atkore.com/products/conduit-and-cable-fittings/fss-exd": "other",
+    "https://www.atkore.com/products/cable-tray-systems/i-beam-ladder-inside-vertical-elbows-30-30vi": "other",
+    "https://www.atkore.com/products/conduit/fpads-conduit": "other",
+    "https://www.atkore.com/products/conduit-and-cable-fittings/sealing-washers": "other",
+    "https://www.atkore.com/products/cable-tray-systems/fiberglass-cable-tray-flat-cover-e-shaped-rail": "other",
+    "https://www.atkore.com/products/conduit-and-cable-fittings/fpa-fl-45": "other",
+    "https://www.atkore.com/products/cable-tray-systems/swage-ladder-tray-outside-vertical-elbows-30-3o": "other",
+    "https://www.atkore.com/products/conduit-and-cable-fittings/ldmp-fl": "other",
+    "https://www.atkore.com/products/cable-tray-systems/wire-basket-connector-kit-ch3": "other"
+  },
+  "family_pages": {
+    "count": 0,
+    "of": 8,
+    "examples": {}
+  },
+  "page_type": "rendered_family_table_and_family_overview",
+  "document_sections_seen": [
+    "Master Spec",
+    "Specifications"
+  ],
+  "site_furniture_documents": [],
+  "site_furniture_routes": [
+    {
+      "field": "name",
+      "how": "h1",
+      "value": "Strut and Fittings"
+    }
+  ],
+  "fields": {
+    "sku": {
+      "status": "partial",
+      "coverage": "28/32",
+      "routes": [
+        {
+          "type": "css",
+          "how": ".rdt_TableRow [data-column-id=\"1\"] pre p[title]@title",
+          "proof": "28/32",
+          "status": "partial"
+        }
+      ],
+      "browser_instructions": [
+        "Select All. Read the SKU before the first space-hyphen-space in the tooltip. A family overview may omit the table."
+      ]
+    },
+    "name": {
+      "status": "partial",
+      "coverage": "32/32",
+      "routes": [
+        {
+          "type": "css",
+          "how": "h2.product-family-title",
+          "proof": "32/32",
+          "status": "partial"
+        }
+      ],
+      "browser_instructions": [
+        "Read the rendered family heading."
+      ]
+    },
+    "category": {
+      "routes": [],
+      "coverage": "0/8",
+      "status": "not_found_on_sample",
+      "browser_instructions": "",
+      "verify": "the page breadcrumb, without Home/Products",
+      "pitfalls": [],
+      "not_available_when": ""
+    },
+    "image": {
+      "routes": [],
+      "coverage": "0/8",
+      "status": "not_found_on_sample",
+      "browser_instructions": "",
+      "verify": "a product photo URL, not a logo or placeholder",
+      "pitfalls": [],
+      "not_available_when": ""
+    },
+    "specs": {
+      "routes": [],
+      "coverage": "0/8",
+      "status": "not_found_on_sample",
+      "browser_instructions": "",
+      "verify": "value present and belongs to this product",
+      "pitfalls": [],
+      "not_available_when": ""
+    },
+    "spec_sheet": {
+      "status": "partial",
+      "coverage": "6/32",
+      "routes": [
+        {
+          "type": "css",
+          "how": ".pd-documents button",
+          "proof": "6/32",
+          "status": "partial"
+        }
+      ],
+      "browser_instructions": [
+        "Read the public selectedFam.specificationCutSheet or selectedFam.masterSpec URL, or an exact row Master Spec href. A disabled button has no link."
+      ]
+    },
+    "installation": {
+      "routes": [],
+      "coverage": "0/8",
+      "status": "partial",
+      "browser_instructions": [
+        "Read the product Downloads anchor, or a classified public supporting-document asset. Require an installation guide or instructions label or filename."
+      ],
+      "verify": "value present and belongs to this product",
+      "pitfalls": [],
+      "not_available_when": ""
+    },
+    "manual": {
+      "routes": [],
+      "coverage": "0/8",
+      "status": "not_found_on_sample",
+      "browser_instructions": "",
+      "verify": "value present and belongs to this product",
+      "pitfalls": [],
+      "not_available_when": ""
+    },
+    "drawing_cad": {
+      "routes": [
+        {
+          "type": "css",
+          "how": "a[href*=\"/fl_attachment/\"]",
+          "proof": "3/8",
+          "status": "partial",
+          "examples": [
+            {
+              "page": "https://www.atkore.com/products/strut-and-fittings/p2224",
+              "value": "https://images.salsify.com/files/fl_attachment/6f3cf76340824777a1eb4f7b8714e317cb93de74/p2224-stp.stp"
+            },
+            {
+              "page": "https://www.atkore.com/products/strut-and-fittings/p1290",
+              "value": "https://images.salsify.com/files/fl_attachment/84907677cf64b151e9c14d093a14e44f70436ee1/p1290-stp.stp"
+            },
+            {
+              "page": "https://www.atkore.com/products/strut-and-fittings/p6326",
+              "value": "https://images.salsify.com/files/fl_attachment/2179685bbe94a2caea0fb1e195c205bafbb316f9/p6326-stp.stp"
+            }
+          ],
+          "label_variants": [
+            "p2224 stp",
+            "p1290 stp",
+            "p6326 stp"
+          ]
+        }
+      ],
+      "coverage": "3/8",
+      "status": "partial",
+      "browser_instructions": "",
+      "verify": "value present and belongs to this product",
+      "pitfalls": [],
+      "not_available_when": ""
+    },
+    "certificate": {
+      "routes": [],
+      "coverage": "0/8",
+      "status": "partial",
+      "browser_instructions": [
+        "Read product Downloads or stated supporting assets with certificate, declaration, UL, CSA or RoHS document labels. Do not use standards text as a link."
+      ],
+      "verify": "value present and belongs to this product",
+      "pitfalls": [],
+      "not_available_when": ""
+    },
+    "sds": {
+      "routes": [],
+      "coverage": "0/8",
+      "status": "not_found_on_sample",
+      "browser_instructions": "",
+      "verify": "value present and belongs to this product",
+      "pitfalls": [],
+      "not_available_when": ""
+    },
+    "catalog": {
+      "routes": [],
+      "coverage": "0/8",
+      "status": "not_found_on_sample",
+      "browser_instructions": "",
+      "verify": "value present and belongs to this product",
+      "pitfalls": [],
+      "not_available_when": ""
+    },
+    "lifecycle": {
+      "routes": [],
+      "coverage": "0/8",
+      "status": "not_found_on_sample",
+      "browser_instructions": "",
+      "verify": "value present and belongs to this product",
+      "pitfalls": [],
+      "not_available_when": ""
+    },
+    "children": {
+      "routes": [],
+      "coverage": "0/8",
+      "status": "not_found_on_sample",
+      "browser_instructions": "",
+      "verify": "every child code has its own row/page (family_explode)",
+      "pitfalls": [],
+      "not_available_when": ""
+    },
+    "etim": {
+      "routes": [],
+      "coverage": "0/8",
+      "status": "not_found_on_sample",
+      "browser_instructions": "",
+      "verify": "value present and belongs to this product",
+      "pitfalls": [],
+      "not_available_when": ""
+    },
+    "description": {
+      "status": "partial",
+      "coverage": "30/32",
+      "routes": [
+        {
+          "type": "css",
+          "how": ".product-family-description",
+          "proof": "30/32",
+          "status": "partial"
+        }
+      ],
+      "browser_instructions": [
+        "Use the exact child Catalog Number tooltip label when the REF SKU matches the table. Use the family description for a family row."
+      ]
+    }
+  },
+  "rules": [
+    "Never compose or guess a URL: every value comes from a listed route or the browser instructions.",
+    "A route below 90% of the sample is partial: try the next route, then the browser instructions, then record not_available_when."
+  ],
+  "sample_urls": [
+    "https://www.atkore.com/products/strut-and-fittings/p2224",
+    "https://www.atkore.com/products/conduit-and-cable-fittings/fpa-90",
+    "https://www.atkore.com/products/security-products/QuickKore-Bollards",
+    "https://www.atkore.com/Products/Cable-Tray-Systems/Swage-Ladder-Tray",
+    "https://www.atkore.com/products/cable-tray-systems/low-profile-expansion-splice-plates",
+    "https://www.atkore.com/products/conduit/ltp-conduit",
+    "https://www.atkore.com/products/pre-wired-and-modular-devices/custom-cut-whips",
+    "https://www.atkore.com/products/strut-and-fittings/p1290",
+    "https://www.atkore.com/products/conduit-and-cable-fittings/ltp-e",
+    "https://www.atkore.com/products/security-products/Razor-Spikes",
+    "https://www.atkore.com/Products/Cable-Tray-Systems/I-Beam-Ladder-Tray",
+    "https://www.atkore.com/products/cable-tray-systems/aluminum-channel-inside-vertical-elbow-divider-dfc",
+    "https://www.atkore.com/products/conduit/fsu-conduit",
+    "https://www.atkore.com/products/strut-and-fittings/hhcs",
+    "https://www.atkore.com/products/conduit-and-cable-fittings/fb-m",
+    "https://www.atkore.com/products/cable-tray-systems/fnv-flat-non-flanged-ventilated-i-beam-straight-cover",
+    "https://www.atkore.com/products/conduit/fpiss-conduit",
+    "https://www.atkore.com/products/strut-and-fittings/saddle-clips",
+    "https://www.atkore.com/products/conduit-and-cable-fittings/fss-exd",
+    "https://www.atkore.com/products/cable-tray-systems/i-beam-ladder-inside-vertical-elbows-30-30vi",
+    "https://www.atkore.com/products/conduit/fpads-conduit",
+    "https://www.atkore.com/products/strut-and-fittings/aickinshape-wide-flange-i-beam",
+    "https://www.atkore.com/products/conduit-and-cable-fittings/sealing-washers",
+    "https://www.atkore.com/products/cable-tray-systems/fiberglass-cable-tray-flat-cover-e-shaped-rail",
+    "https://www.atkore.com/products/strut-and-fittings/p2901",
+    "https://www.atkore.com/products/conduit-and-cable-fittings/fpa-fl-45",
+    "https://www.atkore.com/products/cable-tray-systems/swage-ladder-tray-outside-vertical-elbows-30-3o",
+    "https://www.atkore.com/products/strut-and-fittings/2538",
+    "https://www.atkore.com/products/conduit-and-cable-fittings/ldmp-fl",
+    "https://www.atkore.com/products/cable-tray-systems/wire-basket-connector-kit-ch3",
+    "https://www.atkore.com/products/strut-and-fittings/p6326"
+  ]
+}

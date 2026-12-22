@@ -1,0 +1,25 @@
+{
+  "site": "https://two.parts",
+  "learned": "2026-12-11 sample-icm two.parts agent: curl reads of helium, canopy01 (+ survey sample canopy02, argon, oxygen)",
+  "navigation": {
+    "start": ["https://two.parts/"],
+    "product_links": {"do": "read", "css": "a[href^=\"https://two.parts/\"]", "attr": "href", "all": true},
+    "instructions": "Home nav (Products + Specs) lists 12 pendants and 4 components (canopy01/02, driver, nucleus01)."
+  },
+  "not_published": {
+    "sku": "model-name pages (Helium Pendant, Canopy01); no orderable code printed",
+    "category": "breadcrumb = product name only"
+  },
+  "variants": [
+    {
+      "name": "product",
+      "match": {"url": "two\\.parts/", "css": "h2.product-title"},
+      "fields": {
+        "name": {"steps": [{"do": "read", "css": "h2.product-title"}], "instructions": "Product name in h2.product-title (right column), e.g. 'Helium Pendant', 'Canopy01'.", "verify": "matches URL slug", "pitfalls": [], "not_available_when": "never seen"},
+        "spec_sheet": {"steps": [{"do": "read", "css": "a[title^=\"Cut Sheet\"]", "attr": "href"}], "instructions": "Downloads row of the spec table: 'Cut Sheets + Install Guide' PDF TwoParts_<Name>_<date>.pdf. Driver page names it 'Cut Sheets' (Two_Parts_Drivers_*.pdf). Record URL only.", "verify": "file name holds the product name", "pitfalls": ["footer twoparts_catalog5.pdf is site-wide"], "not_available_when": "never seen"},
+        "drawing_cad": {"steps": [{"do": "read", "css": "a[title*=\"IES\"]", "attr": "href", "optional": true}], "instructions": "Downloads row 'IES + Revit + DWG' zip. Record URL only.", "verify": "twoparts_<name>_cad.zip", "pitfalls": [], "not_available_when": "some components (mm zip only)"},
+        "image": {"steps": [{"do": "read", "css": "#product-details img", "attr": "src"}], "instructions": "Hero image: first img in #product-details left column.", "verify": "wp-content/uploads image of this product", "pitfalls": [], "not_available_when": "never seen"}
+      }
+    }
+  ]
+}

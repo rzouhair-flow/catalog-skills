@@ -1,0 +1,394 @@
+{
+ "site": "https://manningltg.com",
+ "surveyed": "2026-12-11",
+ "sample_size": 2,
+ "fetch_failures": {},
+ "product_url_marker": "",
+ "page_kinds": {
+  "product": 2,
+  "other": 28
+ },
+ "not_product_pages": {
+  "https://manningltg.com/fixture_show.php?f_desc=Vianne%2BCeiling": "other",
+  "https://manningltg.com/fixture_show.php?f_desc=Lakefront%2BExterior%2BSconce": "other",
+  "https://manningltg.com/fixture_show.php?f_desc=B-923": "other",
+  "https://manningltg.com/fixture_show.php?f_desc=French%2BGothic%2BPendant": "other",
+  "https://manningltg.com/fixture_show.php?f_desc=Nuville%2BSconce": "other",
+  "https://manningltg.com/fixture_show.php?f_desc=Nuville%2BChandelier": "other",
+  "https://manningltg.com/fixture_show.php?f_desc=Kiosk%2BRound%2BPendant": "other",
+  "https://manningltg.com/fixture_show.php?f_desc=Tradition%2BCeiling": "other",
+  "https://manningltg.com/fixture_show.php?f_desc=Transitional%2BPendant%2B%28LPI-%2Bseries%29": "other",
+  "https://manningltg.com/fixture_show.php?f_desc=Gothic%2BExterior%2BSconce%2B%28LBE-305%29": "other",
+  "https://manningltg.com/fixture_show.php?f_desc=New%2BEngland%2BGothic%2BSconce": "other",
+  "https://manningltg.com/fixture_show.php?f_desc=H.O.%2BScoop%2BSconce": "other",
+  "https://manningltg.com/fixture_show.php?f_desc=Plinth%2BRound%2BPendant": "other",
+  "https://manningltg.com/fixture_show.php?f_desc=English%2BGothic%2BPendant%2B%28LPI-432%2Bseries%29": "other",
+  "https://manningltg.com/fixture_show.php?f_desc=Nuville%2BPendant": "other",
+  "https://manningltg.com/fixture_show.php?f_desc=Column%2BSconce%2BBlank%2BExterior": "other",
+  "https://manningltg.com/fixture_show.php?f_desc=G2%2BExterior%2BSconce": "other",
+  "https://manningltg.com/fixture_show.php?f_desc=Tudor%2BGothic%2BPendant": "other",
+  "https://manningltg.com/fixture_show.php?f_desc=Spatialite%2B%28Surface%2BMount%29": "other",
+  "https://manningltg.com/fixture_show.php?f_desc=Column%2B4Bar%2BSconce": "other",
+  "https://manningltg.com/fixture_show.php?f_desc=Puck%2Bsconce": "other",
+  "https://manningltg.com/fixture_show.php?f_desc=Fleur%2BPendant%2Bwith%2BDownlight": "other",
+  "https://manningltg.com/fixture_show.php?f_desc=Omega%2BCeiling": "other",
+  "https://manningltg.com/fixture_show.php?f_desc=Romanesque%2BSconce%2B%28LBI-318%29": "other",
+  "https://manningltg.com/fixture_show.php?f_desc=Tradition%2BPendant%2Bwith%2BDownlight": "other",
+  "https://manningltg.com/fixture_show.php?f_desc=Prairie%2BCeiling": "other",
+  "https://manningltg.com/fixture_show.php?f_desc=Column%2BSconce%2BRail%2BExterior": "other",
+  "https://manningltg.com/fixture_show.php?f_desc=Gothic%2BPendant": "other"
+ },
+ "family_pages": {
+  "count": 0,
+  "of": 2,
+  "examples": {}
+ },
+ "page_type": "server_html",
+ "document_sections_seen": [
+  "Photos for download"
+ ],
+ "site_furniture_documents": [],
+ "site_furniture_routes": [],
+ "fields": {
+  "sku": {
+   "routes": [
+    {
+     "type": "css",
+     "how": ".fixture-accordions .accordion-hero h2",
+     "proof": "hand",
+     "status": "proven",
+     "examples": [
+      {
+       "page": "https://manningltg.com/fixture_show.php?f_desc=Nuville%2BSconce",
+       "value": "DS-850"
+      },
+      {
+       "page": "https://manningltg.com/fixture_show.php?f_desc=Kiosk%2BRound%2BPendant",
+       "value": "LP-550, LP-552, LP-554"
+      }
+     ]
+    }
+   ],
+   "coverage": "50/50 (site_survey check: 30 sample + 20 unseen)",
+   "status": "proven",
+   "browser_instructions": "Under the \"Fixtures\" heading each model card has its code as an h2 (e.g. DS-850). One card = one orderable base model; 2+ cards = the page lists several models (children). Full order code adds finish/lamp/CCT/voltage suffixes from the options lists (e.g. image caption DP-802-PT(MSV)-A48-35-UNV-WH); never build them.",
+   "verify": "equals the code printed on the page heading or spec table, not a page id",
+   "pitfalls": [
+    "Image caption code (DP-802-PT(MSV)-A48-35-UNV-WH) is one configured example, not the sku",
+    "Title tag lists all model codes comma-joined"
+   ],
+   "not_available_when": "",
+   "sku_kind": "model"
+  },
+  "name": {
+   "routes": [
+    {
+     "type": "css",
+     "how": "h1",
+     "proof": "2/2",
+     "status": "proven",
+     "examples": [
+      {
+       "page": "https://manningltg.com/fixture_show.php?f_desc=Stilt",
+       "value": "Stilt"
+      },
+      {
+       "page": "https://manningltg.com/fixture_show.php?f_desc=Tradition%2BCornice%2BPendant",
+       "value": "Tradition Cornice Pendant"
+      }
+     ]
+    }
+   ],
+   "coverage": "50/50 (site_survey check: 30 sample + 20 unseen)",
+   "status": "proven",
+   "browser_instructions": "",
+   "verify": "value present and belongs to this product",
+   "pitfalls": [
+    "Page-builder names with a code in parentheses, e.g. 'Romanesque Sconce (LBI-318)'"
+   ],
+   "not_available_when": ""
+  },
+  "category": {
+   "routes": [
+    {
+     "type": "css",
+     "how": "h4 a[href*=\"/category-tag/\"]",
+     "proof": "hand",
+     "status": "proven",
+     "examples": [
+      {
+       "page": "https://manningltg.com/fixture_show.php?f_desc=Akron%2BPendant",
+       "value": "classic, LED"
+      }
+     ]
+    },
+    {
+     "type": "css",
+     "how": "nav[class*=breadcrumb]",
+     "proof": "2/2",
+     "status": "proven",
+     "examples": [
+      {
+       "page": "https://manningltg.com/fixture_show.php?f_desc=Stilt",
+       "value": "Find Lighting > Stilt"
+      },
+      {
+       "page": "https://manningltg.com/fixture_show.php?f_desc=Tradition%2BCornice%2BPendant",
+       "value": "Find Lighting > Tradition Cornice Pendant"
+      }
+     ]
+    }
+   ],
+   "coverage": "50/50 (site_survey check: 30 sample + 20 unseen)",
+   "status": "partial",
+   "browser_instructions": "Only \"Tags:\" links under the h1 (style/collection tags, e.g. classic, LED, Borden). The breadcrumb is \"Find Lighting > <name>\" (no category level). Product type (Pendant/Sconce/Ceiling) is only in the name and the Find Lighting menu.",
+   "verify": "the page breadcrumb, without Home/Products",
+   "pitfalls": [
+    "breadcrumb has no category, only 'Find Lighting > <name>'"
+   ],
+   "not_available_when": "no true category on page; tags are style/collection"
+  },
+  "image": {
+   "routes": [
+    {
+     "type": "css",
+     "how": "figure figcaption a[href*=\"/product_imgs/hi-res/\"]@href",
+     "proof": "hand",
+     "status": "proven",
+     "examples": [
+      {
+       "page": "https://manningltg.com/fixture_show.php?f_desc=Akron%2BPendant",
+       "value": "/product_imgs/hi-res/DP-802_1.jpg"
+      }
+     ]
+    },
+    {
+     "type": "css",
+     "how": "img.main-image@data-zoom-image",
+     "proof": "hand",
+     "status": "proven",
+     "examples": []
+    }
+   ],
+   "coverage": "50/50 (site_survey check: 30 sample + 20 unseen)",
+   "status": "proven",
+   "browser_instructions": "Main photo: the \"download hi-res image\" link under the main image (/product_imgs/hi-res/<code>_1.jpg).",
+   "verify": "a product photo URL, not a logo or placeholder",
+   "pitfalls": [
+    "/product_imgs/WebFinishes/*.jpg are finish swatches, not product images",
+    "/image_resize.php?... are thumbnails of the same file"
+   ],
+   "not_available_when": ""
+  },
+  "specs": {
+   "routes": [
+    {
+     "type": "css",
+     "how": ".fixture-accordions ul.lampdetail",
+     "proof": "hand",
+     "status": "proven",
+     "examples": [
+      {
+       "page": "https://manningltg.com/fixture_show.php?f_desc=Akron%2BPendant",
+       "value": "Lumens: 2676 Initial; Wattage: 32; CCT: 27K, 30K, 35K, 40K; CRI: >80"
+      }
+     ]
+    },
+    {
+     "type": "css",
+     "how": "div.finish_samples.col-xs-6 (label, value)",
+     "proof": "1/2",
+     "status": "partial",
+     "examples": [
+      {
+       "page": "https://manningltg.com/fixture_show.php?f_desc=Tradition%2BCornice%2BPendant",
+       "value": "7 rows"
+      }
+     ]
+    }
+   ],
+   "coverage": "50/50 (site_survey check: 30 sample + 20 unseen)",
+   "status": "proven",
+   "browser_instructions": "Per model card under \"Fixtures\": dimensions line (Dia/W x H, OAH/Ext), then accordion panels \"LED\" / \"Non-LED Lamps\" with lumens, wattage, CCT, CRI, L70, dimming options. Below: \"Finishes\" codes, \"Fixture Options\", construction text (MOUNTING, CIRCUITS, ETL listed ...).",
+   "verify": "value present and belongs to this product",
+   "pitfalls": [],
+   "not_available_when": ""
+  },
+  "spec_sheet": {
+   "routes": [
+    {
+     "type": "css",
+     "how": "a[href^=\"/spec-sheet/\"]@href",
+     "proof": "hand",
+     "status": "proven",
+     "examples": [
+      {
+       "page": "https://manningltg.com/fixture_show.php?f_desc=Akron%2BPendant",
+       "value": "https://manningltg.com/spec-sheet/Akron+Pendant/"
+      }
+     ]
+    }
+   ],
+   "coverage": "50/50 (site_survey check: 30 sample + 20 unseen)",
+   "status": "proven",
+   "browser_instructions": "Green button \"Spec Sheet (PDF)\" under the description. Its href /spec-sheet/<name>/ is a site 301 to /gen_pdf/spec.php?fixture=<name> (PDF generated per page, one per page, covers all models on the page). Record the href; do not open.",
+   "verify": "the PDF prints this product's code on a row with ratings (spec_resolve matcher); a family sheet must list this code",
+   "pitfalls": [
+    "URL has no .pdf suffix: generated PDF behind a 301",
+    "one sheet per page (family), not per model code"
+   ],
+   "not_available_when": ""
+  },
+  "installation": {
+   "routes": [],
+   "coverage": "0/2",
+   "status": "not published",
+   "browser_instructions": "",
+   "verify": "value present and belongs to this product",
+   "pitfalls": [],
+   "not_available_when": "no installation documents linked on product pages (0/30)"
+  },
+  "manual": {
+   "routes": [],
+   "coverage": "0/2",
+   "status": "not published",
+   "browser_instructions": "",
+   "verify": "value present and belongs to this product",
+   "pitfalls": [],
+   "not_available_when": "none on product pages (0/30)"
+  },
+  "drawing_cad": {
+   "routes": [
+    {
+     "type": "css",
+     "how": "a[href] under heading \"ie bim download\"",
+     "proof": "2/2",
+     "status": "proven",
+     "examples": [
+      {
+       "page": "https://manningltg.com/fixture_show.php?f_desc=Stilt",
+       "value": "https://manningltg.com/sft580/lp572046a.ies"
+      },
+      {
+       "page": "https://manningltg.com/fixture_show.php?f_desc=Tradition%2BCornice%2BPendant",
+       "value": "https://manningltg.com/sft580/traditioncornicependant.rfa"
+      }
+     ],
+     "label_variants": [
+      "Photometrics for P30 - Use .9 LLF",
+      "Photometrics for P41 Downlight only - Use .9 LLF",
+      "revitforlp-572and-672.zip",
+      "lighting-interior-pendant_mount-manning_lighting-stilt-lp-57",
+      "Photometrics for P44 - Use .9 LLF"
+     ]
+    }
+   ],
+   "coverage": "36/50 (19/30 sample, 17/20 unseen)",
+   "status": "partial",
+   "browser_instructions": "Section \"IES & BIM Downloads\" under each model card: .ies photometrics and .rfa/.zip Revit files under /sft580/. Absent on some pages.",
+   "verify": "value present and belongs to this product",
+   "pitfalls": [],
+   "not_available_when": "~28% of pages have no 'IES & BIM Downloads' section"
+  },
+  "certificate": {
+   "routes": [],
+   "coverage": "0/2",
+   "status": "not published",
+   "browser_instructions": "",
+   "verify": "value present and belongs to this product",
+   "pitfalls": [],
+   "not_available_when": "only text \"ETL listed to UL standards ...\" in construction notes; no certificate documents"
+  },
+  "sds": {
+   "routes": [],
+   "coverage": "0/2",
+   "status": "not published",
+   "browser_instructions": "",
+   "verify": "value present and belongs to this product",
+   "pitfalls": [],
+   "not_available_when": "none"
+  },
+  "catalog": {
+   "routes": [],
+   "coverage": "0/2",
+   "status": "not published",
+   "browser_instructions": "",
+   "verify": "value present and belongs to this product",
+   "pitfalls": [],
+   "not_available_when": "full catalogs only in sitemap /sft482/*.pdf (site-wide literature rack), not per product"
+  },
+  "lifecycle": {
+   "routes": [],
+   "coverage": "0/2",
+   "status": "not published",
+   "browser_instructions": "",
+   "verify": "value present and belongs to this product",
+   "pitfalls": [],
+   "not_available_when": "not stated; dead pages render an empty shell (title without code, no Fixtures)"
+  },
+  "children": {
+   "routes": [
+    {
+     "type": "css",
+     "how": ".fixture-accordions .accordion-hero h2",
+     "proof": "hand",
+     "status": "proven",
+     "examples": []
+    }
+   ],
+   "coverage": "50/50 (site_survey check: 30 sample + 20 unseen)",
+   "status": "proven",
+   "browser_instructions": "Model cards under \"Fixtures\": 2+ h2 codes = listed family (e.g. Tudor Gothic Pendant: LPI-660-08..-18). Each child shares the page spec sheet.",
+   "verify": "every child code has its own row/page (family_explode)",
+   "pitfalls": [],
+   "not_available_when": "",
+   "children_kind": "listed"
+  },
+  "etim": {
+   "routes": [],
+   "coverage": "0/2",
+   "status": "not published",
+   "browser_instructions": "",
+   "verify": "value present and belongs to this product",
+   "pitfalls": [],
+   "not_available_when": "no ETIM on site"
+  }
+ },
+ "rules": [
+  "Never compose or guess a URL: every value comes from a listed route or the browser instructions.",
+  "A route below 90% of the sample is partial: try the next route, then the browser instructions, then record not_available_when."
+ ],
+ "sample_urls": [
+  "https://manningltg.com/fixture_show.php?f_desc=Stilt",
+  "https://manningltg.com/fixture_show.php?f_desc=Vianne%2BCeiling",
+  "https://manningltg.com/fixture_show.php?f_desc=Lakefront%2BExterior%2BSconce",
+  "https://manningltg.com/fixture_show.php?f_desc=B-923",
+  "https://manningltg.com/fixture_show.php?f_desc=French%2BGothic%2BPendant",
+  "https://manningltg.com/fixture_show.php?f_desc=Nuville%2BSconce",
+  "https://manningltg.com/fixture_show.php?f_desc=Nuville%2BChandelier",
+  "https://manningltg.com/fixture_show.php?f_desc=Kiosk%2BRound%2BPendant",
+  "https://manningltg.com/fixture_show.php?f_desc=Tradition%2BCeiling",
+  "https://manningltg.com/fixture_show.php?f_desc=Transitional%2BPendant%2B%28LPI-%2Bseries%29",
+  "https://manningltg.com/fixture_show.php?f_desc=Gothic%2BExterior%2BSconce%2B%28LBE-305%29",
+  "https://manningltg.com/fixture_show.php?f_desc=New%2BEngland%2BGothic%2BSconce",
+  "https://manningltg.com/fixture_show.php?f_desc=H.O.%2BScoop%2BSconce",
+  "https://manningltg.com/fixture_show.php?f_desc=Plinth%2BRound%2BPendant",
+  "https://manningltg.com/fixture_show.php?f_desc=English%2BGothic%2BPendant%2B%28LPI-432%2Bseries%29",
+  "https://manningltg.com/fixture_show.php?f_desc=Nuville%2BPendant",
+  "https://manningltg.com/fixture_show.php?f_desc=Column%2BSconce%2BBlank%2BExterior",
+  "https://manningltg.com/fixture_show.php?f_desc=G2%2BExterior%2BSconce",
+  "https://manningltg.com/fixture_show.php?f_desc=Tudor%2BGothic%2BPendant",
+  "https://manningltg.com/fixture_show.php?f_desc=Spatialite%2B%28Surface%2BMount%29",
+  "https://manningltg.com/fixture_show.php?f_desc=Column%2B4Bar%2BSconce",
+  "https://manningltg.com/fixture_show.php?f_desc=Puck%2Bsconce",
+  "https://manningltg.com/fixture_show.php?f_desc=Tradition%2BCornice%2BPendant",
+  "https://manningltg.com/fixture_show.php?f_desc=Fleur%2BPendant%2Bwith%2BDownlight",
+  "https://manningltg.com/fixture_show.php?f_desc=Omega%2BCeiling",
+  "https://manningltg.com/fixture_show.php?f_desc=Romanesque%2BSconce%2B%28LBI-318%29",
+  "https://manningltg.com/fixture_show.php?f_desc=Tradition%2BPendant%2Bwith%2BDownlight",
+  "https://manningltg.com/fixture_show.php?f_desc=Prairie%2BCeiling",
+  "https://manningltg.com/fixture_show.php?f_desc=Column%2BSconce%2BRail%2BExterior",
+  "https://manningltg.com/fixture_show.php?f_desc=Gothic%2BPendant"
+ ],
+ "page_kinds_note": "engine classify_pages marked 28/30 'other' (no JSON-LD, path /fixture_show.php gives no URL marker); all 30 checked by hand are product pages (h1 + Fixtures model cards). Routes hand-written and proven with site_survey check on the 30 sample + 20 unseen."
+}

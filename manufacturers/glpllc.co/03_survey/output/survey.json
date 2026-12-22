@@ -1,0 +1,22 @@
+{
+ "recipe": "manufacturers/glpllc.co/03_survey/output/www.glpllc.co.json",
+ "sample": 4,
+ "page_type": "server_html",
+ "fields": {
+  "sku": "4/4 proven",
+  "name": "4/4 proven",
+  "category": "0/4 not_found_on_sample",
+  "image": "4/4 proven",
+  "specs": "0/4 not_found_on_sample",
+  "spec_sheet": "0/4 not_found_on_sample",
+  "installation": "0/4 not_found_on_sample",
+  "manual": "0/4 not_found_on_sample",
+  "drawing_cad": "0/4 not_found_on_sample",
+  "certificate": "0/4 not_found_on_sample",
+  "sds": "0/4 not_found_on_sample",
+  "catalog": "0/4 not_found_on_sample",
+  "lifecycle": "0/4 not_found_on_sample",
+  "children": "0/4 not_found_on_sample",
+  "etim": "0/4 not_found_on_sample"
+ }
+}

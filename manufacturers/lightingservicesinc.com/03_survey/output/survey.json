@@ -1,0 +1,22 @@
+{
+ "recipe": "manufacturers/lightingservicesinc.com/03_survey/output/www.lightingservicesinc.com.json",
+ "sample": 30,
+ "page_type": "server_html",
+ "fields": {
+  "sku": "0/30 not_found_on_sample",
+  "name": "30/30 proven",
+  "category": "0/30 not_found_on_sample",
+  "image": "30/30 proven",
+  "specs": "8/30 partial",
+  "spec_sheet": "29/30 proven",
+  "installation": "24/30 partial",
+  "manual": "0/30 not_found_on_sample",
+  "drawing_cad": "26/30 partial",
+  "certificate": "4/30 partial",
+  "sds": "0/30 not_found_on_sample",
+  "catalog": "2/30 partial",
+  "lifecycle": "0/30 not_found_on_sample",
+  "children": "0/30 not_found_on_sample",
+  "etim": "0/30 not_found_on_sample"
+ }
+}

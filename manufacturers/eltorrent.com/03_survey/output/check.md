@@ -1,0 +1,2 @@
+pass flagged: sku not published
+sample 30, 0 fetch failures, 30/30 product; site_survey check on 20 unseen + 30 sample (50): name/category/image 50/50, spec_sheet 49/50, drawing_cad 49/50, installation 35/50 partial (+not_available_when); specs not published (PDF only). sku: survey route productId = WP post id (1259 erol, 9020 vela, 7072 meisy) -> replaced by not published; 3 pages (aros, erol, quadra) print no code. Hand routes: image gallery anchor, spec_sheet/installation/drawing_cad by link label.

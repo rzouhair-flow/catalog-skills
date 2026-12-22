@@ -1,0 +1,22 @@
+{
+ "recipe": "manufacturers/led.com/03_survey/output/www.led.com.json",
+ "sample": 25,
+ "page_type": "server_html",
+ "fields": {
+  "sku": "0/25 not_found_on_sample",
+  "name": "25/25 proven",
+  "category": "25/25 proven",
+  "image": "25/25 proven",
+  "specs": "24/25 proven",
+  "spec_sheet": "25/25 proven",
+  "installation": "24/25 proven",
+  "manual": "0/25 not_found_on_sample",
+  "drawing_cad": "2/25 partial",
+  "certificate": "0/25 not_found_on_sample",
+  "sds": "0/25 not_found_on_sample",
+  "catalog": "16/25 partial",
+  "lifecycle": "0/25 not_found_on_sample",
+  "children": "0/25 not_found_on_sample",
+  "etim": "0/25 not_found_on_sample"
+ }
+}

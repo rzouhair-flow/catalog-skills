@@ -1,0 +1,389 @@
+{
+ "report": {
+  "site": "https://leviton.com",
+  "pages": 3,
+  "unmatched_pages": [],
+  "variants": {
+   "product": {
+    "pages": 3,
+    "fields": {
+     "sku": "3/3",
+     "name": "3/3",
+     "description": "3/3",
+     "category": "3/3",
+     "image": "3/3",
+     "spec_sheet": "1/3",
+     "installation": "1/3",
+     "catalog": "1/3",
+     "certificate": "0/3",
+     "specs": "3/3"
+    }
+   }
+  },
+  "failing": {
+   "product.spec_sheet": [
+    {
+     "page": "https://leviton.com/products/l9575-100",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    },
+    {
+     "page": "https://leviton.com/products/2753",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    }
+   ],
+   "product.installation": [
+    {
+     "page": "https://leviton.com/products/l9575-100",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    },
+    {
+     "page": "https://leviton.com/products/6h460-4y",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    }
+   ],
+   "product.certificate": [
+    {
+     "page": "https://leviton.com/products/l9575-100",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    },
+    {
+     "page": "https://leviton.com/products/2753",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    },
+    {
+     "page": "https://leviton.com/products/6h460-4y",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    }
+   ],
+   "product.catalog": [
+    {
+     "page": "https://leviton.com/products/2753",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    },
+    {
+     "page": "https://leviton.com/products/6h460-4y",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    }
+   ]
+  },
+  "missing_instructions": [],
+  "html_only": true,
+  "page_and_robots_requests": 0,
+  "stopped": "",
+  "unattempted": 0,
+  "families": {},
+  "parts_with_parent": 0,
+  "spec_sources": {
+   "none": 2,
+   "linked_spec_sheet_unproven": 1
+  }
+ },
+ "results": [
+  {
+   "url": "https://leviton.com/products/l9575-100",
+   "variant": "product",
+   "children_kind": null,
+   "fields": {
+    "sku": [
+     "L9575-100"
+    ],
+    "name": [
+     "Support Grip, 1.25-1.50\""
+    ],
+    "description": [
+     "Support, Single Eye, Lace Up, Single Weave, Stainless Steel, 1.25\"-1.50\" Cable Diameter Range - Breakload is 1610 LBS, 10.0\" Eye Length, 15\" Mesh Length Leviton wire mesh grips are built tough to provide the strength, reliability, and gripping force required for today’s demanding wire mesh applications Support grips distribute the weight of the vertical or sloping runs of electrical and fiber optic cable, metal rods, tubing or hose over the entire length of the grip so the cable is not damaged Use of support grips avoids stress on cable connections and provides needed support for vertically hung cables"
+    ],
+    "category": [
+     "Industrial",
+     "Wire Mesh Safety Grips",
+     "Support Grips"
+    ],
+    "image": [
+     "https://s7d9.scene7.com/is/image/leviton/Support-StandardSplitLace-SingleEye-SingleWeave-5?$500x500$&fmt=webp"
+    ],
+    "spec_sheet": [],
+    "installation": [],
+    "catalog": [
+     "https://leviton.com/content/dam/leviton/commercial-industrial/product_documents/brochure/Wire%20Mesh%20Brochure%20Q-1018C%20(1).pdf",
+     "https://leviton.com/content/dam/leviton/commercial-industrial/product_documents/brochure/Wire%20Mesh%20Assembly%20Instructions%20Q-1324%20(4).pdf",
+     "https://leviton.com/content/dam/leviton/canada/commercial-industrial/brochures/Wire-Mesh-Assembly-Instructions-Q-1324-VFR.pdf"
+    ],
+    "certificate": [],
+    "specs": [
+     "UPC : 078477213933",
+     "RoHS Compliant : Yes",
+     "Approx. Break Strength : 1610LBS",
+     "Bale Length : 10 in (254 mm)",
+     "Cable Size Range : 1.25\"-1.50\"",
+     "Eye Type : Single",
+     "Mesh Length : 15\"",
+     "Mesh Style : Open - Lace Closing",
+     "Weave : Single Weave",
+     "Workload Safety Factor : 170 lbs (77 kg)",
+     "Mesh Material : 304 SS",
+     "Device Type : Support Grip",
+     "Duty : Standard",
+     "Listing Mark : UL",
+     "Warranty : 1-Year Limited"
+    ]
+   },
+   "trace": {
+    "sku": [
+     "read ok"
+    ],
+    "name": [
+     "read ok"
+    ],
+    "description": [
+     "read ok"
+    ],
+    "category": [
+     "read ok"
+    ],
+    "image": [
+     "read ok",
+     "read ok"
+    ],
+    "spec_sheet": [
+     "read FAIL no matching HTML value"
+    ],
+    "installation": [
+     "read FAIL no matching HTML value"
+    ],
+    "catalog": [
+     "read ok"
+    ],
+    "certificate": [
+     "read FAIL no matching HTML value"
+    ],
+    "specs": [
+     "read ok"
+    ]
+   }
+  },
+  {
+   "url": "https://leviton.com/products/2753",
+   "variant": "product",
+   "children_kind": null,
+   "fields": {
+    "sku": [
+     "2753"
+    ],
+    "name": [
+     "Locking Connector, 30 Amp, 120/208 Volt, Industrial Grade, Black & White"
+    ],
+    "description": [
+     "30 Amp, 120/208 Volt 3-Phase Y, NEMA L18-30R, 4P, 4W, Locking Connector, Industrial Grade, Non-Grounding - BLACK-WHITE\n                                    Leviton's Black & White line of industrial grade plugs, connectors, flanged inlets, and outlets offer superior performance, long lasting reliability and features that are backed by a limited lifetime warranty: One piece contacts reduce friction and overheating Unique cord clamp accepts wide range of cord sizes Rugged nylon construction resists impact, heat, chemicals, and rough use Industry exclusive limited lifetime warranty"
+    ],
+    "category": [
+     "Industrial",
+     "Plugs, Connectors & Receptacles",
+     "Straight Blade & Locking"
+    ],
+    "image": [
+     "https://s7d9.scene7.com/is/image/leviton/30A-12?$500x500$&fmt=webp"
+    ],
+    "spec_sheet": [],
+    "installation": [
+     "https://leviton.com/content/dam/leviton/commercial-industrial/product_documents/instruction_sheet/PK-93754-10-02-0E-W.pdf"
+    ],
+    "catalog": [],
+    "certificate": [],
+    "specs": [
+     "UPC : 078477808481",
+     "Nema : L18-30R",
+     "RoHS Compliant : Yes",
+     "Amperage : 30 A",
+     "Current Interrupting : Certified for current interrupting at full rated current",
+     "Dielectric Voltage : Withstands 2000V per UL498",
+     "Grounding : Non-Grounding",
+     "Phase : 3-Phase WYE",
+     "Pole : 4",
+     "Temperature Rise : Max 30C after 250 cycles OL at 200 percent rated current",
+     "Voltage : 120/208 VAC",
+     "Wire : 4",
+     "Environment : Dry",
+     "Flammability : Rated HB or better UL94",
+     "Operating Temperature : -40°C to 60°C",
+     "Assembly Screws : Steel, Zinc Plated",
+     "Back Cover : Thermoplastic",
+     "Blades/Contacts : Solid Brass",
+     "Body Material : Impact Modified Nylon",
+     "Clamp Insert : Nylon",
+     "Color : Black-White",
+     "Cord-Clamp : Nylon",
+     "Terminal Screws : Brass",
+     "Wire Module : Nylon",
+     "At Rated Voltage : 3 HP",
+     "Cord Range : .595 - 1.150",
+     "Product ID : Ratings are permanently marked on device",
+     "Terminal Accom. : 18-10 AWG",
+     "Terminal ID : Brass-Hot, Green-Ground, Silver-Neutral",
+     "Torque Range : 10-14 in-lbs",
+     "Wire Gauge : 14-8 AWG",
+     "Brand : Black and White",
+     "Device Type : Locking Connector",
+     "NEMA : L18-30R",
+     "ANSI : C-73",
+     "CSA C22.2 No. 42 : File LR-406",
+     "NEMA : WD-6",
+     "NOM : 057",
+     "UL Fed Spec WC-596 : File E13393",
+     "UL498 : File E13393",
+     "Warranty : Limited Lifetime Warranty Warranty"
+    ]
+   },
+   "trace": {
+    "sku": [
+     "read ok"
+    ],
+    "name": [
+     "read ok"
+    ],
+    "description": [
+     "read ok"
+    ],
+    "category": [
+     "read ok"
+    ],
+    "image": [
+     "read ok",
+     "read ok"
+    ],
+    "spec_sheet": [
+     "read FAIL no matching HTML value"
+    ],
+    "installation": [
+     "read ok"
+    ],
+    "catalog": [
+     "read FAIL no matching HTML value"
+    ],
+    "certificate": [
+     "read FAIL no matching HTML value"
+    ],
+    "specs": [
+     "read ok"
+    ]
+   }
+  },
+  {
+   "url": "https://leviton.com/products/6h460-4y",
+   "variant": "product",
+   "children_kind": null,
+   "fields": {
+    "sku": [
+     "6H460-4Y"
+    ],
+    "name": [
+     "Cat 6 Small Diameter High-Flex Patch Cord, 4 ft (1.2 m), Yellow"
+    ],
+    "description": [
+     "Cat 6 Small Diameter High-Flex Patch Cords, with a compact plug and boot, are designed to be used in 1-Gigabit applications and all frequencies from 1 to 250 MHz. Patch cords offer flexible, high-density patching. Cables support high-speed data applications. They reduce patch cord density in a 24-port patch panel by 38 percent when compared to typical Cat 6 patch cords."
+    ],
+    "category": [
+     "Network Solutions",
+     "Copper Systems",
+     "Copper Patch Cords",
+     "Cat 6 High-Flex Patch Cords"
+    ],
+    "image": [
+     "https://s7d9.scene7.com/is/image/leviton/6H460-xxY_1000x1000b?$500x500$&fmt=webp"
+    ],
+    "spec_sheet": [
+     "https://leviton.com/content/dam/leviton/network-solutions/product_documents/product_specification/Leviton-Spec-6H460-Cat-6-High-Flex-Patch-Cords.pdf"
+    ],
+    "installation": [],
+    "catalog": [],
+    "certificate": [],
+    "specs": [
+     "UPC : 078477669174",
+     "PoE Rating : IEEE 802.3 PoE Type 1, 2, 3, 4 (100 watts max), Cisco UPOE, UPOE+ (90 watts max), Power over HDBaseT PoH (95 watts max)",
+     "Conductor Size (AWG) : 28 AWG",
+     "Conductor Size (in) : 0.013",
+     "Conductor Size (mm) : 0.321",
+     "Conductor Type : Stranded",
+     "Copper Cable Fire Rating : CM/LSZH",
+     "Copper Data Cable Construction : U/UTP",
+     "Item Length (ft) : 4",
+     "Item Length (in) : 48",
+     "Nominal Cable Diameter (in) : 0.15",
+     "Nominal Cable Diameter (mm) : 3.8",
+     "Plug-mating cycles : 2500",
+     "Humidity (%) : 93",
+     "Installation Temp (C) : 0 to 50",
+     "Installation Temp (F) : 32 to 122",
+     "Operating Temp (C) : -20 to 50",
+     "Operating Temp (F) : -4 to 122",
+     "Storage Temp (C) : -20 to 60",
+     "Storage Temp (F) : -4 to 140",
+     "Copper Connector Type : Data (RJ45)",
+     "Copper Data Category : Cat 6",
+     "Position/Conductor : 8P8C",
+     "Item Color : Yellow",
+     "IEEE Standards : IEEE 802.3 PoE Type 1, 2, 3, 4 (100 watts max), described by IEEE 802.3 (Type 4) and complies with the",
+     "ISO/IEC Standards : ISO/IEC 11801-1, IEC 60603-7: Connectors for electronic equipment -, IEC 60332-1 [1,2] (2004-07), 60754, 61034, IEC 60512-99-002, EN 50173-1",
+     "Other Standards : Cisco UPoE+ 90 W, Cisco UPoE 90 W, HDBaseT PoH 95 W",
+     "TIA Standards : ANSI/TIA 568.2, ANSI/TIA 1096-A",
+     "UL Standards : UL 444 CM",
+     "Warranty : For Leviton product warranties, go to leviton.com/warranty"
+    ]
+   },
+   "trace": {
+    "sku": [
+     "read ok"
+    ],
+    "name": [
+     "read ok"
+    ],
+    "description": [
+     "read ok"
+    ],
+    "category": [
+     "read ok"
+    ],
+    "image": [
+     "read ok",
+     "read ok"
+    ],
+    "spec_sheet": [
+     "read ok"
+    ],
+    "installation": [
+     "read FAIL no matching HTML value"
+    ],
+    "catalog": [
+     "read FAIL no matching HTML value"
+    ],
+    "certificate": [
+     "read FAIL no matching HTML value"
+    ],
+    "specs": [
+     "read ok"
+    ]
+   },
+   "spec_source": {
+    "source": "linked_spec_sheet_unproven",
+    "url": "https://leviton.com/content/dam/leviton/network-solutions/product_documents/product_specification/Leviton-Spec-6H460-Cat-6-High-Flex-Patch-Cords.pdf"
+   }
+  }
+ ]
+}

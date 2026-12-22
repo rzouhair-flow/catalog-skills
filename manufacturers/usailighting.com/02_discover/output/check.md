@@ -1,0 +1,1 @@
+pass 603 urls (source: browser listings: 45 family/hub + 147 line pages walked, 0 blocks; 548/559 listing models are in the 11,678-loc sitemap, the rest of its 1,890 slug pages are projects/news/articles; opened B4RD-G1 and SL2RX-Multi model pages: both product pages)

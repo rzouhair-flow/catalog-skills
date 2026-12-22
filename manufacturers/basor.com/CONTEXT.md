@@ -1,0 +1,39 @@
+# Manufacturer workspace: one host, nine checked stages
+
+One job: turn one manufacturer host into a proven site playbook, a links-only replay of every
+product, and checked findings, using only engine commands.
+
+## Start
+
+1. `cp -R _templates/manufacturer manufacturers/<slug>` (slug = host without `www.`, e.g. `creelighting.com`).
+   One workspace per host: a brand on another host gets its own copy.
+2. All commands run from the repo root. In every contract `<M>` means `manufacturers/<slug>` and
+   `<host>` the host (e.g. `www.creelighting.com`).
+3. Status at any time: `uv run python _tools/gate.py --status <M>`.
+
+## The line
+
+| Stage | Command or step | Leaves in `output/` |
+|---|---|---|
+| [01_scope](01_scope/CONTEXT.md) | browser/read step: official host, brand map, rows | `scope.md`, `origin.txt`, `rows.csv`? |
+| [02_discover](02_discover/CONTEXT.md) | `scrape.py --discover-only` + status probe | `product-urls.txt` |
+| [03_survey](03_survey/CONTEXT.md) | `catalog_skills.site_survey survey` / `check` | `survey.json`, recipe `<host>.json` |
+| [04_playbook](04_playbook/CONTEXT.md) | copy closest playbook, write steps + instructions | `check-12.txt`, playbook `<host>.json` |
+| [05_check_12](05_check_12/CONTEXT.md) | `catalog_skills.site_playbook check --html-only` on 12 unseen | `report.json`, `values.md` |
+| [06_run](06_run/CONTEXT.md) | `sh _tools/run_chunks.sh` | `c###.json`, `unmatched.tsv` |
+| [07_links](../../_templates/manufacturer/07_links/CONTEXT.md) | `catalog_skills.links_only` | `documents.csv`, `summary.json` |
+| [08_verify](../../_templates/manufacturer/08_verify/CONTEXT.md) | `catalog_skills.verify` | `quality.json`, `spot-check.md` |
+| [09_etim](09_etim/CONTEXT.md) | `catalog_skills.etim_local` (needs only 06) | `classes.csv`, `summary.json` |
+
+Every stage starts with `uv run python _tools/gate.py <M>/<stage>` and ends by writing
+`output/check.md` (`pass` or `fail: <why>`). An issue on the way is fixed for this
+manufacturer and logged, then the Check re-run, up to 3 rounds (rule 5.2). A fail after that stops the line there.
+
+## Also in this folder
+
+- [skill-gaps.md](skill-gaps.md): every issue met, how it was fixed for this manufacturer, and the
+  fix proposed for the pack (rule 5.2 in [rules.md](../../_shared/rules.md): fix here, then log).
+- [REPORT.md](REPORT.md): filled at the end from the stage outputs.
+
+Everything learned about this manufacturer stays here (recipe in `03_survey/output/`, playbook in
+`04_playbook/output/`), except this host's row in [known-sites.md](../../_shared/known-sites.md).

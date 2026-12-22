@@ -1,0 +1,49 @@
+{
+ "site": "https://lumenwerx.com",
+ "pages": 6,
+ "unmatched_pages": [],
+ "variants": {
+  "product": {
+   "pages": 6,
+   "fields": {
+    "sku": "0/6",
+    "name": "6/6",
+    "description": "6/6",
+    "category": "6/6",
+    "image": "6/6",
+    "specs": "6/6",
+    "spec_sheet": "6/6",
+    "installation": "6/6",
+    "drawing_cad": "6/6",
+    "catalog": "6/6",
+    "parent": "6/6"
+   }
+  }
+ },
+ "failing": {
+  "product.sku": [
+   {
+    "page": "https://lumenwerx.com/product/ubik/",
+    "trace": []
+   },
+   {
+    "page": "https://lumenwerx.com/product/cava-t/",
+    "trace": []
+   },
+   {
+    "page": "https://lumenwerx.com/product/shalo-ultra-5/",
+    "trace": []
+   }
+  ]
+ },
+ "missing_instructions": [],
+ "html_only": true,
+ "page_and_robots_requests": 3,
+ "stopped": "",
+ "unattempted": 0,
+ "families": {},
+ "parts_with_parent": 0,
+ "spec_sources": {
+  "linked_spec_sheet_unproven": 6
+ }
+}

@@ -1,0 +1,1 @@
+pass 270/270 product pages captured (12 res files: lead 7 + split-3 5), 0 blocks, 32 SQL-1406 tracker/error records dropped and re-captured; dupcheck GATE PASS (270 url keys, 0 repeated, 0 shared). Fields: name 270, image 270, sku 263, description 166; spec sheet/install/IES 0 public (login-gated: spec 269, install 111, IES 123 pages).

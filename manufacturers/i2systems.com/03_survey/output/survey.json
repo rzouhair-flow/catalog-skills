@@ -1,0 +1,22 @@
+{
+ "recipe": "manufacturers/i2systems.com/03_survey/output/www.i2systems.com.json",
+ "sample": 4,
+ "page_type": "js_app_shell",
+ "fields": {
+  "sku": "4/4 proven",
+  "name": "4/4 proven",
+  "category": "0/4 not_found_on_sample",
+  "image": "0/4 not_found_on_sample",
+  "specs": "4/4 proven",
+  "spec_sheet": "4/4 proven",
+  "installation": "4/4 proven",
+  "manual": "0/4 not_found_on_sample",
+  "drawing_cad": "0/4 not_found_on_sample",
+  "certificate": "0/4 not_found_on_sample",
+  "sds": "0/4 not_found_on_sample",
+  "catalog": "0/4 not_found_on_sample",
+  "lifecycle": "0/4 not_found_on_sample",
+  "children": "0/4 not_found_on_sample",
+  "etim": "0/4 not_found_on_sample"
+ }
+}

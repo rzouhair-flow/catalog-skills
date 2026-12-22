@@ -1,0 +1,229 @@
+{
+  "site": "https://www.tpicorp.com",
+  "surveyed": "2026-12-11",
+  "sample_size": 0,
+  "fetch_failures": {},
+  "product_url_marker": "",
+  "page_kinds": {
+    "other": 12
+  },
+  "not_product_pages": {
+    "https://www.tpicorp.com/infrared-thss-3-lamp-223.html": "other",
+    "https://www.tpicorp.com/baseboard-2900-standard.html": "other",
+    "https://www.tpicorp.com/infrared-portable-fsp-4348.html": "other",
+    "https://www.tpicorp.com/loading-dock-light-40-ldf.html": "other",
+    "https://www.tpicorp.com/infrared-thss-3-lamp-463.html": "other",
+    "https://www.tpicorp.com/infrared-portable-fsp-1412.html": "other",
+    "https://www.tpicorp.com/infrared-th--thss-2-lamp-462.html": "other",
+    "https://www.tpicorp.com/industrial-blowers.html": "other",
+    "https://www.tpicorp.com/infrared-portable-fsp-3148.html": "other",
+    "https://www.tpicorp.com/industrial-circulators.html": "other",
+    "https://www.tpicorp.com/infrared-portable-fsp-9549.html": "other",
+    "https://www.tpicorp.com/commercial-blowers-and-circulators.html": "other"
+  },
+  "family_pages": {
+    "count": 0,
+    "of": 0,
+    "examples": {}
+  },
+  "page_type": "TPI publisher product gallery",
+  "document_sections_seen": [],
+  "site_furniture_documents": [],
+  "site_furniture_routes": [],
+  "fields": {
+    "sku": {
+      "routes": [],
+      "coverage": "0/0",
+      "status": "no_product_pages_in_sample",
+      "browser_instructions": "",
+      "verify": "equals the code printed on the page heading or spec table, not a page id",
+      "pitfalls": [],
+      "not_available_when": ""
+    },
+    "name": {
+      "status": "partial",
+      "instructions": "Read the gallery name from the title.",
+      "routes": [
+        {
+          "type": "browser_css",
+          "status": "partial",
+          "how": "title"
+        }
+      ]
+    },
+    "category": {
+      "routes": [],
+      "coverage": "0/0",
+      "status": "no_product_pages_in_sample",
+      "browser_instructions": "",
+      "verify": "the page breadcrumb, without Home/Products",
+      "pitfalls": [],
+      "not_available_when": ""
+    },
+    "image": {
+      "status": "partial",
+      "instructions": "Read the first product image from gallery body images or the rendered Sirv gallery. Exclude the publisher logo.",
+      "routes": [
+        {
+          "type": "browser_css",
+          "status": "partial",
+          "how": "#wsite-content .Sirv img[src], #wsite-content .wsite-image img[src]:not([src*=\"logo\" i])@src"
+        }
+      ]
+    },
+    "specs": {
+      "routes": [],
+      "coverage": "0/0",
+      "status": "no_product_pages_in_sample",
+      "browser_instructions": "",
+      "verify": "value present and belongs to this product",
+      "pitfalls": [],
+      "not_available_when": ""
+    },
+    "spec_sheet": {
+      "status": "partial",
+      "instructions": "Read direct specification document links from the gallery body.",
+      "routes": [
+        {
+          "type": "browser_css",
+          "status": "partial",
+          "how": "#wsite-content a[href*=\".pdf\" i]:-soup-contains(\"Specification\",\"Spec Sheet\",\"Data Sheet\",\"Submittal\")@href"
+        }
+      ]
+    },
+    "installation": {
+      "routes": [],
+      "coverage": "0/0",
+      "status": "no_product_pages_in_sample",
+      "browser_instructions": "",
+      "verify": "value present and belongs to this product",
+      "pitfalls": [],
+      "not_available_when": ""
+    },
+    "manual": {
+      "routes": [],
+      "coverage": "0/0",
+      "status": "no_product_pages_in_sample",
+      "browser_instructions": "",
+      "verify": "value present and belongs to this product",
+      "pitfalls": [],
+      "not_available_when": ""
+    },
+    "drawing_cad": {
+      "routes": [],
+      "coverage": "0/0",
+      "status": "no_product_pages_in_sample",
+      "browser_instructions": "",
+      "verify": "value present and belongs to this product",
+      "pitfalls": [],
+      "not_available_when": ""
+    },
+    "certificate": {
+      "routes": [],
+      "coverage": "0/0",
+      "status": "no_product_pages_in_sample",
+      "browser_instructions": "",
+      "verify": "value present and belongs to this product",
+      "pitfalls": [],
+      "not_available_when": ""
+    },
+    "sds": {
+      "routes": [],
+      "coverage": "0/0",
+      "status": "no_product_pages_in_sample",
+      "browser_instructions": "",
+      "verify": "value present and belongs to this product",
+      "pitfalls": [],
+      "not_available_when": ""
+    },
+    "catalog": {
+      "routes": [],
+      "coverage": "0/0",
+      "status": "no_product_pages_in_sample",
+      "browser_instructions": "",
+      "verify": "value present and belongs to this product",
+      "pitfalls": [],
+      "not_available_when": ""
+    },
+    "lifecycle": {
+      "routes": [],
+      "coverage": "0/0",
+      "status": "no_product_pages_in_sample",
+      "browser_instructions": "",
+      "verify": "value present and belongs to this product",
+      "pitfalls": [],
+      "not_available_when": ""
+    },
+    "children": {
+      "routes": [],
+      "coverage": "0/0",
+      "status": "no_product_pages_in_sample",
+      "browser_instructions": "",
+      "verify": "every child code has its own row/page (family_explode)",
+      "pitfalls": [],
+      "not_available_when": ""
+    },
+    "etim": {
+      "routes": [],
+      "coverage": "0/0",
+      "status": "no_product_pages_in_sample",
+      "browser_instructions": "",
+      "verify": "value present and belongs to this product",
+      "pitfalls": [],
+      "not_available_when": ""
+    },
+    "description": {
+      "status": "partial",
+      "instructions": "Read captions and product-specific copy in the gallery body. The footer links and menus are outside this section.",
+      "routes": [
+        {
+          "type": "browser_css",
+          "status": "partial",
+          "how": "#wsite-content .paragraph, #wsite-content .wsite-content-title"
+        }
+      ]
+    },
+    "install_guide": {
+      "status": "partial",
+      "instructions": "Read links labeled installation, instructions or operation and maintenance in the gallery body.",
+      "routes": [
+        {
+          "type": "browser_css",
+          "status": "partial",
+          "how": "#wsite-content a[href*=\".pdf\" i]:-soup-contains(\"Installation\",\"Instructions\",\"Operation & Maintenance\")@href"
+        }
+      ]
+    },
+    "certificates": {
+      "status": "partial",
+      "instructions": "Read links explicitly labeled certification or compliance in the gallery body.",
+      "routes": [
+        {
+          "type": "browser_css",
+          "status": "partial",
+          "how": "#wsite-content a[href*=\".pdf\" i]:-soup-contains(\"Certificate\",\"Declaration of Conformity\",\"RoHS\",\"UL Listing\",\"CSA Listing\")@href"
+        }
+      ]
+    }
+  },
+  "rules": [
+    "Never compose or guess a URL: every value comes from a listed route or the browser instructions.",
+    "A route below 90% of the sample is partial: try the next route, then the browser instructions, then record not_available_when.",
+    "Rendered captures contain site-published values. Linked assets remain unopened.",
+    "The website publishes specifications through a form and some Download File links are exploded-view drawings."
+  ],
+  "sample_urls": [
+    "https://www.tpicorp.com/infrared-thss-3-lamp-223.html",
+    "https://www.tpicorp.com/baseboard-2900-standard.html",
+    "https://www.tpicorp.com/infrared-portable-fsp-4348.html",
+    "https://www.tpicorp.com/loading-dock-light-40-ldf.html",
+    "https://www.tpicorp.com/infrared-thss-3-lamp-463.html",
+    "https://www.tpicorp.com/infrared-portable-fsp-1412.html",
+    "https://www.tpicorp.com/infrared-th--thss-2-lamp-462.html",
+    "https://www.tpicorp.com/industrial-blowers.html",
+    "https://www.tpicorp.com/infrared-portable-fsp-3148.html",
+    "https://www.tpicorp.com/industrial-circulators.html",
+    "https://www.tpicorp.com/infrared-portable-fsp-9549.html",
+    "https://www.tpicorp.com/commercial-blowers-and-circulators.html"
+  ]
+}

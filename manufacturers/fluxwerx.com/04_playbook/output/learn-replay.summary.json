@@ -1,0 +1,75 @@
+{
+ "site": "https://www.fluxwerx.com",
+ "pages": 5,
+ "unmatched_pages": [],
+ "variants": {
+  "product": {
+   "pages": 5,
+   "fields": {
+    "sku": "0/5",
+    "name": "5/5",
+    "description": "5/5",
+    "category": "0/5",
+    "image": "5/5",
+    "specs": "5/5",
+    "spec_sheet": "5/5",
+    "installation": "5/5",
+    "photometry": "5/5",
+    "drawing_cad": "5/5",
+    "other_docs": "5/5"
+   }
+  }
+ },
+ "failing": {
+  "product.sku": [
+   {
+    "page": "https://www.fluxwerx.com/products/6/inbox",
+    "trace": [
+     "read FAIL no matching HTML value"
+    ]
+   },
+   {
+    "page": "https://www.fluxwerx.com/products/22/view",
+    "trace": [
+     "read FAIL no matching HTML value"
+    ]
+   },
+   {
+    "page": "https://www.fluxwerx.com/products/37/splice",
+    "trace": [
+     "read FAIL no matching HTML value"
+    ]
+   }
+  ],
+  "product.category": [
+   {
+    "page": "https://www.fluxwerx.com/products/6/inbox",
+    "trace": [
+     "read FAIL no matching HTML value"
+    ]
+   },
+   {
+    "page": "https://www.fluxwerx.com/products/22/view",
+    "trace": [
+     "read FAIL no matching HTML value"
+    ]
+   },
+   {
+    "page": "https://www.fluxwerx.com/products/37/splice",
+    "trace": [
+     "read FAIL no matching HTML value"
+    ]
+   }
+  ]
+ },
+ "missing_instructions": [],
+ "html_only": true,
+ "page_and_robots_requests": 0,
+ "stopped": "",
+ "unattempted": 0,
+ "families": {},
+ "parts_with_parent": 0,
+ "spec_sources": {
+  "linked_spec_sheet_unproven": 5
+ }
+}

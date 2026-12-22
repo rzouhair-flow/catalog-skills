@@ -1,0 +1,1 @@
+pass 1003 lines (962 sitemap + 41 listing-linked folders) -> 994 pages 200, 9 dead listing links (404), 0 blocks. Merged lead + split-2 res files (build-results.py, Update 2: one line per URL key, redirect aliases dropped): 540 product lines (461 unique names, 76 variant pages), dupcheck GATE PASS.

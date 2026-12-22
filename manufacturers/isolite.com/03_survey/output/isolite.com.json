@@ -1,0 +1,415 @@
+{
+ "site": "https://isolite.com",
+ "surveyed": "2026-12-11",
+ "sample_size": 30,
+ "fetch_failures": {},
+ "product_url_marker": "/products/",
+ "page_kinds": {
+  "product": 30
+ },
+ "not_product_pages": {},
+ "family_pages": {
+  "count": 0,
+  "of": 30,
+  "examples": {}
+ },
+ "page_type": "server_html",
+ "document_sections_seen": [],
+ "site_furniture_documents": [
+  "https://isolite.com/downloads/ISOLITE-PRODUCT-SELECTION-GUIDE.pdf"
+ ],
+ "site_furniture_routes": [],
+ "fields": {
+  "sku": {
+   "routes": [
+    {
+     "type": "css",
+     "how": ".productname h2",
+     "proof": "30/30 (hand check of cached sample)",
+     "status": "proven",
+     "examples": [
+      {
+       "page": "https://isolite.com/products/ph100/",
+       "value": "PH100"
+      },
+      {
+       "page": "https://isolite.com/products/bal1400td/",
+       "value": "BAL-1400TD"
+      },
+      {
+       "page": "https://isolite.com/products/elcd-924/",
+       "value": "ELCD-924"
+      }
+     ]
+    }
+   ],
+   "coverage": "30/30",
+   "status": "proven",
+   "browser_instructions": "Small heading above the h1 product title (ACF field div.productname h2): the model/series code, e.g. 'EXP', 'BAL-1400TD'. Also after the last '|' in <title> on most pages.",
+   "verify": "equals the code printed on the page heading or spec table, not a page id",
+   "pitfalls": [
+    "series code of a configurable family; orderable codes are built in the spec sheet ordering grid, never built here",
+    "<title> differs on 5/30 pages (e.g. lpdc2-lw-hy/ title is a category string): read the h2"
+   ],
+   "not_available_when": "no orderable part code on any page; sku = printed model code",
+   "sku_kind": "series"
+  },
+  "name": {
+   "routes": [
+    {
+     "type": "css",
+     "how": "h1",
+     "proof": "30/30",
+     "status": "proven",
+     "examples": [
+      {
+       "page": "https://isolite.com/products/nrh/",
+       "value": "NEMA 4X LED MR16 Remote Head"
+      },
+      {
+       "page": "https://isolite.com/products/bal1400td/",
+       "value": "Emergency Fluorescent Ballasts"
+      },
+      {
+       "page": "https://isolite.com/products/hns/",
+       "value": "High Output NEMA 4X Remote Head"
+      }
+     ]
+    }
+   ],
+   "coverage": "30/30",
+   "status": "proven",
+   "browser_instructions": "",
+   "verify": "value present and belongs to this product",
+   "pitfalls": [],
+   "not_available_when": ""
+  },
+  "category": {
+   "routes": [
+    {
+     "type": "json_ld",
+     "how": "BreadcrumbList",
+     "proof": "30/30",
+     "status": "proven",
+     "examples": [
+      {
+       "page": "https://isolite.com/products/nrh/",
+       "value": "Portfolio > View All Remote Lamp Heads > Wet Location > NRH"
+      },
+      {
+       "page": "https://isolite.com/products/bal1400td/",
+       "value": "Portfolio > View All Drivers & Ballasts > Fluorescent Emergency Ballasts > BAL-1400TD"
+      },
+      {
+       "page": "https://isolite.com/products/hns/",
+       "value": "Portfolio > View All Remote Lamp Heads > Wet Location > HNS"
+      }
+     ]
+    }
+   ],
+   "coverage": "30/30",
+   "status": "proven",
+   "browser_instructions": "",
+   "verify": "the page breadcrumb, without Home/Products",
+   "pitfalls": [],
+   "not_available_when": ""
+  },
+  "image": {
+   "routes": [
+    {
+     "type": "css",
+     "how": "meta[property=\"og:image\"]@content",
+     "proof": "30/30",
+     "status": "proven",
+     "examples": [
+      {
+       "page": "https://isolite.com/products/nrh/",
+       "value": "https://isolite.com/wp-content/uploads/NRH-isolite-image1.jpg"
+      },
+      {
+       "page": "https://isolite.com/products/bal1400td/",
+       "value": "https://isolite.com/wp-content/uploads/BAL1400TD-isolite-image1-1.jpg"
+      },
+      {
+       "page": "https://isolite.com/products/hns/",
+       "value": "https://isolite.com/wp-content/uploads/HNS-isolite-image1.jpg"
+      }
+     ]
+    }
+   ],
+   "coverage": "30/30",
+   "status": "proven",
+   "browser_instructions": "",
+   "verify": "a product photo URL, not a logo or placeholder",
+   "pitfalls": [],
+   "not_available_when": ""
+  },
+  "specs": {
+   "routes": [
+    {
+     "type": "css",
+     "how": ".field_5d41f8abf2f34 li, .field_5d41f8b4f2f35 li",
+     "proof": "30/30 (hand check of cached sample)",
+     "status": "partial",
+     "examples": [
+      {
+       "page": "https://isolite.com/products/exp/",
+       "value": "Construction: Precision die-cast aluminum housing...; Input Power: AC models: Red 1.5 watts...; Approvals: Class I, Div 1 Groups C & D..."
+      }
+     ]
+    }
+   ],
+   "coverage": "30/30",
+   "status": "partial",
+   "browser_instructions": "Below 'Available Downloads' a two-column block of ul lists; each ul starts with a bold label (Construction, Input Power, Battery, Letters, Approvals, ...) followed by value lines. No label/value table.",
+   "verify": "value present and belongs to this product",
+   "pitfalls": [
+    "some uls put the <strong> label outside an li (e.g. 'Letters' on exp/)"
+   ],
+   "not_available_when": "never seen in sample"
+  },
+  "spec_sheet": {
+   "routes": [
+    {
+     "type": "css",
+     "how": "a[href*=\"/specsheets/\"]",
+     "proof": "30/30",
+     "status": "proven",
+     "examples": [
+      {
+       "page": "https://isolite.com/products/nrh/",
+       "value": "https://isolite.com/specsheets/NRH-ISOLITE-Specification.pdf"
+      },
+      {
+       "page": "https://isolite.com/products/bal1400td/",
+       "value": "https://isolite.com/specsheets/BAL1400TD-ISOLITE-Specification.pdf"
+      },
+      {
+       "page": "https://isolite.com/products/hns/",
+       "value": "https://isolite.com/specsheets/HNS-ISOLITE-Specification.pdf"
+      }
+     ],
+     "label_variants": [
+      "Specification Sheet"
+     ]
+    }
+   ],
+   "coverage": "30/30",
+   "status": "proven",
+   "browser_instructions": "",
+   "verify": "the PDF prints this product's code on a row with ratings (spec_resolve matcher); a family sheet must list this code",
+   "pitfalls": [],
+   "not_available_when": ""
+  },
+  "installation": {
+   "routes": [
+    {
+     "type": "css",
+     "how": "a[href] document link",
+     "proof": "26/30",
+     "status": "partial",
+     "examples": [
+      {
+       "page": "https://isolite.com/products/bal1400td/",
+       "value": "https://isolite.com/downloads/BAL1400TD-ISOLITE-Install.pdf"
+      },
+      {
+       "page": "https://isolite.com/products/tl2/",
+       "value": "https://isolite.com/downloads/TL2-ISOLITE-Diagnostic.pdf"
+      },
+      {
+       "page": "https://isolite.com/products/rlp/",
+       "value": "https://isolite.com/downloads/RLP-ISOLITE-Install.pdf"
+      }
+     ],
+     "label_variants": [
+      "Installation Guide",
+      "Self-Diagnostic Instructions",
+      "Installation Guide - Pendant",
+      "Installation Guide - Mounting",
+      "Installation Guide - Surface Mounting"
+     ]
+    }
+   ],
+   "coverage": "26/30",
+   "status": "partial",
+   "browser_instructions": "",
+   "verify": "value present and belongs to this product",
+   "pitfalls": [],
+   "not_available_when": "4/30 pages have no installation guide link"
+  },
+  "manual": {
+   "routes": [
+    {
+     "type": "css",
+     "how": "a[href] document link",
+     "proof": "1/30",
+     "status": "partial",
+     "examples": [
+      {
+       "page": "https://isolite.com/products/odle/",
+       "value": "https://isolite.com/downloads/ODLE-ISOLITE_Dual-Function-Document.pdf"
+      }
+     ],
+     "label_variants": [
+      "Dual Function Operation"
+     ]
+    }
+   ],
+   "coverage": "1/30",
+   "status": "partial",
+   "browser_instructions": "",
+   "verify": "value present and belongs to this product",
+   "pitfalls": [],
+   "not_available_when": ""
+  },
+  "drawing_cad": {
+   "routes": [
+    {
+     "type": "css",
+     "how": "a[href] document link",
+     "proof": "3/30",
+     "status": "partial",
+     "examples": [
+      {
+       "page": "https://isolite.com/products/tl2/",
+       "value": "https://isolite.com/downloads/TL2-ISOLITE-REVIT.zip"
+      },
+      {
+       "page": "https://isolite.com/products/lpdccg2-lw/",
+       "value": "https://isolite.com/downloads/LPDC2-ISOLITE-Wet-Location-Drawing.pdf"
+      },
+      {
+       "page": "https://isolite.com/products/lpdc2-lw-hy/",
+       "value": "https://isolite.com/downloads/LPDC2-ISOLITE-Wet-Location-Drawing.pdf"
+      }
+     ],
+     "label_variants": [
+      "Drawing",
+      "Revit Files"
+     ]
+    }
+   ],
+   "coverage": "3/30",
+   "status": "partial",
+   "browser_instructions": "",
+   "verify": "value present and belongs to this product",
+   "pitfalls": [],
+   "not_available_when": "3/30: Revit ZIP or drawing PDF links on a few pages only"
+  },
+  "certificate": {
+   "routes": [],
+   "coverage": "0/30",
+   "status": "not published",
+   "browser_instructions": "",
+   "verify": "value present and belongs to this product",
+   "pitfalls": [],
+   "not_available_when": "not published: approvals are listed as text in specs"
+  },
+  "sds": {
+   "routes": [],
+   "coverage": "0/30",
+   "status": "not published",
+   "browser_instructions": "",
+   "verify": "value present and belongs to this product",
+   "pitfalls": [],
+   "not_available_when": "not published"
+  },
+  "catalog": {
+   "routes": [],
+   "coverage": "0/30",
+   "status": "not published",
+   "browser_instructions": "",
+   "verify": "value present and belongs to this product",
+   "pitfalls": [],
+   "not_available_when": "site furniture only: ISOLITE-PRODUCT-SELECTION-GUIDE.pdf on every page"
+  },
+  "lifecycle": {
+   "routes": [],
+   "coverage": "0/30",
+   "status": "not published",
+   "browser_instructions": "",
+   "verify": "value present and belongs to this product",
+   "pitfalls": [],
+   "not_available_when": "not published on product pages; discontinued models live on /discontinued-products/"
+  },
+  "children": {
+   "routes": [],
+   "coverage": "0/30",
+   "status": "not published",
+   "browser_instructions": "",
+   "verify": "every child code has its own row/page (family_explode)",
+   "pitfalls": [],
+   "not_available_when": "not published: no part list, configurable via spec sheet ordering grid"
+  },
+  "etim": {
+   "routes": [],
+   "coverage": "0/30",
+   "status": "not published",
+   "browser_instructions": "",
+   "verify": "value present and belongs to this product",
+   "pitfalls": [],
+   "not_available_when": "not published"
+  },
+  "description": {
+   "routes": [
+    {
+     "type": "css",
+     "how": ".field_622a68d75cfc7",
+     "proof": "hand (exp/)",
+     "status": "partial",
+     "examples": [
+      {
+       "page": "https://isolite.com/products/exp/",
+       "value": "Above doors and in hallways ... The EXP Explosion Proof LED Exit Sign is constructed of ..."
+      }
+     ]
+    }
+   ],
+   "coverage": "hand",
+   "status": "partial",
+   "browser_instructions": "Section headed 'Product Details' (h2): prose; first paragraph is often generic category copy, the next names the product.",
+   "verify": "prose about this product",
+   "pitfalls": [
+    "generic category lead paragraph repeats across pages of a category"
+   ],
+   "not_available_when": ""
+  }
+ },
+ "rules": [
+  "Never compose or guess a URL: every value comes from a listed route or the browser instructions.",
+  "A route below 90% of the sample is partial: try the next route, then the browser instructions, then record not_available_when."
+ ],
+ "sample_urls": [
+  "https://isolite.com/products/nrh/",
+  "https://isolite.com/products/bal1400td/",
+  "https://isolite.com/products/hns/",
+  "https://isolite.com/products/tl2/",
+  "https://isolite.com/products/rlp/",
+  "https://isolite.com/products/mign2/",
+  "https://isolite.com/products/led-cls/",
+  "https://isolite.com/products/rlc-led/",
+  "https://isolite.com/products/lpdccg2-lw/",
+  "https://isolite.com/products/erg/",
+  "https://isolite.com/products/slx-60/",
+  "https://isolite.com/products/e3x-discontinued/",
+  "https://isolite.com/products/hzn-rm/",
+  "https://isolite.com/products/tlmr2/",
+  "https://isolite.com/products/dcl/",
+  "https://isolite.com/products/hlx-c/",
+  "https://isolite.com/products/ectma/",
+  "https://isolite.com/products/edc/",
+  "https://isolite.com/products/bal500lptd/",
+  "https://isolite.com/products/lpdcmr/",
+  "https://isolite.com/products/bal1400lptd/",
+  "https://isolite.com/products/ph100/",
+  "https://isolite.com/products/odle/",
+  "https://isolite.com/products/lpdc2-lw-hy/",
+  "https://isolite.com/products/elcd-924/",
+  "https://isolite.com/products/gnsd/",
+  "https://isolite.com/products/hzl/",
+  "https://isolite.com/products/rlw/",
+  "https://isolite.com/products/elh/",
+  "https://isolite.com/products/uel/"
+ ]
+}

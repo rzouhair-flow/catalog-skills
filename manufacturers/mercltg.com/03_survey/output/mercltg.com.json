@@ -1,0 +1,581 @@
+{
+  "site": "https://mercltg.com",
+  "surveyed": "2026-12-11",
+  "sample_size": 30,
+  "fetch_failures": {},
+  "product_url_marker": "/product/",
+  "page_kinds": {
+    "product": 30
+  },
+  "not_product_pages": {},
+  "family_pages": {
+    "count": 12,
+    "of": 30,
+    "examples": {
+      "https://mercltg.com/product/essentials/surface-wall-linear-led/lw15/": {
+        "why": "children listed on page",
+        "how": "parts table (html_table)"
+      },
+      "https://mercltg.com/product/architectural/contour/contour-mls/": {
+        "why": "children listed on page",
+        "how": "parts table (html_table)"
+      },
+      "https://mercltg.com/product/architectural/perimeter/mlp3/": {
+        "why": "children listed on page",
+        "how": "parts table (html_table)"
+      },
+      "https://mercltg.com/product/mercury-recessed-led/lr4/": {
+        "why": "children listed on page",
+        "how": "parts table (html_table)"
+      },
+      "https://mercltg.com/product/architectural/linear/mls2-suspended-surface/": {
+        "why": "children listed on page",
+        "how": "parts table (html_table)"
+      }
+    }
+  },
+  "page_type": "server_html",
+  "document_sections_seen": [
+    "REVIT Files",
+    "Installation Guides",
+    "Spec Sheets",
+    "REVIT FILES",
+    "IES FILES",
+    "Specs",
+    "Installation Guide"
+  ],
+  "site_furniture_documents": [],
+  "site_furniture_routes": [],
+  "fields": {
+    "sku": {
+      "routes": [
+        {
+          "type": "json_ld",
+          "how": "Product.sku",
+          "proof": "28/30",
+          "status": "proven",
+          "examples": [
+            {
+              "page": "https://mercltg.com/product/essentials/surface-module-led/lm15/",
+              "value": "LM15"
+            },
+            {
+              "page": "https://mercltg.com/product/essentials/surface-wall-linear-led/lw15/",
+              "value": "LW15"
+            },
+            {
+              "page": "https://mercltg.com/product/architectural/contour/contour-mls/",
+              "value": "MLS-CONTOUR"
+            }
+          ]
+        },
+        {
+          "type": "page_state",
+          "how": "embedded JSON key \"sku\"",
+          "proof": "28/30",
+          "status": "proven",
+          "examples": [
+            {
+              "page": "https://mercltg.com/product/essentials/surface-module-led/lm15/",
+              "value": "LM15"
+            },
+            {
+              "page": "https://mercltg.com/product/essentials/surface-wall-linear-led/lw15/",
+              "value": "LW15"
+            },
+            {
+              "page": "https://mercltg.com/product/architectural/contour/contour-mls/",
+              "value": "MLS-CONTOUR"
+            }
+          ]
+        },
+        {
+          "type": "css",
+          "how": "tr row \"CATALOG NUMBER\" -> value cell",
+          "proof": "2/30",
+          "status": "partial",
+          "examples": [
+            {
+              "page": "https://mercltg.com/product/architectural/contour/contour-mls/",
+              "value": "MANUAL"
+            },
+            {
+              "page": "https://mercltg.com/product/architectural/decorative-pendants/silo/",
+              "value": "IES"
+            }
+          ]
+        }
+      ],
+      "coverage": "28/30",
+      "status": "proven",
+      "browser_instructions": "First large heading of the product area (main .av-special-heading-tag) prints the series code (MLS2 RECESSED, LM15 SERIES); JSON-LD Product.sku is missing on MLW2 pages. No orderable part number on pages; tested catalog numbers in the photometry table are configurations.",
+      "verify": "equals the code printed on the page heading or spec table, not a page id",
+      "pitfalls": [],
+      "not_available_when": "",
+      "sku_kind": "series"
+    },
+    "name": {
+      "routes": [
+        {
+          "type": "json_ld",
+          "how": "Product.name",
+          "proof": "28/30",
+          "status": "proven",
+          "examples": [
+            {
+              "page": "https://mercltg.com/product/essentials/surface-module-led/lm15/",
+              "value": "LM15 Series"
+            },
+            {
+              "page": "https://mercltg.com/product/essentials/surface-wall-linear-led/lw15/",
+              "value": "LW15 Series"
+            },
+            {
+              "page": "https://mercltg.com/product/architectural/contour/contour-mls/",
+              "value": "CONTOUR-MLS<br> 2” / 3”<br>Up to 750 lm"
+            }
+          ]
+        },
+        {
+          "type": "css",
+          "how": "h1",
+          "proof": "1/30",
+          "status": "partial",
+          "examples": [
+            {
+              "page": "https://mercltg.com/product/featured-product/galaxy-collection/",
+              "value": "Galaxy Collection"
+            }
+          ]
+        }
+      ],
+      "coverage": "28/30",
+      "status": "proven",
+      "browser_instructions": "",
+      "verify": "value present and belongs to this product",
+      "pitfalls": [],
+      "not_available_when": ""
+    },
+    "category": {
+      "routes": [
+        {
+          "type": "json_ld",
+          "how": "BreadcrumbList",
+          "proof": "30/30",
+          "status": "proven",
+          "examples": [
+            {
+              "page": "https://mercltg.com/product/essentials/surface-module-led/lm15/",
+              "value": "Shop > LM15 Series"
+            },
+            {
+              "page": "https://mercltg.com/product/essentials/surface-wall-linear-led/lw15/",
+              "value": "Shop > LW15 Series"
+            },
+            {
+              "page": "https://mercltg.com/product/architectural/contour/contour-mls/",
+              "value": "Shop > CONTOUR-MLS 2” / 3”Up to 750 lm"
+            }
+          ]
+        }
+      ],
+      "coverage": "30/30",
+      "status": "proven",
+      "browser_instructions": "",
+      "verify": "the page breadcrumb, without Home/Products",
+      "pitfalls": [],
+      "not_available_when": ""
+    },
+    "image": {
+      "routes": [
+        {
+          "type": "css",
+          "how": "meta[property=\"og:image\"]@content",
+          "proof": "30/30",
+          "status": "proven",
+          "examples": [
+            {
+              "page": "https://mercltg.com/product/essentials/surface-module-led/lm15/",
+              "value": "https://mercltg.com/wp-content/uploads/2018/03/LM15-2x2_thumb.png"
+            },
+            {
+              "page": "https://mercltg.com/product/essentials/surface-wall-linear-led/lw15/",
+              "value": "https://mercltg.com/wp-content/uploads/2018/02/LW15_thumb.png"
+            },
+            {
+              "page": "https://mercltg.com/product/architectural/contour/contour-mls/",
+              "value": "https://mercltg.com/wp-content/uploads/2025/03/CONTOUR-MLS.webp"
+            }
+          ]
+        },
+        {
+          "type": "json_ld",
+          "how": "Product.image",
+          "proof": "28/30",
+          "status": "proven",
+          "examples": [
+            {
+              "page": "https://mercltg.com/product/essentials/surface-module-led/lm15/",
+              "value": "https://mercltg.com/wp-content/uploads/2018/03/LM15-2x2_thumb.png"
+            },
+            {
+              "page": "https://mercltg.com/product/essentials/surface-wall-linear-led/lw15/",
+              "value": "https://mercltg.com/wp-content/uploads/2018/02/LW15_thumb.png"
+            },
+            {
+              "page": "https://mercltg.com/product/architectural/contour/contour-mls/",
+              "value": "https://mercltg.com/wp-content/uploads/2025/03/CONTOUR-MLS.webp"
+            }
+          ]
+        }
+      ],
+      "coverage": "30/30",
+      "status": "proven",
+      "browser_instructions": "",
+      "verify": "a product photo URL, not a logo or placeholder",
+      "pitfalls": [],
+      "not_available_when": ""
+    },
+    "specs": {
+      "routes": [],
+      "coverage": "0/30",
+      "status": "not_found_on_sample",
+      "browser_instructions": "",
+      "verify": "value present and belongs to this product",
+      "pitfalls": [],
+      "not_available_when": "not published: features bullet list only"
+    },
+    "spec_sheet": {
+      "routes": [
+        {
+          "type": "css",
+          "how": "a[href] document link",
+          "proof": "22/30",
+          "status": "partial",
+          "examples": [
+            {
+              "page": "https://mercltg.com/product/essentials/surface-wall-linear-led/lw15/",
+              "value": "https://mercltg.com/docs/essentials/ceiling-wall-linear-led/lw15-series/specs/LW15_09-20-2025NEW.pdf"
+            },
+            {
+              "page": "https://mercltg.com/product/architectural/downlight/constellation-mini-1-5-double/",
+              "value": "https://mercltg.com/docs/architectural/downlight/constellation-mini-1-5-double/specs/CONSTELLATION-MINI-1.5-DOUBLE_10-12-26.pdf"
+            },
+            {
+              "page": "https://mercltg.com/product/architectural/wall-wash/mlw2-recessed/",
+              "value": "https://mercltg.com/docs/architectural/wall-wash/mlw2/specs/MLW2_RECESSED_SPEC_SHEET_11_04_26.pdf"
+            }
+          ],
+          "label_variants": [
+            "SPEC SHEET SPEC SHEET",
+            "Doc-text-inv Doc-text-inv DOWNLOAD SPEC SHEET DOWNLOAD SPEC ",
+            "Doc-text-inv Doc-text-inv DOWNLOAD SHEET DOWNLOAD SHEET",
+            "MARS SPEC SHEET MARS SPEC SHEET",
+            "ORION SPEC SHEET ORION SPEC SHEET"
+          ]
+        },
+        {
+          "type": "css",
+          "how": "a[href] under heading \"image type spec sheet\"",
+          "proof": "1/30",
+          "status": "partial",
+          "examples": [
+            {
+              "page": "https://mercltg.com/product/architectural/contour/contour-mls/",
+              "value": "https://mercltg.com/docs/architectural/contour/contour-mls/specs/CONTOUR-MLS_SUSPENDED-AND-SURFACE-MOUNT_02-25-26.pdf"
+            }
+          ],
+          "label_variants": [
+            "Doc-text-inv Doc-text-inv DOWNLOAD DOWNLOAD"
+          ]
+        }
+      ],
+      "coverage": "22/30",
+      "status": "proven",
+      "browser_instructions": "Hand route 30/30 on the sample: a[aria-label*=\"SPEC SHEET\"] with /docs/ or ?wpdmdl= href, typo SEPC SHEET, and any a[href*=/specs/] (Contour table IMAGE|TYPE|SPEC SHEET). Skip #spec-sheets / #poe-sheets anchors and /poe/ sheets.",
+      "verify": "the PDF prints this product's code on a row with ratings (spec_resolve matcher); a family sheet must list this code",
+      "pitfalls": [],
+      "not_available_when": ""
+    },
+    "installation": {
+      "routes": [
+        {
+          "type": "css",
+          "how": "a[href*=\"/architectural/\"]",
+          "proof": "7/30",
+          "status": "partial",
+          "examples": [
+            {
+              "page": "https://mercltg.com/product/architectural/contour/contour-mls/",
+              "value": "https://mercltg.com/docs/architectural/contour/contour-mls/installation-guides/MLS2-CTR_MLS3-CTR_DM-SUSPENDED-SURFACE-DIRECT-PENDANT.pdf"
+            },
+            {
+              "page": "https://mercltg.com/product/architectural/downlight/constellation-mini-1-5-double/",
+              "value": "https://mercltg.com/docs/architectural/downlight/constellation-mini-1-5-double/installation-guides/CONSTELLATION-MINI-1.5-DOUBLE_REMOTE-DRIVER_INSTALLATION-GUID"
+            },
+            {
+              "page": "https://mercltg.com/product/architectural/wall-wash/mlw2-recessed/",
+              "value": "https://mercltg.com/docs/architectural/wall-wash/mlw2/installation-guides/MLW2_RECESSED_INSTALLATION_GUIDE.pdf"
+            }
+          ],
+          "label_variants": [
+            "Doc-text-inv Doc-text-inv DOWNLOAD INSTALLATION GUIDE DOWNLO",
+            "INSTALLATION GUIDE INSTALLATION GUIDE"
+          ]
+        }
+      ],
+      "coverage": "7/30",
+      "status": "partial",
+      "browser_instructions": "",
+      "verify": "value present and belongs to this product",
+      "pitfalls": [],
+      "not_available_when": ""
+    },
+    "manual": {
+      "routes": [],
+      "coverage": "0/30",
+      "status": "not_found_on_sample",
+      "browser_instructions": "",
+      "verify": "value present and belongs to this product",
+      "pitfalls": [],
+      "not_available_when": ""
+    },
+    "drawing_cad": {
+      "routes": [
+        {
+          "type": "css",
+          "how": "a[href] under heading \"catalog number photometric ie\"",
+          "proof": "23/30",
+          "status": "partial",
+          "examples": [
+            {
+              "page": "https://mercltg.com/product/essentials/surface-wall-linear-led/lw15/",
+              "value": "https://mercltg.com/docs/essentials/ceiling-wall-linear-led/lw15-series/photometrics/997169-LW15-2-2100-30K-HTA-S30-UNI-XXXX.pdf"
+            },
+            {
+              "page": "https://mercltg.com/product/architectural/contour/contour-mls/",
+              "value": "https://mercltg.com/docs/architectural/contour/contour-mls/photometrics/MLS2-CTR-DM-48-470-35K-ASO-1-U_LLIA002622-002-R01.pdf"
+            },
+            {
+              "page": "https://mercltg.com/product/architectural/downlight/constellation-mini-1-5-double/",
+              "value": "https://mercltg.com/docs/architectural/downlight/constellation-mini-1-5-double/photometrics/CTL-M-1.5-DOUBLE-ADJUSTABLE_PHOTOMETRICS.zip"
+            }
+          ],
+          "label_variants": [
+            "Doc-text-inv Doc-text-inv DOWNLOAD IES DOWNLOAD IES",
+            "Doc-text-inv Doc-text-inv DOWNLOAD PHOTOMETRICS DOWNLOAD PHO"
+          ]
+        },
+        {
+          "type": "css",
+          "how": "a[href] document link",
+          "proof": "14/30",
+          "status": "partial",
+          "examples": [
+            {
+              "page": "https://mercltg.com/product/essentials/surface-wall-linear-led/lw15/",
+              "value": "https://mercltg.com/docs/essentials/ceiling-wall-linear-led/lw15-series/photometrics/1000168-LW15-4-4500-35K-HTA-S50-UNV.pdf"
+            },
+            {
+              "page": "https://mercltg.com/product/architectural/contour/contour-mls/",
+              "value": "https://mercltg.com/docs/architectural/contour/contour-mls/photometrics/MLS3-CTR-DM-48-575-35K-ASO-1-U_LLIA002704-001-R02.pdf"
+            },
+            {
+              "page": "https://mercltg.com/product/architectural/wall-wash/mlw2-recessed/",
+              "value": "https://mercltg.com/docs/architectural/wall-wash/13247869-13247869.02C-MLW2-G-2-740-400LMFT-930K-AT-1.5-FEET.pdf"
+            }
+          ],
+          "label_variants": [
+            "Doc-text-inv Doc-text-inv DOWNLOAD IES DOWNLOAD IES",
+            "Doc-text-inv Doc-text-inv DOWNLOAD PHOTOMETRICS DOWNLOAD PHO",
+            "Doc-text-inv Doc-text-inv DOWNLOAD REVIT FILES DOWNLOAD REVI",
+            "Doc-text-inv Doc-text-inv DOWNLOAD REVIT DOWNLOAD REVIT"
+          ]
+        },
+        {
+          "type": "css",
+          "how": "a[href] under heading \"catalog number ie photometric\"",
+          "proof": "1/30",
+          "status": "partial",
+          "examples": [
+            {
+              "page": "https://mercltg.com/product/architectural/downlight/constellation-mini-1-5/",
+              "value": "https://mercltg.com/docs/architectural/downlight/constellation-mini-1-5/ies/CTL-M-1.5_ROUND-ADJUSTABLE_IES.zip"
+            }
+          ],
+          "label_variants": [
+            "Doc-text-inv Doc-text-inv DOWNLOAD IES DOWNLOAD IES",
+            "Doc-text-inv Doc-text-inv DOWNLOAD PHOTOMETRICS DOWNLOAD PHO"
+          ]
+        }
+      ],
+      "coverage": "23/30",
+      "status": "partial",
+      "browser_instructions": "",
+      "verify": "value present and belongs to this product",
+      "pitfalls": [],
+      "not_available_when": ""
+    },
+    "certificate": {
+      "routes": [],
+      "coverage": "0/30",
+      "status": "not_found_on_sample",
+      "browser_instructions": "",
+      "verify": "value present and belongs to this product",
+      "pitfalls": [],
+      "not_available_when": ""
+    },
+    "sds": {
+      "routes": [],
+      "coverage": "0/30",
+      "status": "not_found_on_sample",
+      "browser_instructions": "",
+      "verify": "value present and belongs to this product",
+      "pitfalls": [],
+      "not_available_when": ""
+    },
+    "catalog": {
+      "routes": [
+        {
+          "type": "css",
+          "how": "a[href*=\"/brochure/\"]",
+          "proof": "2/30",
+          "status": "partial",
+          "examples": [
+            {
+              "page": "https://mercltg.com/product/architectural/downlight/constellation-mini-1-5-double/",
+              "value": "https://mercltg.com/docs/architectural/downlight/constellation-mini-1-5-double/brochure/CONSTELLATION-MINI-1.5_BROCHURE_compressed.pdf"
+            },
+            {
+              "page": "https://mercltg.com/product/architectural/downlight/constellation-mini-1-5/",
+              "value": "https://mercltg.com/docs/architectural/downlight/constellation-mini-1-5/brochure/CONSTELLATION-MINI-1.5_BROCHURE_compressed.pdf"
+            }
+          ],
+          "label_variants": [
+            "BROCHURE BROCHURE"
+          ]
+        },
+        {
+          "type": "css",
+          "how": "a[href] under heading \"catalog number ie\"",
+          "proof": "1/30",
+          "status": "partial",
+          "examples": [
+            {
+              "page": "https://mercltg.com/product/architectural/decorative-pendants/silo/",
+              "value": "https://mercltg.com/docs/architectural/decorative-pendants/silo/ies/SILO-6.ies"
+            }
+          ],
+          "label_variants": [
+            "Doc-text-inv Doc-text-inv DOWNLOAD IES DOWNLOAD IES"
+          ]
+        },
+        {
+          "type": "css",
+          "how": "a[href] under heading \"catalog name smartengine wtec molex\"",
+          "proof": "1/30",
+          "status": "partial",
+          "examples": [
+            {
+              "page": "https://mercltg.com/product/architectural/linear/mld2-recessed/",
+              "value": "https://mercltg.com/docs/architectural/linear/mld2/poe/MLD2_RECESSED_POE_MOLEX_SPEC_SHEET_05_04_2026.pdf"
+            }
+          ],
+          "label_variants": [
+            "Doc-text-inv Doc-text-inv DOWNLOAD SHEET DOWNLOAD SHEET"
+          ]
+        }
+      ],
+      "coverage": "2/30",
+      "status": "partial",
+      "browser_instructions": "",
+      "verify": "value present and belongs to this product",
+      "pitfalls": [],
+      "not_available_when": ""
+    },
+    "lifecycle": {
+      "routes": [],
+      "coverage": "0/30",
+      "status": "not_found_on_sample",
+      "browser_instructions": "",
+      "verify": "value present and belongs to this product",
+      "pitfalls": [],
+      "not_available_when": ""
+    },
+    "children": {
+      "routes": [
+        {
+          "type": "css",
+          "how": "parts table (html_table)",
+          "proof": "16/30",
+          "status": "partial",
+          "examples": [
+            {
+              "page": "https://mercltg.com/product/essentials/surface-wall-linear-led/lw15/",
+              "value": "5 parts"
+            },
+            {
+              "page": "https://mercltg.com/product/architectural/contour/contour-mls/",
+              "value": "3 parts"
+            },
+            {
+              "page": "https://mercltg.com/product/architectural/shapes-and-patterns/mls2-recessed-square/",
+              "value": "1 parts"
+            }
+          ]
+        }
+      ],
+      "coverage": "16/30",
+      "status": "partial",
+      "browser_instructions": "",
+      "verify": "every child code has its own row/page (family_explode)",
+      "pitfalls": [],
+      "not_available_when": ""
+    },
+    "etim": {
+      "routes": [],
+      "coverage": "0/30",
+      "status": "not_found_on_sample",
+      "browser_instructions": "",
+      "verify": "value present and belongs to this product",
+      "pitfalls": [],
+      "not_available_when": ""
+    }
+  },
+  "rules": [
+    "Never compose or guess a URL: every value comes from a listed route or the browser instructions.",
+    "A route below 90% of the sample is partial: try the next route, then the browser instructions, then record not_available_when."
+  ],
+  "sample_urls": [
+    "https://mercltg.com/product/essentials/surface-module-led/lm15/",
+    "https://mercltg.com/product/essentials/surface-wall-linear-led/lw15/",
+    "https://mercltg.com/product/architectural/contour/contour-mls/",
+    "https://mercltg.com/product/architectural/downlight/constellation-mini-1-5-double/",
+    "https://mercltg.com/product/architectural/wall-wash/mlw2-recessed/",
+    "https://mercltg.com/product/architectural/shapes-and-patterns/mls2-recessed-square/",
+    "https://mercltg.com/product/architectural/perimeter/mlp3/",
+    "https://mercltg.com/product/essentials/under-cabinet-led/luc5/",
+    "https://mercltg.com/product/mercury-recessed-led/lr4/",
+    "https://mercltg.com/product/architectural/linear/mls2-suspended-surface/",
+    "https://mercltg.com/product/architectural/decorative-pendants/silo/",
+    "https://mercltg.com/product/essentials/stairwell-led/l455/",
+    "https://mercltg.com/product/essentials/wet-location-outdoor-led/l701/",
+    "https://mercltg.com/product/architectural/cove/lcb/",
+    "https://mercltg.com/product/featured-product/galaxy-collection/",
+    "https://mercltg.com/product/architectural/acoustic/mla/",
+    "https://mercltg.com/product/essentials/industrial-highbay-led/lhbt-rs/",
+    "https://mercltg.com/product/essentials/strip-lighting-led/ls-t/",
+    "https://mercltg.com/product/essentials/surface-module-led/lm4/",
+    "https://mercltg.com/product/essentials/surface-wall-linear-led/lw14/",
+    "https://mercltg.com/product/architectural/downlight/constellation-mini-1-5/",
+    "https://mercltg.com/product/architectural/wall-wash/mlw2-suspended-surface/",
+    "https://mercltg.com/product/architectural/shapes-and-patterns/mls3-recessed-square/",
+    "https://mercltg.com/product/mercury-recessed-led/lr402/",
+    "https://mercltg.com/product/architectural/linear/mld2-recessed/",
+    "https://mercltg.com/product/essentials/stairwell-led/l450/",
+    "https://mercltg.com/product/essentials/wet-location-outdoor-led/l701-gl/",
+    "https://mercltg.com/product/architectural/cove/cv4/",
+    "https://mercltg.com/product/essentials/industrial-highbay-led/li6/",
+    "https://mercltg.com/product/essentials/strip-lighting-led/ls1/"
+  ]
+}

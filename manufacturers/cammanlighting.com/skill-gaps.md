@@ -1,0 +1,12 @@
+# Skill gaps: <slug>
+
+Rule 5.2 in [rules.md](../../_shared/rules.md): when a command falls short, add a row, write
+`fail: gap G<n>` in that stage's `check.md`, and stop that step.
+
+| # | stage | command | expected | actual | evidence URL | proposed fix |
+|---|---|---|---|---|---|---|
+| G1 | 02_discover | scrape.py --discover-only | all 134 listed products | 14 (sitemap.xml lists only Infinilite pages; listing /products paginated by form GET page=) | https://www.cammanlighting.com/products | fixed here: read /products pages 1-3 (site's own frmProducts pager) + 8 nav category/collection listings over curl; 134 URLs. Pack: discovery should follow the site's listing pages/pager when sitemap is thin (sitemap count << listing count) |
+| G2 | 03_survey | site_survey survey | sku, image, specs routes found | sku 0/30, image 0/30 (no og:image/JSON-LD), specs 8/30, category 0/30 | https://www.cammanlighting.com/products/w412 | fixed here: hand CSS routes h1 (sku series, text before " \| "), .product-slider .item a.fancybox@href (image), #accordion-tech-specs .products-specs-listing .item (specs), .buttons-group a.btn-primary@href (spec sheet, covers Infinilite /files/content/infinilite/*.pdf); check 20/20. Pack: survey could try slider/fancybox gallery imgs and "CODE \| Name" H1 split |
+| G3 | 03_survey | site_survey survey (family_pages) | family = 2+ listed parts | 30/30 flagged "heading names a range" because H1 is "CODE \| Name" | https://www.cammanlighting.com/products/w400 | noted; children route = size codes in Dimensions & Lamping (.item .title, e.g. W412-24/36/48), configurable options in sheet. Pack: don't read " \| " as a range |
+| G4 | 02_discover | listing read | every live product page | 3 live pages (200, own H1) in REF but in no listing/sitemap: ch23367, p10176, p93466 | https://www.cammanlighting.com/products/p10176 | not added (never compose; site does not link them). Pack: REF-only live URLs could be replayed as "stated by prior source" if user allows |
+| G5 | 09_etim | etim_local | accurate EC001744 and group classification | overview text "downlight" option on Infinilite linear pendants/wall-mounts matched `name: downlight` (because `etim_local` appends overview sentence to `name`) and propagated EC001744 to `Camman NOW Infinilite` group (3/5 group wrong, 5/5 EC001744 wrong) | https://www.cammanlighting.com/products/lines-wall-mount | marked `group` and `EC001744` untrusted in spot-check.md and check.md | match `name`-field rules against product title first, before overview fallback |

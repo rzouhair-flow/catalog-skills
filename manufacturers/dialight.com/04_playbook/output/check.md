@@ -1,0 +1,1 @@
+pass (playbook = 06_run/output/lighting-capture/capture.js: fetch-based, two line kinds (family page, part-list ajax); spec = 'Spec & Data Sheets', install = 'Installation Manuals', ies = 'IES Files', catalog = 'Brochures'/'Catalogs', cert = 'Certifications' accordions; sku/name = part row; image = first uploads image on family page)

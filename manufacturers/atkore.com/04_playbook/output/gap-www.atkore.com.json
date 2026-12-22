@@ -1,0 +1,322 @@
+{
+  "site": "https://www.atkore.com",
+  "learned": "2026-12-11 sample gap run, fixed proxy. Inspected I-Beam Ladder Tray, Swage Ladder Tray, Modular Lighting Solutions, PVC Drainage Pipe, FPA, HHCS and BTC Barbed Tape Concertina. HHCS publishes the Cut Sheet link in the same page’s __NEXT_DATA__ selectedFam payload.",
+  "navigation": {
+    "start": [
+      "https://www.atkore.com/products"
+    ],
+    "instructions": "Follow stated REF URLs and stated redirects in the fixed proxy browser. Select All in the Catalog Number table when available. Capture rendered labels and public page data. Record document URLs without opening documents."
+  },
+  "variants": [
+    {
+      "name": "Atkore product family",
+      "match": {
+        "css": "h2.product-family-title"
+      },
+      "fields": {
+        "name": {
+          "instructions": "Read the family title beneath the category banner.",
+          "steps": [
+            {
+              "do": "read",
+              "css": "h2.product-family-title"
+            }
+          ]
+        },
+        "sku": {
+          "instructions": "Read the complete Catalog Number tooltip before the first space-hyphen-space separator. Preserve internal spaces in finish suffixes. Exclude a display-only asterisk.",
+          "steps": [
+            {
+              "do": "read",
+              "css": ".rdt_TableRow [data-column-id='1'] pre p[title]",
+              "attr": "title",
+              "extract": "^(.+?) - ",
+              "all": true,
+              "optional": true
+            }
+          ]
+        },
+        "child_description": {
+          "instructions": "Read each child description after its catalog code and separator in the Catalog Number tooltip.",
+          "steps": [
+            {
+              "do": "read",
+              "css": ".rdt_TableRow [data-column-id='1'] pre p[title]",
+              "attr": "title",
+              "extract": "^.+? - (.+)$",
+              "all": true,
+              "optional": true
+            }
+          ]
+        },
+        "specs": {
+          "instructions": "Read each complete product row to retain the part number and technical values. The Actions column is a control, not a specification.",
+          "steps": [
+            {
+              "do": "read",
+              "css": ".rdt_TableRow",
+              "all": true,
+              "optional": true
+            }
+          ]
+        },
+        "image": {
+          "instructions": "Record the main family image. It is not an exact child photo.",
+          "steps": [
+            {
+              "do": "read",
+              "css": "img#main-img-0",
+              "attr": "src",
+              "optional": true
+            }
+          ]
+        },
+        "spec_sheet": {
+          "instructions": "Record a direct Master Spec link only if a SKU row exposes an href. A disabled button is not a sheet link. Keep family catalogs under catalog.",
+          "steps": [
+            {
+              "do": "read",
+              "css": ".rdt_TableRow a.dropdown-item[href]",
+              "text": "Master Spec",
+              "attr": "href",
+              "all": true,
+              "optional": true
+            }
+          ]
+        },
+        "catalog": {
+          "instructions": "Record links whose labels identify catalogs in the family Downloads area.",
+          "steps": [
+            {
+              "do": "read",
+              "css": ".downloads-specifications a[href]",
+              "text": "Catalog",
+              "attr": "href",
+              "all": true,
+              "optional": true
+            }
+          ]
+        },
+        "category": {
+          "instructions": "Read the product category from the banner H1.",
+          "steps": [
+            {
+              "do": "read",
+              "css": "h1.card-title",
+              "optional": true
+            }
+          ]
+        },
+        "description": {
+          "instructions": "Read the product-family description. Prefer the exact child Catalog Number tooltip for SKU records.",
+          "steps": [
+            {
+              "do": "read",
+              "css": ".product-family-description",
+              "attr": "text",
+              "text": null,
+              "all": false,
+              "optional": true
+            }
+          ]
+        },
+        "family_cut_sheet": {
+          "instructions": "Read the US URL labeled specificationCutSheet in the product page’s public selectedFam data. A Cut Sheet button may start a download.",
+          "steps": [
+            {
+              "do": "read",
+              "css": "script#__NEXT_DATA__",
+              "attr": "text",
+              "text": null,
+              "all": false,
+              "optional": true,
+              "json_select": {
+                "groups": "props.pageProps.selectedFam.specificationCutSheet",
+                "values": "en-US"
+              }
+            }
+          ]
+        },
+        "family_master_spec": {
+          "instructions": "Read a stated US Master Spec URL in the product page’s public selectedFam data.",
+          "steps": [
+            {
+              "do": "read",
+              "css": "script#__NEXT_DATA__",
+              "attr": "text",
+              "text": null,
+              "all": false,
+              "optional": true,
+              "json_select": {
+                "groups": "props.pageProps.selectedFam.masterSpec",
+                "values": "en-US"
+              }
+            }
+          ]
+        },
+        "install_guide": {
+          "instructions": "Look for installation or assembly instructions in the product Downloads and SKU document links. Verify any supporting-document URL against its label or filename.",
+          "steps": [
+            {
+              "do": "read",
+              "css": ".downloads-specifications a[href],.pd-documents a[href],.rdt_TableRow a[href]",
+              "attr": "href",
+              "text": "installation|install(ation)? (guide|manual|instructions)|assembly instructions|mounting instructions",
+              "all": true,
+              "optional": true
+            }
+          ]
+        },
+        "certificates": {
+          "instructions": "Look for certificate, UL, CSA, RoHS, compliance or declaration documents in product Downloads and SKU document links. A listed standard or logo alone is not a document link.",
+          "steps": [
+            {
+              "do": "read",
+              "css": ".downloads-specifications a[href],.pd-documents a[href],.rdt_TableRow a[href]",
+              "attr": "href",
+              "text": "certificat|declaration|compliance|RoHS|(^|[^A-Za-z])(UL|CSA)([^A-Za-z]|$)",
+              "all": true,
+              "optional": true
+            }
+          ]
+        },
+        "catalog_rows": {
+          "instructions": "Read the complete tooltip (SKU and description) on each published Catalog Number row.",
+          "steps": [
+            {
+              "do": "read",
+              "css": ".rdt_TableRow [data-column-id=\"1\"] pre p[title]",
+              "attr": "title",
+              "all": true,
+              "optional": true
+            }
+          ]
+        },
+        "table_all_count": {
+          "instructions": "Read the All count in the table pager. A first-page capture may need a second browser pass for SKUs beyond it.",
+          "steps": [
+            {
+              "do": "read",
+              "css": "select[aria-label=\"Rows per page\"] option:last-child",
+              "attr": "value",
+              "all": true,
+              "optional": true
+            }
+          ]
+        },
+        "support_doc_1": {
+          "instructions": "Read public product-page document metadata for Supporting Documentation 1.",
+          "steps": [
+            {
+              "do": "read",
+              "css": "script#__NEXT_DATA__",
+              "attr": "text",
+              "all": true,
+              "optional": true,
+              "json_select": {
+                "groups": "props.pageProps.selectedFam",
+                "values": "supportingDocumentation1.en-US"
+              }
+            }
+          ]
+        },
+        "support_doc_2": {
+          "instructions": "Read public product-page document metadata for Supporting Documentation 2.",
+          "steps": [
+            {
+              "do": "read",
+              "css": "script#__NEXT_DATA__",
+              "attr": "text",
+              "all": true,
+              "optional": true,
+              "json_select": {
+                "groups": "props.pageProps.selectedFam",
+                "values": "supportingDocumentation2.en-US"
+              }
+            }
+          ]
+        },
+        "support_doc_3": {
+          "instructions": "Read public product-page document metadata for Supporting Documentation 3.",
+          "steps": [
+            {
+              "do": "read",
+              "css": "script#__NEXT_DATA__",
+              "attr": "text",
+              "all": true,
+              "optional": true,
+              "json_select": {
+                "groups": "props.pageProps.selectedFam",
+                "values": "supportingDocumentation3.en-US"
+              }
+            }
+          ]
+        },
+        "support_doc_1_string": {
+          "instructions": "Read public product-page document metadata for Supporting Documentation 1.",
+          "steps": [
+            {
+              "do": "read",
+              "css": "script#__NEXT_DATA__",
+              "attr": "text",
+              "all": true,
+              "optional": true,
+              "json_select": {
+                "groups": "props.pageProps.selectedFam",
+                "values": "supportingDocumentation1String"
+              }
+            }
+          ]
+        },
+        "support_doc_2_string": {
+          "instructions": "Read public product-page document metadata for Supporting Documentation 2.",
+          "steps": [
+            {
+              "do": "read",
+              "css": "script#__NEXT_DATA__",
+              "attr": "text",
+              "all": true,
+              "optional": true,
+              "json_select": {
+                "groups": "props.pageProps.selectedFam",
+                "values": "supportingDocumentation2String"
+              }
+            }
+          ]
+        },
+        "support_doc_3_string": {
+          "instructions": "Read public product-page document metadata for Supporting Documentation 3.",
+          "steps": [
+            {
+              "do": "read",
+              "css": "script#__NEXT_DATA__",
+              "attr": "text",
+              "all": true,
+              "optional": true,
+              "json_select": {
+                "groups": "props.pageProps.selectedFam",
+                "values": "supportingDocumentation3String"
+              }
+            }
+          ]
+        },
+        "master_spec_string": {
+          "instructions": "Read public product-page document metadata for Master Spec.",
+          "steps": [
+            {
+              "do": "read",
+              "css": "script#__NEXT_DATA__",
+              "attr": "text",
+              "all": true,
+              "optional": true,
+              "json_select": {
+                "groups": "props.pageProps.selectedFam",
+                "values": "masterSpecString"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ]
+}

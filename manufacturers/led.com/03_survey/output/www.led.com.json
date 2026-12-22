@@ -1,0 +1,553 @@
+{
+ "site": "https://www.led.com",
+ "surveyed": "2026-12-11",
+ "sample_size": 25,
+ "fetch_failures": {},
+ "product_url_marker": "",
+ "page_kinds": {
+  "product": 25,
+  "other": 11
+ },
+ "not_product_pages": {
+  "https://www.led.com/haight-ashbury-fluted-pole-hgta/319604": "other",
+  "https://www.led.com/square-hinged-steel-pole-ashs/319600": "other",
+  "https://www.led.com/round-tapered-aluminum-pole-rrta/319613": "other",
+  "https://www.led.com/round-tapered-steel-pole-arts/319599": "other",
+  "https://www.led.com/evolve-ernm/564949": "other",
+  "https://www.led.com/round-straight-aluminum-pole-arsa/319608": "other",
+  "https://www.led.com/round-tapered-aluminum-pole-arta/319605": "other",
+  "https://www.led.com/square-straight-steel-evolve/319610": "other",
+  "https://www.led.com/round-tapered-steel-pole-rrts/319609": "other",
+  "https://www.led.com/embarcadero-pole-emba/319598": "other",
+  "https://www.led.com/square-straight-steel-pole-asss/319612": "other"
+ },
+ "family_pages": {
+  "count": 0,
+  "of": 25,
+  "examples": {}
+ },
+ "page_type": "server_html",
+ "document_sections_seen": [
+  "Specifications",
+  "Spec Sheets",
+  "Product Documents",
+  "Technical Documents",
+  "Design / BIM Files"
+ ],
+ "site_furniture_documents": [
+  "https://cdn.currentlighting.com/site/brochure/CTRL046-LightGrid-Brochure.pdf",
+  "https://cdn.currentlighting.com/site/brochure/OLP3186-Current-Evolve-Outdoor-Fixtures-Brochure.pdf",
+  "https://cdn.currentlighting.com/site/warranty/OLP3110-Evolve-LED-Luminaire-Limited-Warranty.pdf",
+  "https://cdn.currentlighting.com/site/warranty/OLP3254-Evolve-Pole-Limited-Warranty.pdf"
+ ],
+ "site_furniture_routes": [],
+ "fields": {
+  "sku": {
+   "routes": [
+    {
+     "type": "css",
+     "how": "h1 (else div.product-family-desc '<CODE> Series'): first upper-case code token, LED excluded",
+     "proof": "47/48",
+     "status": "proven",
+     "examples": [
+      {
+       "page": "https://www.led.com/evolve-led-cobra-head-erlc/319616",
+       "value": "ERLC"
+      },
+      {
+       "page": "https://www.led.com/evolve-town-country/319409",
+       "value": "EPTT"
+      },
+      {
+       "page": "https://www.led.com/square-straight-steel-evolve/319610",
+       "value": "SSS-E"
+      }
+     ]
+    }
+   ],
+   "coverage": "47/48",
+   "status": "proven",
+   "sku_kind": "series",
+   "verify": "series code printed in the heading or intro ('EPTT Series'); orderable codes only in the spec sheet ordering grid (needs_file)",
+   "pitfalls": [
+    "JSON-LD Product.sku is empty on every page",
+    "no SKU-level pages: each /<slug>/<id> is a series page",
+    "Mounting Brackets page prints no code"
+   ],
+   "not_available_when": "brackets-and-mounting-accessories/319567 prints no code"
+  },
+  "name": {
+   "routes": [
+    {
+     "type": "json_ld",
+     "how": "Product.name",
+     "proof": "25/25",
+     "status": "proven",
+     "examples": [
+      {
+       "page": "https://www.led.com/evolve-led-cobra-head-erlc/319616",
+       "value": "Evolve® ERLC"
+      },
+      {
+       "page": "https://www.led.com/evolve-led-garage-light/319679",
+       "value": "Evolve® EG2R"
+      },
+      {
+       "page": "https://www.led.com/eap1-proline-switchable-area-light/539970",
+       "value": "EAP1 Proline Switchable Area Light"
+      }
+     ]
+    },
+    {
+     "type": "css",
+     "how": "h1",
+     "proof": "25/25",
+     "status": "proven",
+     "examples": [
+      {
+       "page": "https://www.led.com/evolve-led-cobra-head-erlc/319616",
+       "value": "Evolve® ERLC"
+      },
+      {
+       "page": "https://www.led.com/evolve-led-garage-light/319679",
+       "value": "Evolve® EG2R"
+      },
+      {
+       "page": "https://www.led.com/eap1-proline-switchable-area-light/539970",
+       "value": "EAP1 Proline Switchable Area Light"
+      }
+     ]
+    }
+   ],
+   "coverage": "25/25",
+   "status": "proven",
+   "browser_instructions": "",
+   "verify": "value present and belongs to this product",
+   "pitfalls": [],
+   "not_available_when": ""
+  },
+  "category": {
+   "routes": [
+    {
+     "type": "css",
+     "how": "script[type='application/ld+json'] WebPage.name middle segment ('<name> Outdoor Lighting | Roadway & Street | Current')",
+     "proof": "48/48 (all cached pages)",
+     "status": "proven",
+     "examples": [
+      {
+       "page": "https://www.led.com/evolve-led-cobra-head-erlc/319616",
+       "value": "Roadway & Street"
+      },
+      {
+       "page": "https://www.led.com/embarcadero-pole-emba/319598",
+       "value": "Poles & Brackets"
+      }
+     ]
+    }
+   ],
+   "coverage": "48/48 (all cached pages)",
+   "status": "proven",
+   "verify": "matches the outdoor menu subcategory the listing shows",
+   "pitfalls": [
+    "BreadcrumbList positions 2/3 are the URL slug and node id, not categories (survey's first route, fixed by hand 2026-12-11)",
+    "dataLayer web_product_menu_subcat_grouping disagrees on poles ('LED Deco Lamps'): not used"
+   ],
+   "not_available_when": ""
+  },
+  "image": {
+   "routes": [
+    {
+     "type": "json_ld",
+     "how": "Product.image",
+     "proof": "25/25",
+     "status": "proven",
+     "examples": [
+      {
+       "page": "https://www.led.com/evolve-led-cobra-head-erlc/319616",
+       "value": "https://marvel-b1-cdn.bc0a.com/f00000000261388/cdn.currentlighting.com/site/prodimage1200/EVO_ERLC_Gen7_PRODIMAGE_PRIMARY_1200.jpg"
+      },
+      {
+       "page": "https://www.led.com/evolve-led-garage-light/319679",
+       "value": "https://marvel-b1-cdn.bc0a.com/f00000000261388/cdn.currentlighting.com/site/prodimage1200/EG2R_Main_Image_1_1200.jpg"
+      },
+      {
+       "page": "https://www.led.com/eap1-proline-switchable-area-light/539970",
+       "value": "https://marvel-b1-cdn.bc0a.com/f00000000261388/cdn.currentlighting.com/site/prodimage1200/EVO_EAP1_PRODIMAGE_PRIMARY_1200.jpg"
+      }
+     ]
+    }
+   ],
+   "coverage": "25/25",
+   "status": "proven",
+   "browser_instructions": "",
+   "verify": "a product photo URL, not a logo or placeholder",
+   "pitfalls": [],
+   "not_available_when": ""
+  },
+  "specs": {
+   "routes": [
+    {
+     "type": "css",
+     "how": "<table> th/td pairs",
+     "proof": "24/25",
+     "status": "proven",
+     "examples": [
+      {
+       "page": "https://www.led.com/evolve-led-cobra-head-erlc/319616",
+       "value": "≥5 spec values"
+      },
+      {
+       "page": "https://www.led.com/evolve-led-garage-light/319679",
+       "value": "≥5 spec values"
+      },
+      {
+       "page": "https://www.led.com/eap1-proline-switchable-area-light/539970",
+       "value": "≥5 spec values"
+      }
+     ]
+    },
+    {
+     "type": "css",
+     "how": "div.product-grid (label, value)",
+     "proof": "6/25",
+     "status": "partial",
+     "examples": [
+      {
+       "page": "https://www.led.com/evolve-ernc/530374",
+       "value": "9 rows"
+      },
+      {
+       "page": "https://www.led.com/evolve-led-post-top-pendant/319634",
+       "value": "11 rows"
+      },
+      {
+       "page": "https://www.led.com/evolve-americana/319414",
+       "value": "13 rows"
+      }
+     ]
+    },
+    {
+     "type": "css",
+     "how": "div.w-50 (label, value)",
+     "proof": "5/25",
+     "status": "partial",
+     "examples": [
+      {
+       "page": "https://www.led.com/eap1-proline-switchable-area-light/539970",
+       "value": "6 rows"
+      },
+      {
+       "page": "https://www.led.com/evolve-salem/319410",
+       "value": "11 rows"
+      },
+      {
+       "page": "https://www.led.com/evolve-hazardous-location-medium-output-flood-lights/319437",
+       "value": "10 rows"
+      }
+     ]
+    },
+    {
+     "type": "css",
+     "how": "table.table-bordered.table-light tr (label, value)",
+     "proof": "4/25",
+     "status": "partial",
+     "examples": [
+      {
+       "page": "https://www.led.com/evolve-led-garage-light/319679",
+       "value": "11 rows"
+      },
+      {
+       "page": "https://www.led.com/evolve-canopy-led-petro/319555",
+       "value": "12 rows"
+      },
+      {
+       "page": "https://www.led.com/evolve-canopy-led-soffit/319451",
+       "value": "11 rows"
+      }
+     ]
+    },
+    {
+     "type": "css",
+     "how": "div.owl-carousel-text-container (label, value)",
+     "proof": "3/25",
+     "status": "partial",
+     "examples": [
+      {
+       "page": "https://www.led.com/evolve-led-cobra-head-erlc/319616",
+       "value": "5 rows"
+      },
+      {
+       "page": "https://www.led.com/evolve-led-cobra-head-erl2/319652",
+       "value": "5 rows"
+      },
+      {
+       "page": "https://www.led.com/evolve-led-cobra-head-erl1/319277",
+       "value": "5 rows"
+      }
+     ]
+    }
+   ],
+   "coverage": "24/25",
+   "status": "proven",
+   "browser_instructions": "",
+   "verify": "value present and belongs to this product",
+   "pitfalls": [],
+   "not_available_when": ""
+  },
+  "spec_sheet": {
+   "routes": [
+    {
+     "type": "css",
+     "how": "a[href] under heading \"spec sheet\"",
+     "proof": "25/25",
+     "status": "proven",
+     "examples": [
+      {
+       "page": "https://www.led.com/evolve-led-cobra-head-erlc/319616",
+       "value": "https://cdn.currentlighting.com/site/specsheet/OLP3253_ERLC_Gen7.pdf"
+      },
+      {
+       "page": "https://www.led.com/evolve-led-garage-light/319679",
+       "value": "https://cdn.currentlighting.com/site/specsheet/OLP3084-Evolve-EG2R-LED-Garage-Light.pdf"
+      },
+      {
+       "page": "https://www.led.com/eap1-proline-switchable-area-light/539970",
+       "value": "https://cdn.currentlighting.com/site/specsheet/EVO_OLP3241_EAP1_AreaSiteLuminaire.pdf"
+      }
+     ],
+     "label_variants": [
+      "Evolve Surge Protection Device Spec Sheet | OLP3206",
+      "Evolve EFMH, EFHH Series LED Flood Lights for Hazardous Appl",
+      "OLP3253_ERLC_Gen7",
+      "OLP3247_ERLC_Gen6",
+      "Evolve EG2R Series Garage Light Spec Sheet | OLP3084"
+     ]
+    }
+   ],
+   "coverage": "25/25",
+   "status": "proven",
+   "browser_instructions": "",
+   "verify": "the PDF prints this product's code on a row with ratings (spec_resolve matcher); a family sheet must list this code",
+   "pitfalls": [],
+   "not_available_when": ""
+  },
+  "installation": {
+   "routes": [
+    {
+     "type": "css",
+     "how": "a[href*=\"/installationmanuals/\"]",
+     "proof": "24/25",
+     "status": "proven",
+     "examples": [
+      {
+       "page": "https://www.led.com/evolve-led-cobra-head-erlc/319616",
+       "value": "https://cdn.currentlighting.com/site/installationmanuals/GEH6074-Evolve-20kV-Surge-Protection-Device-Installation-Guide.pdf"
+      },
+      {
+       "page": "https://www.led.com/evolve-led-garage-light/319679",
+       "value": "https://cdn.currentlighting.com/site/installationmanuals/GEH6045-LED-Evolve-EG2R-LED-Garage-Luminaire-Installation-Guide-Eng-French-Spanish.pdf"
+      },
+      {
+       "page": "https://www.led.com/eap1-proline-switchable-area-light/539970",
+       "value": "https://cdn.currentlighting.com/site/installationmanuals/EVO_EAP1_instruction_sheet.pdf"
+      }
+     ],
+     "label_variants": [
+      "Evolve Surge Protection Device - Installation Guide | GEH607",
+      "Evolve Gen2 LED Field Adjustable Module - Installation Guide",
+      "Evolve LED ERL Series | GEH6064",
+      "Evolve LED Flood Light EFM1 EFH1 Series - Intallation Guide ",
+      "Evolve LED EFHH & EFMH Series - Installation Guide | A101905"
+     ]
+    }
+   ],
+   "coverage": "24/25 product-classed sample; 33/48 all pages",
+   "status": "partial",
+   "browser_instructions": "",
+   "verify": "value present and belongs to this product",
+   "pitfalls": [],
+   "not_available_when": "poles and brackets (14 pages) have no Technical Documents panel: survey classed them 'other', so its 24/25 overstated coverage (fixed by hand after 05 round 1)",
+   "instructions": "Panel 'Technical Documents' (/site/installationmanuals/) on luminaire pages only."
+  },
+  "manual": {
+   "routes": [],
+   "coverage": "0/25",
+   "status": "not_found_on_sample",
+   "browser_instructions": "",
+   "verify": "value present and belongs to this product",
+   "pitfalls": [],
+   "not_available_when": ""
+  },
+  "drawing_cad": {
+   "routes": [
+    {
+     "type": "css",
+     "how": "a[href*=\"/ies/\"]",
+     "proof": "2/25",
+     "status": "partial",
+     "examples": [
+      {
+       "page": "https://www.led.com/eap1-proline-switchable-area-light/539970",
+       "value": "https://cdn.currentlighting.com/raw/upload/site/ies/EVOLVE_EAP1_ZIP_files.zip"
+      },
+      {
+       "page": "https://www.led.com/efp1-switchable-floods/540015",
+       "value": "https://cdn.currentlighting.com/raw/upload/site/ies/EVO_EFP1_Photometric_Files.zip"
+      }
+     ],
+     "label_variants": [
+      "EAP1 Photometric Files",
+      "EFP1 Photometric Files"
+     ]
+    },
+    {
+     "type": "css",
+     "how": "a[href] under heading \"design bim file\"",
+     "proof": "1/25",
+     "status": "partial",
+     "examples": [
+      {
+       "page": "https://www.led.com/efp1-switchable-floods/540015",
+       "value": "https://cdn.currentlighting.com/raw/upload/site/bim/EFP1.rfa"
+      }
+     ],
+     "label_variants": [
+      "EFP1",
+      "EFP1_2"
+     ]
+    }
+   ],
+   "coverage": "2/25",
+   "status": "partial",
+   "browser_instructions": "",
+   "verify": "value present and belongs to this product",
+   "pitfalls": [],
+   "not_available_when": ""
+  },
+  "certificate": {
+   "routes": [],
+   "coverage": "0/25",
+   "status": "not_found_on_sample",
+   "browser_instructions": "",
+   "verify": "value present and belongs to this product",
+   "pitfalls": [],
+   "not_available_when": ""
+  },
+  "sds": {
+   "routes": [],
+   "coverage": "0/25",
+   "status": "not_found_on_sample",
+   "browser_instructions": "",
+   "verify": "value present and belongs to this product",
+   "pitfalls": [],
+   "not_available_when": ""
+  },
+  "catalog": {
+   "routes": [
+    {
+     "type": "css",
+     "how": "a[href] under heading \"brochure catalog\"",
+     "proof": "16/25",
+     "status": "partial",
+     "examples": [
+      {
+       "page": "https://www.led.com/evolve-led-cobra-head-erlc/319616",
+       "value": "https://cdn.currentlighting.com/site/brochure/EVO_Visual_Comfort_lens_OLP3252.pdf"
+      },
+      {
+       "page": "https://www.led.com/eap1-proline-switchable-area-light/539970",
+       "value": "https://cdn.currentlighting.com/site/brochure/OLP3231-Current-Poles-Fixtures-Express-Program-Brochure.pdf"
+      },
+      {
+       "page": "https://www.led.com/evolve-ernc/530374",
+       "value": "https://cdn.currentlighting.com/site/brochure/EVO_OLP3239_ERNCRefractive_bro.pdf"
+      }
+     ],
+     "label_variants": [
+      "CUR_GLI_Industrial_Brochure",
+      "Daintree Integrated Fixture Brochure | DT134",
+      "Evolve Visual Comfort lens | OLP3252",
+      "Current Industrial and Warehouse Lighting and Controls Solut",
+      "Current Industrial LED Luminaire Portfolio | IND559"
+     ]
+    }
+   ],
+   "coverage": "16/25",
+   "status": "partial",
+   "browser_instructions": "",
+   "verify": "value present and belongs to this product",
+   "pitfalls": [],
+   "not_available_when": ""
+  },
+  "lifecycle": {
+   "routes": [],
+   "coverage": "0/25",
+   "status": "not_found_on_sample",
+   "browser_instructions": "",
+   "verify": "value present and belongs to this product",
+   "pitfalls": [],
+   "not_available_when": ""
+  },
+  "children": {
+   "routes": [],
+   "coverage": "0/25",
+   "status": "not_found_on_sample",
+   "browser_instructions": "",
+   "verify": "every child code has its own row/page (family_explode)",
+   "pitfalls": [],
+   "not_available_when": ""
+  },
+  "etim": {
+   "routes": [],
+   "coverage": "0/25",
+   "status": "not_found_on_sample",
+   "browser_instructions": "",
+   "verify": "value present and belongs to this product",
+   "pitfalls": [],
+   "not_available_when": ""
+  }
+ },
+ "rules": [
+  "Never compose or guess a URL: every value comes from a listed route or the browser instructions.",
+  "A route below 90% of the sample is partial: try the next route, then the browser instructions, then record not_available_when."
+ ],
+ "sample_urls": [
+  "https://www.led.com/evolve-led-cobra-head-erlc/319616",
+  "https://www.led.com/evolve-led-garage-light/319679",
+  "https://www.led.com/eap1-proline-switchable-area-light/539970",
+  "https://www.led.com/evolve-ernc/530374",
+  "https://www.led.com/evolve-salem/319410",
+  "https://www.led.com/evolve-led-series-wall-pack/319287",
+  "https://www.led.com/evolve-led-flood-light/319516",
+  "https://www.led.com/evolve-hazardous-location-medium-output-flood-lights/319437",
+  "https://www.led.com/evolve-led-post-top-pendant/319634",
+  "https://www.led.com/evolve-led-cobra-head-erl2/319652",
+  "https://www.led.com/haight-ashbury-fluted-pole-hgta/319604",
+  "https://www.led.com/evolve-eal-standard-area-light/319566",
+  "https://www.led.com/square-hinged-steel-pole-ashs/319600",
+  "https://www.led.com/evolve-canopy-led-petro/319555",
+  "https://www.led.com/evolve-hazardous-location-high-output-flood-lights/319596",
+  "https://www.led.com/evolve-town-country/319409",
+  "https://www.led.com/evolve-americana/319414",
+  "https://www.led.com/round-tapered-aluminum-pole-rrta/319613",
+  "https://www.led.com/round-tapered-steel-pole-arts/319599",
+  "https://www.led.com/evolve-twin-contemporary/319413",
+  "https://www.led.com/evolve-ernm/564949",
+  "https://www.led.com/round-straight-aluminum-pole-arsa/319608",
+  "https://www.led.com/evolve-led-medium-output-flood-light/319517",
+  "https://www.led.com/round-tapered-aluminum-pole-arta/319605",
+  "https://www.led.com/efp1-switchable-floods/540015",
+  "https://www.led.com/evolve-canopy-led-soffit/319451",
+  "https://www.led.com/ecp2-switchable-canopy/530371",
+  "https://www.led.com/square-straight-steel-evolve/319610",
+  "https://www.led.com/evolve-compact-low-wattage-area-light/319674",
+  "https://www.led.com/evolve-erls-setback-luminaire/475898",
+  "https://www.led.com/evolve-led-high-mast-erhm/319362",
+  "https://www.led.com/evolve-led-cobra-head-erl1/319277",
+  "https://www.led.com/evolve-e2sd/476047",
+  "https://www.led.com/round-tapered-steel-pole-rrts/319609",
+  "https://www.led.com/embarcadero-pole-emba/319598",
+  "https://www.led.com/square-straight-steel-pole-asss/319612"
+ ],
+ "notes_by_hand": "2026-12-11 agent: --sample 36 of 48 (25 product + 11 'other' = poles/brackets/ERNM, which also carry JSON-LD Product and the same document accordion), leaving 12 unseen pages for 05 (--sample 48 left none). Category and sku routes rewritten by hand and checked on all 48 cached pages (see pitfalls)."
+}

@@ -1,0 +1,2 @@
+pass flagged: sku mixed (model code, or "<code> Series" series code on 12/30)
+Rung 1. Survey 30/30 product pages; hand-added routes sku div.product_id, specs bullets; site_survey check on 20 unseen: sku 20/20, name 20/20, image 20/20, specs 20/20, spec_sheet 17/20, installation 8/20, drawing_cad 6/20. category (article class slugs) + children (per-variant spec-sheet link labels, 3/30) partial + instructions; manual/certificate/sds/catalog/lifecycle/etim not published + reason. Blind browser-agent check not run (left to 05's 12 unseen).

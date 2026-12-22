@@ -1,0 +1,444 @@
+{
+ "site": "https://www.afxinc.com",
+ "learned": "2026-12-11, afx ICM agent (sample gap-fill; shape copied from barronltg.com playbook), HTML-only walk-through over plain HTTP (rung 1) of productID=11 (ACF13 flush mount, 1 item), 3692 (LEOP04 pendant, 3 items), 1 (AAF12, discontinued, 0 items), plus the 30-page survey sample (DOWNLOADS labels tallied).",
+ "navigation": {
+  "start": [
+   "https://www.afxinc.com/productSearch"
+  ],
+  "product_links": {
+   "do": "read",
+   "css": "a[href*='productDetail.cfm?productID=']",
+   "attr": "href",
+   "all": true
+  },
+  "instructions": "No sitemap, no robots.txt. /productSearch lists every current product, 24 per page; follow the pager links it shows (/productSearch?&page=N) until a page lists none (page ~38). Discontinued pages stay live but are unlinked from every listing.",
+  "not_products": [
+   "/productSearch",
+   "/catalogs/",
+   "/login.cfm"
+  ]
+ },
+ "variants": [
+  {
+   "name": "model_with_items",
+   "match": {
+    "css": "#collapseTwo tbody tr:nth-of-type(2)"
+   },
+   "children_kind": "variants",
+   "fields": {
+    "sku": {
+     "steps": [
+      {
+       "do": "read",
+       "css": "h3.product-title small",
+       "text": "MODEL",
+       "extract": "MODEL:\\s*(\\S+)"
+      }
+     ],
+     "instructions": "Two or more rows in ORDERING INFORMATION: the page is one model; its code is under the heading ('MODEL: LEOP04***RND6'; *** = a wildcard the item numbers fill). Orderable codes are the children.",
+     "sku_kind": "series",
+     "pitfalls": [
+      "the MODEL code can hold *** wildcards: never fill them"
+     ]
+    },
+    "children": {
+     "steps": [
+      {
+       "do": "read",
+       "css": "#collapseTwo tbody td[scope=\"row\"]",
+       "attr": "text",
+       "extract": "^(\\S+)",
+       "all": true
+      }
+     ],
+     "instructions": "Accordion 'ORDERING INFORMATION' (open by default): column 'Item Number', one orderable item per row (finish/CCT/voltage variants), e.g. LEOP04MBBKRND6, LEOP04MBSNRND6. 'RELATED PRODUCTS' are other models, not children.",
+     "pitfalls": [
+      "cells are malformed (<td>…</th>): the cell text runs into the next columns; keep the first token"
+     ]
+    },
+    "name": {
+     "steps": [
+      {
+       "do": "read",
+       "css": "h3.product-title",
+       "extract": "^(.*?)\\s*MODEL:"
+      }
+     ],
+     "instructions": "Heading right of the photo (h3.product-title), e.g. \"Archer 13'' Med Base Flush Mount\"; the '<small>MODEL: …</small>' line under it is the model code, not part of the name.",
+     "pitfalls": [
+      "heading text includes 'MODEL: X'"
+     ]
+    },
+    "description": {
+     "steps": [
+      {
+       "do": "read",
+       "css": "#collapseOne .card-body"
+      }
+     ],
+     "instructions": "Accordion 'DESCRIPTION' (open by default): the paragraph under it.",
+     "not_available_when": "a few pages with an empty description"
+    },
+    "category": {
+     "steps": [
+      {
+       "do": "read",
+       "css": "ol.breadcrumb li",
+       "all": true,
+       "optional": true
+      }
+     ],
+     "instructions": "Not published on the product page (no breadcrumb, no category label). The category is only the listing that links the page (/productSearch?category=Ceiling|Pendant|Sconce|…). Answer 'not published'.",
+     "not_available_when": "always"
+    },
+    "image": {
+     "steps": [
+      {
+       "do": "read",
+       "css": "a#main-magiczoom",
+       "attr": "href"
+      }
+     ],
+     "instructions": "Large photo at the left (link a#main-magiczoom, /media/images/primary/large/<ITEM>_SILO.jpg). Record the URL only.",
+     "pitfalls": [
+      "/images/attributes/*.jpg are certification icons"
+     ]
+    },
+    "specs": {
+     "steps": [
+      {
+       "do": "read",
+       "css": "ul.product-list li",
+       "all": true
+      }
+     ],
+     "instructions": "List under the heading (ul.product-list): '<LABEL>: value' rows (LIGHT SOURCE, DIAMETER, HEIGHT, VOLTAGE, WATTAGE, CRI, LUMENS, COLOR TEMPERATURE, FINISH, WARRANTY…). Per-item values are columns of the ORDERING INFORMATION table.",
+     "pitfalls": [
+      "some labels are empty, e.g. 'DIMMING TYPE:'"
+     ]
+    },
+    "spec_sheet": {
+     "steps": [
+      {
+       "do": "read",
+       "css": "#collapseFive a[href*='/media/documents/specSheets/']",
+       "attr": "href",
+       "all": false
+      }
+     ],
+     "instructions": "Accordion 'DOWNLOADS' (collapsed, but in the HTML): link to /media/documents/specSheets/*.pdf, labelled 'Spec Sheet' (also 'spec sheet', 'spec page', 'Spec Adjustable', 'Spec Sheet (Adj CCT, 120-277V)'). Links only.",
+     "pitfalls": [
+      "label varies: match the specSheets/ path",
+      "2 sheets on some pages (120V and 120-277V): the first is taken"
+     ],
+     "not_available_when": "discontinued pages"
+    },
+    "installation": {
+     "steps": [
+      {
+       "do": "read",
+       "css": "#collapseFive a[href*='/media/documents/instructions/']",
+       "attr": "href",
+       "all": true
+      }
+     ],
+     "instructions": "Accordion 'DOWNLOADS': 'Instruction Sheet' (also 'Instruction Sheet BB' / 'MS' / 'MSBB' for battery backup / motion sensor), /media/documents/instructions/.",
+     "not_available_when": "about 1 in 10 pages"
+    },
+    "drawing_cad": {
+     "steps": [
+      {
+       "do": "read",
+       "css": "#collapseFive a[href*='/media/documents/iesFiles/'], #collapseFive a[href*='/media/documents/Revit/'], #collapseFive a[href*='/media/documents/iesReports/']",
+       "attr": "href",
+       "all": true
+      }
+     ],
+     "instructions": "Accordion 'DOWNLOADS': 'IES File (<CCT>)' (/media/documents/iesFiles/), 'IES Report (<CCT>)' PDFs (/iesReports/), 'Revit File' / 'Revit (rvt|rfa)' (/Revit/). Record, never open.",
+     "not_available_when": "replaceable-bulb decorative fixtures (about half)"
+    },
+    "certificate": {
+     "steps": [
+      {
+       "do": "read",
+       "css": "#collapseFive a[href*='/media/documents/lm79Reports/']",
+       "attr": "href",
+       "all": true
+      }
+     ],
+     "instructions": "Accordion 'DOWNLOADS': 'LM-79' photometric test report, /media/documents/lm79Reports/. Listing marks (cETLus, Title 24, Energy Star) are text in the ordering table column 'Certifications & Features', not documents.",
+     "not_available_when": "most pages"
+    }
+   }
+  },
+  {
+   "name": "single_item",
+   "match": {
+    "css": "#collapseTwo tbody tr"
+   },
+   "fields": {
+    "sku": {
+     "steps": [
+      {
+       "do": "read",
+       "css": "#collapseTwo tbody td[scope=\"row\"]",
+       "attr": "text",
+       "extract": "^(\\S+)"
+      }
+     ],
+     "instructions": "One row in ORDERING INFORMATION: its 'Item Number' (first column) is the orderable SKU, e.g. ACF13BK (MODEL: ACF13).",
+     "pitfalls": [
+      "MODEL code under the heading is shorter than the item number"
+     ]
+    },
+    "name": {
+     "steps": [
+      {
+       "do": "read",
+       "css": "h3.product-title",
+       "extract": "^(.*?)\\s*MODEL:"
+      }
+     ],
+     "instructions": "Heading right of the photo (h3.product-title), e.g. \"Archer 13'' Med Base Flush Mount\"; the '<small>MODEL: …</small>' line under it is the model code, not part of the name.",
+     "pitfalls": [
+      "heading text includes 'MODEL: X'"
+     ]
+    },
+    "description": {
+     "steps": [
+      {
+       "do": "read",
+       "css": "#collapseOne .card-body"
+      }
+     ],
+     "instructions": "Accordion 'DESCRIPTION' (open by default): the paragraph under it.",
+     "not_available_when": "a few pages with an empty description"
+    },
+    "category": {
+     "steps": [
+      {
+       "do": "read",
+       "css": "ol.breadcrumb li",
+       "all": true,
+       "optional": true
+      }
+     ],
+     "instructions": "Not published on the product page (no breadcrumb, no category label). The category is only the listing that links the page (/productSearch?category=Ceiling|Pendant|Sconce|…). Answer 'not published'.",
+     "not_available_when": "always"
+    },
+    "image": {
+     "steps": [
+      {
+       "do": "read",
+       "css": "a#main-magiczoom",
+       "attr": "href"
+      }
+     ],
+     "instructions": "Large photo at the left (link a#main-magiczoom, /media/images/primary/large/<ITEM>_SILO.jpg). Record the URL only.",
+     "pitfalls": [
+      "/images/attributes/*.jpg are certification icons"
+     ]
+    },
+    "specs": {
+     "steps": [
+      {
+       "do": "read",
+       "css": "ul.product-list li",
+       "all": true
+      }
+     ],
+     "instructions": "List under the heading (ul.product-list): '<LABEL>: value' rows (LIGHT SOURCE, DIAMETER, HEIGHT, VOLTAGE, WATTAGE, CRI, LUMENS, COLOR TEMPERATURE, FINISH, WARRANTY…). Per-item values are columns of the ORDERING INFORMATION table.",
+     "pitfalls": [
+      "some labels are empty, e.g. 'DIMMING TYPE:'"
+     ]
+    },
+    "spec_sheet": {
+     "steps": [
+      {
+       "do": "read",
+       "css": "#collapseFive a[href*='/media/documents/specSheets/']",
+       "attr": "href",
+       "all": false
+      }
+     ],
+     "instructions": "Accordion 'DOWNLOADS' (collapsed, but in the HTML): link to /media/documents/specSheets/*.pdf, labelled 'Spec Sheet' (also 'spec sheet', 'spec page', 'Spec Adjustable', 'Spec Sheet (Adj CCT, 120-277V)'). Links only.",
+     "pitfalls": [
+      "label varies: match the specSheets/ path",
+      "2 sheets on some pages (120V and 120-277V): the first is taken"
+     ],
+     "not_available_when": "discontinued pages"
+    },
+    "installation": {
+     "steps": [
+      {
+       "do": "read",
+       "css": "#collapseFive a[href*='/media/documents/instructions/']",
+       "attr": "href",
+       "all": true
+      }
+     ],
+     "instructions": "Accordion 'DOWNLOADS': 'Instruction Sheet' (also 'Instruction Sheet BB' / 'MS' / 'MSBB' for battery backup / motion sensor), /media/documents/instructions/.",
+     "not_available_when": "about 1 in 10 pages"
+    },
+    "drawing_cad": {
+     "steps": [
+      {
+       "do": "read",
+       "css": "#collapseFive a[href*='/media/documents/iesFiles/'], #collapseFive a[href*='/media/documents/Revit/'], #collapseFive a[href*='/media/documents/iesReports/']",
+       "attr": "href",
+       "all": true
+      }
+     ],
+     "instructions": "Accordion 'DOWNLOADS': 'IES File (<CCT>)' (/media/documents/iesFiles/), 'IES Report (<CCT>)' PDFs (/iesReports/), 'Revit File' / 'Revit (rvt|rfa)' (/Revit/). Record, never open.",
+     "not_available_when": "replaceable-bulb decorative fixtures (about half)"
+    },
+    "certificate": {
+     "steps": [
+      {
+       "do": "read",
+       "css": "#collapseFive a[href*='/media/documents/lm79Reports/']",
+       "attr": "href",
+       "all": true
+      }
+     ],
+     "instructions": "Accordion 'DOWNLOADS': 'LM-79' photometric test report, /media/documents/lm79Reports/. Listing marks (cETLus, Title 24, Energy Star) are text in the ordering table column 'Certifications & Features', not documents.",
+     "not_available_when": "most pages"
+    }
+   }
+  },
+  {
+   "name": "discontinued_no_items",
+   "match": {
+    "css": "h3.product-title small",
+    "text": "MODEL"
+   },
+   "fields": {
+    "sku": {
+     "steps": [
+      {
+       "do": "read",
+       "css": "h3.product-title small",
+       "text": "MODEL",
+       "extract": "MODEL:\\s*(\\S+)"
+      }
+     ],
+     "instructions": "Empty ORDERING INFORMATION table (discontinued page, unlinked from listings): only the model code under the heading ('MODEL: AAF12').",
+     "sku_kind": "series"
+    },
+    "name": {
+     "steps": [
+      {
+       "do": "read",
+       "css": "h3.product-title",
+       "extract": "^(.*?)\\s*MODEL:"
+      }
+     ],
+     "instructions": "Heading right of the photo (h3.product-title), e.g. \"Archer 13'' Med Base Flush Mount\"; the '<small>MODEL: …</small>' line under it is the model code, not part of the name.",
+     "pitfalls": [
+      "heading text includes 'MODEL: X'"
+     ]
+    },
+    "description": {
+     "steps": [
+      {
+       "do": "read",
+       "css": "#collapseOne .card-body"
+      }
+     ],
+     "instructions": "Accordion 'DESCRIPTION' (open by default): the paragraph under it.",
+     "not_available_when": "a few pages with an empty description"
+    },
+    "category": {
+     "steps": [
+      {
+       "do": "read",
+       "css": "ol.breadcrumb li",
+       "all": true,
+       "optional": true
+      }
+     ],
+     "instructions": "Not published on the product page (no breadcrumb, no category label). The category is only the listing that links the page (/productSearch?category=Ceiling|Pendant|Sconce|…). Answer 'not published'.",
+     "not_available_when": "always"
+    },
+    "image": {
+     "steps": [
+      {
+       "do": "read",
+       "css": "a#main-magiczoom",
+       "attr": "href"
+      }
+     ],
+     "instructions": "Large photo at the left (link a#main-magiczoom, /media/images/primary/large/<ITEM>_SILO.jpg). Record the URL only.",
+     "pitfalls": [
+      "/images/attributes/*.jpg are certification icons"
+     ]
+    },
+    "specs": {
+     "steps": [
+      {
+       "do": "read",
+       "css": "ul.product-list li",
+       "all": true
+      }
+     ],
+     "instructions": "List under the heading (ul.product-list): '<LABEL>: value' rows (LIGHT SOURCE, DIAMETER, HEIGHT, VOLTAGE, WATTAGE, CRI, LUMENS, COLOR TEMPERATURE, FINISH, WARRANTY…). Per-item values are columns of the ORDERING INFORMATION table.",
+     "pitfalls": [
+      "some labels are empty, e.g. 'DIMMING TYPE:'"
+     ]
+    },
+    "spec_sheet": {
+     "steps": [
+      {
+       "do": "read",
+       "css": "#collapseFive a[href*='/media/documents/specSheets/']",
+       "attr": "href",
+       "all": false
+      }
+     ],
+     "instructions": "Accordion 'DOWNLOADS' (collapsed, but in the HTML): link to /media/documents/specSheets/*.pdf, labelled 'Spec Sheet' (also 'spec sheet', 'spec page', 'Spec Adjustable', 'Spec Sheet (Adj CCT, 120-277V)'). Links only.",
+     "pitfalls": [
+      "label varies: match the specSheets/ path",
+      "2 sheets on some pages (120V and 120-277V): the first is taken"
+     ],
+     "not_available_when": "discontinued pages"
+    },
+    "installation": {
+     "steps": [
+      {
+       "do": "read",
+       "css": "#collapseFive a[href*='/media/documents/instructions/']",
+       "attr": "href",
+       "all": true
+      }
+     ],
+     "instructions": "Accordion 'DOWNLOADS': 'Instruction Sheet' (also 'Instruction Sheet BB' / 'MS' / 'MSBB' for battery backup / motion sensor), /media/documents/instructions/.",
+     "not_available_when": "about 1 in 10 pages"
+    },
+    "drawing_cad": {
+     "steps": [
+      {
+       "do": "read",
+       "css": "#collapseFive a[href*='/media/documents/iesFiles/'], #collapseFive a[href*='/media/documents/Revit/'], #collapseFive a[href*='/media/documents/iesReports/']",
+       "attr": "href",
+       "all": true
+      }
+     ],
+     "instructions": "Accordion 'DOWNLOADS': 'IES File (<CCT>)' (/media/documents/iesFiles/), 'IES Report (<CCT>)' PDFs (/iesReports/), 'Revit File' / 'Revit (rvt|rfa)' (/Revit/). Record, never open.",
+     "not_available_when": "replaceable-bulb decorative fixtures (about half)"
+    },
+    "certificate": {
+     "steps": [
+      {
+       "do": "read",
+       "css": "#collapseFive a[href*='/media/documents/lm79Reports/']",
+       "attr": "href",
+       "all": true
+      }
+     ],
+     "instructions": "Accordion 'DOWNLOADS': 'LM-79' photometric test report, /media/documents/lm79Reports/. Listing marks (cETLus, Title 24, Energy Star) are text in the ordering table column 'Certifications & Features', not documents.",
+     "not_available_when": "most pages"
+    }
+   }
+  }
+ ]
+}

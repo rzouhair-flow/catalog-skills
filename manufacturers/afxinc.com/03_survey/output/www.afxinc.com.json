@@ -1,0 +1,306 @@
+{
+ "site": "https://www.afxinc.com",
+ "surveyed": "2026-12-11",
+ "sample_size": 30,
+ "fetch_failures": {},
+ "product_url_marker": "/products/productDetail.cfm",
+ "page_kinds": {
+  "product": 30
+ },
+ "not_product_pages": {},
+ "family_pages": {
+  "count": 0,
+  "of": 0,
+  "examples": {}
+ },
+ "page_type": "server_html",
+ "document_sections_seen": [],
+ "site_furniture_documents": [],
+ "site_furniture_routes": [],
+ "fields": {
+  "sku": {
+   "routes": [
+    {
+     "type": "css",
+     "how": "#collapseTwo tbody td[scope=\"row\"]",
+     "proof": "30/30",
+     "status": "proven",
+     "examples": [
+      {
+       "page": "https://www.afxinc.com/products/productDetail.cfm?productID=11",
+       "value": "ACF13BK"
+      },
+      {
+       "page": "https://www.afxinc.com/products/productDetail.cfm?productID=3692",
+       "value": "LEOP04MBBKRND6, LEOP04MBLBRND6, LEOP04MBSNRND6 (MODEL LEOP04***RND6)"
+      }
+     ]
+    }
+   ],
+   "coverage": "30/30",
+   "status": "proven",
+   "browser_instructions": "Section 'ORDERING INFORMATION' (open by default): table column 'Item Number', one row per orderable item (e.g. ACF13BK, LEOP04MBBKRND6). Page with one row: that item number is the SKU. Two or more rows: the page is a model; SKU = the model code under the heading ('MODEL: ACF13', may hold *** wildcards like 'LEOP04***RND6' = series) and the rows are children.",
+   "verify": "equals the code printed on the page heading or spec table, not a page id",
+   "pitfalls": [
+    "'MODEL: X' is the series/model code, not orderable when the table has 2+ rows",
+    "discontinued pages (not linked from any listing, e.g. productID=1) keep MODEL but have an empty ordering table",
+    "cells are malformed <td>..</th>: read text only"
+   ],
+   "not_available_when": "discontinued pages: no item rows; use MODEL as series code"
+  },
+  "name": {
+   "routes": [
+    {
+     "type": "css",
+     "how": "h3.product-title",
+     "proof": "30/30",
+     "status": "proven",
+     "examples": []
+    }
+   ],
+   "coverage": "30/30",
+   "status": "proven",
+   "browser_instructions": "Heading right of the photo (h3.product-title), e.g. \"Archer 13'' Med Base Flush Mount\"; drop the '<small>MODEL: …</small>' line.",
+   "verify": "value present and belongs to this product",
+   "pitfalls": [
+    "heading text includes 'MODEL: X' in a <small>"
+   ],
+   "not_available_when": ""
+  },
+  "category": {
+   "routes": [],
+   "coverage": "0/30",
+   "status": "not published",
+   "browser_instructions": "Not on the product page: no breadcrumb, no category label. Category only from the listing that links the page (/productSearch?category=Ceiling|Pendant|Sconce|Vanity|Outdoor|Linear|Undercabinet|Overbed|Fixed Rail|Retrofit Kit).",
+   "verify": "the page breadcrumb, without Home/Products",
+   "pitfalls": [],
+   "not_available_when": "always (not published on product pages)"
+  },
+  "image": {
+   "routes": [
+    {
+     "type": "css",
+     "how": "a#main-magiczoom@href",
+     "proof": "30/30",
+     "status": "proven",
+     "examples": [
+      {
+       "page": "https://www.afxinc.com/products/productDetail.cfm?productID=11",
+       "value": "https://www.afxinc.com/media/images/primary/large/ACF13BK_SILO.jpg"
+      }
+     ]
+    }
+   ],
+   "coverage": "30/30",
+   "status": "proven",
+   "browser_instructions": "Large photo left (a#main-magiczoom href, /media/images/primary/large/<ITEM>_SILO.jpg). Thumbnails under it: annotated/application/detail/lineArt images. Record URLs only.",
+   "verify": "a product photo URL, not a logo or placeholder",
+   "pitfalls": [
+    "/images/attributes/*.jpg are certification icons, not product photos"
+   ],
+   "not_available_when": ""
+  },
+  "specs": {
+   "routes": [
+    {
+     "type": "css",
+     "how": "ul.product-list li",
+     "proof": "30/30",
+     "status": "proven",
+     "examples": []
+    }
+   ],
+   "coverage": "30/30",
+   "status": "proven",
+   "browser_instructions": "List under the heading (ul.product-list): '<strong>LABEL:</strong> value' rows (LIGHT SOURCE, DIAMETER, HEIGHT, VOLTAGE, WATTAGE, CRI, LUMENS, CCT, FINISH, WARRANTY…). Per-item columns are in the ORDERING INFORMATION table.",
+   "verify": "value present and belongs to this product",
+   "pitfalls": [
+    "some labels are empty (DIMMING TYPE: )"
+   ],
+   "not_available_when": ""
+  },
+  "spec_sheet": {
+   "routes": [
+    {
+     "type": "css",
+     "how": "a[href*=\"/media/documents/specSheets/\"]@href",
+     "proof": "30/30",
+     "status": "proven",
+     "examples": [
+      {
+       "page": "https://www.afxinc.com/products/productDetail.cfm?productID=11",
+       "value": "https://www.afxinc.com/media/documents/specSheets/ACF.pdf"
+      },
+      {
+       "page": "https://www.afxinc.com/products/productDetail.cfm?productID=3692",
+       "value": "https://www.afxinc.com/media/documents/specSheets/LEOP_RND_MB.pdf"
+      }
+     ]
+    }
+   ],
+   "coverage": "30/30",
+   "status": "proven",
+   "browser_instructions": "Section 'DOWNLOADS' (collapsed accordion, present in server HTML): link under /media/documents/specSheets/ labelled 'Spec Sheet' (variants: 'spec sheet', 'spec page', 'Spec Adjustable', 'Spec Sheet (Adj CCT, 120-277V)'). Links only.",
+   "verify": "the PDF prints this product's code on a row with ratings (spec_resolve matcher); a family sheet must list this code",
+   "pitfalls": [
+    "label varies; match the specSheets/ path, not the label",
+    "some pages list 2 spec sheets (120V vs 120-277V)"
+   ],
+   "not_available_when": "discontinued pages"
+  },
+  "installation": {
+   "routes": [
+    {
+     "type": "css",
+     "how": "a[href*=\"/media/documents/instructions/\"]@href",
+     "proof": "27/30",
+     "status": "partial",
+     "examples": []
+    }
+   ],
+   "coverage": "55/62 (sample 27/30, unseen 19/20, check-12 9/12)",
+   "status": "partial",
+   "browser_instructions": "Section 'DOWNLOADS': 'Instruction Sheet' (also 'Instruction Sheet BB/MS/MSBB' for battery-backup/motion-sensor options), /media/documents/instructions/.",
+   "verify": "value present and belongs to this product",
+   "pitfalls": [],
+   "not_available_when": "a few pages"
+  },
+  "manual": {
+   "routes": [],
+   "coverage": "0/30",
+   "status": "not published",
+   "browser_instructions": "No manuals separate from instruction sheets.",
+   "verify": "value present and belongs to this product",
+   "pitfalls": [],
+   "not_available_when": "always"
+  },
+  "drawing_cad": {
+   "routes": [
+    {
+     "type": "css",
+     "how": "a[href*=\"/media/documents/iesFiles/\"]@href",
+     "proof": "15/30",
+     "status": "partial",
+     "examples": []
+    }
+   ],
+   "coverage": "15/30",
+   "status": "partial",
+   "browser_instructions": "Section 'DOWNLOADS': 'IES File (<CCT>)' under /media/documents/iesFiles/, 'Revit File' / 'Revit (rvt|rfa)' under /media/documents/Revit/, photometric 'IES Report (<CCT>)' PDFs under /media/documents/iesReports/. Record, never open.",
+   "verify": "value present and belongs to this product",
+   "pitfalls": [
+    "Revit links sit on fewer pages than IES"
+   ],
+   "not_available_when": "decorative/replaceable-bulb fixtures (about half)"
+  },
+  "certificate": {
+   "routes": [
+    {
+     "type": "css",
+     "how": "a[href*=\"/media/documents/lm79Reports/\"]@href",
+     "proof": "2/30",
+     "status": "partial",
+     "examples": []
+    }
+   ],
+   "coverage": "2/30",
+   "status": "partial",
+   "browser_instructions": "Section 'DOWNLOADS': 'LM-79' photometric test report under /media/documents/lm79Reports/. Listing marks (cETLus, Title 24, Energy Star) are text in the ordering table column 'Certifications & Features' and icons in 'CERTIFICATIONS & FEATURES'.",
+   "verify": "value present and belongs to this product",
+   "pitfalls": [],
+   "not_available_when": "most pages (LM-79 on few LED fixtures)"
+  },
+  "sds": {
+   "routes": [],
+   "coverage": "0/30",
+   "status": "not published",
+   "browser_instructions": "Not published.",
+   "verify": "value present and belongs to this product",
+   "pitfalls": [],
+   "not_available_when": "always"
+  },
+  "catalog": {
+   "routes": [],
+   "coverage": "0/30",
+   "status": "not published",
+   "browser_instructions": "Only site-wide flipbooks in the menu (/catalogs/*, every page = site furniture); none per product.",
+   "verify": "value present and belongs to this product",
+   "pitfalls": [],
+   "not_available_when": "always"
+  },
+  "lifecycle": {
+   "routes": [],
+   "coverage": "0/30",
+   "status": "not published",
+   "browser_instructions": "No status label. Discontinued pages are still live but unlinked from listings and have an empty ordering table.",
+   "verify": "value present and belongs to this product",
+   "pitfalls": [],
+   "not_available_when": "always"
+  },
+  "children": {
+   "routes": [
+    {
+     "type": "css",
+     "how": "#collapseTwo tbody td[scope=\"row\"]",
+     "proof": "30/30",
+     "status": "proven",
+     "examples": []
+    }
+   ],
+   "coverage": "30/30",
+   "status": "proven",
+   "browser_instructions": "Section 'ORDERING INFORMATION': each row's 'Item Number' cell is one orderable child (finish/CCT/voltage variants). Columns vary by product type (Finish, CCT, Voltage, Dimming, CRI, Shade Color, # of Sockets…). 'RELATED PRODUCTS' are other models, not children.",
+   "verify": "every child code has its own row/page (family_explode)",
+   "pitfalls": [
+    "related products are not children"
+   ],
+   "not_available_when": "single-item pages (1 row)"
+  },
+  "etim": {
+   "routes": [],
+   "coverage": "0/30",
+   "status": "not published",
+   "browser_instructions": "Not published on the site.",
+   "verify": "value present and belongs to this product",
+   "pitfalls": [],
+   "not_available_when": "always"
+  }
+ },
+ "rules": [
+  "Never compose or guess a URL: every value comes from a listed route or the browser instructions.",
+  "A route below 90% of the sample is partial: try the next route, then the browser instructions, then record not_available_when."
+ ],
+ "sample_urls": [
+  "https://www.afxinc.com/products/productDetail.cfm?productID=3160",
+  "https://www.afxinc.com/products/productDetail.cfm?productID=3634",
+  "https://www.afxinc.com/products/productDetail.cfm?productID=2044",
+  "https://www.afxinc.com/products/productDetail.cfm?productID=279",
+  "https://www.afxinc.com/products/productDetail.cfm?productID=1513",
+  "https://www.afxinc.com/products/productDetail.cfm?productID=2412",
+  "https://www.afxinc.com/products/productDetail.cfm?productID=2286",
+  "https://www.afxinc.com/products/productDetail.cfm?productID=2010",
+  "https://www.afxinc.com/products/productDetail.cfm?productID=3235",
+  "https://www.afxinc.com/products/productDetail.cfm?productID=3394",
+  "https://www.afxinc.com/products/productDetail.cfm?productID=1684",
+  "https://www.afxinc.com/products/productDetail.cfm?productID=2252",
+  "https://www.afxinc.com/products/productDetail.cfm?productID=1854",
+  "https://www.afxinc.com/products/productDetail.cfm?productID=2682",
+  "https://www.afxinc.com/products/productDetail.cfm?productID=1255",
+  "https://www.afxinc.com/products/productDetail.cfm?productID=2386",
+  "https://www.afxinc.com/products/productDetail.cfm?productID=867",
+  "https://www.afxinc.com/products/productDetail.cfm?productID=1612",
+  "https://www.afxinc.com/products/productDetail.cfm?productID=878",
+  "https://www.afxinc.com/products/productDetail.cfm?productID=3157",
+  "https://www.afxinc.com/products/productDetail.cfm?productID=664",
+  "https://www.afxinc.com/products/productDetail.cfm?productID=2785",
+  "https://www.afxinc.com/products/productDetail.cfm?productID=3270",
+  "https://www.afxinc.com/products/productDetail.cfm?productID=1460",
+  "https://www.afxinc.com/products/productDetail.cfm?productID=2467",
+  "https://www.afxinc.com/products/productDetail.cfm?productID=3008",
+  "https://www.afxinc.com/products/productDetail.cfm?productID=3347",
+  "https://www.afxinc.com/products/productDetail.cfm?productID=2735",
+  "https://www.afxinc.com/products/productDetail.cfm?productID=932",
+  "https://www.afxinc.com/products/productDetail.cfm?productID=1708"
+ ],
+ "surveyed_note": "2026-12-11 afx agent: engine classified all 30 sample pages \"other\" (no JSON-LD, specs as <li><strong>, query-id URLs; gap G2). Routes below hand-written from the 30 cached sample pages + walk-through of productID=11, 3692, 1; proof from `site_survey check --cache-only` on the same 30 (survey-sample-check.json) and 20 unseen (survey-check.json)."
+}

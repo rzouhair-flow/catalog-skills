@@ -1,0 +1,1 @@
+pass (product template: h1 'Name - CODE', section.cms-content overview, section.features span.feature label/value, section.downloads /asset/download/ links (Data Sheet, Install Guide, IES/DXF/BIM zips, Product Flyer), .product-slider 380px image + hero-* slides, .js-configurator option groups; fetch HTML = goto HTML on ls9404led-vedita (same 5 asset links))

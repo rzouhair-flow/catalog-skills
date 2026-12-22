@@ -1,0 +1,142 @@
+{
+  "site": "https://www.spproducts.com",
+  "learned": "2026-12-11, HTML detail graphics and dedicated PDF controls. Training evidence in learned.txt.",
+  "navigation": {
+    "instructions": "Follow the Wire Assemblies and Installed Products links from the publisher homepage, then choose from the scoped detail URLs. The five range indexes lead to detail pages."
+  },
+  "variants": [
+    {
+      "name": "conflicting_pdf",
+      "match": {
+        "url": "/IP11d\\.html$",
+        "css": "head title"
+      },
+      "fields": {
+        "name": {
+          "steps": [
+            {
+              "do": "read",
+              "css": "head title"
+            }
+          ],
+          "instructions": "Read the publisher's page title; some titles identify a graphic or repeat another catalog-page identifier."
+        },
+        "image": {
+          "steps": [
+            {
+              "do": "read",
+              "css": "#page img[src^='pages/']",
+              "attr": "src"
+            }
+          ],
+          "instructions": "Read the main technical graphic source. One graphic can cover a range of products."
+        },
+        "spec_sheet": {
+          "steps": [],
+          "instructions": "The IP11d graphic is paired with an IP11c PDF button. Keep the publisher link as ambiguous evidence."
+        },
+        "document_control": {
+          "steps": [
+            {
+              "do": "read",
+              "css": "a[href^='pdfs/']:has(img#pdf)",
+              "attr": "href"
+            }
+          ],
+          "instructions": "Read the conflicting dedicated PDF button for manual review."
+        }
+      }
+    },
+    {
+      "name": "click_handler_pdf",
+      "match": {
+        "url": "/IP7\\.html$",
+        "css": "head title"
+      },
+      "fields": {
+        "name": {
+          "steps": [
+            {
+              "do": "read",
+              "css": "head title"
+            }
+          ],
+          "instructions": "Read the publisher's page title; some titles identify a graphic or repeat another catalog-page identifier."
+        },
+        "image": {
+          "steps": [
+            {
+              "do": "read",
+              "css": "#page img[src^='pages/']",
+              "attr": "src"
+            }
+          ],
+          "instructions": "Read the main technical graphic source. One graphic can cover a range of products."
+        },
+        "spec_sheet": {
+          "steps": [],
+          "instructions": "The PDF button's click handler and anchor disagree, with the anchor pointing to an SDS. Compare both without opening either file."
+        },
+        "document_control": {
+          "steps": [
+            {
+              "do": "read",
+              "css": "img#pdf[src*='pdf-up'][onclick*='pdfs/']",
+              "attr": "onclick",
+              "extract": "'(pdfs/[^']+\\.pdf)'"
+            }
+          ],
+          "instructions": "Read the relative candidate link from the dedicated PDF button's click handler."
+        },
+        "sds": {
+          "steps": [
+            {
+              "do": "read",
+              "css": "a[href^='msds/']:has(img[src^='msds/'])",
+              "attr": "href"
+            }
+          ],
+          "instructions": "Read the explicit MSDS control."
+        }
+      }
+    },
+    {
+      "name": "graphic_detail",
+      "match": {
+        "url": "/(?:EZ|IP)[^/]+\\.html$",
+        "css": "head title"
+      },
+      "fields": {
+        "name": {
+          "steps": [
+            {
+              "do": "read",
+              "css": "head title"
+            }
+          ],
+          "instructions": "Read the publisher's page title; some titles identify a graphic or repeat another catalog-page identifier."
+        },
+        "image": {
+          "steps": [
+            {
+              "do": "read",
+              "css": "#page img[src^='pages/']",
+              "attr": "src"
+            }
+          ],
+          "instructions": "Read the main technical graphic source. One graphic can cover a range of products."
+        },
+        "spec_sheet": {
+          "steps": [
+            {
+              "do": "read",
+              "css": "a[href^='pdfs/'][href$='.pdf']:has(img#pdf):not(:has(img[onclick*='MM_goToURL']))",
+              "attr": "href"
+            }
+          ],
+          "instructions": "Capture the dedicated PDF control as a candidate. Cross-check its filename and the main graphic; conflicting document targets require file proof."
+        }
+      }
+    }
+  ]
+}

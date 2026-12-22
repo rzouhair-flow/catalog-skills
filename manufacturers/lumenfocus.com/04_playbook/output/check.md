@@ -1,0 +1,1 @@
+pass: range agent 3 (p3) batch 000 = 12-page check: 12/12 st 200, 0 blocks; generic WordPress capture.js fills name (h1), description, og:image, labelled docs; fetch mode (cheap pages, rule 3.11). Tier guarded confirmed workable at 2 s, tabs 2->6. p1/p2 D10 (tunnel refused).

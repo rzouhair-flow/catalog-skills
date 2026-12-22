@@ -1,0 +1,72 @@
+{
+ "site": "https://lumenwerx.com",
+ "learned": "2026-12-11, lumenwerx ICM agent (shape copied from finelite.com: server HTML, configurable families, no SKU). Rung 1 plain HTTP. Walk-through of /product/ubik/ (8 mounting/optic slides), /product/cava-t/ (troffer, 5 sheets), /product/shalo-ultra-5/, /product/pop-color/, /product/cubito/, /product/rim-shapes/ plus the 30-page survey sample.",
+ "navigation": {
+  "start": ["https://lumenwerx.com/product-sitemap.xml"],
+  "product_links": {"do": "read", "css": "loc", "all": true},
+  "instructions": "Yoast sitemap https://lumenwerx.com/sitemap_index.xml -> product-sitemap.xml lists every /product/<slug>/ page plus a /fr/product/ French copy of each: drop /fr/. /collection/<slug>/ (product-family-sitemap.xml) are family hubs, /products/ is the filterable listing.",
+  "not_products": ["/fr/", "/products/", "/collection/", "/project/", "/downloads/"]
+ },
+ "variants": [
+  {
+   "name": "product",
+   "match": {"url": "/product/[^/]+/?$", "css": "h1.product-title"},
+   "children_kind": "configurable",
+   "fields": {
+    "sku": {
+     "steps": [],
+     "instructions": "Not published: Lumenwerx product pages print no catalog number, SKU or ordering code. Each /product/ page is a configurable family whose ordering grammar is only in the spec-sheet PDF (record its link, never open it, never build codes). Use the page URL as the row identity.",
+     "pitfalls": ["spec-sheet file names (UBIK-PENDANT-SPEC.pdf) are not codes", "optic names in the specs (HLO, MSPL, WIO2) are options, not SKUs"]
+    },
+    "name": {
+     "steps": [{"do": "read", "css": "h1.product-title"}],
+     "instructions": "Heading h1.product-title right of the image gallery, under the breadcrumb (e.g. 'Ubik', 'Cava-T'). Multi-variant pages repeat it once per slide: take the first. Ignore the mega menu collection names and the tab title suffix ' - Lumenwerx'."
+    },
+    "description": {
+     "steps": [{"do": "read", "css": ".single-product-content-item .content-text > p, .single-product-content-item .content-text > div[class*=\"RichText\"]"}],
+     "instructions": "First paragraph under the h1 and its subtitle (h3.product-subtitle, e.g. 'Direct, Direct/Indirect'); a bullet list of highlights follows ('Up to 1600 lm/ft'). Some pages (curvia-acoustix-blank) hold the paragraph in a pasted div.RichText3-paragraph instead of a <p>: same slot (lighting G4)."
+    },
+    "category": {
+     "steps": [{"do": "read", "css": "#specifications .lwx-cats-product-type .lwx-cats-list .cat"}],
+     "instructions": "Specifications accordion (heading 'Specifications - <variant>'), row 'Product Type' (also 'Product Types'): first value, e.g. 'Linear', 'Downlight', 'Arch. Troffer', 'Perimeter'.",
+     "pitfalls": ["JSON-LD BreadcrumbList is only Home > product name", "the visible breadcrumb names the collection ('Ubik Collection'), not a category"]
+    },
+    "image": {
+     "steps": [{"do": "read", "css": "meta[property='og:image']", "attr": "content"}],
+     "instructions": "Product thumbnail in meta og:image (e.g. /app/uploads/2023/10/Ubik-pendant-SPL-2-1536x1536-1.jpg); the same photo is the first gallery slide (.single-product-images img, URL in data-src: lazy-loaded). Record the URL only.",
+     "pitfalls": ["img src is a base64 placeholder (lazyload); the real URL is data-src", "project photos (LMWX_Project_*.jpg) in the Inspiration Gallery are not product photos"]
+    },
+    "specs": {
+     "steps": [{"do": "read", "css": "#specifications .lwx-cats", "all": true}],
+     "instructions": "Specifications accordion: each row span.lwx-cat-name (label: Product Type, Sizes, Optics, CCT/Lights & Colors, Certification, Mounting, LumenXpress, Distribution Types) + span.lwx-cats-list (comma-separated values). Multi-variant pages repeat the block per slide (Pendant HLO, Pendant MSPL, ...).",
+     "pitfalls": ["div.featured-grid-item-hover tiles are related products ('You might be interested'), not specs"]
+    },
+    "spec_sheet": {
+     "steps": [{"do": "read", "css": ".downloads-popup-items .gallery-spec-sheets a.downloads-item-file-link", "attr": "href"}],
+     "instructions": "'Product Downloads' button opens a popup already in the HTML (.downloads-popup-items): panel 'Spec Sheets' lists the product's sheets grouped by mounting (Pendant / Recessed / Wall), each a.downloads-item-file-link labelled e.g. 'Ubik Pendant', 'Cava-T 1' x 4' Recessed', href /wp-content/files/<NAME>-SPEC.pdf. Take the first; the rest are mounting / tunable-white siblings. Links only.",
+     "pitfalls": ["header menu 'Spec Sheets' (/downloads/?gallery_filter=spec-sheets) is a generic downloads page, not this product's sheet", "REMOTE-DRIVER-BOX-SPEC-INSTALL.pdf and SENSOR_POWER_SHEET.pdf are menu guides on every page", "the checkbox value holds an /app/uploads/ copy of the same PDF: use the a href"]
+    },
+    "installation": {
+     "steps": [{"do": "read", "css": ".downloads-popup-items .gallery-installation-sheets a.downloads-item-file-link", "attr": "href", "all": true}],
+     "instructions": "Downloads popup panel 'Installation Sheets': every row (e.g. UBIK-PENDANT-CABLE-INST.pdf).",
+     "not_available_when": "a few products with no installation panel"
+    },
+    "drawing_cad": {
+     "steps": [{"do": "read", "css": ".downloads-popup-items .gallery-photometry a.downloads-item-file-link, .downloads-popup-items .gallery-3d-revit a.downloads-item-file-link, .downloads-popup-items .gallery-cad a.downloads-item-file-link", "attr": "href", "all": true}],
+     "instructions": "Downloads popup panels 'Photometry (IES)', 'Revit BIM', 'CAD': ZIP links (e.g. ubik-pendant-direct-ies.zip, Ubik-Pendant-revit.zip). Record, never open.",
+     "not_available_when": "a few products with no IES/Revit panel"
+    },
+    "catalog": {
+     "steps": [{"do": "read", "css": ".downloads-popup-items .gallery-brochures a.downloads-item-file-link", "attr": "href", "all": true}],
+     "instructions": "Downloads popup panel 'Brochures': the collection brochure (Lumenwerx-<Collection>-Brochure.pdf).",
+     "pitfalls": ["the menu links Healthwerx / LumenXpress / Greenwerx brochures on every page: site furniture"]
+    },
+    "parent": {
+     "steps": [{"do": "read", "css": ".lwx-breadcrumb a.breadcrumb-link[href*='/collection/']", "attr": "href"}],
+     "instructions": "Breadcrumb 'Explore All > <Name> Collection > <Name> Products > <product>': the '<Name> Collection' link (/collection/<slug>/) is the parent family.",
+     "not_available_when": "products outside a collection"
+    }
+   }
+  }
+ ]
+}

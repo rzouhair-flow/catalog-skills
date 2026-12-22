@@ -1,0 +1,372 @@
+{
+ "site": "https://www.genlyte.com",
+ "learned": "2026-12-11, Claude agent walk-through over plain HTTP + 3 browser renders: Lightolier Calculite 2in family, Philips FlexFit PLC/T and T8 PDPs, plus survey sample (Day-Brite CFI, Stonco, Lumec, Color Kinetics, Gardco, Chloride families). Two page kinds: PDP (/<12NC>_NA/product) and family (/LP_CF_..._EU/family, all luminaire brands; children are tiles).",
+ "navigation": {
+  "start": [
+   "https://www.genlyte.com/en-us/products"
+  ],
+  "product_links": {
+   "do": "read",
+   "css": "a[href$='/family'], a[href$='/product']",
+   "attr": "href",
+   "all": true
+  },
+  "instructions": "Products menu -> category pages (/..._CA/category) -> family cards (/family). Philips lamps and controls also have PDPs (/product). Use the sitemap en-us.sitemap-index.xml for URLs; never use /family/page/N (404).",
+  "not_products": [
+   "/family/page/",
+   "/product-highlights",
+   "/category"
+  ]
+ },
+ "variants": [
+  {
+   "name": "pdp",
+   "match": {
+    "url": "/[0-9A-Z]+_NA/product$"
+   },
+   "fields": {
+    "name": {
+     "steps": [
+      {
+       "do": "read",
+       "css": "h1"
+      }
+     ],
+     "instructions": "Page heading (h1) at the top beside the photo. PDP: full commercial description (\"Philips CorePro, LED, PL-C;PL-T, ...\"). Family: \"<Brand> <family name>\". Ignore tab title suffix \"| Genlyte Solutions\"."
+    },
+    "category": {
+     "steps": [
+      {
+       "do": "read",
+       "css": "ol.breadcrumbs__items li.breadcrumbs__item",
+       "all": true
+      }
+     ],
+     "instructions": "Breadcrumb under the header: Home > Products > <top category> > <sub> > ... > <page>. Drop Home, Products and the last item (the page itself).",
+     "pitfalls": [
+      "middle items collapse to '...' on narrow screens; all items are in the HTML"
+     ]
+    },
+    "image": {
+     "steps": [
+      {
+       "do": "read",
+       "css": "meta[name='image']",
+       "attr": "content"
+      }
+     ],
+     "instructions": "Main photo beside the heading. Its URL is in meta name=image (www.assets.signify.com/is/image/Signify/<asset>). Ignore the brand logo (SIG_END_<BRAND>_RGB / Philips_logo_CMYK). Record URL only."
+    },
+    "spec_sheet": {
+     "steps": [
+      {
+       "do": "read",
+       "css": ".resource-item:has(.resource-item__file-info--title:-soup-contains(\"Specification\")) .resource-item__download a[href]",
+       "attr": "href",
+       "all": true
+      }
+     ],
+     "instructions": "Section \"Downloads\" (h2), rows whose small title is \"Specification\" (family: \"<Brand>-<family> - Spec Sheet pdf\") or \"Product Specification\" (PDP). Link /api/assets/v1/file/Signify/content/... Record link only; a family may have several sheets (one per type).",
+     "not_available_when": "no Specification row in Downloads"
+    },
+    "installation": {
+     "steps": [
+      {
+       "do": "read",
+       "css": ".resource-item:has(.resource-item__file-info--title:-soup-contains(\"Install instructions\")) .resource-item__download a[href]",
+       "attr": "href",
+       "all": true
+      }
+     ],
+     "instructions": "Section \"Downloads\", group heading product.download.group.install.instructions, rows titled \"Install instructions\".",
+     "not_available_when": "no Install instructions row (most lamp PDPs)"
+    },
+    "manual": {
+     "steps": [
+      {
+       "do": "read",
+       "css": ".resource-item:has(.resource-item__file-info--title:-soup-contains(\"User manual\")) .resource-item__download a[href]",
+       "attr": "href",
+       "all": true,
+       "optional": true
+      }
+     ],
+     "instructions": "Not published as its own group on sampled pages; a \"User manual\" row would appear in Downloads. Otherwise record not published.",
+     "not_available_when": "not seen on 30 surveyed pages"
+    },
+    "drawing_cad": {
+     "steps": [
+      {
+       "do": "read",
+       "css": ".resource-item:has(.resource-item__file-info--title:-soup-contains(\"Revit file\")) .resource-item__download a[href], .resource-item:has(.resource-item__file-info--title:-soup-contains(\"Product-Diagrams\")) .resource-item__download a[href], a.popular-downloads__downloads-link:-soup-contains(\"Product-Diagrams\"), a.diagrams__list-download-cta-link",
+       "attr": "href",
+       "all": true
+      }
+     ],
+     "instructions": "Section \"Specifications\" > dimension drawing download (.eps, a.diagrams__list-download-cta-link) and Downloads/Popular downloads row \"Product-Diagrams-<12NC>\" (zip). Record links only.",
+     "not_available_when": "no Revit/diagram row"
+    },
+    "certificate": {
+     "steps": [
+      {
+       "do": "read",
+       "css": ".resource-item:has(.resource-item__file-info--title:-soup-contains(\"Environmental product declaration\")) .resource-item__download a[href]",
+       "attr": "href",
+       "all": true
+      }
+     ],
+     "instructions": "Section \"Downloads\", rows titled \"Environmental product declaration\" (mostly lamp PDPs). Declare labels on luminaire families are logos, not links.",
+     "not_available_when": "no EPD row (most luminaire families)"
+    },
+    "sds": {
+     "steps": [
+      {
+       "do": "read",
+       "css": ".resource-item:has(.resource-item__file-info--title:-soup-contains(\"Safety\")) .resource-item__download a[href]",
+       "attr": "href",
+       "all": true,
+       "optional": true
+      }
+     ],
+     "instructions": "No safety data sheet group seen on this site; record not published.",
+     "not_available_when": "not seen on 30 surveyed pages"
+    },
+    "catalog": {
+     "steps": [
+      {
+       "do": "read",
+       "css": ".resource-item:has(.resource-item__file-info--title:-soup-contains(\"literature\")) .resource-item__download a[href]",
+       "attr": "href",
+       "all": true
+      }
+     ],
+     "instructions": "Section \"Downloads\", group \"Literature\": rows titled \"Additional literature\" (bulletins, brochures). Family-level; brand-wide brochures repeat on many pages.",
+     "not_available_when": "no Literature group"
+    },
+    "sku": {
+     "steps": [
+      {
+       "do": "read",
+       "css": "meta[name='order_code']",
+       "attr": "content"
+      }
+     ],
+     "instructions": "Under \"Product Description\": the line \"Order code: <number>\" (e.g. 589788). The 12-digit 12NC in the URL (929003807304) is the factory id, not the order code.",
+     "pitfalls": [
+      "12NC in URL / JSON-LD Product.sku is a different identifier"
+     ]
+    },
+    "specs": {
+     "steps": [
+      {
+       "do": "read",
+       "css": ".specification__list-item",
+       "all": true
+      }
+     ],
+     "instructions": "Section \"Specifications\" (Expand all): groups General Information, Light Technical, Operating and Electrical, ...; each item is label then value(s)."
+    },
+    "description": {
+     "steps": [
+      {
+       "do": "read",
+       "css": ".product-detail__product-description",
+       "all": true
+      },
+      {
+       "do": "read",
+       "css": "meta[name='description']",
+       "attr": "content",
+       "optional": true
+      }
+     ],
+     "instructions": "PDP: line under the heading (.product-detail__product-description, the commercial description). meta description on PDPs is only '<name>, | Genlyte Solutions': do not use it.",
+     "added": "lighting 2026-12-13 (G11): field was not mapped, catalog description gap on all rows"
+    }
+   }
+  },
+  {
+   "name": "family",
+   "match": {
+    "url": "/LP_CF_[^/]+/family$"
+   },
+   "fields": {
+    "name": {
+     "steps": [
+      {
+       "do": "read",
+       "css": "h1"
+      }
+     ],
+     "instructions": "Page heading (h1) at the top beside the photo. PDP: full commercial description (\"Philips CorePro, LED, PL-C;PL-T, ...\"). Family: \"<Brand> <family name>\". Ignore tab title suffix \"| Genlyte Solutions\"."
+    },
+    "category": {
+     "steps": [
+      {
+       "do": "read",
+       "css": "ol.breadcrumbs__items li.breadcrumbs__item",
+       "all": true
+      }
+     ],
+     "instructions": "Breadcrumb under the header: Home > Products > <top category> > <sub> > ... > <page>. Drop Home, Products and the last item (the page itself).",
+     "pitfalls": [
+      "middle items collapse to '...' on narrow screens; all items are in the HTML"
+     ]
+    },
+    "image": {
+     "steps": [
+      {
+       "do": "read",
+       "css": "meta[name='image']",
+       "attr": "content"
+      }
+     ],
+     "instructions": "Main photo beside the heading. Its URL is in meta name=image (www.assets.signify.com/is/image/Signify/<asset>). Ignore the brand logo (SIG_END_<BRAND>_RGB / Philips_logo_CMYK). Record URL only."
+    },
+    "spec_sheet": {
+     "steps": [
+      {
+       "do": "read",
+       "css": ".resource-item:has(.resource-item__file-info--title:-soup-contains(\"Specification\")) .resource-item__download a[href]",
+       "attr": "href",
+       "all": true
+      }
+     ],
+     "instructions": "Section \"Downloads\" (h2), rows whose small title is \"Specification\" (family: \"<Brand>-<family> - Spec Sheet pdf\") or \"Product Specification\" (PDP). Link /api/assets/v1/file/Signify/content/... Record link only; a family may have several sheets (one per type).",
+     "not_available_when": "no Specification row in Downloads (Color Kinetics families publish only Install instructions + Additional literature)"
+    },
+    "installation": {
+     "steps": [
+      {
+       "do": "read",
+       "css": ".resource-item:has(.resource-item__file-info--title:-soup-contains(\"Install instructions\")) .resource-item__download a[href]",
+       "attr": "href",
+       "all": true
+      }
+     ],
+     "instructions": "Section \"Downloads\", group heading product.download.group.install.instructions, rows titled \"Install instructions\".",
+     "not_available_when": "no Install instructions row (most lamp PDPs)"
+    },
+    "manual": {
+     "steps": [
+      {
+       "do": "read",
+       "css": ".resource-item:has(.resource-item__file-info--title:-soup-contains(\"User manual\")) .resource-item__download a[href]",
+       "attr": "href",
+       "all": true,
+       "optional": true
+      }
+     ],
+     "instructions": "Not published as its own group on sampled pages; a \"User manual\" row would appear in Downloads. Otherwise record not published.",
+     "not_available_when": "not seen on 30 surveyed pages"
+    },
+    "drawing_cad": {
+     "steps": [
+      {
+       "do": "read",
+       "css": ".resource-item:has(.resource-item__file-info--title:-soup-contains(\"Revit file\")) .resource-item__download a[href], .resource-item:has(.resource-item__file-info--title:-soup-contains(\"Product-Diagrams\")) .resource-item__download a[href]",
+       "attr": "href",
+       "all": true
+      }
+     ],
+     "instructions": "Section \"Downloads\", rows titled \"Revit file\" (zip) on families; PDPs show \"Product-Diagrams-<12NC>\" (Visuals) and dimension drawings (.eps) in Specifications. Record links only, never open zips.",
+     "not_available_when": "no Revit/diagram row"
+    },
+    "certificate": {
+     "steps": [
+      {
+       "do": "read",
+       "css": ".resource-item:has(.resource-item__file-info--title:-soup-contains(\"Environmental product declaration\")) .resource-item__download a[href]",
+       "attr": "href",
+       "all": true
+      }
+     ],
+     "instructions": "Section \"Downloads\", rows titled \"Environmental product declaration\" (mostly lamp PDPs). Declare labels on luminaire families are logos, not links.",
+     "not_available_when": "no EPD row (most luminaire families)"
+    },
+    "sds": {
+     "steps": [
+      {
+       "do": "read",
+       "css": ".resource-item:has(.resource-item__file-info--title:-soup-contains(\"Safety\")) .resource-item__download a[href]",
+       "attr": "href",
+       "all": true,
+       "optional": true
+      }
+     ],
+     "instructions": "No safety data sheet group seen on this site; record not published.",
+     "not_available_when": "not seen on 30 surveyed pages"
+    },
+    "catalog": {
+     "steps": [
+      {
+       "do": "read",
+       "css": ".resource-item:has(.resource-item__file-info--title:-soup-contains(\"literature\")) .resource-item__download a[href]",
+       "attr": "href",
+       "all": true
+      }
+     ],
+     "instructions": "Section \"Downloads\", group \"Literature\": rows titled \"Additional literature\" (bulletins, brochures). Family-level; brand-wide brochures repeat on many pages.",
+     "not_available_when": "no Literature group"
+    },
+    "sku": {
+     "steps": [
+      {
+       "do": "read",
+       "css": "meta[name='order_code']",
+       "attr": "content",
+       "optional": true
+      }
+     ],
+     "instructions": "Family page: no single orderable code. The codes are the child tiles in \"Products\" (see children). Record sku as series/family (not published for the family row).",
+     "not_available_when": "always on family pages: children carry codes"
+    },
+    "specs": {
+     "steps": [
+      {
+       "do": "read",
+       "css": ".product-table-list__product .product-table-list__grid-item",
+       "all": true
+      }
+     ],
+     "instructions": "Section \"Products\": each tile shows attribute ranges (Wattage (W), CCT (K), Luminous flux (lm), Fixture size). The same range shows on every tile: it is the family's range, not a child's value. Family description and features are in \"Product family information\".",
+     "pitfalls": [
+      "tile grid repeats family ranges on every child"
+     ]
+    },
+    "children": {
+     "steps": [
+      {
+       "do": "read",
+       "css": ".product-table-list__product .product-detail__code",
+       "all": true
+      }
+     ],
+     "instructions": "Section \"Products\" (#family-products): each tile = name (h3 .product-detail__title) and code below (.product-detail__code, e.g. C2RDL09935SPUPZU). Static HTML holds the first 8 of totalProducts; the pager (1, 2, ...) and page-size (8/16/32/64) buttons load the rest client-side. /family/page/N URLs 404: never use them. Tiles have no link to a child page.",
+     "pitfalls": [
+      "only first 8 children in HTML",
+      "/family/page/N is 404"
+     ],
+     "verify": "code printed under the tile name"
+    },
+    "description": {
+     "steps": [
+      {
+       "do": "read",
+       "css": ".product-family-information__text--description",
+       "all": true
+      },
+      {
+       "do": "read",
+       "css": "meta[name='description']",
+       "attr": "content",
+       "optional": true
+      }
+     ],
+     "instructions": "Family: intro paragraph under 'Product family information' (.product-family-information__text--description), then benefit bullets (.product-family-information__text). meta description = same intro.",
+     "added": "lighting 2026-12-13 (G11): field was not mapped, catalog description gap on all rows"
+    }
+   }
+  }
+ ]
+}

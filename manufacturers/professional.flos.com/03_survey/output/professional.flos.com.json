@@ -1,0 +1,412 @@
+{
+  "site": "https://professional.flos.com",
+  "surveyed": "2026-12-11",
+  "sample_size": 30,
+  "fetch_failures": {
+    "https://professional.flos.com/en-US/us/model/light-bell-model78/": "HTTP 404",
+    "https://professional.flos.com/en-US/us/model/last-order-model486/": "HTTP 404"
+  },
+  "product_url_marker": "/us/",
+  "page_kinds": {
+    "product": 30
+  },
+  "not_product_pages": {},
+  "family_pages": {
+    "count": 0,
+    "of": 30,
+    "examples": {}
+  },
+  "page_type": "js_app_shell",
+  "document_sections_seen": [
+    "The Running Magnet - Profiles",
+    "Infra-Structure - Profiles",
+    "Zero Track Pro - Profiles",
+    "The Micro Running Magnet - Profiles",
+    "Juncos - Profiles",
+    "Zero Track - Profiles",
+    "Profile",
+    "Light Cut Mini - Other Profiles"
+  ],
+  "site_furniture_documents": [],
+  "site_furniture_routes": [],
+  "fields": {
+    "sku": {
+      "routes": [],
+      "coverage": "0/30",
+      "status": "not published",
+      "browser_instructions": "Model pages print no own code. Read the Code column of the product table (children).",
+      "verify": "equals the code printed on the page heading or spec table, not a page id",
+      "pitfalls": [],
+      "not_available_when": "all model pages: the model page prints no single order code of its own (it is a listed family); order codes are the children (td.sku-col span), each with its own /en-US/us/product/ page"
+    },
+    "name": {
+      "routes": [
+        {
+          "type": "css",
+          "how": "h1",
+          "proof": "30/30",
+          "status": "proven",
+          "examples": [
+            {
+              "page": "https://professional.flos.com/en-US/us/model/miss-k-model343/",
+              "value": "Miss K"
+            },
+            {
+              "page": "https://professional.flos.com/en-US/us/model/nocturne-floor-model910/",
+              "value": "Nocturne Floor"
+            },
+            {
+              "page": "https://professional.flos.com/en-US/us/model/luce-orizzontale-model679/",
+              "value": "Luce Orizzontale  New"
+            }
+          ]
+        }
+      ],
+      "coverage": "30/30",
+      "status": "proven",
+      "browser_instructions": "",
+      "verify": "value present and belongs to this product",
+      "pitfalls": [],
+      "not_available_when": ""
+    },
+    "category": {
+      "routes": [
+        {
+          "type": "css",
+          "how": "a[href*=\"/categories/\"]",
+          "proof": "hand-added",
+          "status": "proven",
+          "examples": [
+            {
+              "page": "https://professional.flos.com/en-US/us/model/ut-downlight-86-model31/",
+              "value": "Downlights"
+            }
+          ]
+        }
+      ],
+      "coverage": "0/30",
+      "status": "proven",
+      "browser_instructions": "The category tag link under the title (href /en-US/us/categories/<x>/, e.g. Downlights). No breadcrumb on model pages.",
+      "verify": "the page breadcrumb, without Home/Products",
+      "pitfalls": [],
+      "not_available_when": ""
+    },
+    "image": {
+      "routes": [
+        {
+          "type": "css",
+          "how": "img[data-nuxt-pic]@src",
+          "proof": "hand-added",
+          "status": "proven",
+          "examples": [
+            {
+              "page": "https://professional.flos.com/en-US/us/model/ut-downlight-86-model31/",
+              "value": "https://flos-assets.imgix.net/P_Md_E-UT-Downlight-86-Flos-Architectural-still-life.jpg?..."
+            }
+          ]
+        }
+      ],
+      "coverage": "0/30",
+      "status": "proven",
+      "browser_instructions": "First picture in the hero gallery at the top (img with data-nuxt-pic; host flos-assets.imgix.net or flos-pim.imgix.net). Take its src.",
+      "verify": "a product photo URL, not a logo or placeholder",
+      "pitfalls": [],
+      "not_available_when": ""
+    },
+    "specs": {
+      "routes": [
+        {
+          "type": "css",
+          "how": "div.mt-8.flex (label, value)",
+          "proof": "5/30",
+          "status": "partial",
+          "examples": [
+            {
+              "page": "https://professional.flos.com/en-US/us/model/spot-90-model197/",
+              "value": "10 rows"
+            },
+            {
+              "page": "https://professional.flos.com/en-US/us/model/my-spot-25-long-model819/",
+              "value": "17 rows"
+            },
+            {
+              "page": "https://professional.flos.com/en-US/us/model/light-shadow-wall-washer-model137/",
+              "value": "13 rows"
+            }
+          ]
+        },
+        {
+          "type": "css",
+          "how": "div.vs__spinner (label, value)",
+          "proof": "3/30",
+          "status": "partial",
+          "examples": [
+            {
+              "page": "https://professional.flos.com/en-US/us/model/landlord-spot-50-model455/",
+              "value": "6 rows"
+            },
+            {
+              "page": "https://professional.flos.com/en-US/us/model/easy-kap-80-non-ic-model788/",
+              "value": "6 rows"
+            },
+            {
+              "page": "https://professional.flos.com/en-US/us/model/find-me-1-model238/",
+              "value": "6 rows"
+            }
+          ]
+        }
+      ],
+      "coverage": "5/30",
+      "status": "partial",
+      "browser_instructions": "",
+      "verify": "value present and belongs to this product",
+      "pitfalls": [],
+      "not_available_when": ""
+    },
+    "spec_sheet": {
+      "routes": [
+        {
+          "type": "css",
+          "how": "td.download-col a[href*=\"tech-spec-prod\"]@href",
+          "proof": "hand-added",
+          "status": "proven",
+          "examples": [
+            {
+              "page": "https://professional.flos.com/en-US/us/model/ut-downlight-86-model31/",
+              "value": "https://flospro.s3.eu-central-1.amazonaws.com/tech-spec-prod/tech-spec-ut-downlight-trim-86-09.4918.30a9s_us-en-US.pdf"
+            }
+          ]
+        },
+        {
+          "type": "css",
+          "how": "a[href] document link",
+          "proof": "29/30",
+          "status": "proven",
+          "examples": [
+            {
+              "page": "https://professional.flos.com/en-US/us/model/miss-k-model343/",
+              "value": "https://flospro.s3.eu-central-1.amazonaws.com/tech-spec-prod/tech-spec-miss-k-fu625578_us-en-US.pdf"
+            },
+            {
+              "page": "https://professional.flos.com/en-US/us/model/nocturne-floor-model910/",
+              "value": "https://flospro.s3.eu-central-1.amazonaws.com/tech-spec-prod/tech-spec-nocturne-f2-cone-d305f08cdeab1_us-en-US.pdf"
+            },
+            {
+              "page": "https://professional.flos.com/en-US/us/model/luce-orizzontale-model679/",
+              "value": "https://flospro.s3.eu-central-1.amazonaws.com/tech-spec-prod/tech-spec-luce-orizzontale-s3-fu374500_us-en-US.pdf"
+            }
+          ]
+        },
+        {
+          "type": "page_state",
+          "how": "PDF in embedded JSON",
+          "proof": "20/30",
+          "status": "partial",
+          "examples": [
+            {
+              "page": "https://professional.flos.com/en-US/us/model/nocturne-floor-model910/",
+              "value": "https://flospro.s3.eu-central-1.amazonaws.com/tech-spec-prod/tech-spec-nocturne-f2-cone-d305f08cdeab1_global-en.pdf"
+            },
+            {
+              "page": "https://professional.flos.com/en-US/us/model/string-light-model363/",
+              "value": "https://flospro.s3.eu-central-1.amazonaws.com/tech-spec-prod/tech-spec-string-light-锥形灯头-22-米线缆-casambi-ready-f6499030_cn-zh.pdf"
+            },
+            {
+              "page": "https://professional.flos.com/en-US/us/model/landlord-spot-50-model455/",
+              "value": "https://assets.ctfassets.net/jga3k084hr2w/76qfZ24exz4kHUh0nzrVg6/551fe698c9a304af2ca60fea72782092/Landlord_IT_EN-Sept_2026.pdf"
+            }
+          ],
+          "label_variants": [
+            "t 888 datasheet 891 specsheet_us 893 to 889 downloadType 890",
+            "4 zh 1274 fr 1274 de 1274 es 1274 it 1274 en-us 1275 en 1274",
+            "4 zh 1439 fr 1439 de 1439 es 1439 it 1439 en-us 1440 en 1439",
+            "4 zh 1615 fr 1615 de 1615 es 1615 it 1615 en-us 1616 en 1615",
+            "4 zh 1780 fr 1780 de 1780 es 1780 it 1780 en-us 1781 en 1780"
+          ]
+        }
+      ],
+      "coverage": "29/30",
+      "status": "proven",
+      "browser_instructions": "Each code row in the product table has a download icon (td.download-col) linking tech-spec-prod/tech-spec-<name>-<code>_us-en-US.pdf: that is the code's own sheet. Record links, never download.",
+      "verify": "the PDF prints this product's code on a row with ratings (spec_resolve matcher); a family sheet must list this code",
+      "pitfalls": [
+        "one sheet per order code, not per model: the model row keeps all of them (first = first table row)"
+      ],
+      "not_available_when": ""
+    },
+    "installation": {
+      "routes": [
+        {
+          "type": "css",
+          "how": "a[href] document link",
+          "proof": "1/30",
+          "status": "partial",
+          "examples": [
+            {
+              "page": "https://professional.flos.com/en-US/us/model/channel-70-140-model91/",
+              "value": "https://flospro.s3.eu-central-1.amazonaws.com/tech-spec-prod/tech-spec-light-cut-mini-aluminium-profile-2-unit-kit-2000-mm.-channel-70-140-installation.-5-8-cei"
+            }
+          ]
+        }
+      ],
+      "coverage": "1/30",
+      "status": "not published",
+      "browser_instructions": "",
+      "verify": "value present and belongs to this product",
+      "pitfalls": [],
+      "not_available_when": "model pages: the survey hit was a tech-spec sheet whose file name contains \"installation\" (channel-70-140-model91); install PDFs sit on /product/ code pages (product-assets/...install...pdf)"
+    },
+    "manual": {
+      "routes": [],
+      "coverage": "0/30",
+      "status": "not_found_on_sample",
+      "browser_instructions": "",
+      "verify": "value present and belongs to this product",
+      "pitfalls": [],
+      "not_available_when": ""
+    },
+    "drawing_cad": {
+      "routes": [],
+      "coverage": "0/30",
+      "status": "not_found_on_sample",
+      "browser_instructions": "",
+      "verify": "value present and belongs to this product",
+      "pitfalls": [],
+      "not_available_when": ""
+    },
+    "certificate": {
+      "routes": [],
+      "coverage": "0/30",
+      "status": "not_found_on_sample",
+      "browser_instructions": "",
+      "verify": "value present and belongs to this product",
+      "pitfalls": [],
+      "not_available_when": ""
+    },
+    "sds": {
+      "routes": [],
+      "coverage": "0/30",
+      "status": "not_found_on_sample",
+      "browser_instructions": "",
+      "verify": "value present and belongs to this product",
+      "pitfalls": [],
+      "not_available_when": ""
+    },
+    "catalog": {
+      "routes": [
+        {
+          "type": "page_state",
+          "how": "PDF in embedded JSON",
+          "proof": "4/30",
+          "status": "partial",
+          "examples": [
+            {
+              "page": "https://professional.flos.com/en-US/us/model/easy-kap-80-non-ic-model788/",
+              "value": "https://assets.ctfassets.net/jga3k084hr2w/2cH9d3IO3mnc5jX47AsZFK/7496ec9352e77637809680912d136a30/collection_architectural_catalogue_USA_KAP_Sept_2026_EN_ES.pdf"
+            },
+            {
+              "page": "https://professional.flos.com/en-US/us/model/oblique-floor-usb-c-model639/",
+              "value": "https://assets.ctfassets.net/jga3k084hr2w/5dasNkco63uJeZH4uXDyFY/bd8f3f4c75cf410a17d091e75029f58b/working_architectural_catalogue_OBLIQUE_FLOOR_Jan-2024_IT_EN.p"
+            },
+            {
+              "page": "https://professional.flos.com/en-US/us/model/belt-fabric-system-model688/",
+              "value": "https://assets.ctfassets.net/jga3k084hr2w/3GOMxadeOIwylkHoIL3nkT/369e4cf65efde8fa1e6df7c42053a421/working_architectural_catalogue_BELT_Jul_2026_IT_EN.pdf"
+            }
+          ],
+          "label_variants": [
+            "2 linkType 13 url 334 fileName 335 contentType 327 title 336",
+            "Type 13 asset url 115 fileName 116 contentType 117 title 118",
+            "2 linkType 13 url 124 fileName 125 contentType 117 title 126",
+            "pdf to 912 downloadType 910",
+            "Type 13 asset url 120 fileName 121 contentType 122 title 123"
+          ]
+        }
+      ],
+      "coverage": "4/30",
+      "status": "partial",
+      "browser_instructions": "",
+      "verify": "value present and belongs to this product",
+      "pitfalls": [],
+      "not_available_when": "link only inside __NUXT_DATA__ with \\u002F-escaped slashes (e.g. easy-kap-80-non-ic-model788); html-only read would return an escaped string, so the playbook leaves it out"
+    },
+    "lifecycle": {
+      "routes": [],
+      "coverage": "0/30",
+      "status": "not_found_on_sample",
+      "browser_instructions": "",
+      "verify": "value present and belongs to this product",
+      "pitfalls": [],
+      "not_available_when": ""
+    },
+    "children": {
+      "routes": [
+        {
+          "type": "css",
+          "how": "td.sku-col span",
+          "proof": "hand-added",
+          "status": "proven",
+          "examples": [
+            {
+              "page": "https://professional.flos.com/en-US/us/model/ut-downlight-86-model31/",
+              "value": "09.4918.30A9S (36 codes)"
+            }
+          ]
+        }
+      ],
+      "coverage": "0/30",
+      "status": "proven",
+      "browser_instructions": "Model page = listed family: the accordion table with header Code | Name | ... lists every order code (td.sku-col) with a link to its /product/ page and its own tech-spec PDF (td.download-col).",
+      "verify": "every child code has its own row/page (family_explode)",
+      "pitfalls": [],
+      "not_available_when": "",
+      "children_kind": "listed"
+    },
+    "etim": {
+      "routes": [],
+      "coverage": "0/30",
+      "status": "not_found_on_sample",
+      "browser_instructions": "",
+      "verify": "value present and belongs to this product",
+      "pitfalls": [],
+      "not_available_when": ""
+    }
+  },
+  "rules": [
+    "Never compose or guess a URL: every value comes from a listed route or the browser instructions.",
+    "A route below 90% of the sample is partial: try the next route, then the browser instructions, then record not_available_when."
+  ],
+  "sample_urls": [
+    "https://professional.flos.com/en-US/us/model/miss-k-model343/",
+    "https://professional.flos.com/en-US/us/model/nocturne-floor-model910/",
+    "https://professional.flos.com/en-US/us/model/luce-orizzontale-model679/",
+    "https://professional.flos.com/en-US/us/model/aim-model270/",
+    "https://professional.flos.com/en-US/us/model/clessidra-model291/",
+    "https://professional.flos.com/en-US/us/model/string-light-model363/",
+    "https://professional.flos.com/en-US/us/model/landlord-spot-50-model455/",
+    "https://professional.flos.com/en-US/us/model/coordinates-suspension-model295/",
+    "https://professional.flos.com/en-US/us/model/caule-bollard-model411/",
+    "https://professional.flos.com/en-US/us/model/spot-90-model197/",
+    "https://professional.flos.com/en-US/us/model/in-vitro-suspension-model721/",
+    "https://professional.flos.com/en-US/us/model/arrangments-model274/",
+    "https://professional.flos.com/en-US/us/model/easy-kap-80-non-ic-model788/",
+    "https://professional.flos.com/en-US/us/model/oblique-floor-usb-c-model639/",
+    "https://professional.flos.com/en-US/us/model/light-bell-model78/",
+    "https://professional.flos.com/en-US/us/model/my-spot-25-long-model819/",
+    "https://professional.flos.com/en-US/us/model/light-shadow-wall-washer-model137/",
+    "https://professional.flos.com/en-US/us/model/belt-fabric-system-model688/",
+    "https://professional.flos.com/en-US/us/model/spot-model250/",
+    "https://professional.flos.com/en-US/us/model/soft-plate-model150/",
+    "https://professional.flos.com/en-US/us/model/the-running-magnet-ja8-kits-model773/",
+    "https://professional.flos.com/en-US/us/model/landlord-ground-64-beam-model452/",
+    "https://professional.flos.com/en-US/us/model/johnny-80-semi-recessed-model817/",
+    "https://professional.flos.com/en-US/us/model/gustave-residential-model859/",
+    "https://professional.flos.com/en-US/us/model/last-order-model486/",
+    "https://professional.flos.com/en-US/us/model/in-vitro-bollard-1-model432/",
+    "https://professional.flos.com/en-US/us/model/foglio-model300/",
+    "https://professional.flos.com/en-US/us/model/find-me-1-model238/",
+    "https://professional.flos.com/en-US/us/model/johnny-80-trim-model816/",
+    "https://professional.flos.com/en-US/us/model/caule-floor-model413/",
+    "https://professional.flos.com/en-US/us/model/ic-lights-wall-ceiling-model313/",
+    "https://professional.flos.com/en-US/us/model/channel-70-140-model91/"
+  ]
+}

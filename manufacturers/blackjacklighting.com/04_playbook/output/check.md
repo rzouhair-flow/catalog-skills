@@ -1,0 +1,1 @@
+pass (site = origin, 0 empty instructions, learned 6, check-12 = 12 unseen; learn replay 6/6 sku/name/description/category/image/specs/spec_sheet, installation 5/6, drawing_cad 3/6, photometrics 3/6 = none on those pages)

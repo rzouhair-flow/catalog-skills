@@ -1,0 +1,395 @@
+{
+ "site": "https://www.jescolighting.com",
+ "surveyed": "2026-12-20",
+ "sample_size": 40,
+ "fetch_failures": {},
+ "product_url_marker": "/portfolio/",
+ "page_kinds": {
+  "product": 40
+ },
+ "not_product_pages": {},
+ "family_pages": {
+  "count": 0,
+  "of": 40,
+  "examples": {}
+ },
+ "page_type": "server_html",
+ "document_sections_seen": [
+  "Spec Overview",
+  "Brief Specs"
+ ],
+ "site_furniture_documents": [],
+ "site_furniture_routes": [],
+ "fields": {
+  "sku": {
+   "routes": [
+    {
+     "type": "css",
+     "how": "tr row \"Model\" -> value cell",
+     "proof": "1/40",
+     "status": "partial",
+     "examples": [
+      {
+       "page": "https://www.jescolighting.com/portfolio/ma-ta-h/",
+       "value": "Finish"
+      }
+     ]
+    }
+   ],
+   "coverage": "1/40",
+   "status": "partial",
+   "browser_instructions": "",
+   "verify": "equals the code printed on the page heading or spec table, not a page id",
+   "pitfalls": [],
+   "not_available_when": ""
+  },
+  "name": {
+   "routes": [
+    {
+     "type": "css",
+     "how": "h1",
+     "proof": "3/40",
+     "status": "partial",
+     "examples": [
+      {
+       "page": "https://www.jescolighting.com/portfolio/ps-for-dl-flex2-dtw/",
+       "value": "Power Supplies Recommended for DL-FLEX2-DTW"
+      },
+      {
+       "page": "https://www.jescolighting.com/portfolio/envisage-wall-ceiling-fixtures/",
+       "value": "Envisage Wall & Ceiling Fixtures"
+      },
+      {
+       "page": "https://www.jescolighting.com/portfolio/dl-ps-40-24-hw-dim/",
+       "value": "40W Dimmable Hardwire 24V Power Supplies  DL-PS-40/24-HW-DIM"
+      }
+     ]
+    }
+   ],
+   "coverage": "3/40",
+   "status": "partial",
+   "browser_instructions": "",
+   "verify": "value present and belongs to this product",
+   "pitfalls": [],
+   "not_available_when": ""
+  },
+  "category": {
+   "routes": [
+    {
+     "type": "json_ld",
+     "how": "BreadcrumbList",
+     "proof": "40/40",
+     "status": "proven",
+     "examples": [
+      {
+       "page": "https://www.jescolighting.com/portfolio/ml-p22-dtw-dim-to-warm/",
+       "value": "Recessed Multiples 1-3 Light Dim-to-Warm ML-P22-DTW 530-3600Lm • 8-60W • 20°-50°"
+      },
+      {
+       "page": "https://www.jescolighting.com/portfolio/outdoor/",
+       "value": "Outdoor applications"
+      },
+      {
+       "page": "https://www.jescolighting.com/portfolio/cylinder-lights/",
+       "value": "Cylinders"
+      }
+     ]
+    }
+   ],
+   "coverage": "40/40",
+   "status": "proven",
+   "browser_instructions": "",
+   "verify": "the page breadcrumb, without Home/Products",
+   "pitfalls": [],
+   "not_available_when": ""
+  },
+  "image": {
+   "routes": [
+    {
+     "type": "css",
+     "how": "meta[property=\"og:image\"]@content",
+     "proof": "40/40",
+     "status": "proven",
+     "examples": [
+      {
+       "page": "https://www.jescolighting.com/portfolio/ml-p22-dtw-dim-to-warm/",
+       "value": "https://www.jescolighting.com/wp-content/uploads/2023/09/LED-ML22-ico3.webp"
+      },
+      {
+       "page": "https://www.jescolighting.com/portfolio/outdoor/",
+       "value": "https://www.jescolighting.com/wp-content/uploads/2025/01/shutterstock_434219701.jpg"
+      },
+      {
+       "page": "https://www.jescolighting.com/portfolio/cylinder-lights/",
+       "value": "https://www.jescolighting.com/wp-content/uploads/2026/06/CYL25-AC-BK-ico2.webp"
+      }
+     ]
+    }
+   ],
+   "coverage": "40/40",
+   "status": "proven",
+   "browser_instructions": "",
+   "verify": "a product photo URL, not a logo or placeholder",
+   "pitfalls": [],
+   "not_available_when": ""
+  },
+  "specs": {
+   "routes": [],
+   "coverage": "0/40",
+   "status": "not_found_on_sample",
+   "browser_instructions": "",
+   "verify": "value present and belongs to this product",
+   "pitfalls": [],
+   "not_available_when": ""
+  },
+  "spec_sheet": {
+   "routes": [
+    {
+     "type": "css",
+     "how": "a[href*=\"/specsheets/\"]",
+     "proof": "26/40",
+     "status": "partial",
+     "examples": [
+      {
+       "page": "https://www.jescolighting.com/portfolio/ml-p22-dtw-dim-to-warm/",
+       "value": "https://www.jescolighting.com/wp-content/specsheets/ML-P22-DTW_specs.pdf"
+      },
+      {
+       "page": "https://www.jescolighting.com/portfolio/rs5500r/",
+       "value": "https://www.jescolighting.com/wp-content/specsheets/RS5500R.pdf"
+      },
+      {
+       "page": "https://www.jescolighting.com/portfolio/qac-1r/",
+       "value": "https://www.jescolighting.com/wp-content/specsheets/QAC-1R_Specs.pdf"
+      }
+     ],
+     "label_variants": [
+      "Spec Sheet",
+      "Specifications",
+      "Installation",
+      "Specificatons",
+      "30W Spec Sheet"
+     ]
+    }
+   ],
+   "coverage": "26/40",
+   "status": "partial",
+   "browser_instructions": "",
+   "verify": "the PDF prints this product's code on a row with ratings (spec_resolve matcher); a family sheet must list this code",
+   "pitfalls": [],
+   "not_available_when": ""
+  },
+  "installation": {
+   "routes": [
+    {
+     "type": "css",
+     "how": "a[href*=\"/installation/\"]",
+     "proof": "17/40",
+     "status": "partial",
+     "examples": [
+      {
+       "page": "https://www.jescolighting.com/portfolio/ml-p22-dtw-dim-to-warm/",
+       "value": "https://www.jescolighting.com/wp-content/installation/ML-P22_Install.pdf"
+      },
+      {
+       "page": "https://www.jescolighting.com/portfolio/qac-1r/",
+       "value": "https://www.jescolighting.com/wp-content/installation/QAC%20install.pdf"
+      },
+      {
+       "page": "https://www.jescolighting.com/portfolio/rlh-65xxn/",
+       "value": "https://www.jescolighting.com/wp-content/installation/RLH-65XXN%20LIGHT%20ENGINE_INSTALL.pdf"
+      }
+     ],
+     "label_variants": [
+      "Install Sheet",
+      "Installation",
+      "Install Sheet Light Engine",
+      "Install Sheet Housing",
+      "NC Install"
+     ]
+    }
+   ],
+   "coverage": "17/40",
+   "status": "partial",
+   "browser_instructions": "",
+   "verify": "value present and belongs to this product",
+   "pitfalls": [],
+   "not_available_when": ""
+  },
+  "manual": {
+   "routes": [],
+   "coverage": "0/40",
+   "status": "not_found_on_sample",
+   "browser_instructions": "",
+   "verify": "value present and belongs to this product",
+   "pitfalls": [],
+   "not_available_when": ""
+  },
+  "drawing_cad": {
+   "routes": [
+    {
+     "type": "css",
+     "how": "a[href*=\"/photometrics-recessed-downlights/\"]",
+     "proof": "1/40",
+     "status": "partial",
+     "examples": [
+      {
+       "page": "https://www.jescolighting.com/portfolio/rlet-p355-rlh-p355/",
+       "value": "https://www.jescolighting.com/downloads/photometric/photometrics-recessed-downlights/"
+      }
+     ],
+     "label_variants": [
+      "Photometrics"
+     ]
+    }
+   ],
+   "coverage": "1/40",
+   "status": "partial",
+   "browser_instructions": "",
+   "verify": "value present and belongs to this product",
+   "pitfalls": [],
+   "not_available_when": ""
+  },
+  "certificate": {
+   "routes": [],
+   "coverage": "0/40",
+   "status": "not_found_on_sample",
+   "browser_instructions": "",
+   "verify": "value present and belongs to this product",
+   "pitfalls": [],
+   "not_available_when": ""
+  },
+  "sds": {
+   "routes": [],
+   "coverage": "0/40",
+   "status": "not_found_on_sample",
+   "browser_instructions": "",
+   "verify": "value present and belongs to this product",
+   "pitfalls": [],
+   "not_available_when": ""
+  },
+  "catalog": {
+   "routes": [
+    {
+     "type": "css",
+     "how": "a[href*=\"/12/\"]",
+     "proof": "6/40",
+     "status": "partial",
+     "examples": [
+      {
+       "page": "https://www.jescolighting.com/portfolio/rs5500r/",
+       "value": "https://www.jescolighting.com/wp-content/uploads/2018/12/LCAT-RECESSED2.pdf"
+      },
+      {
+       "page": "https://www.jescolighting.com/portfolio/qac-1r/",
+       "value": "https://www.jescolighting.com/wp-content/uploads/2018/12/LCAT-ENVISAGE-6-2.pdf"
+      },
+      {
+       "page": "https://www.jescolighting.com/portfolio/rlh-65xxn/",
+       "value": "https://www.jescolighting.com/wp-content/uploads/2018/12/LCAT-RECESSED2.pdf"
+      }
+     ],
+     "label_variants": [
+      "Catalog"
+     ]
+    }
+   ],
+   "coverage": "6/40",
+   "status": "partial",
+   "browser_instructions": "",
+   "verify": "value present and belongs to this product",
+   "pitfalls": [],
+   "not_available_when": ""
+  },
+  "lifecycle": {
+   "routes": [],
+   "coverage": "0/40",
+   "status": "not_found_on_sample",
+   "browser_instructions": "",
+   "verify": "value present and belongs to this product",
+   "pitfalls": [],
+   "not_available_when": ""
+  },
+  "children": {
+   "routes": [
+    {
+     "type": "css",
+     "how": "parts table (html_table)",
+     "proof": "2/40",
+     "status": "partial",
+     "examples": [
+      {
+       "page": "https://www.jescolighting.com/portfolio/rlh-65xxn/",
+       "value": "1 parts"
+      },
+      {
+       "page": "https://www.jescolighting.com/portfolio/qap410/",
+       "value": "1 parts"
+      }
+     ]
+    }
+   ],
+   "coverage": "2/40",
+   "status": "partial",
+   "browser_instructions": "",
+   "verify": "every child code has its own row/page (family_explode)",
+   "pitfalls": [],
+   "not_available_when": ""
+  },
+  "etim": {
+   "routes": [],
+   "coverage": "0/40",
+   "status": "not_found_on_sample",
+   "browser_instructions": "",
+   "verify": "value present and belongs to this product",
+   "pitfalls": [],
+   "not_available_when": ""
+  }
+ },
+ "rules": [
+  "Never compose or guess a URL: every value comes from a listed route or the browser instructions.",
+  "A route below 90% of the sample is partial: try the next route, then the browser instructions, then record not_available_when."
+ ],
+ "sample_urls": [
+  "https://www.jescolighting.com/portfolio/ml-p22-dtw-dim-to-warm/",
+  "https://www.jescolighting.com/portfolio/outdoor/",
+  "https://www.jescolighting.com/portfolio/cylinder-lights/",
+  "https://www.jescolighting.com/portfolio/rs5500r/",
+  "https://www.jescolighting.com/portfolio/modulinear-overstocked/",
+  "https://www.jescolighting.com/portfolio/qac-1r/",
+  "https://www.jescolighting.com/portfolio/rlh-65xxn/",
+  "https://www.jescolighting.com/portfolio/qap410/",
+  "https://www.jescolighting.com/portfolio/lc-rf-600h-rgbw/",
+  "https://www.jescolighting.com/portfolio/4-lin4-linear/",
+  "https://www.jescolighting.com/portfolio/controllers/",
+  "https://www.jescolighting.com/portfolio/j1-single-circuit-track/",
+  "https://www.jescolighting.com/portfolio/ps-for-dl-flex2-dtw/",
+  "https://www.jescolighting.com/portfolio/l516l/",
+  "https://www.jescolighting.com/portfolio/rlf-e4/",
+  "https://www.jescolighting.com/portfolio/ch6-b/",
+  "https://www.jescolighting.com/portfolio/rough-in-mounting-channels/",
+  "https://www.jescolighting.com/portfolio/led-medium-base-lamps/",
+  "https://www.jescolighting.com/portfolio/rgb-controllers/",
+  "https://www.jescolighting.com/portfolio/ma-ta-h/",
+  "https://www.jescolighting.com/portfolio/cvx-cob/",
+  "https://www.jescolighting.com/portfolio/esg-led/",
+  "https://www.jescolighting.com/portfolio/dl-flex2-npxcc/",
+  "https://www.jescolighting.com/portfolio/rlet-p355-rlh-p355/",
+  "https://www.jescolighting.com/portfolio/p22-35s-vortex/",
+  "https://www.jescolighting.com/portfolio/dl-ac-flex2-fs/",
+  "https://www.jescolighting.com/portfolio/dl-ac-flex2-lndb-rgbw/",
+  "https://www.jescolighting.com/portfolio/msd-483-lb-stem-mount-accessories/",
+  "https://www.jescolighting.com/portfolio/dl-flex2-lndb-dtw/",
+  "https://www.jescolighting.com/portfolio/dl-flex2-sel/",
+  "https://www.jescolighting.com/portfolio/dl-flex2-up-static-white-series/",
+  "https://www.jescolighting.com/portfolio/ch-sm-36/",
+  "https://www.jescolighting.com/portfolio/j1-t-bar-ceiling/",
+  "https://www.jescolighting.com/portfolio/l562l/",
+  "https://www.jescolighting.com/portfolio/dl-ps-xx-24-jb-od-s/",
+  "https://www.jescolighting.com/portfolio/envisage-wall-ceiling-fixtures/",
+  "https://www.jescolighting.com/portfolio/p22-25-dtw/",
+  "https://www.jescolighting.com/portfolio/value-series/",
+  "https://www.jescolighting.com/portfolio/j1-fixture-extensions/",
+  "https://www.jescolighting.com/portfolio/dl-ps-40-24-hw-dim/"
+ ]
+}

@@ -1,0 +1,1 @@
+pass (check-12 res-000.json over 12 listing groups: 12/12 200, sku/name/image/specs/desc 12/12, spec sheet 12/12, install 6/12 (luminaires with manual; accessories/poles/some indoor have none), IES 7/12, CE cert 10/12, catalog 0/12 (not published per product); 1 parse fix (category from 3rd-last title part); 0 blocks)

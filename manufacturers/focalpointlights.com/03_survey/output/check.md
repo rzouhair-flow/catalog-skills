@@ -1,0 +1,1 @@
+pass (rung 2 pages: 30 browser captures imported to cache; fetch_failures {}; sample 30; sku differs per page and is printed under H1: FARL-22, FSRO2E, FLCY2; every field proven / partial+instructions / not_published+reason after hand corrections, engine misses logged G2)

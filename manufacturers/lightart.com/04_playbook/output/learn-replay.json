@@ -1,0 +1,522 @@
+{
+ "report": {
+  "site": "https://lightart.com",
+  "pages": 6,
+  "unmatched_pages": [],
+  "variants": {
+   "product": {
+    "pages": 6,
+    "fields": {
+     "sku": "6/6",
+     "name": "6/6",
+     "description": "6/6",
+     "category": "6/6",
+     "image": "6/6",
+     "spec_sheet": "6/6",
+     "installation": "4/6",
+     "drawing_cad": "4/6",
+     "photometrics": "4/6",
+     "catalog": "6/6"
+    }
+   }
+  },
+  "failing": {
+   "product.photometrics": [
+    {
+     "page": "https://lightart.com/product/radielle-candlestick",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    },
+    {
+     "page": "https://lightart.com/product/ribbon-drum",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    }
+   ],
+   "product.drawing_cad": [
+    {
+     "page": "https://lightart.com/product/somari-stack",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    },
+    {
+     "page": "https://lightart.com/product/ribbon-drum",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    }
+   ],
+   "product.installation": [
+    {
+     "page": "https://lightart.com/product/ribbon-drum",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    },
+    {
+     "page": "https://lightart.com/product/five-x-pivot-circular-03-lighting",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    }
+   ]
+  },
+  "missing_instructions": [],
+  "html_only": true,
+  "page_and_robots_requests": 0,
+  "stopped": "",
+  "unattempted": 0,
+  "families": {},
+  "parts_with_parent": 0,
+  "spec_sources": {
+   "linked_spec_sheet_unproven": 6
+  }
+ },
+ "results": [
+  {
+   "url": "https://lightart.com/product/radielle-candlestick",
+   "variant": "product",
+   "children_kind": null,
+   "fields": {
+    "sku": [
+     "COL-RAD-CAND"
+    ],
+    "name": [
+     "Radielle Candlestick"
+    ],
+    "description": [
+     "A narrow cylindrical form in heights from 13\" to 69\" lets designers build rhythm and verticality over bars, banquettes, reception desks, and kitchen islands—adding sculptural interest without consuming visual space.",
+     "Nominal outputs from 700 to 2,500 lumens, narrow flood (30°), flood (54°), and wide flood (78°) distributions, and 2700K–4000K at 80 or 90 CRI deliver genuine task-level light from a decorative fixture—no supplementary recessed can required.",
+     "Offered in Candlestick 65 (65mm) and Candlestick 90 (90mm) styles, the pendant adapts to tight focal pools or broader coverage while maintaining a consistent silhouette across the ceiling plane.",
+     "0–10V (1%), TRIAC, ELV, and PoE control options, warm dim (1830K–3000K, 90 CRI), dim-to-off as standard, an integrated EM battery option, surface or recessed canopies, suspension from 12\" to 240\", and a five-year warranty on standard components. Rated for dry and damp indoor locations."
+    ],
+    "category": [
+     "Radielle"
+    ],
+    "image": [
+     "https://s3.us-west-2.amazonaws.com/lightart-web-live/uncategorized/_1200x630_crop_center-center_82_none/102726-lightart-radielle-product-photography-candlestick-combo-light.jpg?mtime=1793043208"
+    ],
+    "spec_sheet": [
+     "https://s3.us-west-2.amazonaws.com/lightart-web-live/resources/102626-lightart-radielle-candlestick-spec-sheet_2026-10-26-193110_rbtn.pdf"
+    ],
+    "installation": [
+     "https://s3.us-west-2.amazonaws.com/lightart-web-live/resources/RADIELLE-INSTALL-INSTRUCTION-GUIDE_10-27-2026.pdf"
+    ],
+    "drawing_cad": [
+     "https://s3.us-west-2.amazonaws.com/lightart-web-live/resources/Candlestick-Revit.zip",
+     "https://s3.us-west-2.amazonaws.com/lightart-web-live/resources/Candlestick.zip"
+    ],
+    "photometrics": [],
+    "catalog": [
+     "https://s3.us-west-2.amazonaws.com/lightart-web-live/resources/103026-lightart-radielle-brochure-digita-l.pdf"
+    ]
+   },
+   "trace": {
+    "sku": [
+     "read ok"
+    ],
+    "name": [
+     "read ok"
+    ],
+    "description": [
+     "read ok"
+    ],
+    "category": [
+     "read ok"
+    ],
+    "image": [
+     "read ok"
+    ],
+    "spec_sheet": [
+     "read ok"
+    ],
+    "installation": [
+     "read ok"
+    ],
+    "drawing_cad": [
+     "read ok"
+    ],
+    "photometrics": [
+     "read FAIL no matching HTML value"
+    ],
+    "catalog": [
+     "read ok"
+    ]
+   },
+   "spec_source": {
+    "source": "linked_spec_sheet_unproven",
+    "url": "https://s3.us-west-2.amazonaws.com/lightart-web-live/resources/102626-lightart-radielle-candlestick-spec-sheet_2026-10-26-193110_rbtn.pdf"
+   }
+  },
+  {
+   "url": "https://lightart.com/product/somari-stack",
+   "variant": "product",
+   "children_kind": null,
+   "fields": {
+    "sku": [
+     "COL-SOM-STACK"
+    ],
+    "name": [
+     "Somari Stack"
+    ],
+    "description": [
+     "Three distinctive lantern forms—Saucer, Sphere, and Cylinder—available in three sizes each, for endless design possibilities.",
+     "Specify Somari as a stacked vertical installation up to 8 feet in length for large-scale visual impact.",
+     "An integrated LED light source offers high lumen output and efficacy.",
+     "Choose from seven colorways—from soft ivory to translucent olive and pink—to create atmospheric, emotionally resonant spaces."
+    ],
+    "category": [
+     "Somari"
+    ],
+    "image": [
+     "https://s3.us-west-2.amazonaws.com/lightart-web-live/uncategorized/_1200x630_crop_center-center_82_none/102726-lightart-somari-featured-image-stacked.jpg?mtime=1793113108"
+    ],
+    "spec_sheet": [
+     "https://s3.us-west-2.amazonaws.com/lightart-web-live/resources/101626_lightart-somari-stack-spec-sheet.pdf"
+    ],
+    "installation": [
+     "https://s3.us-west-2.amazonaws.com/lightart-web-live/resources/LightArt-Somari-Installation-Guide.pdf"
+    ],
+    "drawing_cad": [],
+    "photometrics": [
+     "https://s3.us-west-2.amazonaws.com/lightart-web-live/resources/LightArt-Somari-IES-file.zip"
+    ],
+    "catalog": [
+     "https://s3.us-west-2.amazonaws.com/lightart-web-live/resources/102125_lightart-somari-brochure-digital.pdf"
+    ]
+   },
+   "trace": {
+    "sku": [
+     "read ok"
+    ],
+    "name": [
+     "read ok"
+    ],
+    "description": [
+     "read ok"
+    ],
+    "category": [
+     "read ok"
+    ],
+    "image": [
+     "read ok"
+    ],
+    "spec_sheet": [
+     "read ok"
+    ],
+    "installation": [
+     "read ok"
+    ],
+    "drawing_cad": [
+     "read FAIL no matching HTML value"
+    ],
+    "photometrics": [
+     "read ok"
+    ],
+    "catalog": [
+     "read ok"
+    ]
+   },
+   "spec_source": {
+    "source": "linked_spec_sheet_unproven",
+    "url": "https://s3.us-west-2.amazonaws.com/lightart-web-live/resources/101626_lightart-somari-stack-spec-sheet.pdf"
+   }
+  },
+  {
+   "url": "https://lightart.com/product/clear-coil-m6",
+   "variant": "product",
+   "children_kind": null,
+   "fields": {
+    "sku": [
+     "COL-COIL-PENM"
+    ],
+    "name": [
+     "Clear Coil M6"
+    ],
+    "description": [
+     "Clear Coil Collection represents a groundbreaking advancement in sustainable design, utilizing molecularly recycled materials.",
+     "Molecular recycling uses plastics that are unsuitable for mechanical recycling, such as synthetic fibers in clothing, carpet fibers, dense plastic containers, packaging, and so much more.",
+     "LED modular with single light emitting source, thermally managed construction to provide optimal performance.",
+     "It is assembled with a PVC-free cord and is finished with TGIC-free powder-coated hardware."
+    ],
+    "category": [
+     "Coil"
+    ],
+    "image": [
+     "https://s3.us-west-2.amazonaws.com/lightart-web-live/products/_1200x630_crop_center-center_82_none/clear-coil-m6-large-black-on-4k-rgb.jpeg?mtime=1717609342"
+    ],
+    "spec_sheet": [
+     "https://s3.us-west-2.amazonaws.com/lightart-web-live/resources/010506-lightart-clear-coil-m456-series-spec-sheet.pdf"
+    ],
+    "installation": [
+     "https://s3.us-west-2.amazonaws.com/lightart-web-live/resources/lightart-coil-collection-C-O-Clear-Installation.zip"
+    ],
+    "drawing_cad": [
+     "https://s3.us-west-2.amazonaws.com/lightart-web-live/resources/LightArt-M1-M6-Coil-Pendant-Revit.rfa.zip",
+     "https://s3.us-west-2.amazonaws.com/lightart-web-live/resources/lightart-clear-coil-sketchup.zip"
+    ],
+    "photometrics": [
+     "https://s3.us-west-2.amazonaws.com/lightart-web-live/resources/LightArt-Clear-Coil-M1-M6-IES.zip"
+    ],
+    "catalog": [
+     "https://s3.us-west-2.amazonaws.com/lightart-web-live/resources/lightart-coil-brochure-052024.pdf"
+    ]
+   },
+   "trace": {
+    "sku": [
+     "read ok"
+    ],
+    "name": [
+     "read ok"
+    ],
+    "description": [
+     "read ok"
+    ],
+    "category": [
+     "read ok"
+    ],
+    "image": [
+     "read ok"
+    ],
+    "spec_sheet": [
+     "read ok"
+    ],
+    "installation": [
+     "read ok"
+    ],
+    "drawing_cad": [
+     "read ok"
+    ],
+    "photometrics": [
+     "read ok"
+    ],
+    "catalog": [
+     "read ok"
+    ]
+   },
+   "spec_source": {
+    "source": "linked_spec_sheet_unproven",
+    "url": "https://s3.us-west-2.amazonaws.com/lightart-web-live/resources/010506-lightart-clear-coil-m456-series-spec-sheet.pdf"
+   }
+  },
+  {
+   "url": "https://lightart.com/product/ribbon-drum",
+   "variant": "product",
+   "children_kind": null,
+   "fields": {
+    "sku": [
+     "ART-RIBB-DRUM"
+    ],
+    "name": [
+     "Ribbon Drum"
+    ],
+    "description": [
+     "Hand-formed strips of durable material create an opportunity for a rich color story.",
+     "Match branding for a cohesive design story within the space.",
+     "Any size you can think of we can create from 8\"Dia to 60\"Dia to beyond."
+    ],
+    "category": [
+     "Artisan"
+    ],
+    "image": [
+     "https://s3.us-west-2.amazonaws.com/lightart-web-live/products/_1200x630_crop_center-center_82_none/3FORM_LIGHTART_DRUMS-2.JPG?mtime=1621888383"
+    ],
+    "spec_sheet": [
+     "https://s3.us-west-2.amazonaws.com/lightart-web-live/resources/LightArt-Ribbon-Drum-Spec.pdf"
+    ],
+    "installation": [],
+    "drawing_cad": [],
+    "photometrics": [],
+    "catalog": [
+     "https://s3.us-west-2.amazonaws.com/lightart-web-live/resources/LightArt-Artisan_Postcard_digital.pdf"
+    ]
+   },
+   "trace": {
+    "sku": [
+     "read ok"
+    ],
+    "name": [
+     "read ok"
+    ],
+    "description": [
+     "read ok"
+    ],
+    "category": [
+     "read ok"
+    ],
+    "image": [
+     "read ok"
+    ],
+    "spec_sheet": [
+     "read ok"
+    ],
+    "installation": [
+     "read FAIL no matching HTML value"
+    ],
+    "drawing_cad": [
+     "read FAIL no matching HTML value"
+    ],
+    "photometrics": [
+     "read FAIL no matching HTML value"
+    ],
+    "catalog": [
+     "read ok"
+    ]
+   },
+   "spec_source": {
+    "source": "linked_spec_sheet_unproven",
+    "url": "https://s3.us-west-2.amazonaws.com/lightart-web-live/resources/LightArt-Ribbon-Drum-Spec.pdf"
+   }
+  },
+  {
+   "url": "https://lightart.com/product/lightart-acoustic-box-lighting",
+   "variant": "product",
+   "children_kind": null,
+   "fields": {
+    "sku": [
+     "ACC-SHPE-BOX"
+    ],
+    "name": [
+     "Acoustic Box"
+    ],
+    "description": [
+     "The Acoustic Box allows ceiling and wall surfaces to remain visible and free of clunky traditional acoustic treatments, and the large-scale acoustic fixture offers a solution to problematic public spaces.",
+     "From airports to classrooms-and-everything in between. LightArt's Acoustic Collection offers' an efficient lighting and acoustic solution for any environment."
+    ],
+    "category": [
+     "Acoustic"
+    ],
+    "image": [
+     "https://s3.us-west-2.amazonaws.com/lightart-web-live/products/_1200x630_crop_center-center_82_none/LIGHTART_ACOUSTICBOXES-13.web.jpg?mtime=1587143872"
+    ],
+    "spec_sheet": [
+     "https://s3.us-west-2.amazonaws.com/lightart-web-live/resources/120226-lightart-acoustic-box-spec-sheet.pdf"
+    ],
+    "installation": [
+     "https://s3.us-west-2.amazonaws.com/lightart-web-live/resources/Acoustics-BOX-DRUM.PDF"
+    ],
+    "drawing_cad": [
+     "https://s3.us-west-2.amazonaws.com/lightart-web-live/resources/Acoustic-Box-Family.rfa.zip",
+     "https://s3.us-west-2.amazonaws.com/lightart-web-live/resources/LightArt-Acoustic-Box-SketchUp.zip"
+    ],
+    "photometrics": [
+     "https://s3.us-west-2.amazonaws.com/lightart-web-live/resources/ACOUSTIC-BOX-IES-2025.zip"
+    ],
+    "catalog": [
+     "https://s3.us-west-2.amazonaws.com/lightart-web-live/resources/011325-Lightart-Acoustics-Brochure.pdf"
+    ]
+   },
+   "trace": {
+    "sku": [
+     "read ok"
+    ],
+    "name": [
+     "read ok"
+    ],
+    "description": [
+     "read ok"
+    ],
+    "category": [
+     "read ok"
+    ],
+    "image": [
+     "read ok"
+    ],
+    "spec_sheet": [
+     "read ok"
+    ],
+    "installation": [
+     "read ok"
+    ],
+    "drawing_cad": [
+     "read ok"
+    ],
+    "photometrics": [
+     "read ok"
+    ],
+    "catalog": [
+     "read ok"
+    ]
+   },
+   "spec_source": {
+    "source": "linked_spec_sheet_unproven",
+    "url": "https://s3.us-west-2.amazonaws.com/lightart-web-live/resources/120226-lightart-acoustic-box-spec-sheet.pdf"
+   }
+  },
+  {
+   "url": "https://lightart.com/product/five-x-pivot-circular-03-lighting",
+   "variant": "product",
+   "children_kind": null,
+   "fields": {
+    "sku": [
+     "FIVX-PIV-CIR"
+    ],
+    "name": [
+     "Five X Pivot Circular 03"
+    ],
+    "description": [
+     "Spirals, zigzags, complex shapes twisting and turning through space. The faceted surface gives a forward-thinking look to your next design."
+    ],
+    "category": [
+     "Five X"
+    ],
+    "image": [
+     "https://s3.us-west-2.amazonaws.com/lightart-web-live/marketing/_1200x630_crop_center-center_82_none/3form-lightart-fx-pivot-rendering-reception-1920-1.jpg?mtime=1572301586"
+    ],
+    "spec_sheet": [
+     "https://s3.us-west-2.amazonaws.com/lightart-web-live/resources/070726-lightart-five-x-pivot-circular-spec-sheet.pdf"
+    ],
+    "installation": [],
+    "drawing_cad": [
+     "https://s3.us-west-2.amazonaws.com/lightart-web-live/resources/LightArt-Five-X-Pivot-Circular-03-Revit.zip",
+     "https://s3.us-west-2.amazonaws.com/lightart-web-live/resources/LightArt-Five-X-Pivot-Circular-03-SketchUp.zip"
+    ],
+    "photometrics": [
+     "https://s3.us-west-2.amazonaws.com/lightart-web-live/resources/LightArt-PIVOT-C-03.ies.zip"
+    ],
+    "catalog": [
+     "https://s3.us-west-2.amazonaws.com/lightart-web-live/resources/Five-X-lightart-brochure-digital.pdf"
+    ]
+   },
+   "trace": {
+    "sku": [
+     "read ok"
+    ],
+    "name": [
+     "read ok"
+    ],
+    "description": [
+     "read ok"
+    ],
+    "category": [
+     "read ok"
+    ],
+    "image": [
+     "read ok"
+    ],
+    "spec_sheet": [
+     "read ok"
+    ],
+    "installation": [
+     "read FAIL no matching HTML value"
+    ],
+    "drawing_cad": [
+     "read ok"
+    ],
+    "photometrics": [
+     "read ok"
+    ],
+    "catalog": [
+     "read ok"
+    ]
+   },
+   "spec_source": {
+    "source": "linked_spec_sheet_unproven",
+    "url": "https://s3.us-west-2.amazonaws.com/lightart-web-live/resources/070726-lightart-five-x-pivot-circular-spec-sheet.pdf"
+   }
+  }
+ ]
+}

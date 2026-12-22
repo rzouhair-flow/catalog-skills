@@ -1,0 +1,390 @@
+{
+  "site": "https://federalpacific.com",
+  "surveyed": "2026-12-13",
+  "sample_size": 27,
+  "fetch_failures": {},
+  "product_url_marker": "/products/",
+  "page_kinds": {
+    "product": 27
+  },
+  "not_product_pages": {},
+  "family_pages": {
+    "count": 0,
+    "of": 27,
+    "examples": {}
+  },
+  "page_type": "server_html",
+  "document_sections_seen": [
+    "Download Complete Description",
+    "ULL M001 A4 ULLTRA Manual",
+    "ULL TS003 A1 ULLTRA Typical Spec"
+  ],
+  "site_furniture_documents": [],
+  "site_furniture_routes": [],
+  "fields": {
+    "sku": {
+      "routes": [],
+      "coverage": "0/27",
+      "status": "not_published",
+      "browser_instructions": "not published: record the line name (h1); sample SKUs (PSE-9, PSI/II-10-44400) map to the type page by the type code in the h1",
+      "verify": "equals the code printed on the page heading or spec table, not a page id",
+      "pitfalls": [],
+      "not_available_when": "every product page is a product-line / type page (e.g. Type PSE, Lineator AUHF, Metal-Clad Switchgear); no orderable catalog number is printed (proof: pse-dead-front, metal-clad, mining/power-distribution)"
+    },
+    "name": {
+      "routes": [
+        {
+          "type": "css",
+          "how": "h1",
+          "proof": "27/27",
+          "status": "proven",
+          "examples": [
+            {
+              "page": "https://federalpacific.com/products/power-quality-solutions/passive-harmonic-filters/lineator-suhf/",
+              "value": "Lineator™ SUHF"
+            },
+            {
+              "page": "https://federalpacific.com/products/substations-modular-systems/power-control-houses/",
+              "value": "Power Control Houses"
+            },
+            {
+              "page": "https://federalpacific.com/products/power-distribution-switchgear/metal-enclosed/powercon/",
+              "value": "Metal-Enclosed Load Interrupter Switchgear by Powercon"
+            }
+          ]
+        }
+      ],
+      "coverage": "27/27",
+      "status": "proven",
+      "browser_instructions": "",
+      "verify": "value present and belongs to this product",
+      "pitfalls": [],
+      "not_available_when": ""
+    },
+    "category": {
+      "routes": [
+        {
+          "type": "json_ld",
+          "how": "BreadcrumbList",
+          "proof": "27/27",
+          "status": "proven",
+          "examples": [
+            {
+              "page": "https://federalpacific.com/products/power-quality-solutions/passive-harmonic-filters/lineator-suhf/",
+              "value": "Power Quality Solutions > Passive Harmonic Filters > Lineator SUHF"
+            },
+            {
+              "page": "https://federalpacific.com/products/substations-modular-systems/power-control-houses/",
+              "value": "Substations & Modular Systems > Power Control Houses"
+            },
+            {
+              "page": "https://federalpacific.com/products/power-distribution-switchgear/metal-enclosed/powercon/",
+              "value": "Medium-Voltage Power Distribution Switchgear > Metal-Enclosed Switchgear > Powercon Metal-Enclosed Switchgear"
+            }
+          ]
+        }
+      ],
+      "coverage": "27/27",
+      "status": "proven",
+      "browser_instructions": "",
+      "verify": "the page breadcrumb, without Home/Products",
+      "pitfalls": [],
+      "not_available_when": ""
+    },
+    "image": {
+      "routes": [
+        {
+          "type": "css",
+          "how": "meta[property=\"og:image\"]@content",
+          "proof": "27/27",
+          "status": "proven",
+          "examples": [
+            {
+              "page": "https://federalpacific.com/products/power-quality-solutions/passive-harmonic-filters/lineator-suhf/",
+              "value": "https://federalpacific.com/wp-content/uploads/2026/03/Screenshot-2026-04-24-at-1-compressed-2-e1777050936798.jpg"
+            },
+            {
+              "page": "https://federalpacific.com/products/substations-modular-systems/power-control-houses/",
+              "value": "https://federalpacific.com/wp-content/uploads/2026/03/PCC-4-1024x768.jpg"
+            },
+            {
+              "page": "https://federalpacific.com/products/power-distribution-switchgear/metal-enclosed/powercon/",
+              "value": "https://federalpacific.com/wp-content/uploads/2026/04/metal-enclosed-switchgear.jpg"
+            }
+          ]
+        }
+      ],
+      "coverage": "27/27",
+      "status": "proven",
+      "browser_instructions": "",
+      "verify": "a product photo URL, not a logo or placeholder",
+      "pitfalls": [],
+      "not_available_when": ""
+    },
+    "specs": {
+      "routes": [],
+      "coverage": "0/27",
+      "status": "not_found_on_sample",
+      "browser_instructions": "not published as a table on most pages: Technical Overview bullet list and a ratings block (Voltage/Power/Frequency) on Mirus pages",
+      "verify": "value present and belongs to this product",
+      "pitfalls": [],
+      "not_available_when": ""
+    },
+    "spec_sheet": {
+      "routes": [
+        {
+          "type": "css",
+          "how": "a[href*=\"/uploads/\"]",
+          "proof": "12/27",
+          "status": "partial",
+          "examples": [
+            {
+              "page": "https://federalpacific.com/products/dry-type/low-voltage-transformers/",
+              "value": "https://federalpacific.com/wp-content/uploads/2026/04/FP-Stock-Transformer-Technical-Data.pdf"
+            },
+            {
+              "page": "https://federalpacific.com/products/power-quality-solutions/performance-transformers/",
+              "value": "https://federalpacific.com/wp-content/uploads/2026/04/ULL-TS003-A1-ULLTRA-Typical-Spec.pdf"
+            },
+            {
+              "page": "https://federalpacific.com/products/mining/parts-components/",
+              "value": "https://federalpacific.com/wp-content/uploads/2026/11/LP-DS044-15.5-kV-1200-Amp-Vacuum-Circuit-Breaker.pdf"
+            }
+          ],
+          "label_variants": [
+            "AUHF TS003 A Lineator Specification for EC Fan Array Specifi",
+            "Federal Pacific 2016 Stock Transformer Technical Data Brochu",
+            "Federal Pacific High Rise Transformer Specification Guide Br",
+            "ULL TS003 A1 ULLTRA Typical Spec Specification PDF EN 31 Sun",
+            "ULL S001 A19 Ulltra Series Technical Data Sheet PDF EN 31 Su"
+          ]
+        }
+      ],
+      "coverage": "12/27",
+      "status": "partial",
+      "browser_instructions": "Documentation and Resources = Elementor loop grid (.elementor-loop-container) of cards: title, TYPE label (SPECIFICATION | TECHNICAL DATA SHEET | PRODUCT BULLETIN | PRODUCT CATALOG | BROCHURE | INSTRUCTION BOOK / MANUAL | PRODUCT DRAWING | TECHNICAL PAPER | CERTIFICATE ...), PDF, language. Only 6 cards per page; Load More fetches <page>/2/, /3/ (Elementor loop pagination, stated by the button). spec_sheet = cards labelled SPECIFICATION, TECHNICAL DATA SHEET or PRODUCT BULLETIN (then PRODUCT CATALOG section when none). Footer New Customer Credit Application PDFs are site furniture.",
+      "verify": "the PDF prints this product's code on a row with ratings (spec_resolve matcher); a family sheet must list this code",
+      "pitfalls": [],
+      "not_available_when": ""
+    },
+    "installation": {
+      "routes": [
+        {
+          "type": "css",
+          "how": "a[href] document link",
+          "proof": "12/27",
+          "status": "partial",
+          "examples": [
+            {
+              "page": "https://federalpacific.com/products/power-distribution-switchgear/metal-enclosed/powercon/",
+              "value": "https://federalpacific.com/wp-content/uploads/2026/04/PCIB-1002B.pdf"
+            },
+            {
+              "page": "https://federalpacific.com/products/dry-type/low-voltage-transformers/",
+              "value": "https://federalpacific.com/wp-content/uploads/2026/04/600-Voltios-y-menos-IN-7700.pdf"
+            },
+            {
+              "page": "https://federalpacific.com/products/power-quality-solutions/performance-transformers/",
+              "value": "https://federalpacific.com/wp-content/uploads/2026/04/ULL-M001-A4-ULLTRA-Manual.pdf"
+            }
+          ],
+          "label_variants": [
+            "Load Break Interrupter Switch, Frame Mounted, Type PIF Instr",
+            "IN-7700 Instruction Manual –Spanish Version Instruction Book",
+            "ULL M001 A4 ULLTRA Manual Instruction Book / Manual PDF EN S",
+            "IB-2D-700 – Type PMDF Pad-Mounted Switchgear Instruction Boo",
+            "PMDF Primary Metering Pad-Mounted Switchgear Product Catalog"
+          ]
+        }
+      ],
+      "coverage": "12/27",
+      "status": "partial",
+      "browser_instructions": "cards labelled INSTRUCTION BOOK / MANUAL (IB-xx-xxx, IN-xxxx) in the Documentation and Resources loop grid; full list needs Load More pages",
+      "verify": "value present and belongs to this product",
+      "pitfalls": [],
+      "not_available_when": ""
+    },
+    "manual": {
+      "routes": [],
+      "coverage": "0/27",
+      "status": "not_found_on_sample",
+      "browser_instructions": "",
+      "verify": "value present and belongs to this product",
+      "pitfalls": [],
+      "not_available_when": ""
+    },
+    "drawing_cad": {
+      "routes": [
+        {
+          "type": "css",
+          "how": "a[href] document link",
+          "proof": "6/27",
+          "status": "partial",
+          "examples": [
+            {
+              "page": "https://federalpacific.com/products/power-quality-solutions/passive-harmonic-filters/lineator-ed/",
+              "value": "https://federalpacific.com/wp-content/uploads/2026/04/AUHF-100-480-60-D-E0P-R0.pdf"
+            },
+            {
+              "page": "https://federalpacific.com/products/dry-type/pdu-transformers/",
+              "value": "https://federalpacific.com/wp-content/uploads/2026/04/ATL-100-600-480-60-D-E1-A8.pdf"
+            },
+            {
+              "page": "https://federalpacific.com/products/power-quality-solutions/passive-harmonic-filters/lineator-hp2/",
+              "value": "https://federalpacific.com/wp-content/uploads/2026/04/AUHF-100-480-60-D-E1E-R0.pdf"
+            }
+          ],
+          "label_variants": [
+            "AUHF-100-480-60-D-E1E-R0 Product Drawing PDF EN Lineator AUH",
+            "AUHF-100-600-60-D-E1E-A14 Product Drawing PDF EN Product Dra",
+            "AUHF-1200-480-60-D-E1E-A8 Product Drawing PDF EN Product Dra",
+            "AUHF-125-480-60-D-E1E-A21 Product Drawing PDF EN Product Dra",
+            "AUHF 100 480 60 D E0 R0 Product Drawing PDF EN FRONT VIEW 12"
+          ]
+        }
+      ],
+      "coverage": "6/27",
+      "status": "partial",
+      "browser_instructions": "",
+      "verify": "value present and belongs to this product",
+      "pitfalls": [],
+      "not_available_when": ""
+    },
+    "certificate": {
+      "routes": [
+        {
+          "type": "css",
+          "how": "a[href] document link",
+          "proof": "2/27",
+          "status": "partial",
+          "examples": [
+            {
+              "page": "https://federalpacific.com/products/power-quality-solutions/performance-transformers/",
+              "value": "https://federalpacific.com/wp-content/uploads/2026/04/MIRUS-G001-B5-Transformer-Warranty-and-Performance-Guarantee.pdf"
+            },
+            {
+              "page": "https://federalpacific.com/products/dry-type/pdu-transformers/",
+              "value": "https://federalpacific.com/wp-content/uploads/2026/04/abs_certs_2024.pdf"
+            }
+          ],
+          "label_variants": [
+            "Transformer Products Warranty and Performance Guarantee Warr",
+            "ABS Certificates Certifications & Awards PDF EN by Mirus Int"
+          ]
+        }
+      ],
+      "coverage": "2/27",
+      "status": "partial",
+      "browser_instructions": "cards whose title or label says Certificate / Certification / UL / CSA / IEEE test (e.g. ABS Certificates); rare",
+      "verify": "value present and belongs to this product",
+      "pitfalls": [],
+      "not_available_when": ""
+    },
+    "sds": {
+      "routes": [],
+      "coverage": "0/27",
+      "status": "not_found_on_sample",
+      "browser_instructions": "",
+      "verify": "value present and belongs to this product",
+      "pitfalls": [],
+      "not_available_when": ""
+    },
+    "catalog": {
+      "routes": [
+        {
+          "type": "css",
+          "how": "a[href] document link",
+          "proof": "13/27",
+          "status": "partial",
+          "examples": [
+            {
+              "page": "https://federalpacific.com/products/substations-modular-systems/power-control-houses/",
+              "value": "https://federalpacific.com/wp-content/uploads/2026/04/FP-E-House-Integrated-Power-Distribution-Solutions.pdf"
+            },
+            {
+              "page": "https://federalpacific.com/products/power-distribution-switchgear/metal-enclosed/powercon/",
+              "value": "https://federalpacific.com/wp-content/uploads/2026/04/Powercon-34.5-kV-LOAD-BREAK-INTERRUPTER-SWITCHGEAR.pdf"
+            },
+            {
+              "page": "https://federalpacific.com/products/dry-type/low-voltage-transformers/",
+              "value": "https://federalpacific.com/wp-content/uploads/2026/04/2016-FP-Understanding-Transformer-Noise.pdf"
+            }
+          ],
+          "label_variants": [
+            "2016 FP Understanding Transformer Noise Brochure PDF EN TRAN",
+            "12 Pad-Mounted Capacitor Banks Pages 109 116 Product Catalog",
+            "38,000 Volt Metal-Clad Switchgear Brochure PDF EN This bulle",
+            "5kV and 15kV Metal-Clad Switchgear Brochure PDF EN 5kV &15Kv",
+            "Federal Pacific E-House Integrated Power Distribution Soluti"
+          ]
+        }
+      ],
+      "coverage": "13/27",
+      "status": "partial",
+      "browser_instructions": "",
+      "verify": "value present and belongs to this product",
+      "pitfalls": [],
+      "not_available_when": ""
+    },
+    "lifecycle": {
+      "routes": [],
+      "coverage": "0/27",
+      "status": "not_found_on_sample",
+      "browser_instructions": "",
+      "verify": "value present and belongs to this product",
+      "pitfalls": [],
+      "not_available_when": ""
+    },
+    "children": {
+      "routes": [],
+      "coverage": "0/27",
+      "status": "not_found_on_sample",
+      "browser_instructions": "",
+      "verify": "every child code has its own row/page (family_explode)",
+      "pitfalls": [],
+      "not_available_when": ""
+    },
+    "etim": {
+      "routes": [],
+      "coverage": "0/27",
+      "status": "not_found_on_sample",
+      "browser_instructions": "",
+      "verify": "value present and belongs to this product",
+      "pitfalls": [],
+      "not_available_when": ""
+    }
+  },
+  "rules": [
+    "Never compose or guess a URL: every value comes from a listed route or the browser instructions.",
+    "A route below 90% of the sample is partial: try the next route, then the browser instructions, then record not_available_when."
+  ],
+  "sample_urls": [
+    "https://federalpacific.com/products/power-quality-solutions/passive-harmonic-filters/lineator-suhf/",
+    "https://federalpacific.com/products/substations-modular-systems/power-control-houses/",
+    "https://federalpacific.com/products/power-distribution-switchgear/metal-enclosed/powercon/",
+    "https://federalpacific.com/products/dry-type/low-voltage-transformers/",
+    "https://federalpacific.com/products/power-distribution-switchgear/custom-engineered/",
+    "https://federalpacific.com/products/power-quality-solutions/performance-transformers/",
+    "https://federalpacific.com/products/mining/parts-components/",
+    "https://federalpacific.com/products/power-distribution-switchgear/pad-mounted-switchgear/pmdf/",
+    "https://federalpacific.com/products/power-quality-solutions/passive-harmonic-filters/lineator-ed/",
+    "https://federalpacific.com/products/substations-modular-systems/modular-substations/",
+    "https://federalpacific.com/products/power-distribution-switchgear/metal-enclosed/federal-pacific/",
+    "https://federalpacific.com/products/dry-type/pdu-transformers/",
+    "https://federalpacific.com/products/power-distribution-switchgear/metal-clad/",
+    "https://federalpacific.com/products/power-quality-solutions/pad-mounted-capacitor-banks/",
+    "https://federalpacific.com/products/mining/power-distribution/",
+    "https://federalpacific.com/products/power-distribution-switchgear/pad-mounted-switchgear/ftdf-fused/",
+    "https://federalpacific.com/products/power-quality-solutions/passive-harmonic-filters/lineator-hp2/",
+    "https://federalpacific.com/products/substations-modular-systems/gridconnex/",
+    "https://federalpacific.com/products/power-quality-solutions/active-harmonic-filters/",
+    "https://federalpacific.com/products/mining/switchgear-control-systems/",
+    "https://federalpacific.com/products/power-distribution-switchgear/pad-mounted-switchgear/pld-retrofit/",
+    "https://federalpacific.com/products/power-quality-solutions/passive-harmonic-filters/lineator-hp/",
+    "https://federalpacific.com/products/power-distribution-switchgear/pad-mounted-switchgear/psv-automatic/",
+    "https://federalpacific.com/products/power-quality-solutions/passive-harmonic-filters/lineator-auhf/",
+    "https://federalpacific.com/products/power-distribution-switchgear/pad-mounted-switchgear/pse-dead-front/",
+    "https://federalpacific.com/products/power-quality-solutions/passive-harmonic-filters/lineator-ausf/",
+    "https://federalpacific.com/products/power-distribution-switchgear/pad-mounted-switchgear/psi-live-front/"
+  ]
+}

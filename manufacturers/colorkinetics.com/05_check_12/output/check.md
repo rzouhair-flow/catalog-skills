@@ -1,0 +1,1 @@
+pass flagged: sku series (children Item Numbers 11/12 pages: luminaire 8/8, component 3/4); name/category/image 12/12; exit=0, 12 pages, 0 unmatched, 0 missing instructions, 0 live requests (rung 2 browser captures replayed --html-only from cache); values.md 12/12 ok

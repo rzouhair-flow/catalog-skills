@@ -1,0 +1,1 @@
+pass (WordPress custom theme, server HTML, fetch() = load (costanza-floor: same 6 datasheet links + 3 spec tabs); h1.product-title, og:image, .wp-block-paragraph desc, .specs-tab per model with codes + typed .file-list)

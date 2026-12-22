@@ -1,0 +1,187 @@
+{
+ "site": "https://lfillumination.com",
+ "learned": "2026-12-11, lfi ICM agent (sample gap-fill). Rung 2 captures (rendered DOM; DOWNLOADS column is JS-built) replayed from cache. Walk-through: p70 (VF100 downlight), p501 (Alison pendant), p317 (MF350 multiples), p300 (Lanie track), p280 (EF slot), p448 (A/V VF300).",
+ "navigation": {
+  "start": [
+   "https://lfillumination.com/sitemap/sitemap.xml",
+   "https://lfillumination.com/products/"
+  ],
+  "instructions": "Products /<slug>/p<id>: sitemap (103) + /products/ listing + /<slug>/f<id> family pages (their /p links). ~65 listed ids 302 to home (retired). Old /products/product.php?id=N states canonical /<slug>/p<N>.",
+  "not_products": [
+   "/f[0-9]+$",
+   "/products/$",
+   "/testing123/"
+  ]
+ },
+ "variants": [
+  {
+   "name": "product",
+   "match": {
+    "url": "/p\\d+$",
+    "css": ".product-bullets h1"
+   },
+   "children_kind": "configurable",
+   "fields": {
+    "name": {
+     "steps": [
+      {
+       "do": "read",
+       "css": ".product-bullets h1"
+      }
+     ],
+     "instructions": "Center column h1 (= red header #catalog-no-head): e.g. \"4\\\" Round Flat\", \"ALURPBM\", \"MF350\".",
+     "verify": "value present and belongs to this product",
+     "pitfalls": [
+      "page header h1 \"PRODUCTS\" is furniture",
+      "on code-named pages the h2 below is the descriptive name"
+     ],
+     "not_available_when": "never seen"
+    },
+    "sku": {
+     "steps": [
+      {
+       "do": "read",
+       "css": ".product-bullets h1, .product-bullets > h2",
+       "extract": "^(?:(?-i:[A-Z]{2,})\\s+(?=(?-i:[A-Z]+[0-9])))?((?-i:[A-Z]*[0-9][A-Z0-9]*)(?:\\s*[,/]\\s*(?-i:[A-Z]*[0-9][A-Z0-9]*))*(?=$|\\s+[A-Za-z])|(?-i:[A-Z]{4,}[A-Z0-9]*)$)"
+      }
+     ],
+     "instructions": "Series/base catalog codes: the center-column h1 when it is a code (ALURPBM, MF350, TRA20 / TRA32), else the h2 under it (\"8011, 8021, 9011, 9021\", \"VF3S\"). First of the two that is a code: a comma/slash list of tokens with a digit (\"8011, 8021\"), a leading code token followed by words (\"MF300 Remodel\" -> MF300), or a lone all-caps token (\"PNHC\"). Orderable codes only in spec-sheet ordering tables; never compose. A code after one leading all-caps word also counts (\"JULIE TRA19B\" -> TRA19B, \"VAV VF150 Series Downlight\" -> VF150; lighting 2026-12-13).",
+     "verify": "equals the code printed in h1/h2",
+     "pitfalls": [
+      "h2 on code-h1 pages is a description",
+      "EF slot/cove pages print no code",
+      "\"TRACK\" (p301 h1) is a word, not a code: extract keeps it (all-caps token)"
+     ],
+     "not_available_when": "EF slot/cove pages, UNIT 1-3, GloFlow, MF6, Patient Exam, 2lt Dual Trims (wildcard codes 80*4): no code in h1/h2"
+    },
+    "description": {
+     "steps": [
+      {
+       "do": "read",
+       "css": ".product-bullets > h2"
+      }
+     ],
+     "instructions": "Short description h2 under the h1 (e.g. \"Large Multiples Recessed\", or the code list on VF downlights).",
+     "verify": "value present and belongs to this product",
+     "pitfalls": [],
+     "not_available_when": "placeholder \"[short_desc]\" on some A/V pages"
+    },
+    "category": {
+     "steps": [
+      {
+       "do": "read",
+       "css": "#family-title"
+      }
+     ],
+     "instructions": "Red header bold family/series text (\"VF100\", \"ALISON Pendant\", \"MULTIFORMS RECESSED\"). No breadcrumb.",
+     "verify": "value present and belongs to this product",
+     "pitfalls": [],
+     "not_available_when": "rare: empty"
+    },
+    "image": {
+     "steps": [
+      {
+       "do": "read",
+       "css": "#image-container img",
+       "attr": "src",
+       "all": true
+      }
+     ],
+     "instructions": "Left column #image-container images (first = primary), /images/products/*.jpg. URL only.",
+     "verify": "value present and belongs to this product",
+     "pitfalls": [
+      "companion thumbnails *.[160x120].jpg are other products",
+      "lf-logo.svg / deltalight.png"
+     ],
+     "not_available_when": "never seen"
+    },
+    "specs": {
+     "steps": [
+      {
+       "do": "read",
+       "css": ".product-bullets > div"
+      }
+     ],
+     "instructions": "Long description under the h2: h3 headings + ul bullets (features, lamp source, finishes).",
+     "verify": "value present and belongs to this product",
+     "pitfalls": [
+      "div.figcaptions are COMPANION PRODUCTS tiles"
+     ],
+     "not_available_when": "never seen"
+    },
+    "spec_sheet": {
+     "steps": [
+      {
+       "do": "read",
+       "css": "#spec-bullets a.resource-link",
+       "attr": "href",
+       "all": true
+      }
+     ],
+     "instructions": "DOWNLOADS > SPECSHEETS (JS-rendered list); /files/specsheets/*.pdf; first = primary; families list trim/trimless/LED/MR16 sheets.",
+     "verify": "value present and belongs to this product",
+     "pitfalls": [
+      "inline attachedFiles JSON holds the same links escaped"
+     ],
+     "not_available_when": "1/108 rendered pages"
+    },
+    "installation": {
+     "steps": [
+      {
+       "do": "read",
+       "css": "#instruction-bullets a.resource-link",
+       "attr": "href",
+       "all": true
+      }
+     ],
+     "instructions": "DOWNLOADS > INSTALLATION; /files/installation/*.pdf.",
+     "verify": "value present and belongs to this product",
+     "pitfalls": [],
+     "not_available_when": "~4%"
+    },
+    "photometry": {
+     "steps": [
+      {
+       "do": "read",
+       "css": "#ies-bullets a.resource-link",
+       "attr": "href",
+       "all": true
+      }
+     ],
+     "instructions": "DOWNLOADS > PHOTOMETRY: IES zip /files/ies/*.zip.",
+     "verify": "value present and belongs to this product",
+     "pitfalls": [],
+     "not_available_when": "~18%"
+    },
+    "certificate": {
+     "steps": [
+      {
+       "do": "read",
+       "css": "#report-bullets a.resource-link",
+       "attr": "href",
+       "all": true
+      }
+     ],
+     "instructions": "DOWNLOADS > REPORTS: LM-79 reports /files/reports/*.pdf.",
+     "verify": "value present and belongs to this product",
+     "pitfalls": [],
+     "not_available_when": "~88%"
+    },
+    "catalog": {
+     "steps": [
+      {
+       "do": "read",
+       "css": "#brochure-bullets a.resource-link",
+       "attr": "href",
+       "all": true
+      }
+     ],
+     "instructions": "DOWNLOADS > BROCHURES.",
+     "verify": "value present and belongs to this product",
+     "pitfalls": [],
+     "not_available_when": "~82%"
+    }
+   }
+  }
+ ]
+}

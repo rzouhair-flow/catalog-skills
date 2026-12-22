@@ -1,0 +1,387 @@
+{
+ "report": {
+  "site": "https://americanglowlighting.com",
+  "pages": 6,
+  "unmatched_pages": [
+   "https://americanglowlighting.com/product/azuria-premium-fire-glass/"
+  ],
+  "variants": {
+   "product": {
+    "pages": 5,
+    "fields": {
+     "sku": "5/5",
+     "name": "5/5",
+     "description": "5/5",
+     "category": "5/5",
+     "image": "5/5",
+     "spec_sheet": "4/5",
+     "installation": "3/5",
+     "catalog": "1/5"
+    }
+   }
+  },
+  "failing": {
+   "product.catalog": [
+    {
+     "page": "https://americanglowlighting.com/product/the-apollo/",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    },
+    {
+     "page": "https://americanglowlighting.com/product/ventilator-aluminum/",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    },
+    {
+     "page": "https://americanglowlighting.com/product/the-colonial/",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    }
+   ],
+   "product.installation": [
+    {
+     "page": "https://americanglowlighting.com/product/ventilator-aluminum/",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    },
+    {
+     "page": "https://americanglowlighting.com/product/the-vesuvius-bowl-48/",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    }
+   ],
+   "product.spec_sheet": [
+    {
+     "page": "https://americanglowlighting.com/product/the-vesuvius-bowl-48/",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    }
+   ]
+  },
+  "missing_instructions": [],
+  "html_only": true,
+  "page_and_robots_requests": 0,
+  "stopped": "",
+  "unattempted": 0,
+  "families": {},
+  "parts_with_parent": 0,
+  "spec_sources": {
+   "linked_spec_sheet_unproven": 4,
+   "none": 2
+  }
+ },
+ "results": [
+  {
+   "url": "https://americanglowlighting.com/product/the-apollo/",
+   "variant": "product",
+   "children_kind": null,
+   "fields": {
+    "sku": [
+     "4300"
+    ],
+    "name": [
+     "The Apollo Industrial Outdoor Gas Lantern"
+    ],
+    "description": [
+     "Description Spec Sheet Apollo Lamp Installation Instructions (Item #4300) Introducing the Apollo, a lamp that seamlessly blends classic lines with modern functionality, evoking the character of the industrial outdoor lighting of Victorian streetscapes. Standing at an impressive 36 inches tall, the Apollo is a mid-sized lamp that offers maximum illumination and visibility through its round globe. Constructed with sand cast aluminum, the Apollo is a robust and aesthetically pleasing piece, with the appeal of Victorian-era industrial outdoor lighting, but with modern flare. Its certified valve adds a layer of safety and reliability, making it a wise investment for both commercial and residential spaces. Its blend of traditional design and modern features makes it a unique piece that is sure to become a focal point. Whether you prefer gas or electric illumination, this lamp caters to your preferences, making it a flexible and attractive option. The Apollo is more than just a lamp; it’s a statement of style, a reflection of history, and a symbol of quality craftsmanship. Its large size and versatile design make it a standout piece that can transform any space, connecting the past with the present in a beautiful and functional way. The Apollo lamp brings a Retro-Industrial outdoor lighting character that resonates with the charm of Victorian streets. The Victorian era, known for its ornate designs, intricate patterns, and a blend of beauty with functionality, is vividly recalled in the Apollo’s design. The lamp’s structure and form echo the practicality of Victorian streets, where gas lamps cast a warm, flickering glow, illuminating cobbled pathways and brick-lined alleys. This touch of history, combined with the elegance of modern settings, makes the Apollo a captivating piece that bridges the gap between the past’s rich architectural heritage and today’s contemporary aesthetics. Its ability to reclaim commercial spaces with a nostalgic yet fresh character sets it apart as a lamp that not only lights up a space but also tells a story. Imagine the Apollo gracing your space, casting a bright and inviting glow that enhances the ambiance and adds a touch of sophistication. Experience the Apollo and embrace the charm and character of Victorian industrial outdoor lighting that only a lamp of this caliber can provide."
+    ],
+    "category": [
+     "Lamps",
+     "Signature Lamps",
+     "Midsize Lamps (27-35\" Tall)"
+    ],
+    "image": [
+     "https://cdn11.bigcommerce.com/s-ytjtlhb50u/products/352/images/584/apollo-wall__06407__05265.1729536232.386.513.jpg?c=1"
+    ],
+    "spec_sheet": [
+     "https://americanglowlighting.com/content/pdfs/4300-Apollo-1.pdf"
+    ],
+    "installation": [
+     "https://americanglowlighting.com/content/pdfs/Apollo-Lamp-Installation-Instructions-Item-4300.pdf"
+    ],
+    "catalog": []
+   },
+   "trace": {
+    "sku": [
+     "read ok"
+    ],
+    "name": [
+     "read ok"
+    ],
+    "description": [
+     "read ok"
+    ],
+    "category": [
+     "read ok"
+    ],
+    "image": [
+     "read ok"
+    ],
+    "spec_sheet": [
+     "read ok"
+    ],
+    "installation": [
+     "read ok"
+    ],
+    "catalog": [
+     "read FAIL no matching HTML value"
+    ]
+   },
+   "spec_source": {
+    "source": "linked_spec_sheet_unproven",
+    "url": "https://americanglowlighting.com/content/pdfs/4300-Apollo-1.pdf"
+   }
+  },
+  {
+   "url": "https://americanglowlighting.com/product/ventilator-aluminum/",
+   "variant": "product",
+   "children_kind": null,
+   "fields": {
+    "sku": [
+     "VTA"
+    ],
+    "name": [
+     "Ventilator – Aluminum"
+    ],
+    "description": [
+     "Description Spec Sheet Our ventilators are a perfect way to stylize your gas or electric Boulevard or Victorian lamp. Ventilators are available in natural spun aluminum or powder coated aluminum. Natural spun aluminum 6.25″ W x 9″H Included with the Boulevard and Victorian lamps, or sold separately Available natural and in all finishes"
+    ],
+    "category": [
+     "Accessories & Parts",
+     "Parts",
+     "Side Arms and Ventilators"
+    ],
+    "image": [
+     "https://cdn11.bigcommerce.com/s-ytjtlhb50u/products/347/images/570/12203_GasLightt_6_22_12_113398__18292__65440.1729533740.386.513.jpg?c=1"
+    ],
+    "spec_sheet": [
+     "https://americanglowlighting.com/content/pdfs/3600-4200-Lamp-Accessories.pdf"
+    ],
+    "installation": [],
+    "catalog": []
+   },
+   "trace": {
+    "sku": [
+     "read ok"
+    ],
+    "name": [
+     "read ok"
+    ],
+    "description": [
+     "read ok"
+    ],
+    "category": [
+     "read ok"
+    ],
+    "image": [
+     "read ok"
+    ],
+    "spec_sheet": [
+     "read ok"
+    ],
+    "installation": [
+     "read FAIL no matching HTML value"
+    ],
+    "catalog": [
+     "read FAIL no matching HTML value"
+    ]
+   },
+   "spec_source": {
+    "source": "linked_spec_sheet_unproven",
+    "url": "https://americanglowlighting.com/content/pdfs/3600-4200-Lamp-Accessories.pdf"
+   }
+  },
+  {
+   "url": "https://americanglowlighting.com/product/the-colonial/",
+   "variant": "product",
+   "children_kind": null,
+   "fields": {
+    "sku": [
+     "EPC01"
+    ],
+    "name": [
+     "The Colonial Post"
+    ],
+    "description": [
+     "Description Spec Sheet Colonial Post Anchoring Instructions (Model EPC01) The Colonial Post Series Our Colonial Post is a highly flexible design that can be used with both Residential and Estate Series Lamps. It is designed for bolt down installation and includes an anchoring kit and template (and reducing collar, when necessary). Cast aluminum base dimensions: 11\" W x 32.75\" H. Bolt down installation Cast aluminum construction 3\", 3.5\", or 4\" outside diameter Smooth or Fluted body type Available in all finishes; please specify when ordering Anchoring hardware and template included 3.5\" and 4\" outside diameter posts include reducing collar Cast Aluminum Ladder Rest options available All Colonial posts will ship via freight."
+    ],
+    "category": [
+     "Posts & Mounts",
+     "Posts"
+    ],
+    "image": [
+     "https://cdn11.bigcommerce.com/s-ytjtlhb50u/products/258/images/459/The_Colonial_1200x1200__48985__93511.1729273213.386.513.jpg?c=1"
+    ],
+    "spec_sheet": [
+     "https://americanglowlighting.com/content/pdfs/Colonial.pdf"
+    ],
+    "installation": [
+     "https://americanglowlighting.com/content/pdfs/Colonial-Post-Anchoring-Instructions.pdf"
+    ],
+    "catalog": []
+   },
+   "trace": {
+    "sku": [
+     "read ok"
+    ],
+    "name": [
+     "read ok"
+    ],
+    "description": [
+     "read ok"
+    ],
+    "category": [
+     "read ok"
+    ],
+    "image": [
+     "read ok"
+    ],
+    "spec_sheet": [
+     "read ok"
+    ],
+    "installation": [
+     "read ok"
+    ],
+    "catalog": [
+     "read FAIL no matching HTML value"
+    ]
+   },
+   "spec_source": {
+    "source": "linked_spec_sheet_unproven",
+    "url": "https://americanglowlighting.com/content/pdfs/Colonial.pdf"
+   }
+  },
+  {
+   "url": "https://americanglowlighting.com/product/the-vesuvius-bowl-48/",
+   "variant": "product",
+   "children_kind": null,
+   "fields": {
+    "sku": [
+     "FB116-48"
+    ],
+    "name": [
+     "The Vesuvius Bowl - 48\""
+    ],
+    "description": [
+     "Description Fire Bowls & Tables Brochure The Vesuvius is constructed from Glass Fiber Reinforced Concrete (GFRC) and available: For use with natural gas or liquid propane In four sizes (30″, 36″, 42″ and 48″ OD) With lava rock, lava stone or fire glass; upcharges apply In a variety of finishes All bowl kits include pan, burner, AWEIS and safety backup valve."
+    ],
+    "category": [
+     "Fire Bowls & Tables",
+     "All Fire Bowls",
+     "The Vesuvius - 4 Sizes Available"
+    ],
+    "image": [
+     "https://cdn11.bigcommerce.com/s-ytjtlhb50u/products/468/images/758/The_Vesuvius_Bowl_48__95831__53409.1729626828.386.513.jpg?c=1"
+    ],
+    "spec_sheet": [],
+    "installation": [],
+    "catalog": [
+     "https://example.invalid/document"
+    ]
+   },
+   "trace": {
+    "sku": [
+     "read ok"
+    ],
+    "name": [
+     "read ok"
+    ],
+    "description": [
+     "read ok"
+    ],
+    "category": [
+     "read ok"
+    ],
+    "image": [
+     "read ok"
+    ],
+    "spec_sheet": [
+     "read FAIL no matching HTML value"
+    ],
+    "installation": [
+     "read FAIL no matching HTML value"
+    ],
+    "catalog": [
+     "read ok"
+    ]
+   }
+  },
+  {
+   "url": "https://americanglowlighting.com/product/azuria-premium-fire-glass/",
+   "variant": null,
+   "fields": {},
+   "http_status": 200,
+   "trace": {
+    "page": [
+     "http 200"
+    ]
+   }
+  },
+  {
+   "url": "https://americanglowlighting.com/product/the-adams/",
+   "variant": "product",
+   "children_kind": null,
+   "fields": {
+    "sku": [
+     "EP023"
+    ],
+    "name": [
+     "The Adams Post - 3\" Outside Diameter"
+    ],
+    "description": [
+     "Description Spec Sheet Adams Post Burial Instructions (Model EP023) The Ashlawn Post Series The Adams Post from our Ashlawn Series is designed for burial installation, includes a 3\" outside diameter extruded post and is recommended for use with Estate Series Lamps. Cast aluminum base dimensions: 9.5\" W x 74.75\" H. Burial installation Cast aluminum construction 3\" outside diameter Smooth or Fluted body type Available in all finishes; please specify when ordering Cast Aluminum Ladder Rest options available Please note: The post length you specify will be the total length of the post, NOT the height of the post out of the ground. All posts 9' and longer will ship via freight."
+    ],
+    "category": [
+     "Posts & Mounts",
+     "Posts"
+    ],
+    "image": [
+     "https://cdn11.bigcommerce.com/s-ytjtlhb50u/products/253/images/454/The_Adams_1200x1200__80841__82290.1729271507.386.513.jpg?c=1"
+    ],
+    "spec_sheet": [
+     "https://americanglowlighting.com/content/pdfs/Ashlawn-Series.pdf"
+    ],
+    "installation": [
+     "https://americanglowlighting.com/content/pdfs/Adams-Post-Burial-Instructions.pdf"
+    ],
+    "catalog": []
+   },
+   "trace": {
+    "sku": [
+     "read ok"
+    ],
+    "name": [
+     "read ok"
+    ],
+    "description": [
+     "read ok"
+    ],
+    "category": [
+     "read ok"
+    ],
+    "image": [
+     "read ok"
+    ],
+    "spec_sheet": [
+     "read ok"
+    ],
+    "installation": [
+     "read ok"
+    ],
+    "catalog": [
+     "read FAIL no matching HTML value"
+    ]
+   },
+   "spec_source": {
+    "source": "linked_spec_sheet_unproven",
+    "url": "https://americanglowlighting.com/content/pdfs/Ashlawn-Series.pdf"
+   }
+  }
+ ]
+}

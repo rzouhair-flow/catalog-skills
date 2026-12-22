@@ -1,0 +1,159 @@
+{
+ "site": "https://www.mulelighting.com",
+ "learned": "2026-12-11, mule ICM agent (sample gap-fill), plain HTTP rung 1, shape after manningltg.com playbook. Walk-through of cached HTML: mrdr-radius-series, amer-n4el, hpem-series, emled-series-eld, mx-series, nywlx, plus the 30-page survey sample.",
+ "navigation": {
+  "start": [
+   "https://www.mulelighting.com/"
+  ],
+  "product_links": {
+   "do": "read",
+   "css": "a[href*='/product-category/']",
+   "attr": "href",
+   "all": true
+  },
+  "instructions": "Home menu/footer link 33 /product-category/<slug>/ listings (no pagers); each lists its products as /mule_products/<slug>/ links (229 unique, = WP core wp-sitemap-posts-mule_products-1.xml). Legacy /sitemap.xml is a stale 2019 list. Slashless /mule_products/<slug> 301s to the slash form.",
+  "not_products": [
+   "/product-category/",
+   "/wp-content/uploads/",
+   "/resources/"
+  ]
+ },
+ "variants": [
+  {
+   "name": "series",
+   "match": {
+    "css": "h4.xxxlarge"
+   },
+   "fields": {
+    "sku": {
+     "steps": [
+      {
+       "do": "read",
+       "css": "h4.xxxlarge"
+      }
+     ],
+     "sku_kind": "series",
+     "instructions": "Title block above the photo (h4.xxxlarge, the page heading; there is no h1). It prints the series code (e.g. 'BLEMSLP-CP', 'NYC-900', 'AMER-SEL') or a series name ('MX Series', 'EMLED Series – ELD'). No orderable part code is printed on the page; full codes are built in the spec sheet ordering grid: never build them.",
+     "verify": "equals the heading and the <title> before ' | Mule Lighting'",
+     "pitfalls": [
+      "series names with 'Series' are not codes; keep as printed",
+      "amer-n4el/ heading reads AMER-AEX: the site's own heading"
+     ],
+     "not_available_when": "never seen"
+    },
+    "name": {
+     "steps": [
+      {
+       "do": "read",
+       "css": "h4.xxxlarge"
+      }
+     ],
+     "instructions": "Same heading as sku (h4.xxxlarge); also the <title> before ' | Mule Lighting' and the photo alt 'Mule Lighting - <name>'.",
+     "verify": "equals the <title> name",
+     "pitfalls": [
+      "no h1 on the page"
+     ],
+     "not_available_when": "never seen"
+    },
+    "description": {
+     "steps": [
+      {
+       "do": "read",
+       "css": "div.col-sm-5 p.medium"
+      }
+     ],
+     "instructions": "Card under heading '<name> Description' (h4.text-green), right of the photo: bold product type line then prose.",
+     "verify": "prose about this product",
+     "pitfalls": [
+      "the same text is repeated in the image modal #caption"
+     ],
+     "not_available_when": "never seen"
+    },
+    "image": {
+     "steps": [
+      {
+       "do": "read",
+       "css": "img#myImg",
+       "attr": "src"
+      }
+     ],
+     "instructions": "Main photo left (img#myImg, alt 'Mule Lighting - <name>'), /wp-content/uploads/... .jpg/.png. Record the src; never download.",
+     "verify": "URL under /wp-content/uploads/ and alt names this product",
+     "pitfalls": [
+      "commented-out gallery <a href='3666, 3666, ...'> holds attachment dumps: ignore",
+      "body background test.mulelighting.com screenshot and logo are site furniture"
+     ],
+     "not_available_when": "never seen"
+    },
+    "specs": {
+     "steps": [
+      {
+       "do": "read",
+       "css": "div.col-sm-5 p.small"
+      }
+     ],
+     "instructions": "Card under heading '<name> Benefits and Features': bullet lines (•) with ratings (input voltage, run time, battery, listings). No label/value table on the site; full ratings are in the spec sheet.",
+     "verify": "bullets about this product",
+     "pitfalls": [
+      "not label/value pairs"
+     ],
+     "not_available_when": "never seen in sample"
+    },
+    "spec_sheet": {
+     "steps": [
+      {
+       "do": "read",
+       "css": "h4:-soup-contains(\"Specification Sheets\") ~ li a[href]",
+       "attr": "href",
+       "all": true
+      }
+     ],
+     "instructions": "Right card 'Downloadable Files', section 'Specification Sheets': one or more links to /wp-content/uploads/.../*.pdf (link text = sheet name, e.g. 'MRDR', 'XPEL-LED Series'). Record hrefs; never open.",
+     "verify": "PDF under /wp-content/uploads/ in the Specification Sheets section",
+     "pitfalls": [
+      "header 'Download E-Guide' BUYERS-GUIDE...pdf is site furniture (every page)"
+     ],
+     "not_available_when": "never seen"
+    },
+    "installation": {
+     "steps": [
+      {
+       "do": "read",
+       "css": "h4:-soup-contains(\"Installation Files\") ~ li a[href]",
+       "attr": "href",
+       "all": true
+      }
+     ],
+     "instructions": "Same card, section 'Installation Files': installation sheet PDFs. Record hrefs.",
+     "verify": "PDF in Installation Files section",
+     "pitfalls": [],
+     "not_available_when": "about 35-40% of pages have no Installation Files section"
+    },
+    "drawing_cad": {
+     "steps": [
+      {
+       "do": "read",
+       "css": "h4:-soup-contains(\"Photometrics\") ~ li a[href]",
+       "attr": "href",
+       "all": true
+      }
+     ],
+     "instructions": "Same card, section 'Photometrics': IES files or *_IES.zip archives. Record hrefs; never download.",
+     "verify": ".ies/.zip in Photometrics section",
+     "pitfalls": [],
+     "not_available_when": "about 60-65% of pages have no Photometrics section"
+    }
+   }
+  }
+ ],
+ "not_published": {
+  "category": "no breadcrumb or category label on product pages; only the /product-category/ listing that links the product",
+  "manual": "none",
+  "certificate": "ETL/UL logos as images only",
+  "sds": "none",
+  "catalog": "BUYERS-GUIDE e-catalog on every page (site furniture)",
+  "lifecycle": "not stated",
+  "children": "no part list on page; orderable codes only in spec sheet ordering grid",
+  "etim": "not on site"
+ }
+}

@@ -1,0 +1,122 @@
+{
+ "site": "https://www.brkelectronics.com",
+ "pages": 4,
+ "unmatched_pages": [],
+ "variants": {
+  "product": {
+   "pages": 4,
+   "fields": {
+    "sku": "4/4",
+    "name": "4/4",
+    "image": "4/4",
+    "specs": "4/4",
+    "spec_sheet": "4/4",
+    "installation": "1/4",
+    "manual": "2/4",
+    "sds": "1/4",
+    "certificate": "0/4",
+    "category": "0/4"
+   }
+  }
+ },
+ "failing": {
+  "product.installation": [
+   {
+    "page": "https://www.brkelectronics.com/products/smco210v-10-year-battery-2-in-1-smoke-carbon-monoxide-alarm-with-voice-alerts",
+    "trace": [
+     "read FAIL no matching HTML value"
+    ]
+   },
+   {
+    "page": "https://www.brkelectronics.com/products/pc1210-brk-low-profile-10-year-tamperproof-sealed-lithium-photoelectric-smoke-co-combo-alarm",
+    "trace": [
+     "read FAIL no matching HTML value"
+    ]
+   },
+   {
+    "page": "https://www.brkelectronics.com/products/fe10gr-rechargeable-garage-fire-extinguisher-ul-rated-10-b-c",
+    "trace": [
+     "read FAIL no matching HTML value"
+    ]
+   }
+  ],
+  "product.sds": [
+   {
+    "page": "https://www.brkelectronics.com/products/smco210v-10-year-battery-2-in-1-smoke-carbon-monoxide-alarm-with-voice-alerts",
+    "trace": [
+     "read FAIL no matching HTML value"
+    ]
+   },
+   {
+    "page": "https://www.brkelectronics.com/products/pc1210-brk-low-profile-10-year-tamperproof-sealed-lithium-photoelectric-smoke-co-combo-alarm",
+    "trace": [
+     "read FAIL no matching HTML value"
+    ]
+   },
+   {
+    "page": "https://www.brkelectronics.com/products/sc6w01a-hardwire-smoke-co-alarm-with-aa-battery-backup",
+    "trace": [
+     "read FAIL no matching HTML value"
+    ]
+   }
+  ],
+  "product.certificate": [
+   {
+    "page": "https://www.brkelectronics.com/products/smco210v-10-year-battery-2-in-1-smoke-carbon-monoxide-alarm-with-voice-alerts",
+    "trace": [
+     "read FAIL no matching HTML value"
+    ]
+   },
+   {
+    "page": "https://www.brkelectronics.com/products/pc1210-brk-low-profile-10-year-tamperproof-sealed-lithium-photoelectric-smoke-co-combo-alarm",
+    "trace": [
+     "read FAIL no matching HTML value"
+    ]
+   },
+   {
+    "page": "https://www.brkelectronics.com/products/fe10gr-rechargeable-garage-fire-extinguisher-ul-rated-10-b-c",
+    "trace": [
+     "read FAIL no matching HTML value"
+    ]
+   }
+  ],
+  "product.category": [
+   {
+    "page": "https://www.brkelectronics.com/products/smco210v-10-year-battery-2-in-1-smoke-carbon-monoxide-alarm-with-voice-alerts",
+    "trace": []
+   },
+   {
+    "page": "https://www.brkelectronics.com/products/pc1210-brk-low-profile-10-year-tamperproof-sealed-lithium-photoelectric-smoke-co-combo-alarm",
+    "trace": []
+   },
+   {
+    "page": "https://www.brkelectronics.com/products/fe10gr-rechargeable-garage-fire-extinguisher-ul-rated-10-b-c",
+    "trace": []
+   }
+  ],
+  "product.manual": [
+   {
+    "page": "https://www.brkelectronics.com/products/pc1210-brk-low-profile-10-year-tamperproof-sealed-lithium-photoelectric-smoke-co-combo-alarm",
+    "trace": [
+     "read FAIL no matching HTML value"
+    ]
+   },
+   {
+    "page": "https://www.brkelectronics.com/products/sc6w01a-hardwire-smoke-co-alarm-with-aa-battery-backup",
+    "trace": [
+     "read FAIL no matching HTML value"
+    ]
+   }
+  ]
+ },
+ "missing_instructions": [],
+ "html_only": true,
+ "page_and_robots_requests": 0,
+ "stopped": "",
+ "unattempted": 0,
+ "families": {},
+ "parts_with_parent": 0,
+ "spec_sources": {
+  "linked_spec_sheet_unproven": 4
+ }
+}

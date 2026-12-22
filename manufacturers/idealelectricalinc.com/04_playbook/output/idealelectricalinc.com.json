@@ -1,0 +1,214 @@
+{
+ "site": "https://idealelectricalinc.com",
+ "learned": "2026-12-20, gapfill-disc-idealelectricalinc.com (Gemini Neon), plain HTTP rung 1 (verified 3/3 identical to Playwright browser rendered DOM), shape after blackjacklighting.com playbook (WooCommerce). WordPress VIP + WooCommerce + 10up/Gutenberg blocks + Aprimo CDN. Walk-through of 6 diverse sample pages (simple + ?sku= variable, with/without Resources/Instructions/SDS/short excerpt) plus the 30-page survey sample. Category listings carry only name, sku and thumbnail (0 product pages skipped).",
+ "navigation": {
+  "start": [
+   "https://idealelectricalinc.com/sitemap_index.xml"
+  ],
+  "product_links": {
+   "do": "read",
+   "css": "loc",
+   "attr": "text",
+   "all": true
+  },
+  "instructions": "sample gap-fill URLs are supplied directly (1,807 /product/<slug>/ and /product/<slug>/?sku=<SKU> URLs). For full-site discovery, Yoast /sitemap_index.xml lists product sitemaps on idealelectricalinc.com (ignore non-US WPML locales /es-419/, /en-ca/, /fr-ca/, /en/, /de/, /fr/ and sibling corporate sitemaps).",
+  "not_products": [
+   "/product-category/",
+   "/resource-center/",
+   "/about-us/",
+   "/contact-us/",
+   "/where-to-buy/",
+   "/es-419/",
+   "/en-ca/",
+   "/fr-ca/",
+   "/en/",
+   "/de/",
+   "/fr/"
+  ]
+ },
+ "variants": [
+  {
+   "name": "product",
+   "match": {
+    "url": "/product/[^/]+/",
+    "css": "h1.wp-block-post-title"
+   },
+   "fields": {
+    "sku": {
+     "steps": [
+      {
+       "do": "read",
+       "css": "span.ps-widget-sku-value"
+      }
+     ],
+     "instructions": "Read the SKU printed under the product summary / option selector: 'SKU: <CODE>' in span.ps-widget-sku-value. On variable /product/<slug>/?sku=<CODE> URLs, server-side PHP pre-selects the matching radio option and writes <CODE> into span.ps-widget-sku-value.",
+     "verify": "exact orderable part number (e.g. 61-737, 35-937, BCS2-5, 36-352); matches ?sku= query param when present; never an underscored parent group slug",
+     "pitfalls": [
+      "JSON-LD Product.sku and dataLayer item_id return the parent group slug (e.g. 9_16_Carbon_Steel_Cable_Staples) on variable ?sku= pages instead of the selected SKU",
+      "Related Products cards below the accordions also contain span.sku elements; read only span.ps-widget-sku-value"
+     ],
+     "not_available_when": "never seen on 30-page sample"
+    },
+    "name": {
+     "steps": [
+      {
+       "do": "read",
+       "css": "h1.wp-block-post-title"
+      }
+     ],
+     "instructions": "Main product heading h1.wp-block-post-title at the top of the right-hand product column.",
+     "verify": "product name matching the last breadcrumb item",
+     "pitfalls": [],
+     "not_available_when": "never seen"
+    },
+    "description": {
+     "steps": [
+      {
+       "do": "read",
+       "css": ".wp-block-accordion-item:has(.wp-block-accordion-heading__toggle-title:-soup-contains(\"Details\")) .wp-block-accordion-panel p, .wp-block-accordion-item:has(.wp-block-accordion-heading__toggle-title:-soup-contains(\"Details\")) .wp-block-accordion-panel li",
+       "all": true
+      }
+     ],
+     "instructions": "Under 'Detailed information', the 'Details' accordion (open by default) holds the full product prose paragraph(s) and feature bullet items (.wp-block-list-item). A shorter tagline also appears in p.wp-block-post-excerpt__excerpt under h1 on 29/30 pages.",
+     "verify": "prose description and feature bullets belonging to this product",
+     "pitfalls": [
+      "p.wp-block-post-excerpt__excerpt is missing on some pages (e.g. line-package-1/?sku=31-480), whereas the Details accordion is 30/30"
+     ],
+     "not_available_when": "never seen"
+    },
+    "category": {
+     "steps": [
+      {
+       "do": "read",
+       "css": "nav.woocommerce-breadcrumb a[href*=\"/product-category/\"]",
+       "all": true
+      }
+     ],
+     "instructions": "Top breadcrumb nav.woocommerce-breadcrumb: take every anchor pointing to /product-category/ (skips Home, Shop, and the unlinked product title).",
+     "verify": "1-3 category levels (e.g. Hand Tools, Fastening Tools & Bits, Precision & Specialty Drivers)",
+     "pitfalls": [],
+     "not_available_when": "never seen"
+    },
+    "image": {
+     "steps": [
+      {
+       "do": "read",
+       "css": ".woocommerce-product-gallery__image a",
+       "attr": "href",
+       "all": true
+      }
+     ],
+     "instructions": "Left-column WooCommerce product gallery (.woocommerce-product-gallery__image a@href): direct 2048px Aprimo CDN URLs (p1.aprimocdn.net/idealindustries/...). Record URLs only; never download.",
+     "verify": "URL on p1.aprimocdn.net/idealindustries/ (product photo, not logo or placeholder)",
+     "pitfalls": [
+      "Site publishes no og:image meta tag; JSON-LD Product.image wraps the same photo behind /image-proxy/...",
+      "Related Products cards contain 600px images; read only .woocommerce-product-gallery__image a"
+     ],
+     "not_available_when": "never seen"
+    },
+    "specs": {
+     "steps": [
+      {
+       "do": "read",
+       "css": "dl.wp-block-tenup-dl .wp-block-tenup-dl-item",
+       "all": true
+      }
+     ],
+     "instructions": "Under 'Key Specifications' and inside the collapsed <details class='wp-block-details'> ('More product specifications'), every specification pair is a div.wp-block-tenup-dl-item containing <dt> (label) and <dd> (value). All pairs are in static server HTML without clicking. On variable ?sku= pages, the selected variant option (e.g. Hole Diameter, Volume, Qty) is also shown in #ps-widget-container (.ps-widget-title + checked radio label).",
+     "verify": "1 to 21 key/value specification items for this product",
+     "pitfalls": [
+      "Products with many specs split them across visible dl.wp-block-tenup-dl blocks and a <details> 'More product specifications' block; both use dl.wp-block-tenup-dl .wp-block-tenup-dl-item"
+     ],
+     "not_available_when": "never seen on 30-page sample"
+    },
+    "spec_sheet": {
+     "steps": [
+      {
+       "do": "read",
+       "css": "p.ideal-product-downloads__section-title:-soup-contains(\"Sell Sheet\") + ul a, p.ideal-product-downloads__section-title:-soup-contains(\"Spec Sheet\") + ul a, p.ideal-product-downloads__section-title:-soup-contains(\"Data Sheet\"):not(:-soup-contains(\"Safety\")) + ul a",
+       "attr": "href",
+       "all": true
+      }
+     ],
+     "instructions": "Under 'Detailed information' -> 'Resources' accordion (present in static HTML without clicking), find the subsection heading p.ideal-product-downloads__section-title containing 'Sell Sheet' (IDEAL's product cut/spec sheet label; also catches 'Spec Sheet' or non-Safety 'Data Sheet' if ever used) and record every <a href> in its immediately following <ul>. Never open/download PDFs.",
+     "verify": "PDF URL on p1.aprimocdn.net/idealindustries/ under Resources -> Sell Sheets (not footer corporate PDFs, not SDS, not Instructions)",
+     "pitfalls": [
+      "IDEAL calls its product sheets 'Sell Sheets' (often *_SS_Original file.pdf); many Sell Sheet titles contain 'Installation' (e.g. 'Lighting Installation Kit – Sell Sheet') and belong here, not in installation",
+      "About 73% of gap products publish no Sell Sheet on the product page (no Resources accordion, or only Catalogs/Charts/SDS)"
+     ],
+     "not_available_when": "product has no Sell Sheet / Spec Sheet subsection under Resources (22/30 on survey sample)"
+    },
+    "installation": {
+     "steps": [
+      {
+       "do": "read",
+       "css": ".wp-block-accordion-item:has(.wp-block-accordion-heading__toggle-title:-soup-contains(\"Instructions\")) .wp-block-accordion-panel a",
+       "attr": "href",
+       "all": true
+      }
+     ],
+     "instructions": "Under 'Detailed information' -> separate 'Instructions' accordion (distinct from 'Resources'), record every <a href> inside its .wp-block-accordion-panel. Record URLs only.",
+     "verify": "instruction PDF URL on p1.aprimocdn.net/idealindustries/",
+     "pitfalls": [
+      "Do not pick Sell Sheets from the Resources accordion whose titles contain the word 'Installation'"
+     ],
+     "not_available_when": "product has no Instructions accordion (27/30 on survey sample)"
+    },
+    "catalog": {
+     "steps": [
+      {
+       "do": "read",
+       "css": "p.ideal-product-downloads__section-title:-soup-contains(\"Catalog\") + ul a, p.ideal-product-downloads__section-title:-soup-contains(\"Chart\") + ul a",
+       "attr": "href",
+       "all": true
+      }
+     ],
+     "instructions": "Under 'Detailed information' -> 'Resources' accordion, subsections 'Catalogs' and 'Charts' (selection guides, cross-reference charts, product-line catalogs): record every <a href> in their immediately following <ul>.",
+     "verify": "PDF URL on p1.aprimocdn.net/idealindustries/ under Resources -> Catalogs or Charts",
+     "pitfalls": [
+      "Some Catalogs links (e.g. Lockout / Tagout Products – Catalog) point at product-line sell sheets filed under Catalogs by IDEAL"
+     ],
+     "not_available_when": "product has no Catalogs or Charts subsection under Resources (25/30 on survey sample)"
+    },
+    "sds": {
+     "steps": [
+      {
+       "do": "read",
+       "css": "p.ideal-product-downloads__section-title:-soup-contains(\"Safety Data Sheet\") + ul a",
+       "attr": "href",
+       "all": true
+      }
+     ],
+     "instructions": "Under 'Detailed information' -> 'Resources' accordion -> subsection 'Safety Data Sheets': record every <a href> in its immediately following <ul>.",
+     "verify": "SDS PDF URL on p1.aprimocdn.net/idealindustries/",
+     "pitfalls": [],
+     "not_available_when": "non-chemical products (29/30 on survey sample)"
+    },
+    "children": {
+     "steps": [
+      {
+       "do": "read",
+       "css": "#ps-widget-quantities input.ps-widget-quantity-input",
+       "attr": "value",
+       "all": true
+      }
+     ],
+     "instructions": "On variable products, #ps-widget-quantities holds radio inputs (input.ps-widget-quantity-input) whose value attribute is each sibling variant SKU (e.g. 36-350..36-366, BCS2-1..BCS2-JR), with option label in matching label[for=<sku>] and axis name in .ps-widget-title.",
+     "verify": "list of sibling orderable SKUs on variable product pages",
+     "pitfalls": [
+      "Simple products have no #ps-widget-quantities fieldset"
+     ],
+     "not_available_when": "simple single-SKU products (17/30 on survey sample)",
+     "children_kind": "variants"
+    }
+   }
+  }
+ ],
+ "not_published": {
+  "etim": "0/30 sample pages + 0/3 browser pages: IDEAL Electrical does not print ETIM class or feature codes on US product pages",
+  "manual": "covered by Instructions accordion (installation field); no separate Manual category",
+  "drawing_cad": "0/30 on sample: no CAD/BIM/Revit links on product pages",
+  "certificate": "0/30 on sample: no downloadable certificate PDFs (certifications mentioned in text/specs only)",
+  "lifecycle": "0/30 on sample: not stated on product pages"
+ }
+}

@@ -1,0 +1,2 @@
+pass flagged: description not published (25/25 description ''), certificate not published (25/25 certifications []); sku hand route `p.mt-3 strong + span` (survey 0/25); spec_sheet 3/25 + installation 2/25 field-exact in __NEXT_DATA__
+rung 3 browser host (fixed proxy): blind check and site_survey check on 20 left to 05's 12 unseen pages. sku differs per page and is the printed code (2-up-light ALIN-2FT-UL-5CCT, 4-way-joiner-black UDL-4XJ-BL, 60d-optic-led-sqm OPTIC-50X26-60D). image og:image = product photo (datocms), not logo.

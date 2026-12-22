@@ -1,0 +1,1 @@
+pass 713/713 urls captured (lead res-000..015 + split-4 + split-5 + hand-offs; fetch, 2 s gap, tabs 2->6, 0 blocks): 425 product URL keys in lighting-results.csv / products.csv / models.csv; 237 family/category/other pages not products; 25 repeat records + 51 redirect aliases merged (Update 2); dupcheck GATE PASS.

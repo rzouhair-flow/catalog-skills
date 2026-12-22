@@ -1,0 +1,998 @@
+{
+ "report": {
+  "site": "https://www.harger.com",
+  "pages": 6,
+  "unmatched_pages": [],
+  "variants": {
+   "family": {
+    "pages": 6,
+    "fields": {
+     "name": "6/6",
+     "sku": "6/6",
+     "children": "6/6",
+     "category": "6/6",
+     "image": "6/6",
+     "description": "4/6",
+     "specs": "6/6",
+     "spec_sheet": "2/6",
+     "drawing_cad": "5/6",
+     "installation": "1/6",
+     "certificate": "0/6",
+     "manual": "0/6",
+     "installation_image": "1/6"
+    }
+   }
+  },
+  "failing": {
+   "family.spec_sheet": [
+    {
+     "page": "https://www.harger.com/product/bent",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    },
+    {
+     "page": "https://www.harger.com/product/copper",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    },
+    {
+     "page": "https://www.harger.com/product/conductor-perpendicular-rail",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    }
+   ],
+   "family.installation": [
+    {
+     "page": "https://www.harger.com/product/bent",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    },
+    {
+     "page": "https://www.harger.com/product/copper",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    },
+    {
+     "page": "https://www.harger.com/product/3rd-rail-lug",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    }
+   ],
+   "family.certificate": [
+    {
+     "page": "https://www.harger.com/product/bent",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    },
+    {
+     "page": "https://www.harger.com/product/copper",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    },
+    {
+     "page": "https://www.harger.com/product/conductor-perpendicular-rail",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    }
+   ],
+   "family.manual": [
+    {
+     "page": "https://www.harger.com/product/bent",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    },
+    {
+     "page": "https://www.harger.com/product/copper",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    },
+    {
+     "page": "https://www.harger.com/product/conductor-perpendicular-rail",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    }
+   ],
+   "family.installation_image": [
+    {
+     "page": "https://www.harger.com/product/bent",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    },
+    {
+     "page": "https://www.harger.com/product/copper",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    },
+    {
+     "page": "https://www.harger.com/product/conductor-perpendicular-rail",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    }
+   ],
+   "family.description": [
+    {
+     "page": "https://www.harger.com/product/conductor-perpendicular-rail",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    },
+    {
+     "page": "https://www.harger.com/product/3rd-rail-lug",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    }
+   ],
+   "family.drawing_cad": [
+    {
+     "page": "https://www.harger.com/product/fbs",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    }
+   ]
+  },
+  "missing_instructions": [],
+  "html_only": true,
+  "page_and_robots_requests": 0,
+  "stopped": "",
+  "unattempted": 0,
+  "families": {
+   "listed": 6
+  },
+  "parts_with_parent": 0,
+  "spec_sources": {
+   "none": 4,
+   "linked_spec_sheet_unproven": 2
+  }
+ },
+ "results": [
+  {
+   "url": "https://www.harger.com/product/bent",
+   "variant": "family",
+   "children_kind": "listed",
+   "fields": {
+    "name": [
+     "Bent"
+    ],
+    "sku": [
+     "BXL141",
+     "BXL141.5",
+     "BXL141.52B",
+     "BXL141.52C",
+     "BXL141.52D",
+     "BXL1412B",
+     "BXL1412C",
+     "BXL1412D",
+     "BXL181",
+     "BXL1812B",
+     "BXL1812C",
+     "BXL1812D",
+     "BXL3161",
+     "BXL31612B",
+     "BXL31612C",
+     "BXL31612D"
+    ],
+    "children": [
+     "BXL141 1/4\" x 1\" 1 1/2\" LE -",
+     "BXL141.5 1/4\" x 1.5\" 1 5/8\" LE -",
+     "BXL141.52B 1/4\" x 1.5\" 2 3/8\" LE 0.75",
+     "BXL141.52C 1/4\" x 1.5\" 2 1/2\" LE 1",
+     "BXL141.52D 1/4\" x 1.5\" 2 1/2\" LE 1.75",
+     "BXL1412B 1/4\" x 1\" 2 3/8\" LE 0.75",
+     "BXL1412C 1/4\" x 1\" 2 1/2\" LE 1",
+     "BXL1412D 1/4\" x 1\" 2 1/2\" LE 1.75",
+     "BXL181 1/8\" x 1\" 1 3/8\" LE -",
+     "BXL1812B 1/8\" x 1\" 2 3/8\" LE 0.75",
+     "BXL1812C 1/8\" x 1\" 2 1/2\" LE 1",
+     "BXL1812D 1/8\" x 1\" 2 1/2\" LE 1.75",
+     "BXL3161 3/16\" x 1\" 1 1/2\" LE -",
+     "BXL31612B 3/16\" x 1\" 2 3/8\" LE 0.75",
+     "BXL31612C 3/16\" x 1\" 2 1/2\" LE 1",
+     "BXL31612D 3/16\" x 1\" 2 1/2\" LE 1.75"
+    ],
+    "category": [
+     "EXOTHERMIC WELDING",
+     "EXOTHERMIC ACCESSORIES",
+     "EXOTHERMIC LUGS"
+    ],
+    "image": [
+     "https://www.harger.com/sites/default/files/styles/mobile_friendly/public/product/BXL31612D.jpg"
+    ],
+    "description": [
+     "Bent tinned copper lugs for exothermic welding For use with LE style molds"
+    ],
+    "specs": [
+     "Product No.",
+     "Lug Size",
+     "No. of Holes",
+     "Hardware Size",
+     "For Mold Type",
+     "O.C. Dim. B/T Holes",
+     "Documents"
+    ],
+    "spec_sheet": [],
+    "drawing_cad": [
+     "https://www.harger.com/download-product-file/BXL141.pdf",
+     "https://www.harger.com/download-product-file/BXL141_5.pdf",
+     "https://www.harger.com/download-product-file/BXL14152B.pdf",
+     "https://www.harger.com/download-product-file/BXL14152C.pdf",
+     "https://www.harger.com/download-product-file/BXL14152D.pdf",
+     "https://www.harger.com/download-product-file/BXL1412B.pdf",
+     "https://www.harger.com/download-product-file/BXL1412D.pdf",
+     "https://www.harger.com/download-product-file/BXL181.pdf",
+     "https://www.harger.com/download-product-file/BXL1812B.pdf",
+     "https://www.harger.com/download-product-file/BXL1812D.pdf",
+     "https://www.harger.com/download-product-file/BXL3161.pdf",
+     "https://www.harger.com/download-product-file/BXL31612B.pdf",
+     "https://www.harger.com/download-product-file/BXL31612C.pdf",
+     "https://www.harger.com/download-product-file/BXL31612D.pdf"
+    ],
+    "installation": [],
+    "certificate": [],
+    "manual": [],
+    "installation_image": []
+   },
+   "trace": {
+    "name": [
+     "read ok"
+    ],
+    "sku": [
+     "read ok"
+    ],
+    "children": [
+     "read ok"
+    ],
+    "category": [
+     "read ok"
+    ],
+    "image": [
+     "read ok"
+    ],
+    "description": [
+     "read ok"
+    ],
+    "specs": [
+     "read ok"
+    ],
+    "spec_sheet": [
+     "read FAIL no matching HTML value"
+    ],
+    "drawing_cad": [
+     "read ok"
+    ],
+    "installation": [
+     "read FAIL no matching HTML value"
+    ],
+    "certificate": [
+     "read FAIL no matching HTML value"
+    ],
+    "manual": [
+     "read FAIL no matching HTML value"
+    ],
+    "installation_image": [
+     "read FAIL no matching HTML value"
+    ]
+   },
+   "family": {
+    "kind": "listed",
+    "children": [
+     {
+      "code": "",
+      "url": "BXL141 1/4\" x 1\" 1 1/2\" LE -"
+     },
+     {
+      "code": "",
+      "url": "BXL141.5 1/4\" x 1.5\" 1 5/8\" LE -"
+     },
+     {
+      "code": "",
+      "url": "BXL141.52B 1/4\" x 1.5\" 2 3/8\" LE 0.75"
+     },
+     {
+      "code": "",
+      "url": "BXL141.52C 1/4\" x 1.5\" 2 1/2\" LE 1"
+     },
+     {
+      "code": "",
+      "url": "BXL141.52D 1/4\" x 1.5\" 2 1/2\" LE 1.75"
+     },
+     {
+      "code": "",
+      "url": "BXL1412B 1/4\" x 1\" 2 3/8\" LE 0.75"
+     },
+     {
+      "code": "",
+      "url": "BXL1412C 1/4\" x 1\" 2 1/2\" LE 1"
+     },
+     {
+      "code": "",
+      "url": "BXL1412D 1/4\" x 1\" 2 1/2\" LE 1.75"
+     },
+     {
+      "code": "",
+      "url": "BXL181 1/8\" x 1\" 1 3/8\" LE -"
+     },
+     {
+      "code": "",
+      "url": "BXL1812B 1/8\" x 1\" 2 3/8\" LE 0.75"
+     },
+     {
+      "code": "",
+      "url": "BXL1812C 1/8\" x 1\" 2 1/2\" LE 1"
+     },
+     {
+      "code": "",
+      "url": "BXL1812D 1/8\" x 1\" 2 1/2\" LE 1.75"
+     },
+     {
+      "code": "",
+      "url": "BXL3161 3/16\" x 1\" 1 1/2\" LE -"
+     },
+     {
+      "code": "",
+      "url": "BXL31612B 3/16\" x 1\" 2 3/8\" LE 0.75"
+     },
+     {
+      "code": "",
+      "url": "BXL31612C 3/16\" x 1\" 2 1/2\" LE 1"
+     },
+     {
+      "code": "",
+      "url": "BXL31612D 3/16\" x 1\" 2 1/2\" LE 1.75"
+     }
+    ]
+   }
+  },
+  {
+   "url": "https://www.harger.com/product/copper",
+   "variant": "family",
+   "children_kind": "listed",
+   "fields": {
+    "name": [
+     "Copper"
+    ],
+    "sku": [
+     "GRC12",
+     "GRC58",
+     "GRCC58",
+     "GRC34",
+     "GRCC34",
+     "GRC1"
+    ],
+    "children": [
+     "GRC12 1/2\" Threaded 0.5 5",
+     "GRC58 5/8\" Threaded 0.5 5",
+     "GRCC58 5/8\" Compression 0.5 5",
+     "GRC34 3/4\" Threaded 0.5 5",
+     "GRCC34 3/4\" Compression 0.5 5",
+     "GRC1 1\" Threaded 1 5"
+    ],
+    "category": [
+     "GROUNDING AND BONDING",
+     "GROUND ELECTRODES AND ACCESSORIES",
+     "GROUND ROD FITTINGS",
+     "GROUND ROD COUPLERS"
+    ],
+    "image": [
+     "https://www.harger.com/sites/default/files/styles/mobile_friendly/public/images/GRC1.jpg"
+    ],
+    "description": [
+     "Threaded and compression type ground rod couplers"
+    ],
+    "specs": [
+     "Product No.",
+     "Ground Rod Size",
+     "Connection Method",
+     "Approx. Each Wt. (lbs.)",
+     "Box Qty.",
+     "Documents",
+     "cULus Listed 467"
+    ],
+    "spec_sheet": [],
+    "drawing_cad": [
+     "https://www.harger.com/download-product-file/GRC12.pdf",
+     "https://www.harger.com/download-product-file/GRC58.pdf",
+     "https://www.harger.com/download-product-file/GRC34.pdf",
+     "https://www.harger.com/download-product-file/GRC1.pdf"
+    ],
+    "installation": [],
+    "certificate": [],
+    "manual": [],
+    "installation_image": []
+   },
+   "trace": {
+    "name": [
+     "read ok"
+    ],
+    "sku": [
+     "read ok"
+    ],
+    "children": [
+     "read ok"
+    ],
+    "category": [
+     "read ok"
+    ],
+    "image": [
+     "read ok"
+    ],
+    "description": [
+     "read ok"
+    ],
+    "specs": [
+     "read ok"
+    ],
+    "spec_sheet": [
+     "read FAIL no matching HTML value"
+    ],
+    "drawing_cad": [
+     "read ok"
+    ],
+    "installation": [
+     "read FAIL no matching HTML value"
+    ],
+    "certificate": [
+     "read FAIL no matching HTML value"
+    ],
+    "manual": [
+     "read FAIL no matching HTML value"
+    ],
+    "installation_image": [
+     "read FAIL no matching HTML value"
+    ]
+   },
+   "family": {
+    "kind": "listed",
+    "children": [
+     {
+      "code": "",
+      "url": "GRC12 1/2\" Threaded 0.5 5"
+     },
+     {
+      "code": "",
+      "url": "GRC58 5/8\" Threaded 0.5 5"
+     },
+     {
+      "code": "",
+      "url": "GRCC58 5/8\" Compression 0.5 5"
+     },
+     {
+      "code": "",
+      "url": "GRC34 3/4\" Threaded 0.5 5"
+     },
+     {
+      "code": "",
+      "url": "GRCC34 3/4\" Compression 0.5 5"
+     },
+     {
+      "code": "",
+      "url": "GRC1 1\" Threaded 1 5"
+     }
+    ]
+   }
+  },
+  {
+   "url": "https://www.harger.com/product/conductor-perpendicular-rail",
+   "variant": "family",
+   "children_kind": "listed",
+   "fields": {
+    "name": [
+     "Conductor Perpendicular to Rail"
+    ],
+    "sku": [
+     "RMHFT1MM85C",
+     "RMHFT1MM85CX"
+    ],
+    "children": [
+     "RMHFT1MM85C 1000 MCM 500R 85# Composite Yes",
+     "RMHFT1MM85CX 1000 MCM 500R 85# Composite No"
+    ],
+    "category": [
+     "EXOTHERMIC WELDING",
+     "RAIL CONNECTIONS",
+     "POWER CONNECTIONS",
+     "POWER FOOT CONNECTIONS"
+    ],
+    "image": [
+     "https://www.harger.com/sites/default/files/styles/mobile_friendly/public/product/RMHFT1MM85CX_Small_0.png"
+    ],
+    "description": [],
+    "specs": [
+     "Product No.",
+     "Conductor Size",
+     "Weld Metal Size",
+     "Rail Size",
+     "Frame Included",
+     "Documents"
+    ],
+    "spec_sheet": [],
+    "drawing_cad": [
+     "https://www.harger.com/download-product-file/RMHFT1MM85C.pdf"
+    ],
+    "installation": [
+     "https://www.harger.com/sites/default/files/resources/SN-1438.pdf"
+    ],
+    "certificate": [],
+    "manual": [],
+    "installation_image": []
+   },
+   "trace": {
+    "name": [
+     "read ok"
+    ],
+    "sku": [
+     "read ok"
+    ],
+    "children": [
+     "read ok"
+    ],
+    "category": [
+     "read ok"
+    ],
+    "image": [
+     "read ok"
+    ],
+    "description": [
+     "read FAIL no matching HTML value"
+    ],
+    "specs": [
+     "read ok"
+    ],
+    "spec_sheet": [
+     "read FAIL no matching HTML value"
+    ],
+    "drawing_cad": [
+     "read ok"
+    ],
+    "installation": [
+     "read ok"
+    ],
+    "certificate": [
+     "read FAIL no matching HTML value"
+    ],
+    "manual": [
+     "read FAIL no matching HTML value"
+    ],
+    "installation_image": [
+     "read FAIL no matching HTML value"
+    ]
+   },
+   "family": {
+    "kind": "listed",
+    "children": [
+     {
+      "code": "",
+      "url": "RMHFT1MM85C 1000 MCM 500R 85# Composite Yes"
+     },
+     {
+      "code": "",
+      "url": "RMHFT1MM85CX 1000 MCM 500R 85# Composite No"
+     }
+    ]
+   }
+  },
+  {
+   "url": "https://www.harger.com/product/3rd-rail-lug",
+   "variant": "family",
+   "children_kind": "listed",
+   "fields": {
+    "name": [
+     "3rd Rail Lug"
+    ],
+    "sku": [
+     "RMLF85C122",
+     "RMLF85C122X"
+    ],
+    "children": [
+     "RMLF85C122 1/2\" x 2\" x 3\" 600R 85# Composite Yes",
+     "RMLF85C122X 1/2\" x 2\" x 3\" 600R 85# Composite No"
+    ],
+    "category": [
+     "EXOTHERMIC WELDING",
+     "RAIL CONNECTIONS",
+     "POWER CONNECTIONS",
+     "POWER FOOT CONNECTIONS"
+    ],
+    "image": [
+     "https://www.harger.com/sites/default/files/styles/mobile_friendly/public/product/35_0.jpg"
+    ],
+    "description": [],
+    "specs": [
+     "Product No.",
+     "Lug Size",
+     "Weld Metal Size",
+     "Rail Size",
+     "Frame Included",
+     "Documents"
+    ],
+    "spec_sheet": [],
+    "drawing_cad": [
+     "https://www.harger.com/download-product-file/RMLF85C122.pdf"
+    ],
+    "installation": [],
+    "certificate": [],
+    "manual": [],
+    "installation_image": [
+     "https://www.harger.com/sites/default/files/THIRD%20RAIL%20POWER%20FEED%20%287%29.jpg"
+    ]
+   },
+   "trace": {
+    "name": [
+     "read ok"
+    ],
+    "sku": [
+     "read ok"
+    ],
+    "children": [
+     "read ok"
+    ],
+    "category": [
+     "read ok"
+    ],
+    "image": [
+     "read ok"
+    ],
+    "description": [
+     "read FAIL no matching HTML value"
+    ],
+    "specs": [
+     "read ok"
+    ],
+    "spec_sheet": [
+     "read FAIL no matching HTML value"
+    ],
+    "drawing_cad": [
+     "read ok"
+    ],
+    "installation": [
+     "read FAIL no matching HTML value"
+    ],
+    "certificate": [
+     "read FAIL no matching HTML value"
+    ],
+    "manual": [
+     "read FAIL no matching HTML value"
+    ],
+    "installation_image": [
+     "read ok"
+    ]
+   },
+   "family": {
+    "kind": "listed",
+    "children": [
+     {
+      "code": "",
+      "url": "RMLF85C122 1/2\" x 2\" x 3\" 600R 85# Composite Yes"
+     },
+     {
+      "code": "",
+      "url": "RMLF85C122X 1/2\" x 2\" x 3\" 600R 85# Composite No"
+     }
+    ]
+   }
+  },
+  {
+   "url": "https://www.harger.com/product/fbs",
+   "variant": "family",
+   "children_kind": "listed",
+   "fields": {
+    "name": [
+     "FBS"
+    ],
+    "sku": [
+     "FBS8RL",
+     "FBS6RL",
+     "FBS4RB",
+     "FBS3RB",
+     "FBS2RB",
+     "FBS1RB",
+     "FBS1/0RB",
+     "FBS2/0RB",
+     "FBS3/0RB",
+     "FBS4/0RB",
+     "FBS35CMRB",
+     "FBS5CMRB"
+    ],
+    "children": [
+     "FBS8RL #8 Ropelay US25 NUWTUBE25 Included",
+     "FBS6RL #6 Ropelay US32 NUWTUBE32 MH1",
+     "FBS4RB #4 Ropelay US45 NUWTUBE45 MH1",
+     "FBS3RB #3 Ropelay US65 NUWTUBE65 MH1",
+     "FBS2RB #2 Ropelay US65 NUWTUBE65 MH1",
+     "FBS1RB #1 Ropelay US90 NUWTUBE90 MH1",
+     "FBS1/0RB 1/0 Ropelay US90 NUWTUBE90 MH1",
+     "FBS2/0RB 2/0 Ropelay US90 NUWTUBE90 MH1",
+     "FBS3/0RB 3/0 Ropelay US115 NUWTUBE115 MH1",
+     "FBS4/0RB 4/0 Ropelay US115 NUWTUBE115 MH1",
+     "FBS35CMRB 350 MCM Ropelay US200 NUWTUBE200 MH1",
+     "FBS5CMRB 500 MCM Ropelay US300 2- NUWTUBE150 MH1"
+    ],
+    "category": [
+     "EXOTHERMIC WELDING",
+     "EXOTHERMIC MOLDS",
+     "CABLE TO CABLE CONNECTIONS"
+    ],
+    "image": [
+     "https://www.harger.com/sites/default/files/styles/mobile_friendly/public/product/FBS_Line.jpg"
+    ],
+    "description": [
+     "FBS Connection Type Exothermic Molds Flexible Butt End Splice of Horizontal Cables"
+    ],
+    "specs": [
+     "Product No.",
+     "Cable Size",
+     "Weld Metal UltraShot",
+     "Weld Metal NUWTUBE",
+     "Mold Handle",
+     "Documents"
+    ],
+    "spec_sheet": [
+     "https://www.harger.com/download-product-file/FBS8RL_TDS_060723.pdf",
+     "https://www.harger.com/download-product-file/FBS4RB_TDS_060723.pdf",
+     "https://www.harger.com/download-product-file/FBS3RB_TDS_060723.pdf",
+     "https://www.harger.com/download-product-file/FBS2RB_TDS_060723.pdf",
+     "https://www.harger.com/download-product-file/FBS1RB_TDS_060723.pdf",
+     "https://www.harger.com/download-product-file/FBS1-0RB_TDS_060723.pdf",
+     "https://www.harger.com/download-product-file/FBS2-0RB_TDS_060723.pdf",
+     "https://www.harger.com/download-product-file/FBS3-0RB_TDS_060723.pdf",
+     "https://www.harger.com/download-product-file/FBS4-0RB_TDS_060723.pdf",
+     "https://www.harger.com/download-product-file/FBS35CMRB_TDS_062124.pdf",
+     "https://www.harger.com/download-product-file/FBS5CMRB_TDS_062124.pdf"
+    ],
+    "drawing_cad": [],
+    "installation": [],
+    "certificate": [],
+    "manual": [],
+    "installation_image": []
+   },
+   "trace": {
+    "name": [
+     "read ok"
+    ],
+    "sku": [
+     "read ok"
+    ],
+    "children": [
+     "read ok"
+    ],
+    "category": [
+     "read ok"
+    ],
+    "image": [
+     "read ok"
+    ],
+    "description": [
+     "read ok"
+    ],
+    "specs": [
+     "read ok"
+    ],
+    "spec_sheet": [
+     "read ok"
+    ],
+    "drawing_cad": [
+     "read FAIL no matching HTML value"
+    ],
+    "installation": [
+     "read FAIL no matching HTML value"
+    ],
+    "certificate": [
+     "read FAIL no matching HTML value"
+    ],
+    "manual": [
+     "read FAIL no matching HTML value"
+    ],
+    "installation_image": [
+     "read FAIL no matching HTML value"
+    ]
+   },
+   "spec_source": {
+    "source": "linked_spec_sheet_unproven",
+    "url": "https://www.harger.com/download-product-file/FBS8RL_TDS_060723.pdf"
+   },
+   "family": {
+    "kind": "listed",
+    "children": [
+     {
+      "code": "",
+      "url": "FBS8RL #8 Ropelay US25 NUWTUBE25 Included"
+     },
+     {
+      "code": "",
+      "url": "FBS6RL #6 Ropelay US32 NUWTUBE32 MH1"
+     },
+     {
+      "code": "",
+      "url": "FBS4RB #4 Ropelay US45 NUWTUBE45 MH1"
+     },
+     {
+      "code": "",
+      "url": "FBS3RB #3 Ropelay US65 NUWTUBE65 MH1"
+     },
+     {
+      "code": "",
+      "url": "FBS2RB #2 Ropelay US65 NUWTUBE65 MH1"
+     },
+     {
+      "code": "",
+      "url": "FBS1RB #1 Ropelay US90 NUWTUBE90 MH1"
+     },
+     {
+      "code": "",
+      "url": "FBS1/0RB 1/0 Ropelay US90 NUWTUBE90 MH1"
+     },
+     {
+      "code": "",
+      "url": "FBS2/0RB 2/0 Ropelay US90 NUWTUBE90 MH1"
+     },
+     {
+      "code": "",
+      "url": "FBS3/0RB 3/0 Ropelay US115 NUWTUBE115 MH1"
+     },
+     {
+      "code": "",
+      "url": "FBS4/0RB 4/0 Ropelay US115 NUWTUBE115 MH1"
+     },
+     {
+      "code": "",
+      "url": "FBS35CMRB 350 MCM Ropelay US200 NUWTUBE200 MH1"
+     },
+     {
+      "code": "",
+      "url": "FBS5CMRB 500 MCM Ropelay US300 2- NUWTUBE150 MH1"
+     }
+    ]
+   }
+  },
+  {
+   "url": "https://www.harger.com/product/theft-deterrent-wire",
+   "variant": "family",
+   "children_kind": "listed",
+   "fields": {
+    "name": [
+     "Theft Deterrent Wire"
+    ],
+    "sku": [
+     "TDW8F-7",
+     "TDW8F-7-100",
+     "TDW8F-7-250",
+     "TDW4F-19",
+     "TDW4F-19-100",
+     "TDW4F-19-250"
+    ],
+    "children": [
+     "TDW8F-7 7 14.18 .9343 Tinned Copper / Tinned Copper-Clad Steel 0.195\" .08 lbs. / ft. -",
+     "TDW8F-7-100 7 14.18 .9343 Tinned Copper / Tinned Copper-Clad Steel 0.195\" 8.1 lbs. / spool 100 ft.",
+     "TDW8F-7-250 7 14.18 .9343 Tinned Copper / Tinned Copper-Clad Steel 0.195\" 20.3 lbs. / spool 250 ft.",
+     "TDW4F-19 19 40.68 .2821 Tinned Copper / Tinned Copper-Clad Steel 0.324\" .23 lbs. / ft. -",
+     "TDW4F-19-100 19 40.68 .2821 Tinned Copper / Tinned Copper-Clad Steel 0.324\" 22.6 lbs. / spool 100 ft.",
+     "TDW4F-19-250 19 40.68 .2821 Tinned Copper / Tinned Copper-Clad Steel 0.324\" 57.5 / spool 250 ft."
+    ],
+    "category": [
+     "GROUNDING AND BONDING",
+     "GROUNDING AND BONDING CONDUCTORS"
+    ],
+    "image": [
+     "https://www.harger.com/sites/default/files/styles/mobile_friendly/public/product/TDW.png"
+    ],
+    "description": [
+     "Harger Theft Deterrent Wire (TDW) conductors consist of combinations of tin-plated copper strands surrounded by galvanically compatible, tin-plated copper-clad steel stranding. Applications include exposed leads for ground electrode systems used in electrical distribution (substations) and wireless cell sites, and anywhere theft is an issue. TDW conductors are difficult to cut using standard hand tools and magnetic which deters copper theft.  They can be bonded to surfaces exothermically or with Harger's tamper-proof flange bonding plates or pipe clamps."
+    ],
+    "specs": [
+     "Product No.",
+     "Strands",
+     "Fusing Current (kA)*",
+     "Resistance (Ω/kFT)",
+     "Material",
+     "Diameter",
+     "Wt. (approx.)",
+     "Length",
+     "Documents",
+     "7 strand conductors consist of 1 tinned copper inner strand and 6 tinned copper-clad outer strands 19 strand conductors consist of 7 tinned copper inner strands and 12 tinned copper-clad outer strands"
+    ],
+    "spec_sheet": [
+     "https://www.harger.com/download-product-file/TDW3PLUS_TDS_07062020.pdf"
+    ],
+    "drawing_cad": [
+     "https://www.harger.com/download-product-file/TDW8F7100.pdf",
+     "https://www.harger.com/download-product-file/TDW8F7250.pdf",
+     "https://www.harger.com/download-product-file/TDW4F19100.pdf"
+    ],
+    "installation": [],
+    "certificate": [],
+    "manual": [],
+    "installation_image": []
+   },
+   "trace": {
+    "name": [
+     "read ok"
+    ],
+    "sku": [
+     "read ok"
+    ],
+    "children": [
+     "read ok"
+    ],
+    "category": [
+     "read ok"
+    ],
+    "image": [
+     "read ok"
+    ],
+    "description": [
+     "read ok"
+    ],
+    "specs": [
+     "read ok"
+    ],
+    "spec_sheet": [
+     "read ok"
+    ],
+    "drawing_cad": [
+     "read ok"
+    ],
+    "installation": [
+     "read FAIL no matching HTML value"
+    ],
+    "certificate": [
+     "read FAIL no matching HTML value"
+    ],
+    "manual": [
+     "read FAIL no matching HTML value"
+    ],
+    "installation_image": [
+     "read FAIL no matching HTML value"
+    ]
+   },
+   "spec_source": {
+    "source": "linked_spec_sheet_unproven",
+    "url": "https://www.harger.com/download-product-file/TDW3PLUS_TDS_07062020.pdf"
+   },
+   "family": {
+    "kind": "listed",
+    "children": [
+     {
+      "code": "",
+      "url": "TDW8F-7 7 14.18 .9343 Tinned Copper / Tinned Copper-Clad Steel 0.195\" .08 lbs. / ft. -"
+     },
+     {
+      "code": "",
+      "url": "TDW8F-7-100 7 14.18 .9343 Tinned Copper / Tinned Copper-Clad Steel 0.195\" 8.1 lbs. / spool 100 ft."
+     },
+     {
+      "code": "",
+      "url": "TDW8F-7-250 7 14.18 .9343 Tinned Copper / Tinned Copper-Clad Steel 0.195\" 20.3 lbs. / spool 250 ft."
+     },
+     {
+      "code": "",
+      "url": "TDW4F-19 19 40.68 .2821 Tinned Copper / Tinned Copper-Clad Steel 0.324\" .23 lbs. / ft. -"
+     },
+     {
+      "code": "",
+      "url": "TDW4F-19-100 19 40.68 .2821 Tinned Copper / Tinned Copper-Clad Steel 0.324\" 22.6 lbs. / spool 100 ft."
+     },
+     {
+      "code": "",
+      "url": "TDW4F-19-250 19 40.68 .2821 Tinned Copper / Tinned Copper-Clad Steel 0.324\" 57.5 / spool 250 ft."
+     }
+    ]
+   }
+  }
+ ]
+}

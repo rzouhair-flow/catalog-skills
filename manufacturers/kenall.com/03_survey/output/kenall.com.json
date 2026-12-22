@@ -1,0 +1,485 @@
+{
+ "site": "https://kenall.com",
+ "surveyed": "2026-12-13",
+ "sample_size": 27,
+ "fetch_failures": {
+  "https://kenall.com/Products/MPH.htm": "not in cache",
+  "https://kenall.com/Products/MSLS.htm": "not in cache",
+  "https://kenall.com/Products/MPCK.htm": "not in cache",
+  "https://kenall.com/Products/TSH8.htm": "not in cache",
+  "https://kenall.com/Products/RHR15.htm": "not in cache",
+  "https://kenall.com/Products/MR17-L.htm": "not in cache",
+  "https://kenall.com/Products/R5.htm": "not in cache",
+  "https://kenall.com/Products/MRIT.htm": "not in cache",
+  "https://kenall.com/Products/MRS4-BIOS.htm": "not in cache",
+  "https://kenall.com/Products/MRFFD.htm": "not in cache",
+  "https://kenall.com/Products/MPWV.htm": "not in cache"
+ },
+ "product_url_marker": "/Products/",
+ "page_kinds": {
+  "product": 27
+ },
+ "not_product_pages": {},
+ "family_pages": {
+  "count": 0,
+  "of": 27,
+  "examples": {}
+ },
+ "page_type": "server_html",
+ "document_sections_seen": [
+  "Technical Specifications",
+  "Downloads",
+  "Product Documentation",
+  "Installation Files",
+  "Additional Resources",
+  "REVIT Files"
+ ],
+ "site_furniture_documents": [
+  "https://kenall.com/Kenall-Files/Product-Files/Revit/REVITS_master.zip"
+ ],
+ "site_furniture_routes": [
+  {
+   "field": "category",
+   "how": "nav[class*=breadcrumb]",
+   "value": "Product Selector / All Products > Product Detail"
+  }
+ ],
+ "fields": {
+  "sku": {
+   "routes": [
+    {
+     "type": "css",
+     "how": "tr row \"Model #\" -> value cell",
+     "proof": "27/27",
+     "status": "proven",
+     "examples": [
+      {
+       "page": "https://kenall.com/Products/MLHA12.htm",
+       "value": "MLHA12"
+      },
+      {
+       "page": "https://kenall.com/Products/BHRT.htm",
+       "value": "BHRT"
+      },
+      {
+       "page": "https://kenall.com/Products/HAFD.htm",
+       "value": "HAFD"
+      }
+     ]
+    }
+   ],
+   "coverage": "27/27",
+   "status": "proven",
+   "browser_instructions": "",
+   "verify": "equals the code printed on the page heading or spec table, not a page id",
+   "pitfalls": [],
+   "not_available_when": ""
+  },
+  "name": {
+   "routes": [
+    {
+     "type": "css",
+     "how": "h1",
+     "proof": "27/27",
+     "status": "proven",
+     "examples": [
+      {
+       "page": "https://kenall.com/Products/MLHA12.htm",
+       "value": "Millenium Stretch"
+      },
+      {
+       "page": "https://kenall.com/Products/BHRT.htm",
+       "value": "MedMaster for Behavioral Health"
+      },
+      {
+       "page": "https://kenall.com/Products/HAFD.htm",
+       "value": "Millenium Flair"
+      }
+     ]
+    }
+   ],
+   "coverage": "27/27",
+   "status": "proven",
+   "browser_instructions": "",
+   "verify": "value present and belongs to this product",
+   "pitfalls": [],
+   "not_available_when": ""
+  },
+  "category": {
+   "routes": [
+    {
+     "type": "css",
+     "how": "nav[class*=breadcrumb]",
+     "proof": "27/27",
+     "status": "site_furniture",
+     "examples": [
+      {
+       "page": "https://kenall.com/Products/MLHA12.htm",
+       "value": "Product Selector / All Products > Product Detail > Millenium Stretch"
+      },
+      {
+       "page": "https://kenall.com/Products/BHRT.htm",
+       "value": "Product Selector / All Products > Product Detail > MedMaster for Behavioral Health"
+      },
+      {
+       "page": "https://kenall.com/Products/HAFD.htm",
+       "value": "Product Selector / All Products > Product Detail > Millenium Flair"
+      }
+     ],
+     "why": "same value on 27/27 products: Product Selector / All Products > Product Detail"
+    }
+   ],
+   "coverage": "0/27",
+   "status": "not_found_on_sample",
+   "browser_instructions": "",
+   "verify": "the page breadcrumb, without Home/Products",
+   "pitfalls": [],
+   "not_available_when": ""
+  },
+  "image": {
+   "routes": [],
+   "coverage": "0/27",
+   "status": "not_found_on_sample",
+   "browser_instructions": "",
+   "verify": "a product photo URL, not a logo or placeholder",
+   "pitfalls": [],
+   "not_available_when": ""
+  },
+  "specs": {
+   "routes": [
+    {
+     "type": "css",
+     "how": "<table> th/td pairs",
+     "proof": "14/27",
+     "status": "partial",
+     "examples": [
+      {
+       "page": "https://kenall.com/Products/MLHA12.htm",
+       "value": "≥5 spec values"
+      },
+      {
+       "page": "https://kenall.com/Products/BHRT.htm",
+       "value": "≥5 spec values"
+      },
+      {
+       "page": "https://kenall.com/Products/MMPCADE.htm",
+       "value": "≥5 spec values"
+      }
+     ]
+    },
+    {
+     "type": "css",
+     "how": "tr.odd (label, value)",
+     "proof": "4/27",
+     "status": "partial",
+     "examples": [
+      {
+       "page": "https://kenall.com/Products/MLHA12.htm",
+       "value": "14 rows"
+      },
+      {
+       "page": "https://kenall.com/Products/BHRT.htm",
+       "value": "10 rows"
+      },
+      {
+       "page": "https://kenall.com/Products/MLHA5-ICT.htm",
+       "value": "13 rows"
+      }
+     ]
+    }
+   ],
+   "coverage": "14/27",
+   "status": "partial",
+   "browser_instructions": "",
+   "verify": "value present and belongs to this product",
+   "pitfalls": [],
+   "not_available_when": ""
+  },
+  "spec_sheet": {
+   "routes": [
+    {
+     "type": "css",
+     "how": "a[href*=\"/SpecificationSheets/\"]",
+     "proof": "27/27",
+     "status": "proven",
+     "examples": [
+      {
+       "page": "https://kenall.com/Products/MLHA12.htm",
+       "value": "https://kenall.com/Kenall-Files/Product-Files/SpecificationSheets/MLHA12.pdf"
+      },
+      {
+       "page": "https://kenall.com/Products/BHRT.htm",
+       "value": "https://kenall.com/Kenall-Files/Product-Files/SpecificationSheets/BHRT.pdf"
+      },
+      {
+       "page": "https://kenall.com/Products/HAFD.htm",
+       "value": "https://kenall.com/Kenall-Files/Product-Files/SpecificationSheets/HAFD.pdf"
+      }
+     ],
+     "label_variants": [
+      "CSEDI_14_22_24-NS-TW.pdf CSEDI_14_22_24-NS-TW.pdf",
+      "CSEDI_14_22_24.pdf CSEDI_14_22_24.pdf",
+      "CSEDI_14_22_24-TW.pdf CSEDI_14_22_24-TW.pdf",
+      "CSEDI_14_22_24-NS.pdf CSEDI_14_22_24-NS.pdf",
+      "MLHA12.pdf MLHA12.pdf"
+     ]
+    }
+   ],
+   "coverage": "27/27",
+   "status": "proven",
+   "browser_instructions": "",
+   "verify": "the PDF prints this product's code on a row with ratings (spec_resolve matcher); a family sheet must list this code",
+   "pitfalls": [],
+   "not_available_when": ""
+  },
+  "installation": {
+   "routes": [
+    {
+     "type": "css",
+     "how": "a[href] under heading \"installation file\"",
+     "proof": "26/27",
+     "status": "proven",
+     "examples": [
+      {
+       "page": "https://kenall.com/Products/MLHA12.htm",
+       "value": "https://kenall.com/Kenall-Files/Product-Files/InstallationInstructions/MLHA_8_12_F-1660_install.pdf"
+      },
+      {
+       "page": "https://kenall.com/Products/BHRT.htm",
+       "value": "https://kenall.com/Kenall-Files/Product-Files/InstallationInstructions/BHRT_F-9458_install.pdf"
+      },
+      {
+       "page": "https://kenall.com/Products/HAFD.htm",
+       "value": "https://kenall.com/Kenall-Files/Product-Files/InstallationInstructions/FLAIR_F-10463_install.pdf"
+      }
+     ],
+     "label_variants": [
+      "SEALED-ENCLOSURE_f-1785_install.pdf SEALED-ENCLOSURE_f-1785_",
+      "DL4_F-9307_install.pdf DL4_F-9307_install.pdf",
+      "MLHA5_MLRS5_F-4215_install.pdf MLHA5_MLRS5_F-4215_install.pd",
+      "InstallFrame_F-3811.pdf InstallFrame_F-3811.pdf",
+      "DOWNLIGHT_F-6400_install.pdf DOWNLIGHT_F-6400_install.pdf"
+     ]
+    }
+   ],
+   "coverage": "26/27",
+   "status": "proven",
+   "browser_instructions": "",
+   "verify": "value present and belongs to this product",
+   "pitfalls": [],
+   "not_available_when": ""
+  },
+  "manual": {
+   "routes": [],
+   "coverage": "0/27",
+   "status": "not_found_on_sample",
+   "browser_instructions": "",
+   "verify": "value present and belongs to this product",
+   "pitfalls": [],
+   "not_available_when": ""
+  },
+  "drawing_cad": {
+   "routes": [
+    {
+     "type": "css",
+     "how": "a[href] under heading \"photometry ie\"",
+     "proof": "23/27",
+     "status": "partial",
+     "examples": [
+      {
+       "page": "https://kenall.com/Products/MLHA12.htm",
+       "value": "https://kenall.com/Kenall-Files/Product-Files/IESData/MLHA12_ies.zip"
+      },
+      {
+       "page": "https://kenall.com/Products/BHRT.htm",
+       "value": "https://kenall.com/Kenall-Files/Product-Files/IESData/BHRT_ies.zip"
+      },
+      {
+       "page": "https://kenall.com/Products/HAFD.htm",
+       "value": "https://kenall.com/Kenall-Files/Product-Files/IESData/HAFD_ies.zip"
+      }
+     ],
+     "label_variants": [
+      "CSEDI_ies.zip CSEDI_ies.zip",
+      "MLHA12_ies.zip MLHA12_ies.zip",
+      "BHRT_ies.zip BHRT_ies.zip",
+      "HAFD_ies.zip HAFD_ies.zip",
+      "MO13-HD_ies.zip MO13-HD_ies.zip"
+     ]
+    },
+    {
+     "type": "css",
+     "how": "a[href] under heading \"revit file\"",
+     "proof": "15/27",
+     "status": "partial",
+     "examples": [
+      {
+       "page": "https://kenall.com/Products/MLHA12.htm",
+       "value": "https://kenall.com/Kenall-Files/Product-Files/Revit/MLHA_rev.zip"
+      },
+      {
+       "page": "https://kenall.com/Products/BHRT.htm",
+       "value": "https://kenall.com/Kenall-Files/Product-Files/Revit/BHRT_rev.zip"
+      },
+      {
+       "page": "https://kenall.com/Products/HAFD.htm",
+       "value": "https://kenall.com/Kenall-Files/Product-Files/Revit/HAFD_rev.zip"
+      }
+     ],
+     "label_variants": [
+      "MLHA_rev.zip MLHA_rev.zip",
+      "CSEDI_rev.zip CSEDI_rev.zip",
+      "BHRT_rev.zip BHRT_rev.zip",
+      "HAFD_rev.zip HAFD_rev.zip",
+      "MO13HD_rev.zip MO13HD_rev.zip"
+     ]
+    }
+   ],
+   "coverage": "23/27",
+   "status": "partial",
+   "browser_instructions": "",
+   "verify": "value present and belongs to this product",
+   "pitfalls": [],
+   "not_available_when": ""
+  },
+  "certificate": {
+   "routes": [
+    {
+     "type": "css",
+     "how": "a[href] document link",
+     "proof": "1/27",
+     "status": "partial",
+     "examples": [
+      {
+       "page": "https://kenall.com/Products/IN9.htm",
+       "value": "https://kenall.com/Kenall-Files/Product-Files/AdditionalResources/Kenall_IN9_warranty.pdf"
+      }
+     ],
+     "label_variants": [
+      "Kenall_IN9_warranty.pdf Kenall_IN9_warranty.pdf"
+     ]
+    }
+   ],
+   "coverage": "1/27",
+   "status": "partial",
+   "browser_instructions": "",
+   "verify": "value present and belongs to this product",
+   "pitfalls": [],
+   "not_available_when": ""
+  },
+  "sds": {
+   "routes": [],
+   "coverage": "0/27",
+   "status": "not_found_on_sample",
+   "browser_instructions": "",
+   "verify": "value present and belongs to this product",
+   "pitfalls": [],
+   "not_available_when": ""
+  },
+  "catalog": {
+   "routes": [
+    {
+     "type": "css",
+     "how": "a[href] document link",
+     "proof": "4/27",
+     "status": "partial",
+     "examples": [
+      {
+       "page": "https://kenall.com/Products/BHRT.htm",
+       "value": "https://kenall.com/Kenall-Files/Product-Files/AdditionalResources/Kenall_iMAGINE_Brochure.pdf"
+      },
+      {
+       "page": "https://kenall.com/Products/MDL6-TW.htm",
+       "value": "https://kenall.com/Kenall-Files/Product-Files/AdditionalResources/Kenall_Downlight_Brochure.pdf"
+      },
+      {
+       "page": "https://kenall.com/Products/CSMRI24.htm",
+       "value": "https://kenall.com/Kenall-Files/Product-Files/AdditionalResources/Kenall_iMAGINE_Brochure.pdf"
+      }
+     ],
+     "label_variants": [
+      "Kenall_iMAGINE_Brochure.pdf Kenall_iMAGINE_Brochure.pdf",
+      "Kenall_Downlight_Brochure.pdf Kenall_Downlight_Brochure.pdf"
+     ]
+    }
+   ],
+   "coverage": "4/27",
+   "status": "partial",
+   "browser_instructions": "",
+   "verify": "value present and belongs to this product",
+   "pitfalls": [],
+   "not_available_when": ""
+  },
+  "lifecycle": {
+   "routes": [],
+   "coverage": "0/27",
+   "status": "not_found_on_sample",
+   "browser_instructions": "",
+   "verify": "value present and belongs to this product",
+   "pitfalls": [],
+   "not_available_when": ""
+  },
+  "children": {
+   "routes": [],
+   "coverage": "0/27",
+   "status": "not_found_on_sample",
+   "browser_instructions": "",
+   "verify": "every child code has its own row/page (family_explode)",
+   "pitfalls": [],
+   "not_available_when": ""
+  },
+  "etim": {
+   "routes": [],
+   "coverage": "0/27",
+   "status": "not_found_on_sample",
+   "browser_instructions": "",
+   "verify": "value present and belongs to this product",
+   "pitfalls": [],
+   "not_available_when": ""
+  }
+ },
+ "rules": [
+  "Never compose or guess a URL: every value comes from a listed route or the browser instructions.",
+  "A route below 90% of the sample is partial: try the next route, then the browser instructions, then record not_available_when."
+ ],
+ "sample_urls": [
+  "https://kenall.com/Products/MLHA12.htm",
+  "https://kenall.com/Products/BHRT.htm",
+  "https://kenall.com/Products/HAFD.htm",
+  "https://kenall.com/Products/MPH.htm",
+  "https://kenall.com/Products/MO13HD.htm",
+  "https://kenall.com/Products/MGT.htm",
+  "https://kenall.com/Products/LTSIU-A1.htm",
+  "https://kenall.com/Products/MMPCADE.htm",
+  "https://kenall.com/Products/MDL6-TW.htm",
+  "https://kenall.com/Products/MSLS.htm",
+  "https://kenall.com/Products/FS824.htm",
+  "https://kenall.com/Products/MPCK.htm",
+  "https://kenall.com/Products/CSMRI24.htm",
+  "https://kenall.com/Products/IN9.htm",
+  "https://kenall.com/Products/TSH8.htm",
+  "https://kenall.com/Products/CSECO.htm",
+  "https://kenall.com/Products/RHR15.htm",
+  "https://kenall.com/Products/HADL4.htm",
+  "https://kenall.com/Products/MR17-L.htm",
+  "https://kenall.com/Products/R5.htm",
+  "https://kenall.com/Products/CSSGI.htm",
+  "https://kenall.com/Products/M4DL4-TW.htm",
+  "https://kenall.com/Products/CSEDI-NS-TW.htm",
+  "https://kenall.com/Products/CDL6-NS.htm",
+  "https://kenall.com/Products/MAERS4.htm",
+  "https://kenall.com/Products/MMAC.htm",
+  "https://kenall.com/Products/MRIT.htm",
+  "https://kenall.com/Products/CSEDI-NS.htm",
+  "https://kenall.com/Products/MDL4.htm",
+  "https://kenall.com/Products/MLHA5-ICT.htm",
+  "https://kenall.com/Products/MLRS5.htm",
+  "https://kenall.com/Products/BHSD.htm",
+  "https://kenall.com/Products/HSESO.htm",
+  "https://kenall.com/Products/MRS4-BIOS.htm",
+  "https://kenall.com/Products/MRFFD.htm",
+  "https://kenall.com/Products/MLHA5V.htm",
+  "https://kenall.com/Products/MAEC.htm",
+  "https://kenall.com/Products/MPWV.htm"
+ ]
+}

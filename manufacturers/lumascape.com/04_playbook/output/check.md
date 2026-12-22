@@ -1,0 +1,1 @@
+pass (playbook = 06_run/output/lighting-capture/capture.js: fetch-based; spec = Data Sheet, install = Install Guide, ies = IES zip, catalog = Product Flyer/brochure, cad = DXF/BIM, cert = compliance marks only (no files: not published), image = hero-* else .product-slider, specs = Features pairs, config = configurator groups)

@@ -1,0 +1,221 @@
+{
+ "site": "https://lsicorp.com",
+ "learned": "2026-12-10, icm lsi agent; shape copied from creelighting.com playbook; HTML walk-through of cached pages advantage-high-bay, 16amp-power-pack, 4-round-straight-steel-direct-burial-pole, 15-16-inch-t-bar-surface-mounting-clip-for-deep-tile, advantage-linear and browser views of commercial-bollard-2, parking-garage-fixture; round 2 after 05 replay: specs adds right-column tiles, spec_sheet adds 'Datasheet' titles (pages from check-12 informed the fix only through their failure trace); lighting 2026-12-13: brochure renamed catalog (+Miscellaneous sell sheets), spec_sheet adds 'Spec Sheet'/'Data Sheet' titles anywhere in #downloads, installation adds Miscellaneous 'Instructions'",
+ "navigation": {
+  "start": [
+   "https://lsicorp.com/lighting/products/lsi/"
+  ],
+  "product_links": {
+   "do": "read",
+   "css": "a[href*='/lighting/product/']",
+   "attr": "href",
+   "all": true
+  },
+  "instructions": "Sitemap (https://lsicorp.com/sitemap.xml) lists only corporate pages. Products are WooCommerce pages /lighting/product/<slug>/. 'All Lighting Products' (/lighting/products/lsi/) lists 229 of them on one page (no pagination); the rest only on category leaf pages from the Products menu (/lighting/products/<outdoor|indoor|emergency-exit|poles-brackets|controls>/<leaf>/, some 3 levels deep, e.g. indoor/commercial-lighting/track/components-accessories/). Parent category pages show only sub-category tiles. Union = 357.",
+  "not_products": [
+   "/lighting/products/",
+   "/lighting/lsi-product-families/",
+   "/lighting/markets/",
+   "/lighting/resources/",
+   "/lighting/news/",
+   "/services-products/"
+  ]
+ },
+ "variants": [
+  {
+   "name": "product",
+   "match": {
+    "css": "h1.product_title"
+   },
+   "children_kind": "configurable",
+   "fields": {
+    "sku": {
+     "steps": [
+      {
+       "do": "read",
+       "css": ".product_meta span.sku"
+      }
+     ],
+     "instructions": "The code printed directly under the page heading (h1), e.g. 'Commercial Bollard' then 'CBR8'. Luminaires: series/family code (AHB, ALN, XPG4); controls and accessories: the full order code (AL-16A-PP, WS-MNT-24V-WH). Keep exactly as printed.",
+     "pitfalls": [
+      "two codes joined by '/' (4RPDB/5RPDB): one page for two products, keep the string, treat as family",
+      "related-product cards at the bottom show 'SKU: <other code>' (rendered): those are other products",
+      "luminaire orderable parts are only in the spec sheet ordering table: never compose them"
+     ]
+    },
+    "name": {
+     "steps": [
+      {
+       "do": "read",
+       "css": "h1.product_title"
+      }
+     ],
+     "instructions": "Page heading (h1) above the code, e.g. 'Advantage Series High Bay'. Not the tab title (adds ' - LSI Lighting' and SEO words)."
+    },
+    "description": {
+     "steps": [
+      {
+       "do": "read",
+       "css": "h1.product_title ~ div.row .col-lg-8 p",
+       "all": true
+      }
+     ],
+     "instructions": "Intro paragraph(s) right under the code, left of 'Quick Actions'. The meta description is a one-sentence version of it.",
+     "pitfalls": [
+      "meta description is missing on some pages (16amp-power-pack) and is a one-line SEO summary"
+     ]
+    },
+    "category": {
+     "steps": [
+      {
+       "do": "read",
+       "css": "nav.woocommerce-breadcrumb a",
+       "all": true
+      }
+     ],
+     "instructions": "Breadcrumb above the heading: 'HOME > <OUTDOOR LIGHTING|INDOOR LIGHTING|...> > <category> > <product>'. Drop HOME and the product itself.",
+     "pitfalls": [
+      "a product can sit in several category menus; the breadcrumb shows one"
+     ]
+    },
+    "image": {
+     "steps": [
+      {
+       "do": "read",
+       "css": ".woocommerce-product-gallery__image a",
+       "attr": "href",
+       "all": true
+      }
+     ],
+     "instructions": "Product photo gallery left of the heading; take each full-size image link (wp-content/uploads/sites/2/...jpg). og:image is the first one.",
+     "pitfalls": [
+      "Additional Options icons (bluetooth.svg, dlc.svg) are badges, not product photos"
+     ]
+    },
+    "specs": {
+     "steps": [
+      {
+       "do": "read",
+       "css": "#features .col-xl-7 li, #features .col-xl-7 p, #features span.numbers, #features span.temps, #features span.sensor",
+       "all": true
+      }
+     ],
+     "instructions": "Section 'Features & Specifications' (tab FEATURES): left column bullet list (luminaires) or paragraphs (controls) plus 'Listings' bullets; right column tiles 'Max Lumens', 'Min Lumens', 'Color Temperatures', 'Sensors' (label = the h5 above each value). Some pages have only the right column (clarity-architectural-led-troffer).",
+     "pitfalls": [
+      "survey route div.mega-right-content is the site's mega menu, not specs",
+      "last bullet is often a 'Complete Warranty Terms' link"
+     ],
+     "not_available_when": "whole section empty on some accessories (bracket-adjustable-slipfitter, advantage-linear left column): not published there"
+    },
+    "lumens": {
+     "steps": [
+      {
+       "do": "read",
+       "css": "#features span.numbers",
+       "all": true
+      }
+     ],
+     "instructions": "Right column of 'Features & Specifications': 'Max Lumens' then 'Min Lumens' numbers (in that order).",
+     "not_available_when": "controls, poles and accessories have no lumen tiles"
+    },
+    "cct": {
+     "steps": [
+      {
+       "do": "read",
+       "css": "#features span.temps",
+       "all": true
+      }
+     ],
+     "instructions": "Right column of 'Features & Specifications': 'Color Temperatures' values (e.g. 4000, 5000).",
+     "not_available_when": "non-luminaire pages"
+    },
+    "spec_sheet": {
+     "steps": [
+      {
+       "do": "read",
+       "css": "#downloads div:has(> h5:-soup-contains('Spec Sheets')) a[href], #downloads a[title*='Datasheet' i], #downloads a[title*='Data Sheet' i], #downloads a[title*='Spec Sheet' i], #downloads a[title*='Specsheet' i], #downloads a[href*='specsheet' i], #downloads a[href*='datasheet' i]",
+       "attr": "href",
+       "all": true
+      }
+     ],
+     "instructions": "Section 'Resources & Downloads' (tab DOWNLOADS): the links listed under the heading 'Spec Sheets'. The product's own sheet is the one whose title holds the page code; the list also holds option sheets (sensors). Also shown as the PDF under 'Quick Actions'.",
+     "pitfalls": [
+      "a[href*='/2/'] (survey) matches every upload: key on the 'Spec Sheets' heading",
+      "accessory pages link the parent's sheet (TBMC -> TR2 spec sheet)",
+      "some controls list their data sheet under 'Brochures' titled '... Datasheet' (emergency-power-control-for-0-10v-dimming): take it as the spec sheet",
+      "lighting 2026-12-13: 9 pages list their only sheet under 'Brochures' titled '... Spec Sheet' / '... Data Sheet' (archer-canopy-lighting, multi-technology-occupancy-sensor): take it as the spec sheet; also 'Specsheet' titles and file names with specsheet/datasheet (mirada-area-light-bracket, b5-to-b3-adapter)"
+     ],
+     "not_available_when": "about 1 in 30 pages has no Spec Sheets list"
+    },
+    "installation": {
+     "steps": [
+      {
+       "do": "read",
+       "css": "#downloads div:has(> h5:-soup-contains('Guides')) a[href], #downloads div:has(> h5:-soup-contains('Miscellaneous')) a[title*='Instructions' i]",
+       "attr": "href",
+       "all": true
+      }
+     ],
+     "instructions": "Section 'Resources & Downloads', heading 'Guides': installation instructions and guides (e.g. 'AHB Installation Guide').",
+     "not_available_when": "about a third of pages have no Guides list",
+     "pitfalls": [
+      "lighting 2026-12-13: a few pages list kit instructions under 'Miscellaneous' (ast, lsi-sfs-surface-mount-awning-soffit-light)"
+     ]
+    },
+    "catalog": {
+     "steps": [
+      {
+       "do": "read",
+       "css": "#downloads div:has(> h5:-soup-contains('Brochures')) a[href]:not([title*='Spec Sheet' i]):not([title*='Data Sheet' i]):not([title*='Datasheet' i]):not([title*='Specsheet' i]):not([href*='specsheet' i]):not([href*='datasheet' i]), #downloads div:has(> h5:-soup-contains('Flyers')) a[href]:not([title*='Spec Sheet' i]):not([title*='Data Sheet' i]):not([title*='Datasheet' i]):not([title*='Specsheet' i]):not([href*='specsheet' i]):not([href*='datasheet' i]), #downloads div:has(> h5:-soup-contains('Miscellaneous')) a[title*='Sell Sheet' i], #downloads div:has(> h5:-soup-contains('Miscellaneous')) a[title*='sellsheet' i], #downloads div:has(> h5:-soup-contains('Miscellaneous')) a[title*='Literature' i]",
+       "attr": "href",
+       "all": true
+      }
+     ],
+     "instructions": "Catalog/brochure literature: Section 'Resources & Downloads', headings 'Brochures' and 'Flyers' (sell sheets, brochures), plus sell sheets/literature under 'Miscellaneous'. Often market-wide (Warehouse_Brochure.pdf). A '... Spec Sheet'/'... Data Sheet' under Brochures is the spec sheet, not a catalog.",
+     "not_available_when": "most pages have neither list",
+     "pitfalls": [
+      "lighting 2026-12-13: field was named 'brochure', so every page counted as catalog-missing; renamed to catalog"
+     ]
+    },
+    "ies": {
+     "steps": [
+      {
+       "do": "read",
+       "css": "#applications a[href*='TDS_IES_Files']:not([href*='LSI_INDUSTRIES_IES_FILES'])",
+       "attr": "href",
+       "all": true
+      }
+     ],
+     "instructions": "Section 'Photometrics & Applications': '<code> Photometric Files' ZIP link (IES). Record the URL, never open it.",
+     "pitfalls": [
+      "LSI_INDUSTRIES_IES_FILES, TDS-Checklist, LSI ROI-Calculators, LED Fixture Images links appear on every page: site furniture"
+     ],
+     "not_available_when": "controls/accessories"
+    },
+    "bim": {
+     "steps": [
+      {
+       "do": "read",
+       "css": "#applications a[href*='bimobject']",
+       "attr": "href",
+       "all": true
+      }
+     ],
+     "instructions": "Section 'Photometrics & Applications': '<code> BIMobject® REVIT® Family' link to productsite.bimobject.com. Ignore the generic 'BIM (REVIT) LIBRARY' button.",
+     "not_available_when": "most non-luminaire pages"
+    },
+    "sensors": {
+     "steps": [
+      {
+       "do": "read",
+       "css": "#features span.sensor",
+       "all": true
+      }
+     ],
+     "instructions": "Right column of 'Features & Specifications', heading 'Sensors': sensor options (e.g. 'External PIR Sensor').",
+     "not_available_when": "no Sensors heading"
+    }
+   }
+  }
+ ]
+}

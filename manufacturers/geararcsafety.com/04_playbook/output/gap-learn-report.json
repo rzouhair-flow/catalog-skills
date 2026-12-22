@@ -1,0 +1,171 @@
+{
+ "site": "https://www.geararcsafety.com",
+ "pages": 8,
+ "unmatched_pages": [],
+ "variants": {
+  "ordering_table_family": {
+   "pages": 6,
+   "fields": {
+    "name": "6/6",
+    "category": "5/6",
+    "sku": "6/6",
+    "children": "6/6",
+    "description": "6/6",
+    "specs": "6/6",
+    "image": "0/6",
+    "image_stylesheet": "6/6",
+    "spec_sheet": "0/6",
+    "install_guide": "0/6",
+    "certificates": "0/6"
+   }
+  },
+  "caption_kit_family": {
+   "pages": 2,
+   "fields": {
+    "name": "2/2",
+    "category": "0/2",
+    "sku": "2/2",
+    "children": "2/2",
+    "description": "2/2",
+    "specs": "2/2",
+    "image": "0/2",
+    "image_stylesheet": "2/2",
+    "spec_sheet": "0/2",
+    "install_guide": "0/2",
+    "certificates": "0/2"
+   }
+  }
+ },
+ "failing": {
+  "ordering_table_family.image": [
+   {
+    "page": "https://www.geararcsafety.com/gear_pubj_004.htm",
+    "trace": []
+   },
+   {
+    "page": "https://www.geararcsafety.com/gear_pubj_009.htm",
+    "trace": []
+   },
+   {
+    "page": "https://www.geararcsafety.com/gear_pubj_010.htm",
+    "trace": []
+   }
+  ],
+  "ordering_table_family.spec_sheet": [
+   {
+    "page": "https://www.geararcsafety.com/gear_pubj_004.htm",
+    "trace": []
+   },
+   {
+    "page": "https://www.geararcsafety.com/gear_pubj_009.htm",
+    "trace": []
+   },
+   {
+    "page": "https://www.geararcsafety.com/gear_pubj_010.htm",
+    "trace": []
+   }
+  ],
+  "ordering_table_family.install_guide": [
+   {
+    "page": "https://www.geararcsafety.com/gear_pubj_004.htm",
+    "trace": []
+   },
+   {
+    "page": "https://www.geararcsafety.com/gear_pubj_009.htm",
+    "trace": []
+   },
+   {
+    "page": "https://www.geararcsafety.com/gear_pubj_010.htm",
+    "trace": []
+   }
+  ],
+  "ordering_table_family.certificates": [
+   {
+    "page": "https://www.geararcsafety.com/gear_pubj_004.htm",
+    "trace": []
+   },
+   {
+    "page": "https://www.geararcsafety.com/gear_pubj_009.htm",
+    "trace": []
+   },
+   {
+    "page": "https://www.geararcsafety.com/gear_pubj_010.htm",
+    "trace": []
+   }
+  ],
+  "ordering_table_family.category": [
+   {
+    "page": "https://www.geararcsafety.com/gear_pubj_023.htm",
+    "trace": [
+     "read ok"
+    ]
+   }
+  ],
+  "caption_kit_family.category": [
+   {
+    "page": "https://www.geararcsafety.com/gear_pubj_042.htm",
+    "trace": [
+     "read ok"
+    ]
+   },
+   {
+    "page": "https://www.geararcsafety.com/gear_pubj_047.htm",
+    "trace": [
+     "read ok"
+    ]
+   }
+  ],
+  "caption_kit_family.image": [
+   {
+    "page": "https://www.geararcsafety.com/gear_pubj_042.htm",
+    "trace": []
+   },
+   {
+    "page": "https://www.geararcsafety.com/gear_pubj_047.htm",
+    "trace": []
+   }
+  ],
+  "caption_kit_family.spec_sheet": [
+   {
+    "page": "https://www.geararcsafety.com/gear_pubj_042.htm",
+    "trace": []
+   },
+   {
+    "page": "https://www.geararcsafety.com/gear_pubj_047.htm",
+    "trace": []
+   }
+  ],
+  "caption_kit_family.install_guide": [
+   {
+    "page": "https://www.geararcsafety.com/gear_pubj_042.htm",
+    "trace": []
+   },
+   {
+    "page": "https://www.geararcsafety.com/gear_pubj_047.htm",
+    "trace": []
+   }
+  ],
+  "caption_kit_family.certificates": [
+   {
+    "page": "https://www.geararcsafety.com/gear_pubj_042.htm",
+    "trace": []
+   },
+   {
+    "page": "https://www.geararcsafety.com/gear_pubj_047.htm",
+    "trace": []
+   }
+  ]
+ },
+ "missing_instructions": [],
+ "html_only": true,
+ "page_and_robots_requests": 0,
+ "stopped": "",
+ "unattempted": 0,
+ "families": {
+  "listed": 8
+ },
+ "parts_with_parent": 0,
+ "spec_sources": {
+  "none": 8
+ }
+}

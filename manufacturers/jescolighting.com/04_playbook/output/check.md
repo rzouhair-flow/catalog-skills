@@ -1,0 +1,1 @@
+pass (playbook = 04_playbook/output/www.jescolighting.com.json: rung 1 plain HTTP --html-only; 5 variants product/overstock_product/multi_component_list/multi_component_specs/family_or_category; 40/40 learned gap-sample matched, missing_instructions=0, check-12=12 unseen held-out URLs, overlap=0)

@@ -1,0 +1,118 @@
+{
+  "site": "https://www.lightlogix.com",
+  "learned": "2026-12-11 sample-icm lightlogix agent: recipe + cached browser pages d-series-flood, exms-c1d2-motion-sensor, emergency-lighting (rung 2: engine client disconnected; pages captured in browser)",
+  "navigation": {
+    "start": [
+      "https://www.lightlogix.com/products-sitemap.xml"
+    ],
+    "product_links": {
+      "do": "read",
+      "css": "loc",
+      "attr": "text",
+      "all": true
+    },
+    "instructions": "Yoast products-sitemap.xml = /products/ listing + 20 /products/<slug>/ pages (listing pages 1-2 link the same 20). /products/certifications/<class>/ are taxonomy listings."
+  },
+  "not_published": {
+    "category": "breadcrumb Home > Products > name; menu groups are certification classes (taxonomy listings), not printed on the product page",
+    "children": "one series per page; order code built from Ordering Information selects (configurable)"
+  },
+  "variants": [
+    {
+      "name": "product",
+      "match": {
+        "url": "/products/[^/]+/$",
+        "css": "h1.page-heading"
+      },
+      "fields": {
+        "name": {
+          "steps": [
+            {
+              "do": "read",
+              "css": "h1.page-heading"
+            }
+          ],
+          "instructions": "Page heading, e.g. 'EXD Series Flood', 'EXMS-IN02-A-B1 Motion Sensor'.",
+          "verify": "product name",
+          "pitfalls": [
+            "motion sensor pages use h1 blocks for spec lines: read h1.page-heading only"
+          ],
+          "not_available_when": "never seen"
+        },
+        "sku": {
+          "sku_kind": "series",
+          "steps": [
+            {
+              "do": "read",
+              "css": "#order_series option",
+              "attr": "value"
+            }
+          ],
+          "instructions": "Ordering Information configurator: Series select (id order_series) option value = series code (EXD, EXES03-C1, EXMS-IN02-A-B1). Other selects (wattage, voltage, CCT, beam, mounting, options) build the order code: configurable, never compose.",
+          "verify": "series code printed in Ordering Information",
+          "pitfalls": [
+            "option text can differ from value (C1D2 MOTION SENSOR vs EXMS-IN02-A-B1): use value"
+          ],
+          "not_available_when": "never seen"
+        },
+        "image": {
+          "steps": [
+            {
+              "do": "read",
+              "css": "meta[property=\"og:image\"]",
+              "attr": "content"
+            }
+          ],
+          "instructions": "og:image = first gallery photo under /wp-content/uploads/. Record URL only.",
+          "verify": "product photo, not logo.svg",
+          "pitfalls": [],
+          "not_available_when": "never seen"
+        },
+        "spec_sheet": {
+          "steps": [
+            {
+              "do": "read",
+              "css": ".product-buttons a[href]",
+              "attr": "href",
+              "all": true,
+              "text": "(?i)specification"
+            }
+          ],
+          "instructions": "Green 'Specification Sheet' button (.product-buttons) under the gallery: PDF under /wp-content/uploads/. Record URL only.",
+          "verify": "PDF named after the series",
+          "pitfalls": [],
+          "not_available_when": "never seen"
+        },
+        "specs": {
+          "steps": [
+            {
+              "do": "read",
+              "css": "h2:-soup-contains(\"Specifications and Features\") + p"
+            }
+          ],
+          "instructions": "Paragraph after h2 'Specifications and Features' (lines split by br).",
+          "verify": "spec lines (voltage, wattage, CCT)",
+          "pitfalls": [
+            "some pages put the lines in h1/ul blocks after the h2: partial"
+          ],
+          "not_available_when": "pages whose spec lines are not a single p after the h2"
+        },
+        "photometry": {
+          "steps": [
+            {
+              "do": "read",
+              "css": ".product-buttons a[href]",
+              "attr": "href",
+              "text": "(?i)\\bIES\\b",
+              "all": true
+            }
+          ],
+          "instructions": "Second button \"IES Files\" (ZIP) on 4/20 high-ambient pages. Record URL only.",
+          "verify": "IES zip",
+          "pitfalls": [],
+          "not_available_when": "16/20 pages have no IES button"
+        }
+      }
+    }
+  ]
+}

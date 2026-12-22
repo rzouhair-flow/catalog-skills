@@ -1,0 +1,724 @@
+{
+ "site": "https://www.nvent.com",
+ "learned": "2026-12-10, explorer walk-through (Caddy SP612AS08, Hoffman QLine kit + XD enclosure, Schroff PDU, Erico rail, Lenton A12, Eriflex DMH)",
+ "navigation": {
+  "start": [
+   "https://www.nvent.com/en-us"
+  ],
+  "product_links": {
+   "do": "read",
+   "css": "a[href*='/products/']",
+   "attr": "href",
+   "all": true
+  },
+  "instructions": "Open the brand page (e.g. nVent HOFFMAN, CADDY, ERICO, SCHROFF, LENTON, ERIFLEX) from the site's 'Products' menu or the brand home under /en-us/<brand>; categories open listing pages of product cards; each card links to /en-us/<brand>/products/<slug>. Follow card links only; never type or compose a slug (the slug is not the catalog number). Lists load more on scroll or paginate. A card may lead to a family page (parts table) whose rows link to single parts. Ignore resource-library, industrial-automation, e-mobility and partner-login pages, and the language/region picker.",
+  "not_products": [
+   "/resource-library",
+   "/nvent-partner-login",
+   "/industrial-automation",
+   "/e-mobility"
+  ]
+ },
+ "variants": [
+  {
+   "name": "family",
+   "match": {
+    "css": "spec-table[data-grid-type='standard']"
+   },
+   "fields": {
+    "name": {
+     "steps": [
+      {
+       "do": "read",
+       "css": "h1"
+      }
+     ],
+     "instructions": "Page heading (h1), top of the page beside the product photo. For single parts it is the product description; the catalog code is separate under it ('Catalog#: ...'). Ignore the browser tab title ('... | nVent CADDY'). On a family page it names the range, not one code.",
+     "pitfalls": [
+      "page has one h1; footer headings are h2/h3"
+     ]
+    },
+    "category": {
+     "steps": [
+      {
+       "do": "read",
+       "css": "ol.breadcrumb li.breadcrumb__item",
+       "all": true
+      }
+     ],
+     "instructions": "Breadcrumb line under the site header: 'Home > ... > <category> > <product name>'. The '...' collapses middle levels (click is not needed; the hidden levels are in the page). Drop 'Home', '...', and the last item (the product itself).",
+     "pitfalls": [
+      "Home and '...' items are returned; strip them",
+      "Some products only show 'Home > <product>': no category published"
+     ],
+     "not_available_when": "breadcrumb is only 'Home > <product name>' (seen on some Schroff pages)"
+    },
+    "image": {
+     "steps": [
+      {
+       "do": "read",
+       "css": "meta[property='og:image']",
+       "attr": "content"
+      }
+     ],
+     "instructions": "Main product photo at the left of the heading ('Click image to expand'). The og:image meta tag holds its URL (a social_sharing .webp rendition on nvent.com/sites/default/files/styles/social_sharing/...). Ignore logos and footer icons.",
+     "pitfalls": [
+      "social_sharing rendition is smaller than the zoom image; acceptable",
+      "may be a generic brand image when the product has no photo"
+     ]
+    },
+    "spec_sheet": {
+     "steps": [
+      {
+       "do": "read",
+       "css": "#product-resources a[href*='/original/'][href*='asset_type=Data']",
+       "attr": "href",
+       "all": true
+      }
+     ],
+     "instructions": "Section 'Resources' (below Details), sub-heading 'Data Sheet'. Take links in that group; they are nvent.widen.net PDFs. Title is often the spec/data sheet name or a brand-wide brochure-like sheet. Verify the PDF names this product code before trusting it.",
+     "pitfalls": [
+      "a Data Sheet can be family-wide or brand-wide (e.g. 'nVent CADDY Prefabricated and Custom Solutions')"
+     ],
+     "not_available_when": "no 'Data Sheet' heading under Resources (about two thirds of products)"
+    },
+    "installation": {
+     "steps": [
+      {
+       "do": "read",
+       "css": "#product-resources a[href*='/original/'][href*='asset_type=Installation']",
+       "attr": "href",
+       "all": true
+      }
+     ],
+     "instructions": "Section 'Resources', sub-heading 'Installation Manual / Instruction Sheet'. Take every PDF link in that group (instruction sheets, quick-start guides, user manuals).",
+     "pitfalls": [
+      "Can include a 'User Guide' link that is a web page, not a PDF"
+     ],
+     "not_available_when": "no 'Installation Manual / Instruction Sheet' heading"
+    },
+    "manual": {
+     "steps": [
+      {
+       "do": "read",
+       "css": "#product-resources a[href*='/original/'][href*='asset_type=Technical']",
+       "attr": "href",
+       "all": true
+      }
+     ],
+     "instructions": "Section 'Resources', sub-heading 'Technical Handbook' (design/technical manuals). User manuals and quick-start guides are filed under 'Installation Manual / Instruction Sheet' instead (see installation).",
+     "not_available_when": "no 'Technical Handbook' heading (most products)"
+    },
+    "drawing_cad": {
+     "steps": [
+      {
+       "do": "read",
+       "css": "#product-resources a[href*='/original/'][href*='asset_type=Drawing']",
+       "attr": "href",
+       "all": true
+      }
+     ],
+     "instructions": "Section 'Resources', sub-heading 'Drawing Document' (dimensional drawing PDFs). A separate 'CAD' tab/anchor and a 'CAD Generation' block (3D viewer with Quality/Format download form) exist on some pages: it needs a web form submit, do not use it; record that the CAD generator exists.",
+     "pitfalls": [
+      "'CAD Generation' downloads are generated through a form: not a link"
+     ],
+     "not_available_when": "no 'Drawing Document' heading"
+    },
+    "certificate": {
+     "steps": [
+      {
+       "do": "read",
+       "css": "#product-resources a[href*='/original/'][href*='asset_type=Approval'], #product-resources a[href*='/original/'][href*='asset_type=Certification']",
+       "attr": "href",
+       "all": true
+      }
+     ],
+     "instructions": "Section 'Resources', sub-headings 'Approval Agency Certificate' and 'Certifications'. Take PDF links in those groups (UL/CSA/IAPMO/EU declaration of conformity). Do NOT take the 'Declarations' group (RoHS/REACH/TSCA/Prop 65 etc.): brand-wide on every page.",
+     "pitfalls": [
+      "Declarations group (asset_type=Declaration) is brand-wide boilerplate on every page: excluded"
+     ],
+     "not_available_when": "neither 'Approval Agency Certificate' nor 'Certifications' heading"
+    },
+    "sds": {
+     "steps": [
+      {
+       "do": "read",
+       "css": "#product-resources a[href*='/original/'][href*='asset_type=Safety'], #product-resources a[href*='/original/'][href*='asset_type=SDS']",
+       "attr": "href",
+       "all": true
+      }
+     ],
+     "instructions": "No Safety Data Sheet group has been seen under Resources on any surveyed nVent page. If a sub-heading 'Safety Data Sheet'/'SDS' appears, take its PDF links.",
+     "not_available_when": "always so far: nVent product pages publish no SDS group (0/29 surveyed)"
+    },
+    "catalog": {
+     "steps": [
+      {
+       "do": "read",
+       "css": "#product-resources a[href*='/original/'][href*='asset_type=Catalog']",
+       "attr": "href",
+       "all": true
+      }
+     ],
+     "instructions": "Section 'Resources', sub-heading 'Catalog' (brand or product-line catalogs, PDFs). Brochures and Case Studies are separate groups and are not catalogs.",
+     "pitfalls": [
+      "Catalog PDFs are whole-line, not per part"
+     ],
+     "not_available_when": "no 'Catalog' heading (mostly Eriflex/Caddy lines)"
+    },
+    "children": {
+     "steps": [
+      {
+       "do": "read",
+       "css": "spec-table[data-grid-type='standard']",
+       "attr": "data-row-data",
+       "all": true
+      }
+     ],
+     "instructions": "Section 'Specifications' (or 'Details') shows a parts table, header 'Catalog Number | Article Number | ...' with one row per child (a 'Quick Ship' filter above it). The rows live in the spec-table element's data-row-data JSON; each row's 'sku' field is HTML <a href='/en-us/<brand>/products/<slug>'><span class='product-item-number'>CODE</span></a>: child code = the span text, child link = the href (site-relative; do not add anything). Other row keys are the child's specs. Child pages are single-part pages.",
+     "verify": "child code appears as 'Catalog#' on the child page",
+     "pitfalls": [
+      "data-row-data is JSON-with-HTML: parse then read the anchor",
+      "tables can be 1 row (single-child family) up to 100+ rows",
+      "'Compatible Items'/'Compatible Products' blocks are accessories, not children"
+     ]
+    },
+    "specs": {
+     "steps": [
+      {
+       "do": "read",
+       "css": "spec-table[data-grid-type='standard']",
+       "attr": "data-row-data"
+      }
+     ],
+     "instructions": "Family page: the parts table (see children) carries the shared attributes per child; there is no single product spec list. Record the column headers as the family's spec dimensions.",
+     "pitfalls": [
+      "same data as children"
+     ]
+    }
+   }
+  },
+  {
+   "name": "single_part",
+   "match": {
+    "css": ".product-hero__catalog--number"
+   },
+   "fields": {
+    "sku": {
+     "steps": [
+      {
+       "do": "read",
+       "css": ".product-hero__catalog--number"
+      }
+     ],
+     "instructions": "Under the heading, line 'Catalog#: <code>' (element product-hero__catalog--number holds just the code). Not the URL slug (e.g. slug 'efssp612as08' = code 'SP612AS08').",
+     "verify": "code printed on the page; 'Article Number' in specs is a different id",
+     "pitfalls": [
+      "URL slug differs from catalog code"
+     ]
+    },
+    "name": {
+     "steps": [
+      {
+       "do": "read",
+       "css": "h1"
+      }
+     ],
+     "instructions": "Page heading (h1), top of the page beside the product photo. For single parts it is the product description; the catalog code is separate under it ('Catalog#: ...'). Ignore the browser tab title ('... | nVent CADDY').",
+     "pitfalls": [
+      "page has one h1; footer headings are h2/h3"
+     ]
+    },
+    "category": {
+     "steps": [
+      {
+       "do": "read",
+       "css": "ol.breadcrumb li.breadcrumb__item",
+       "all": true
+      }
+     ],
+     "instructions": "Breadcrumb line under the site header: 'Home > ... > <category> > <product name>'. The '...' collapses middle levels (click is not needed; the hidden levels are in the page). Drop 'Home', '...', and the last item (the product itself).",
+     "pitfalls": [
+      "Home and '...' items are returned; strip them",
+      "Some products only show 'Home > <product>': no category published"
+     ],
+     "not_available_when": "breadcrumb is only 'Home > <product name>' (seen on some Schroff pages)"
+    },
+    "image": {
+     "steps": [
+      {
+       "do": "read",
+       "css": "meta[property='og:image']",
+       "attr": "content"
+      }
+     ],
+     "instructions": "Main product photo at the left of the heading ('Click image to expand'). The og:image meta tag holds its URL (a social_sharing .webp rendition on nvent.com/sites/default/files/styles/social_sharing/...). Ignore logos and footer icons.",
+     "pitfalls": [
+      "social_sharing rendition is smaller than the zoom image; acceptable",
+      "may be a generic brand image when the product has no photo"
+     ]
+    },
+    "spec_sheet": {
+     "steps": [
+      {
+       "do": "read",
+       "css": "#product-resources a[href*='/original/'][href*='asset_type=Data']",
+       "attr": "href",
+       "all": true
+      }
+     ],
+     "instructions": "Section 'Resources' (below Details), sub-heading 'Data Sheet'. Take links in that group; they are nvent.widen.net PDFs. Title is often the spec/data sheet name or a brand-wide brochure-like sheet. Verify the PDF names this product code before trusting it.",
+     "pitfalls": [
+      "a Data Sheet can be family-wide or brand-wide (e.g. 'nVent CADDY Prefabricated and Custom Solutions')"
+     ],
+     "not_available_when": "no 'Data Sheet' heading under Resources (about two thirds of products)"
+    },
+    "installation": {
+     "steps": [
+      {
+       "do": "read",
+       "css": "#product-resources a[href*='/original/'][href*='asset_type=Installation']",
+       "attr": "href",
+       "all": true
+      }
+     ],
+     "instructions": "Section 'Resources', sub-heading 'Installation Manual / Instruction Sheet'. Take every PDF link in that group (instruction sheets, quick-start guides, user manuals).",
+     "pitfalls": [
+      "Can include a 'User Guide' link that is a web page, not a PDF"
+     ],
+     "not_available_when": "no 'Installation Manual / Instruction Sheet' heading"
+    },
+    "manual": {
+     "steps": [
+      {
+       "do": "read",
+       "css": "#product-resources a[href*='/original/'][href*='asset_type=Technical']",
+       "attr": "href",
+       "all": true
+      }
+     ],
+     "instructions": "Section 'Resources', sub-heading 'Technical Handbook' (design/technical manuals). User manuals and quick-start guides are filed under 'Installation Manual / Instruction Sheet' instead (see installation).",
+     "not_available_when": "no 'Technical Handbook' heading (most products)"
+    },
+    "drawing_cad": {
+     "steps": [
+      {
+       "do": "read",
+       "css": "#product-resources a[href*='/original/'][href*='asset_type=Drawing']",
+       "attr": "href",
+       "all": true
+      }
+     ],
+     "instructions": "Section 'Resources', sub-heading 'Drawing Document' (dimensional drawing PDFs). A separate 'CAD' tab/anchor and a 'CAD Generation' block (3D viewer with Quality/Format download form) exist on some pages: it needs a web form submit, do not use it; record that the CAD generator exists.",
+     "pitfalls": [
+      "'CAD Generation' downloads are generated through a form: not a link"
+     ],
+     "not_available_when": "no 'Drawing Document' heading"
+    },
+    "certificate": {
+     "steps": [
+      {
+       "do": "read",
+       "css": "#product-resources a[href*='/original/'][href*='asset_type=Approval'], #product-resources a[href*='/original/'][href*='asset_type=Certification']",
+       "attr": "href",
+       "all": true
+      }
+     ],
+     "instructions": "Section 'Resources', sub-headings 'Approval Agency Certificate' and 'Certifications'. Take PDF links in those groups (UL/CSA/IAPMO/EU declaration of conformity). Do NOT take the 'Declarations' group (RoHS/REACH/TSCA/Prop 65 etc.): brand-wide on every page.",
+     "pitfalls": [
+      "Declarations group (asset_type=Declaration) is brand-wide boilerplate on every page: excluded"
+     ],
+     "not_available_when": "neither 'Approval Agency Certificate' nor 'Certifications' heading"
+    },
+    "sds": {
+     "steps": [
+      {
+       "do": "read",
+       "css": "#product-resources a[href*='/original/'][href*='asset_type=Safety'], #product-resources a[href*='/original/'][href*='asset_type=SDS']",
+       "attr": "href",
+       "all": true
+      }
+     ],
+     "instructions": "No Safety Data Sheet group has been seen under Resources on any surveyed nVent page. If a sub-heading 'Safety Data Sheet'/'SDS' appears, take its PDF links.",
+     "not_available_when": "always so far: nVent product pages publish no SDS group (0/29 surveyed)"
+    },
+    "catalog": {
+     "steps": [
+      {
+       "do": "read",
+       "css": "#product-resources a[href*='/original/'][href*='asset_type=Catalog']",
+       "attr": "href",
+       "all": true
+      }
+     ],
+     "instructions": "Section 'Resources', sub-heading 'Catalog' (brand or product-line catalogs, PDFs). Brochures and Case Studies are separate groups and are not catalogs.",
+     "pitfalls": [
+      "Catalog PDFs are whole-line, not per part"
+     ],
+     "not_available_when": "no 'Catalog' heading (mostly Eriflex/Caddy lines)"
+    },
+    "specs": {
+     "steps": [
+      {
+       "do": "read",
+       "css": "spec-table[data-grid-type='transposed']",
+       "attr": "data-row-data"
+      }
+     ],
+     "instructions": "Section 'Specifications' > 'PRODUCT ATTRIBUTES' (toggle Metric/Imperial, 'Download CSV'): columns Product Attribute | Value. Rows are in the spec-table element's data-row-data attribute, a JSON list [{label,value,measuresys,attributeId}]; parse it, keep metric and imperial rows as labelled.",
+     "pitfalls": [
+      "value is a JSON string: parse it",
+      "imperial and metric rows share one attribute",
+      "'Features' bullets are marketing text, not specs",
+      "li.region-link__item is the language picker, not specs"
+     ]
+    }
+   }
+  },
+  {
+   "name": "single_part_no_catalog_line",
+   "match": {
+    "css": "spec-table[data-grid-type='transposed']"
+   },
+   "fields": {
+    "name": {
+     "steps": [
+      {
+       "do": "read",
+       "css": "h1"
+      }
+     ],
+     "instructions": "Page heading (h1), top of the page beside the product photo. For single parts it is the product description; the catalog code is separate under it ('Catalog#: ...'). Ignore the browser tab title ('... | nVent CADDY').",
+     "pitfalls": [
+      "page has one h1; footer headings are h2/h3"
+     ]
+    },
+    "category": {
+     "steps": [
+      {
+       "do": "read",
+       "css": "ol.breadcrumb li.breadcrumb__item",
+       "all": true
+      }
+     ],
+     "instructions": "Breadcrumb line under the site header: 'Home > ... > <category> > <product name>'. The '...' collapses middle levels (click is not needed; the hidden levels are in the page). Drop 'Home', '...', and the last item (the product itself).",
+     "pitfalls": [
+      "Home and '...' items are returned; strip them",
+      "Some products only show 'Home > <product>': no category published"
+     ],
+     "not_available_when": "breadcrumb is only 'Home > <product name>' (seen on some Schroff pages)"
+    },
+    "image": {
+     "steps": [
+      {
+       "do": "read",
+       "css": "meta[property='og:image']",
+       "attr": "content"
+      }
+     ],
+     "instructions": "Main product photo at the left of the heading ('Click image to expand'). The og:image meta tag holds its URL (a social_sharing .webp rendition on nvent.com/sites/default/files/styles/social_sharing/...). Ignore logos and footer icons.",
+     "pitfalls": [
+      "social_sharing rendition is smaller than the zoom image; acceptable",
+      "may be a generic brand image when the product has no photo"
+     ]
+    },
+    "spec_sheet": {
+     "steps": [
+      {
+       "do": "read",
+       "css": "#product-resources a[href*='/original/'][href*='asset_type=Data']",
+       "attr": "href",
+       "all": true
+      }
+     ],
+     "instructions": "Section 'Resources' (below Details), sub-heading 'Data Sheet'. Take links in that group; they are nvent.widen.net PDFs. Title is often the spec/data sheet name or a brand-wide brochure-like sheet. Verify the PDF names this product code before trusting it.",
+     "pitfalls": [
+      "a Data Sheet can be family-wide or brand-wide (e.g. 'nVent CADDY Prefabricated and Custom Solutions')"
+     ],
+     "not_available_when": "no 'Data Sheet' heading under Resources (about two thirds of products)"
+    },
+    "installation": {
+     "steps": [
+      {
+       "do": "read",
+       "css": "#product-resources a[href*='/original/'][href*='asset_type=Installation']",
+       "attr": "href",
+       "all": true
+      }
+     ],
+     "instructions": "Section 'Resources', sub-heading 'Installation Manual / Instruction Sheet'. Take every PDF link in that group (instruction sheets, quick-start guides, user manuals).",
+     "pitfalls": [
+      "Can include a 'User Guide' link that is a web page, not a PDF"
+     ],
+     "not_available_when": "no 'Installation Manual / Instruction Sheet' heading"
+    },
+    "manual": {
+     "steps": [
+      {
+       "do": "read",
+       "css": "#product-resources a[href*='/original/'][href*='asset_type=Technical']",
+       "attr": "href",
+       "all": true
+      }
+     ],
+     "instructions": "Section 'Resources', sub-heading 'Technical Handbook' (design/technical manuals). User manuals and quick-start guides are filed under 'Installation Manual / Instruction Sheet' instead (see installation).",
+     "not_available_when": "no 'Technical Handbook' heading (most products)"
+    },
+    "drawing_cad": {
+     "steps": [
+      {
+       "do": "read",
+       "css": "#product-resources a[href*='/original/'][href*='asset_type=Drawing']",
+       "attr": "href",
+       "all": true
+      }
+     ],
+     "instructions": "Section 'Resources', sub-heading 'Drawing Document' (dimensional drawing PDFs). A separate 'CAD' tab/anchor and a 'CAD Generation' block (3D viewer with Quality/Format download form) exist on some pages: it needs a web form submit, do not use it; record that the CAD generator exists.",
+     "pitfalls": [
+      "'CAD Generation' downloads are generated through a form: not a link"
+     ],
+     "not_available_when": "no 'Drawing Document' heading"
+    },
+    "certificate": {
+     "steps": [
+      {
+       "do": "read",
+       "css": "#product-resources a[href*='/original/'][href*='asset_type=Approval'], #product-resources a[href*='/original/'][href*='asset_type=Certification']",
+       "attr": "href",
+       "all": true
+      }
+     ],
+     "instructions": "Section 'Resources', sub-headings 'Approval Agency Certificate' and 'Certifications'. Take PDF links in those groups (UL/CSA/IAPMO/EU declaration of conformity). Do NOT take the 'Declarations' group (RoHS/REACH/TSCA/Prop 65 etc.): brand-wide on every page.",
+     "pitfalls": [
+      "Declarations group (asset_type=Declaration) is brand-wide boilerplate on every page: excluded"
+     ],
+     "not_available_when": "neither 'Approval Agency Certificate' nor 'Certifications' heading"
+    },
+    "sds": {
+     "steps": [
+      {
+       "do": "read",
+       "css": "#product-resources a[href*='/original/'][href*='asset_type=Safety'], #product-resources a[href*='/original/'][href*='asset_type=SDS']",
+       "attr": "href",
+       "all": true
+      }
+     ],
+     "instructions": "No Safety Data Sheet group has been seen under Resources on any surveyed nVent page. If a sub-heading 'Safety Data Sheet'/'SDS' appears, take its PDF links.",
+     "not_available_when": "always so far: nVent product pages publish no SDS group (0/29 surveyed)"
+    },
+    "catalog": {
+     "steps": [
+      {
+       "do": "read",
+       "css": "#product-resources a[href*='/original/'][href*='asset_type=Catalog']",
+       "attr": "href",
+       "all": true
+      }
+     ],
+     "instructions": "Section 'Resources', sub-heading 'Catalog' (brand or product-line catalogs, PDFs). Brochures and Case Studies are separate groups and are not catalogs.",
+     "pitfalls": [
+      "Catalog PDFs are whole-line, not per part"
+     ],
+     "not_available_when": "no 'Catalog' heading (mostly Eriflex/Caddy lines)"
+    },
+    "specs": {
+     "steps": [
+      {
+       "do": "read",
+       "css": "spec-table[data-grid-type='transposed']",
+       "attr": "data-row-data"
+      }
+     ],
+     "instructions": "Section 'Specifications' > 'PRODUCT ATTRIBUTES' (toggle Metric/Imperial, 'Download CSV'): columns Product Attribute | Value. Rows are in the spec-table element's data-row-data attribute, a JSON list [{label,value,measuresys,attributeId}]; parse it, keep metric and imperial rows as labelled.",
+     "pitfalls": [
+      "value is a JSON string: parse it",
+      "imperial and metric rows share one attribute",
+      "'Features' bullets are marketing text, not specs",
+      "li.region-link__item is the language picker, not specs"
+     ]
+    }
+   }
+  },
+  {
+   "name": "single_part_ld",
+   "match": {
+    "css": "script[type='application/ld+json']",
+    "text": "\"@type\"\\s*:\\s*\"Product\""
+   },
+   "fields": {
+    "sku": {
+     "steps": [
+      {
+       "do": "read",
+       "css": "script[type='application/ld+json']",
+       "text": "\"@type\"\\s*:\\s*\"Product\"",
+       "attr": "text",
+       "extract": "\"(?:sku|mpn)\"\\s*:\\s*\"([^\"]+)\""
+      }
+     ],
+     "instructions": "Brand pages without the catalog-number line (e.g. CADDY): the part number is the Product sku in the page data; on screen it is in the Specifications/Ordering block.",
+     "pitfalls": [
+      "the URL slug adds a brand prefix (efsvibssm2a400 = VIBSSM2A400): never read the SKU from the URL"
+     ],
+     "not_available_when": ""
+    },
+    "name": {
+     "steps": [
+      {
+       "do": "read",
+       "css": "h1"
+      }
+     ],
+     "instructions": "Page heading (h1), top of the page beside the product photo. For single parts it is the product description; the catalog code is separate under it ('Catalog#: ...'). Ignore the browser tab title ('... | nVent CADDY').",
+     "pitfalls": [
+      "page has one h1; footer headings are h2/h3"
+     ]
+    },
+    "category": {
+     "steps": [
+      {
+       "do": "read",
+       "css": "ol.breadcrumb li.breadcrumb__item",
+       "all": true
+      }
+     ],
+     "instructions": "Breadcrumb line under the site header: 'Home > ... > <category> > <product name>'. The '...' collapses middle levels (click is not needed; the hidden levels are in the page). Drop 'Home', '...', and the last item (the product itself).",
+     "pitfalls": [
+      "Home and '...' items are returned; strip them",
+      "Some products only show 'Home > <product>': no category published"
+     ],
+     "not_available_when": "breadcrumb is only 'Home > <product name>' (seen on some Schroff pages)"
+    },
+    "image": {
+     "steps": [
+      {
+       "do": "read",
+       "css": "meta[property='og:image']",
+       "attr": "content"
+      }
+     ],
+     "instructions": "Main product photo at the left of the heading ('Click image to expand'). The og:image meta tag holds its URL (a social_sharing .webp rendition on nvent.com/sites/default/files/styles/social_sharing/...). Ignore logos and footer icons.",
+     "pitfalls": [
+      "social_sharing rendition is smaller than the zoom image; acceptable",
+      "may be a generic brand image when the product has no photo"
+     ]
+    },
+    "spec_sheet": {
+     "steps": [
+      {
+       "do": "read",
+       "css": "#product-resources a[href*='/original/'][href*='asset_type=Data']",
+       "attr": "href",
+       "all": true
+      }
+     ],
+     "instructions": "Section 'Resources' (below Details), sub-heading 'Data Sheet'. Take links in that group; they are nvent.widen.net PDFs. Title is often the spec/data sheet name or a brand-wide brochure-like sheet. Verify the PDF names this product code before trusting it.",
+     "pitfalls": [
+      "a Data Sheet can be family-wide or brand-wide (e.g. 'nVent CADDY Prefabricated and Custom Solutions')"
+     ],
+     "not_available_when": "no 'Data Sheet' heading under Resources (about two thirds of products)"
+    },
+    "installation": {
+     "steps": [
+      {
+       "do": "read",
+       "css": "#product-resources a[href*='/original/'][href*='asset_type=Installation']",
+       "attr": "href",
+       "all": true
+      }
+     ],
+     "instructions": "Section 'Resources', sub-heading 'Installation Manual / Instruction Sheet'. Take every PDF link in that group (instruction sheets, quick-start guides, user manuals).",
+     "pitfalls": [
+      "Can include a 'User Guide' link that is a web page, not a PDF"
+     ],
+     "not_available_when": "no 'Installation Manual / Instruction Sheet' heading"
+    },
+    "manual": {
+     "steps": [
+      {
+       "do": "read",
+       "css": "#product-resources a[href*='/original/'][href*='asset_type=Technical']",
+       "attr": "href",
+       "all": true
+      }
+     ],
+     "instructions": "Section 'Resources', sub-heading 'Technical Handbook' (design/technical manuals). User manuals and quick-start guides are filed under 'Installation Manual / Instruction Sheet' instead (see installation).",
+     "not_available_when": "no 'Technical Handbook' heading (most products)"
+    },
+    "drawing_cad": {
+     "steps": [
+      {
+       "do": "read",
+       "css": "#product-resources a[href*='/original/'][href*='asset_type=Drawing']",
+       "attr": "href",
+       "all": true
+      }
+     ],
+     "instructions": "Section 'Resources', sub-heading 'Drawing Document' (dimensional drawing PDFs). A separate 'CAD' tab/anchor and a 'CAD Generation' block (3D viewer with Quality/Format download form) exist on some pages: it needs a web form submit, do not use it; record that the CAD generator exists.",
+     "pitfalls": [
+      "'CAD Generation' downloads are generated through a form: not a link"
+     ],
+     "not_available_when": "no 'Drawing Document' heading"
+    },
+    "certificate": {
+     "steps": [
+      {
+       "do": "read",
+       "css": "#product-resources a[href*='/original/'][href*='asset_type=Approval'], #product-resources a[href*='/original/'][href*='asset_type=Certification']",
+       "attr": "href",
+       "all": true
+      }
+     ],
+     "instructions": "Section 'Resources', sub-headings 'Approval Agency Certificate' and 'Certifications'. Take PDF links in those groups (UL/CSA/IAPMO/EU declaration of conformity). Do NOT take the 'Declarations' group (RoHS/REACH/TSCA/Prop 65 etc.): brand-wide on every page.",
+     "pitfalls": [
+      "Declarations group (asset_type=Declaration) is brand-wide boilerplate on every page: excluded"
+     ],
+     "not_available_when": "neither 'Approval Agency Certificate' nor 'Certifications' heading"
+    },
+    "sds": {
+     "steps": [
+      {
+       "do": "read",
+       "css": "#product-resources a[href*='/original/'][href*='asset_type=Safety'], #product-resources a[href*='/original/'][href*='asset_type=SDS']",
+       "attr": "href",
+       "all": true
+      }
+     ],
+     "instructions": "No Safety Data Sheet group has been seen under Resources on any surveyed nVent page. If a sub-heading 'Safety Data Sheet'/'SDS' appears, take its PDF links.",
+     "not_available_when": "always so far: nVent product pages publish no SDS group (0/29 surveyed)"
+    },
+    "catalog": {
+     "steps": [
+      {
+       "do": "read",
+       "css": "#product-resources a[href*='/original/'][href*='asset_type=Catalog']",
+       "attr": "href",
+       "all": true
+      }
+     ],
+     "instructions": "Section 'Resources', sub-heading 'Catalog' (brand or product-line catalogs, PDFs). Brochures and Case Studies are separate groups and are not catalogs.",
+     "pitfalls": [
+      "Catalog PDFs are whole-line, not per part"
+     ],
+     "not_available_when": "no 'Catalog' heading (mostly Eriflex/Caddy lines)"
+    },
+    "specs": {
+     "steps": [
+      {
+       "do": "read",
+       "css": "spec-table[data-grid-type='transposed']",
+       "attr": "data-row-data"
+      }
+     ],
+     "instructions": "Section 'Specifications' > 'PRODUCT ATTRIBUTES' (toggle Metric/Imperial, 'Download CSV'): columns Product Attribute | Value. Rows are in the spec-table element's data-row-data attribute, a JSON list [{label,value,measuresys,attributeId}]; parse it, keep metric and imperial rows as labelled.",
+     "pitfalls": [
+      "value is a JSON string: parse it",
+      "imperial and metric rows share one attribute",
+      "'Features' bullets are marketing text, not specs",
+      "li.region-link__item is the language picker, not specs"
+     ]
+    }
+   }
+  }
+ ]
+}

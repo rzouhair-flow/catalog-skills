@@ -1,0 +1,77 @@
+{
+  "unit": {
+    "id": 1001,
+    "kind": "classify",
+    "tier": "example",
+    "manufacturer": "Leviton",
+    "lease_minutes": 30
+  },
+  "instructions": "Pick one served candidate class_id per cluster or null. Cap confidence at 0.6 for bare part numbers. Provide a one-sentence rationale.",
+  "clusters": [
+    {
+      "cluster_id": 42,
+      "category": "Receptacles",
+      "product_count": 18,
+      "samples": [
+        {"name": "20A 125V Tamper-Resistant Duplex Receptacle White", "sku": "TBR20-W"},
+        {"name": "15A 125V Tamper-Resistant Duplex Receptacle Ivory", "sku": "TBR15-I"}
+      ],
+      "candidates": [
+        "EC000125 Socket outlet [Socket outlets]",
+        "EC000018 Insert/cover for communication technology [Data outlets]",
+        "EC001590 Switch [Switches]"
+      ]
+    },
+    {
+      "cluster_id": 43,
+      "category": "Misc",
+      "product_count": 4,
+      "samples": [
+        {"name": "5362-W", "sku": "5362-W"},
+        {"name": "5362-I", "sku": "5362-I"}
+      ],
+      "candidates": [
+        "EC000125 Socket outlet [Socket outlets]",
+        "EC000018 Insert/cover for communication technology [Data outlets]"
+      ]
+    }
+  ],
+  "response_schema": {
+    "type": "object",
+    "properties": {
+      "decisions": {
+        "type": "array",
+        "items": {
+          "type": "object",
+          "properties": {
+            "cluster_id": {"type": "integer"},
+            "class_id": {"type": ["string", "null"]},
+            "confidence": {"type": "number"},
+            "rationale": {"type": "string"},
+            "what_it_is": {"type": "string"}
+          },
+          "required": ["cluster_id", "class_id", "confidence", "rationale"]
+        }
+      }
+    },
+    "required": ["decisions"]
+  },
+  "submit_to": "/example/taxonomy/tasks/1001/submit",
+  "release_to": "/example/taxonomy/tasks/1001/release",
+  "_reference_answer": {
+    "decisions": [
+      {
+        "cluster_id": 42,
+        "class_id": "EC000125",
+        "confidence": 0.95,
+        "rationale": "Samples are 15A/20A 125V duplex receptacles matching ETIM Socket outlet."
+      },
+      {
+        "cluster_id": 43,
+        "class_id": "EC000125",
+        "confidence": 0.55,
+        "rationale": "Bare part numbers suggest receptacles; confidence capped at 0.6."
+      }
+    ]
+  }
+}

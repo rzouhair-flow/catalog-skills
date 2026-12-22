@@ -1,0 +1,278 @@
+{
+  "site": "https://www.eltorrent.com",
+  "surveyed": "2026-12-11",
+  "sample_size": 30,
+  "fetch_failures": {},
+  "product_url_marker": "/en/",
+  "page_kinds": {
+    "product": 30
+  },
+  "not_product_pages": {},
+  "family_pages": {
+    "count": 0,
+    "of": 30,
+    "examples": {}
+  },
+  "page_type": "server_html",
+  "document_sections_seen": [],
+  "site_furniture_documents": [],
+  "site_furniture_routes": [],
+  "fields": {
+    "sku": {
+      "routes": [],
+      "coverage": "0/30",
+      "status": "not published",
+      "browser_instructions": "",
+      "verify": "no orderable or model code on the page",
+      "pitfalls": [
+        "embedded JSON productId (e.g. 1259 on erol) is the WordPress post id, not a code",
+        "image file names carry series codes (aro-simple_suspension_ao-060_...): a file name is never proof"
+      ],
+      "not_available_when": "all pages: El Torrent product pages print no reference; codes live only inside the data sheet PDF"
+    },
+    "name": {
+      "routes": [
+        {
+          "type": "css",
+          "how": "h1",
+          "proof": "30/30",
+          "status": "proven",
+          "examples": [
+            {
+              "page": "https://www.eltorrent.com/en/lamps/wall-lamps/erol/",
+              "value": "Erol wall lamp"
+            },
+            {
+              "page": "https://www.eltorrent.com/en/new-collections/vela-suspension/",
+              "value": "Vela suspension"
+            },
+            {
+              "page": "https://www.eltorrent.com/en/lamps/outdoor/meisy-floorlamp-2/",
+              "value": "Meisy base"
+            }
+          ]
+        }
+      ],
+      "coverage": "30/30",
+      "status": "proven",
+      "browser_instructions": "",
+      "verify": "value present and belongs to this product",
+      "pitfalls": [],
+      "not_available_when": ""
+    },
+    "category": {
+      "routes": [
+        {
+          "type": "json_ld",
+          "how": "BreadcrumbList",
+          "proof": "30/30",
+          "status": "proven",
+          "examples": [
+            {
+              "page": "https://www.eltorrent.com/en/lamps/wall-lamps/erol/",
+              "value": "Lamps > Wall Lamps > Erol wall lamp"
+            },
+            {
+              "page": "https://www.eltorrent.com/en/new-collections/vela-suspension/",
+              "value": "Lamps > Pendant lamps > Vela suspension"
+            },
+            {
+              "page": "https://www.eltorrent.com/en/lamps/outdoor/meisy-floorlamp-2/",
+              "value": "Lamps > Floor Lamps > Meisy base"
+            }
+          ]
+        }
+      ],
+      "coverage": "30/30",
+      "status": "proven",
+      "browser_instructions": "",
+      "verify": "the page breadcrumb, without Home/Products",
+      "pitfalls": [],
+      "not_available_when": ""
+    },
+    "image": {
+      "routes": [
+        {
+          "type": "css",
+          "how": ".woocommerce-product-gallery__image > a@href",
+          "proof": "50/50",
+          "status": "proven",
+          "examples": []
+        }
+      ],
+      "coverage": "50/50",
+      "status": "proven",
+      "browser_instructions": "",
+      "verify": "a product photo URL, not a logo or placeholder",
+      "pitfalls": [
+        "og:image absent; thumbnails are data-thumb -100x100 copies: use the gallery anchor href (full size)"
+      ],
+      "not_available_when": ""
+    },
+    "specs": {
+      "routes": [],
+      "coverage": "0/30",
+      "status": "not published",
+      "browser_instructions": "",
+      "verify": "value present and belongs to this product",
+      "pitfalls": [],
+      "not_available_when": "pages carry only a prose description; technical data lives in the Data sheet PDF"
+    },
+    "spec_sheet": {
+      "routes": [
+        {
+          "type": "css",
+          "how": ".et_pb_wc_description a:-soup-contains(\"Data sheet\"), .et_pb_wc_description a:-soup-contains(\"Datasheet\")@href",
+          "proof": "49/50",
+          "status": "proven",
+          "examples": []
+        }
+      ],
+      "coverage": "49/50",
+      "status": "proven",
+      "browser_instructions": "",
+      "verify": "the PDF prints this product's code on a row with ratings (spec_resolve matcher); a family sheet must list this code",
+      "pitfalls": [
+        "label varies: \"Data sheet\" (most), \"Technical Datasheet\" (quadra table)",
+        "\"material\" link = MATERIALS-Cataleg-2019 PDF, a general materials catalogue, not a sheet (tubs floor has only that)"
+      ],
+      "not_available_when": ""
+    },
+    "installation": {
+      "routes": [
+        {
+          "type": "css",
+          "how": ".et_pb_wc_description a:-soup-contains(\"Assembly instructions\")@href",
+          "proof": "35/50",
+          "status": "partial",
+          "examples": []
+        }
+      ],
+      "coverage": "35/50",
+      "status": "partial",
+      "browser_instructions": "",
+      "verify": "value present and belongs to this product",
+      "pitfalls": [],
+      "not_available_when": "~30% of pages list no Assembly instructions (twice, june, spin, ori, vela, equis, mikado, stick, slim): not published there"
+    },
+    "manual": {
+      "routes": [],
+      "coverage": "0/30",
+      "status": "not_found_on_sample",
+      "browser_instructions": "",
+      "verify": "value present and belongs to this product",
+      "pitfalls": [],
+      "not_available_when": ""
+    },
+    "drawing_cad": {
+      "routes": [
+        {
+          "type": "css",
+          "how": ".et_pb_wc_description a:-soup-contains(\"3D\"), .et_pb_wc_description a:-soup-contains(\"2D\")@href",
+          "proof": "49/50",
+          "status": "proven",
+          "examples": []
+        }
+      ],
+      "coverage": "49/50",
+      "status": "proven",
+      "browser_instructions": "",
+      "verify": "value present and belongs to this product",
+      "pitfalls": [
+        "survey route a[href*=\"/10/\"] matched the upload month folder, not the document kind; labels are \"3D files\"/\"3D Files\"/\"2D files\" (ZIPs)",
+        "\"Photometric files\" is a separate photometry link, not CAD"
+      ],
+      "not_available_when": ""
+    },
+    "certificate": {
+      "routes": [],
+      "coverage": "0/30",
+      "status": "not_found_on_sample",
+      "browser_instructions": "",
+      "verify": "value present and belongs to this product",
+      "pitfalls": [],
+      "not_available_when": ""
+    },
+    "sds": {
+      "routes": [],
+      "coverage": "0/30",
+      "status": "not_found_on_sample",
+      "browser_instructions": "",
+      "verify": "value present and belongs to this product",
+      "pitfalls": [],
+      "not_available_when": ""
+    },
+    "catalog": {
+      "routes": [],
+      "coverage": "0/30",
+      "status": "not_found_on_sample",
+      "browser_instructions": "",
+      "verify": "value present and belongs to this product",
+      "pitfalls": [],
+      "not_available_when": ""
+    },
+    "lifecycle": {
+      "routes": [],
+      "coverage": "0/30",
+      "status": "not_found_on_sample",
+      "browser_instructions": "",
+      "verify": "value present and belongs to this product",
+      "pitfalls": [],
+      "not_available_when": ""
+    },
+    "children": {
+      "routes": [],
+      "coverage": "0/30",
+      "status": "not_found_on_sample",
+      "browser_instructions": "",
+      "verify": "every child code has its own row/page (family_explode)",
+      "pitfalls": [],
+      "not_available_when": ""
+    },
+    "etim": {
+      "routes": [],
+      "coverage": "0/30",
+      "status": "not_found_on_sample",
+      "browser_instructions": "",
+      "verify": "value present and belongs to this product",
+      "pitfalls": [],
+      "not_available_when": ""
+    }
+  },
+  "rules": [
+    "Never compose or guess a URL: every value comes from a listed route or the browser instructions.",
+    "A route below 90% of the sample is partial: try the next route, then the browser instructions, then record not_available_when."
+  ],
+  "sample_urls": [
+    "https://www.eltorrent.com/en/lamps/wall-lamps/erol/",
+    "https://www.eltorrent.com/en/new-collections/vela-suspension/",
+    "https://www.eltorrent.com/en/lamps/outdoor/meisy-floorlamp-2/",
+    "https://www.eltorrent.com/en/lamps/twice-wall-lamp/",
+    "https://www.eltorrent.com/en/lamps/floor-lamps/tubs/",
+    "https://www.eltorrent.com/en/lamps/table-lamps/quadra/",
+    "https://www.eltorrent.com/en/lamps/ceiling-lamps/daya-plafo/",
+    "https://www.eltorrent.com/en/lamps/pendant-lamps/ovla/",
+    "https://www.eltorrent.com/en/lamps/wall-lamps/bauma-aplique/",
+    "https://www.eltorrent.com/en/new-collections/coquette-wall-lamp/",
+    "https://www.eltorrent.com/en/lamps/outdoor/koord-portatil/",
+    "https://www.eltorrent.com/en/lamps/june/",
+    "https://www.eltorrent.com/en/lamps/ceiling-lamps/slim/",
+    "https://www.eltorrent.com/en/lamps/pendant-lamps/daya/",
+    "https://www.eltorrent.com/en/lamps/wall-lamps/quadra-walllamp/",
+    "https://www.eltorrent.com/en/new-collections/mikado-suspension/",
+    "https://www.eltorrent.com/en/lamps/outdoor/cala-table/",
+    "https://www.eltorrent.com/en/lamps/koord-wall-lamp/",
+    "https://www.eltorrent.com/en/lamps/ceiling-lamps/koord-3/",
+    "https://www.eltorrent.com/en/lamps/pendant-lamps/dento/",
+    "https://www.eltorrent.com/en/lamps/wall-lamps/aura/",
+    "https://www.eltorrent.com/en/new-collections/vela-table-lamp/",
+    "https://www.eltorrent.com/en/lamps/outdoor/meisy-plafond/",
+    "https://www.eltorrent.com/en/lamps/stick-floor/",
+    "https://www.eltorrent.com/en/lamps/ceiling-lamps/aros-plafon/",
+    "https://www.eltorrent.com/en/lamps/pendant-lamps/slim-2/",
+    "https://www.eltorrent.com/en/new-collections/ori-aplique/",
+    "https://www.eltorrent.com/en/lamps/outdoor/meisy-floorlamp/",
+    "https://www.eltorrent.com/en/lamps/spin-wall-lamp/",
+    "https://www.eltorrent.com/en/lamps/ceiling-lamps/bauma-plafon/"
+  ]
+}

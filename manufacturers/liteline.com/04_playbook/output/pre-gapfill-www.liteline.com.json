@@ -1,0 +1,93 @@
+{
+ "site": "https://www.liteline.com",
+ "learned": "2026-12-16 Sonnet worker. HTML replay of 8 product pages (GEN06S, SIRIUS, S203, AT-DOT2, FLEX_SCONCE, LERNA, PRO-0439, RTM418T); sku is the MASTER_ family code, orderable codes only in the order guide.",
+ "navigation": {
+  "start": [
+   "https://www.liteline.com/sitemap-products.xml"
+  ],
+  "instructions": "Product pages are listed in sitemap-products.xml. Skip /pf_master/ and /filter= listing URLs."
+ },
+ "variants": [
+  {
+   "name": "Liteline MASTER product page",
+   "match": {
+    "url": "liteline\\.com/\\d+-MASTER_"
+   },
+   "fields": {
+    "sku": {
+     "instructions": "Read the Part # span in the Product Details table (MASTER_<series>). It is the family code, not an orderable part; keep as series code.",
+     "steps": [
+      {
+       "do": "read",
+       "css": "#ctl00_cpholder_ctl00_lProductID"
+      }
+     ]
+    },
+    "name": {
+     "instructions": "Read the Description span. Never h1 on listing pages.",
+     "steps": [
+      {
+       "do": "read",
+       "css": "#ctl00_cpholder_ctl00_lDescription"
+      }
+     ]
+    },
+    "category": {
+     "instructions": "Read the breadcrumb or top category link; skip Home/Products.",
+     "steps": [
+      {
+       "do": "read",
+       "css": "nav[class*=breadcrumb]",
+       "optional": true
+      }
+     ]
+    },
+    "image": {
+     "instructions": "Read the gallery thumbnails in #theImages; accessory pages may have none (leave empty, never a logo).",
+     "steps": [
+      {
+       "do": "read",
+       "css": "#theImages img.thumbimg",
+       "attr": "src",
+       "all": true
+      }
+     ]
+    },
+    "specs": {
+     "instructions": "Read the order-guide option details (lumens, CCT, finish...). Values are choices of the family, not one part.",
+     "steps": [
+      {
+       "do": "read",
+       "css": "div.attributeitem p.attributeValueDetails",
+       "all": true,
+       "optional": true
+      }
+     ]
+    },
+    "spec_sheet": {
+     "instructions": "Links ending _specs.pdf or -S.pdf (English). Skip KLICK-REQUEST-FORM.pdf (on every page), _FR/-F French, -I/_instructions install sheets, posters, dimmer lists.",
+     "steps": [
+      {
+       "do": "read",
+       "css": "a[href$='_specs.pdf']:not([href*='_FR']),a[href$='-S.pdf']",
+       "attr": "href",
+       "all": true
+      }
+     ]
+    },
+    "installation": {
+     "instructions": "Links ending _instructions.pdf or -I.pdf.",
+     "steps": [
+      {
+       "do": "read",
+       "css": "a[href$='_instructions.pdf'],a[href$='-I.pdf']",
+       "attr": "href",
+       "all": true,
+       "optional": true
+      }
+     ]
+    }
+   }
+  }
+ ]
+}

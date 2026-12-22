@@ -1,0 +1,22 @@
+{
+ "recipe": "./manufacturers/atkore.com/03_survey/output/gap-captures/www.atkore.com.json",
+ "sample": 8,
+ "page_type": "js_app_shell",
+ "fields": {
+  "sku": "0/8 not_found_on_sample",
+  "name": "0/8 not_found_on_sample",
+  "category": "0/8 not_found_on_sample",
+  "image": "0/8 not_found_on_sample",
+  "specs": "0/8 not_found_on_sample",
+  "spec_sheet": "0/8 not_found_on_sample",
+  "installation": "0/8 not_found_on_sample",
+  "manual": "0/8 not_found_on_sample",
+  "drawing_cad": "3/8 partial",
+  "certificate": "0/8 not_found_on_sample",
+  "sds": "0/8 not_found_on_sample",
+  "catalog": "0/8 not_found_on_sample",
+  "lifecycle": "0/8 not_found_on_sample",
+  "children": "0/8 not_found_on_sample",
+  "etim": "0/8 not_found_on_sample"
+ }
+}

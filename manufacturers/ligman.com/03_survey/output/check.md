@@ -1,0 +1,1 @@
+pass (model page template: h1 + .product_ref = sku, title '<name> - <sku> - <category> - LIGMAN - EN', .family-link = range, meta description = spec summary (no prose published), og:image, #technical-information label/value rows, #downloads labelled links; fetch HTML carries all blocks (checked AB-10001 curl vs in-tab fetch))

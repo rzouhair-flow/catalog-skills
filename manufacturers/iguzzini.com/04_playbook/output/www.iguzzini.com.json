@@ -1,0 +1,219 @@
+{
+ "site": "https://www.iguzzini.com",
+ "learned": "2026-12-11, subagent (iguzzini brief), rung 1 plain HTTP, US locale /us/ product-group pages: laser-evo-downlight-300-cone (downlight), allure-small-6 (outdoor wall), ipro-3-floodlight (floodlight), palco-spotlight-medium (track spot), 2-circuit-track (track system), libera-pre-configured-linear-pendant (pendant). Shape copied from lumenpulse.com (JSON-in-attribute downloads, json_select). Every field is in the static HTML; the visible browser is geo-redirected to /en/, plain HTTP gets /us/.",
+ "navigation": {
+  "start": [
+   "https://www.iguzzini.com/us/indoor-lighting/",
+   "https://www.iguzzini.com/us/outdoor-lighting/"
+  ],
+  "product_links": {
+   "do": "read",
+   "css": "a.product-card",
+   "attr": "href",
+   "all": true
+  },
+  "instructions": "Products are US product-group pages /us/<slug>/ linked as a.product-card from the 'All indoor products' (/us/indoor-lighting/) and 'All outdoor products' (/us/outdoor-lighting/) listings (all groups on one page, no pager). Product-line cards (article.product-category-line-card, e.g. /us/laser-evo/) are family pages, not products. No US sitemap exists (robots lists en/it/fr/de/es/apac only). Never compose a URL. Update lighting 2026-12-13: /us/sitemap.xml now exists (685 locs) and lists 5 product pages not linked from the listings (Sipario MV 56/73/86/122, iRound): read it too.",
+  "not_products": [
+   "/us/about-us/",
+   "/us/services/",
+   "/us/inspiration/",
+   "/us/search/"
+  ]
+ },
+ "variants": [
+  {
+   "name": "product_group",
+   "match": {
+    "url": "^https://www\\.iguzzini\\.com/us/",
+    "css": "div.product-group-hero__breadcrumb"
+   },
+   "fields": {
+    "name": {
+     "steps": [
+      {
+       "do": "read",
+       "css": "h1"
+      }
+     ],
+     "instructions": "Page heading h1 in the hero, e.g. 'Laser Evo 3 Downlight Cone ø3\" (75mm)'. Inch marks are part of the name.",
+     "pitfalls": [
+      "the browser tab title is the same text; do not read the menu"
+     ]
+    },
+    "sku": {
+     "steps": [],
+     "instructions": "Not published: no order code is printed. Pages are configurable product groups; the 'Configure' button opens configure-sistemalux.iguzzini.com (external configurator). Leave empty; see group_code.",
+     "pitfalls": [
+      "iMaxiCode (G.0562) is an unprinted group id",
+      "configurator MODEL param (ILE300-F) is a configurator input, absent on some pages"
+     ],
+     "not_available_when": "all product-group pages"
+    },
+    "group_code": {
+     "steps": [
+      {
+       "do": "read",
+       "css": "[data-dc-product-code-downloads]",
+       "attr": "data-dc-product-code-downloads",
+       "json_select": {
+        "groups": "",
+        "values": "iMaxiCode"
+       }
+      }
+     ],
+     "instructions": "iMaxiCode in the data-dc-product-code-downloads JSON of section#downloads, e.g. G.0562. Internal product-group id (not printed on the page): keep as publisher id, never as sku."
+    },
+    "category": {
+     "steps": [
+      {
+       "do": "read",
+       "css": ".product-group-hero__breadcrumb a",
+       "all": true
+      }
+     ],
+     "instructions": "Breadcrumb above the h1: Indoor|Outdoor / type (e.g. 'Downlights & Recessed luminaires') / product line (e.g. 'Laser Evo') / this product (dropped). ",
+     "pitfalls": [
+      "JSON-LD BreadcrumbList breaks on names with an unescaped inch mark: use the HTML breadcrumb"
+     ]
+    },
+    "image": {
+     "steps": [
+      {
+       "do": "read",
+       "css": ".product-group-hero__media img",
+       "attr": "src"
+      }
+     ],
+     "instructions": "First image of the hero gallery (div.product-group-hero__media .swiper-slide img), a /globalassets/products/... path. Take src as stated (resolved against the page); never download.",
+     "pitfalls": [
+      "no og:image on product pages"
+     ]
+    },
+    "specs": {
+     "steps": [
+      {
+       "do": "read",
+       "css": ".product-group-tech-overview__text li",
+       "all": true
+      }
+     ],
+     "instructions": "Section 'Overview' (#overview): bullet list 'Label: value' (W system, W source, lm system, Luminous efficiency (real value), CRI, Optic and beam angle, Designer). Feature blocks below (Optic Types, Colours, Colour Temperatures, Ratings, Certifications & Approvals) are icon lists.",
+     "not_available_when": "accessory/track pages with an empty overview"
+    },
+    "spec_sheet": {
+     "steps": [
+      {
+       "do": "read",
+       "css": "[data-dc-product-code-downloads]",
+       "attr": "data-dc-product-code-downloads",
+       "json_select": {
+        "groups": "pageData",
+        "label_key": "downloadTypeText",
+        "label": "^Documentation$",
+        "items": "downloads",
+        "item_key": "downloadTypeText",
+        "item_label": "^Specification Sheet",
+        "values": "assetUrl"
+       }
+      }
+     ],
+     "instructions": "Section 'Downloads' (anchor #downloads). The list is static HTML: JSON in the data-dc-product-code-downloads attribute of section#downloads, pageData[] groups (downloadTypeText 'Documentation', 'Photometric data ', '3D BIM Revit', '2D/3D drawings (.dwg / .max)', 'Certifications', 'Software & documentation'), each downloads[] {assetUrl, downloadTypeText}. assetUrl = https://dam.iguzzini.com/adaptivemedia/rendition?id=<sha1>. Links only, never download. Group 'Documentation', items 'Specification Sheet' or 'Specification Sheet - Integral' / '- Remote': take all.",
+     "verify": "the sheet prints this product group's name",
+     "pitfalls": [
+      "integral and remote versions: two sheets"
+     ]
+    },
+    "installation": {
+     "steps": [
+      {
+       "do": "read",
+       "css": "[data-dc-product-code-downloads]",
+       "attr": "data-dc-product-code-downloads",
+       "json_select": {
+        "groups": "pageData",
+        "label_key": "downloadTypeText",
+        "label": "^Documentation$",
+        "items": "downloads",
+        "item_key": "downloadTypeText",
+        "item_label": "^Installation\\s+Sheet",
+        "values": "assetUrl"
+       }
+      }
+     ],
+     "instructions": "Section 'Downloads' (anchor #downloads). The list is static HTML: JSON in the data-dc-product-code-downloads attribute of section#downloads, pageData[] groups (downloadTypeText 'Documentation', 'Photometric data ', '3D BIM Revit', '2D/3D drawings (.dwg / .max)', 'Certifications', 'Software & documentation'), each downloads[] {assetUrl, downloadTypeText}. assetUrl = https://dam.iguzzini.com/adaptivemedia/rendition?id=<sha1>. Links only, never download. Group 'Documentation', item 'Installation Sheet' (sometimes 'Installation  Sheet', two spaces).",
+     "pitfalls": [
+      "double-space label variant"
+     ]
+    },
+    "ies": {
+     "steps": [
+      {
+       "do": "read",
+       "css": "[data-dc-product-code-downloads]",
+       "attr": "data-dc-product-code-downloads",
+       "json_select": {
+        "groups": "pageData",
+        "label_key": "downloadTypeText",
+        "label": "^Photometric data",
+        "items": "downloads",
+        "item_key": "downloadTypeText",
+        "item_label": "IES|LDT",
+        "values": "assetUrl"
+       }
+      }
+     ],
+     "instructions": "Section 'Downloads' (anchor #downloads). The list is static HTML: JSON in the data-dc-product-code-downloads attribute of section#downloads, pageData[] groups (downloadTypeText 'Documentation', 'Photometric data ', '3D BIM Revit', '2D/3D drawings (.dwg / .max)', 'Certifications', 'Software & documentation'), each downloads[] {assetUrl, downloadTypeText}. assetUrl = https://dam.iguzzini.com/adaptivemedia/rendition?id=<sha1>. Links only, never download. Group 'Photometric data ' (trailing space), item 'IES'.",
+     "not_available_when": "tracks and accessories (about 1 in 10)",
+     "pitfalls": [
+      "some assetUrl values start with a tab character (allure-small-6): trim whitespace before use"
+     ]
+    },
+    "drawing_cad": {
+     "steps": [
+      {
+       "do": "read",
+       "css": "[data-dc-product-code-downloads]",
+       "attr": "data-dc-product-code-downloads",
+       "json_select": {
+        "groups": "pageData",
+        "label_key": "downloadTypeText",
+        "label": "^(2D/3D drawings|3D BIM Revit)",
+        "items": "downloads",
+        "item_key": "downloadTypeText",
+        "item_label": ".*",
+        "values": "assetUrl"
+       }
+      }
+     ],
+     "instructions": "Section 'Downloads' (anchor #downloads). The list is static HTML: JSON in the data-dc-product-code-downloads attribute of section#downloads, pageData[] groups (downloadTypeText 'Documentation', 'Photometric data ', '3D BIM Revit', '2D/3D drawings (.dwg / .max)', 'Certifications', 'Software & documentation'), each downloads[] {assetUrl, downloadTypeText}. assetUrl = https://dam.iguzzini.com/adaptivemedia/rendition?id=<sha1>. Links only, never download. Groups '2D/3D drawings (.dwg / .max)' and '3D BIM Revit': take all.",
+     "not_available_when": "about a third of pages"
+    },
+    "catalog": {
+     "steps": [
+      {
+       "do": "read",
+       "css": "[data-dc-product-code-downloads]",
+       "attr": "data-dc-product-code-downloads",
+       "json_select": {
+        "groups": "pageData",
+        "label_key": "downloadTypeText",
+        "label": "^Documentation$",
+        "items": "downloads",
+        "item_key": "downloadTypeText",
+        "item_label": "^Brochure",
+        "values": "assetUrl"
+       }
+      }
+     ],
+     "instructions": "Section 'Downloads' (anchor #downloads). The list is static HTML: JSON in the data-dc-product-code-downloads attribute of section#downloads, pageData[] groups (downloadTypeText 'Documentation', 'Photometric data ', '3D BIM Revit', '2D/3D drawings (.dwg / .max)', 'Certifications', 'Software & documentation'), each downloads[] {assetUrl, downloadTypeText}. assetUrl = https://dam.iguzzini.com/adaptivemedia/rendition?id=<sha1>. Links only, never download. Group 'Documentation', item 'Brochure' (line brochure).",
+     "not_available_when": "most pages (about 1 in 8 has one)"
+    },
+    "description": {
+     "steps": [],
+     "instructions": "Not on product pages (empty hero <p>, no meta/og description; lighting 13/13 live). Line-level text = the family page meta description (family = 3rd breadcrumb link, e.g. /us/agora/; 21 of 44 families publish one). Read from the family page, never per product: 06_run/output/lighting-capture/family-descriptions.csv + product-family.csv.",
+     "not_available_when": "all product-group pages (family page carries it)"
+    }
+   }
+  }
+ ]
+}

@@ -1,0 +1,160 @@
+{
+ "site": "https://www.techlighting.com",
+ "learned": "2026-12-13, lighting TBD lead (fixed proxy); shape copied from contechlighting.com. Walk-through of browser-captured server HTML (in-tab fetch, open tier) of Belterra-43-Chandelier, Crosby-Large-Chandelier (live) and the 30-page survey sample (Sedona-Double-Chandelier, Surface-0808-Round (ESSENCE), Kable-Lite-Surface-Transformer-150W-Mag, Ash-16-Outdoor-Wall, Unilume-LED-Slimline ...). ASP.NET PDP: every accordion is in the server HTML. Listing pages hold names + thumbnails only, so 0 product pages drop out of 06.",
+ "navigation": {
+  "start": [
+   "https://www.techlighting.com/sitemap.xml",
+   "https://www.techlighting.com/Products/AllFixtures"
+  ],
+  "product_links": {
+   "do": "read",
+   "css": "loc, a[href*='/Products/Fixtures/']",
+   "attr": "text",
+   "all": true
+  },
+  "instructions": "sitemap.xml (2022, 974 product pages) misses 269 pages that the listings link; /Products/AllFixtures links 831. Product page = /Products/Fixtures/<Category>/<Name>; one segment after Fixtures = listing.",
+  "not_products": [
+   "/Designers/",
+   "/Media/",
+   "/HowToBuy",
+   "/Home/",
+   "/Error/",
+   "/Downloads"
+  ]
+ },
+ "variants": [
+  {
+   "name": "tl_pdp",
+   "match": {
+    "css": "#pdp-accordion"
+   },
+   "fields": {
+    "sku": {
+     "steps": [
+      {
+       "do": "read",
+       "css": "meta[name=\"skus\"]",
+       "attr": "content",
+       "extract": "^(\\d{3}[A-Z]+\\d*|[A-Z]{4}\\d{3}|[^,]+)"
+      }
+     ],
+     "instructions": "Printed series code = Item Builder TYPE + MODEL (+ the only Shape option), e.g. 700BLT43, KWBA275, 700SDNMPL2. The replay reads the series prefix of the first part number in <meta name=\"skus\"> (700 + letters + size digits, or 4 letters + 3 digits for designer lines KW/SL/PB); capture.js builds the exact series from the #skuPrefix/#system/#prodAbbr sku-part attributes.",
+     "sku_kind": "series",
+     "pitfalls": [
+      "the full list in meta skus = every orderable part number (models.csv), not one sku",
+      "ESSENCE channels use another builder: series = common prefix of meta skus",
+      "a finish code ending in letters right after the model (700KSOFTTS = 700KSOFTT + S) stays in the replay value: capture.js value wins"
+     ]
+    },
+    "name": {
+     "steps": [
+      {
+       "do": "read",
+       "css": "h1"
+      }
+     ],
+     "instructions": "Page heading in capitals, e.g. 'BELTERRA 43 CHANDELIER'."
+    },
+    "description": {
+     "steps": [
+      {
+       "do": "read",
+       "css": "#collapse-description .card-body"
+      }
+     ],
+     "instructions": "Accordion 'Description': first paragraph(s); the ul.pdp-features-list bullets are features (drop 'From the brand formerly known as Tech Lighting')."
+    },
+    "category": {
+     "steps": [
+      {
+       "do": "read",
+       "css": "a[href*='pinterest.com/pin/create']",
+       "attr": "href",
+       "extract": "Fixtures%2F([^%]+)%2F"
+      }
+     ],
+     "instructions": "No breadcrumb or canonical link: the category is the path segment after /Products/Fixtures/ (Chandeliers, Line-Voltage-Pendants ...); the Pinterest share link carries the page URL encoded, read it there (or from the product URL).",
+     "not_available_when": "page without the Pinterest share link: take it from the product URL"
+    },
+    "image": {
+     "steps": [
+      {
+       "do": "read",
+       "css": "img[src*='/products/2013/large/']:not([src*='/applications/'])",
+       "attr": "src"
+      }
+     ],
+     "instructions": "Main product photo (carousel, /i//Configurator/4/products/2013/large/<name>.jpg, host www or v1.techlighting.com); strip ?rand=. Images under /applications/large/ are room scenes. No og:image."
+    },
+    "specs": {
+     "steps": [
+      {
+       "do": "read",
+       "css": "#collapse-lamping .card-body"
+      }
+     ],
+     "instructions": "Accordion 'Lamping': watts, lumens, CCT, dimming, voltage as one paragraph; Dimensions accordion is an image on most pages.",
+     "not_available_when": "hardware items with an empty Lamping section"
+    },
+    "spec_sheet": {
+     "steps": [
+      {
+       "do": "read",
+       "css": "#collapse-downloads a[href*='Products/Pdf'], #collapse-downloads a[href*='type=s']",
+       "attr": "href",
+       "all": true
+      }
+     ],
+     "instructions": "Accordion 'Downloads' link 'Spec Sheet': /Products/Pdf?productId=<id> (server-built PDF) or /Products/OpenPdf/<file>.pdf?type=s. Links only."
+    },
+    "installation": {
+     "steps": [
+      {
+       "do": "read",
+       "css": "#collapse-downloads a[href*='type=i']",
+       "attr": "href",
+       "all": true
+      }
+     ],
+     "instructions": "Downloads links 'Instructions' (/Products/OpenPdf/<file>.pdf?type=i; ESSENCE has 'Factory/Field Assembled ... Instructions'). Strip &rand=."
+    },
+    "drawing_cad": {
+     "steps": [
+      {
+       "do": "read",
+       "css": "#collapse-downloads a[href*='/ies/']",
+       "attr": "href",
+       "all": true
+      }
+     ],
+     "instructions": "Downloads link 'IES' (/i//Common/ies/<name>.zip). Revit, SketchUp and '2D & 3D CAD Block' zips sit beside it (docs column).",
+     "not_available_when": "non-photometric items (transformers, hooks, turnbuckles, many decorative lamps)"
+    },
+    "catalog": {
+     "steps": [
+      {
+       "do": "read",
+       "css": "#collapse-downloads a[href*='rochure']",
+       "attr": "href",
+       "all": true
+      }
+     ],
+     "instructions": "Downloads link 'Brochure' on a few families (1/30); the line catalogs live on /Media/OnlineCatalog/*.",
+     "not_available_when": "most pages"
+    },
+    "certificate": {
+     "steps": [
+      {
+       "do": "read",
+       "css": "#collapse-downloads a[href*='cert']",
+       "attr": "href",
+       "all": true
+      }
+     ],
+     "instructions": "No certificate document on product pages (0/30 sample).",
+     "not_available_when": "always on the sample"
+    }
+   }
+  }
+ ]
+}

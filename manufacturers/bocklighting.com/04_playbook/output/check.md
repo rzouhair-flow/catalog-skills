@@ -1,0 +1,1 @@
+pass: routes in 06_run/output/lighting-capture/capture.js: name=h1, description=meta description, image=og:image, sku=JSON-LD sku + part codes, spec=specPdf, IES=ies, other PDFs=staticPdfs (classified by title), install=install-hub.csv by kit token, cert/catalog=not published on 12/12 check pages.

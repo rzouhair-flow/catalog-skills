@@ -1,0 +1,333 @@
+{
+ "site": "https://www.abb.com",
+ "surveyed": "2026-12-10",
+ "sample_size": 30,
+ "fetch_failures": {
+  "https://new.abb.com/low-voltage/products/experience-center-old": "HTTP 0",
+  "https://electrification.us.abb.com/products/busway/spectra-series-previous-generation-busway": "HTTP 403",
+  "https://new.abb.com/low-voltage/products/circuit-breakers/tmax-xt": "HTTP 0",
+  "https://new.abb.com/low-voltage/products/lighting-emergency-lighting/emergency-lighting/emergi-lite-us/spec-grade-architectural/chicago-ccrs-series": "HTTP 0",
+  "https://new.abb.com/low-voltage/products/lighting-emergency-lighting/emergency-lighting/emergi-lite-us/spec-grade-architectural/mini-revelation-battery-series": "HTTP 0"
+ },
+ "product_url_marker": "/global/",
+ "page_kinds": {
+  "product": 30
+ },
+ "not_product_pages": {},
+ "page_type": "server_html",
+ "document_sections_seen": [],
+ "site_furniture_documents": [],
+ "fields": {
+  "sku": {
+   "routes": [
+    {
+     "type": "page_state",
+     "how": "embedded JSON key \"sku\"",
+     "proof": "24/30",
+     "status": "partial",
+     "examples": [
+      {
+       "page": "https://www.abb.com/global/en/products/1SAF900100R1010",
+       "value": "1SAF900100R1010"
+      },
+      {
+       "page": "https://www.abb.com/global/en/products/1SBN260318R1001",
+       "value": "1SBN260318R1001"
+      },
+      {
+       "page": "https://www.abb.com/global/en/products/1SAP187100R0204",
+       "value": "1SAP187100R0204"
+      }
+     ]
+    },
+    {
+     "type": "page_state",
+     "how": "embedded JSON key \"productId\"",
+     "proof": "24/30",
+     "status": "partial",
+     "examples": [
+      {
+       "page": "https://www.abb.com/global/en/products/1SAF900100R1010",
+       "value": "1SAF900100R1010"
+      },
+      {
+       "page": "https://www.abb.com/global/en/products/1SBN260318R1001",
+       "value": "1SBN260318R1001"
+      },
+      {
+       "page": "https://www.abb.com/global/en/products/1SAP187100R0204",
+       "value": "1SAP187100R0204"
+      }
+     ]
+    },
+    {
+     "type": "json_ld",
+     "how": "Product.sku",
+     "proof": "23/30",
+     "status": "partial",
+     "examples": [
+      {
+       "page": "https://www.abb.com/global/en/products/1SAF900100R1010",
+       "value": "1SAF900100R1010"
+      },
+      {
+       "page": "https://www.abb.com/global/en/products/1SBN260318R1001",
+       "value": "1SBN260318R1001"
+      },
+      {
+       "page": "https://www.abb.com/global/en/products/1SAP187100R0204",
+       "value": "1SAP187100R0204"
+      }
+     ]
+    }
+   ],
+   "coverage": "24/30",
+   "status": "partial",
+   "browser_instructions": "",
+   "verify": "equals the code printed on the page heading or spec table, not a page id",
+   "pitfalls": [],
+   "not_available_when": ""
+  },
+  "name": {
+   "routes": [
+    {
+     "type": "json_ld",
+     "how": "Product.name",
+     "proof": "23/30",
+     "status": "partial",
+     "examples": [
+      {
+       "page": "https://www.abb.com/global/en/products/1SAF900100R1010",
+       "value": "WSC100-N010 cable/brack. f. WSIX, 1m"
+      },
+      {
+       "page": "https://www.abb.com/global/en/products/1SBN260318R1001",
+       "value": "DigiVis 500 – USB dongle"
+      },
+      {
+       "page": "https://www.abb.com/global/en/products/1SAP187100R0204",
+       "value": "Analog input option board. 2 AI: Thermocouple B, E, J, K, N, R, S, T. 16 Bit. Spring terminals included (TA5122-2AI-TCW)"
+      }
+     ]
+    }
+   ],
+   "coverage": "23/30",
+   "status": "partial",
+   "browser_instructions": "",
+   "verify": "value present and belongs to this product",
+   "pitfalls": [],
+   "not_available_when": ""
+  },
+  "category": {
+   "routes": [
+    {
+     "type": "json_ld",
+     "how": "BreadcrumbList",
+     "proof": "30/30",
+     "status": "proven",
+     "examples": [
+      {
+       "page": "https://www.abb.com/global/en/products/1SAF900100R1010",
+       "value": "Motors and Drives > PLC Automation > Training offering > PLC training equipment"
+      },
+      {
+       "page": "https://www.abb.com/global/en/areas/robotics/products/robots/scara-robots",
+       "value": "Robotics > Robots > SCARA Robots"
+      },
+      {
+       "page": "https://www.abb.com/global/en/products/1SBN260318R1001",
+       "value": "Motors and Drives > PLC Automation > Training offering > PLC training equipment"
+      }
+     ]
+    }
+   ],
+   "coverage": "30/30",
+   "status": "proven",
+   "browser_instructions": "",
+   "verify": "the page breadcrumb, without Home/Products",
+   "pitfalls": [],
+   "not_available_when": ""
+  },
+  "image": {
+   "routes": [
+    {
+     "type": "css",
+     "how": "meta[property=\"og:image\"]@content",
+     "proof": "30/30",
+     "status": "proven",
+     "examples": [
+      {
+       "page": "https://www.abb.com/global/en/products/1SAF900100R1010",
+       "value": "…"
+      },
+      {
+       "page": "https://www.abb.com/global/en/areas/robotics/products/robots/scara-robots",
+       "value": "…"
+      },
+      {
+       "page": "https://www.abb.com/global/en/products/1SBN260318R1001",
+       "value": "…"
+      }
+     ]
+    },
+    {
+     "type": "json_ld",
+     "how": "Product.image",
+     "proof": "23/30",
+     "status": "partial",
+     "examples": [
+      {
+       "page": "https://www.abb.com/global/en/products/1SAF900100R1010",
+       "value": "…"
+      },
+      {
+       "page": "https://www.abb.com/global/en/products/1SBN260318R1001",
+       "value": "…"
+      },
+      {
+       "page": "https://www.abb.com/global/en/products/1SAP187100R0204",
+       "value": "…"
+      }
+     ]
+    }
+   ],
+   "coverage": "30/30",
+   "status": "proven",
+   "browser_instructions": "",
+   "verify": "a product photo URL, not a logo or placeholder",
+   "pitfalls": [],
+   "not_available_when": ""
+  },
+  "specs": {
+   "routes": [],
+   "coverage": "0/30",
+   "status": "not_found_on_sample",
+   "browser_instructions": "",
+   "verify": "value present and belongs to this product",
+   "pitfalls": [],
+   "not_available_when": ""
+  },
+  "spec_sheet": {
+   "routes": [],
+   "coverage": "0/30",
+   "status": "not_found_on_sample",
+   "browser_instructions": "",
+   "verify": "the PDF prints this product's code on a row with ratings (spec_resolve matcher); a family sheet must list this code",
+   "pitfalls": [],
+   "not_available_when": ""
+  },
+  "installation": {
+   "routes": [],
+   "coverage": "0/30",
+   "status": "not_found_on_sample",
+   "browser_instructions": "",
+   "verify": "value present and belongs to this product",
+   "pitfalls": [],
+   "not_available_when": ""
+  },
+  "manual": {
+   "routes": [],
+   "coverage": "0/30",
+   "status": "not_found_on_sample",
+   "browser_instructions": "",
+   "verify": "value present and belongs to this product",
+   "pitfalls": [],
+   "not_available_when": ""
+  },
+  "drawing_cad": {
+   "routes": [],
+   "coverage": "0/30",
+   "status": "not_found_on_sample",
+   "browser_instructions": "",
+   "verify": "value present and belongs to this product",
+   "pitfalls": [],
+   "not_available_when": ""
+  },
+  "certificate": {
+   "routes": [],
+   "coverage": "0/30",
+   "status": "not_found_on_sample",
+   "browser_instructions": "",
+   "verify": "value present and belongs to this product",
+   "pitfalls": [],
+   "not_available_when": ""
+  },
+  "sds": {
+   "routes": [],
+   "coverage": "0/30",
+   "status": "not_found_on_sample",
+   "browser_instructions": "",
+   "verify": "value present and belongs to this product",
+   "pitfalls": [],
+   "not_available_when": ""
+  },
+  "catalog": {
+   "routes": [],
+   "coverage": "0/30",
+   "status": "not_found_on_sample",
+   "browser_instructions": "",
+   "verify": "value present and belongs to this product",
+   "pitfalls": [],
+   "not_available_when": ""
+  },
+  "lifecycle": {
+   "routes": [],
+   "coverage": "0/30",
+   "status": "not_found_on_sample",
+   "browser_instructions": "",
+   "verify": "value present and belongs to this product",
+   "pitfalls": [],
+   "not_available_when": ""
+  },
+  "children": {
+   "routes": [],
+   "coverage": "0/30",
+   "status": "not_found_on_sample",
+   "browser_instructions": "",
+   "verify": "every child code has its own row/page (family_explode)",
+   "pitfalls": [],
+   "not_available_when": ""
+  }
+ },
+ "rules": [
+  "Never compose or guess a URL: every value comes from a listed route or the browser instructions.",
+  "A route below 90% of the sample is partial: try the next route, then the browser instructions, then record not_available_when."
+ ],
+ "sample_urls": [
+  "https://www.abb.com/global/en/products/1SAF900100R1010",
+  "https://www.abb.com/global/en/areas/robotics/products/robots/scara-robots",
+  "https://new.abb.com/low-voltage/products/experience-center-old",
+  "https://electrification.us.abb.com/products/busway/spectra-series-previous-generation-busway",
+  "https://new.abb.com/low-voltage/products/circuit-breakers/tmax-xt",
+  "https://new.abb.com/low-voltage/products/lighting-emergency-lighting/emergency-lighting/emergi-lite-us/spec-grade-architectural/chicago-ccrs-series",
+  "https://www.abb.com/global/en/products/1SBN260318R1001",
+  "https://www.abb.com/global/en/areas/robotics/products/robots/articulated-robots/lite-plus-robots",
+  "https://new.abb.com/low-voltage/products/lighting-emergency-lighting/emergency-lighting/emergi-lite-us/spec-grade-architectural/mini-revelation-battery-series",
+  "https://www.abb.com/global/en/products/1SAP187100R0204",
+  "https://www.abb.com/global/en/areas/robotics/products/robots/articulated-robots/medium-robots",
+  "https://www.abb.com/global/en/products/1SAP196301R0101",
+  "https://www.abb.com/global/en/areas/robotics/products/robots/delta-robots",
+  "https://www.abb.com/global/en/products/1SAP172800R0001",
+  "https://www.abb.com/global/en/areas/robotics/products/robots/articulated-robots/large-robots",
+  "https://www.abb.com/global/en/products/1TNE968902R1301",
+  "https://www.abb.com/global/en/areas/robotics/products/robots/articulated-robots/small-robots",
+  "https://www.abb.com/global/en/products/1SAF900800R2210",
+  "https://www.abb.com/global/en/products/1SBP260194R1001",
+  "https://www.abb.com/global/en/products/1SAP565200R0001",
+  "https://www.abb.com/global/en/products/1SAP245000R0001",
+  "https://www.abb.com/global/en/products/1SAP450000R0001",
+  "https://www.abb.com/global/en/products/1SAP235200R0000",
+  "https://www.abb.com/global/en/products/1SAF108921R3000",
+  "https://www.abb.com/global/en/products/GJR5253100R0278",
+  "https://www.abb.com/global/en/products/1SAP450800R0001",
+  "https://www.abb.com/global/en/products/1SAP386100R0001",
+  "https://www.abb.com/global/en/products/1SAF900600R0002",
+  "https://www.abb.com/global/en/products/1SAF112911R3000",
+  "https://www.abb.com/global/en/products/1SBN260211R1001",
+  "https://www.abb.com/global/en/products/1SAF130921R3000",
+  "https://www.abb.com/global/en/products/1SAP187000R0001",
+  "https://www.abb.com/global/en/products/GJV3074375R0001",
+  "https://www.abb.com/global/en/products/1SAP190500R0001",
+  "https://www.abb.com/global/en/products/1SAP330300R0271"
+ ]
+}

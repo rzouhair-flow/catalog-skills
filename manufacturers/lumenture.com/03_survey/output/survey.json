@@ -1,0 +1,22 @@
+{
+ "recipe": "manufacturers/lumenture.com/03_survey/output/lumenture.com.json",
+ "sample": 12,
+ "page_type": "server_html",
+ "fields": {
+  "sku": "0/12 not_found_on_sample",
+  "name": "5/12 partial",
+  "category": "12/12 proven",
+  "image": "12/12 proven",
+  "specs": "1/12 partial",
+  "spec_sheet": "12/12 proven",
+  "installation": "12/12 proven",
+  "manual": "0/12 not_found_on_sample",
+  "drawing_cad": "0/12 not_found_on_sample",
+  "certificate": "0/12 not_found_on_sample",
+  "sds": "0/12 not_found_on_sample",
+  "catalog": "0/12 not_found_on_sample",
+  "lifecycle": "0/12 not_found_on_sample",
+  "children": "0/12 not_found_on_sample",
+  "etim": "0/12 not_found_on_sample"
+ }
+}

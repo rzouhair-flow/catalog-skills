@@ -1,0 +1,192 @@
+{
+ "report": {
+  "site": "https://kwindustries.com",
+  "pages": 3,
+  "unmatched_pages": [],
+  "variants": {
+   "series": {
+    "pages": 3,
+    "fields": {
+     "name": "3/3",
+     "sku": "3/3",
+     "children": "1/3",
+     "image": "3/3"
+    }
+   }
+  },
+  "failing": {
+   "series.children": [
+    {
+     "page": "https://kwindustries.com/products/lighting-adaptors/cxa/",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    },
+    {
+     "page": "https://kwindustries.com/products/sports-lighting-series/slt-platform/",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    }
+   ]
+  },
+  "missing_instructions": [],
+  "html_only": true,
+  "page_and_robots_requests": 0,
+  "stopped": "",
+  "unattempted": 0,
+  "families": {
+   "listed": 1
+  },
+  "parts_with_parent": 0,
+  "spec_sources": {
+   "none": 3
+  }
+ },
+ "results": [
+  {
+   "url": "https://kwindustries.com/products/area-lighting-series/rsp/",
+   "variant": "series",
+   "children_kind": "listed",
+   "fields": {
+    "name": [
+     "RSP"
+    ],
+    "sku": [
+     "RSP"
+    ],
+    "children": [
+     "RSP10-4.0-11",
+     "RSP15-4.0-11",
+     "RSP15-4.5-11",
+     "RSP20-4.0-11",
+     "RSP20-4.5-11",
+     "RSP20-5.0-11",
+     "RSP20-5.0-7",
+     "RSP25-4.0-11",
+     "RSP25-4.5-11"
+    ],
+    "image": [
+     "https://kwindustries.com/wp-content/uploads/2022/11/kw-area-rsp.jpg"
+    ]
+   },
+   "trace": {
+    "name": [
+     "read ok"
+    ],
+    "sku": [
+     "read ok"
+    ],
+    "children": [
+     "read ok"
+    ],
+    "image": [
+     "read ok"
+    ]
+   },
+   "family": {
+    "kind": "listed",
+    "children": [
+     {
+      "code": "",
+      "url": "RSP10-4.0-11"
+     },
+     {
+      "code": "",
+      "url": "RSP15-4.0-11"
+     },
+     {
+      "code": "",
+      "url": "RSP15-4.5-11"
+     },
+     {
+      "code": "",
+      "url": "RSP20-4.0-11"
+     },
+     {
+      "code": "",
+      "url": "RSP20-4.5-11"
+     },
+     {
+      "code": "",
+      "url": "RSP20-5.0-11"
+     },
+     {
+      "code": "",
+      "url": "RSP20-5.0-7"
+     },
+     {
+      "code": "",
+      "url": "RSP25-4.0-11"
+     },
+     {
+      "code": "",
+      "url": "RSP25-4.5-11"
+     }
+    ]
+   }
+  },
+  {
+   "url": "https://kwindustries.com/products/lighting-adaptors/cxa/",
+   "variant": "series",
+   "children_kind": "listed",
+   "fields": {
+    "name": [
+     "CXA"
+    ],
+    "sku": [
+     "CXA"
+    ],
+    "children": [],
+    "image": [
+     "https://kwindustries.com/wp-content/uploads/2022/11/kw-adaptors-cxa.jpg"
+    ]
+   },
+   "trace": {
+    "name": [
+     "read ok"
+    ],
+    "sku": [
+     "read ok"
+    ],
+    "children": [
+     "read FAIL no matching HTML value"
+    ],
+    "image": [
+     "read ok"
+    ]
+   }
+  },
+  {
+   "url": "https://kwindustries.com/products/sports-lighting-series/slt-platform/",
+   "variant": "series",
+   "children_kind": "listed",
+   "fields": {
+    "name": [
+     "SLT Platform"
+    ],
+    "sku": [
+     "SLT Platform"
+    ],
+    "children": [],
+    "image": [
+     "https://kwindustries.com/wp-content/uploads/2022/11/kw-sports-slt.jpg"
+    ]
+   },
+   "trace": {
+    "name": [
+     "read ok"
+    ],
+    "sku": [
+     "read ok"
+    ],
+    "children": [
+     "read FAIL no matching HTML value"
+    ],
+    "image": [
+     "read ok"
+    ]
+   }
+  }
+ ]
+}

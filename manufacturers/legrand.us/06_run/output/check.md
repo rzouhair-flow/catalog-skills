@@ -1,0 +1,1 @@
+pass 923 Wattstopper product pages (926 list lines: 3 Vantage dropped), 0 blocks; capture = same-origin fetch in the browser (rung 2), lead p2 + split-5 p5; merged one line per URL key, dupcheck GATE PASS

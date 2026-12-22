@@ -1,0 +1,502 @@
+{
+ "site": "https://pecofasteners.com",
+ "learned": "2026-12-10 from 313 cached item pages + live check",
+ "navigation": {
+  "start": [
+   "https://pecofasteners.com/Category"
+  ],
+  "listing_links": {
+   "do": "read",
+   "css": "a[href^='/Category/Index/'], a[href^='/Category/Items/']",
+   "attr": "href",
+   "all": true
+  },
+  "product_links": {
+   "do": "read",
+   "css": "a[href^='/details/item?itemid=']",
+   "attr": "href",
+   "all": true
+  },
+  "instructions": "Open 'Products' (/Category). Each tile opens a /Category/Index/<id> page (Anchors, Electrical, Fasteners, Rope Chemicals & Tape, Tools, Clearance); open each tile again to reach a leaf /Category/Items/<id>, which lists every item in one page (the table pages 12/24/48/100 client-side, so read all links, never page). Each row's item number links to /details/item?itemid=<code>. Follow links only; never type or build URLs. The Items page 'Add' buttons, 'Log In', Cart and 'Request A Quote' are never used. Search is disallowed by robots.",
+  "not_products": [
+   "/Category/Index/",
+   "/Category/Items/",
+   "/Account",
+   "/Cart",
+   "/Search",
+   "/Form"
+  ]
+ },
+ "variants": [
+  {
+   "name": "kit",
+   "match": {
+    "css": "#tabIncludes"
+   },
+   "fields": {
+    "sku": {
+     "steps": [
+      {
+       "do": "read",
+       "css": "div.item-nums p.gray",
+       "attr": "text",
+       "extract": "Item\\s*#\\s*(\\S+)"
+      }
+     ],
+     "instructions": "Small grey line at the top right of the item, printed 'Item # <code>' (also in the box beside the image). Take the code after 'Item # ' (e.g. '14X212HB', '2505J'). The code equals the itemid in the address; 'J' = jar pack of the same item. Never use the data-details JSON ids or the category id.",
+     "verify": "equals the code after 'Item #' and the itemid in the URL (case-insensitive)",
+     "pitfalls": [
+      "the read returns the whole line 'Item # CODE': drop the 'Item # ' prefix",
+      "'J' suffix items are separate orderable pages with their own code",
+      "the image alt starts with the same code"
+     ],
+     "not_available_when": "never seen"
+    },
+    "name": {
+     "steps": [
+      {
+       "do": "read",
+       "css": "div.item-nums p.text-md",
+       "attr": "text"
+      }
+     ],
+     "instructions": "Bold description line under 'Item # <code>' (e.g. '1/4 X 2-1/2 HANGER BOLT ZINC PLATED'). The line under the 'Quantity/Add to Cart' box repeats it. The pack text ('100 PER BOX') is the separate block under UM/Weight.",
+     "verify": "description starts with the product's size/type, does not contain 'Item #'",
+     "pitfalls": [
+      "there is no h1 or JSON-LD on these pages",
+      "pack text is in #item-description, not in the name"
+     ],
+     "not_available_when": "never seen"
+    },
+    "category": {
+     "steps": [
+      {
+       "do": "read",
+       "css": "#breadCrumbContainer .breadCrumb a",
+       "attr": "text",
+       "all": true
+      }
+     ],
+     "instructions": "Breadcrumb at the top: 'Products > <Level 1, e.g. Fasteners> > <Level 2, e.g. Bolts> > <leaf, e.g. Hanger Bolts>'. Take the levels after 'Products'. The leaf is the specific category.",
+     "verify": "levels match the page breadcrumb without 'Products'",
+     "pitfalls": [
+      "the first crumb 'Products' is dropped by the engine",
+      "menu links in the top Shop menu are not the breadcrumb"
+     ],
+     "not_available_when": "never seen"
+    },
+    "image": {
+     "steps": [
+      {
+       "do": "read",
+       "css": "#enImgSlider img",
+       "attr": "src",
+       "all": true
+      }
+     ],
+     "instructions": "Large product photo left of the item details (click image to enlarge); image URL is /images/enImages/en_<file>. Thumbnails are /images/tnImages/tn_<file>. A few items have no photo.",
+     "verify": "URL is under /images/enImages or /images/tnImages, not the peco logo",
+     "pitfalls": [
+      "og:image meta is the site logo (/images/peco/peco-new 2c logo - JPEG.jpg) on every page: never use it",
+      "'Prop65Warning.jpg' under the photo is not a product photo"
+     ],
+     "not_available_when": "no photo slider under the item (2/313 cached pages)"
+    },
+    "specs": {
+     "steps": [
+      {
+       "do": "read",
+       "css": "#item-specs-table tr",
+       "attr": "text",
+       "pairs": [
+        "td:first-child",
+        "td:last-child"
+       ],
+       "all": true
+      }
+     ],
+     "instructions": "Tab 'Specs' ('Specifications' heading) lists rows of label then value (e.g. 'Insulation' / 'Heat'). The tab and table exist only when the site holds spec values (9 of 313 cached pages). UM, Weight, Pkg Qty and Case Qty beside the item are separate facts shown near the price: read them as extra attributes if wanted.",
+     "verify": "each row has a non-empty label and value",
+     "pitfalls": [
+      "most pages have an empty table or no Specs tab",
+      "'UM', 'Weight', 'Pkg Qty', 'Case Qty' are not in the table"
+     ],
+     "not_available_when": "no 'Specs' tab (most items)"
+    },
+    "spec_sheet": {
+     "steps": [
+      {
+       "do": "read",
+       "css": "#tabDocs .item-attachment a[target='_blank']:not([href*='sds' i])",
+       "attr": "href",
+       "all": true
+      }
+     ],
+     "instructions": "Open the 'Documents' tab (paperclip icon). The row labelled 'Spec Sheet' (or 'Spec Sheet 2') has 'View' and 'Download' links to a PDF under /images/pdf/ (e.g. 'ALS - Zip-It - W.pdf', shared by a family). Take the 'View' link. Never build /images/pdf/ URLs from a file name: if the tab is missing there is no link on the page.",
+     "verify": "link sits on the 'Spec Sheet' row; PDF is a family sheet that lists this item's code",
+     "pitfalls": [
+      "the page's data-details JSON holds the file name (iweb_att1path) but a file name alone is not a link: report it as evidence, mark 'link not on page'",
+      "'SDS Sheet' rows go to sds, not spec_sheet",
+      "most items (approx. 80%) have no Documents tab",
+      "never compose /images/pdf/ URLs",
+      "one series sheet (e.g. 'ALS - Sleeve Anchor - W.pdf') covers several items: a link, proven only when the item code is printed on a row"
+     ],
+     "not_available_when": "no 'Documents' tab, or its only row is 'SDS Sheet'; with a file name in data-details but no anchor: 'link not on page'"
+    },
+    "installation": {
+     "steps": [
+      {
+       "do": "read",
+       "css": "#tabDocs .item-attachment a[target='_blank'][href*='install' i], #tabDocs .item-attachment a[target='_blank'][href*='instruction' i]",
+       "attr": "href",
+       "all": true
+      }
+     ],
+     "instructions": "Open the item page; the 'Documents' tab (paperclip icon, tab strip under the description) lists attachments as a row: a label (the only labels seen are 'Spec Sheet', 'Spec Sheet 2', 'SDS Sheet') and 'View / Download' links to /images/pdf/<file>.pdf. Look for a row labelled 'Installation' or 'Instructions' (none seen). Take the 'View' link as it appears on the page. If there is no 'Documents' tab, there is no attachment. Never build /images/pdf/ URLs from a file name.",
+     "verify": "the link text next to the label matches this field and the PDF prints this item's code or its family",
+     "pitfalls": [
+      "the Documents tab only exists when the item has an attachment; most items show no tab at all",
+      "the label is not visible to the steps: they match the file name, so confirm the label in the page",
+      "never compose /images/pdf/ URLs",
+      "No label on the site marks this document type: the Documents tab only ever shows 'Spec Sheet', 'Spec Sheet 2' and 'SDS Sheet'. Report a link only if its label or file name clearly says so."
+     ],
+     "not_available_when": "no such row (0 seen)"
+    },
+    "manual": {
+     "steps": [
+      {
+       "do": "read",
+       "css": "#tabDocs .item-attachment a[target='_blank'][href*='manual' i]",
+       "attr": "href",
+       "all": true
+      }
+     ],
+     "instructions": "Open the item page; the 'Documents' tab (paperclip icon, tab strip under the description) lists attachments as a row: a label (the only labels seen are 'Spec Sheet', 'Spec Sheet 2', 'SDS Sheet') and 'View / Download' links to /images/pdf/<file>.pdf. Look for a row labelled 'Manual' (none seen). Take the 'View' link as it appears on the page. If there is no 'Documents' tab, there is no attachment. Never build /images/pdf/ URLs from a file name.",
+     "verify": "the link text next to the label matches this field and the PDF prints this item's code or its family",
+     "pitfalls": [
+      "the Documents tab only exists when the item has an attachment; most items show no tab at all",
+      "the label is not visible to the steps: they match the file name, so confirm the label in the page",
+      "never compose /images/pdf/ URLs"
+     ],
+     "not_available_when": "no such row (0 seen)"
+    },
+    "drawing_cad": {
+     "steps": [
+      {
+       "do": "read",
+       "css": "#tabDocs .item-attachment a[target='_blank'][href*='drawing' i], #tabDocs .item-attachment a[target='_blank'][href*='dwg' i]",
+       "attr": "href",
+       "all": true
+      }
+     ],
+     "instructions": "Open the item page; the 'Documents' tab (paperclip icon, tab strip under the description) lists attachments as a row: a label (the only labels seen are 'Spec Sheet', 'Spec Sheet 2', 'SDS Sheet') and 'View / Download' links to /images/pdf/<file>.pdf. Look for a row labelled 'Drawing' or 'CAD' (none seen). Take the 'View' link as it appears on the page. If there is no 'Documents' tab, there is no attachment. Never build /images/pdf/ URLs from a file name.",
+     "verify": "the link text next to the label matches this field and the PDF prints this item's code or its family",
+     "pitfalls": [
+      "the Documents tab only exists when the item has an attachment; most items show no tab at all",
+      "the label is not visible to the steps: they match the file name, so confirm the label in the page",
+      "never compose /images/pdf/ URLs"
+     ],
+     "not_available_when": "no such row (0 seen)"
+    },
+    "certificate": {
+     "steps": [
+      {
+       "do": "read",
+       "css": "#tabDocs .item-attachment a[target='_blank'][href*='cert' i]",
+       "attr": "href",
+       "all": true
+      }
+     ],
+     "instructions": "Open the item page; the 'Documents' tab (paperclip icon, tab strip under the description) lists attachments as a row: a label (the only labels seen are 'Spec Sheet', 'Spec Sheet 2', 'SDS Sheet') and 'View / Download' links to /images/pdf/<file>.pdf. Look for a row labelled 'Certificate' (none seen). Take the 'View' link as it appears on the page. If there is no 'Documents' tab, there is no attachment. Never build /images/pdf/ URLs from a file name.",
+     "verify": "the link text next to the label matches this field and the PDF prints this item's code or its family",
+     "pitfalls": [
+      "the Documents tab only exists when the item has an attachment; most items show no tab at all",
+      "the label is not visible to the steps: they match the file name, so confirm the label in the page",
+      "never compose /images/pdf/ URLs"
+     ],
+     "not_available_when": "no such row (0 seen)"
+    },
+    "sds": {
+     "steps": [
+      {
+       "do": "read",
+       "css": "#tabDocs .item-attachment a[target='_blank'][href*='sds' i]",
+       "attr": "href",
+       "all": true
+      }
+     ],
+     "instructions": "Open the item page; the 'Documents' tab (paperclip icon, tab strip under the description) lists attachments as a row: a label (the only labels seen are 'Spec Sheet', 'Spec Sheet 2', 'SDS Sheet') and 'View / Download' links to /images/pdf/<file>.pdf. The row is labelled 'SDS Sheet' (also 'SDS'); file names contain 'SDS' or 'MSDS'. Take the 'View' link as it appears on the page. If there is no 'Documents' tab, there is no attachment. Never build /images/pdf/ URLs from a file name.",
+     "verify": "row label is 'SDS Sheet' and the PDF is a safety data sheet",
+     "pitfalls": [
+      "the Documents tab only exists when the item has an attachment; most items show no tab at all",
+      "the label is not visible to the steps: they match the file name, so confirm the label in the page",
+      "never compose /images/pdf/ URLs"
+     ],
+     "not_available_when": "no 'SDS Sheet' row (12/313 cached pages have one: paints, chemicals)"
+    },
+    "catalog": {
+     "steps": [
+      {
+       "do": "read",
+       "css": "#tabDocs .item-attachment a[target='_blank'][href*='catalog' i]",
+       "attr": "href",
+       "all": true
+      }
+     ],
+     "instructions": "Open the item page; the 'Documents' tab (paperclip icon, tab strip under the description) lists attachments as a row: a label (the only labels seen are 'Spec Sheet', 'Spec Sheet 2', 'SDS Sheet') and 'View / Download' links to /images/pdf/<file>.pdf. Look for a row labelled 'Catalog' (none seen). There is no catalog link in the footer or menu. Take the 'View' link as it appears on the page. If there is no 'Documents' tab, there is no attachment. Never build /images/pdf/ URLs from a file name.",
+     "verify": "the link text next to the label matches this field and the PDF prints this item's code or its family",
+     "pitfalls": [
+      "the Documents tab only exists when the item has an attachment; most items show no tab at all",
+      "the label is not visible to the steps: they match the file name, so confirm the label in the page",
+      "never compose /images/pdf/ URLs"
+     ],
+     "not_available_when": "no such row (0 seen)"
+    },
+    "children": {
+     "steps": [
+      {
+       "do": "read",
+       "css": "#tabIncludes a[href*='/details/item?itemID=']",
+       "attr": "text",
+       "all": true
+      }
+     ],
+     "instructions": "Tab 'Item Includes' (box icon, 'Show Kit Contents'): a table 'Item / Qty'; each row is a component, code as the link text then its description, and its quantity. Child code = link text. Do not open components by typing URLs; the link is on the page.",
+     "verify": "each child code equals the link text on a row of the table",
+     "pitfalls": [
+      "kit item itself is orderable and keeps its own sku/name",
+      "link carries itemID (capital ID); codes are read from the text"
+     ],
+     "not_available_when": "no 'Item Includes' tab"
+    }
+   },
+   "children_kind": "listed"
+  },
+  {
+   "name": "single_item",
+   "match": {
+    "css": "#purchase-info"
+   },
+   "fields": {
+    "sku": {
+     "steps": [
+      {
+       "do": "read",
+       "css": "div.item-nums p.gray",
+       "attr": "text",
+       "extract": "Item\\s*#\\s*(\\S+)"
+      }
+     ],
+     "instructions": "Small grey line at the top right of the item, printed 'Item # <code>' (also in the box beside the image). Take the code after 'Item # ' (e.g. '14X212HB', '2505J'). The code equals the itemid in the address; 'J' = jar pack of the same item. Never use the data-details JSON ids or the category id.",
+     "verify": "equals the code after 'Item #' and the itemid in the URL (case-insensitive)",
+     "pitfalls": [
+      "the read returns the whole line 'Item # CODE': drop the 'Item # ' prefix",
+      "'J' suffix items are separate orderable pages with their own code",
+      "the image alt starts with the same code"
+     ],
+     "not_available_when": "never seen"
+    },
+    "name": {
+     "steps": [
+      {
+       "do": "read",
+       "css": "div.item-nums p.text-md",
+       "attr": "text"
+      }
+     ],
+     "instructions": "Bold description line under 'Item # <code>' (e.g. '1/4 X 2-1/2 HANGER BOLT ZINC PLATED'). The line under the 'Quantity/Add to Cart' box repeats it. The pack text ('100 PER BOX') is the separate block under UM/Weight.",
+     "verify": "description starts with the product's size/type, does not contain 'Item #'",
+     "pitfalls": [
+      "there is no h1 or JSON-LD on these pages",
+      "pack text is in #item-description, not in the name"
+     ],
+     "not_available_when": "never seen"
+    },
+    "category": {
+     "steps": [
+      {
+       "do": "read",
+       "css": "#breadCrumbContainer .breadCrumb a",
+       "attr": "text",
+       "all": true
+      }
+     ],
+     "instructions": "Breadcrumb at the top: 'Products > <Level 1, e.g. Fasteners> > <Level 2, e.g. Bolts> > <leaf, e.g. Hanger Bolts>'. Take the levels after 'Products'. The leaf is the specific category.",
+     "verify": "levels match the page breadcrumb without 'Products'",
+     "pitfalls": [
+      "the first crumb 'Products' is dropped by the engine",
+      "menu links in the top Shop menu are not the breadcrumb"
+     ],
+     "not_available_when": "never seen"
+    },
+    "image": {
+     "steps": [
+      {
+       "do": "read",
+       "css": "#enImgSlider img",
+       "attr": "src",
+       "all": true
+      }
+     ],
+     "instructions": "Large product photo left of the item details (click image to enlarge); image URL is /images/enImages/en_<file>. Thumbnails are /images/tnImages/tn_<file>. A few items have no photo.",
+     "verify": "URL is under /images/enImages or /images/tnImages, not the peco logo",
+     "pitfalls": [
+      "og:image meta is the site logo (/images/peco/peco-new 2c logo - JPEG.jpg) on every page: never use it",
+      "'Prop65Warning.jpg' under the photo is not a product photo"
+     ],
+     "not_available_when": "no photo slider under the item (2/313 cached pages)"
+    },
+    "specs": {
+     "steps": [
+      {
+       "do": "read",
+       "css": "#item-specs-table tr",
+       "attr": "text",
+       "pairs": [
+        "td:first-child",
+        "td:last-child"
+       ],
+       "all": true
+      }
+     ],
+     "instructions": "Tab 'Specs' ('Specifications' heading) lists rows of label then value (e.g. 'Insulation' / 'Heat'). The tab and table exist only when the site holds spec values (9 of 313 cached pages). UM, Weight, Pkg Qty and Case Qty beside the item are separate facts shown near the price: read them as extra attributes if wanted.",
+     "verify": "each row has a non-empty label and value",
+     "pitfalls": [
+      "most pages have an empty table or no Specs tab",
+      "'UM', 'Weight', 'Pkg Qty', 'Case Qty' are not in the table"
+     ],
+     "not_available_when": "no 'Specs' tab (most items)"
+    },
+    "spec_sheet": {
+     "steps": [
+      {
+       "do": "read",
+       "css": "#tabDocs .item-attachment a[target='_blank']:not([href*='sds' i])",
+       "attr": "href",
+       "all": true
+      }
+     ],
+     "instructions": "Open the 'Documents' tab (paperclip icon). The row labelled 'Spec Sheet' (or 'Spec Sheet 2') has 'View' and 'Download' links to a PDF under /images/pdf/ (e.g. 'ALS - Zip-It - W.pdf', shared by a family). Take the 'View' link. Never build /images/pdf/ URLs from a file name: if the tab is missing there is no link on the page.",
+     "verify": "link sits on the 'Spec Sheet' row; PDF is a family sheet that lists this item's code",
+     "pitfalls": [
+      "the page's data-details JSON holds the file name (iweb_att1path) but a file name alone is not a link: report it as evidence, mark 'link not on page'",
+      "'SDS Sheet' rows go to sds, not spec_sheet",
+      "most items (approx. 80%) have no Documents tab",
+      "never compose /images/pdf/ URLs",
+      "one series sheet (e.g. 'ALS - Sleeve Anchor - W.pdf') covers several items: a link, proven only when the item code is printed on a row"
+     ],
+     "not_available_when": "no 'Documents' tab, or its only row is 'SDS Sheet'; with a file name in data-details but no anchor: 'link not on page'"
+    },
+    "installation": {
+     "steps": [
+      {
+       "do": "read",
+       "css": "#tabDocs .item-attachment a[target='_blank'][href*='install' i], #tabDocs .item-attachment a[target='_blank'][href*='instruction' i]",
+       "attr": "href",
+       "all": true
+      }
+     ],
+     "instructions": "Open the item page; the 'Documents' tab (paperclip icon, tab strip under the description) lists attachments as a row: a label (the only labels seen are 'Spec Sheet', 'Spec Sheet 2', 'SDS Sheet') and 'View / Download' links to /images/pdf/<file>.pdf. Look for a row labelled 'Installation' or 'Instructions' (none seen). Take the 'View' link as it appears on the page. If there is no 'Documents' tab, there is no attachment. Never build /images/pdf/ URLs from a file name.",
+     "verify": "the link text next to the label matches this field and the PDF prints this item's code or its family",
+     "pitfalls": [
+      "the Documents tab only exists when the item has an attachment; most items show no tab at all",
+      "the label is not visible to the steps: they match the file name, so confirm the label in the page",
+      "never compose /images/pdf/ URLs",
+      "No label on the site marks this document type: the Documents tab only ever shows 'Spec Sheet', 'Spec Sheet 2' and 'SDS Sheet'. Report a link only if its label or file name clearly says so."
+     ],
+     "not_available_when": "no such row (0 seen)"
+    },
+    "manual": {
+     "steps": [
+      {
+       "do": "read",
+       "css": "#tabDocs .item-attachment a[target='_blank'][href*='manual' i]",
+       "attr": "href",
+       "all": true
+      }
+     ],
+     "instructions": "Open the item page; the 'Documents' tab (paperclip icon, tab strip under the description) lists attachments as a row: a label (the only labels seen are 'Spec Sheet', 'Spec Sheet 2', 'SDS Sheet') and 'View / Download' links to /images/pdf/<file>.pdf. Look for a row labelled 'Manual' (none seen). Take the 'View' link as it appears on the page. If there is no 'Documents' tab, there is no attachment. Never build /images/pdf/ URLs from a file name.",
+     "verify": "the link text next to the label matches this field and the PDF prints this item's code or its family",
+     "pitfalls": [
+      "the Documents tab only exists when the item has an attachment; most items show no tab at all",
+      "the label is not visible to the steps: they match the file name, so confirm the label in the page",
+      "never compose /images/pdf/ URLs"
+     ],
+     "not_available_when": "no such row (0 seen)"
+    },
+    "drawing_cad": {
+     "steps": [
+      {
+       "do": "read",
+       "css": "#tabDocs .item-attachment a[target='_blank'][href*='drawing' i], #tabDocs .item-attachment a[target='_blank'][href*='dwg' i]",
+       "attr": "href",
+       "all": true
+      }
+     ],
+     "instructions": "Open the item page; the 'Documents' tab (paperclip icon, tab strip under the description) lists attachments as a row: a label (the only labels seen are 'Spec Sheet', 'Spec Sheet 2', 'SDS Sheet') and 'View / Download' links to /images/pdf/<file>.pdf. Look for a row labelled 'Drawing' or 'CAD' (none seen). Take the 'View' link as it appears on the page. If there is no 'Documents' tab, there is no attachment. Never build /images/pdf/ URLs from a file name.",
+     "verify": "the link text next to the label matches this field and the PDF prints this item's code or its family",
+     "pitfalls": [
+      "the Documents tab only exists when the item has an attachment; most items show no tab at all",
+      "the label is not visible to the steps: they match the file name, so confirm the label in the page",
+      "never compose /images/pdf/ URLs"
+     ],
+     "not_available_when": "no such row (0 seen)"
+    },
+    "certificate": {
+     "steps": [
+      {
+       "do": "read",
+       "css": "#tabDocs .item-attachment a[target='_blank'][href*='cert' i]",
+       "attr": "href",
+       "all": true
+      }
+     ],
+     "instructions": "Open the item page; the 'Documents' tab (paperclip icon, tab strip under the description) lists attachments as a row: a label (the only labels seen are 'Spec Sheet', 'Spec Sheet 2', 'SDS Sheet') and 'View / Download' links to /images/pdf/<file>.pdf. Look for a row labelled 'Certificate' (none seen). Take the 'View' link as it appears on the page. If there is no 'Documents' tab, there is no attachment. Never build /images/pdf/ URLs from a file name.",
+     "verify": "the link text next to the label matches this field and the PDF prints this item's code or its family",
+     "pitfalls": [
+      "the Documents tab only exists when the item has an attachment; most items show no tab at all",
+      "the label is not visible to the steps: they match the file name, so confirm the label in the page",
+      "never compose /images/pdf/ URLs"
+     ],
+     "not_available_when": "no such row (0 seen)"
+    },
+    "sds": {
+     "steps": [
+      {
+       "do": "read",
+       "css": "#tabDocs .item-attachment a[target='_blank'][href*='sds' i]",
+       "attr": "href",
+       "all": true
+      }
+     ],
+     "instructions": "Open the item page; the 'Documents' tab (paperclip icon, tab strip under the description) lists attachments as a row: a label (the only labels seen are 'Spec Sheet', 'Spec Sheet 2', 'SDS Sheet') and 'View / Download' links to /images/pdf/<file>.pdf. The row is labelled 'SDS Sheet' (also 'SDS'); file names contain 'SDS' or 'MSDS'. Take the 'View' link as it appears on the page. If there is no 'Documents' tab, there is no attachment. Never build /images/pdf/ URLs from a file name.",
+     "verify": "row label is 'SDS Sheet' and the PDF is a safety data sheet",
+     "pitfalls": [
+      "the Documents tab only exists when the item has an attachment; most items show no tab at all",
+      "the label is not visible to the steps: they match the file name, so confirm the label in the page",
+      "never compose /images/pdf/ URLs"
+     ],
+     "not_available_when": "no 'SDS Sheet' row (12/313 cached pages have one: paints, chemicals)"
+    },
+    "catalog": {
+     "steps": [
+      {
+       "do": "read",
+       "css": "#tabDocs .item-attachment a[target='_blank'][href*='catalog' i]",
+       "attr": "href",
+       "all": true
+      }
+     ],
+     "instructions": "Open the item page; the 'Documents' tab (paperclip icon, tab strip under the description) lists attachments as a row: a label (the only labels seen are 'Spec Sheet', 'Spec Sheet 2', 'SDS Sheet') and 'View / Download' links to /images/pdf/<file>.pdf. Look for a row labelled 'Catalog' (none seen). There is no catalog link in the footer or menu. Take the 'View' link as it appears on the page. If there is no 'Documents' tab, there is no attachment. Never build /images/pdf/ URLs from a file name.",
+     "verify": "the link text next to the label matches this field and the PDF prints this item's code or its family",
+     "pitfalls": [
+      "the Documents tab only exists when the item has an attachment; most items show no tab at all",
+      "the label is not visible to the steps: they match the file name, so confirm the label in the page",
+      "never compose /images/pdf/ URLs"
+     ],
+     "not_available_when": "no such row (0 seen)"
+    }
+   }
+  }
+ ]
+}

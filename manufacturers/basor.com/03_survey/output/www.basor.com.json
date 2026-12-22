@@ -1,0 +1,210 @@
+{
+  "site": "https://www.basor.com",
+  "surveyed": "2026-12-11",
+  "sample_size": 30,
+  "fetch_failures": {},
+  "product_url_marker": "",
+  "page_kinds": {
+    "product": 30
+  },
+  "not_product_pages": {},
+  "family_pages": {
+    "count": 0,
+    "of": 0,
+    "examples": {}
+  },
+  "page_type": "server_html",
+  "document_sections_seen": [],
+  "site_furniture_documents": [],
+  "site_furniture_routes": [],
+  "fields": {
+    "sku": {
+      "routes": [
+        {
+          "type": "css",
+          "how": "article > table a[href*=\"select_list\"]",
+          "proof": "159/159 (site_survey check, all REF pages, cache)",
+          "status": "proven",
+          "examples": []
+        }
+      ],
+      "instructions": "Family page: the orderable codes are the Reference cells (6-digit numbers, one per finish GS/GC/EZ/i304/i316/AL...) of the \"Characteristics and references\" table; the row label (e.g. \"STB2 12-32\") is the model, the H1 suffix the family code. Ignore commented-out rows.",
+      "sku_kind": "family"
+    },
+    "name": {
+      "routes": [
+        {
+          "type": "css",
+          "how": "article .producto_imas h1",
+          "proof": "159/159 (site_survey check, all REF pages, cache)",
+          "status": "proven",
+          "examples": []
+        }
+      ],
+      "instructions": "Product/family title: the H1 above the main photo in the article."
+    },
+    "category": {
+      "routes": [
+        {
+          "type": "css",
+          "how": ".breadcrumb p a",
+          "proof": "155/159 (site_survey check, all REF pages, cache)",
+          "status": "partial",
+          "examples": []
+        }
+      ],
+      "instructions": "Breadcrumb links after \"Products\" (product line > section). results/ pages show \"Search results\" only: use the REF category."
+    },
+    "image": {
+      "routes": [
+        {
+          "type": "css",
+          "how": "article img.foto_principal@src",
+          "proof": "159/159 (site_survey check, all REF pages, cache)",
+          "status": "proven",
+          "examples": []
+        }
+      ],
+      "instructions": "Main photo img.foto_principal (foto_principal_<id>.jpg); gallery under the Gallery accordion."
+    },
+    "specs": {
+      "routes": [
+        {
+          "type": "css",
+          "how": ".caracteristicas table tr",
+          "proof": "157/159 (site_survey check, all REF pages, cache)",
+          "status": "proven",
+          "examples": []
+        }
+      ],
+      "instructions": "General characteristics accordion: icon rows (title=Ancho/Alto/Largo/Peso = width/height/length/weight) with ranges; per-model values in the references table."
+    },
+    "spec_sheet": {
+      "routes": [
+        {
+          "type": "css",
+          "how": "table.downloads a:-soup-contains(\"Data sheet\", \"Data Sheet\")@onclick",
+          "proof": "65/159 (site_survey check, all REF pages, cache)",
+          "status": "partial",
+          "examples": []
+        }
+      ],
+      "instructions": "Downloads accordion: link labelled \"Data sheet ...\" / \"Data Sheet\". URL is inside onclick=\"window.open('<url>', '_blank')\" (href is javascript:void(0)). Many pages have only a \"B## Detail\" drawing."
+    },
+    "installation": {
+      "routes": [],
+      "status": "not published",
+      "reason": "not published: no installation guide label in the Downloads accordion of the 159 REF pages (labels seen: Detail, Data sheet, FLYER, Catalogue, BIM Models)",
+      "instructions": "not published: no installation guide label in the Downloads accordion of the 159 REF pages (labels seen: Detail, Data sheet, FLYER, Catalogue, BIM Models)"
+    },
+    "manual": {
+      "routes": [],
+      "status": "not published",
+      "reason": "not published: same label census as installation",
+      "instructions": "not published: same label census as installation"
+    },
+    "drawing_cad": {
+      "routes": [
+        {
+          "type": "css",
+          "how": "table.downloads a:-soup-contains(\"Detail\", \"BIM\")@onclick",
+          "proof": "133/159 (site_survey check, all REF pages, cache)",
+          "status": "partial",
+          "examples": []
+        }
+      ],
+      "instructions": "Downloads accordion: \"B## Detail\" dimensioned drawing PDF and \"BIM Models\" links; URL in onclick window.open."
+    },
+    "certificate": {
+      "routes": [],
+      "status": "not published",
+      "reason": "not published: no certificate/declaration/RoHS label in Downloads; data sheets naming \"UNE-EN IEC 61537\" are test data sheets, kept as spec_sheet",
+      "instructions": "not published: no certificate/declaration/RoHS label in Downloads; data sheets naming \"UNE-EN IEC 61537\" are test data sheets, kept as spec_sheet"
+    },
+    "sds": {
+      "routes": [],
+      "status": "not published",
+      "reason": "not published",
+      "instructions": "not published"
+    },
+    "catalog": {
+      "routes": [
+        {
+          "type": "css",
+          "how": "table.downloads a:-soup-contains(\"FLYER\", \"Catalogue\")@onclick",
+          "proof": "11/159 (site_survey check, all REF pages, cache)",
+          "status": "partial",
+          "examples": []
+        }
+      ],
+      "instructions": "Downloads accordion: \"FLYER\" / \"Catalogue\" links; URL in onclick window.open."
+    },
+    "lifecycle": {
+      "routes": [],
+      "status": "not published",
+      "reason": "not published",
+      "instructions": "not published"
+    },
+    "children": {
+      "routes": [
+        {
+          "type": "css",
+          "how": "article > table tr",
+          "proof": "159/159 (site_survey check, all REF pages, cache)",
+          "status": "proven",
+          "examples": []
+        }
+      ],
+      "instructions": "Each table row = one model; each linked Reference = one orderable child code."
+    },
+    "etim": {
+      "routes": [],
+      "status": "not published",
+      "reason": "not published: no ETIM code on pages",
+      "instructions": "not published: no ETIM code on pages"
+    },
+    "description": {
+      "routes": [],
+      "status": "not published",
+      "reason": "not published: no prose description on eCatalogue pages; meta description empty on 159/159",
+      "instructions": "not published: no prose description on eCatalogue pages; meta description empty on 159/159"
+    }
+  },
+  "rules": [
+    "Never compose or guess a URL: every value comes from a listed route or the browser instructions.",
+    "A route below 90% of the sample is partial: try the next route, then the browser instructions, then record not_available_when."
+  ],
+  "sample_urls": [
+    "https://www.basor.com/ecatalogo/en/view/results/cml",
+    "https://www.basor.com/ecatalogo/en/view/products/basorsupport_-_supporting_systems/ceiling/support_c-sho_",
+    "https://www.basor.com/ecatalogo/en/view/results/cmr",
+    "https://www.basor.com/ecatalogo/en/view/products/basortrav_-_cable_ladders/british_standard_bsl_serie/bsl/cable_tray_bsl_h125",
+    "https://www.basor.com/ecatalogo/en/view/results/mlr",
+    "https://www.basor.com/ecatalogo/en/view/products/basorsupport_-_supporting_systems/floor/support_sp8",
+    "https://www.basor.com/ecatalogo/en/view/results/mml",
+    "https://www.basor.com/ecatalogo/en/view/products/basortub_-_rigid_tubes/insulating/accessories_rlh-clh-pvc/union_joint_jur1250",
+    "https://www.basor.com/ecatalogo/en/view/products/basorfix_-_accessories/systems_41_82/spring_nut_tm41",
+    "https://www.basor.com/ecatalogo/en/view/products/basortray_-_cable_tray/nr2e/accessories_nr2e/junre-a_h75",
+    "https://www.basor.com/ecatalogo/en/view/products/basorfix_-_accessories/systems_41_82/accessory_4182f_",
+    "https://www.basor.com/ecatalogo/en/view/products/basorflex_-_flexible_tubes/accessories_flexl/fitting_bgq_m",
+    "https://www.basor.com/ecatalogo/en/view/products/basortub_-_rigid_tubes/insulating/accessories_rlh-clh-pvc/tube_clamp_abr1250",
+    "https://www.basor.com/ecatalogo/en/view/products/basorfix_-_accessories/fastening/beam_clamp_gv2_",
+    "https://www.basor.com/ecatalogo/en/view/products/basorfix_-_accessories/threaded/support_sbl_",
+    "https://www.basor.com/ecatalogo/en/view/products/basortray_-_cable_tray/nr2e/accessories_nr2e/ucnre",
+    "https://www.basor.com/ecatalogo/en/view/products/basorfix_-_accessories/systems_41_82/accessory_4182h_",
+    "https://www.basor.com/ecatalogo/en/view/products/basorsupport_-_supporting_systems/ceiling/support_c-svo",
+    "https://www.basor.com/ecatalogo/en/view/products/basorfix_-_accessories/fastening/bean_clamp_bvl",
+    "https://www.basor.com/ecatalogo/en/view/products/basorfil_-_wire_mesh_cable_trays/bfr_standard/cover_tbf_60",
+    "https://www.basor.com/ecatalogo/en/view/products/basorsupport_-_supporting_systems/ceiling/support_spd8",
+    "https://www.basor.com/ecatalogo/en/view/products/basorsupport_-_supporting_systems/wall/support_sp8",
+    "https://www.basor.com/ecatalogo/en/view/products/basortub_-_rigid_tubes/conduit/accessories/noozle_bq",
+    "https://www.basor.com/ecatalogo/en/view/products/basorsupport_-_supporting_systems/floor/support_sp4d_",
+    "https://www.basor.com/ecatalogo/en/view/products/basorsupport_-_supporting_systems/wall/simple_gusset_ks_",
+    "https://www.basor.com/ecatalogo/en/view/products/basorsupport_-_supporting_systems/ceiling/support_sp3s",
+    "https://www.basor.com/ecatalogo/en/view/products/basorfix_-_accessories/systems_41_82/profile_p41-d_41x82_",
+    "https://www.basor.com/ecatalogo/en/view/products/basortub_-_rigid_tubes/tml_tmr/tml_nonthreaded_metal_tube/tml",
+    "https://www.basor.com/ecatalogo/en/view/products/basorsupport_-_supporting_systems/wall/support_c-sho",
+    "https://www.basor.com/ecatalogo/en/view/products/basorfix_-_accessories/threaded/washer_din125"
+  ],
+  "instructions": "Hand routes 2026-12-11 (sample gap, fixed proxy): the survey classed every page 'other' (no JSON-LD/itemprop); server HTML carries all data in article.producto_imas, .caracteristicas accordion (General characteristics / Downloads / Gallery) and the references table. Document URLs live in onclick window.open('...'), not href."
+}

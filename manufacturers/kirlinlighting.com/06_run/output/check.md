@@ -1,0 +1,1 @@
+pass (lighting 2026-12-13: 304/304 product pages captured (lead p4 0-151 + 228-303, split-5 p5 152-241), 0 blocks; lighting-results.csv 304 lines, products.csv 304, models.csv 1348 retired; dupcheck GATE PASS)

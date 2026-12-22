@@ -1,0 +1,14 @@
+# Skill gaps: <slug>
+
+Rule 5.2 in [rules.md](../../_shared/rules.md): when a command falls short, add a row, write
+`fail: gap G<n>` in that stage's `check.md`, and stop that step.
+
+| # | stage | command | expected | actual | evidence URL | proposed fix |
+|---|---|---|---|---|---|---|
+| G1 | 02 | scrape.py --discover-only | discovery that honours robots Crawl-delay | host states Crawl-delay 300; engine caps delay at 15 s (site_scrape.MAX_CRAWL_DELAY), so rung 1 would break robots | https://www.pacolighting.com/robots.txt | contract: when Crawl-delay > 15 say "skip step 4, discover on rung 2". Fixed here: browser read sitemap-paco.xml (100 product ids) + /products listing pages 1-4 (100 slugged URLs, same ids) |
+| G2 | 02 | (contract) REF comparison | REF URLs resolve to current URLs | REF holds old ids (/products/39/prcd) that 302 to new ids (/products/358/prcd); no engine command probes redirects | https://www.pacolighting.com/products/39/prcd | add a redirect-probe command (status + Location, paced). Done here in browser via context.request maxRedirects 0, 5 s gap (ref-redirects.txt) |
+| G3 | all | _tools/browser-capture.md | page steps on a Crawl-delay host via browser | used browser capture (G6 stopgap, no --html-dir) | - | engine `--html-dir` import |
+| G4 | 03 | site_survey survey | name/sku/category/specs routes | page_type js_app_shell though HTML holds all data; sku route = JSON "catalog_number" = label 'Catalog Number' (furniture); category/specs not found; document routes found as prose "PDF in embedded JSON" with truncated &quot; URLs | https://www.pacolighting.com/products/325/mdi4 | parse `[data-initial-data]` JSON (list[].category/files[].file.url) as a doc route; Fixed here: hand routes (h1 .u-mr-1, #spectypes_web blocks) + json_select doc routes in playbook |
+| G5 | 03 | site_survey check | prose page_state routes checked | installation/drawing_cad/catalog/photometry 0/20 although every page carries them in #downloads JSON | https://www.pacolighting.com/products/325/mdi4 | let check run json_select routes. Here: proven by 05 replay |
+| G6 | lighting A | (brief) replay 06 on runs/_cache | cached pages of the 93 gap URLs | runs/_cache holds 0 pacolighting pages (2026-12-11 browser dumps imported, cache later cleared), so no cache-only 05/06 replay was possible | - | keep imported browser pages in runs/_cache (or a per-host cache folder) until 08; here: 17-page live fetch check instead (`06_run/output/lighting-capture/live-check-2026-12-13.json`) |
+| G7 | lighting A | site_playbook check | catalog route from a listing page (rule 3.11 item 3) | playbook routes read only the product page; family brochures live on /library/catalogs | https://www.pacolighting.com/library/catalogs | playbook "from_listing" route (listing URL + slug regex -> value). Here: mapping in `06_run/output/lighting-replay/build.py` (rapp-* 9, lgl, pucsw) |

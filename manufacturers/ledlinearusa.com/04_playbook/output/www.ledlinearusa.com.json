@@ -1,0 +1,42 @@
+{
+  "site": "https://www.ledlinearusa.com",
+  "learned": "2026-12-11, sample B1 agent (sample gap-fill), plain HTTP rung 1, shape after soleracorp.com playbook. Walk-through of HTML: vault (luminaire, configurator), xoolum-ip67 (tape with light-colour switch), hydra-dynamic-rgb (tape layout, no h1, no image), luna, mars-architectural-pendant, neptune-ip68 (not-in-US stub, excluded), plus the 30-page survey sample.",
+  "navigation": {
+    "start": ["https://www.ledlinearusa.com/sitemap.xml"],
+    "product_links": {"do": "read", "css": "loc", "all": true},
+    "instructions": "Sitemap index -> sitemaps/product/sitemap.xml (product detail pages) + sitemaps/product-family/sitemap.xml (9 category listings: Indoor Luminaires, LED Tapes, ...; not products) + sitemaps/pages/sitemap.xml (9 /products/ stubs saying 'Product is not available in US': not in scope). Menu Products > Indoor/Outdoor/Components lists the same pages.",
+    "not_products": ["/products/assembled-solutions", "/products/indoor-luminaires", "/products/outdoor-flex-lights", "/products/outdoor-luminaires", "/products/led-tapes", "/products/profiles-optics", "/products/drivers-controllers", "/products/discontinued-products", "/fileadmin/"]
+  },
+  "variants": [
+    {
+      "name": "series",
+      "match": {"css": ".product.product-spec .rootline"},
+      "fields": {
+        "sku": {"steps": [{"do": "read", "css": ".rootline li.current a"}], "sku_kind": "series",
+          "instructions": "Breadcrumb above the product (LED Linear (US) > Products > <product>): the last item is the series name (VAULT, XOOLUM IP67, HYDRA - Dynamic RGB). No orderable article number is printed on the page; codes are only in the Spec sheet ordering table: never build them.",
+          "verify": "equals the h1 where there is one", "pitfalls": ["tape layout pages (hydra-dynamic-rgb) have no h1", "file names (spec-vault.pdf, vault-dwg.zip) are not codes"], "not_available_when": "never seen"},
+        "name": {"steps": [{"do": "read", "css": ".rootline li.current a"}],
+          "instructions": "Same breadcrumb item as sku; the h1 (when present) shows the same name, sometimes split by spans (XOO LUM IP67).",
+          "verify": "matches <title> before ' | LED Linear'", "pitfalls": [], "not_available_when": "never seen"},
+        "description": {"steps": [{"do": "read", "css": ".product-spec p", "all": true}],
+          "instructions": "Intro paragraph under the name and highlight texts. No technical spec table on the page.",
+          "verify": "prose about this product", "pitfalls": ["cookie banner and footer paragraphs sit outside .product-spec"], "not_available_when": "never seen"},
+        "image": {"steps": [{"do": "read", "css": ".product-spec img.img-fluid, .product-spec img.product-show-banner-bg", "attr": "src"}],
+          "instructions": "Product intro picture (img.img-fluid, file *-product-intro*) or the header banner photo (img.product-show-banner-bg, *-overview-header*), whichever comes first. Ignore award badges (img.lazyload) and highlight icons. Record the URL; never download.",
+          "verify": "file name contains the product slug, not an award", "pitfalls": ["award badges are the first imgs in .product-spec"], "not_available_when": "tape layouts (hydra-dynamic-rgb) have no product image in server HTML"},
+        "spec_sheet": {"steps": [{"do": "read", "css": ".download-groups a[href*='spec-sheet']", "attr": "href", "all": true}],
+          "instructions": "Downloads section (anchor #downloads), group 'Product information': link titled 'Spec sheet' -> /fileadmin/ledlinearusa/downloads/spec-sheets*/spec-<product>.pdf. Pages with a light-colour switch (Static White / Tunable White / RGB) can list one sheet per colour. Record hrefs; never open.",
+          "verify": "PDF under /downloads/spec-sheets", "pitfalls": ["menu PDFs on every page (Component compatibility, Voltage Drop Chart, Title24) are site furniture"], "not_available_when": "never seen"},
+        "installation": {"steps": [{"do": "read", "css": ".download-group-instructions a[href]", "attr": "href", "all": true}],
+          "instructions": "Downloads > 'Instructions' group: 'Mounting instruction ...' PDFs.",
+          "verify": "PDF under /downloads/installations-products/", "pitfalls": [], "not_available_when": "never seen"},
+        "drawing_cad": {"steps": [{"do": "read", "css": ".download-group-metrics a[href*='/dwg/']", "attr": "href", "all": true, "optional": true}],
+          "instructions": "Downloads > 'Photometrics & drawings': 'Technical drawing' (dwg .zip). Record the URL only.",
+          "verify": "zip under /downloads/dwg/", "pitfalls": ["never download ZIPs"], "not_available_when": "about 2/3 of pages (tapes, profiles) have no drawing"},
+        "catalog": {"steps": [{"do": "read", "css": ".download-group-info a[href*='brochure']", "attr": "href", "all": true, "optional": true}],
+          "instructions": "Downloads > 'Product information': 'Product card' / 'Product brochure' PDFs.",
+          "verify": "PDF under /downloads/product-brochure*/", "pitfalls": [], "not_available_when": "about half the pages"}
+      }
+    }
+  ]
+}

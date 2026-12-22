@@ -1,0 +1,22 @@
+{
+ "recipe": "manufacturers/engproducts.com/03_survey/output/www.engproducts.com.json",
+ "sample": 30,
+ "page_type": "server_html",
+ "fields": {
+  "sku": "0/30 not_found_on_sample",
+  "name": "30/30 proven",
+  "category": "30/30 proven",
+  "image": "0/30 not_found_on_sample",
+  "specs": "25/30 partial",
+  "spec_sheet": "30/30 proven",
+  "installation": "4/30 partial",
+  "manual": "0/30 not_found_on_sample",
+  "drawing_cad": "5/30 partial",
+  "certificate": "1/30 partial",
+  "sds": "0/30 not_found_on_sample",
+  "catalog": "0/30 not_found_on_sample",
+  "lifecycle": "0/30 not_found_on_sample",
+  "children": "3/30 partial",
+  "etim": "0/30 not_found_on_sample"
+ }
+}

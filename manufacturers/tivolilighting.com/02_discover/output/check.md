@@ -1,0 +1,1 @@
+pass (lighting lead p3: sitemap_index -> tivoli_product-sitemap 198 + 4 mega-menu-only (commercial-string-light-120v, dmx-splt-8, mofett, trace-pro-static-white) = 202 product pages; 123 category listing pages appended (lines 202-324) for listing-vs-sitemap check; 22 sitemap products not in the menu; WP REST has no product route; site search not used (query URLs disallowed)

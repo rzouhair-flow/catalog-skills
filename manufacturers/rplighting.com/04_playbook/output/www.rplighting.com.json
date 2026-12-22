@@ -1,0 +1,326 @@
+{
+ "site": "https://www.rplighting.com",
+ "learned": "2026-12-11, rplighting ICM agent (shape copied from finelite.com playbook), rung 1 plain HTTP, HTML-only reading of cached survey pages: 1052, 4126, 1016W, BVF50L, 7621T, RH20, 4352, 8652 (plus the 30-page survey sample). WordPress (Genesis) custom post type rpl_product, server HTML.",
+ "navigation": {
+  "start": [
+   "https://www.rplighting.com/rpl_product-sitemap.xml"
+  ],
+  "product_links": {
+   "do": "read",
+   "css": "loc",
+   "all": true
+  },
+  "instructions": "Yoast sitemap /rpl_product-sitemap.xml lists every product page under /rpl_product/<slug>/. Drop the bare archive /rpl_product/. Slugs change: old URLs 301 to the new slug.",
+  "not_products": [
+   "/rpl_product/$",
+   "/products/",
+   "/catalog/",
+   "/quote/",
+   "/wp-admin/"
+  ]
+ },
+ "variants": [
+  {
+   "name": "product",
+   "match": {
+    "css": "div.product_id"
+   },
+   "children_kind": "listed",
+   "fields": {
+    "sku": {
+     "steps": [
+      {
+       "do": "read",
+       "css": "div.product_id"
+      }
+     ],
+     "instructions": "The code in the box directly under the H1 title (div.product_id), e.g. '4126', 'BVF50L', '8708-3CCT'. When it reads '<code> Series' (e.g. '1052 Series') the page is a series: record the code with sku_kind series, not an orderable SKU.",
+     "pitfalls": [
+      "'1052 Series' is a series code (about 40% of pages)",
+      "the URL slug is not the code (bath-fan-light-50-cfm -> BVF50L)",
+      "one box can hold several comma-separated codes ('LC-WW-79, LC-BN-79, LC-OB-79' on /rpl_product/light-kit-cover-lc-79/): split on ', ', each is an orderable finish code"
+     ]
+    },
+    "name": {
+     "steps": [
+      {
+       "do": "read",
+       "css": "h1.entry-title"
+      }
+     ],
+     "instructions": "The H1 title, e.g. '4126: Linear 4′ Strip LED Light'. Closeouts start with 'Closeout – '.",
+     "pitfalls": [
+      "accessory pages use a generic H1 ('Track Lighting Accessories' on 7621T): the code is in div.product_id"
+     ]
+    },
+    "description": {
+     "steps": [
+      {
+       "do": "read",
+       "css": ".entry-content_right > p"
+      }
+     ],
+     "instructions": "First paragraph on the right under 'Specifications', after the image slider.",
+     "not_available_when": "about 68% of pages (older lamp/fan/track pages) have only the spec bullet list, no paragraph"
+    },
+    "category": {
+     "steps": [
+      {
+       "do": "read",
+       "css": "article.rpl_product",
+       "attr": "class",
+       "extract": "product-category-([a-z0-9_-]+)"
+      }
+     ],
+     "instructions": "No visible category on product pages; the breadcrumb is 'Product > <name>' (site furniture). The article element's class carries WordPress taxonomy tokens 'product-category-<slug>' (e.g. ceiling-fans, linear, exit-signs); the first token is the category slug.",
+     "not_available_when": "about 7% of pages carry no product-category token (4352, 8652)"
+    },
+    "image": {
+     "steps": [
+      {
+       "do": "read",
+       "css": "meta[property='og:image']",
+       "attr": "content"
+      }
+     ],
+     "instructions": "The main product photo (og:image, also the first slider image), e.g. /wp-content/uploads/2016/08/1016W-Featured-Image.jpg. Record the URL only."
+    },
+    "specs": {
+     "steps": [
+      {
+       "do": "read",
+       "css": ".entry-content_right > ul > li",
+       "all": true
+      }
+     ],
+     "instructions": "Bullet list under the description on the right ('120V | 3-speed | reversible;', '50,000 rated life hours.'). Ignore image-slider slides (li.ms-image, inside the slider div) and bullets that are only document links (FTC guide, Installation Instructions).",
+     "pitfalls": [
+      "slider slides are li elements too",
+      "document links (FTC Energy Guide, Installation Instructions, Downrod Compatibility Sheet) sit in the same list"
+     ],
+     "not_available_when": "trim pages such as 8652 have no bullets"
+    },
+    "spec_sheet": {
+     "steps": [
+      {
+       "do": "read",
+       "css": "a[href$='.pdf']",
+       "attr": "href",
+       "text": "(?i)specification sheet|spec ?sheet",
+       "all": true
+      }
+     ],
+     "instructions": "Left block under the image: 'Download the specification sheet for this product here.' (older pages); newer pages list one '<CODE> Specification Sheet' link per variant on the right. Record every such PDF link. Links only.",
+     "pitfalls": [
+      "'Download the photo metric sheet ...' and 'Download the IES sheet ...' are photometrics, not spec sheets",
+      "newer sheets are hosted on images.salsify.com with opaque file names (4436): the link text names the code"
+     ],
+     "not_available_when": "about 10% of pages (accessories, trims) have no spec sheet"
+    },
+    "installation": {
+     "steps": [
+      {
+       "do": "read",
+       "css": "a[href$='.pdf']",
+       "attr": "href",
+       "text": "(?i)install",
+       "all": true
+      }
+     ],
+     "instructions": "Links labelled 'Installation Instructions', 'Installation Guide' (English/Spanish/French), 'Install instructions' or '<code> Installation Instructions', in the left block or the right bullet list.",
+     "not_available_when": "about half of pages"
+    },
+    "drawing_cad": {
+     "steps": [
+      {
+       "do": "read",
+       "css": ".entry-content-left a[href]",
+       "attr": "href",
+       "text": "(?i)photo ?metric|IES",
+       "all": true
+      }
+     ],
+     "instructions": "Left block: 'Download the photo metric sheet for this product here.' (PDF or ZIP) and 'Download the IES sheet for this product here.' (ZIP/IES). Photometric data, not CAD. Do not open.",
+     "not_available_when": "fans and accessories (about 60%)"
+    },
+    "children": {
+     "steps": [
+      {
+       "do": "read",
+       "css": ".entry-content_right a[href$='.pdf']",
+       "text": "Specification Sheet",
+       "extract": "^\\s*(\\S+)\\s+Specification Sheet",
+       "all": true,
+       "optional": true
+      }
+     ],
+     "instructions": "Newer pages list one spec sheet per orderable variant; the link text is '<CODE> Specification Sheet' (4126WH-3W-3CCT, 4126WH-3W-3CCT-EM ...). Each code is a child of the page's code. Series pages without these links: children are only on the spec sheet's ordering table (pdf_listed), not on the page; never build codes.",
+     "not_available_when": "about 90% of pages (no per-variant links)"
+    },
+    "manual": {
+     "steps": [],
+     "instructions": "Not published: no owner's manual separate from the installation instructions."
+    },
+    "catalog": {
+     "steps": [],
+     "instructions": "Not published per product: the full catalog/supplement is linked from the home page only (site furniture)."
+    },
+    "lifecycle": {
+     "steps": [],
+     "instructions": "Not published as a field; closeout products say 'Closeout – ' in the H1."
+    }
+   }
+  },
+  {
+   "name": "product_no_code_box",
+   "match": {
+    "css": "article.rpl_product"
+   },
+   "children_kind": "listed",
+   "fields": {
+    "sku": {
+     "steps": [
+      {
+       "do": "read",
+       "css": "h1.entry-title",
+       "extract": "^\\s*([A-Z0-9-]*\\d[A-Z0-9-]*)\\b",
+       "optional": true
+      }
+     ],
+     "instructions": "About 1.5% of product pages (1111LED, 1106LED, 1077WLED, 1010WLED, 1091 'Coming Soon', glass shades) have no div.product_id box. When the H1 starts with a code (digits, e.g. '1111LED', '1091 – Coming Soon') that is the code; otherwise (e.g. 'Side and Center Glass Shades') not published on the page.",
+     "pitfalls": [
+      "never take a code from the URL slug"
+     ]
+    },
+    "name": {
+     "steps": [
+      {
+       "do": "read",
+       "css": "h1.entry-title"
+      }
+     ],
+     "instructions": "The H1 title, e.g. '4126: Linear 4′ Strip LED Light'. Closeouts start with 'Closeout – '.",
+     "pitfalls": [
+      "accessory pages use a generic H1 ('Track Lighting Accessories' on 7621T): the code is in div.product_id"
+     ]
+    },
+    "description": {
+     "steps": [
+      {
+       "do": "read",
+       "css": ".entry-content_right > p"
+      }
+     ],
+     "instructions": "First paragraph on the right under 'Specifications', after the image slider.",
+     "not_available_when": "about 68% of pages (older lamp/fan/track pages) have only the spec bullet list, no paragraph"
+    },
+    "category": {
+     "steps": [
+      {
+       "do": "read",
+       "css": "article.rpl_product",
+       "attr": "class",
+       "extract": "product-category-([a-z0-9_-]+)"
+      }
+     ],
+     "instructions": "No visible category on product pages; the breadcrumb is 'Product > <name>' (site furniture). The article element's class carries WordPress taxonomy tokens 'product-category-<slug>' (e.g. ceiling-fans, linear, exit-signs); the first token is the category slug.",
+     "not_available_when": "about 7% of pages carry no product-category token (4352, 8652)"
+    },
+    "image": {
+     "steps": [
+      {
+       "do": "read",
+       "css": "meta[property='og:image']",
+       "attr": "content"
+      }
+     ],
+     "instructions": "The main product photo (og:image, also the first slider image), e.g. /wp-content/uploads/2016/08/1016W-Featured-Image.jpg. Record the URL only."
+    },
+    "specs": {
+     "steps": [
+      {
+       "do": "read",
+       "css": ".entry-content_right > ul > li",
+       "all": true
+      }
+     ],
+     "instructions": "Bullet list under the description on the right ('120V | 3-speed | reversible;', '50,000 rated life hours.'). Ignore image-slider slides (li.ms-image, inside the slider div) and bullets that are only document links (FTC guide, Installation Instructions).",
+     "pitfalls": [
+      "slider slides are li elements too",
+      "document links (FTC Energy Guide, Installation Instructions, Downrod Compatibility Sheet) sit in the same list"
+     ],
+     "not_available_when": "trim pages such as 8652 have no bullets"
+    },
+    "spec_sheet": {
+     "steps": [
+      {
+       "do": "read",
+       "css": "a[href$='.pdf']",
+       "attr": "href",
+       "text": "(?i)specification sheet|spec ?sheet",
+       "all": true
+      }
+     ],
+     "instructions": "Left block under the image: 'Download the specification sheet for this product here.' (older pages); newer pages list one '<CODE> Specification Sheet' link per variant on the right. Record every such PDF link. Links only.",
+     "pitfalls": [
+      "'Download the photo metric sheet ...' and 'Download the IES sheet ...' are photometrics, not spec sheets",
+      "newer sheets are hosted on images.salsify.com with opaque file names (4436): the link text names the code"
+     ],
+     "not_available_when": "about 10% of pages (accessories, trims) have no spec sheet"
+    },
+    "installation": {
+     "steps": [
+      {
+       "do": "read",
+       "css": "a[href$='.pdf']",
+       "attr": "href",
+       "text": "(?i)install",
+       "all": true
+      }
+     ],
+     "instructions": "Links labelled 'Installation Instructions', 'Installation Guide' (English/Spanish/French), 'Install instructions' or '<code> Installation Instructions', in the left block or the right bullet list.",
+     "not_available_when": "about half of pages"
+    },
+    "drawing_cad": {
+     "steps": [
+      {
+       "do": "read",
+       "css": ".entry-content-left a[href]",
+       "attr": "href",
+       "text": "(?i)photo ?metric|IES",
+       "all": true
+      }
+     ],
+     "instructions": "Left block: 'Download the photo metric sheet for this product here.' (PDF or ZIP) and 'Download the IES sheet for this product here.' (ZIP/IES). Photometric data, not CAD. Do not open.",
+     "not_available_when": "fans and accessories (about 60%)"
+    },
+    "children": {
+     "steps": [
+      {
+       "do": "read",
+       "css": ".entry-content_right a[href$='.pdf']",
+       "text": "Specification Sheet",
+       "extract": "^\\s*(\\S+)\\s+Specification Sheet",
+       "all": true,
+       "optional": true
+      }
+     ],
+     "instructions": "Newer pages list one spec sheet per orderable variant; the link text is '<CODE> Specification Sheet' (4126WH-3W-3CCT, 4126WH-3W-3CCT-EM ...). Each code is a child of the page's code. Series pages without these links: children are only on the spec sheet's ordering table (pdf_listed), not on the page; never build codes.",
+     "not_available_when": "about 90% of pages (no per-variant links)"
+    },
+    "manual": {
+     "steps": [],
+     "instructions": "Not published: no owner's manual separate from the installation instructions."
+    },
+    "catalog": {
+     "steps": [],
+     "instructions": "Not published per product: the full catalog/supplement is linked from the home page only (site furniture)."
+    },
+    "lifecycle": {
+     "steps": [],
+     "instructions": "Not published as a field; closeout products say 'Closeout – ' in the H1."
+    }
+   }
+  }
+ ]
+}

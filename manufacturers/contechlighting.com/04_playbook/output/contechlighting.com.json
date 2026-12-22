@@ -1,0 +1,156 @@
+{
+ "site": "https://contechlighting.com",
+ "learned": "2026-12-13, lighting TBD lead (fixed proxy); shape copied from barronltg.com. Walk-through of the browser-captured server HTML (in-tab fetch, rung 2 capture on an open-tier host) of ctl93, ctl17-f-series, tlt24v1rgb, r4asqic, afex1315din-series, o2cd-9018, cy3_aw, nftp41 (live, 2026-12-13) and the 30-page survey sample (cache). Leviton AEM product template: every section is in the server HTML. Listing pages hold no field values (Coveo finder in shadow DOM), so 0 product pages drop out of 06.",
+ "navigation": {
+  "start": [
+   "https://contechlighting.com/sitemap-products.xml"
+  ],
+  "product_links": {
+   "do": "read",
+   "css": "loc",
+   "attr": "text",
+   "all": true
+  },
+  "instructions": "robots.txt names sitemap-products.xml (598 /products/<slug> pages) and sitemap.xml (pages; its /products/category/* are listings). Old leviton.com/content/contechlighting/us/* URLs 301 here.",
+  "not_products": [
+   "/products/category",
+   "/products-old",
+   "/landing-pages/",
+   "/support/",
+   "/solutions/"
+  ]
+ },
+ "variants": [
+  {
+   "name": "leviton_product_page",
+   "match": {
+    "css": ".leviton-pd-skuid"
+   },
+   "fields": {
+    "sku": {
+     "steps": [
+      {
+       "do": "read",
+       "css": ".leviton-pd-skuid .cmp-title__text"
+      }
+     ],
+     "instructions": "Grey subtitle under the h1 heading (div.leviton-pd-skuid h2), e.g. 'AFEX1508S', 'CTL94*C X', 'AFCW(2/3)Y-S', 'LA-8, LA-8A'. It is the printed series/catalog code; configurations are ordered from the spec sheet.",
+     "sku_kind": "series",
+     "pitfalls": [
+      "<title> and og:title hold the product name on some pages ('Accessory Holders', 'Products'): never read sku there",
+      "accessory pages print a name in this slot (Accessory Holders, Front Lens Mounting Clips): keep it, it is what the page prints"
+     ]
+    },
+    "name": {
+     "steps": [
+      {
+       "do": "read",
+       "css": "h1"
+      }
+     ],
+     "instructions": "Page heading (h1.cmp-title__text), e.g. 'PAR38 Lampholder with Reflector Cone'."
+    },
+    "description": {
+     "steps": [
+      {
+       "do": "read",
+       "css": ".leviton-product-description"
+      }
+     ],
+     "instructions": "Bullets/paragraphs under the sku subtitle (div#leviton-product-description; the page truncates it at 500 chars with 'Read more', the HTML holds the whole text)."
+    },
+    "category": {
+     "steps": [
+      {
+       "do": "read",
+       "css": "ul.cmp-breadcrumb li.cmp-breadcrumb__item",
+       "all": true
+      }
+     ],
+     "instructions": "Breadcrumb above the heading (ul.cmp-breadcrumb.leviton-product-breadcrums): 'Home > Products > Category > Track Lighting > LED Track Luminaires > <code>'; the category is the items between 'Category' and the last item.",
+     "not_available_when": "pages without a breadcrumb"
+    },
+    "image": {
+     "steps": [
+      {
+       "do": "read",
+       "css": "meta[property=\"og:image\"]",
+       "attr": "content"
+      }
+     ],
+     "instructions": "Main product photo; og:image holds its /content/dam/contech/... URL (relative: resolve on the origin). Record the URL only."
+    },
+    "specs": {
+     "steps": [
+      {
+       "do": "read",
+       "css": ".leviton-product-tech-specs-item p",
+       "all": true
+      }
+     ],
+     "instructions": "Section 'Technical Information': lines 'Label : Value' (Lamp Type : PAR38, Listings : cULus ...); the first p is the group title 'Product Features'.",
+     "not_available_when": "empty Technical Information list (la-8)"
+    },
+    "spec_sheet": {
+     "steps": [
+      {
+       "do": "read",
+       "css": "section#specification a[href*='/content/dam/']",
+       "attr": "href",
+       "all": true
+      }
+     ],
+     "instructions": "Section 'Specifications': '<code> Specification Sheet' PDF rows (each row repeats the URL on the icon, title and View links). Links only."
+    },
+    "installation": {
+     "steps": [
+      {
+       "do": "read",
+       "css": "section#instruction-sheet a[href*='/content/dam/'], section.resource-tab a[href*='inst']",
+       "attr": "href",
+       "all": true
+      }
+     ],
+     "instructions": "Section 'Instruction Sheet' PDFs; some families put the instruction PDF in 'Resources' instead (file name *inst*, e.g. cy3 3in-adacyl-inst.pdf).",
+     "not_available_when": "accessory, cable, shade and connector pages without an Instruction Sheet section"
+    },
+    "drawing_cad": {
+     "steps": [
+      {
+       "do": "read",
+       "css": "section#ies-button a[href*='/content/dam/']",
+       "attr": "href",
+       "all": true
+      }
+     ],
+     "instructions": "Section 'IES': IES zip or .IES file links (one per row). Record, never open. Resources also holds BIM/Revit zips and photometric PDFs (06 docs column).",
+     "not_available_when": "non-luminaires (track, channels, connectors, accessories)"
+    },
+    "catalog": {
+     "steps": [
+      {
+       "do": "read",
+       "css": "section.resource-tab a[href*='brochure']",
+       "attr": "href",
+       "all": true
+      }
+     ],
+     "instructions": "Not published on product pages (0/30 sample); catalogs and brochures sit on /support/literature.",
+     "not_available_when": "always on the sample"
+    },
+    "certificate": {
+     "steps": [
+      {
+       "do": "read",
+       "css": "section.resource-tab a[href*='cert']",
+       "attr": "href",
+       "all": true
+      }
+     ],
+     "instructions": "No certificate document on product pages (0/30); listings appear as text 'Listings : cULus' in Technical Information.",
+     "not_available_when": "always on the sample"
+    }
+   }
+  }
+ ]
+}

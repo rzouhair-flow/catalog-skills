@@ -1,0 +1,718 @@
+{
+ "report": {
+  "site": "https://www.atkore.com",
+  "pages": 7,
+  "unmatched_pages": [],
+  "variants": {
+   "Atkore product family page": {
+    "pages": 7,
+    "fields": {
+     "name": "7/7",
+     "sku": "2/7",
+     "child_description": "2/7",
+     "specs": "5/7",
+     "image": "7/7",
+     "spec_sheet": "0/7",
+     "catalog": "2/7",
+     "category": "7/7",
+     "description": "7/7",
+     "install_guide": "0/7",
+     "certificates": "2/7"
+    }
+   }
+  },
+  "failing": {
+   "Atkore product family page.sku": [
+    {
+     "page": "https://www.atkore.com/products/strut-and-fittings/p4047",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    },
+    {
+     "page": "https://www.atkore.com/products/strut-and-fittings/p2522",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    },
+    {
+     "page": "https://www.atkore.com/products/strut-and-fittings/p3810",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    }
+   ],
+   "Atkore product family page.child_description": [
+    {
+     "page": "https://www.atkore.com/products/strut-and-fittings/p4047",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    },
+    {
+     "page": "https://www.atkore.com/products/strut-and-fittings/p2522",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    },
+    {
+     "page": "https://www.atkore.com/products/strut-and-fittings/p3810",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    }
+   ],
+   "Atkore product family page.spec_sheet": [
+    {
+     "page": "https://www.atkore.com/products/strut-and-fittings/p4047",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    },
+    {
+     "page": "https://www.atkore.com/products/strut-and-fittings/p2522",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    },
+    {
+     "page": "https://www.atkore.com/products/strut-and-fittings/p3810",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    }
+   ],
+   "Atkore product family page.catalog": [
+    {
+     "page": "https://www.atkore.com/products/strut-and-fittings/p4047",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    },
+    {
+     "page": "https://www.atkore.com/products/strut-and-fittings/p2522",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    },
+    {
+     "page": "https://www.atkore.com/products/strut-and-fittings/p3810",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    }
+   ],
+   "Atkore product family page.install_guide": [
+    {
+     "page": "https://www.atkore.com/products/strut-and-fittings/p4047",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    },
+    {
+     "page": "https://www.atkore.com/products/strut-and-fittings/p2522",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    },
+    {
+     "page": "https://www.atkore.com/products/strut-and-fittings/p3810",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    }
+   ],
+   "Atkore product family page.certificates": [
+    {
+     "page": "https://www.atkore.com/products/strut-and-fittings/p4047",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    },
+    {
+     "page": "https://www.atkore.com/products/conduit-and-cable-fittings/fpa",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    },
+    {
+     "page": "https://www.atkore.com/products/pre-wired-and-modular-devices/custom-cut-whips",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    }
+   ],
+   "Atkore product family page.specs": [
+    {
+     "page": "https://www.atkore.com/products/pre-wired-and-modular-devices/custom-cut-whips",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    },
+    {
+     "page": "https://www.atkore.com/products/security-products/Razor-Ribbon(r)-Mesh-Panels",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    }
+   ]
+  },
+  "missing_instructions": [],
+  "html_only": true,
+  "page_and_robots_requests": 0,
+  "stopped": "",
+  "unattempted": 0,
+  "families": {},
+  "parts_with_parent": 0,
+  "spec_sources": {
+   "none": 7
+  }
+ },
+ "results": [
+  {
+   "url": "https://www.atkore.com/products/strut-and-fittings/p4047",
+   "variant": "Atkore product family page",
+   "children_kind": null,
+   "fields": {
+    "name": [
+     "P4047 - 3 Hole, \"U\" Shape Fitting, Use with P3300, P4000, P4100"
+    ],
+    "sku": [],
+    "child_description": [],
+    "specs": [
+     "P4047     BL Add to Project More Share Product Master Spec Packaging Options Steel 0.71 1 1",
+     "P4047     DF Add to Project More Share Product Master Spec Packaging Options Steel Defender 0.80 25 20",
+     "P4047     EG Add to Project More Share Product Master Spec Packaging Options Steel Electrogalvanized 0.71 25 18",
+     "P4047     GR Add to Project More Share Product Master Spec Packaging Options Steel Green E-Coat 0.71 25 18",
+     "P4047     HG Add to Project More Share Product Master Spec Packaging Options Steel Hot-Dip Galvanized 0.80 25 20",
+     "P4047     ZD Add to Project More Share Product Master Spec Packaging Options Steel Zinc Dichromate 0.71 25 18"
+    ],
+    "image": [
+     "https://images.salsify.com/images/w_500,h_500,c_pad/savsak2sxuzi0f4gbflz/US-P4047_EG_Primary_Image.webp"
+    ],
+    "spec_sheet": [],
+    "catalog": [],
+    "category": [
+     "Strut and Fittings"
+    ],
+    "description": [
+     "Atkore’s U-shape fittings offer strong, stable support for parallel channel connections and perpendicular bracing. With a wide range of configurations and hole patterns, they provide reliable alignment and flexibility—no matter the application—while integrating seamlessly with Atkore and Power-Strut systems."
+    ],
+    "install_guide": [],
+    "certificates": []
+   },
+   "trace": {
+    "name": [
+     "read ok"
+    ],
+    "sku": [
+     "read FAIL no matching HTML value"
+    ],
+    "child_description": [
+     "read FAIL no matching HTML value"
+    ],
+    "specs": [
+     "read ok"
+    ],
+    "image": [
+     "read ok"
+    ],
+    "spec_sheet": [
+     "read FAIL no matching HTML value"
+    ],
+    "catalog": [
+     "read FAIL no matching HTML value"
+    ],
+    "category": [
+     "read ok"
+    ],
+    "description": [
+     "read ok"
+    ],
+    "install_guide": [
+     "read FAIL no matching HTML value"
+    ],
+    "certificates": [
+     "read FAIL no matching HTML value"
+    ]
+   }
+  },
+  {
+   "url": "https://www.atkore.com/products/strut-and-fittings/p2522",
+   "variant": "Atkore product family page",
+   "children_kind": null,
+   "fields": {
+    "name": [
+     "P2522 - Outlet Box Connection"
+    ],
+    "sku": [],
+    "child_description": [],
+    "specs": [
+     "P2522     EG Add to Project More Share Product Master Spec Packaging Options Steel Electrogalvanized 0.35 50 18",
+     "P2522     GR Add to Project More Share Product Master Spec Packaging Options Steel Green E-Coat 0.35 50 18"
+    ],
+    "image": [
+     "https://images.salsify.com/images/w_500,h_500,c_pad/njs6h3aembf9fctjpedg/US-P2522_EG_Primary_Image.webp"
+    ],
+    "spec_sheet": [],
+    "catalog": [],
+    "category": [
+     "Strut and Fittings"
+    ],
+    "description": [
+     "Atkore’s outlet box connections provide secure and stable mounting solutions for electrical boxes within metal framing systems. Designed for straightforward attachment, they ensure precise alignment and compatibility with a wide range of strut profiles."
+    ],
+    "install_guide": [],
+    "certificates": [
+     "https://dam.atkore.com/api/public/content/79f454513cba4131ab333678eaa02b3c?v=9698a6db"
+    ]
+   },
+   "trace": {
+    "name": [
+     "read ok"
+    ],
+    "sku": [
+     "read FAIL no matching HTML value"
+    ],
+    "child_description": [
+     "read FAIL no matching HTML value"
+    ],
+    "specs": [
+     "read ok"
+    ],
+    "image": [
+     "read ok"
+    ],
+    "spec_sheet": [
+     "read FAIL no matching HTML value"
+    ],
+    "catalog": [
+     "read FAIL no matching HTML value"
+    ],
+    "category": [
+     "read ok"
+    ],
+    "description": [
+     "read ok"
+    ],
+    "install_guide": [
+     "read FAIL no matching HTML value"
+    ],
+    "certificates": [
+     "read ok"
+    ]
+   }
+  },
+  {
+   "url": "https://www.atkore.com/products/strut-and-fittings/p3810",
+   "variant": "Atkore product family page",
+   "children_kind": null,
+   "fields": {
+    "name": [
+     "P3810 - 45° Seismic Brace Fitting (for Strut)"
+    ],
+    "sku": [],
+    "child_description": [],
+    "specs": [
+     "P3810-050 EG Add to Project More Share Product Master Spec Packaging Options Steel Electrogalvanized 0.60 25 15"
+    ],
+    "image": [
+     "https://images.salsify.com/images/w_500,h_500,c_pad/kv5ej1uliutw7hozgonz/US-P3810_EG_Primary_Image.webp"
+    ],
+    "spec_sheet": [],
+    "catalog": [],
+    "category": [
+     "Strut and Fittings"
+    ],
+    "description": [
+     "45° Rigid Seismic Brace Fitting - Strut Brace P3810 is a 45° fixed angle fitting for use primarily with seismic braces. This fitting can be used to attach a strut brace to a trapeze or other strut connection."
+    ],
+    "install_guide": [],
+    "certificates": [
+     "https://dam.atkore.com/api/public/content/27a81943cea94188a6024efa04eb221f?v=4a00f311"
+    ]
+   },
+   "trace": {
+    "name": [
+     "read ok"
+    ],
+    "sku": [
+     "read FAIL no matching HTML value"
+    ],
+    "child_description": [
+     "read FAIL no matching HTML value"
+    ],
+    "specs": [
+     "read ok"
+    ],
+    "image": [
+     "read ok"
+    ],
+    "spec_sheet": [
+     "read FAIL no matching HTML value"
+    ],
+    "catalog": [
+     "read FAIL no matching HTML value"
+    ],
+    "category": [
+     "read ok"
+    ],
+    "description": [
+     "read ok"
+    ],
+    "install_guide": [
+     "read FAIL no matching HTML value"
+    ],
+    "certificates": [
+     "read ok"
+    ]
+   }
+  },
+  {
+   "url": "https://www.atkore.com/products/conduit-and-cable-fittings/fpa",
+   "variant": "Atkore product family page",
+   "children_kind": null,
+   "fields": {
+    "name": [
+     "FPA - Straight Connector with External Thread"
+    ],
+    "sku": [
+     "FPA10-M12B",
+     "FPA10-M12G",
+     "FPA10-M16B",
+     "FPA10-M16G",
+     "FPA10-PG7B",
+     "FPA10-PG7G",
+     "FPA10-PG9B",
+     "FPA10-PG9G",
+     "FPA11-M12B",
+     "FPA11-M12G",
+     "FPA13-M12B",
+     "FPA13-M12G",
+     "FPA13-M16B",
+     "FPA13-M16G",
+     "FPA13-M20B"
+    ],
+    "child_description": [
+     "FPA Fitting Black IP66 M12 for FPAS/L10 X10",
+     "FPA Fitting Grey  IP66 M12 for FPAS/L10 X10",
+     "FPA Fitting Black IP66 M16 for FPAS/L10 X10",
+     "FPA Fitting Grey  IP66 M16 for FPAS/L10 X10",
+     "FPA Fitting Black IP66 PG7 for FPAS/L10 X10",
+     "FPA Fitting Grey  IP66 PG7 for FPAS/L10 X10",
+     "FPA Fitting Black IP66 PG9 for FPAS/L10 X10",
+     "FPA Fitting Grey  IP66 PG9 for FPAS/L10 X10",
+     "FPA Fitting Black IP66 M12 for FPY10 X10",
+     "FPA Fitting Grey  IP66 M12 for FPY10 X10",
+     "FPA Fitting Black IP66 M12 for FPAS/L13 X10",
+     "FPA Fitting Grey  IP66 M12 for FPAS/L13 X10",
+     "FPA Fitting Black IP66 M16 for FPAS/L13 X10",
+     "FPA Fitting Grey  IP66 M16 for FPAS/L13 X10",
+     "FPA Fitting Black IP66 M20 for FPAS/L13 X10"
+    ],
+    "specs": [
+     "FPA10-M12B Add to Project More Share Product Master Spec Packaging Options 10 - 0.06 10 1",
+     "FPA10-M12G Add to Project More Share Product Master Spec Packaging Options 10 - 0.06 10 1",
+     "FPA10-M16B Add to Project More Share Product Master Spec Packaging Options 10 - 0.06 10 1",
+     "FPA10-M16G Add to Project More Share Product Master Spec Packaging Options 10 - 0.07 10 1",
+     "FPA10-PG7B Add to Project More Share Product Master Spec Packaging Options 10 - 0.05 10 -",
+     "FPA10-PG7G Add to Project More Share Product Master Spec Packaging Options 10 - 0.05 10 -",
+     "FPA10-PG9B Add to Project More Share Product Master Spec Packaging Options 10 - 0.05 10 -",
+     "FPA10-PG9G Add to Project More Share Product Master Spec Packaging Options 10 - 0.05 10 -",
+     "FPA11-M12B Add to Project More Share Product Master Spec Packaging Options 12 - 0.06 10 1",
+     "FPA11-M12G Add to Project More Share Product Master Spec Packaging Options 12 - 0.06 10 1",
+     "FPA13-M12B Add to Project More Share Product Master Spec Packaging Options 13 - 0.08 10 1",
+     "FPA13-M12G Add to Project More Share Product Master Spec Packaging Options 13 - 0.09 10 1",
+     "FPA13-M16B Add to Project More Share Product Master Spec Packaging Options 13 - 0.09 10 1",
+     "FPA13-M16G Add to Project More Share Product Master Spec Packaging Options 13 - 0.09 10 1",
+     "FPA13-M20B Add to Project More Share Product Master Spec Packaging Options 13 - 0.10 10 1"
+    ],
+    "image": [
+     "https://images.salsify.com/images/w_500,h_500,c_pad/r8yur3ior0mrfxoelisf/FAMILY~IMG~Image1~FPA-na.webp"
+    ],
+    "spec_sheet": [],
+    "catalog": [],
+    "category": [
+     "Conduit and Cable Fittings"
+    ],
+    "description": [
+     "Conduit fitting to provide a safe and secure termination for corrugated Flexible Conduit."
+    ],
+    "install_guide": [],
+    "certificates": []
+   },
+   "trace": {
+    "name": [
+     "read ok"
+    ],
+    "sku": [
+     "read ok"
+    ],
+    "child_description": [
+     "read ok"
+    ],
+    "specs": [
+     "read ok"
+    ],
+    "image": [
+     "read ok"
+    ],
+    "spec_sheet": [
+     "read FAIL no matching HTML value"
+    ],
+    "catalog": [
+     "read FAIL no matching HTML value"
+    ],
+    "category": [
+     "read ok"
+    ],
+    "description": [
+     "read ok"
+    ],
+    "install_guide": [
+     "read FAIL no matching HTML value"
+    ],
+    "certificates": [
+     "read FAIL no matching HTML value"
+    ]
+   }
+  },
+  {
+   "url": "https://www.atkore.com/products/pre-wired-and-modular-devices/custom-cut-whips",
+   "variant": "Atkore product family page",
+   "children_kind": null,
+   "fields": {
+    "name": [
+     "Custom Cut Whips"
+    ],
+    "sku": [],
+    "child_description": [],
+    "specs": [],
+    "image": [
+     "https://images.salsify.com/images/w_500,h_500,c_pad/vq4f5f3x8f1jfy7ceigh/Custom Cut Cable_sml.webp"
+    ],
+    "spec_sheet": [],
+    "catalog": [
+     "https://images.salsify.com/images/384e45567b62aa71ddb2917b5a69f057001c7678/Pre-Fab Device Assemblies Catalog.pdf"
+    ],
+    "category": [
+     "Pre-Wired and Modular Devices"
+    ],
+    "description": [
+     "Reduced exposure to field labor costs"
+    ],
+    "install_guide": [],
+    "certificates": []
+   },
+   "trace": {
+    "name": [
+     "read ok"
+    ],
+    "sku": [
+     "read FAIL no matching HTML value"
+    ],
+    "child_description": [
+     "read FAIL no matching HTML value"
+    ],
+    "specs": [
+     "read FAIL no matching HTML value"
+    ],
+    "image": [
+     "read ok"
+    ],
+    "spec_sheet": [
+     "read FAIL no matching HTML value"
+    ],
+    "catalog": [
+     "read ok"
+    ],
+    "category": [
+     "read ok"
+    ],
+    "description": [
+     "read ok"
+    ],
+    "install_guide": [
+     "read FAIL no matching HTML value"
+    ],
+    "certificates": [
+     "read FAIL no matching HTML value"
+    ]
+   }
+  },
+  {
+   "url": "https://www.atkore.com/products/security-products/Razor-Ribbon(r)-Mesh-Panels",
+   "variant": "Atkore product family page",
+   "children_kind": null,
+   "fields": {
+    "name": [
+     "Razor Ribbon ® Mesh Panels"
+    ],
+    "sku": [],
+    "child_description": [],
+    "specs": [],
+    "image": [
+     "https://images.salsify.com/images/w_500,h_500,c_pad/zpz3k7l4wqotl3xbmk6o/Razor Mesh Panel rendering.webp"
+    ],
+    "spec_sheet": [],
+    "catalog": [
+     "https://images.salsify.com/images/p2wqonv1fxunbvbs61fg/Razor Ribbon Consolidated Catalog.pdf",
+     "https://images.salsify.com/images/4036db3e20f998bf8367917f550110228b4d2d23/Razor Mesh Flyer.pdf",
+     "https://images.salsify.com/images/b6npanqbgl6btyfjtrgz/Energy Security Catalog.pdf"
+    ],
+    "category": [
+     "Security Products"
+    ],
+    "description": [
+     "Razor Ribbon’s new Razor Mesh Panel is the first line of defense to secure a perimeter, from medium to high, to ultra-high security fencing."
+    ],
+    "install_guide": [],
+    "certificates": []
+   },
+   "trace": {
+    "name": [
+     "read ok"
+    ],
+    "sku": [
+     "read FAIL no matching HTML value"
+    ],
+    "child_description": [
+     "read FAIL no matching HTML value"
+    ],
+    "specs": [
+     "read FAIL no matching HTML value"
+    ],
+    "image": [
+     "read ok"
+    ],
+    "spec_sheet": [
+     "read FAIL no matching HTML value"
+    ],
+    "catalog": [
+     "read ok"
+    ],
+    "category": [
+     "read ok"
+    ],
+    "description": [
+     "read ok"
+    ],
+    "install_guide": [
+     "read FAIL no matching HTML value"
+    ],
+    "certificates": [
+     "read FAIL no matching HTML value"
+    ]
+   }
+  },
+  {
+   "url": "https://www.atkore.com/products/cable-tray-systems/304-stainless-steel-ladder-tray",
+   "variant": "Atkore product family page",
+   "children_kind": null,
+   "fields": {
+    "name": [
+     "Swage Ladder - 3-6\" Load Depth 304 Stainless Steel Ladder Tray"
+    ],
+    "sku": [
+     "8B6T",
+     "446T",
+     "6B3T",
+     "845T",
+     "625T",
+     "4D4T",
+     "8B4T",
+     "6D3T",
+     "6D5T",
+     "4D3T",
+     "2D3T",
+     "644T",
+     "11D5T",
+     "6D6T",
+     "646T"
+    ],
+    "child_description": [
+     "8B6T",
+     "446T",
+     "6B3T",
+     "845T",
+     "625T",
+     "4D4T",
+     "8B4T",
+     "6D3T",
+     "6D5T",
+     "4D3T",
+     "2D3T",
+     "644T",
+     "11D5T",
+     "6D6T",
+     "646T"
+    ],
+    "specs": [
+     "8B6T More Share Product Master Spec Packaging Options NEMA 8A-12C 6 6, 9, 12, 18, 24, 30, 36, 42, 48 Stainless Steel - 304",
+     "446T More Share Product Master Spec Packaging Options NEMA 20C 6 6, 9, 12, 18, 24, 30, 36, 42, 48 Stainless Steel - 304",
+     "6B3T More Share Product Master Spec Packaging Options NEMA 12C 3 6, 9, 12, 18, 24, 30, 36, 42, 48 Stainless Steel - 304",
+     "845T More Share Product Master Spec Packaging Options NEMA 16A 5 6, 9, 12, 18, 24, 30, 36, 42, 48 Stainless Steel - 304",
+     "625T More Share Product Master Spec Packaging Options NEMA 12C 5 6, 9, 12, 18, 24, 30, 36, 42, 48 Stainless Steel - 304",
+     "4D4T More Share Product Master Spec Packaging Options NEMA 20B 4 6, 9, 12, 18, 24, 30, 36, 42, 48 Stainless Steel - 304",
+     "8B4T More Share Product Master Spec Packaging Options NEMA 12C 4 6, 9, 12, 18, 24, 30, 36, 42, 48 Stainless Steel - 304",
+     "6D3T More Share Product Master Spec Packaging Options NEMA 16B-20A 3 6, 9, 12, 18, 24, 30, 36, 42, 48 Stainless Steel - 304",
+     "6D5T More Share Product Master Spec Packaging Options NEMA 20B 5 6, 9, 12, 18, 24, 30, 36, 42, 48 Stainless Steel - 304",
+     "4D3T More Share Product Master Spec Packaging Options NEMA 16C 3 6, 9, 12, 18, 24, 30, 36, 42, 48 Stainless Steel - 304",
+     "2D3T More Share Product Master Spec Packaging Options NEMA 20B 3 6, 9, 12, 18, 24, 30, 36, 42, 48 Stainless Steel - 304",
+     "644T More Share Product Master Spec Packaging Options NEMA 16C-20A 4 6, 9, 12, 18, 24, 30, 36, 42, 48 Stainless Steel - 304",
+     "11D5T More Share Product Master Spec Packaging Options NEMA 20C+ 5 6, 9, 12, 18, 24, 30, 36, 42, 48 Stainless Steel - 304",
+     "6D6T More Share Product Master Spec Packaging Options NEMA 20B 6 6, 9, 12, 18, 24, 30, 36, 42, 48 Stainless Steel - 304",
+     "646T More Share Product Master Spec Packaging Options NEMA 20A 6 6, 9, 12, 18, 24, 30, 36, 42, 48 Stainless Steel - 304"
+    ],
+    "image": [
+     "https://images.salsify.com/images/w_500,h_500,c_pad/vlrnmckc7cgz4trrkflm/SW_STR_SS_Primary_Image.webp"
+    ],
+    "spec_sheet": [],
+    "catalog": [],
+    "category": [
+     "Cable Tray Systems"
+    ],
+    "description": [
+     "Two stainless steel C-Channel profile side rails with transverse ladder rungs; provides the most rigid ladder tray system. Ideal for high vibration environments. C-Channel Swage Ladder trays are prefabricated metal structures that consist of two side rails connected by individual transverse members or rungs. Ladder tray is the most common and the most economical type of tray, also providing maximum ventilation for cabling. Rungs are fastened to the side members by an exclusive swaging process. This method ensures superior mechanical and electrical connection and maximum access to cables even in narrow or divided cable trays. C-Channel Swage Ladder tray systems are a cost effective alternative and allow for easy installation of cables by electricians as well as future access for adding or removing cable runs. All models are UL-classified and meet National Electrical Manufacturers Association (NEMA) VE-1 standards for metal cable tray systems."
+    ],
+    "install_guide": [],
+    "certificates": []
+   },
+   "trace": {
+    "name": [
+     "read ok"
+    ],
+    "sku": [
+     "read ok"
+    ],
+    "child_description": [
+     "read ok"
+    ],
+    "specs": [
+     "read ok"
+    ],
+    "image": [
+     "read ok"
+    ],
+    "spec_sheet": [
+     "read FAIL no matching HTML value"
+    ],
+    "catalog": [
+     "read FAIL no matching HTML value"
+    ],
+    "category": [
+     "read ok"
+    ],
+    "description": [
+     "read ok"
+    ],
+    "install_guide": [
+     "read FAIL no matching HTML value"
+    ],
+    "certificates": [
+     "read FAIL no matching HTML value"
+    ]
+   }
+  }
+ ]
+}

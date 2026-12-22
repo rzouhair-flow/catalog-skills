@@ -1,0 +1,1 @@
+pass 188/188 product pages captured (lead p5 lines 0-99, split-3 p3 lines 100-187), 0 blocks; lighting-results.csv 188 url keys, dupcheck GATE PASS; products.csv 188, models.csv 311 (310 unique variant/config codes).

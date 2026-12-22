@@ -1,0 +1,2 @@
+pass flagged: sku family (catalog table page; survey classed the page "other", hand routes in 04, G5)
+survey --cache-only on the 1 gap-scope page: page_kinds other 1, no_product_pages_in_sample (table page with 1,286 Cat Number rows, no product tags). Blind check left to 05 (no unseen page in a 1-page scope). Page opened: Cat Number cells differ per row (ACMC 38, AH 50B, AH 50BAL) = orderable codes

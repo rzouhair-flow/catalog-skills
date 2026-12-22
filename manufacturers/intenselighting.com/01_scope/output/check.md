@@ -1,0 +1,1 @@
+pass: names confirmed on host by p4/p5 capture (GC4DRTW '4” Tunable White Gravity Cylinder', SD6DRR '6” SD Series Remodel Downlight', LD4___LD4DS_WARM_DIM '4" Flat-Frame Warm Dim Downlight'); origin.txt 1 line; bot tier + feed lines present

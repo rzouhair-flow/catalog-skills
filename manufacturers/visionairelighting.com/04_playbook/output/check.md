@@ -1,0 +1,1 @@
+pass (lighting TBD lead p4 2026-12-13: playbook = 06_run/output/lighting-capture/capture.js; every field routed: spec=Specsheets, install=Install Guides, catalog=Brochures+Sell Sheets, ies=Photometry, cert=not published (badges only), image=gallery, specs=attributes)

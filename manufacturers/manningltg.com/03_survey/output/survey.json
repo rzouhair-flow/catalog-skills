@@ -1,0 +1,22 @@
+{
+ "recipe": "manufacturers/manningltg.com/03_survey/output/manningltg.com.json",
+ "sample": 2,
+ "page_type": "server_html",
+ "fields": {
+  "sku": "0/2 not_found_on_sample",
+  "name": "2/2 proven",
+  "category": "2/2 proven",
+  "image": "0/2 not_found_on_sample",
+  "specs": "1/2 partial",
+  "spec_sheet": "0/2 not_found_on_sample",
+  "installation": "0/2 not_found_on_sample",
+  "manual": "0/2 not_found_on_sample",
+  "drawing_cad": "2/2 proven",
+  "certificate": "0/2 not_found_on_sample",
+  "sds": "0/2 not_found_on_sample",
+  "catalog": "0/2 not_found_on_sample",
+  "lifecycle": "0/2 not_found_on_sample",
+  "children": "0/2 not_found_on_sample",
+  "etim": "0/2 not_found_on_sample"
+ }
+}

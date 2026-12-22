@@ -1,0 +1,582 @@
+{
+ "site": "https://blackjacklighting.com",
+ "surveyed": "2026-12-11",
+ "sample_size": 30,
+ "fetch_failures": {},
+ "product_url_marker": "/product/",
+ "page_kinds": {
+  "product": 30
+ },
+ "not_product_pages": {},
+ "family_pages": {
+  "count": 0,
+  "of": 30,
+  "examples": {}
+ },
+ "page_type": "server_html",
+ "document_sections_seen": [
+  "DOWNLOADS",
+  "Installation Instructions",
+  "Specification Sheets",
+  "Revit LM-79 &#038; IES Files",
+  "Revit, LM-79, &#038; IES Files",
+  "Revit IES &#038; LM-79 Files",
+  "Revit Files",
+  "Specification sheets"
+ ],
+ "site_furniture_documents": [],
+ "site_furniture_routes": [],
+ "fields": {
+  "sku": {
+   "routes": [
+    {
+     "type": "css",
+     "how": "p:-soup-contains(\"Example Part Number\")",
+     "proof": "29/30",
+     "status": "proven",
+     "examples": [
+      {
+       "page": "https://blackjacklighting.com/product/boxer-pendant/",
+       "value": "BOX-06P-PC-12T-30K"
+      },
+      {
+       "page": "https://blackjacklighting.com/product/lwa-pendant/",
+       "value": "LWA-022P-BL-27U-30K"
+      },
+      {
+       "page": "https://blackjacklighting.com/product/extension-stem/",
+       "value": "92002-PC"
+      }
+     ],
+     "hand_added": "agent 03, proven with bs4 on the 30 cached sample pages"
+    }
+   ],
+   "coverage": "29/30",
+   "status": "proven",
+   "browser_instructions": "In the Description tab, the paragraph \"<strong>Example Part Number:</strong> CODE\" under the finish/size/CCT bullet list. Value = text after the colon.",
+   "verify": "equals the code printed on the page heading or spec table, not a page id",
+   "pitfalls": [
+    "It is ONE example configuration of a configurable family (finish/size/CCT segments), not every orderable code; some print placeholders (ssm2-pendant: SSM2-096P-XX-27U-XXX)."
+   ],
+   "not_available_when": "bls2-custom (custom-order page with no description block): 1/30.",
+   "sku_kind": "example_part_number"
+  },
+  "name": {
+   "routes": [
+    {
+     "type": "css",
+     "how": "h1",
+     "proof": "29/30",
+     "status": "proven",
+     "examples": [
+      {
+       "page": "https://blackjacklighting.com/product/sta-pendant/",
+       "value": "STA"
+      },
+      {
+       "page": "https://blackjacklighting.com/product/novo-tall-pendant/",
+       "value": "Novo Tall"
+      },
+      {
+       "page": "https://blackjacklighting.com/product/nano-sconce/",
+       "value": "Nano Sconce"
+      }
+     ]
+    }
+   ],
+   "coverage": "29/30",
+   "status": "proven",
+   "browser_instructions": "",
+   "verify": "value present and belongs to this product",
+   "pitfalls": [],
+   "not_available_when": ""
+  },
+  "category": {
+   "routes": [
+    {
+     "type": "json_ld",
+     "how": "BreadcrumbList",
+     "proof": "29/30",
+     "status": "proven",
+     "examples": [
+      {
+       "page": "https://blackjacklighting.com/product/sta-pendant/",
+       "value": "Shop > All Products > Spec Series > STA"
+      },
+      {
+       "page": "https://blackjacklighting.com/product/novo-tall-pendant/",
+       "value": "Shop > All Products > Single Pendant > Novo Tall"
+      },
+      {
+       "page": "https://blackjacklighting.com/product/nano-sconce/",
+       "value": "Shop > All Products > Spec Series > Nano Sconce"
+      }
+     ]
+    },
+    {
+     "type": "css",
+     "how": "nav[class*=breadcrumb]",
+     "proof": "1/30",
+     "status": "partial",
+     "examples": [
+      {
+       "page": "https://blackjacklighting.com/product/bls2-custom/",
+       "value": "Uncategorized"
+      }
+     ]
+    }
+   ],
+   "coverage": "29/30",
+   "status": "proven",
+   "browser_instructions": "",
+   "verify": "the page breadcrumb, without Home/Products",
+   "pitfalls": [],
+   "not_available_when": ""
+  },
+  "image": {
+   "routes": [
+    {
+     "type": "css",
+     "how": "meta[property=\"og:image\"]@content",
+     "proof": "29/30",
+     "status": "proven",
+     "examples": [
+      {
+       "page": "https://blackjacklighting.com/product/sta-pendant/",
+       "value": "https://blackjacklighting.com/wp-content/uploads/STA-14x14-BL.png"
+      },
+      {
+       "page": "https://blackjacklighting.com/product/novo-tall-pendant/",
+       "value": "https://blackjacklighting.com/wp-content/uploads/Novo-Tall-Luminous-Ring-side.623.png"
+      },
+      {
+       "page": "https://blackjacklighting.com/product/nano-sconce/",
+       "value": "https://blackjacklighting.com/wp-content/uploads/Nano-Hero-14x14-PC-hero.png"
+      }
+     ]
+    }
+   ],
+   "coverage": "29/30",
+   "status": "proven",
+   "browser_instructions": "",
+   "verify": "a product photo URL, not a logo or placeholder",
+   "pitfalls": [],
+   "not_available_when": ""
+  },
+  "specs": {
+   "routes": [
+    {
+     "type": "css",
+     "how": "table.woocommerce-product-attributes tr (label, value)",
+     "proof": "29/30",
+     "status": "proven",
+     "examples": [
+      {
+       "page": "https://blackjacklighting.com/product/boxer-pendant/",
+       "value": "Source=LED (24V); Finish=Chrome; Type=Small Pendant; Product CCT=3000K; IP Rating=IP20"
+      }
+     ],
+     "hand_added": "agent 03, proven with bs4 on the 30 cached sample pages"
+    }
+   ],
+   "coverage": "29/30",
+   "status": "proven",
+   "browser_instructions": "Tab \"Additional information\": table th label / td value (Source, Finish, Size, Type, Product CCT, IP Rating ...). Also the Description bullet list (Finish:, Size:, CCT:).",
+   "verify": "value present and belongs to this product",
+   "pitfalls": [],
+   "not_available_when": ""
+  },
+  "spec_sheet": {
+   "routes": [
+    {
+     "type": "css",
+     "how": "a.wp-block-button__link:-soup-contains(\"Specification Sheet\")@href",
+     "proof": "29/30",
+     "status": "proven",
+     "examples": [
+      {
+       "page": "https://blackjacklighting.com/product/sta-pendant/",
+       "value": "https://blackjacklighting.com/wp-content/uploads/STA-Pendant-SpecSheet-v2026b.pdf"
+      },
+      {
+       "page": "https://blackjacklighting.com/product/novo-tall-pendant/",
+       "value": "https://blackjacklighting.com/wp-content/uploads/Novo-Tall-Pendant-SpecSheet-v2026a.pdf"
+      },
+      {
+       "page": "https://blackjacklighting.com/product/nano-sconce/",
+       "value": "https://blackjacklighting.com/wp-content/uploads/Nano-14in-Sconce-SpecSheet-v2026bi.pdf"
+      },
+      {
+       "page": "https://blackjacklighting.com/product/facets-chandelier/",
+       "value": "https://blackjacklighting.com/wp-content/uploads/Facets-24in-Chandelier-SpecSheet-v2024ai.pdf"
+      }
+     ],
+     "hand_added": "agent 03, proven with bs4 on the 30 cached sample pages"
+    },
+    {
+     "type": "css",
+     "how": "a[href] document link",
+     "proof": "19/30",
+     "status": "partial",
+     "examples": [
+      {
+       "page": "https://blackjacklighting.com/product/sta-pendant/",
+       "value": "https://blackjacklighting.com/wp-content/uploads/STA-Pendant-SpecSheet-v2026b.pdf"
+      },
+      {
+       "page": "https://blackjacklighting.com/product/novo-tall-pendant/",
+       "value": "https://blackjacklighting.com/wp-content/uploads/Novo-Tall-Pendant-SpecSheet-v2026a.pdf"
+      },
+      {
+       "page": "https://blackjacklighting.com/product/nano-sconce/",
+       "value": "https://blackjacklighting.com/wp-content/uploads/Nano-14in-Sconce-SpecSheet-v2026bi.pdf"
+      }
+     ],
+     "label_variants": [
+      "Specification Sheet",
+      "Track Specification Sheet"
+     ]
+    },
+    {
+     "type": "css",
+     "how": "a[href] under heading \"specification sheet\"",
+     "proof": "10/30",
+     "status": "partial",
+     "examples": [
+      {
+       "page": "https://blackjacklighting.com/product/facets-chandelier/",
+       "value": "https://blackjacklighting.com/wp-content/uploads/Facets-24in-Chandelier-SpecSheet-v2024ai.pdf"
+      },
+      {
+       "page": "https://blackjacklighting.com/product/bullet-pendant/",
+       "value": "https://blackjacklighting.com/wp-content/uploads/Bullet-4in-Pendant-SpecSheet-v2027c.pdf"
+      },
+      {
+       "page": "https://blackjacklighting.com/product/iridium-pendant/",
+       "value": "https://blackjacklighting.com/wp-content/uploads/Iridium-27in-SpecSheet-v2025ai-1.pdf"
+      }
+     ],
+     "label_variants": [
+      "36in Specification Sheet",
+      "24in Specification Sheet",
+      "48in Specification Sheet",
+      "32in Specification Sheet",
+      "45in Oval Specification Sheet"
+     ]
+    },
+    {
+     "type": "page_state",
+     "how": "PDF in embedded JSON",
+     "proof": "2/30",
+     "status": "partial",
+     "examples": [
+      {
+       "page": "https://blackjacklighting.com/product/facets-chandelier/",
+       "value": "https://blackjacklighting.com/wp-content/uploads/Facets-45in-Round-Chandelier-SpecSheet-v2022.pdf"
+      },
+      {
+       "page": "https://blackjacklighting.com/product/extension-stem/",
+       "value": "https://blackjacklighting.com/wp-content/uploads/Extension-Stem-Accessory-SpecSheet-v0922.pdf"
+      }
+     ],
+     "label_variants": [
+      "rder-color has-tertiary-border-color wp-element-button href="
+     ]
+    }
+   ],
+   "coverage": "29/30",
+   "status": "proven",
+   "browser_instructions": "Under heading \"DOWNLOADS\": button(s) whose text ends \"Specification Sheet\" (variants: \"Specification Sheet\", \"24in Specification Sheet\", \"Track Specification Sheet\", \"Clear Large Globe Specification Sheet\"). Several buttons = one sheet per size/variant; take all.",
+   "verify": "the PDF prints this product's code on a row with ratings (spec_resolve matcher); a family sheet must list this code",
+   "pitfalls": [
+    "Size variants: one page links 2-4 sheets (compass, facets, nano-vanity); all belong to this product."
+   ],
+   "not_available_when": ""
+  },
+  "installation": {
+   "routes": [
+    {
+     "type": "css",
+     "how": "a.wp-block-button__link:-soup-contains(\"Install\")@href",
+     "proof": "26/30",
+     "status": "partial",
+     "examples": [],
+     "hand_added": "agent 03, proven with bs4 on the 30 cached sample pages"
+    },
+    {
+     "type": "css",
+     "how": "a[href] document link",
+     "proof": "17/30",
+     "status": "partial",
+     "examples": [
+      {
+       "page": "https://blackjacklighting.com/product/sta-pendant/",
+       "value": "https://blackjacklighting.com/wp-content/uploads/STA-Pendant-Installation-Instructions-v2025c.pdf"
+      },
+      {
+       "page": "https://blackjacklighting.com/product/novo-tall-pendant/",
+       "value": "https://blackjacklighting.com/wp-content/uploads/Novo-Tall-Pendant-Install-Instructions-v2025a.pdf"
+      },
+      {
+       "page": "https://blackjacklighting.com/product/nano-sconce/",
+       "value": "https://blackjacklighting.com/wp-content/uploads/NANO-Sconce-14S-Install-Instructions-v2025b.pdf"
+      }
+     ],
+     "label_variants": [
+      "Installation Instructions",
+      "Track Installation Instructions"
+     ]
+    },
+    {
+     "type": "css",
+     "how": "a[href] under heading \"installation instruction\"",
+     "proof": "9/30",
+     "status": "partial",
+     "examples": [
+      {
+       "page": "https://blackjacklighting.com/product/facets-chandelier/",
+       "value": "https://blackjacklighting.com/wp-content/uploads/FACET-24P-Installation-Instructions-v2025a.pdf"
+      },
+      {
+       "page": "https://blackjacklighting.com/product/compass/",
+       "value": "https://blackjacklighting.com/wp-content/uploads/Compass-3-Wire-Install-Instructions-v2025b.pdf"
+      },
+      {
+       "page": "https://blackjacklighting.com/product/cords-5-fixtures/",
+       "value": "https://blackjacklighting.com/wp-content/uploads/Cords-1-Port-Install-Instrux-v2025e.pdf"
+      }
+     ],
+     "label_variants": [
+      "36in Installation Instructions",
+      "24 Installation Instruction",
+      "32in Installation Instruction",
+      "45in Round Installation Instruction",
+      "45in Oval Installation Instruction"
+     ]
+    }
+   ],
+   "coverage": "26/30",
+   "status": "partial",
+   "browser_instructions": "DOWNLOADS buttons whose text contains \"Installation Instructions\" or \"Installation Instruction\".",
+   "verify": "value present and belongs to this product",
+   "pitfalls": [],
+   "not_available_when": "4/30 pages link no installation sheet (tga, tgd, extension-stem, bls2-custom)"
+  },
+  "manual": {
+   "routes": [],
+   "coverage": "0/30",
+   "status": "not published",
+   "browser_instructions": "",
+   "verify": "value present and belongs to this product",
+   "pitfalls": [],
+   "not_available_when": "not on any of 30 sampled product pages (DOWNLOADS lists only spec sheet, installation, Revit, IES, LM-79)"
+  },
+  "drawing_cad": {
+   "routes": [
+    {
+     "type": "css",
+     "how": "a.wp-block-button__link:-soup-contains(\"Revit\")@href",
+     "proof": "16/30",
+     "status": "partial",
+     "examples": [],
+     "hand_added": "agent 03, proven with bs4 on the 30 cached sample pages"
+    },
+    {
+     "type": "css",
+     "how": "a[href] under heading \"revit lm 79 ie file\"",
+     "proof": "8/30",
+     "status": "partial",
+     "examples": [
+      {
+       "page": "https://blackjacklighting.com/product/nano-sconce/",
+       "value": "https://blackjacklighting.com/wp-content/uploads/NAN-12F-XX_revit.zip"
+      },
+      {
+       "page": "https://blackjacklighting.com/product/facets-chandelier/",
+       "value": "https://blackjacklighting.com/wp-content/uploads/FACchandelierREVIT.zip"
+      },
+      {
+       "page": "https://blackjacklighting.com/product/float-linear-pendant/",
+       "value": "https://blackjacklighting.com/wp-content/uploads/Float48PRevit.zip"
+      }
+     ],
+     "label_variants": [
+      "Revit Files",
+      "LM-79 File",
+      "IES Files",
+      "Revit File",
+      "24in LM-79 File"
+     ]
+    },
+    {
+     "type": "css",
+     "how": "a[href] under heading \"revit ie lm 79 file\"",
+     "proof": "5/30",
+     "status": "partial",
+     "examples": [
+      {
+       "page": "https://blackjacklighting.com/product/novo-tall-pendant/",
+       "value": "https://blackjacklighting.com/wp-content/uploads/NovoTallRevitFiles21.zip"
+      },
+      {
+       "page": "https://blackjacklighting.com/product/bullet-pendant/",
+       "value": "https://blackjacklighting.com/wp-content/uploads/BulletLarge08PRevitFile.zip"
+      },
+      {
+       "page": "https://blackjacklighting.com/product/quadra-linear-down-light/",
+       "value": "https://blackjacklighting.com/wp-content/uploads/Quadra48PRevitFile.zip"
+      }
+     ],
+     "label_variants": [
+      "Revit Files",
+      "IES Files",
+      "LM-79",
+      "4in LM-79",
+      "8in LM-79"
+     ]
+    },
+    {
+     "type": "css",
+     "how": "a[href] under heading \"revit file\"",
+     "proof": "3/30",
+     "status": "partial",
+     "examples": [
+      {
+       "page": "https://blackjacklighting.com/product/bls2-wall-up-down/",
+       "value": "https://blackjacklighting.com/wp-content/uploads/BLS2-LINEAR-SLOT-WALL-50-DOWN-AND-50-UP.zip"
+      },
+      {
+       "page": "https://blackjacklighting.com/product/jacktrack-1-4-wall/",
+       "value": "https://blackjacklighting.com/wp-content/uploads/JackTrack-Channel-Revit-file.zip"
+      },
+      {
+       "page": "https://blackjacklighting.com/product/jacktrack-1-4-surface/",
+       "value": "https://blackjacklighting.com/wp-content/uploads/JackTrack-Channel-Revit-file.zip"
+      }
+     ],
+     "label_variants": [
+      "JackTrack Revit Files",
+      "JackTrack LED Module Revit Files",
+      "BLS2 50% Down 50% Up",
+      "BLS2 70% Down 30% Up"
+     ]
+    },
+    {
+     "type": "css",
+     "how": "a[href] under heading \"revit ie file\"",
+     "proof": "1/30",
+     "status": "partial",
+     "examples": [
+      {
+       "page": "https://blackjacklighting.com/product/compass/",
+       "value": "https://blackjacklighting.com/wp-content/uploads/COM-24P-BL-27U-27K.zip"
+      }
+     ],
+     "label_variants": [
+      "24in Revit Files",
+      "36in Revit Files",
+      "48in Revit Files",
+      "60in Revit Files",
+      "24in IES Files"
+     ]
+    }
+   ],
+   "coverage": "16/30",
+   "status": "partial",
+   "browser_instructions": "DOWNLOADS buttons \"Revit Files\"/\"Revit File\" (ZIP links: record URL only).",
+   "verify": "value present and belongs to this product",
+   "pitfalls": [],
+   "not_available_when": "about half the products publish no Revit file"
+  },
+  "certificate": {
+   "routes": [],
+   "coverage": "0/30",
+   "status": "not published",
+   "browser_instructions": "",
+   "verify": "value present and belongs to this product",
+   "pitfalls": [],
+   "not_available_when": "not on any of 30 sampled product pages (DOWNLOADS lists only spec sheet, installation, Revit, IES, LM-79)"
+  },
+  "sds": {
+   "routes": [],
+   "coverage": "0/30",
+   "status": "not published",
+   "browser_instructions": "",
+   "verify": "value present and belongs to this product",
+   "pitfalls": [],
+   "not_available_when": "not on any of 30 sampled product pages (DOWNLOADS lists only spec sheet, installation, Revit, IES, LM-79)"
+  },
+  "catalog": {
+   "routes": [],
+   "coverage": "0/30",
+   "status": "not published",
+   "browser_instructions": "",
+   "verify": "value present and belongs to this product",
+   "pitfalls": [],
+   "not_available_when": "not on any of 30 sampled product pages (DOWNLOADS lists only spec sheet, installation, Revit, IES, LM-79)"
+  },
+  "lifecycle": {
+   "routes": [],
+   "coverage": "0/30",
+   "status": "not published",
+   "browser_instructions": "",
+   "verify": "value present and belongs to this product",
+   "pitfalls": [],
+   "not_available_when": "not on any of 30 sampled product pages (DOWNLOADS lists only spec sheet, installation, Revit, IES, LM-79)"
+  },
+  "children": {
+   "routes": [],
+   "coverage": "0/30",
+   "status": "not published",
+   "browser_instructions": "",
+   "verify": "every child code has its own row/page (family_explode)",
+   "pitfalls": [],
+   "not_available_when": "not on any of 30 sampled product pages (DOWNLOADS lists only spec sheet, installation, Revit, IES, LM-79)"
+  },
+  "etim": {
+   "routes": [],
+   "coverage": "0/30",
+   "status": "not published",
+   "browser_instructions": "",
+   "verify": "value present and belongs to this product",
+   "pitfalls": [],
+   "not_available_when": "not on any of 30 sampled product pages (DOWNLOADS lists only spec sheet, installation, Revit, IES, LM-79)"
+  }
+ },
+ "rules": [
+  "Never compose or guess a URL: every value comes from a listed route or the browser instructions.",
+  "A route below 90% of the sample is partial: try the next route, then the browser instructions, then record not_available_when."
+ ],
+ "sample_urls": [
+  "https://blackjacklighting.com/product/sta-pendant/",
+  "https://blackjacklighting.com/product/bls2-custom/",
+  "https://blackjacklighting.com/product/novo-tall-pendant/",
+  "https://blackjacklighting.com/product/nano-sconce/",
+  "https://blackjacklighting.com/product/facets-chandelier/",
+  "https://blackjacklighting.com/product/float-linear-pendant/",
+  "https://blackjacklighting.com/product/bullet-pendant/",
+  "https://blackjacklighting.com/product/iridium-pendant/",
+  "https://blackjacklighting.com/product/tgc-pendant/",
+  "https://blackjacklighting.com/product/quadra-linear-down-light/",
+  "https://blackjacklighting.com/product/compass/",
+  "https://blackjacklighting.com/product/short-frosted/",
+  "https://blackjacklighting.com/product/cords-5-fixtures/",
+  "https://blackjacklighting.com/product/disq-flush-mount/",
+  "https://blackjacklighting.com/product/stj/",
+  "https://blackjacklighting.com/product/boxer-pendant/",
+  "https://blackjacklighting.com/product/surface-acrylic-globe/",
+  "https://blackjacklighting.com/product/twin-globe/",
+  "https://blackjacklighting.com/product/lwa-pendant/",
+  "https://blackjacklighting.com/product/novo-24in/",
+  "https://blackjacklighting.com/product/tgd-pendant/",
+  "https://blackjacklighting.com/product/nano-vanity/",
+  "https://blackjacklighting.com/product/vector/",
+  "https://blackjacklighting.com/product/pillbox-pendant/",
+  "https://blackjacklighting.com/product/bls2-wall-up-down/",
+  "https://blackjacklighting.com/product/extension-stem/",
+  "https://blackjacklighting.com/product/jacktrack-1-4-wall/",
+  "https://blackjacklighting.com/product/tga-pendant/",
+  "https://blackjacklighting.com/product/jacktrack-1-4-surface/",
+  "https://blackjacklighting.com/product/ssm2-pendant/"
+ ]
+}

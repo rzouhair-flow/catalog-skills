@@ -1,0 +1,169 @@
+{
+ "site": "https://www.atkore.com",
+ "pages": 7,
+ "unmatched_pages": [],
+ "variants": {
+  "Atkore product family page": {
+   "pages": 7,
+   "fields": {
+    "name": "7/7",
+    "sku": "2/7",
+    "child_description": "2/7",
+    "specs": "5/7",
+    "image": "7/7",
+    "spec_sheet": "0/7",
+    "catalog": "2/7",
+    "category": "7/7",
+    "description": "7/7",
+    "install_guide": "0/7",
+    "certificates": "2/7"
+   }
+  }
+ },
+ "failing": {
+  "Atkore product family page.sku": [
+   {
+    "page": "https://www.atkore.com/products/strut-and-fittings/p4047",
+    "trace": [
+     "read FAIL no matching HTML value"
+    ]
+   },
+   {
+    "page": "https://www.atkore.com/products/strut-and-fittings/p2522",
+    "trace": [
+     "read FAIL no matching HTML value"
+    ]
+   },
+   {
+    "page": "https://www.atkore.com/products/strut-and-fittings/p3810",
+    "trace": [
+     "read FAIL no matching HTML value"
+    ]
+   }
+  ],
+  "Atkore product family page.child_description": [
+   {
+    "page": "https://www.atkore.com/products/strut-and-fittings/p4047",
+    "trace": [
+     "read FAIL no matching HTML value"
+    ]
+   },
+   {
+    "page": "https://www.atkore.com/products/strut-and-fittings/p2522",
+    "trace": [
+     "read FAIL no matching HTML value"
+    ]
+   },
+   {
+    "page": "https://www.atkore.com/products/strut-and-fittings/p3810",
+    "trace": [
+     "read FAIL no matching HTML value"
+    ]
+   }
+  ],
+  "Atkore product family page.spec_sheet": [
+   {
+    "page": "https://www.atkore.com/products/strut-and-fittings/p4047",
+    "trace": [
+     "read FAIL no matching HTML value"
+    ]
+   },
+   {
+    "page": "https://www.atkore.com/products/strut-and-fittings/p2522",
+    "trace": [
+     "read FAIL no matching HTML value"
+    ]
+   },
+   {
+    "page": "https://www.atkore.com/products/strut-and-fittings/p3810",
+    "trace": [
+     "read FAIL no matching HTML value"
+    ]
+   }
+  ],
+  "Atkore product family page.catalog": [
+   {
+    "page": "https://www.atkore.com/products/strut-and-fittings/p4047",
+    "trace": [
+     "read FAIL no matching HTML value"
+    ]
+   },
+   {
+    "page": "https://www.atkore.com/products/strut-and-fittings/p2522",
+    "trace": [
+     "read FAIL no matching HTML value"
+    ]
+   },
+   {
+    "page": "https://www.atkore.com/products/strut-and-fittings/p3810",
+    "trace": [
+     "read FAIL no matching HTML value"
+    ]
+   }
+  ],
+  "Atkore product family page.install_guide": [
+   {
+    "page": "https://www.atkore.com/products/strut-and-fittings/p4047",
+    "trace": [
+     "read FAIL no matching HTML value"
+    ]
+   },
+   {
+    "page": "https://www.atkore.com/products/strut-and-fittings/p2522",
+    "trace": [
+     "read FAIL no matching HTML value"
+    ]
+   },
+   {
+    "page": "https://www.atkore.com/products/strut-and-fittings/p3810",
+    "trace": [
+     "read FAIL no matching HTML value"
+    ]
+   }
+  ],
+  "Atkore product family page.certificates": [
+   {
+    "page": "https://www.atkore.com/products/strut-and-fittings/p4047",
+    "trace": [
+     "read FAIL no matching HTML value"
+    ]
+   },
+   {
+    "page": "https://www.atkore.com/products/conduit-and-cable-fittings/fpa",
+    "trace": [
+     "read FAIL no matching HTML value"
+    ]
+   },
+   {
+    "page": "https://www.atkore.com/products/pre-wired-and-modular-devices/custom-cut-whips",
+    "trace": [
+     "read FAIL no matching HTML value"
+    ]
+   }
+  ],
+  "Atkore product family page.specs": [
+   {
+    "page": "https://www.atkore.com/products/pre-wired-and-modular-devices/custom-cut-whips",
+    "trace": [
+     "read FAIL no matching HTML value"
+    ]
+   },
+   {
+    "page": "https://www.atkore.com/products/security-products/Razor-Ribbon(r)-Mesh-Panels",
+    "trace": [
+     "read FAIL no matching HTML value"
+    ]
+   }
+  ]
+ },
+ "missing_instructions": [],
+ "html_only": true,
+ "page_and_robots_requests": 0,
+ "stopped": "",
+ "unattempted": 0,
+ "families": {},
+ "parts_with_parent": 0,
+ "spec_sources": {
+  "none": 7
+ }
+}

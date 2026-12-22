@@ -1,0 +1,1 @@
+pass (site = origin; 0 fields without instructions; learned 7; check-12 = 12, 0 seen; categories: Brackets, Trims, Downlights, Final Production x2, Basic Controls, Landscape, Under Cabinet, Components, Control Systems, Drivers, Optic Lens)

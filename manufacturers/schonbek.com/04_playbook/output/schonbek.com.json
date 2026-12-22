@@ -1,0 +1,220 @@
+{
+ "site": "https://schonbek.com",
+ "learned": "2026-12-13, lighting TBD lead fixed proxy. WordPress theme 'schonbek' behind Cloudflare, server HTML. Walk-through: kindjal (Beyond mini pendant), survey sample 30 (san-marco-2, baronet-7, ledzeppa-2 ...). No listing-only fields: all fields need the product page (0 pages dropped). Fix 2026-12-13: sku from 'aside h1 + section' (title lacks it on short-title pages); download links by href pattern (block id varies).",
+ "navigation": {
+  "start": [
+   "https://schonbek.com/product-sitemap.xml",
+   "https://schonbek.com/product-sitemap2.xml"
+  ],
+  "product_links": {
+   "do": "read",
+   "css": "loc",
+   "all": true
+  },
+  "instructions": "Yoast product sitemaps list every /product/<slug>/ page (1,240). slug-N pages are other models of the same family with their own SKU. /all-products/<category>/ listings show name + link only.",
+  "not_products": [
+   "/all-products/",
+   "/collections",
+   "/styles/",
+   "/spaces/",
+   "/literature/",
+   "/reports/"
+  ]
+ },
+ "variants": [
+  {
+   "name": "product",
+   "match": {
+    "url": "/product/[^/]+/"
+   },
+   "children_kind": "single",
+   "fields": {
+    "sku": {
+     "steps": [
+      {
+       "do": "read",
+       "css": "aside h1 + section"
+      }
+     ],
+     "instructions": "Code in the <section> right after the aside h1 ('BPD13214' under 'Kindjal'). <title> carries it only on some pages ('Abode | Schonbek' has none).",
+     "verify": "equals the code under the h1",
+     "pitfalls": [
+      "og:title repeats it; collection tiles list sibling SKUs"
+     ],
+     "not_available_when": "never seen"
+    },
+    "name": {
+     "steps": [
+      {
+       "do": "read",
+       "css": "aside h1"
+      }
+     ],
+     "instructions": "Family name in the product aside h1 ('Kindjal').",
+     "verify": "matches the slug",
+     "pitfalls": [
+      "h1.collection-h1 'Kindjal COLLECTION' and empty h1.line further down"
+     ],
+     "not_available_when": "never seen"
+    },
+    "description": {
+     "steps": [
+      {
+       "do": "read",
+       "css": "section.product-description p.desktop-romance",
+       "optional": true
+      }
+     ],
+     "instructions": "Marketing paragraph p.desktop-romance right after the aside (h1 + SKU) in section.product-description.",
+     "verify": "belongs to this product",
+     "pitfalls": [
+      "the aside holds only name + SKU; crystal/finish swatch asides follow"
+     ],
+     "not_available_when": "rare"
+    },
+    "category": {
+     "steps": [
+      {
+       "do": "read",
+       "css": "#tabsection-info div.right"
+      }
+     ],
+     "instructions": "First Info-tab value = 'Product Type:' ('Mini Pendant', 'Chandelier'). <title> 4th segment repeats it only on long titles.",
+     "verify": "a fixture type, not the family",
+     "pitfalls": [
+      "breadcrumb holds only Home > family"
+     ],
+     "not_available_when": "never seen"
+    },
+    "image": {
+     "steps": [
+      {
+       "do": "read",
+       "css": "img[src*='TOP_PROD_IMAGE']",
+       "attr": "src",
+       "optional": true
+      }
+     ],
+     "instructions": "First gallery image on wac-schonbek.s3.amazonaws.com/TOP_PROD_IMAGE/<SKU>-<finish>_IMRO_*. Record URL only.",
+     "verify": "file name starts with this SKU",
+     "pitfalls": [
+      "collection tiles (_IMRO_T.png) are sibling SKUs",
+      "og:image is the site banner"
+     ],
+     "not_available_when": "rare"
+    },
+    "specs": {
+     "steps": [
+      {
+       "do": "read",
+       "css": "#tabsection-info div",
+       "all": true
+      }
+     ],
+     "instructions": "Info tab label/value div pairs (Product Type, Height, Length, Width, Hang Weight, Light Source, Voltage, Certifications).",
+     "verify": "dimensions of this product",
+     "pitfalls": [],
+     "not_available_when": "never seen"
+    },
+    "spec_sheet": {
+     "steps": [
+      {
+       "do": "read",
+       "css": "a[href*='/downloads/specsheet/'], a[href*='/SPECSHEET_PDF/']",
+       "attr": "href",
+       "all": true
+      }
+     ],
+     "instructions": "Downloads 'Spec Sheet' = /downloads/specsheet/<template>.php?ppid=N (generated PDF). Record URL only. Some pages (Seduction, smart fans) link a static wac-schonbek.s3.amazonaws.com/SPECSHEET_PDF/<SKU>_SPECSHEET.pdf instead.",
+     "verify": "ppid link on this page",
+     "pitfalls": [
+      "Downloads block id is tabsection-downloads on some pages, tabsection-downloads-mobile on others, plus a commented copy: select by href pattern"
+     ],
+     "not_available_when": "never seen"
+    },
+    "installation": {
+     "steps": [
+      {
+       "do": "read",
+       "css": "a[href*='/INST_SHEET/']",
+       "attr": "href",
+       "all": true,
+       "optional": true
+      }
+     ],
+     "instructions": "Downloads 'Instruction Sheet' = wac-schonbek.s3.amazonaws.com/INST_SHEET/<SKU>_INSSHT.pdf. Record URL only.",
+     "verify": "file name carries this SKU",
+     "pitfalls": [
+      "Downloads block id is tabsection-downloads on some pages, tabsection-downloads-mobile on others, plus a commented copy: select by href pattern"
+     ],
+     "not_available_when": "~3% (1/30 in survey)"
+    },
+    "drawing_cad": {
+     "steps": [
+      {
+       "do": "read",
+       "css": "a[href*='/LINE_DRAWING/']",
+       "attr": "href",
+       "all": true,
+       "optional": true
+      }
+     ],
+     "instructions": "Downloads 'Line Drawing' = LINE_DRAWING/<SKU>_LINDR.jpg.",
+     "verify": "file name carries this SKU",
+     "pitfalls": [
+      "Downloads block id is tabsection-downloads on some pages, tabsection-downloads-mobile on others, plus a commented copy: select by href pattern"
+     ],
+     "not_available_when": "some products"
+    },
+    "photometry": {
+     "steps": [
+      {
+       "do": "read",
+       "css": "a[href*='/IES_FILES/']",
+       "attr": "href",
+       "all": true,
+       "optional": true
+      }
+     ],
+     "instructions": "Downloads 'IES' = IES_FILES/<SKU>_IESF.zip (LED products).",
+     "verify": "file name carries this SKU",
+     "pitfalls": [
+      "Downloads block id is tabsection-downloads on some pages, tabsection-downloads-mobile on others, plus a commented copy: select by href pattern"
+     ],
+     "not_available_when": "non-LED (Signature incandescent) products"
+    },
+    "certificate": {
+     "steps": [
+      {
+       "do": "read",
+       "css": "#tabsection-info div.right",
+       "all": true,
+       "optional": true
+      }
+     ],
+     "instructions": "No certificate document is published; the Info tab states 'Certifications: UL/cUL' as text only.",
+     "verify": "text only",
+     "pitfalls": [],
+     "not_available_when": "always as a document: not published"
+    },
+    "catalog": {
+     "steps": [
+      {
+       "do": "read",
+       "css": "a[href*='/literature/']",
+       "attr": "href",
+       "all": true,
+       "optional": true
+      }
+     ],
+     "instructions": "Only site-wide literature links (International Catalog); not per product.",
+     "verify": "generic",
+     "pitfalls": [
+      "site-wide menu link"
+     ],
+     "not_available_when": "per-product catalog: not published"
+    }
+   }
+  }
+ ]
+}

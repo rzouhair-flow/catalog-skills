@@ -1,0 +1,499 @@
+{
+ "site": "https://hilitemfg.com",
+ "surveyed": "2026-12-20",
+ "sample_size": 40,
+ "fetch_failures": {},
+ "product_url_marker": "",
+ "page_kinds": {
+  "product": 40
+ },
+ "not_product_pages": {},
+ "family_pages": {
+  "count": 20,
+  "of": 40,
+  "kind": "configurable_listed",
+  "examples": {
+   "https://hilitemfg.com/vapor-jars/classic-layered-vapor-jar-collection/classic-layered-vapor-jar-stem-mount": {
+    "why": "2 shade-size base codes listed in #baseoption_table (H-FGU 4\", H-LFGU 5\") plus configurable Fixture/Lamp/Finish/Mount options",
+    "how": "#baseoption_table tbody tr + .product-item-sec (API: base_options + availabel_options)"
+   },
+   "https://hilitemfg.com/newproducts/grill-wall-lights/H-99545-A1B": {
+    "why": "2 grill-size models on one URL (H-99545-A1B 5\", H-99548-A1B 7\")",
+    "how": "#baseoption_table tbody tr (API: base_options)"
+   },
+   "https://hilitemfg.com/rlm-shades/straight-orion-collection/The-Straight-Orion-Lighting-Post": {
+    "why": "3 shade-size models on one URL (H-38114, H-38116, H-38118) with individual PDFs in #documents",
+    "how": "#baseoption_table tbody tr + #documents (API: base_options + documents)"
+   }
+  }
+ },
+ "page_type": "js_app_shell",
+ "api_endpoint": "https://hilitemfg.com/service/api/<product_path> (public, unauthenticated plain-HTTP JSON, HTTP 200; same path as product URL, URL-encode spaces as %20; works for both 3-segment and 4-segment paths)",
+ "document_sections_seen": [
+  "Product Document (#documents)"
+ ],
+ "site_furniture_documents": [
+  "https://new.hilitemfg.com/uploads/ledspecs/led specs updated 6-13 -2025.pdf",
+  "COLOR CHART.pdf (B) Color Chart row in #documents)"
+ ],
+ "site_furniture_routes": [
+  "div.box-shadow-seller (RELATED PRODUCTS carousel, not specs)",
+  "img[src*='/service/uploads/catprod/'] (mega-menu category icons)",
+  "img[src^='/img/'] (company logo, made-in-USA badge, cart/menu icons)"
+ ],
+ "fields": {
+  "sku": {
+   "sku_kind": "series",
+   "routes": [
+    {
+     "type": "css",
+     "how": "#baseoption_table tbody tr td:first-child strong",
+     "proof": "40/40",
+     "status": "proven",
+     "examples": [
+      {
+       "page": "https://hilitemfg.com/vapor-jars/classic-layered-vapor-jar-collection/classic-layered-vapor-jar-stem-mount",
+       "value": "H-FGU (Shade Size)"
+      },
+      {
+       "page": "https://hilitemfg.com/rlm-shades/mod-shade-collection/H-7625",
+       "value": "H-7625 (Shade Size)"
+      },
+      {
+       "page": "https://hilitemfg.com/accessories/gooseneck-arms/b-23-gooseneck-arm",
+       "value": "B-23 (B-23, 10\" Arm (3/4\" NPT))"
+      }
+     ]
+    },
+    {
+     "type": "json_api",
+     "how": "GET https://hilitemfg.com/service/api/<product_path> -> data.basic_details.number (series summary) and data.base_options[].num / data.availabel_options shade-size option num",
+     "proof": "40/40",
+     "status": "proven",
+     "examples": [
+      {
+       "page": "https://hilitemfg.com/vapor-jars/classic-layered-vapor-jar-collection/classic-layered-vapor-jar-stem-mount",
+       "value": "H-FGU, 4\" & 5\""
+      },
+      {
+       "page": "https://hilitemfg.com/rlm-shades/castguard-bell-shade/castguard-bell-post-light",
+       "value": "H-7375, 9\""
+      },
+      {
+       "page": "https://hilitemfg.com/newproducts/grill-wall-lights/H-99545-A1B",
+       "value": "H-99545-A1B & H-99548-A1B"
+      }
+     ]
+    }
+   ],
+   "coverage": "40/40",
+   "status": "proven",
+   "browser_instructions": "Wait for h2.product-inner-head (SPA fetches /service/api/<path>). Read the 'Product Number' column (#baseoption_table tbody tr td:first-child strong) inside the default 'Product Information' tab (#tab1); strip trailing parenthetical '(Shade Size)' or repeated description to get the base series code(s). Prefer GET /service/api/<path> -> data.basic_details.number for bulk capture.",
+   "verify": "equals the series/model code printed in #baseoption_table (differs per page; never a related-product ITEM CODE)",
+   "pitfalls": [
+    "Related-products cards (.related-products-section .box-shadow-seller p.text-center) print 'ITEM CODE: ...' for OTHER products; never read those.",
+    "Most Hi-Lite fixtures are configurable (lamp, shade size, finish, mount), so the printed code is a base series code (sku_kind: series), and 20/40 pages list 2-4 shade-size models in #baseoption_table."
+   ],
+   "not_available_when": ""
+  },
+  "name": {
+   "routes": [
+    {
+     "type": "css",
+     "how": "h2.product-inner-head",
+     "proof": "40/40",
+     "status": "proven",
+     "examples": [
+      {
+       "page": "https://hilitemfg.com/vapor-jars/classic-layered-vapor-jar-collection/classic-layered-vapor-jar-stem-mount",
+       "value": "Stem Mount"
+      },
+      {
+       "page": "https://hilitemfg.com/rlm-shades/mod-shade-collection/H-7625",
+       "value": "H-7625"
+      },
+      {
+       "page": "https://hilitemfg.com/accessories/gooseneck-arms/b-23-gooseneck-arm",
+       "value": "B-23 Gooseneck Arm"
+      }
+     ]
+    },
+    {
+     "type": "json_api",
+     "how": "GET https://hilitemfg.com/service/api/<product_path> -> data.basic_details.name_b2b (combine with data.breadcrumb2_name when generic like 'Stem Mount' or 'Post Light')",
+     "proof": "40/40",
+     "status": "proven"
+    }
+   ],
+   "coverage": "40/40",
+   "status": "proven",
+   "browser_instructions": "Wait for h2.product-inner-head to render and read its text. When generic (e.g. 'Stem Mount', 'Post Light', 'Wall Sconce'), the parent collection in .breadcum-main ul li:nth-last-child(2) gives the full family name.",
+   "verify": "matches h2.product-inner-head (not the mega-menu h2 headings)",
+   "pitfalls": [
+    "Mega-menu h2 elements ('RLM SHADES', 'VAPOR JARS', etc.) precede the product heading; always qualify with h2.product-inner-head."
+   ],
+   "not_available_when": ""
+  },
+  "category": {
+   "routes": [
+    {
+     "type": "css",
+     "how": ".breadcum-main ul li a[href^='/']:not([href='/products'])",
+     "proof": "40/40",
+     "status": "proven",
+     "examples": [
+      {
+       "page": "https://hilitemfg.com/vapor-jars/classic-layered-vapor-jar-collection/classic-layered-vapor-jar-stem-mount",
+       "value": "Vapor Jars > Classic Layered Vapor Jar Collection"
+      },
+      {
+       "page": "https://hilitemfg.com/rlm-shades/mod-shade-collection/H-7625",
+       "value": "RLM Shades > The Modern Shade Collection"
+      },
+      {
+       "page": "https://hilitemfg.com/accessories/gooseneck-arms/b-23-gooseneck-arm",
+       "value": "Accessories > Gooseneck Arms"
+      }
+     ]
+    },
+    {
+     "type": "json_api",
+     "how": "GET https://hilitemfg.com/service/api/<product_path> -> [breadcrumb1_name, breadcrumb2_name, breadcrumb3_name] (non-null)",
+     "proof": "40/40",
+     "status": "proven"
+    }
+   ],
+   "coverage": "40/40",
+   "status": "proven",
+   "browser_instructions": "Read the breadcrumb links in .breadcum-main ul li a, dropping 'Home' (href='#') and 'Products' (href='/products').",
+   "verify": "the page breadcrumb without Home/Products",
+   "pitfalls": [
+    "Class name is spelled 'breadcum-main' (site typo)."
+   ],
+   "not_available_when": ""
+  },
+  "image": {
+   "routes": [
+    {
+     "type": "css",
+     "how": ".product-gallery-image-frame img.slider-img@src",
+     "proof": "40/40",
+     "status": "proven",
+     "examples": [
+      {
+       "page": "https://hilitemfg.com/vapor-jars/classic-layered-vapor-jar-collection/classic-layered-vapor-jar-stem-mount",
+       "value": "https://hilitemfg.com/service/uploads/products/5624/img/0435613001512491102.large.jpg?v=1725944735"
+      },
+      {
+       "page": "https://hilitemfg.com/rlm-shades/castguard-bell-shade/castguard-bell-post-light",
+       "value": "https://hilitemfg.com/service/uploads/products/5683/img/0918545001747163711.large.jpg?v=1747163711"
+      },
+      {
+       "page": "https://hilitemfg.com/newproducts/grill-wall-lights/H-99545-A1B",
+       "value": "https://hilitemfg.com/service/uploads/products/5933/img/0092373001636733940.large.jpg?v=1725944741"
+      }
+     ]
+    },
+    {
+     "type": "json_api",
+     "how": "GET https://hilitemfg.com/service/api/<product_path> -> data.slider_images (prefer item with primary==true, else index 0) .large",
+     "proof": "40/40",
+     "status": "proven"
+    }
+   ],
+   "coverage": "40/40",
+   "status": "proven",
+   "browser_instructions": "Read src of .product-gallery-image-frame img.slider-img (full-resolution .large.jpg under /service/uploads/products/<id>/img/). Additional gallery photos live in #tab2 (.chocolat-parent img) and .product-gallery-thumbnails.",
+   "verify": "a product photo URL under /uploads/products/<id>/img/, not a logo, menuicon, or related-product image",
+   "pitfalls": [
+    "Header/menu images (/img/*.png, /service/uploads/catprod/*.menuicon.jpg) and .related-products-section img must be ignored.",
+    "The image frame has style='visibility: hidden' before Owl/gallery finishes measuring, yet its img.slider-img src attribute is already populated in the DOM."
+   ],
+   "not_available_when": ""
+  },
+  "description": {
+   "routes": [
+    {
+     "type": "css",
+     "how": "meta[name='description']@content (17/40); .tabs .tab:first-of-type > div (8/40); .tabs .tab:first-of-type > ul li (21/40 rating/feature notes)",
+     "proof": "24/40 prose (27/40 including NOTES bullets)",
+     "status": "partial",
+     "examples": [
+      {
+       "page": "https://hilitemfg.com/vapor-jars/classic-layered-vapor-jar-collection/classic-layered-vapor-jar-stem-mount",
+       "value": "Stem mounted barn style fixture for secure ceiling installation in commercial and covered outdoor settings, providing consistent downward illumination."
+      },
+      {
+       "page": "https://hilitemfg.com/newproducts/grill-wall-lights/H-99545-A1B",
+       "value": "Finish: Our powder coat finishes undergo a thorough 5-step process that promotes the longevity and durability of our products. A diverse assortment of finishes is available. Mounting: Wall Mount Ceiling Canopy Diameter: 5 1/4\""
+      },
+      {
+       "page": "https://hilitemfg.com/rlm-shades/rlm-pendant/vented-tube-shade-stem-mount",
+       "value": "Additional Information Max Wattage: 100 Watt Incandescent with Standard Medium Base Socket. Bulb Not Included."
+      }
+     ]
+    },
+    {
+     "type": "json_api",
+     "how": "GET https://hilitemfg.com/service/api/<product_path> -> data.seo_details.description and stripped HTML of data.basic_details.body_b2b (fallback body_b2c); optional notes from data.labels[].title",
+     "proof": "24/40 prose (27/40 including labels)",
+     "status": "partial"
+    }
+   ],
+   "coverage": "24/40",
+   "status": "partial",
+   "browser_instructions": "Read meta[name='description'] content (populated by React from seo_details.description) and the first direct div inside the 'Product Information' tab (.tabs .tab:first-of-type > div, populated from basic_details.body_b2b). If both are empty, check the 'NOTES:' list (.tabs .tab:first-of-type > ul li) for rating/certification notes (UL Listed, Wet/Dry Rating, Made in the USA). If all three are empty (~32% of pages), description is not published on this product.",
+   "verify": "product prose or feature notes belonging to this product (never generic site tagline)",
+   "pitfalls": [
+    "meta[name='description'] is empty in the initial static HTML shell and only populated after the SPA fetches /service/api/<path>.",
+    "On pages where basic_details.body_b2b is HTML <ul><li>..., it appears inside .tabs .tab:first-of-type > div AND its <li> elements match descendant .tabs .tab ul li."
+   ],
+   "not_available_when": "16/40 sample pages have both seo_details.description=null and body_b2b=null/empty (13/40 also have labels=[])."
+  },
+  "specs": {
+   "routes": [
+    {
+     "type": "css",
+     "how": "#baseoption_table tbody tr (Product Number, Size, Height, Width, Length, Projection) + .product-item-sec .fixture-head-main span (configurator option groups) + .tabs .tab:first-of-type > ul li (ratings/notes)",
+     "proof": "40/40",
+     "status": "proven",
+     "examples": [
+      {
+       "page": "https://hilitemfg.com/vapor-jars/classic-layered-vapor-jar-collection/classic-layered-vapor-jar-stem-mount",
+       "value": "Product Number: H-FGU (Shade Size) | Size: 4\" | Height: 10\" | Width: 4\"; H-LFGU | Size: 5\" | Height: 12\" | Width: 5\""
+      },
+      {
+       "page": "https://hilitemfg.com/newproducts/grill-wall-lights/H-99545-A1B",
+       "value": "Product Number: H-99545-A1B | Size: 5\" | Height: 12 3/4\" | Width: 5 1/2\" | Projection: 10 5/8\"; Mounting: Wall Mount; Ceiling Canopy Diameter: 5 1/4\"; UL Listed; Dry Rating"
+      },
+      {
+       "page": "https://hilitemfg.com/accessories/gooseneck-arms/b-23-gooseneck-arm",
+       "value": "Product Number: B-23 | Height: 11\" | Projection: 10\"; Wet Rating; Made in the USA"
+      }
+     ]
+    },
+    {
+     "type": "json_api",
+     "how": "GET https://hilitemfg.com/service/api/<product_path> -> dimensions from data.base_options[] or data.availabel_options[] (per productMeasurementIn), option groups from availabel_options[].title + values, certifications from data.labels[].title, plus key:value bullets in basic_details.body_b2b",
+     "proof": "40/40",
+     "status": "proven"
+    }
+   ],
+   "coverage": "40/40",
+   "status": "proven",
+   "browser_instructions": "Read the table #baseoption_table in Tab 1 ('Product Information'): headers are Product Number, Size, Height, Width, Length, Projection. Also read any 'NOTES:' / certification bullets in Tab 1 and the configurator option labels in .product-item-sec (.fixture-head-main span). Do NOT read div.box-shadow-seller (those are Related Products).",
+   "verify": "dimensional table rows and/or technical option/rating pairs belonging to this product",
+   "pitfalls": [
+    "site_survey auto-detected div.box-shadow-seller as specs (31/38), which is actually the RELATED PRODUCTS carousel — always exclude .related-products-section.",
+    "In the JSON API, the key is spelled 'availabel_options' (missing 'l' swapped with 'e')."
+   ],
+   "not_available_when": ""
+  },
+  "spec_sheet": {
+   "routes": [
+    {
+     "type": "css",
+     "how": "#documents table.main_table tbody tr a[href*='/uploads/products/']:not([href*='COLOR CHART']):not([href*='color chart'])@href",
+     "proof": "26/40",
+     "status": "partial",
+     "examples": [
+      {
+       "page": "https://hilitemfg.com/vapor-jars/classic-layered-vapor-jar-collection/classic-layered-vapor-jar-stem-mount",
+       "value": "https://new.hilitemfg.com/uploads/products/5624/H-FGU-STEM, CANOPIES & ACCESSORIES SPECS.pdf"
+      },
+      {
+       "page": "https://hilitemfg.com/accessories/gooseneck-arms/b-23-gooseneck-arm",
+       "value": "https://new.hilitemfg.com/uploads/products/4662/b-23.pdf"
+      },
+      {
+       "page": "https://hilitemfg.com/rlm-shades/straight-orion-collection/The-Straight-Orion-Lighting-Post",
+       "value": "https://new.hilitemfg.com/uploads/products/4758/h-38114.pdf"
+      }
+     ],
+     "label_variants": [
+      "A) Spec sheets -> Specification Sheets",
+      "A) Spec sheet -> Specifications",
+      "A) Spec sheets -> Specifications",
+      "general -> Downloadable/Printable Cut Sheet",
+      "general -> How to Order Guide",
+      "Pole Specs -> Pole Specifications",
+      "other -> <SKU> (per-model spec sheet PDF)"
+     ]
+    },
+    {
+     "type": "json_api",
+     "how": "GET https://hilitemfg.com/service/api/<product_path> -> data.documents[] (excluding link_label/link_title matching /color chart/i) .link_file_url",
+     "proof": "26/40",
+     "status": "partial"
+    }
+   ],
+   "coverage": "26/40",
+   "status": "partial",
+   "browser_instructions": "All 3 CSS tabs are already in the DOM (no click required to read HTML, or click label 'Product Document' #tab3 visually). Inside #documents table.main_table tbody tr, read a[href] for rows whose Title/Name is NOT 'Color Chart'. Some pages list per-model PDFs under Title 'other' (Name = SKU e.g. 'H-38114') plus a 'How to Order Guide' under 'general'; capture all non-Color-Chart product PDFs. Ignore the footer link 'LED SPECS' (/uploads/ledspecs/...).",
+   "verify": "PDF URL under https://new.hilitemfg.com/uploads/products/<product_id>/..., not COLOR CHART.pdf and not /uploads/ledspecs/",
+   "pitfalls": [
+    "Every page includes a site-wide 'LED SPECS' link in the footer (https://new.hilitemfg.com/uploads/ledspecs/led specs updated 6-13 -2025.pdf); never capture it as a product spec sheet.",
+    "19/40 pages include 'B) Color Chart' (COLOR CHART.pdf) in #documents; exclude it from spec_sheet.",
+    "PDF URLs often contain literal spaces, commas, ampersands, and occasionally double '.pdf.pdf' (e.g. H-7320-GOOSENECK & ACCESSORIES SPECS.pdf.pdf); preserve the exact href stated by the page."
+   ],
+   "not_available_when": "14/40 sample pages (especially /newproducts/*, /accessories/*, /billiard-island-lighting/*, /hanging-pot-racks/*) have documents=[] in Hi-Lite's backend."
+  },
+  "installation": {
+   "routes": [],
+   "coverage": "0/40",
+   "status": "not published",
+   "browser_instructions": "Check #documents table in 'Product Document' tab (#tab3) for any row labeled Installation; none appeared in 40/40 sample pages.",
+   "verify": "value present and belongs to this product",
+   "pitfalls": [],
+   "not_available_when": "Not published in #documents on 40/40 sample pages."
+  },
+  "manual": {
+   "routes": [],
+   "coverage": "0/40",
+   "status": "not published",
+   "browser_instructions": "Not published on 40/40 sample pages.",
+   "verify": "value present and belongs to this product",
+   "pitfalls": [],
+   "not_available_when": "Not published on 40/40 sample pages."
+  },
+  "drawing_cad": {
+   "routes": [],
+   "coverage": "0/40",
+   "status": "not published",
+   "browser_instructions": "Not published on 40/40 sample pages (dimensional drawings are embedded inside the PDF spec sheets).",
+   "verify": "value present and belongs to this product",
+   "pitfalls": [],
+   "not_available_when": "No separate CAD/BIM/IES links on 40/40 sample pages."
+  },
+  "certificate": {
+   "routes": [],
+   "coverage": "0/40",
+   "status": "not published",
+   "browser_instructions": "Not published as downloadable PDFs on 40/40 sample pages (UL Listed / Wet / Dry rating badges appear as text/icons in Tab 1 NOTES and API data.labels).",
+   "verify": "value present and belongs to this product",
+   "pitfalls": [],
+   "not_available_when": "No certificate PDFs on 40/40 sample pages."
+  },
+  "sds": {
+   "routes": [],
+   "coverage": "0/40",
+   "status": "not published",
+   "browser_instructions": "Not published on 40/40 sample pages.",
+   "verify": "value present and belongs to this product",
+   "pitfalls": [],
+   "not_available_when": "Not applicable / not published for lighting fixtures."
+  },
+  "catalog": {
+   "routes": [],
+   "coverage": "0/40",
+   "status": "not published",
+   "browser_instructions": "Some spec sheets are single catalog-page extracts (e.g. 'Page 305.pdf'); no separate catalog link field is published per product.",
+   "verify": "value present and belongs to this product",
+   "pitfalls": [],
+   "not_available_when": "Not published as a separate product document type on 40/40 sample pages."
+  },
+  "lifecycle": {
+   "routes": [
+    {
+     "type": "json_api",
+     "how": "GET https://hilitemfg.com/service/api/<product_path> -> data.basic_details.status (e.g. 'live')",
+     "proof": "40/40 (API only; not printed in DOM)",
+     "status": "not published"
+    }
+   ],
+   "coverage": "0/40",
+   "status": "not published",
+   "browser_instructions": "Not printed on the rendered product page DOM (only 'status: live' in the underlying /service/api/<path> JSON).",
+   "verify": "value present and belongs to this product",
+   "pitfalls": [],
+   "not_available_when": "Not printed in rendered DOM on 40/40 sample pages."
+  },
+  "children": {
+   "routes": [
+    {
+     "type": "css",
+     "how": "#baseoption_table tbody tr td:first-child strong (when 2+ rows present)",
+     "proof": "20/40",
+     "status": "partial",
+     "examples": [
+      {
+       "page": "https://hilitemfg.com/vapor-jars/classic-layered-vapor-jar-collection/classic-layered-vapor-jar-stem-mount",
+       "value": "H-FGU (4\"), H-LFGU (5\")"
+      },
+      {
+       "page": "https://hilitemfg.com/newproducts/grill-wall-lights/H-99545-A1B",
+       "value": "H-99545-A1B (5\" Grill), H-99548-A1B (7\" Grill)"
+      },
+      {
+       "page": "https://hilitemfg.com/rlm-shades/straight-orion-collection/The-Straight-Orion-Lighting-Post",
+       "value": "H-38114, H-38116, H-38118"
+      }
+     ]
+    }
+   ],
+   "coverage": "20/40",
+   "status": "partial",
+   "browser_instructions": "Read every row in #baseoption_table tbody tr (in API: base_options or availabel_options per productMeasurementIn). Do NOT follow .related-products-section links as children (those are sibling mounting variants / accessories).",
+   "verify": "each row in #baseoption_table is a size/model variant on this URL",
+   "pitfalls": [
+    "site_survey flagged .related-products-section links as 'parts table (child_links)'; those are related sibling fixtures, not children."
+   ],
+   "not_available_when": "20/40 sample pages have only 1 base model row in #baseoption_table."
+  },
+  "etim": {
+   "routes": [],
+   "coverage": "0/40",
+   "status": "not published",
+   "browser_instructions": "Searched all 40 sampled product pages' rendered HTML and /service/api JSON for EC[0-9]{6}, EF[0-9]{6}, and 'ETIM'; 0 matches.",
+   "verify": "official ETIM class/feature code printed by manufacturer",
+   "pitfalls": [],
+   "not_available_when": "Not published anywhere on hilitemfg.com (0/40 sample pages)."
+  }
+ },
+ "rules": [
+  "Never compose or guess a URL: every value comes from a listed route or the browser instructions.",
+  "Prefer the public JSON API (https://hilitemfg.com/service/api/<product_path>) for bulk capture (rung 1 plain HTTP); rendered DOM via Playwright MCP (rung 2, wait for h2.product-inner-head) carries the same fields."
+ ],
+ "sample_urls": [
+  "https://hilitemfg.com/vapor-jars/classic-layered-vapor-jar-collection/classic-layered-vapor-jar-stem-mount",
+  "https://hilitemfg.com/vapor-jars/rounded-hatted-saucer-vapor-jar/rounded-hatted-saucer-vapor-jar-cord-hung",
+  "https://hilitemfg.com/rlm-shades/the-teardrop-collection/the-teardrop-post-light",
+  "https://hilitemfg.com/rlm-shades/mod-shade-collection/H-7625",
+  "https://hilitemfg.com/newproducts/sleek-pendants/H-99110-C-",
+  "https://hilitemfg.com/billiard-island-lighting/billiard-island-lighting-and-accessories/h-5014-73-d",
+  "https://hilitemfg.com/newproducts/grill-wall-lights/H-99545-A1B",
+  "https://hilitemfg.com/rlm-shades/lensed-armed-milk-man-shade/The-Lensed-Armed-Milk-Man-Cord-Hung-Light",
+  "https://hilitemfg.com/accessories/mounting-plates-and-accessories/photocell-canopy-mount",
+  "https://hilitemfg.com/accessories/gooseneck-arms/b-23-gooseneck-arm",
+  "https://hilitemfg.com/accessories/glass-enclosures/wire-guard",
+  "https://hilitemfg.com/residential/large-bowl-pendants/chain-hung-bare-portia",
+  "https://hilitemfg.com/rlm-shades/straight-orion-collection/The-Straight-Orion-Lighting-Post",
+  "https://hilitemfg.com/residential/indoor-wall-sconces-bath-and-vanity/H-7101-B",
+  "https://hilitemfg.com/rlm-shades/the-lakeside-collection/the-lakeside-gooseneck",
+  "https://hilitemfg.com/residential/flush-mount/h-8247-f",
+  "https://hilitemfg.com/residential/rustic-collection/short-stem-mount-rustic-ceiling-light",
+  "https://hilitemfg.com/hanging-pot-racks/wall-pot-racks/h-6y-b",
+  "https://hilitemfg.com/vapor-jars/hatted-layered-vapor-jar-collection/hatted-layered-vapor-jar-wall-light",
+  "https://hilitemfg.com/commercial-and-industrial/spun-aries-collection/The-Vented-Armed-Aries-Cord-Hung-Ceiling-Light",
+  "https://hilitemfg.com/accessories/stems/cord-canopy",
+  "https://hilitemfg.com/vapor-jars/radial-vapor-jar-collection/the-radial-vapor-jar-wall-bracket",
+  "https://hilitemfg.com/rlm-shades/rlm-pendant/vented-tube-shade-stem-mount",
+  "https://hilitemfg.com/rlm-shades/castguard-half-shade/The-Castguard-Half-Shade-Post-Light",
+  "https://hilitemfg.com/newproducts/chandeliers-new-products/H-99809-5D",
+  "https://hilitemfg.com/newproducts/crackle-glass-wall-lights/H-99556-A3B",
+  "https://hilitemfg.com/architectural-post-tops-and-poles/poles/direct-burial-pole",
+  "https://hilitemfg.com/rlm-shades/castguard-bell-shade/castguard-bell-post-light",
+  "https://hilitemfg.com/newproducts/crackle-glass-pendant-lights/H-99546-PN3",
+  "https://hilitemfg.com/rlm-shades/closed-orion-collection/The-Closed-Orion-Lighting-Post",
+  "https://hilitemfg.com/quickship/quickship-pendants/quick-ship-classic-deep-bowl-shade-pendant",
+  "https://hilitemfg.com/rlm-shades/the-europa-collection/The-Europa-Wall-Light",
+  "https://hilitemfg.com/a-touch-of-class/the-tron-collection/H-LTHO-B",
+  "https://hilitemfg.com/rlm-shades/the-oberon-collection/The-Oberon-Wall-Light",
+  "https://hilitemfg.com/commercial-and-industrial/the-atlas-collection/the-open-atlas-cord-hung-ceiling-light",
+  "https://hilitemfg.com/rlm-shades/classic-warehouse-shade/the-palm-bay-collection-5-light-chandelier",
+  "https://hilitemfg.com/rlm-shades/armed-glass-shade/The-armed-glass-shade-Stem-Mount-Ceiling-Light",
+  "https://hilitemfg.com/commercial-and-industrial/cast-aries-collection/The-Cast-Aries-stem-mount-Ceiling-Light-high-bay",
+  "https://hilitemfg.com/newproducts/sleek-wall-lights/H-99605-A1B",
+  "https://hilitemfg.com/residential/pendants-entry-way/H-83-C"
+ ]
+}

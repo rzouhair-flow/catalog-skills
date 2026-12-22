@@ -1,0 +1,156 @@
+{
+ "report": {
+  "site": "https://linearsolutionsinc.com",
+  "pages": 1,
+  "unmatched_pages": [],
+  "variants": {
+   "PVC Elbows family": {
+    "pages": 1,
+    "fields": {
+     "sku": "1/1",
+     "name": "1/1",
+     "specs": "1/1",
+     "image": "1/1",
+     "spec_sheet": "0/1"
+    }
+   }
+  },
+  "failing": {
+   "PVC Elbows family.spec_sheet": [
+    {
+     "page": "https://linearsolutionsinc.com/products/PVC%20Elbows",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    }
+   ]
+  },
+  "missing_instructions": [],
+  "html_only": true,
+  "page_and_robots_requests": 0,
+  "stopped": "",
+  "unattempted": 0,
+  "families": {},
+  "parts_with_parent": 0,
+  "spec_sources": {
+   "none": 1
+  }
+ },
+ "results": [
+  {
+   "url": "https://linearsolutionsinc.com/products/PVC%20Elbows",
+   "variant": "PVC Elbows family",
+   "children_kind": null,
+   "fields": {
+    "sku": [
+     "ELBOW-45-DEG-PVC-SCH40-125",
+     "ELBOW-45-DEG-PVC-SCH40-200",
+     "ELBOW-45-DEG-PVC-SCH40-250",
+     "ELBOW-45-DEG-PVC-SCH40-300",
+     "ELBOW-45-DEG-PVC-SCH40-400",
+     "ELBOW-90-DEG-PVC-SCH40-050-BE",
+     "ELBOW-90-DEG-PVC-SCH40-075-BE",
+     "ELBOW-90-DEG-PVC-SCH40-100-BE",
+     "ELBOW-90-DEG-PVC-SCH40-125-BE",
+     "ELBOW-90-DEG-PVC-SCH40-150-BE",
+     "ELBOW-90-DEG-PVC-SCH40-200-BE",
+     "ELBOW-90-DEG-PVC-SCH40-250",
+     "ELBOW-90-DEG-PVC-SCH40-250-BE",
+     "ELBOW-90-DEG-PVC-SCH40-300-BE",
+     "ELBOW-90-DEG-PVC-SCH40-350",
+     "ELBOW-90-DEG-PVC-SCH40-350-BE",
+     "ELBOW-90-DEG-PVC-SCH40-400-BE",
+     "ELBOW-90-DEG-PVC-SCH80-050",
+     "ELBOW-90-DEG-PVC-SCH80-050-BE",
+     "ELBOW-90-DEG-PVC-SCH80-075-BE",
+     "ELBOW-90-DEG-PVC-SCH80-100",
+     "ELBOW-90-DEG-PVC-SCH80-100-BE",
+     "ELBOW-90-DEG-PVC-SCH80-125",
+     "ELBOW-90-DEG-PVC-SCH80-125-BE",
+     "ELBOW-90-DEG-PVC-SCH80-150",
+     "ELBOW-90-DEG-PVC-SCH80-150-BE",
+     "ELBOW-90-DEG-PVC-SCH80-200",
+     "ELBOW-90-DEG-PVC-SCH80-200-BE",
+     "ELBOW-90-DEG-PVC-SCH80-250",
+     "ELBOW-90-DEG-PVC-SCH80-250-BE",
+     "ELBOW-90-DEG-PVC-SCH80-300",
+     "ELBOW-90-DEG-PVC-SCH80-300-BE",
+     "ELBOW-90-DEG-PVC-SCH80-350-BE",
+     "ELBOW-90-DEG-PVC-SCH80-400",
+     "ELBOW-90-DEG-PVC-SCH80-400-BE",
+     "ELBOW-SWEEP-90-DEG-24IN-PVC-075",
+     "ELBOW-SWEEP-90-DEG-36IN-PVC-400",
+     "ELBOW-SWEEP-90-DEG-36IN-PVC-500",
+     "ELBOW-SWEEP-90-DEG-48IN-PVC-300BE",
+     "ELBOW-SWEEP-90-DEG-48IN-PVC-600"
+    ],
+    "name": [
+     "PVC Elbows"
+    ],
+    "specs": [
+     "1-1/4\" 45 DEG PVC SCH 40 ELBOW 25/box (Plain End)",
+     "2\" 45 DEG PVC SCH 40 ELBOW 15/box (Plain End)",
+     "2-1/2\" 45 DEG PVC SCH 40 ELBOW 15/box (Plain End)",
+     "3\" 45 DEG PVC SCH 40 ELBOW 14/box (Plain End)",
+     "4\" 45 DEG PVC SCH 40 ELBOW 10/box (Plain End)",
+     "1/2\" 90 DEG PVC BE SCH 40 ELBOW 50/box (Bell End)",
+     "3/4\" 90 DEG PVC BE SCH 40 ELBOW 25/box (Bell End)",
+     "1\" 90 DEG PVC BE SCH 40 ELBOW 25/box (Bell End)",
+     "1-1/4\" 90 DEG PVC BE SCH 40 ELBOW 20/box (Bell End)",
+     "1-1/2\" 90 DEG PVC BE SCH 40 ELBOW 25/box (Bell End)",
+     "2\" 90 DEG PVC BE SCH 40 ELBOW 20/box (Bell End)",
+     "2-1/2\" 90 DEG PVC SCH 40 ELBOW 15/box (Plain End)",
+     "2-1/2\" 90 DEG PVC BE SCH 40 ELBOW 100/box (Bell End)",
+     "3\" 90 DEG PVC BE SCH 40 ELBOW 100/box (Bell End)",
+     "3-1/2\" 90 DEG PVC SCH 40 ELBOW 12/box (Plain End)",
+     "3-1/2\" 90 DEG PVC BE SCH 40 ELBOW 50/box (Bell End)",
+     "4\" 90 DEG PVC BE SCH 40 ELBOW 30/box (Bell End)",
+     "1/2\" 90 DEG PVC SCH 80 ELBOW 50/box (Plain End)",
+     "1/2\" 90 DEG PVC BE SCH 80 ELBOW 50/box (Bell End)",
+     "3/4\" 90 DEG PVC BE SCH 80 ELBOW 25/box (Bell End)",
+     "1\" 90 DEG PVC SCH 80 ELBOW 25/box (Plain End)",
+     "1\" 90 DEG PVC BE SCH 80 ELBOW 25/box (Bell End)",
+     "1-1/4\" 90 DEG PVC SCH 80 ELBOW 25/box (Plain End)",
+     "1-1/4\" 90 DEG PVC BE SCH 80 ELBOW 20/box (Bell End)",
+     "1-1/2\" 90 DEG PVC SCH 80 ELBOW 25/box (Plain End)",
+     "1-1/2\" 90 DEG PVC BE SCH 80 ELBOW 25/box (Bell End)",
+     "2\" 90 DEG PVC SCH 80 ELBOW 15/box (Plain End)",
+     "2\" 90 DEG PVC BE SCH 80 ELBOW 20/box (Bell End)",
+     "2-1/2\" 90 DEG PVC SCH 80 ELBOW 15/box (Plain End)",
+     "2-1/2\" 90 DEG PVC BE SCH 80 ELBOW 100/box (Bell End)",
+     "3\" 90 DEG PVC SCH 80 ELBOW 14/box (Plain End)",
+     "3\" 90 DEG PVC BE SCH 80 ELBOW 100/box (Bell End)",
+     "3-1/2\" 90 DEG PVC BE SCH 80 ELBOW 50/box (Bell End)",
+     "4\" 90 DEG PVC SCH 80 ELBOW 10/box (Plain End)",
+     "4\" 90 DEG PVC BE SCH 80 ELBOW 30/box (Bell End)",
+     "3/4\" Special Radius (24\") 90 deg sweep PVC ELBOW (Plain End)",
+     "4\" Special Radius (36\") 90 deg sweep PVC ELBOW (Plain End)",
+     "5\" Special Radius (36\") 90 deg sweep PVC ELBOW (Plain End)",
+     "3\" Special Radius (48\") 90 deg sweep PVC ELBOW (Bell End)",
+     "6\" Special Radius (48\") 90 deg sweep PVC ELBOW (Plain End)"
+    ],
+    "image": [
+     "https://linearsolutionsinc.com/images/core/PVC-ELBOWS-(1)-min-1764033515209.png"
+    ],
+    "spec_sheet": []
+   },
+   "trace": {
+    "sku": [
+     "read ok"
+    ],
+    "name": [
+     "read ok"
+    ],
+    "specs": [
+     "read ok"
+    ],
+    "image": [
+     "read ok"
+    ],
+    "spec_sheet": [
+     "read FAIL no matching HTML value"
+    ]
+   }
+  }
+ ]
+}

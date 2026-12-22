@@ -1,0 +1,470 @@
+{
+ "site": "https://www.te.com",
+ "surveyed": "2026-12-10",
+ "sample_size": 30,
+ "fetch_failures": {},
+ "product_url_marker": "/en/",
+ "page_kinds": {
+  "product": 30
+ },
+ "not_product_pages": {},
+ "family_pages": {
+  "count": 0,
+  "of": 30,
+  "examples": {}
+ },
+ "page_type": "server_html",
+ "document_sections_seen": [
+  "Contact Our Team – 24/7 Support",
+  "CAD Files",
+  "Product Specifications",
+  "Hot-Stick Installation, RAYCHEM BCIC"
+ ],
+ "site_furniture_documents": [],
+ "fields": {
+  "sku": {
+   "routes": [
+    {
+     "type": "json_ld",
+     "how": "Product.mpn",
+     "proof": "30/30",
+     "status": "proven",
+     "examples": [
+      {
+       "page": "https://www.te.com/en/product-964280-2.html",
+       "value": "964280-2"
+      },
+      {
+       "page": "https://www.te.com/en/product-776533-2.html",
+       "value": "776533-2"
+      },
+      {
+       "page": "https://www.te.com/en/product-2301461-2.html",
+       "value": "2301461-2"
+      }
+     ]
+    },
+    {
+     "type": "json_ld",
+     "how": "Product.productID",
+     "proof": "30/30",
+     "status": "proven",
+     "examples": [
+      {
+       "page": "https://www.te.com/en/product-964280-2.html",
+       "value": "964280-2"
+      },
+      {
+       "page": "https://www.te.com/en/product-776533-2.html",
+       "value": "776533-2"
+      },
+      {
+       "page": "https://www.te.com/en/product-2301461-2.html",
+       "value": "2301461-2"
+      }
+     ]
+    },
+    {
+     "type": "page_state",
+     "how": "embedded JSON key \"mpn\"",
+     "proof": "30/30",
+     "status": "proven",
+     "examples": [
+      {
+       "page": "https://www.te.com/en/product-964280-2.html",
+       "value": "964280-2"
+      },
+      {
+       "page": "https://www.te.com/en/product-776533-2.html",
+       "value": "776533-2"
+      },
+      {
+       "page": "https://www.te.com/en/product-2301461-2.html",
+       "value": "2301461-2"
+      }
+     ]
+    }
+   ],
+   "coverage": "30/30",
+   "status": "proven",
+   "browser_instructions": "",
+   "verify": "equals the code printed on the page heading or spec table, not a page id",
+   "pitfalls": [],
+   "not_available_when": ""
+  },
+  "name": {
+   "routes": [
+    {
+     "type": "json_ld",
+     "how": "Product.name",
+     "proof": "30/30",
+     "status": "proven",
+     "examples": [
+      {
+       "page": "https://www.te.com/en/product-964280-2.html",
+       "value": "JPT A REC 2.8 Contact SRC Sn"
+      },
+      {
+       "page": "https://www.te.com/en/product-776533-2.html",
+       "value": "AS16,PLUG ASSY,ST,12P,E SEAL,CODE B"
+      },
+      {
+       "page": "https://www.te.com/en/product-2301461-2.html",
+       "value": "30POS,HYBRID,TAB HSG ASSY,SLD,COD B"
+      }
+     ]
+    },
+    {
+     "type": "css",
+     "how": "h1",
+     "proof": "30/30",
+     "status": "proven",
+     "examples": [
+      {
+       "page": "https://www.te.com/en/product-964280-2.html",
+       "value": "964280-2"
+      },
+      {
+       "page": "https://www.te.com/en/product-776533-2.html",
+       "value": "776533-2"
+      },
+      {
+       "page": "https://www.te.com/en/product-2301461-2.html",
+       "value": "2301461-2"
+      }
+     ]
+    }
+   ],
+   "coverage": "30/30",
+   "status": "proven",
+   "browser_instructions": "",
+   "verify": "value present and belongs to this product",
+   "pitfalls": [],
+   "not_available_when": ""
+  },
+  "category": {
+   "routes": [
+    {
+     "type": "css",
+     "how": "nav[class*=breadcrumb]",
+     "proof": "1/30",
+     "status": "partial",
+     "examples": [
+      {
+       "page": "https://www.te.com/en/product-K1002956.html",
+       "value": "Switches > Toggle Switches"
+      }
+     ]
+    }
+   ],
+   "coverage": "1/30",
+   "status": "partial",
+   "browser_instructions": "",
+   "verify": "the page breadcrumb, without Home/Products",
+   "pitfalls": [],
+   "not_available_when": ""
+  },
+  "image": {
+   "routes": [
+    {
+     "type": "json_ld",
+     "how": "Product.image",
+     "proof": "30/30",
+     "status": "proven",
+     "examples": [
+      {
+       "page": "https://www.te.com/en/product-964280-2.html",
+       "value": "…"
+      },
+      {
+       "page": "https://www.te.com/en/product-776533-2.html",
+       "value": "…"
+      },
+      {
+       "page": "https://www.te.com/en/product-2301461-2.html",
+       "value": "…"
+      }
+     ]
+    },
+    {
+     "type": "css",
+     "how": "meta[property=\"og:image\"]@content",
+     "proof": "30/30",
+     "status": "proven",
+     "examples": [
+      {
+       "page": "https://www.te.com/en/product-964280-2.html",
+       "value": "…"
+      },
+      {
+       "page": "https://www.te.com/en/product-776533-2.html",
+       "value": "…"
+      },
+      {
+       "page": "https://www.te.com/en/product-2301461-2.html",
+       "value": "…"
+      }
+     ]
+    }
+   ],
+   "coverage": "30/30",
+   "status": "proven",
+   "browser_instructions": "",
+   "verify": "a product photo URL, not a logo or placeholder",
+   "pitfalls": [],
+   "not_available_when": ""
+  },
+  "specs": {
+   "routes": [
+    {
+     "type": "css",
+     "how": "div.menu2-header (label, value)",
+     "proof": "30/30",
+     "status": "proven",
+     "examples": [
+      {
+       "page": "https://www.te.com/en/product-964280-2.html",
+       "value": "20 rows"
+      },
+      {
+       "page": "https://www.te.com/en/product-776533-2.html",
+       "value": "20 rows"
+      },
+      {
+       "page": "https://www.te.com/en/product-2301461-2.html",
+       "value": "20 rows"
+      }
+     ]
+    }
+   ],
+   "coverage": "30/30",
+   "status": "proven",
+   "browser_instructions": "",
+   "verify": "value present and belongs to this product",
+   "pitfalls": [],
+   "not_available_when": ""
+  },
+  "spec_sheet": {
+   "routes": [
+    {
+     "type": "css",
+     "how": "a[href*=\"/DocumentDelivery/\"]",
+     "proof": "30/30",
+     "status": "proven",
+     "examples": [
+      {
+       "page": "https://www.te.com/en/product-964280-2.html",
+       "value": "https://www.te.com/commerce/DocumentDelivery/DDEController?Action=srchrtrv&DocNm=114-18022&DocType=Specification%20Or%20Standard&DocLang=German&DocFormat=pdf&Pa"
+      },
+      {
+       "page": "https://www.te.com/en/product-776533-2.html",
+       "value": "https://www.te.com/commerce/DocumentDelivery/DDEController?Action=srchrtrv&DocNm=1-1773950-7&DocType=Data%20Sheet&DocLang=English&DocFormat=pdf&PartCntxt=776533"
+      },
+      {
+       "page": "https://www.te.com/en/product-2301461-2.html",
+       "value": "https://www.te.com/commerce/DocumentDelivery/DDEController?Action=srchrtrv&DocNm=408-32159&DocType=Specification%20Or%20Standard&DocLang=English&DocFormat=pdf&P"
+      }
+     ],
+     "label_variants": [
+      "ENG_DS_1-1654250-1_CORCOM_EMI_RFI_QRG_1011.pdf 1-1654250-1_C",
+      "ENG_DS_schaffner-corcom-selector-chart_2510.pdf Schaffner an",
+      "ENG_DS_1-1773962-8_A.pdf CONNECTOR SELECTOR",
+      "ENG_SS_503-151065_B.pdf 48 VOLT EVALUATION STRATEGY",
+      "ENG_SS_114-151009_C3.pdf DEUTSCH DT Series Connector System"
+     ]
+    }
+   ],
+   "coverage": "30/30",
+   "status": "proven",
+   "browser_instructions": "",
+   "verify": "the PDF prints this product's code on a row with ratings (spec_resolve matcher); a family sheet must list this code",
+   "pitfalls": [],
+   "not_available_when": ""
+  },
+  "installation": {
+   "routes": [],
+   "coverage": "0/30",
+   "status": "not_found_on_sample",
+   "browser_instructions": "",
+   "verify": "value present and belongs to this product",
+   "pitfalls": [],
+   "not_available_when": ""
+  },
+  "manual": {
+   "routes": [],
+   "coverage": "0/30",
+   "status": "not_found_on_sample",
+   "browser_instructions": "",
+   "verify": "value present and belongs to this product",
+   "pitfalls": [],
+   "not_available_when": ""
+  },
+  "drawing_cad": {
+   "routes": [
+    {
+     "type": "css",
+     "how": "a[href*=\"/DocumentDelivery/\"]",
+     "proof": "26/30",
+     "status": "partial",
+     "examples": [
+      {
+       "page": "https://www.te.com/en/product-964280-2.html",
+       "value": "https://www.te.com/commerce/DocumentDelivery/DDEController?Action=srchrtrv&DocNm=964280&DocType=Customer%20Drawing&DocLang=English&DocFormat=tif&PartCntxt=96428"
+      },
+      {
+       "page": "https://www.te.com/en/product-776533-2.html",
+       "value": "https://www.te.com/commerce/DocumentDelivery/DDEController?Action=srchrtrv&DocNm=776533&DocType=Customer%20Drawing&DocLang=English&DocFormat=pdf&PartCntxt=77653"
+      },
+      {
+       "page": "https://www.te.com/en/product-2301461-2.html",
+       "value": "https://www.te.com/commerce/DocumentDelivery/DDEController?Action=srchrtrv&DocNm=2301461&DocType=Customer%20Drawing&DocLang=English&DocFormat=pdf&PartCntxt=2301"
+      }
+     ],
+     "label_variants": [
+      "ENG_CD_EPD-204-715_A.pdf Customer Drawing",
+      "JUNIOR-POWER-TIMER CONTACT TYP A",
+      "ENG_CD_964280_E1.pdf Customer Drawing",
+      "ENG_CD_1355047_B18.pdf Customer Drawing",
+      "ENG_CD_2435067_A3.pdf Customer Drawing"
+     ]
+    }
+   ],
+   "coverage": "26/30",
+   "status": "partial",
+   "browser_instructions": "",
+   "verify": "value present and belongs to this product",
+   "pitfalls": [],
+   "not_available_when": ""
+  },
+  "certificate": {
+   "routes": [],
+   "coverage": "0/30",
+   "status": "not_found_on_sample",
+   "browser_instructions": "",
+   "verify": "value present and belongs to this product",
+   "pitfalls": [],
+   "not_available_when": ""
+  },
+  "sds": {
+   "routes": [],
+   "coverage": "0/30",
+   "status": "not_found_on_sample",
+   "browser_instructions": "",
+   "verify": "value present and belongs to this product",
+   "pitfalls": [],
+   "not_available_when": ""
+  },
+  "catalog": {
+   "routes": [
+    {
+     "type": "css",
+     "how": "a[href*=\"/DocumentDelivery/\"]",
+     "proof": "9/30",
+     "status": "partial",
+     "examples": [
+      {
+       "page": "https://www.te.com/en/product-776533-2.html",
+       "value": "https://www.te.com/commerce/DocumentDelivery/DDEController?Action=srchrtrv&DocNm=a4-7-1773982-8&DocType=Catalog%20Section&DocLang=English&DocFormat=pdf&PartCntx"
+      },
+      {
+       "page": "https://www.te.com/en/product-DT4S-BT-BK.html",
+       "value": "https://www.te.com/commerce/DocumentDelivery/DDEController?Action=srchrtrv&DocNm=DEUTSCH_DTM_SEALED_FLANGE_RECEPTACLE&DocType=Catalog%20Section&DocLang=English&"
+      },
+      {
+       "page": "https://www.te.com/en/product-DT04-08PA-CL03.html",
+       "value": "https://www.te.com/commerce/DocumentDelivery/DDEController?Action=srchrtrv&DocNm=TS_ICT_T_C_CAT&DocType=Catalog%20Section&DocLang=English&DocFormat=pdf&PartCntx"
+      }
+     ],
+     "label_variants": [
+      "ENG_CS_a4-7-1773982-8_A.pdf AMPSEAL 16 CONNECTOR SERIES",
+      "ENG_CS_DEUTSCH_DTM_SEALED_FLANGE_RECEPTACLE_A.pdf DEUTSCH DT",
+      "ENG_CS_TS_ICT_T_C_CAT_A.pdf TERMINALS AND CONNECTORS",
+      "ENG_CS_1654001_CORCOM_PRODUCT_GUIDE_EP_VP_0611.pdf 1654001_C",
+      "ENG_CS_1654001_CORCOM_PRODUCT_GUIDE_SK_SERIES_0611.pdf 16540"
+     ]
+    }
+   ],
+   "coverage": "9/30",
+   "status": "partial",
+   "browser_instructions": "",
+   "verify": "value present and belongs to this product",
+   "pitfalls": [],
+   "not_available_when": ""
+  },
+  "lifecycle": {
+   "routes": [],
+   "coverage": "0/30",
+   "status": "not_found_on_sample",
+   "browser_instructions": "",
+   "verify": "value present and belongs to this product",
+   "pitfalls": [],
+   "not_available_when": ""
+  },
+  "children": {
+   "routes": [
+    {
+     "type": "css",
+     "how": "parts table (child_links)",
+     "proof": "27/30",
+     "status": "proven",
+     "examples": [
+      {
+       "page": "https://www.te.com/en/product-964280-2.html",
+       "value": "1 parts"
+      },
+      {
+       "page": "https://www.te.com/en/product-776533-2.html",
+       "value": "1 parts"
+      },
+      {
+       "page": "https://www.te.com/en/product-2301461-2.html",
+       "value": "1 parts"
+      }
+     ]
+    }
+   ],
+   "coverage": "27/30",
+   "status": "proven",
+   "browser_instructions": "",
+   "verify": "every child code has its own row/page (family_explode)",
+   "pitfalls": [],
+   "not_available_when": ""
+  }
+ },
+ "rules": [
+  "Never compose or guess a URL: every value comes from a listed route or the browser instructions.",
+  "A route below 90% of the sample is partial: try the next route, then the browser instructions, then record not_available_when."
+ ],
+ "sample_urls": [
+  "https://www.te.com/en/product-964280-2.html",
+  "https://www.te.com/en/product-776533-2.html",
+  "https://www.te.com/en/product-2301461-2.html",
+  "https://www.te.com/en/product-CN7478-029.html",
+  "https://www.te.com/en/product-284677-2.html",
+  "https://www.te.com/en/product-CJ6500-009.html",
+  "https://www.te.com/en/product-DT4S-BT-BK.html",
+  "https://www.te.com/en/product-DT04-08PA-CL03.html",
+  "https://www.te.com/en/product-EC6456-000.html",
+  "https://www.te.com/en/product-2005342-5.html",
+  "https://www.te.com/en/product-4-2448106-1.html",
+  "https://www.te.com/en/product-1-2443734-2.html",
+  "https://www.te.com/en/product-821704-SF.html",
+  "https://www.te.com/en/product-K1002956.html",
+  "https://www.te.com/en/product-1718760-1.html",
+  "https://www.te.com/en/product-524421-E.html",
+  "https://www.te.com/en/product-6609037-9.html",
+  "https://www.te.com/en/product-6609035-6.html",
+  "https://www.te.com/en/product-364485-E.html",
+  "https://www.te.com/en/product-821678-SF.html",
+  "https://www.te.com/en/product-1-6609021-1.html",
+  "https://www.te.com/en/product-384465-E.html",
+  "https://www.te.com/en/product-2501552-3.html",
+  "https://www.te.com/en/product-20032986-01.html",
+  "https://www.te.com/en/product-1SNF516061R0000.html",
+  "https://www.te.com/en/product-2317531-1.html",
+  "https://www.te.com/en/product-8-2366600-4.html",
+  "https://www.te.com/en/product-CU7208-000.html",
+  "https://www.te.com/en/product-2-6609006-8.html",
+  "https://www.te.com/en/product-2383853-6.html"
+ ]
+}

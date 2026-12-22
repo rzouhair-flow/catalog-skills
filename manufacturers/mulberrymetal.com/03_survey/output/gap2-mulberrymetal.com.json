@@ -1,0 +1,199 @@
+{
+ "site": "https://mulberrymetal.com",
+ "surveyed": "2026-12-12",
+ "sample_size": 31,
+ "fetch_failures": {},
+ "product_url_marker": "",
+ "page_kinds": {
+  "product": 31
+ },
+ "not_product_pages": {},
+ "family_pages": {
+  "count": 0,
+  "of": 0,
+  "examples": {}
+ },
+ "page_type": "server_html",
+ "document_sections_seen": [],
+ "site_furniture_documents": [],
+ "site_furniture_routes": [],
+ "fields": {
+  "sku": {
+   "routes": [
+    {
+     "type": "css",
+     "how": "table.custom-specification td strong",
+     "proof": "31/31 (site_survey check --cache-only, 31 browser-captured REF pages, 2026-12-12)",
+     "status": "proven",
+     "examples": []
+    }
+   ],
+   "instructions": "Bold catalog number in the 'CAT. NO. / UPC' cell of the Additional Information ordering table (e.g. 11615, 86755; sometimes printed '11615.0' or with a finish letter '30001W'); one per FINISH/TYPE row.",
+   "sku_kind": "product"
+  },
+  "name": {
+   "routes": [
+    {
+     "type": "css",
+     "how": "h1.product_title",
+     "proof": "31/31 (site_survey check --cache-only, 31 browser-captured REF pages, 2026-12-12)",
+     "status": "proven",
+     "examples": []
+    }
+   ],
+   "instructions": "H1 product title."
+  },
+  "category": {
+   "routes": [
+    {
+     "type": "css",
+     "how": ".product_meta .posted_in a",
+     "proof": "31/31 (site_survey check --cache-only, 31 browser-captured REF pages, 2026-12-12)",
+     "status": "proven",
+     "examples": []
+    }
+   ],
+   "instructions": "Product meta 'Categories' links (e.g. Steel Box Covers, FS covers)."
+  },
+  "image": {
+   "routes": [
+    {
+     "type": "css",
+     "how": ".woocommerce-product-gallery__image a@href",
+     "proof": "31/31 (site_survey check --cache-only, 31 browser-captured REF pages, 2026-12-12)",
+     "status": "proven",
+     "examples": []
+    }
+   ],
+   "instructions": "First WooCommerce gallery image link (/wp-content/uploads/<yyyy>/<mm>/<code>.jpg)."
+  },
+  "specs": {
+   "routes": [
+    {
+     "type": "css",
+     "how": ".acf-product-details p",
+     "proof": "31/31 (site_survey check --cache-only, 31 browser-captured REF pages, 2026-12-12)",
+     "status": "proven",
+     "examples": []
+    }
+   ],
+   "instructions": "'Additional Information' label: value paragraphs (Material, Size, Standards, Certification, Product Features, Quantity)."
+  },
+  "spec_sheet": {
+   "routes": [],
+   "status": "not published",
+   "reason": "not published: no PDF/document link on the product page (31 survey pages, 2026-12-12); the only document control is 'Download and Print PDF' -> <page>?print=true, an HTML print view (window.print()), not a document",
+   "instructions": "not published: no PDF/document link on the product page (31 survey pages, 2026-12-12); the only document control is 'Download and Print PDF' -> <page>?print=true, an HTML print view (window.print()), not a document"
+  },
+  "installation": {
+   "routes": [],
+   "status": "not published",
+   "reason": "not published: no PDF/document link on the product page (31 survey pages, 2026-12-12); the only document control is 'Download and Print PDF' -> <page>?print=true, an HTML print view (window.print()), not a document",
+   "instructions": "not published: no PDF/document link on the product page (31 survey pages, 2026-12-12); the only document control is 'Download and Print PDF' -> <page>?print=true, an HTML print view (window.print()), not a document"
+  },
+  "manual": {
+   "routes": [],
+   "status": "not published",
+   "reason": "not published: no PDF/document link on the product page (31 survey pages, 2026-12-12); the only document control is 'Download and Print PDF' -> <page>?print=true, an HTML print view (window.print()), not a document",
+   "instructions": "not published: no PDF/document link on the product page (31 survey pages, 2026-12-12); the only document control is 'Download and Print PDF' -> <page>?print=true, an HTML print view (window.print()), not a document"
+  },
+  "drawing_cad": {
+   "routes": [],
+   "status": "not published",
+   "reason": "not published: no PDF/document link on the product page (31 survey pages, 2026-12-12); the only document control is 'Download and Print PDF' -> <page>?print=true, an HTML print view (window.print()), not a document",
+   "instructions": "not published: no PDF/document link on the product page (31 survey pages, 2026-12-12); the only document control is 'Download and Print PDF' -> <page>?print=true, an HTML print view (window.print()), not a document"
+  },
+  "certificate": {
+   "routes": [],
+   "status": "not published",
+   "reason": "not published: no PDF/document link on the product page (31 survey pages, 2026-12-12); the only document control is 'Download and Print PDF' -> <page>?print=true, an HTML print view (window.print()), not a document",
+   "instructions": "not published: no PDF/document link on the product page (31 survey pages, 2026-12-12); the only document control is 'Download and Print PDF' -> <page>?print=true, an HTML print view (window.print()), not a document. Certification is text only ('Certification: UL Listed CSA Certified', 'c-UL-us Listed') in specs."
+  },
+  "sds": {
+   "routes": [],
+   "status": "not published",
+   "reason": "not published: no PDF/document link on the product page (31 survey pages, 2026-12-12); the only document control is 'Download and Print PDF' -> <page>?print=true, an HTML print view (window.print()), not a document",
+   "instructions": "not published: no PDF/document link on the product page (31 survey pages, 2026-12-12); the only document control is 'Download and Print PDF' -> <page>?print=true, an HTML print view (window.print()), not a document"
+  },
+  "catalog": {
+   "routes": [],
+   "status": "not published",
+   "reason": "not published: no PDF/document link on the product page (31 survey pages, 2026-12-12); the only document control is 'Download and Print PDF' -> <page>?print=true, an HTML print view (window.print()), not a document",
+   "instructions": "not published: no PDF/document link on the product page (31 survey pages, 2026-12-12); the only document control is 'Download and Print PDF' -> <page>?print=true, an HTML print view (window.print()), not a document"
+  },
+  "lifecycle": {
+   "routes": [],
+   "status": "not published",
+   "reason": "not stated on product pages (31 survey pages)",
+   "instructions": "not stated on product pages (31 survey pages)"
+  },
+  "children": {
+   "routes": [
+    {
+     "type": "css",
+     "how": "table.custom-specification tr",
+     "proof": "31/31 (site_survey check --cache-only, 31 browser-captured REF pages, 2026-12-12)",
+     "status": "proven",
+     "examples": []
+    }
+   ],
+   "instructions": "Ordering table rows (FINISH or STYLE/TYPE, CAT. NO. / UPC): this page's orderable codes."
+  },
+  "etim": {
+   "routes": [],
+   "status": "not published",
+   "reason": "not stated on product pages (31 survey pages)",
+   "instructions": "not stated on product pages (31 survey pages)"
+  },
+  "description": {
+   "routes": [
+    {
+     "type": "css",
+     "how": ".woocommerce-product-details__short-description",
+     "proof": "31/31 (site_survey check --cache-only, 31 browser-captured REF pages, 2026-12-12)",
+     "status": "proven",
+     "examples": []
+    }
+   ],
+   "instructions": "Short description under the H1 (Category / Application / Material lines, or Gang / Size / Opening / Mounting on wallplates)."
+  }
+ },
+ "rules": [
+  "Never compose or guess a URL: every value comes from a listed route or the browser instructions.",
+  "A route below 90% of the sample is partial: try the next route, then the browser instructions, then record not_available_when."
+ ],
+ "sample_urls": [
+  "https://mulberrymetal.com/shop/conduit-bodies/assembled-die-cast-aluminum/2-inch-assembled-die-cast-aluminum/assembled-aluminum-conduit-body-2-inch-tb/",
+  "https://mulberrymetal.com/shop/steel-box-covers/fs-covers/2-gang-fs-covers/2-gang-fs-cover-1-toggle-1-duplex/",
+  "https://mulberrymetal.com/shop/wallplates/thermoplastic/3-gang/3-gang-blank-standard-size-thermoplastic-wallplate/",
+  "https://mulberrymetal.com/shop/weatherproof/boxes/2-gang-deep/2-gang-deep-weatherproof-box-with-five-1-inch-outlets-2-in-each-end1-in-back/",
+  "https://mulberrymetal.com/shop/wallplates/metallic-finishes-standard/1-gang-metallic-finishes-standard/1-gang-blank-standard-size-metallic-finish-wallplate/",
+  "https://mulberrymetal.com/shop/wallplates/metallic-finishes-standard/2-gang-metallic-finishes-standard/2-gang-with-1-gfi-centered-standard-size-metallic-finish-wallplate/",
+  "https://mulberrymetal.com/shop/wallplates/painted-metal-standard/2-gang-painted-metal-standard/2-gang-with-1-gfi-1-blank-tandem-size-painted-metal-wallplate/",
+  "https://mulberrymetal.com/shop/wallplates/painted-metal-princess/2-gang-painted-metal-princess/2-gang-with-30-50-60a-4-wire-round-receptacle-opening-2-625-in-id-centered-princess-size-painted-metal-wallplate/",
+  "https://mulberrymetal.com/shop/wallplates/metallic-finishes-princess/4-gang-metallic-finishes-princess/4-gang-with-2-duplex-2-blank-princess-size-metallic-finish-wallplate/",
+  "https://mulberrymetal.com/shop/weatherproof/covers/1-gang-self-closing/1-gang-self-closing-cover-horizontal-with-motor-base-receptacle/",
+  "https://mulberrymetal.com/shop/wallplates/thermoplastic/1-gang-thermoplastic/1-gang-gfi-standard-size-thermoplastic-wallplate/",
+  "https://mulberrymetal.com/shop/weatherproof/boxes/box-extensions/flanged-box-extension-with-six-3-4-inch-outlets/",
+  "https://mulberrymetal.com/shop/conduit-bodies/unassembled-malleable-irons/1-1-4-inch-unassembled-malleable-irons/unassembled-malleable-iron-conduit-body-1-1-4-inch-lb/",
+  "https://mulberrymetal.com/shop/wallplates/data-com-plates/1-gang-data-com-plates/1-gang-with-cutout-for-1-rs232-25-pin-connector-and-1-1-2-inch-d-hole-datacom-standard-size-painted-metal-wallplate/",
+  "https://mulberrymetal.com/shop/conduit-bodies/unassembled-die-cast-aluminum/1-1-2-inch/unassembled-aluminum-conduit-body-1-1-2-inch-lr/",
+  "https://mulberrymetal.com/shop/wallplates/metallic-finishes-oversize/4-gang-metallic-finishes-oversize/4-gang-with-3-toggle-1-duplex-oversize-metallic-finish-wallplate/",
+  "https://mulberrymetal.com/shop/wallplates/painted-metal-oversize/2-gang-painted-metal-oversize/2-gang-gfi-oversize-painted-metal-wallplate/",
+  "https://mulberrymetal.com/shop/wallplates/narrow-plates/1-gang-narrow-plates/1-gang-blank-narrow-size-2-25-in-wide-metallic-finish-wallplate/",
+  "https://mulberrymetal.com/shop/steel-box-covers/4-square-covers/4-square-covers-raised-1-2/4-inch-square-cover-raised-1-2-inch-2-255-in-dia-power-outlet/",
+  "https://mulberrymetal.com/shop/steel-box-covers/4-11-16-square-covers/4-11-16-square-covers-raised-1-2/4-11-16-inch-square-cover-raised-1-2-inch-blank/",
+  "https://mulberrymetal.com/shop/steel-box-covers/fs-covers/2-gang-fs-covers/2-gang-fs-cover-2-blank/",
+  "https://mulberrymetal.com/shop/conduit-bodies/covers-conduit-bodies/1-1-4-or-1-1-2-inch/1-1-4-or-1-1-2-inch-malleable-iron-conduit-body-cover/",
+  "https://mulberrymetal.com/shop/wallplates/deep-plates-metallic-finishes/1-gang-deep-plates-metallic-finishes/1-gang-duplex-deep-9-16-in-depth-metallic-finish-wallplate/",
+  "https://mulberrymetal.com/shop/wallplates/deep-plates-painted-metal/1-gang-deep-plates-painted-metal/1-gang-blank-deep-9-16-in-depth-painted-metal-wallplate/",
+  "https://mulberrymetal.com/shop/steel-box-covers/other-covers/utility-covers/utility-cover-gfi/",
+  "https://mulberrymetal.com/shop/weatherproof/extra-duty-in-use-covers/2-gang-die-cast/2-gang-die-cast-extra-duty-in-use-cover-vertical/",
+  "https://mulberrymetal.com/shop/conduit-bodies/gaskets/1-1-4-or-1-1-2-inch-gaskets/1-1-4-or-1-1-2-inch-rubber-conduit-body-gasket/",
+  "https://mulberrymetal.com/shop/conduit-bodies/moguls/4-inch-moguls/4-inch-aluminum-mogul-conduit-body/",
+  "https://mulberrymetal.com/shop/wallplates/metallic-finishes-maxi/1-gang-metallic-finishes-maxi/1-gang-with-gfi-opening-maxi-size-metallic-finish-wallplate/",
+  "https://mulberrymetal.com/shop/wallplates/painted-metal-maxi/1-gang-painted-metal-maxi/1-gang-blank-maxi-size-painted-metal-wallplate/",
+  "https://mulberrymetal.com/shop/weatherproof/lampholders/die-cast-aluminum/lampholder/"
+ ],
+ "notes": "survey classed the 31 pages 'other' (no WooCommerce SKU meta, no JSON-LD Product): CSS routes written by hand from the walk-through and proven with site_survey check (rules allow it)."
+}

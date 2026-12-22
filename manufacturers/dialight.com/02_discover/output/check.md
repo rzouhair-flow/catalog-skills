@@ -1,0 +1,1 @@
+pass (product-sitemap 59 = 48 family pages (post_id) + 11 category pages; listings add 0; part finder = admin-ajax part table: 13 groups (one representative post each), 5478 part rows, page 1 x48 probed, 449 list pages in lighting-ref-urls.txt; resource/attachment sitemaps = documents, reached via family accordions)

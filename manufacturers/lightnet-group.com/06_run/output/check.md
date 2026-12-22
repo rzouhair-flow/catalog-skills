@@ -1,0 +1,3 @@
+pass 212/212 product pages captured on fixed proxy alone (coordinator: RAM full, no splits), 0 blocks; fetch in the host tab, 2 s gap, tabs 2 -> 3 -> 6.
+EN-twin pass (install guides): 126 US pages' hreflang-en twins, 2.5 s gap after 2 timeouts (tabs 6 -> 3 -> 4): 120 x 200, 3 x 404 (stale hreflang), 3 x fetch error / timeout; 120 twins used (install + catalog buttons fill empty US fields).
+lighting-results.csv 212 lines (one per URL key; dupcheck GATE PASS: repeated 0, shared 0). Fields: name 212, description 212, image 212, spec sheet 211, install 200, catalog 207, IES 169, sku 205 (article codes, page 1), cert 0 (text only: cETLus). models.csv 2050 article rows (page 1 of each download finder).

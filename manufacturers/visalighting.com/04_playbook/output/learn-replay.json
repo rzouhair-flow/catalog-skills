@@ -1,0 +1,631 @@
+{
+ "report": {
+  "site": "https://visalighting.com",
+  "pages": 5,
+  "unmatched_pages": [],
+  "variants": {
+   "product": {
+    "pages": 5,
+    "fields": {
+     "sku": "5/5",
+     "name": "5/5",
+     "description": "5/5",
+     "category": "5/5",
+     "image": "5/5",
+     "specs": "5/5",
+     "spec_sheet": "5/5",
+     "installation": "5/5",
+     "drawing_cad": "4/5",
+     "catalog": "0/5",
+     "certificate": "0/5"
+    }
+   }
+  },
+  "failing": {
+   "product.catalog": [
+    {
+     "page": "https://visalighting.com/architectural-lighting/indoor/ceiling/air-foil",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    },
+    {
+     "page": "https://visalighting.com/architectural-lighting/indoor/ceiling/avatar",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    },
+    {
+     "page": "https://visalighting.com/architectural-lighting/outdoor/wall/scope-outdoor-fixture",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    }
+   ],
+   "product.certificate": [
+    {
+     "page": "https://visalighting.com/architectural-lighting/indoor/ceiling/air-foil",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    },
+    {
+     "page": "https://visalighting.com/architectural-lighting/indoor/ceiling/avatar",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    },
+    {
+     "page": "https://visalighting.com/architectural-lighting/outdoor/wall/scope-outdoor-fixture",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    }
+   ],
+   "product.drawing_cad": [
+    {
+     "page": "https://visalighting.com/healthcare-lighting/portable/unity-table-lamps",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    }
+   ]
+  },
+  "missing_instructions": [],
+  "html_only": true,
+  "page_and_robots_requests": 0,
+  "stopped": "",
+  "unattempted": 0,
+  "families": {},
+  "parts_with_parent": 0,
+  "spec_sources": {
+   "linked_spec_sheet_unproven": 5
+  }
+ },
+ "results": [
+  {
+   "url": "https://visalighting.com/architectural-lighting/indoor/ceiling/air-foil",
+   "variant": "product",
+   "children_kind": null,
+   "fields": {
+    "sku": [
+     "CP5301",
+     "CP5311",
+     "CP5321",
+     "CP5393",
+     "CP5395"
+    ],
+    "name": [
+     "AIR FOIL Pendants"
+    ],
+    "description": [
+     "Air Foil pendant lights were inspired by the elliptical shape of aircraft wings. The unique form of the Air Foil is evenly illuminated and features an optional downlight. Created in coordination with lighting designers specifically for large venues and spaces with high ceilings, Air Foil is sure to make a dynamic impression wherever it's installed."
+    ],
+    "category": [
+     "Architectural Lighting",
+     "Indoor",
+     "Ceiling",
+     "AIR FOIL"
+    ],
+    "image": [
+     "https://visalighting.com/sites/default/files/2023-07/cp5301-air-foil-front_0.jpg"
+    ],
+    "specs": [
+     "CCT",
+     "3000K 3500K 4000K RGB",
+     "Lumens",
+     "5900-6100",
+     "Watts",
+     "49 RGB: 77",
+     "Driver",
+     "Integral",
+     "Control",
+     "0-10V to 1%",
+     "Listings",
+     "Damp",
+     "8200-8500",
+     "67 RGB: 77",
+     "10700-11000",
+     "93 RGB: 107",
+     "3300-3400",
+     "27 RGB: 39",
+     "4600-4700",
+     "38 RGB: 58"
+    ],
+    "spec_sheet": [
+     "https://visalighting.com/sites/default/files/2026-06/CP5301%20Air_Foil_SPEC.pdf",
+     "https://visalighting.com/sites/default/files/2026-06/CP5311%20Air_Foil_SPEC.pdf",
+     "https://visalighting.com/sites/default/files/2026-06/CP5321%20Air_Foil_SPEC.pdf",
+     "https://visalighting.com/sites/default/files/2026-06/CP5393%20Air_Foil_SPEC.pdf",
+     "https://visalighting.com/sites/default/files/2026-06/CP5395%20Air_Foil_SPEC.pdf"
+    ],
+    "installation": [
+     "https://visalighting.com/sites/default/files/2022-06/762255XX.pdf",
+     "https://visalighting.com/sites/default/files/2022-06/762258XX.pdf",
+     "https://visalighting.com/sites/default/files/2022-06/762258XX_0.pdf",
+     "https://visalighting.com/sites/default/files/2026-04/762255XX-revC.pdf"
+    ],
+    "drawing_cad": [
+     "https://visalighting.com/sites/default/files/2022-06/CP5301_IES.zip",
+     "https://visalighting.com/sites/default/files/2022-06/CP5301_RFA%2520files_Unzip%2520items%2520to%2520same%2520folder.zip",
+     "https://visalighting.com/sites/default/files/2022-06/CP5311_IES.zip",
+     "https://visalighting.com/sites/default/files/2022-06/CP5311_RFA%2520files_Unzip%2520items%2520to%2520same%2520folder.zip",
+     "https://visalighting.com/sites/default/files/2022-06/CP5321_IES.zip",
+     "https://visalighting.com/sites/default/files/2022-06/CP5321_RFA%2520files_Unzip%2520items%2520to%2520same%2520folder.zip",
+     "https://visalighting.com/sites/default/files/2022-06/CP5393_IES_0.zip",
+     "https://visalighting.com/sites/default/files/2022-06/CP5393_RFA%2520files_Unzip%2520items%2520to%2520same%2520folder.zip",
+     "https://visalighting.com/sites/default/files/2022-06/CP5395_IES_0.zip",
+     "https://visalighting.com/sites/default/files/2022-06/CP5395_RFA%2520files_Unzip%2520items%2520to%2520same%2520folder.zip"
+    ],
+    "catalog": [],
+    "certificate": []
+   },
+   "trace": {
+    "sku": [
+     "read ok"
+    ],
+    "name": [
+     "read ok"
+    ],
+    "description": [
+     "read ok"
+    ],
+    "category": [
+     "read ok"
+    ],
+    "image": [
+     "read ok"
+    ],
+    "specs": [
+     "read ok"
+    ],
+    "spec_sheet": [
+     "read ok"
+    ],
+    "installation": [
+     "read ok"
+    ],
+    "drawing_cad": [
+     "read ok"
+    ],
+    "catalog": [
+     "read FAIL no matching HTML value"
+    ],
+    "certificate": [
+     "read FAIL no matching HTML value"
+    ]
+   },
+   "spec_source": {
+    "source": "linked_spec_sheet_unproven",
+    "url": "https://visalighting.com/sites/default/files/2026-06/CP5301%20Air_Foil_SPEC.pdf"
+   }
+  },
+  {
+   "url": "https://visalighting.com/architectural-lighting/indoor/ceiling/avatar",
+   "variant": "product",
+   "children_kind": null,
+   "fields": {
+    "sku": [
+     "CV2009",
+     "CV2011",
+     "CV2013",
+     "CV2015",
+     "CV2025",
+     "CV2027",
+     "CV2029",
+     "CV2031"
+    ],
+    "name": [
+     "AVATAR Interior Sconces"
+    ],
+    "description": [
+     "A timeless architectural style with several different length and trim options, Avatar is built to illuminate both exterior elevations and interior spaces. The solid metal accent bars add visual stability, while the acrylic diffuser creates efficient, pleasing illumination. Avatar's available variations in mounting, length, and trim make it perfect for a wide range of settings."
+    ],
+    "category": [
+     "Architectural Lighting",
+     "Indoor",
+     "Ceiling",
+     "AVATAR"
+    ],
+    "image": [
+     "https://visalighting.com/sites/default/files/2023-04/cv2009-avatar.jpg"
+    ],
+    "specs": [
+     "CCT",
+     "3000K 3500K 4000K",
+     "Lumens",
+     "L: 800 H: 1200",
+     "Watts",
+     "L: 9 H: 15",
+     "Driver",
+     "Integral",
+     "Control",
+     "0-10V to 1%",
+     "Listings",
+     "Damp ADA",
+     "L: 1100 H: 1600-1700",
+     "L: 13 H: 19",
+     "L: 1600-1700 H: 2400-2500",
+     "L: 19 H: 29",
+     "L: 2200 H: 3300-3400",
+     "L: 25 H: 38"
+    ],
+    "spec_sheet": [
+     "https://visalighting.com/sites/default/files/2022-06/CV2009_11_13_15%2520Avatar_SPEC.pdf",
+     "https://visalighting.com/sites/default/files/2022-06/CV2009_11_13_15%2520Avatar_SPEC_0.pdf",
+     "https://visalighting.com/sites/default/files/2022-06/CV2009_11_13_15%2520Avatar_SPEC_1.pdf",
+     "https://visalighting.com/sites/default/files/2022-06/CV2009_11_13_15%2520Avatar_SPEC_2.pdf",
+     "https://visalighting.com/sites/default/files/2022-06/CV2025_27_29_31%2520Avatar_SPEC.pdf",
+     "https://visalighting.com/sites/default/files/2022-06/CV2025_27_29_31%2520Avatar_SPEC_0.pdf",
+     "https://visalighting.com/sites/default/files/2022-06/CV2025_27_29_31%2520Avatar_SPEC_1.pdf",
+     "https://visalighting.com/sites/default/files/2022-06/CV2025_27_29_31%2520Avatar_SPEC_2.pdf"
+    ],
+    "installation": [
+     "https://visalighting.com/sites/default/files/2022-06/760882XX_3_3.pdf",
+     "https://visalighting.com/sites/default/files/2022-06/760882XX_3_4.pdf",
+     "https://visalighting.com/sites/default/files/2022-06/760882XX_3_5.pdf",
+     "https://visalighting.com/sites/default/files/2022-06/760882XX_3_6.pdf",
+     "https://visalighting.com/sites/default/files/2022-06/760882XX_3_7.pdf",
+     "https://visalighting.com/sites/default/files/2022-06/760882XX_3_8.pdf",
+     "https://visalighting.com/sites/default/files/2022-06/760882XX_3_9.pdf",
+     "https://visalighting.com/sites/default/files/2022-06/760882XX_3_10.pdf"
+    ],
+    "drawing_cad": [
+     "https://visalighting.com/sites/default/files/2022-06/CV2009_IES.zip",
+     "https://visalighting.com/sites/default/files/2022-06/CV2011_IES.zip",
+     "https://visalighting.com/sites/default/files/2022-06/CV2013_IES.zip",
+     "https://visalighting.com/sites/default/files/2022-06/CV2015_IES.zip",
+     "https://visalighting.com/sites/default/files/2022-06/CV2025_IES.zip",
+     "https://visalighting.com/sites/default/files/2022-06/CV2027_IES.zip",
+     "https://visalighting.com/sites/default/files/2022-06/CV2029_IES.zip",
+     "https://visalighting.com/sites/default/files/2022-06/CV2031_IES.zip"
+    ],
+    "catalog": [],
+    "certificate": []
+   },
+   "trace": {
+    "sku": [
+     "read ok"
+    ],
+    "name": [
+     "read ok"
+    ],
+    "description": [
+     "read ok"
+    ],
+    "category": [
+     "read ok"
+    ],
+    "image": [
+     "read ok"
+    ],
+    "specs": [
+     "read ok"
+    ],
+    "spec_sheet": [
+     "read ok"
+    ],
+    "installation": [
+     "read ok"
+    ],
+    "drawing_cad": [
+     "read ok"
+    ],
+    "catalog": [
+     "read FAIL no matching HTML value"
+    ],
+    "certificate": [
+     "read FAIL no matching HTML value"
+    ]
+   },
+   "spec_source": {
+    "source": "linked_spec_sheet_unproven",
+    "url": "https://visalighting.com/sites/default/files/2022-06/CV2009_11_13_15%2520Avatar_SPEC.pdf"
+   }
+  },
+  {
+   "url": "https://visalighting.com/architectural-lighting/outdoor/wall/scope-outdoor-fixture",
+   "variant": "product",
+   "children_kind": null,
+   "fields": {
+    "sku": [
+     "OW2300",
+     "OW2302",
+     "OW2304",
+     "OW2306",
+     "OW2308"
+    ],
+    "name": [
+     "SCOPE Cylinder Outdoor Sconce, Window Mullion Friendly"
+    ],
+    "description": [
+     "Scope is a small and elegant cylindrical outdoor fixture that can be mounted on exterior walls and window mullions. Scope is offered in a variety of product models featuring luminous body and cast body with beam light housing styles—mix and match models to achieve your exterior lighting goals while maintaining a unified luminaire style."
+    ],
+    "category": [
+     "Architectural Lighting",
+     "Outdoor",
+     "Wall",
+     "SCOPE"
+    ],
+    "image": [
+     "https://visalighting.com/sites/default/files/2022-06/OW2304-Scope-outdoor-wall.jpg"
+    ],
+    "specs": [
+     "CCT",
+     "3000K 3500K 4000K",
+     "Lumens",
+     "450 (up) 450 (dn)",
+     "Watts",
+     "15",
+     "Driver",
+     "Integral Remote option",
+     "Control",
+     "0-10V to 10%",
+     "Listings",
+     "Wet IP65",
+     "1000",
+     "500 (up) 450 (dn)",
+     "900"
+    ],
+    "spec_sheet": [
+     "https://visalighting.com/sites/default/files/2022-06/OW2300%2520Scope_SPEC.pdf",
+     "https://visalighting.com/sites/default/files/2022-06/OW2302%2520Scope_SPEC.pdf",
+     "https://visalighting.com/sites/default/files/2022-06/OW2304%2520Scope_SPEC.pdf",
+     "https://visalighting.com/sites/default/files/2022-06/OW2306%2520Scope_SPEC.pdf",
+     "https://visalighting.com/sites/default/files/2022-06/OW2308%2520Scope_SPEC.pdf"
+    ],
+    "installation": [
+     "https://visalighting.com/sites/default/files/2022-06/762025XX.pdf",
+     "https://visalighting.com/sites/default/files/2022-06/762025XX_0.pdf",
+     "https://visalighting.com/sites/default/files/2022-06/762025XX_1.pdf",
+     "https://visalighting.com/sites/default/files/2022-06/762025XX_2.pdf",
+     "https://visalighting.com/sites/default/files/2022-06/762025XX_3.pdf"
+    ],
+    "drawing_cad": [
+     "https://visalighting.com/sites/default/files/2022-06/OW2300_IES_0.zip",
+     "https://visalighting.com/sites/default/files/2022-06/OW2300_RFA%2520files_Unzip%2520items%2520to%2520same%2520folder.zip",
+     "https://visalighting.com/sites/default/files/2022-06/OW2302_IES_0.zip",
+     "https://visalighting.com/sites/default/files/2022-06/OW2302_RFA%2520files_Unzip%2520items%2520to%2520same%2520folder.zip",
+     "https://visalighting.com/sites/default/files/2022-06/OW2304_IES.zip",
+     "https://visalighting.com/sites/default/files/2022-06/OW2304_RFA%2520files_Unzip%2520items%2520to%2520same%2520folder.zip",
+     "https://visalighting.com/sites/default/files/2022-06/OW2306_IES.zip",
+     "https://visalighting.com/sites/default/files/2022-06/OW2306_RFA%2520files_Unzip%2520items%2520to%2520same%2520folder.zip",
+     "https://visalighting.com/sites/default/files/2022-06/OW2308_IES.zip",
+     "https://visalighting.com/sites/default/files/2022-06/OW2308_RFA%2520files_Unzip%2520items%2520to%2520same%2520folder.zip"
+    ],
+    "catalog": [],
+    "certificate": []
+   },
+   "trace": {
+    "sku": [
+     "read ok"
+    ],
+    "name": [
+     "read ok"
+    ],
+    "description": [
+     "read ok"
+    ],
+    "category": [
+     "read ok"
+    ],
+    "image": [
+     "read ok"
+    ],
+    "specs": [
+     "read ok"
+    ],
+    "spec_sheet": [
+     "read ok"
+    ],
+    "installation": [
+     "read ok"
+    ],
+    "drawing_cad": [
+     "read ok"
+    ],
+    "catalog": [
+     "read FAIL no matching HTML value"
+    ],
+    "certificate": [
+     "read FAIL no matching HTML value"
+    ]
+   },
+   "spec_source": {
+    "source": "linked_spec_sheet_unproven",
+    "url": "https://visalighting.com/sites/default/files/2022-06/OW2300%2520Scope_SPEC.pdf"
+   }
+  },
+  {
+   "url": "https://visalighting.com/healthcare-lighting/ceiling/symmetry-overbed-lights",
+   "variant": "product",
+   "children_kind": null,
+   "fields": {
+    "sku": [
+     "CM1970",
+     "CM1980",
+     "CM1990"
+    ],
+    "name": [
+     "SYMMETRY Overbed Lights"
+    ],
+    "description": [
+     "Symmetry round patient room overbed lights enhance healthcare environments with pleasant, soothing, ambient lighting."
+    ],
+    "category": [
+     "Healthcare Lighting",
+     "Ceiling"
+    ],
+    "image": [
+     "https://visalighting.com/sites/default/files/2022-06/CM1970-W-Symmetry-ceiling.jpg"
+    ],
+    "specs": [
+     "CCT",
+     "3000K 3500K 4000K",
+     "Lumens",
+     "Amb: 5300-5500 Exam: 8300-8600 Cmb: 13500-14100",
+     "Watts",
+     "Amb: 46 Exam: 76 Cmb: 122",
+     "Driver",
+     "Integral",
+     "Control",
+     "0-10V to 1% DALI",
+     "Listings",
+     "Damp",
+     "Amb: 4300-4500 Exam: 6800-7100 Cmb: 10900-11400",
+     "Amb: 50 Exam: 71 Cmb: 121",
+     "Amb: 4650-4850 Exam: 7050-7650 Cmb: 11700-12200",
+     "Amb: 49 Exam: 76 Cmb: 125"
+    ],
+    "spec_sheet": [
+     "https://visalighting.com/sites/default/files/2026-07/CM1970%20Symmetry_SPEC_0.pdf",
+     "https://visalighting.com/sites/default/files/2026-07/CM1980%20Symmetry_SPEC_0.pdf",
+     "https://visalighting.com/sites/default/files/2026-07/CM1990%20Symmetry_SPEC.pdf"
+    ],
+    "installation": [
+     "https://visalighting.com/sites/default/files/2026-06/762262XX-revC.pdf",
+     "https://visalighting.com/sites/default/files/2026-06/762299XX-revD.pdf",
+     "https://visalighting.com/sites/default/files/2026-06/762387XX-revA.pdf"
+    ],
+    "drawing_cad": [
+     "https://visalighting.com/sites/default/files/2026-09/CM1970_IES.zip",
+     "https://visalighting.com/sites/default/files/2026-09/Symmetry-CM1970-CM1972.zip",
+     "https://visalighting.com/sites/default/files/2026-09/CM1980_IES.zip",
+     "https://visalighting.com/sites/default/files/2026-09/Symmetry-CM1980-CM1982.zip",
+     "https://visalighting.com/sites/default/files/2026-09/CM1990_IES.zip",
+     "https://visalighting.com/sites/default/files/2026-06/Symmetry-CM1990-CM1992.zip"
+    ],
+    "catalog": [],
+    "certificate": []
+   },
+   "trace": {
+    "sku": [
+     "read ok"
+    ],
+    "name": [
+     "read ok"
+    ],
+    "description": [
+     "read ok"
+    ],
+    "category": [
+     "read ok"
+    ],
+    "image": [
+     "read ok"
+    ],
+    "specs": [
+     "read ok"
+    ],
+    "spec_sheet": [
+     "read ok"
+    ],
+    "installation": [
+     "read ok"
+    ],
+    "drawing_cad": [
+     "read ok"
+    ],
+    "catalog": [
+     "read FAIL no matching HTML value"
+    ],
+    "certificate": [
+     "read FAIL no matching HTML value"
+    ]
+   },
+   "spec_source": {
+    "source": "linked_spec_sheet_unproven",
+    "url": "https://visalighting.com/sites/default/files/2026-07/CM1970%20Symmetry_SPEC_0.pdf"
+   }
+  },
+  {
+   "url": "https://visalighting.com/healthcare-lighting/portable/unity-table-lamps",
+   "variant": "product",
+   "children_kind": null,
+   "fields": {
+    "sku": [
+     "TF1904",
+     "TF1906",
+     "TF1908"
+    ],
+    "name": [
+     "UNITY Table Lamps"
+    ],
+    "description": [
+     "Unity table lamps are designed specifically for healthcare spaces and feature patient room-specific options allowing you to configure the best application-specific table lamp option."
+    ],
+    "category": [
+     "Healthcare Lighting",
+     "Portable"
+    ],
+    "image": [
+     "https://visalighting.com/sites/default/files/2022-06/TF1908-Unity-Table-Lamp.jpg"
+    ],
+    "specs": [
+     "CCT",
+     "2700K",
+     "Lumens",
+     "800",
+     "Watts",
+     "25",
+     "Driver",
+     "Plug",
+     "Control",
+     "Integral dim Rocker switch",
+     "Listings",
+     "Damp"
+    ],
+    "spec_sheet": [
+     "https://visalighting.com/sites/default/files/2026-03/TF1904%20Unity_SPEC.pdf",
+     "https://visalighting.com/sites/default/files/2026-03/TF1906%20Unity_SPEC.pdf",
+     "https://visalighting.com/sites/default/files/2026-03/TF1908%20Unity_SPEC.pdf"
+    ],
+    "installation": [
+     "https://visalighting.com/sites/default/files/2024-01/761969xx-revc.pdf"
+    ],
+    "drawing_cad": [],
+    "catalog": [],
+    "certificate": []
+   },
+   "trace": {
+    "sku": [
+     "read ok"
+    ],
+    "name": [
+     "read ok"
+    ],
+    "description": [
+     "read ok"
+    ],
+    "category": [
+     "read ok"
+    ],
+    "image": [
+     "read ok"
+    ],
+    "specs": [
+     "read ok"
+    ],
+    "spec_sheet": [
+     "read ok"
+    ],
+    "installation": [
+     "read ok"
+    ],
+    "drawing_cad": [
+     "read FAIL no matching HTML value"
+    ],
+    "catalog": [
+     "read FAIL no matching HTML value"
+    ],
+    "certificate": [
+     "read FAIL no matching HTML value"
+    ]
+   },
+   "spec_source": {
+    "source": "linked_spec_sheet_unproven",
+    "url": "https://visalighting.com/sites/default/files/2026-03/TF1904%20Unity_SPEC.pdf"
+   }
+  }
+ ]
+}

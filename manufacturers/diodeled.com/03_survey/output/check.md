@@ -1,0 +1,1 @@
+pass (lighting lead p3: one Magento 1 product template (configurable via Product.Config JSON, simple via b.product-sku); fetch() HTML (credentials omit) = loaded page for h1, short description, features, Description, All Options table, downloads, images; 3/3 survey pages (blaze loaded, valent fetch, graze-x fetch) same shape)

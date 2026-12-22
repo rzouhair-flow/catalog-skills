@@ -1,0 +1,34 @@
+{
+  "site": "https://linearsolutionsinc.com",
+  "learned": "2026-12-11 sample. PVC Elbows family table and public Technical Specifications index.",
+  "navigation": {
+    "start": ["https://linearsolutionsinc.com/products"],
+    "instructions": "Open the published PVC Elbows family from the Products catalog and wait for the product-detail table. It contains all 40 children."
+  },
+  "variants": [{
+    "name": "PVC Elbows family",
+    "match": {"url": "/products/PVC%20Elbows$", "css": "table.product-detail-table"},
+    "fields": {
+      "sku": {
+        "instructions": "Read all SKU cells, each an exact orderable child. The offline family_explode ledger pairs the codes with their same-row descriptions.",
+        "steps": [{"do": "read", "css": "table.product-detail-table tbody td.sku-col", "all": true}]
+      },
+      "name": {
+        "instructions": "Read the family name in the heading.",
+        "steps": [{"do": "read", "css": "main h1"}]
+      },
+      "specs": {
+        "instructions": "Read every description cell in table order. It aligns with the SKU cells.",
+        "steps": [{"do": "read", "css": "table.product-detail-table tbody td.desc-col", "all": true}]
+      },
+      "image": {
+        "instructions": "Read the PVC Elbows illustration in the Type filter. It represents the family, with no row-level image.",
+        "steps": [{"do": "read", "css": "main img.filter-img[alt=Type]", "attr": "src"}]
+      },
+      "spec_sheet": {
+        "instructions": "Record an explicitly labeled sheet link if published on a SKU row or under this family. Neither the current family page nor the technical index exposes one.",
+        "steps": [{"do": "read", "css": "main a[href$='.pdf']", "optional": true}]
+      }
+    }
+  }]
+}

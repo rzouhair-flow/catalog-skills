@@ -1,0 +1,395 @@
+{
+ "report": {
+  "site": "https://www.ledlinearusa.com",
+  "pages": 5,
+  "unmatched_pages": [],
+  "variants": {
+   "series": {
+    "pages": 5,
+    "fields": {
+     "sku": "5/5",
+     "name": "5/5",
+     "description": "5/5",
+     "image": "4/5",
+     "spec_sheet": "5/5",
+     "installation": "5/5",
+     "drawing_cad": "2/5",
+     "catalog": "4/5"
+    }
+   }
+  },
+  "failing": {
+   "series.image": [
+    {
+     "page": "https://www.ledlinearusa.com/products/hydra-dynamic-rgb",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    }
+   ],
+   "series.drawing_cad": [
+    {
+     "page": "https://www.ledlinearusa.com/products/hydra-dynamic-rgb",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    },
+    {
+     "page": "https://www.ledlinearusa.com/products/luna",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    },
+    {
+     "page": "https://www.ledlinearusa.com/products/xoolum-ip67",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    }
+   ],
+   "series.catalog": [
+    {
+     "page": "https://www.ledlinearusa.com/products/mars-architectural-pendant",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    }
+   ]
+  },
+  "missing_instructions": [],
+  "html_only": true,
+  "page_and_robots_requests": 0,
+  "stopped": "",
+  "unattempted": 0,
+  "families": {},
+  "parts_with_parent": 0,
+  "spec_sources": {
+   "linked_spec_sheet_unproven": 5
+  }
+ },
+ "results": [
+  {
+   "url": "https://www.ledlinearusa.com/products/vault",
+   "variant": "series",
+   "children_kind": null,
+   "fields": {
+    "sku": [
+     "VAULT"
+    ],
+    "name": [
+     "VAULT"
+    ],
+    "description": [
+     "VAULT addresses the need for a plug&play, flexible and easily installed lighting system. Ideal for applications with high level exposed ceilings, the system is highly configurable to create an architectural feature, complimenting the interior design of the space.",
+     "Configurable The simplicity of the light bar and four-way connection block allow you to build any configuration from linear pendants to wall grids.",
+     "Plug&Play Ideal for a quick and cost-effective installation.",
+     "Flexible Easy to rebuild, upgrade and adapt in an already existing lighting system.",
+     "VAULT - System Design",
+     "VAULT - Configurations",
+     "Technical drawing In order to view this file, you need the additional program (download for free) PC: DWG TrueView Mac: eDrawings Viewer Model In order to view this file, you need the additional program (download for free) PC: Autodesk Design Review",
+     "Model In order to view this file, you need the additional program (download for free) PC: Autodesk Design Review"
+    ],
+    "image": [
+     "https://www.ledlinearusa.com/fileadmin/_processed_/0/f/csm_vault-product-intro_d4c688064f.jpg"
+    ],
+    "spec_sheet": [
+     "https://www.ledlinearusa.com/fileadmin/ledlinearusa/downloads/spec-sheets-2022/spec-vault.pdf"
+    ],
+    "installation": [
+     "https://www.ledlinearusa.com/fileadmin/ledlinearusa/downloads/installations-products/led-mounting-instruction-vault-pendant-na.pdf",
+     "https://www.ledlinearusa.com/fileadmin/ledlinearusa/downloads/installations-products/led-mounting-instruction-vault-wall-na.pdf"
+    ],
+    "drawing_cad": [
+     "https://www.ledlinearusa.com/fileadmin/ledlinearusa/downloads/dwg/vault-dwg.zip"
+    ],
+    "catalog": [
+     "https://www.ledlinearusa.com/fileadmin/ledlinearusa/downloads/product-brochure/led-vault-product-card.pdf"
+    ]
+   },
+   "trace": {
+    "sku": [
+     "read ok"
+    ],
+    "name": [
+     "read ok"
+    ],
+    "description": [
+     "read ok"
+    ],
+    "image": [
+     "read ok"
+    ],
+    "spec_sheet": [
+     "read ok"
+    ],
+    "installation": [
+     "read ok"
+    ],
+    "drawing_cad": [
+     "read ok"
+    ],
+    "catalog": [
+     "read ok"
+    ]
+   },
+   "spec_source": {
+    "source": "linked_spec_sheet_unproven",
+    "url": "https://www.ledlinearusa.com/fileadmin/ledlinearusa/downloads/spec-sheets-2022/spec-vault.pdf"
+   }
+  },
+  {
+   "url": "https://www.ledlinearusa.com/products/hydra-dynamic-rgb",
+   "variant": "series",
+   "children_kind": null,
+   "fields": {
+    "sku": [
+     "HYDRA - Dynamic RGB"
+    ],
+    "name": [
+     "HYDRA - Dynamic RGB"
+    ],
+    "description": [
+     "Technical drawing In order to view this file, you need the additional program (download for free) PC: DWG TrueView Mac: eDrawings Viewer Model In order to view this file, you need the additional program (download for free) PC: Autodesk Design Review",
+     "Model In order to view this file, you need the additional program (download for free) PC: Autodesk Design Review"
+    ],
+    "image": [],
+    "spec_sheet": [
+     "https://www.ledlinearusa.com/fileadmin/ledlinearusa/downloads/spec-sheets-2022/spec-hydra-rgb.pdf"
+    ],
+    "installation": [
+     "https://www.ledlinearusa.com/fileadmin/ledlinearusa/downloads/installations-products/led-mounting-instruction-flex-ip00-rgb.pdf"
+    ],
+    "drawing_cad": [],
+    "catalog": [
+     "https://www.ledlinearusa.com/fileadmin/ledlinearusa/downloads/product-brochures/Brochure_HYDRA_HD.pdf"
+    ]
+   },
+   "trace": {
+    "sku": [
+     "read ok"
+    ],
+    "name": [
+     "read ok"
+    ],
+    "description": [
+     "read ok"
+    ],
+    "image": [
+     "read FAIL no matching HTML value"
+    ],
+    "spec_sheet": [
+     "read ok"
+    ],
+    "installation": [
+     "read ok"
+    ],
+    "drawing_cad": [
+     "read FAIL no matching HTML value"
+    ],
+    "catalog": [
+     "read ok"
+    ]
+   },
+   "spec_source": {
+    "source": "linked_spec_sheet_unproven",
+    "url": "https://www.ledlinearusa.com/fileadmin/ledlinearusa/downloads/spec-sheets-2022/spec-hydra-rgb.pdf"
+   }
+  },
+  {
+   "url": "https://www.ledlinearusa.com/products/luna",
+   "variant": "series",
+   "children_kind": null,
+   "fields": {
+    "sku": [
+     "LUNA"
+    ],
+    "name": [
+     "LUNA"
+    ],
+    "description": [
+     "LUNA is a recessed luminaire with IP40 classification. It is possible to choose between 12 different optics. The smooth lines of LUNA with a flat cover is perfectly integrated into ceiling creating long light lines. This makes it possible to meet the demands of many projects.",
+     "9 different covers for flexibility in applications and 3 different lenses increase possible solutions.",
+     "High lumen output in minimalistic design up to 1,500 lm/ft.",
+     "LUNA is minimally invasive and designed in a way that enables easy installation thanks to pre-mounted spring clips and low installation depth.",
+     "Choose light color:",
+     "Technical drawing In order to view this file, you need the additional program (download for free) PC: DWG TrueView Mac: eDrawings Viewer Model In order to view this file, you need the additional program (download for free) PC: Autodesk Design Review",
+     "Model In order to view this file, you need the additional program (download for free) PC: Autodesk Design Review"
+    ],
+    "image": [
+     "https://www.ledlinearusa.com/fileadmin/_processed_/0/4/csm_luna-overview-header_fc7e665026.jpg"
+    ],
+    "spec_sheet": [
+     "https://www.ledlinearusa.com/fileadmin/ledlinearusa/downloads/spec-sheets/spec-luna-static-white.pdf"
+    ],
+    "installation": [
+     "https://www.ledlinearusa.com/fileadmin/ledlinearusa/downloads/installations-products/led_linear-mounting-instruction-luna.pdf"
+    ],
+    "drawing_cad": [],
+    "catalog": [
+     "https://www.ledlinearusa.com/fileadmin/ledlinearusa/downloads/product-brochure/led-luna-product-brochure-na.pdf"
+    ]
+   },
+   "trace": {
+    "sku": [
+     "read ok"
+    ],
+    "name": [
+     "read ok"
+    ],
+    "description": [
+     "read ok"
+    ],
+    "image": [
+     "read ok"
+    ],
+    "spec_sheet": [
+     "read ok"
+    ],
+    "installation": [
+     "read ok"
+    ],
+    "drawing_cad": [
+     "read FAIL no matching HTML value"
+    ],
+    "catalog": [
+     "read ok"
+    ]
+   },
+   "spec_source": {
+    "source": "linked_spec_sheet_unproven",
+    "url": "https://www.ledlinearusa.com/fileadmin/ledlinearusa/downloads/spec-sheets/spec-luna-static-white.pdf"
+   }
+  },
+  {
+   "url": "https://www.ledlinearusa.com/products/mars-architectural-pendant",
+   "variant": "series",
+   "children_kind": null,
+   "fields": {
+    "sku": [
+     "MARS ARCHITECTURAL Pendant"
+    ],
+    "name": [
+     "MARS ARCHITECTURAL Pendant"
+    ],
+    "description": [
+     "The timeless design of MARS ARCHITECTURAL blends in perfectly in offices but is also a valuable solution for education facilities, retail environments, public buildings and warehouses. The very wide range of options enables almost any general lighting application.",
+     "True nano optics in four precise beam angles combined with an antiglare provide near invisible light and an UGR as low as < 13. An additional variant with an opal diffusor rounds off the options.",
+     "A multitude of options include several power levels and color temperatures plus options in tunable white and RGBW, as well as two form factors to choose from.",
+     "The pendant luminaires are available in three housing and antiglare colors that can be freely combined. The type 62 also features magnetically fastened end caps to provide a clean finish.",
+     "Technical drawing In order to view this file, you need the additional program (download for free) PC: DWG TrueView Mac: eDrawings Viewer Model In order to view this file, you need the additional program (download for free) PC: Autodesk Design Review",
+     "Model In order to view this file, you need the additional program (download for free) PC: Autodesk Design Review"
+    ],
+    "image": [
+     "https://www.ledlinearusa.com/fileadmin/_processed_/7/3/csm_mars-arc-pendant-product-intro_3bb1ec2fc4.png"
+    ],
+    "spec_sheet": [
+     "https://www.ledlinearusa.com/fileadmin/ledlinearusa/downloads/spec-sheets-2024/mars-arc/spec-mars-architectural-nano-pendant.pdf",
+     "https://www.ledlinearusa.com/fileadmin/ledlinearusa/downloads/spec-sheets-2024/mars-arc/spec-mars-architectural-opal-pendant.pdf"
+    ],
+    "installation": [
+     "https://www.ledlinearusa.com/fileadmin/ledlinearusa/downloads/installations-products/led-mounting-instruction-mars-architectural-pendant.pdf",
+     "https://www.ledlinearusa.com/fileadmin/ledlinearusa/downloads/accessories/installation-canopy-kit-4.pdf"
+    ],
+    "drawing_cad": [
+     "https://www.ledlinearusa.com/fileadmin/ledlinearusa/downloads/dwg/mars-architectural-pendant-dwg.zip"
+    ],
+    "catalog": []
+   },
+   "trace": {
+    "sku": [
+     "read ok"
+    ],
+    "name": [
+     "read ok"
+    ],
+    "description": [
+     "read ok"
+    ],
+    "image": [
+     "read ok"
+    ],
+    "spec_sheet": [
+     "read ok"
+    ],
+    "installation": [
+     "read ok"
+    ],
+    "drawing_cad": [
+     "read ok"
+    ],
+    "catalog": [
+     "read FAIL no matching HTML value"
+    ]
+   },
+   "spec_source": {
+    "source": "linked_spec_sheet_unproven",
+    "url": "https://www.ledlinearusa.com/fileadmin/ledlinearusa/downloads/spec-sheets-2024/mars-arc/spec-mars-architectural-nano-pendant.pdf"
+   }
+  },
+  {
+   "url": "https://www.ledlinearusa.com/products/xoolum-ip67",
+   "variant": "series",
+   "children_kind": null,
+   "fields": {
+    "sku": [
+     "XOOLUM IP67"
+    ],
+    "name": [
+     "XOOLUM IP67"
+    ],
+    "description": [
+     "XOOLUM is an exceptionally efficient design which offers  modularity and user-friendliness. Through the external driver, the light line retains its sleek shape.",
+     "High Lumen output up to 400 lm/ft and efficiency of 53 lm/W in combination with minimalistic design (1” x 1.2”) makes XOOLUM an efficient product.",
+     "Polyurethane is utilized in XOOLUM to make it more resistant to impact from salt water, UV-light and solvents.",
+     "XOOLUM is a two in one fixture thanks to the possibility to mount it with a 45° angle. It can be surface mounted or may be used as a pendant fixture.",
+     "Choose light color:",
+     "Technical drawing In order to view this file, you need the additional program (download for free) PC: DWG TrueView Mac: eDrawings Viewer Model In order to view this file, you need the additional program (download for free) PC: Autodesk Design Review",
+     "Model In order to view this file, you need the additional program (download for free) PC: Autodesk Design Review"
+    ],
+    "image": [
+     "https://www.ledlinearusa.com/fileadmin/_processed_/f/f/csm_xoolum-ip67-overview-header_0eef0c1705.jpg"
+    ],
+    "spec_sheet": [
+     "https://www.ledlinearusa.com/fileadmin/ledlinearusa/downloads/spec-sheets/spec-xoolum-ip67-static-white.pdf"
+    ],
+    "installation": [
+     "https://www.ledlinearusa.com/fileadmin/ledlinearusa/downloads/installations-products/led_linear-mounting-instruction-xoolum.pdf"
+    ],
+    "drawing_cad": [],
+    "catalog": [
+     "https://www.ledlinearusa.com/fileadmin/ledlinearusa/downloads/product-brochure/led-xoolum-ip67-product-brochure-na.pdf"
+    ]
+   },
+   "trace": {
+    "sku": [
+     "read ok"
+    ],
+    "name": [
+     "read ok"
+    ],
+    "description": [
+     "read ok"
+    ],
+    "image": [
+     "read ok"
+    ],
+    "spec_sheet": [
+     "read ok"
+    ],
+    "installation": [
+     "read ok"
+    ],
+    "drawing_cad": [
+     "read FAIL no matching HTML value"
+    ],
+    "catalog": [
+     "read ok"
+    ]
+   },
+   "spec_source": {
+    "source": "linked_spec_sheet_unproven",
+    "url": "https://www.ledlinearusa.com/fileadmin/ledlinearusa/downloads/spec-sheets/spec-xoolum-ip67-static-white.pdf"
+   }
+  }
+ ]
+}

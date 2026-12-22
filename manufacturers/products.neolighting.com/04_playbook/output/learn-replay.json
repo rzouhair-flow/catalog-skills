@@ -1,0 +1,566 @@
+{
+ "report": {
+  "site": "https://products.neolighting.com",
+  "pages": 8,
+  "unmatched_pages": [],
+  "variants": {
+   "family": {
+    "pages": 8,
+    "fields": {
+     "sku": "7/8",
+     "name": "8/8",
+     "category": "8/8",
+     "image": "5/8",
+     "specs": "8/8",
+     "spec_sheet": "5/8",
+     "installation": "2/8",
+     "drawing_cad": "1/8"
+    }
+   }
+  },
+  "failing": {
+   "family.installation": [
+    {
+     "page": "https://products.neolighting.com/led-luminaire-details?f=FCS_FOCUS-BOLLARD",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    },
+    {
+     "page": "https://products.neolighting.com/led-luminaire-details?f=NUR_US-3013003",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    },
+    {
+     "page": "https://products.neolighting.com/led-luminaire-details?f=NEO_RSS",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    }
+   ],
+   "family.drawing_cad": [
+    {
+     "page": "https://products.neolighting.com/led-luminaire-details?f=FCS_FOCUS-BOLLARD",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    },
+    {
+     "page": "https://products.neolighting.com/led-luminaire-details?f=PHS_EY-RA",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    },
+    {
+     "page": "https://products.neolighting.com/led-luminaire-details?f=NEO_RSS",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    }
+   ],
+   "family.spec_sheet": [
+    {
+     "page": "https://products.neolighting.com/led-luminaire-details?f=PHS_EY-RA",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    },
+    {
+     "page": "https://products.neolighting.com/led-luminaire-details?f=NEO_RSS",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    },
+    {
+     "page": "https://products.neolighting.com/led-luminaire-details?f=NEO_DRA-5IN-3IN-POLE",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    }
+   ],
+   "family.sku": [
+    {
+     "page": "https://products.neolighting.com/led-luminaire-details?f=NEO_RSS",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    }
+   ],
+   "family.image": [
+    {
+     "page": "https://products.neolighting.com/led-luminaire-details?f=NEO_RSS",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    },
+    {
+     "page": "https://products.neolighting.com/led-luminaire-details?f=NUR_US-3041006",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    },
+    {
+     "page": "https://products.neolighting.com/led-luminaire-details?f=NEO_DRA-5IN-3IN-POLE",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    }
+   ]
+  },
+  "missing_instructions": [],
+  "html_only": true,
+  "page_and_robots_requests": 0,
+  "stopped": "",
+  "unattempted": 0,
+  "families": {},
+  "parts_with_parent": 0,
+  "spec_sources": {
+   "linked_spec_sheet_unproven": 5,
+   "none": 3
+  }
+ },
+ "results": [
+  {
+   "url": "https://products.neolighting.com/led-luminaire-details?f=FCS_FOCUS-BOLLARD",
+   "variant": "family",
+   "children_kind": null,
+   "fields": {
+    "sku": [
+     "US7102"
+    ],
+    "name": [
+     "FOCUS BOLLARD"
+    ],
+    "category": [
+     "Bollards"
+    ],
+    "image": [
+     "https://products.neolighting.com/images/library/Focus_Bollard_2.jpg",
+     "https://products.neolighting.com/images/library/Focus_Bollard_4.jpg"
+    ],
+    "specs": [
+     "Dimensions W: 5.9\" L: 5.9\" H: 40.2\" Light Source LED CCT/Color 2700K 3000K 4000K CRI 90 Watt (Approx) 9 W 12 W Lumens (Approx) 541 Lm 736 Lm 552 Lm 557 Lm 751 Lm 758 Lm Optics Direct General Diffused Adjustable Other Consult NEO Architectural Lighting for alternative pole heights. LED in 2200K, 3500K or 5000K with 70, 80, or 90 CRI. Amber LED available for sea turtle nesting areas. Direct bury pole. Custom finishes. Dimming Dim to 3-10% 0-10V Controls/Network Power/Voltage Integral UNV 120-277V Integral Emergency Lumen Maintenance 100000 h Certificates Environment IP66 Corrosion Resistant Mounting Type Bollard Housing Housing Depth"
+    ],
+    "spec_sheet": [
+     "https://product.focus-lighting.dk/generate/specsheet-pdf?id=170&lang=EN"
+    ],
+    "installation": [],
+    "drawing_cad": []
+   },
+   "trace": {
+    "sku": [
+     "read ok"
+    ],
+    "name": [
+     "read ok"
+    ],
+    "category": [
+     "read ok"
+    ],
+    "image": [
+     "read ok"
+    ],
+    "specs": [
+     "read ok"
+    ],
+    "spec_sheet": [
+     "read ok"
+    ],
+    "installation": [
+     "read FAIL no matching HTML value"
+    ],
+    "drawing_cad": [
+     "read FAIL no matching HTML value"
+    ]
+   },
+   "spec_source": {
+    "source": "linked_spec_sheet_unproven",
+    "url": "https://product.focus-lighting.dk/generate/specsheet-pdf?id=170&lang=EN"
+   }
+  },
+  {
+   "url": "https://products.neolighting.com/led-luminaire-details?f=NUR_US-3013003",
+   "variant": "family",
+   "children_kind": null,
+   "fields": {
+    "sku": [
+     "US 3013003"
+    ],
+    "name": [
+     "Anoli 1 Medium Nordic Gold / Gold."
+    ],
+    "category": [
+     "Pendants"
+    ],
+    "image": [
+     "https://products.neolighting.com/images/library/Anoli_meduim.jpg",
+     "https://products.neolighting.com/images/library/Anoli_medium.jpg",
+     "https://products.neolighting.com/images/library/anoli_small_13.jpg"
+    ],
+    "specs": [
+     "Dimensions W: 7.5\" L: 7.5\" H: 15.2\" Light Source MR/PAR/AR and Other Bulbs CCT/Color CRI Watt (Approx) Lumens (Approx) Optics Direct General Diffused Adjustable Other Designed by Sofie Refer. Anoli 1 Medium is a pendant inspired by falling raindrops. The glass shade is hand-blown, Ø7.4\" x 11.8\" tall. Choice of opal white or transparent glass with a hand-painted golden hue. Opal white shade uses G9 bipin lamp with clear lens, 7 Watts maximum.  Clear shade requires candelabra (E12) frosted lamp, 25 Watts maximum. (Lamps by others.) Canopy is round, fabricated metal with gold finish, Ø4.1\" x 1.9\" tall. Provided with 8 feet of black or white fabric covered cord. White canopy is available. Dimming Controls/Network Power/Voltage Integral 120V Integral Emergency Lumen Maintenance Certificates UL/CUL Environment Mounting Type Pendant Housing Housing Depth"
+    ],
+    "spec_sheet": [
+     "https://presscloud.com/file/30/305801491280278/Anoli_1_Medium_US_Cut_sheets.pdf"
+    ],
+    "installation": [],
+    "drawing_cad": [
+     "https://presscloud.com/file/88/889207138384740/Nuura_-_Anoli_1_Medium.rvt"
+    ]
+   },
+   "trace": {
+    "sku": [
+     "read ok"
+    ],
+    "name": [
+     "read ok"
+    ],
+    "category": [
+     "read ok"
+    ],
+    "image": [
+     "read ok"
+    ],
+    "specs": [
+     "read ok"
+    ],
+    "spec_sheet": [
+     "read ok"
+    ],
+    "installation": [
+     "read FAIL no matching HTML value"
+    ],
+    "drawing_cad": [
+     "read ok"
+    ]
+   },
+   "spec_source": {
+    "source": "linked_spec_sheet_unproven",
+    "url": "https://presscloud.com/file/30/305801491280278/Anoli_1_Medium_US_Cut_sheets.pdf"
+   }
+  },
+  {
+   "url": "https://products.neolighting.com/led-luminaire-details?f=PHS_EY-RA",
+   "variant": "family",
+   "children_kind": null,
+   "fields": {
+    "sku": [
+     "EY-RA"
+    ],
+    "name": [
+     "Eyeconic Round Adjustable"
+    ],
+    "category": [
+     "Downlights"
+    ],
+    "image": [
+     "https://lazprevmediafiles.s3.us-east-2.amazonaws.com/images/products/PHS/151417-Phos-EY-RA.jpg"
+    ],
+    "specs": [
+     "Dimensions W: 2.2\" L: 2.2\" Light Source LED CCT/Color 2700K 2700K Dim to Warm 3000K 3000K Dim to Warm Tunable White CRI 90 92 98 Watt (Approx) 4 W 6 W 9 W 11 W 12 W 13 W 14 W Lumens (Approx) 378 Lm 462 Lm 710 Lm 792 Lm 893 Lm 1457 Lm 1130 Lm Optics Direct Narrow Medium Flood Wide Flood Adjustable Adjustable Other Dimming Dim to <1% Non-Dim 0-10V DALI Controls/Network Power/Voltage Remote Integral Emergency Lumen Maintenance 50000 h Certificates UL/CUL Environment IP65 Mounting Type Ceiling Recessed T-Grid Ceiling Housing IC IC Air Tight Housing Depth 2.7 '' 3.6 ''"
+    ],
+    "spec_sheet": [],
+    "installation": [
+     "https://www.phos.co.uk/images/content/configurator/installationsheets/EY-RA_InstallationSheet.pdf"
+    ],
+    "drawing_cad": []
+   },
+   "trace": {
+    "sku": [
+     "read ok"
+    ],
+    "name": [
+     "read ok"
+    ],
+    "category": [
+     "read ok"
+    ],
+    "image": [
+     "read ok"
+    ],
+    "specs": [
+     "read ok"
+    ],
+    "spec_sheet": [
+     "read FAIL no matching HTML value"
+    ],
+    "installation": [
+     "read ok"
+    ],
+    "drawing_cad": [
+     "read FAIL no matching HTML value"
+    ]
+   }
+  },
+  {
+   "url": "https://products.neolighting.com/led-luminaire-details?f=NEO_RSS",
+   "variant": "family",
+   "children_kind": null,
+   "fields": {
+    "sku": [],
+    "name": [
+     "RSS-3.0'' FOR TURN SPOT"
+    ],
+    "category": [
+     "Poles & Accessories"
+    ],
+    "image": [],
+    "specs": [
+     "Dimensions H: 8 Ft 10 Ft 12 Ft 14 Ft 16 Ft Light Source CCT/Color CRI Watt (Approx) Lumens (Approx) Optics Adjustable Other Dimming Controls/Network Power/Voltage Integral Emergency Lumen Maintenance Certificates Environment Mounting Type Housing Housing Depth"
+    ],
+    "spec_sheet": [],
+    "installation": [],
+    "drawing_cad": []
+   },
+   "trace": {
+    "sku": [
+     "read FAIL no matching HTML value"
+    ],
+    "name": [
+     "read ok"
+    ],
+    "category": [
+     "read ok"
+    ],
+    "image": [
+     "read FAIL no matching HTML value"
+    ],
+    "specs": [
+     "read ok"
+    ],
+    "spec_sheet": [
+     "read FAIL no matching HTML value"
+    ],
+    "installation": [
+     "read FAIL no matching HTML value"
+    ],
+    "drawing_cad": [
+     "read FAIL no matching HTML value"
+    ]
+   }
+  },
+  {
+   "url": "https://products.neolighting.com/led-luminaire-details?f=FCS_NYX-190-W",
+   "variant": "family",
+   "children_kind": null,
+   "fields": {
+    "sku": [
+     "US7021"
+    ],
+    "name": [
+     "NYX 190 Wall"
+    ],
+    "category": [
+     "Wall"
+    ],
+    "image": [
+     "https://products.neolighting.com/images/library/60.jpg",
+     "https://products.neolighting.com/images/library/61.jpg",
+     "https://products.neolighting.com/images/library/62.jpg"
+    ],
+    "specs": [
+     "Dimensions W: 7.5\" L: 10.9\" H: 6.2\" Light Source LED CCT/Color 2700K 3000K 4000K CRI 90 Watt (Approx) 13 W 16 W Lumens (Approx) 903 Lm 922 Lm 930 Lm 1361 Lm 1390 Lm 1402 Lm Optics Direct General Diffused Adjustable Other Variants with 13W considered Dark Sky Friendly with BUG U=1 rating. Consult NEO Architectural Lighting for LED in 2200K, 3500K or 5000K with 70, 80, or 90 CRI. Amber LED available for sea turtle nesting areas. Alternative distributions. Custom finishes. Dimming Dim to 3-10% 0-10V Controls/Network Power/Voltage Integral UNV 120-277V Integral Emergency Lumen Maintenance 100000 h Certificates UL/CUL Environment IP66 Corrosion Resistant Mounting Type Wall Surface Housing Housing Depth"
+    ],
+    "spec_sheet": [
+     "https://product.focus-lighting.dk/generate/specsheet-pdf?id=172&lang=EN"
+    ],
+    "installation": [],
+    "drawing_cad": []
+   },
+   "trace": {
+    "sku": [
+     "read ok"
+    ],
+    "name": [
+     "read ok"
+    ],
+    "category": [
+     "read ok"
+    ],
+    "image": [
+     "read ok"
+    ],
+    "specs": [
+     "read ok"
+    ],
+    "spec_sheet": [
+     "read ok"
+    ],
+    "installation": [
+     "read FAIL no matching HTML value"
+    ],
+    "drawing_cad": [
+     "read FAIL no matching HTML value"
+    ]
+   },
+   "spec_source": {
+    "source": "linked_spec_sheet_unproven",
+    "url": "https://product.focus-lighting.dk/generate/specsheet-pdf?id=172&lang=EN"
+   }
+  },
+  {
+   "url": "https://products.neolighting.com/led-luminaire-details?f=NUR_US-3041006",
+   "variant": "family",
+   "children_kind": null,
+   "fields": {
+    "sku": [
+     "3041006"
+    ],
+    "name": [
+     "Liila Star Nordic Gold-Opal."
+    ],
+    "category": [
+     "Wall Lamps"
+    ],
+    "image": [],
+    "specs": [
+     "Dimensions W: 5.9\" L: 19.1\" H: 21.3\" Light Source MR/PAR/AR and Other Bulbs CCT/Color CRI Watt (Approx) Lumens (Approx) Optics Direct General Diffused Adjustable Other Designed by Sofie Refer. The star-shaped Liila Star evokes the twinkling stars of the night sky. Features a gold painted metal frame with hand-blown glass spheres Ø5.5\". Pair with either smooth opal white or diamond-patterned optic clear glass shades. Requires G9 bipin lamp by others. Frosted lamps are recommended for opal shades, clear lamps for clear shades. Mounts over 3.5 inch round outlet box behind the center lamp. Dimming Controls/Network Power/Voltage Integral 120V Integral Emergency Lumen Maintenance Certificates ETL Environment Damp Mounting Type Wall Surface Housing Housing Depth"
+    ],
+    "spec_sheet": [
+     "https://presscloud.com/file/91/917638554228500/Liila_Star_US_Cut_sheets.pdf"
+    ],
+    "installation": [],
+    "drawing_cad": []
+   },
+   "trace": {
+    "sku": [
+     "read ok"
+    ],
+    "name": [
+     "read ok"
+    ],
+    "category": [
+     "read ok"
+    ],
+    "image": [
+     "read FAIL no matching HTML value"
+    ],
+    "specs": [
+     "read ok"
+    ],
+    "spec_sheet": [
+     "read ok"
+    ],
+    "installation": [
+     "read FAIL no matching HTML value"
+    ],
+    "drawing_cad": [
+     "read FAIL no matching HTML value"
+    ]
+   },
+   "spec_source": {
+    "source": "linked_spec_sheet_unproven",
+    "url": "https://presscloud.com/file/91/917638554228500/Liila_Star_US_Cut_sheets.pdf"
+   }
+  },
+  {
+   "url": "https://products.neolighting.com/led-luminaire-details?f=PHS_EYP-TA-SH-CR-EYP-TFR-CG1",
+   "variant": "family",
+   "children_kind": null,
+   "fields": {
+    "sku": [
+     "EYP-TA-SH-CR"
+    ],
+    "name": [
+     "Eyeconic Pro Shallow Trimless Recessed Adjustable"
+    ],
+    "category": [
+     "Downlights"
+    ],
+    "image": [
+     "https://lazprevmediafiles.s3.us-east-2.amazonaws.com/images/products/PHS/152552-Phos-EYP-TA-SH-CR-EYP-TFR-CG1.jpg"
+    ],
+    "specs": [
+     "Dimensions W: 2.6\" L: 2.6\" Light Source LED CCT/Color 2400K or less 2700K 2700K Dim to Warm 3000K 3000K Dim to Warm Tunable White CRI 90 92 97 98 Watt (Approx) 6 W 9 W 11 W 12 W 13 W Lumens (Approx) 505 Lm 706 Lm 959 Lm 1456 Lm 1152 Lm Optics Direct Narrow Medium Flood Wide Flood Adjustable Adjustable Other Dimming Dim to <1% Non-Dim 0-10V DALI Controls/Network Power/Voltage Remote Integral Emergency Lumen Maintenance 50000 h Certificates UL/CUL Environment IP65 Mounting Type Ceiling Recessed Trimless Drywall Housing IC IC Air Tight Housing Depth 2.7 '' 3.6 ''"
+    ],
+    "spec_sheet": [
+     "https://products.neolighting.com/downloads/specsheet/Phos-Eyeconic-Pro-General-Spec-Sheet.pdf"
+    ],
+    "installation": [
+     "https://www.phos.co.uk/images/content/configurator/installationsheets/EYP-TA-SH-CR_EYP-TFR-CG1_InstallationSheet.pdf"
+    ],
+    "drawing_cad": []
+   },
+   "trace": {
+    "sku": [
+     "read ok"
+    ],
+    "name": [
+     "read ok"
+    ],
+    "category": [
+     "read ok"
+    ],
+    "image": [
+     "read ok"
+    ],
+    "specs": [
+     "read ok"
+    ],
+    "spec_sheet": [
+     "read ok"
+    ],
+    "installation": [
+     "read ok"
+    ],
+    "drawing_cad": [
+     "read FAIL no matching HTML value"
+    ]
+   },
+   "spec_source": {
+    "source": "linked_spec_sheet_unproven",
+    "url": "https://products.neolighting.com/downloads/specsheet/Phos-Eyeconic-Pro-General-Spec-Sheet.pdf"
+   }
+  },
+  {
+   "url": "https://products.neolighting.com/led-luminaire-details?f=NEO_DRA-5IN-3IN-POLE",
+   "variant": "family",
+   "children_kind": null,
+   "fields": {
+    "sku": [
+     "DRA-5IN-3IN"
+    ],
+    "name": [
+     "DRA-5IN-3IN POLE"
+    ],
+    "category": [
+     "Poles & Accessories"
+    ],
+    "image": [],
+    "specs": [
+     "Dimensions H: 10 Ft 12 Ft 14 Ft Light Source CCT/Color CRI Watt (Approx) Lumens (Approx) Optics Adjustable Other Dimming Controls/Network Power/Voltage Integral Emergency Lumen Maintenance Certificates Environment Mounting Type Housing Housing Depth"
+    ],
+    "spec_sheet": [],
+    "installation": [],
+    "drawing_cad": []
+   },
+   "trace": {
+    "sku": [
+     "read ok"
+    ],
+    "name": [
+     "read ok"
+    ],
+    "category": [
+     "read ok"
+    ],
+    "image": [
+     "read FAIL no matching HTML value"
+    ],
+    "specs": [
+     "read ok"
+    ],
+    "spec_sheet": [
+     "read FAIL no matching HTML value"
+    ],
+    "installation": [
+     "read FAIL no matching HTML value"
+    ],
+    "drawing_cad": [
+     "read FAIL no matching HTML value"
+    ]
+   }
+  }
+ ]
+}

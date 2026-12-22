@@ -1,0 +1,17 @@
+{
+  "product_url_shape": "https://pecofasteners.com/details/item?itemid=<item#> (one orderable item per page; ids like 2345, 2345J)",
+  "listing_pages": [
+    "/Category (top) -> /Category/Index/<id>?webdesc=<name> (2 levels of sub-categories) -> /Category/Items/<id>?webdesc=<name> (leaf; lists every item)"
+  ],
+  "product_link_selector": "a[href^='/details/item?itemid='] (inside li.jplist-item-num and .item-img-container on Items pages)",
+  "paging": "None server-side. Items pages ship ALL items in one HTML; jplist paginates client-side (12/24/48/100 per page). Do not follow pagination.",
+  "sitemap": "None listed in robots.txt. robots allows /category/ and /details/, disallows /account /cart /search /form.",
+  "instructions": "Start at /Category, open each /Category/Index/<id> twice to reach /Category/Items/<id> leaves, read every a[href^='/details/item?itemid=']. Item page holds item number, description, case qty, price code and a data-details JSON attribute (HTML-entity encoded, keys iitm_item, iweb_description, iweb_att1path/att1name = 'Spec Sheet' PDF under /images/pdf/, iweb_img1path image, iwis_webcat category, iwis_spec1..20value usually empty). Spec sheet PDF is linked as href to /images/pdf/<name>.pdf. Many items share one family PDF (e.g. 'ALS - Zip-It - W.pdf').",
+  "pitfalls": [
+    "/Category/Items/<n> and /Category/Index/<n> are listings, never products (old samples were these).",
+    "State is in an entity-encoded data-details attribute with iitm_/iweb_ keys: site_survey's id/spec regex does not read it, so survey classifies these as 'other' (0 product pages).",
+    "Specs fields mostly blank; spec sheet PDF is the only spec source; 'J' suffix = jar pack variant of same item.",
+    "No JSON-LD, no sitemap.",
+    "Server-side search /Search is disallowed."
+  ]
+}

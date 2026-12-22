@@ -1,0 +1,109 @@
+{
+  "site": "https://www.atkore.com",
+  "learned": "2026-12-11 sample. Verified public catalog rows in Adjustable Horizontal Splice Plates, Stainless Steel Rigid Conduit Nipples Type 316 and Die Cast Lock Nuts.",
+  "navigation": {
+    "start": [
+      "https://www.atkore.com/products"
+    ],
+    "instructions": "Follow the published family links. Wait for Catalog Number rows. Set Rows per page to All when that option is available, then capture the rendered HTML."
+  },
+  "variants": [
+    {
+      "name": "Atkore React family table",
+      "match": {
+        "url": "/products/(cable-tray-systems|conduit-and-cable-fittings)/",
+        "css": "h2.product-family-title"
+      },
+      "fields": {
+        "name": {
+          "instructions": "Read the family title beneath the category banner.",
+          "steps": [
+            {
+              "do": "read",
+              "css": "h2.product-family-title"
+            }
+          ]
+        },
+        "sku": {
+          "instructions": "Read the exact child code before the separator in each Catalog Number tooltip. The visible asterisk is a footnote mark.",
+          "steps": [
+            {
+              "do": "read",
+              "css": ".rdt_TableRow [data-column-id='1'] pre p[title]",
+              "attr": "title",
+              "extract": "^([^ ]+) - ",
+              "all": true
+            }
+          ]
+        },
+        "child_description": {
+          "instructions": "Read each child description after its catalog code and separator in the Catalog Number tooltip.",
+          "steps": [
+            {
+              "do": "read",
+              "css": ".rdt_TableRow [data-column-id='1'] pre p[title]",
+              "attr": "title",
+              "extract": "^[^ ]+ - (.+)$",
+              "all": true
+            }
+          ]
+        },
+        "specs": {
+          "instructions": "Read each complete product row to retain the part number and technical values. The Actions column is a control, not a specification.",
+          "steps": [
+            {
+              "do": "read",
+              "css": ".rdt_TableRow",
+              "all": true
+            }
+          ]
+        },
+        "image": {
+          "instructions": "Record the main family image. It is not an exact child photo.",
+          "steps": [
+            {
+              "do": "read",
+              "css": "img#main-img-0",
+              "attr": "src"
+            }
+          ]
+        },
+        "spec_sheet": {
+          "instructions": "Record a direct Master Spec link only if a SKU row exposes an href. A disabled button is not a sheet link. Keep family catalogs under catalog.",
+          "steps": [
+            {
+              "do": "read",
+              "css": ".rdt_TableRow a.dropdown-item[href]",
+              "text": "Master Spec",
+              "attr": "href",
+              "all": true,
+              "optional": true
+            }
+          ]
+        },
+        "catalog": {
+          "instructions": "Record links whose labels identify catalogs in the family Downloads area.",
+          "steps": [
+            {
+              "do": "read",
+              "css": ".downloads-specifications a[href]",
+              "text": "Catalog",
+              "attr": "href",
+              "all": true,
+              "optional": true
+            }
+          ]
+        },
+        "category": {
+          "instructions": "Read the product category from the banner H1.",
+          "steps": [
+            {
+              "do": "read",
+              "css": "h1.card-title"
+            }
+          ]
+        }
+      }
+    }
+  ]
+}

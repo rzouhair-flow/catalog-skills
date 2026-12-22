@@ -1,0 +1,420 @@
+{
+  "site": "https://www.currentlighting.com",
+  "learned": "2026-12-10, current icm agent (lighting-icm-2026-12-10), rung-2 browser captures of 40 series pages (38 survey sample + A2LED 212796 + NX Room Controller 6338621) and the LiteBox family landing; pages listed in learned.txt",
+  "navigation": {
+    "start": [
+      "https://www.currentlighting.com/sitemap.xml"
+    ],
+    "product_links": {
+      "do": "read",
+      "css": "a[href^='https://www.currentlighting.com/']",
+      "attr": "href",
+      "all": true
+    },
+    "instructions": "robots.txt -> /sitemap.xml (Drupal simple_sitemap, one page, 1,039 URLs, rendered as an HTML table by XSL in the browser: read the table links). Product (series) pages = /<slug>/<numeric id>, either under /indoor-lighting/, /outdoor-lighting/, /indoor-outdoor-lighting/ or at the root (controls, drivers, surge protectors): 801. Skip /node/<id>, /inspiration/, /newsroom/, /markets/, /resources/, brand landings (/prescolite ...), category landings (/indoor-lighting/downlighting) and *-family landing pages (they link series pages already in the sitemap). Rung 1 is 403: browser only.",
+    "not_products": [
+      "/node/",
+      "/inspiration/",
+      "/newsroom/",
+      "/markets/",
+      "/resources/",
+      "/document-library",
+      "/products/product-category-filter/",
+      "-family"
+    ]
+  },
+  "not_published": {
+    "manual": "no user-manual type; installation manuals only",
+    "lifecycle": "no discontinued/lifecycle marker on 0/38 pages",
+    "etim": "no ETIM code on 0/38 pages",
+    "orderable_sku": "no SKU pages; ordering grids only in spec sheet PDFs"
+  },
+  "variants": [
+    {
+      "name": "series_with_photometry",
+      "match": {
+        "css": "#photometry-body"
+      },
+      "children_kind": "configurable",
+      "fields": {
+        "name": {
+          "steps": [
+            {
+              "do": "read",
+              "css": "h1 span.field--name-field-main-title"
+            }
+          ],
+          "instructions": "Page heading (h1, class product-family-txt-title) has two lines: brand (e.g. 'PRESCOLITE') then the product/series name (e.g. 'D2LED', 'Gem® Performance Bollards'). Take the second line only.",
+          "pitfalls": [
+            "reading the whole h1 gives 'PRESCOLITE \\n D2LED': keep the main-title span",
+            "JSON-LD Product.name = brand + name and is missing on ~9/38 pages (controls, drivers)"
+          ]
+        },
+        "brand": {
+          "steps": [
+            {
+              "do": "read",
+              "css": "h1 div.field--name-field-brand"
+            }
+          ],
+          "instructions": "First line of the h1 heading, upper case: PRESCOLITE, KIM LIGHTING, BEACON, ARCHITECTURAL AREA LIGHTING, EXO, LITECONTROL, LIFESHIELD, DUAL-LITE, COMPASS, COLUMBIA, KURT VERSEN, NX LIGHTING CONTROLS, THOMAS RESEARCH PRODUCTS."
+        },
+        "sku": {
+          "steps": [
+            {
+              "do": "read",
+              "css": "h1 span.field--name-field-main-title",
+              "extract": "(?-i:(?:^(?=[A-Z0-9][A-Z0-9./+-]{2,}(?:\\s|$))|.*\\s(?=[A-Z0-9][A-Z0-9./+-]{2,}$)|.*\\((?=[A-Z0-9][A-Z0-9./+-]{2,}\\))|^(?=[A-Z]{2}$)|(?:^|.*\\s)(?=[A-Z0-9][A-Z0-9./+-]+\\s+Series$))(?!OEM(?:\\s|$))([A-Z0-9][A-Z0-9./+-]+))"
+            }
+          ],
+          "instructions": "No SKU-level pages exist: each URL /<slug>/<numeric id> is a series page. The series code is the h1 second line when it is a code (D2LED, LFCR-6RD-N, RSA-K, LED40W, CSWEU2LED). When it is a marketing name ('Slide - Post Top', 'Gem® Performance Bollards') there is no code on the page: record 'not published on page' and point to the spec sheet ordering grid (needs_file). Replay keeps only a code-like first or last token of the heading (D2LED, 3L-W-D, LFR-4RW, RBD, LED40W-LT); headings with no such token (\"Dynamo Series\", \"Gem® Performance Bollards\") give no sku: not published on the page. sku_kind series: value = the series code the heading prints (case-sensitive upper-case token); none printed (\"Dynamo Series\", \"NX Passive Infrared Digital LightHAWK® Wall Switch Sensor\") = not published.",
+          "verify": "equals the h1 main-title text; never the trailing URL number (Drupal node id)",
+          "pitfalls": [
+            "URL number (212870) is a node id",
+            "photometry 'Product Name' values are IES file names, not SKUs",
+            "marketing headings ('Dynamo Series', 'NX ... Wall Switch Sensor', 'OEM Controls & Components') give no sku: the words Dynamo, Sensor, OEM are not codes; orderable part numbers are only in the spec-sheet PDF ordering grid (record spec_sheet link, sku needs_file)",
+            "codes also appear as '(NXOFM2)' in the heading, as '<CODE> Series' (LE, TRF, NXP2, DYNC), as a bare 2-letter heading (CE, CS, PG) or with '+' (PLD10+) (lighting 2026-12-13)"
+          ],
+          "not_available_when": "h1 name is a marketing name (about half the luminaire series)",
+          "sku_kind": "series"
+        },
+        "description": {
+          "steps": [
+            {
+              "do": "read",
+              "css": "meta[name='description']",
+              "attr": "content"
+            }
+          ],
+          "instructions": "Intro sentence under the heading (also meta description and JSON-LD Product.description)."
+        },
+        "category": {
+          "steps": [
+            {
+              "do": "read",
+              "css": "script[type='application/ld+json']",
+              "text": "BreadcrumbList",
+              "attr": "text",
+              "extract": "\"position\":\\s*2,\\s*\"name\":\\s*\"((?:indoor|outdoor|indoor-outdoor)-lighting)\""
+            }
+          ],
+          "instructions": "No visible breadcrumb. JSON-LD BreadcrumbList position 2 is the top section: indoor-lighting, outdoor-lighting or indoor-outdoor-lighting. Root-level pages (controls, drivers, surge protectors) have the product slug there instead: category = the brand line (e.g. NX LIGHTING CONTROLS, THOMAS RESEARCH PRODUCTS).",
+          "pitfalls": [
+            "position 3 is the URL slug and position 4 the node id: not categories",
+            "root-level pages put the URL slug at position 2: only indoor-lighting / outdoor-lighting / indoor-outdoor-lighting are categories"
+          ],
+          "not_available_when": "root-level /<slug>/<id> pages (no section in the URL)"
+        },
+        "image": {
+          "steps": [
+            {
+              "do": "read",
+              "css": "a[href*='/site/prodimage1200/']",
+              "attr": "href",
+              "all": true
+            }
+          ],
+          "instructions": "Photo gallery at the top beside the heading; each slide links a 1200 px image on cdn.currentlighting.com/site/prodimage1200/. First = main image. Record URLs only.",
+          "pitfalls": [
+            "the same slides repeat (carousel clones): de-duplicate",
+            "/site/icons/ images are badges, not product photos"
+          ]
+        },
+        "specs": {
+          "steps": [
+            {
+              "do": "read",
+              "css": "div.product-grid",
+              "all": true
+            }
+          ],
+          "instructions": "Section 'Specifications' (h2) below 'Features & Benefits': two columns of label/value rows (Aperture, Lumen Range, CCT, CRI, Wattage Range, Certifications, Ratings, Warranty...). Each row is div.product-grid with div.field__label + value div.",
+          "pitfalls": [
+            "the Specifications block is printed twice in the HTML (desktop/print): de-duplicate rows",
+            "multi-value cells are comma or ';' separated ('New Construction;Remodel')",
+            "each row reads as \"<label> <value>\" (div.field__label then value div): split at the label; `pairs` needs a browser DOM, so html-only replay reads whole rows"
+          ]
+        },
+        "spec_sheet": {
+          "steps": [
+            {
+              "do": "read",
+              "css": ".spec_anchorLink a[href*='/site/specsheet/']",
+              "attr": "href",
+              "all": true
+            }
+          ],
+          "instructions": "Section 'Product Documents' (anchor #documents, also the 'SPEC SHEET' button), accordion panel 'Spec Sheets': rows 'Title | size | date'; take every link on cdn.currentlighting.com/site/specsheet/. Several sheets per series (e.g. D2LED WW / Open / Lens).",
+          "not_available_when": "service items (CX Single Panel Phone Startup) have no Spec Sheets panel"
+        },
+        "installation": {
+          "steps": [
+            {
+              "do": "read",
+              "css": ".spec_anchorLink a[href*='/site/installationmanuals/']",
+              "attr": "href",
+              "all": true
+            }
+          ],
+          "instructions": "Panel 'Technical Documents' in 'Product Documents': installation manuals on /site/installationmanuals/ (accessory manuals like 'FMR- Flush Mount Ring' are listed too)."
+        },
+        "catalog": {
+          "steps": [
+            {
+              "do": "read",
+              "css": ".spec_anchorLink a[href*='/site/brochure/'], .spec_anchorLink a[href*='/site/sellsheet/'], .spec_anchorLink a[href*='/site/literature/']",
+              "attr": "href",
+              "all": true
+            }
+          ],
+          "instructions": "Panels 'Brochures / Catalogs' (/site/brochure/) and 'Sell Sheets' (/site/sellsheet/) in 'Product Documents'.",
+          "not_available_when": "about 1 in 5 series has no brochure"
+        },
+        "drawing_cad": {
+          "steps": [
+            {
+              "do": "read",
+              "css": ".spec_anchorLink a[href*='/site/bim/']",
+              "attr": "href",
+              "all": true
+            }
+          ],
+          "instructions": "Panel 'Design / BIM Files / 3D Models': Revit .rfa links on cdn.currentlighting.com/raw/upload/site/bim/.",
+          "not_available_when": "controls, drivers, accessories"
+        },
+        "certificate": {
+          "steps": [
+            {
+              "do": "read",
+              "css": ".spec_anchorLink a[href*='/site/warranty/']",
+              "attr": "href",
+              "all": true
+            }
+          ],
+          "instructions": "No certificate documents are published. Certifications are a spec row ('Certifications': cCSAus, BAA, TAA). This step reads the 'Warranties' panel (/site/warranty/) only so the link is kept: it is a brand warranty, never a certificate.",
+          "pitfalls": [
+            "warranty PDFs are shared by a whole brand: site furniture"
+          ]
+        },
+        "sds": {
+          "steps": [
+            {
+              "do": "read",
+              "css": ".spec_anchorLink a[href*='/site/msds/']",
+              "attr": "href",
+              "all": true
+            }
+          ],
+          "instructions": "Only battery/emergency products link an MSDS (/site/msds/).",
+          "not_available_when": "everything except batteries"
+        },
+        "children": {
+          "steps": [
+            {
+              "do": "read",
+              "css": "#photometry-body td[data-table-header='Product Name']",
+              "all": true
+            }
+          ],
+          "instructions": "Section 'Photometry(N)' under 'Product Documents': table Product Name | Color Temp | CRI | Lumens | LM/W | Watts | Dist. Type | Resources. All N rows are in the HTML (hidden until SHOW ALL). Each Product Name is a measured configuration with an 'IES File' link (cdn.currentlighting.com/raw/upload/site/ies/<name>.ies). These are photometric configurations, not orderable SKUs: keep as flagged children; orderable codes come from the spec sheet ordering grid.",
+          "verify": "row count equals N in the 'Photometry(N)' heading",
+          "pitfalls": [
+            "names can be compound IES file names (LFCR-6RD-H_LFCR-6D-MN-05L35K9-MD-DM1_LFCR-6RD-T-WD-S) or generic (compass_led, pgrseries)",
+            "'Related Products' cards are siblings/accessories"
+          ]
+        },
+        "ies": {
+          "steps": [
+            {
+              "do": "read",
+              "css": "#photometry-body a[href*='/site/ies/']",
+              "attr": "href",
+              "all": true
+            }
+          ],
+          "instructions": "'IES File' link in the Resources cell of each Photometry row (one per configuration)."
+        }
+      }
+    },
+    {
+      "name": "series_no_photometry",
+      "match": {
+        "css": "h1.product-family-txt-title"
+      },
+      "children_kind": null,
+      "fields": {
+        "name": {
+          "steps": [
+            {
+              "do": "read",
+              "css": "h1 span.field--name-field-main-title"
+            }
+          ],
+          "instructions": "Page heading (h1, class product-family-txt-title) has two lines: brand (e.g. 'PRESCOLITE') then the product/series name (e.g. 'D2LED', 'Gem® Performance Bollards'). Take the second line only.",
+          "pitfalls": [
+            "reading the whole h1 gives 'PRESCOLITE \\n D2LED': keep the main-title span",
+            "JSON-LD Product.name = brand + name and is missing on ~9/38 pages (controls, drivers)"
+          ]
+        },
+        "brand": {
+          "steps": [
+            {
+              "do": "read",
+              "css": "h1 div.field--name-field-brand"
+            }
+          ],
+          "instructions": "First line of the h1 heading, upper case: PRESCOLITE, KIM LIGHTING, BEACON, ARCHITECTURAL AREA LIGHTING, EXO, LITECONTROL, LIFESHIELD, DUAL-LITE, COMPASS, COLUMBIA, KURT VERSEN, NX LIGHTING CONTROLS, THOMAS RESEARCH PRODUCTS."
+        },
+        "sku": {
+          "steps": [
+            {
+              "do": "read",
+              "css": "h1 span.field--name-field-main-title",
+              "extract": "(?-i:(?:^(?=[A-Z0-9][A-Z0-9./+-]{2,}(?:\\s|$))|.*\\s(?=[A-Z0-9][A-Z0-9./+-]{2,}$)|.*\\((?=[A-Z0-9][A-Z0-9./+-]{2,}\\))|^(?=[A-Z]{2}$)|(?:^|.*\\s)(?=[A-Z0-9][A-Z0-9./+-]+\\s+Series$))(?!OEM(?:\\s|$))([A-Z0-9][A-Z0-9./+-]+))"
+            }
+          ],
+          "instructions": "No SKU-level pages exist: each URL /<slug>/<numeric id> is a series page. The series code is the h1 second line when it is a code (D2LED, LFCR-6RD-N, RSA-K, LED40W, CSWEU2LED). When it is a marketing name ('Slide - Post Top', 'Gem® Performance Bollards') there is no code on the page: record 'not published on page' and point to the spec sheet ordering grid (needs_file). Replay keeps only a code-like first or last token of the heading (D2LED, 3L-W-D, LFR-4RW, RBD, LED40W-LT); headings with no such token (\"Dynamo Series\", \"Gem® Performance Bollards\") give no sku: not published on the page. sku_kind series: value = the series code the heading prints (case-sensitive upper-case token); none printed (\"Dynamo Series\", \"NX Passive Infrared Digital LightHAWK® Wall Switch Sensor\") = not published.",
+          "verify": "equals the h1 main-title text; never the trailing URL number (Drupal node id)",
+          "pitfalls": [
+            "URL number (212870) is a node id",
+            "photometry 'Product Name' values are IES file names, not SKUs",
+            "marketing headings ('Dynamo Series', 'NX ... Wall Switch Sensor', 'OEM Controls & Components') give no sku: the words Dynamo, Sensor, OEM are not codes; orderable part numbers are only in the spec-sheet PDF ordering grid (record spec_sheet link, sku needs_file)",
+            "codes also appear as '(NXOFM2)' in the heading, as '<CODE> Series' (LE, TRF, NXP2, DYNC), as a bare 2-letter heading (CE, CS, PG) or with '+' (PLD10+) (lighting 2026-12-13)"
+          ],
+          "not_available_when": "h1 name is a marketing name (about half the luminaire series)",
+          "sku_kind": "series"
+        },
+        "description": {
+          "steps": [
+            {
+              "do": "read",
+              "css": "meta[name='description']",
+              "attr": "content"
+            }
+          ],
+          "instructions": "Intro sentence under the heading (also meta description and JSON-LD Product.description)."
+        },
+        "category": {
+          "steps": [
+            {
+              "do": "read",
+              "css": "script[type='application/ld+json']",
+              "text": "BreadcrumbList",
+              "attr": "text",
+              "extract": "\"position\":\\s*2,\\s*\"name\":\\s*\"((?:indoor|outdoor|indoor-outdoor)-lighting)\""
+            }
+          ],
+          "instructions": "No visible breadcrumb. JSON-LD BreadcrumbList position 2 is the top section: indoor-lighting, outdoor-lighting or indoor-outdoor-lighting. Root-level pages (controls, drivers, surge protectors) have the product slug there instead: category = the brand line (e.g. NX LIGHTING CONTROLS, THOMAS RESEARCH PRODUCTS).",
+          "pitfalls": [
+            "position 3 is the URL slug and position 4 the node id: not categories",
+            "root-level pages put the URL slug at position 2: only indoor-lighting / outdoor-lighting / indoor-outdoor-lighting are categories"
+          ],
+          "not_available_when": "root-level /<slug>/<id> pages (no section in the URL)"
+        },
+        "image": {
+          "steps": [
+            {
+              "do": "read",
+              "css": "a[href*='/site/prodimage1200/']",
+              "attr": "href",
+              "all": true
+            }
+          ],
+          "instructions": "Photo gallery at the top beside the heading; each slide links a 1200 px image on cdn.currentlighting.com/site/prodimage1200/. First = main image. Record URLs only.",
+          "pitfalls": [
+            "the same slides repeat (carousel clones): de-duplicate",
+            "/site/icons/ images are badges, not product photos"
+          ]
+        },
+        "specs": {
+          "steps": [
+            {
+              "do": "read",
+              "css": "div.product-grid",
+              "all": true
+            }
+          ],
+          "instructions": "Section 'Specifications' (h2) below 'Features & Benefits': two columns of label/value rows (Aperture, Lumen Range, CCT, CRI, Wattage Range, Certifications, Ratings, Warranty...). Each row is div.product-grid with div.field__label + value div.",
+          "pitfalls": [
+            "the Specifications block is printed twice in the HTML (desktop/print): de-duplicate rows",
+            "multi-value cells are comma or ';' separated ('New Construction;Remodel')",
+            "each row reads as \"<label> <value>\" (div.field__label then value div): split at the label; `pairs` needs a browser DOM, so html-only replay reads whole rows"
+          ]
+        },
+        "spec_sheet": {
+          "steps": [
+            {
+              "do": "read",
+              "css": ".spec_anchorLink a[href*='/site/specsheet/']",
+              "attr": "href",
+              "all": true
+            }
+          ],
+          "instructions": "Section 'Product Documents' (anchor #documents, also the 'SPEC SHEET' button), accordion panel 'Spec Sheets': rows 'Title | size | date'; take every link on cdn.currentlighting.com/site/specsheet/. Several sheets per series (e.g. D2LED WW / Open / Lens).",
+          "not_available_when": "service items (CX Single Panel Phone Startup) have no Spec Sheets panel"
+        },
+        "installation": {
+          "steps": [
+            {
+              "do": "read",
+              "css": ".spec_anchorLink a[href*='/site/installationmanuals/']",
+              "attr": "href",
+              "all": true
+            }
+          ],
+          "instructions": "Panel 'Technical Documents' in 'Product Documents': installation manuals on /site/installationmanuals/ (accessory manuals like 'FMR- Flush Mount Ring' are listed too)."
+        },
+        "catalog": {
+          "steps": [
+            {
+              "do": "read",
+              "css": ".spec_anchorLink a[href*='/site/brochure/'], .spec_anchorLink a[href*='/site/sellsheet/'], .spec_anchorLink a[href*='/site/literature/']",
+              "attr": "href",
+              "all": true
+            }
+          ],
+          "instructions": "Panels 'Brochures / Catalogs' (/site/brochure/) and 'Sell Sheets' (/site/sellsheet/) in 'Product Documents'.",
+          "not_available_when": "about 1 in 5 series has no brochure"
+        },
+        "drawing_cad": {
+          "steps": [
+            {
+              "do": "read",
+              "css": ".spec_anchorLink a[href*='/site/bim/']",
+              "attr": "href",
+              "all": true
+            }
+          ],
+          "instructions": "Panel 'Design / BIM Files / 3D Models': Revit .rfa links on cdn.currentlighting.com/raw/upload/site/bim/.",
+          "not_available_when": "controls, drivers, accessories"
+        },
+        "certificate": {
+          "steps": [
+            {
+              "do": "read",
+              "css": ".spec_anchorLink a[href*='/site/warranty/']",
+              "attr": "href",
+              "all": true
+            }
+          ],
+          "instructions": "No certificate documents are published. Certifications are a spec row ('Certifications': cCSAus, BAA, TAA). This step reads the 'Warranties' panel (/site/warranty/) only so the link is kept: it is a brand warranty, never a certificate.",
+          "pitfalls": [
+            "warranty PDFs are shared by a whole brand: site furniture"
+          ]
+        },
+        "sds": {
+          "steps": [
+            {
+              "do": "read",
+              "css": ".spec_anchorLink a[href*='/site/msds/']",
+              "attr": "href",
+              "all": true
+            }
+          ],
+          "instructions": "Only battery/emergency products link an MSDS (/site/msds/).",
+          "not_available_when": "everything except batteries"
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,1 @@
+pass 18622 urls (sitemap-products.xml 18,623 locs -> 18,622 URL keys: 1 case duplicate 16r34-bW, 6 URLs with spaces encoded %20; sitemap.xml 3,326 pages of which 1,260 /products/ listing pages; listing vs sitemap compare and site search not done: Coveo JS listings, fixed proxy browser cannot reach leviton.com)

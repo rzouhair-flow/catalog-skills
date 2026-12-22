@@ -1,0 +1,146 @@
+{
+ "report": {
+  "site": "https://www.techlight.com",
+  "pages": 3,
+  "unmatched_pages": [],
+  "variants": {
+   "pole-bracket-detail": {
+    "pages": 3,
+    "fields": {
+     "sku": "3/3",
+     "name": "3/3",
+     "image": "3/3",
+     "spec_sheet": "2/3"
+    }
+   }
+  },
+  "failing": {
+   "pole-bracket-detail.spec_sheet": [
+    {
+     "page": "https://www.techlight.com/specpage.asp?msi=1514&amenu=1335",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    }
+   ]
+  },
+  "missing_instructions": [],
+  "html_only": true,
+  "page_and_robots_requests": 0,
+  "stopped": "",
+  "unattempted": 0,
+  "families": {},
+  "parts_with_parent": 0,
+  "spec_sources": {
+   "linked_spec_sheet_unproven": 2,
+   "none": 1
+  }
+ },
+ "results": [
+  {
+   "url": "https://www.techlight.com/specpage.asp?msi=1539&amenu=1335",
+   "variant": "pole-bracket-detail",
+   "children_kind": null,
+   "fields": {
+    "sku": [
+     "WWPM-T"
+    ],
+    "name": [
+     "Wall/Wood Pole Tenon Mount Adaptor"
+    ],
+    "image": [
+     "https://www.techlight.com/pictures/TL~WWPM-T~ss.jpg"
+    ],
+    "spec_sheet": [
+     "https://www.techlight.com/pdf/TL~WWPM-T~Spec.pdf"
+    ]
+   },
+   "trace": {
+    "sku": [
+     "read ok"
+    ],
+    "name": [
+     "read ok"
+    ],
+    "image": [
+     "read ok"
+    ],
+    "spec_sheet": [
+     "read ok"
+    ]
+   },
+   "spec_source": {
+    "source": "linked_spec_sheet_unproven",
+    "url": "https://www.techlight.com/pdf/TL~WWPM-T~Spec.pdf"
+   }
+  },
+  {
+   "url": "https://www.techlight.com/specpage.asp?msi=1515&amenu=1335",
+   "variant": "pole-bracket-detail",
+   "children_kind": null,
+   "fields": {
+    "sku": [
+     "BH"
+    ],
+    "name": [
+     "Round Curved Bull Horns"
+    ],
+    "image": [
+     "https://www.techlight.com/pictures/TL~BH~ss.jpg"
+    ],
+    "spec_sheet": [
+     "https://www.techlight.com/pdf/TL~BH~Spec.pdf"
+    ]
+   },
+   "trace": {
+    "sku": [
+     "read ok"
+    ],
+    "name": [
+     "read ok"
+    ],
+    "image": [
+     "read ok"
+    ],
+    "spec_sheet": [
+     "read ok"
+    ]
+   },
+   "spec_source": {
+    "source": "linked_spec_sheet_unproven",
+    "url": "https://www.techlight.com/pdf/TL~BH~Spec.pdf"
+   }
+  },
+  {
+   "url": "https://www.techlight.com/specpage.asp?msi=1514&amenu=1335",
+   "variant": "pole-bracket-detail",
+   "children_kind": null,
+   "fields": {
+    "sku": [
+     "B15"
+    ],
+    "name": [
+     "Adjustable Trunnion Mount"
+    ],
+    "image": [
+     "https://www.techlight.com/pictures/TL~B15~ss.jpg"
+    ],
+    "spec_sheet": []
+   },
+   "trace": {
+    "sku": [
+     "read ok"
+    ],
+    "name": [
+     "read ok"
+    ],
+    "image": [
+     "read ok"
+    ],
+    "spec_sheet": [
+     "read FAIL no matching HTML value"
+    ]
+   }
+  }
+ ]
+}

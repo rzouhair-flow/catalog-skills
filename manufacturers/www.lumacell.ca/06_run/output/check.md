@@ -1,0 +1,1 @@
+pass 115/115 (lead alone on fixed proxy, coordinator split: p5 took www.ready-lite.ca; batches 000-004, tabs 2 -> 3 -> 5 -> 6, fetch, 2 s gap, tier open; 115 x 200, 0 soft 404, 0 blocks; sku 115, name 115, description 115, image 115, spec 115, install 88, catalog 19, IES 49, cert 0 (not published as documents), ETIM 0 (not published); discontinued 6; dupcheck GATE PASS)

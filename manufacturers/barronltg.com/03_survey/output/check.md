@@ -1,0 +1,2 @@
+pass flagged: sku series (JSON-LD mpn = series code, e.g. FPR4/TRITONLED/SSF-LE, differs per page; orderable part numbers = children #skus 45/47)
+blind browser check skipped (rung 1 host); site_survey check on 20 unseen: 19 fetched (1 = site's own Forbidden page, id=582), sku/name/category/image/specs/spec_sheet 19/19, children 18/19, drawing_cad 8/19, catalog 11/19, manual 5/19, installation 0/19. fetch_failures 403 = restricted pages (G3), not a block.

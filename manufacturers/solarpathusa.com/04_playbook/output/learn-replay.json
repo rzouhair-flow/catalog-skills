@@ -1,0 +1,140 @@
+{
+ "report": {
+  "site": "https://solarpathusa.com",
+  "pages": 3,
+  "unmatched_pages": [],
+  "variants": {
+   "category": {
+    "pages": 3,
+    "fields": {
+     "name": "3/3",
+     "children": "0/3",
+     "spec_sheet": "0/3"
+    }
+   }
+  },
+  "failing": {
+   "category.children": [
+    {
+     "page": "https://solarpathusa.com/products/bollards/",
+     "trace": [
+      "read FAIL requires browser DOM"
+     ]
+    },
+    {
+     "page": "https://solarpathusa.com/products/solar-street-light/",
+     "trace": [
+      "read FAIL requires browser DOM"
+     ]
+    },
+    {
+     "page": "https://solarpathusa.com/products/all-in-one-solar-light/",
+     "trace": [
+      "read FAIL requires browser DOM"
+     ]
+    }
+   ],
+   "category.spec_sheet": [
+    {
+     "page": "https://solarpathusa.com/products/bollards/",
+     "trace": [
+      "read FAIL requires browser DOM"
+     ]
+    },
+    {
+     "page": "https://solarpathusa.com/products/solar-street-light/",
+     "trace": [
+      "read FAIL requires browser DOM"
+     ]
+    },
+    {
+     "page": "https://solarpathusa.com/products/all-in-one-solar-light/",
+     "trace": [
+      "read FAIL requires browser DOM"
+     ]
+    }
+   ]
+  },
+  "missing_instructions": [],
+  "html_only": true,
+  "page_and_robots_requests": 4,
+  "stopped": "",
+  "unattempted": 0,
+  "families": {},
+  "parts_with_parent": 0,
+  "spec_sources": {
+   "none": 3
+  }
+ },
+ "results": [
+  {
+   "url": "https://solarpathusa.com/products/bollards/",
+   "variant": "category",
+   "children_kind": "listed",
+   "fields": {
+    "name": [
+     "Solar Bollards: Pathway & Perimeter Illumination"
+    ],
+    "children": [],
+    "spec_sheet": []
+   },
+   "trace": {
+    "name": [
+     "read ok"
+    ],
+    "children": [
+     "read FAIL requires browser DOM"
+    ],
+    "spec_sheet": [
+     "read FAIL requires browser DOM"
+    ]
+   }
+  },
+  {
+   "url": "https://solarpathusa.com/products/solar-street-light/",
+   "variant": "category",
+   "children_kind": "listed",
+   "fields": {
+    "name": [
+     "Solar Street Lights: Commercial Solar Lighting"
+    ],
+    "children": [],
+    "spec_sheet": []
+   },
+   "trace": {
+    "name": [
+     "read ok"
+    ],
+    "children": [
+     "read FAIL requires browser DOM"
+    ],
+    "spec_sheet": [
+     "read FAIL requires browser DOM"
+    ]
+   }
+  },
+  {
+   "url": "https://solarpathusa.com/products/all-in-one-solar-light/",
+   "variant": "category",
+   "children_kind": "listed",
+   "fields": {
+    "name": [
+     "All-In-One Solar Lights: Integrated Commercial Fixtures"
+    ],
+    "children": [],
+    "spec_sheet": []
+   },
+   "trace": {
+    "name": [
+     "read ok"
+    ],
+    "children": [
+     "read FAIL requires browser DOM"
+    ],
+    "spec_sheet": [
+     "read FAIL requires browser DOM"
+    ]
+   }
+  }
+ ]
+}

@@ -1,0 +1,743 @@
+{
+ "report": {
+  "site": "https://www.engproducts.com",
+  "pages": 8,
+  "unmatched_pages": [],
+  "variants": {
+   "product": {
+    "pages": 6,
+    "fields": {
+     "sku": "6/6",
+     "name": "6/6",
+     "category": "6/6",
+     "image": "6/6",
+     "description": "6/6",
+     "specs": "1/6",
+     "spec_sheet": "6/6",
+     "installation": "2/6",
+     "certificate": "1/6",
+     "certifications": "5/6",
+     "drawing_cad": "1/6"
+    }
+   },
+   "category": {
+    "pages": 2,
+    "fields": {
+     "name": "2/2",
+     "category": "2/2",
+     "children": "1/2",
+     "description": "0/2"
+    }
+   }
+  },
+  "failing": {
+   "product.installation": [
+    {
+     "page": "https://www.engproducts.com/products/lighting/temporary-lighting/temporary-led-lighting/tiger-xl-temporary-led-luminaire",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    },
+    {
+     "page": "https://www.engproducts.com/products/splice-kits-and-heat-shrink-tubing/heat-shrink-tubing/heat-shrink-torch/heat-shrink-torch",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    },
+    {
+     "page": "https://www.engproducts.com/products/splice-kits-and-heat-shrink-tubing/heat-shrink-tubing/bulk-thick-wall-heat-shrink-tubing/1-awg-3-0-awg-bulk-thick-wall-heat-shrink-tubing",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    }
+   ],
+   "product.certificate": [
+    {
+     "page": "https://www.engproducts.com/products/lighting/temporary-lighting/temporary-led-lighting/tiger-xl-temporary-led-luminaire",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    },
+    {
+     "page": "https://www.engproducts.com/products/splice-kits-and-heat-shrink-tubing/heat-shrink-tubing/heat-shrink-torch/heat-shrink-torch",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    },
+    {
+     "page": "https://www.engproducts.com/products/splice-kits-and-heat-shrink-tubing/heat-shrink-tubing/bulk-thick-wall-heat-shrink-tubing/1-awg-3-0-awg-bulk-thick-wall-heat-shrink-tubing",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    }
+   ],
+   "product.specs": [
+    {
+     "page": "https://www.engproducts.com/products/splice-kits-and-heat-shrink-tubing/heat-shrink-tubing/heat-shrink-torch/heat-shrink-torch",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    },
+    {
+     "page": "https://www.engproducts.com/products/lighting/temporary-lighting/cordlights/deluxe-cordlights",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    },
+    {
+     "page": "https://www.engproducts.com/products/splice-kits-and-heat-shrink-tubing/heat-shrink-tubing/bulk-thick-wall-heat-shrink-tubing/1-awg-3-0-awg-bulk-thick-wall-heat-shrink-tubing",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    }
+   ],
+   "product.certifications": [
+    {
+     "page": "https://www.engproducts.com/products/splice-kits-and-heat-shrink-tubing/heat-shrink-tubing/heat-shrink-torch/heat-shrink-torch",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    }
+   ],
+   "product.drawing_cad": [
+    {
+     "page": "https://www.engproducts.com/products/splice-kits-and-heat-shrink-tubing/heat-shrink-tubing/heat-shrink-torch/heat-shrink-torch",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    },
+    {
+     "page": "https://www.engproducts.com/products/lighting/temporary-lighting/cordlights/deluxe-cordlights",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    },
+    {
+     "page": "https://www.engproducts.com/products/splice-kits-and-heat-shrink-tubing/heat-shrink-tubing/bulk-thick-wall-heat-shrink-tubing/1-awg-3-0-awg-bulk-thick-wall-heat-shrink-tubing",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    }
+   ],
+   "category.description": [
+    {
+     "page": "https://www.engproducts.com/products/lighting/temporary-lighting/temporary-led-lighting",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    },
+    {
+     "page": "https://www.engproducts.com/products/lighting/landscape-lighting/landscape-lightpost-0",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    }
+   ],
+   "category.children": [
+    {
+     "page": "https://www.engproducts.com/products/lighting/landscape-lighting/landscape-lightpost-0",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    }
+   ]
+  },
+  "missing_instructions": [],
+  "html_only": true,
+  "page_and_robots_requests": 0,
+  "stopped": "",
+  "unattempted": 0,
+  "families": {
+   "listed": 1
+  },
+  "parts_with_parent": 0,
+  "spec_sources": {
+   "linked_spec_sheet_unproven": 6,
+   "none": 2
+  }
+ },
+ "results": [
+  {
+   "url": "https://www.engproducts.com/products/lighting/temporary-lighting/temporary-led-lighting/tiger-xl-temporary-led-luminaire",
+   "variant": "product",
+   "children_kind": null,
+   "fields": {
+    "sku": [
+     "15738",
+     "15739",
+     "15748"
+    ],
+    "name": [
+     "TIGER XL Temporary LED Luminaire"
+    ],
+    "category": [
+     "Lighting",
+     "Temporary Lighting",
+     "Temporary LED Lighting"
+    ],
+    "image": [
+     "https://www.engproducts.com/sites/default/files/styles/larger/public/uploads/images/2025-08/15748%20Transparent%20background.png"
+    ],
+    "description": [
+     "Engineered Products Company’s (EPCO) TIGER XL Temporary LED Luminaires are a powerful, energy-efficient replacement for metal halide lamps (MHL) in construction and retrofit applications. Designed for large-scale job sites and renovation projects, the TIGER XL delivers either 15,000 lumens at 100 watts or 22,500 lumens at 150 watts. Providing 360-degree outward and downward illumination, these luminaires create a safer, brighter, and more productive work environment. With dual voltage capability (120V or 277V) and a 35-foot power and connectivity cord, the TIGER XL is built for flexibility, efficiency, and compliance with OSHA and NEC 2026 standards. ATTRIBUTES ETL listed for dual voltage operation (120V or 277V) for maximum flexibility. High lumen output: 15,000 lumens (100W) and 22,500 lumens (150W). Only P/N 15748 is IP66 rated and can be used in wet locations. 35-foot power and connectivity cord distributes higher lumen output across large job sites. P/Ns 15738 and 15748 include a 16/3 SJTW 35-cord P/N 15739 includes a 14/3 SJTW 35-foot power cord Linkable system: Power and suspend up to 4 luminaires on 120V circuits, or up to 7 luminaires on 277V circuits. Reduced labor: Fewer fixtures needed for broad area coverage. BENEFITS High-output LED lighting: 15,000–22,500 lumens of bright, white light. 360-degree distribution: Delivers full coverage outward and downward. Impact resistant: Continues to operate with no lumen loss if dropped. OSHA compliant: Meets OSHA Standard 1915.82(b)(1)(2)(3) with 10-foot candle minimum. NEC 2026 compliant: Meets Articles 410.62 (B)(C) and 410.64 (C). Energy savings: Uses far less energy than traditional metal halide lamps. No maintenance required: Maintenance-free design eliminates service costs. FEATURES Ready to use out of the box: No assembly required. Dual power configuration: Primary: 1-foot pre-stripped pigtail for hard-wiring into a 120V or 277V circuit. Secondary: 35-foot power and connectivity cord for linking multiple luminaires. Safe design: Eliminates receptacle-based connections, preventing accidental energizing of power tools on a 277V circuit. Quick installation: P/N 15748 includes a “Snap-Lock” hang hook to easily install on rebar, pipe, or framing, and folds flat for storage or transport. P/Ns 15738 and 15739 include a stainless steel carabiner. Durable construction: Rugged design withstands demanding job site conditions. Maintenance-free operation: Long-lasting LEDs with no bulb replacements required. Scalable lighting solution: Link up to 4 units at 120V or 7 units at 277V for large area coverage. TYPICAL APPLICATIONS New building construction: High-output job site lighting for large-scale projects. Renovation and retrofit projects: Reliable, compliant lighting for industrial and commercial spaces. Warehouses and mechanical rooms: Provides permanent or temporary high-bay LED lighting. Large-scale maintenance and storage areas: Bright, efficient illumination for improved worker safety. Event and temporary installations: Durable and linkable for large covered spaces."
+    ],
+    "specs": [
+     "TIGER XL Temporary LED Luminaire Specifications",
+     "Part Numbers 15738 15739 15748",
+     "Lumen Output 15,000 22,500 15,000",
+     "Operating Voltage Hardwire directly into 120 or 277-volt circuit",
+     "Amperes 0.88 @ 120V; 0.44 @ 277V 1.32 @ 120V; 0.66 @ 277V 0.88 @ 120V; 0.44 @ 277V",
+     "Lumens per Watt (lm/W) 100-Watts 150-Watts 100-Watts",
+     "Power Cord Type 16/3 SJTW Power Cord 14/3 SJTW Power Cord 16/3 SJTW Power Cord",
+     "Color Temperature 5000K",
+     "Color Index 80 (non-dimmable)",
+     "Total Connectivity Four (4) Luminaires - 120V circuit Seven (7) Luminaires - 277V circuit",
+     "Application Dry or Damp Environment Dry, Damp and Wet Location",
+     "Operating Temperature -4ºF (-20ºF) to 104ºF (40ºFC)",
+     "Cage Stainless Steel",
+     "Certification ETLus and RoHS compliant ETLus, RoHS Compliant and IP66 Rated",
+     "Warranty 5 Years at L 70",
+     "IES Files (See P/N for file in .ies format) Document 15738 TIGER XL 100-Watt Temporary LED Luminaire.pdf Document 15739 TIGER XL 150-Watt Temporary LED Luminaire.pdf Document 15748 TIGER XL IP66 100-Watt Temporary LED Luminaire.pdf",
+     "Image Image Image"
+    ],
+    "spec_sheet": [
+     "https://www.engproducts.com/sites/default/files/uploads/docs/2025-10/EPCO%20TIGER%20XL%20LED_New%20Logo%2010072025.pdf"
+    ],
+    "installation": [],
+    "certificate": [],
+    "certifications": [
+     "https://www.engproducts.com/product-certifications/etl",
+     "https://www.engproducts.com/product-certifications/ip66-rated",
+     "https://www.engproducts.com/product-certifications/rohs-compliant"
+    ],
+    "drawing_cad": [
+     "https://www.engproducts.com/sites/default/files/uploads/ies/2025-12/15738%20TIGER%20XL%20100-Watt%20Temporary%20LED%20Luminaire.ies",
+     "https://www.engproducts.com/sites/default/files/uploads/ies/2026-01/15738%20TIGER%20XL%20100-Watt%20Temporary%20LED%20Luminaire.pdf",
+     "https://www.engproducts.com/sites/default/files/uploads/ies/2026-01/15738.JPG",
+     "https://www.engproducts.com/sites/default/files/uploads/ies/2025-12/15739%20TIGER%20XL%20150-Watt%20Temporary%20LED%20Luminaire.IES",
+     "https://www.engproducts.com/sites/default/files/uploads/ies/2026-01/15739%20TIGER%20XL%20150-Watt%20Temporary%20LED%20Luminaire.pdf",
+     "https://www.engproducts.com/sites/default/files/uploads/ies/2026-01/15739.jpg",
+     "https://www.engproducts.com/sites/default/files/uploads/ies/2025-12/15748%20TIGER%20XL%20IP66%20100-Watt%20Temporary%20LED%20Luminaire.IES",
+     "https://www.engproducts.com/sites/default/files/uploads/ies/2026-01/15748%20TIGER%20XL%20IP66%20100-Watt%20Temporary%20LED%20Luminaire.pdf",
+     "https://www.engproducts.com/sites/default/files/uploads/ies/2026-01/15748.JPG"
+    ]
+   },
+   "trace": {
+    "sku": [
+     "read ok"
+    ],
+    "name": [
+     "read ok"
+    ],
+    "category": [
+     "read ok"
+    ],
+    "image": [
+     "read ok"
+    ],
+    "description": [
+     "read ok"
+    ],
+    "specs": [
+     "read ok"
+    ],
+    "spec_sheet": [
+     "read ok"
+    ],
+    "installation": [
+     "read FAIL no matching HTML value"
+    ],
+    "certificate": [
+     "read FAIL no matching HTML value"
+    ],
+    "certifications": [
+     "read ok"
+    ],
+    "drawing_cad": [
+     "read ok"
+    ]
+   },
+   "spec_source": {
+    "source": "linked_spec_sheet_unproven",
+    "url": "https://www.engproducts.com/sites/default/files/uploads/docs/2025-10/EPCO%20TIGER%20XL%20LED_New%20Logo%2010072025.pdf"
+   }
+  },
+  {
+   "url": "https://www.engproducts.com/products/splice-kits-and-heat-shrink-tubing/heat-shrink-tubing/heat-shrink-torch/heat-shrink-torch",
+   "variant": "product",
+   "children_kind": null,
+   "fields": {
+    "sku": [
+     "HST-T1"
+    ],
+    "name": [
+     "Heat Shrink Torch"
+    ],
+    "category": [
+     "Splice Kits and Heat Shrink Tubing",
+     "Heat Shrink Tubing"
+    ],
+    "image": [
+     "https://www.engproducts.com/sites/default/files/styles/larger/public/uploads/images/2025-05/Heat%20Shrink%20Torch_0.png"
+    ],
+    "description": [
+     "EPCO’s Heat Shrink Torch is specifically designed for shrinking Thick Wall Heat Shrink Tubing and is fully compatible with all EPCO Splice Kits. Its trigger-start ignition ensures quick, reliable operation, making it ideal for contractors and electricians working on commercial, industrial, and utility installations. The torch features a fully adjustable regulator valve and air inlet port, allowing precise flame control for consistent, professional results. It connects directly to a standard 14.1 lb propane tank (not included), providing portability and convenience for on-site or shop installations. FEATURES Trigger-Start Ignition – Starts quickly and easily for fast jobsite setup. Adjustable Flame Control – Fully adjustable regulator valve and air inlet port provide precise heat application. Compatible with EPCO Products – Works seamlessly with all Thick Wall Heat Shrink Tubing and EPCO Splice Kits. Propane-Powered – Connects directly to a standard 14.1 lb propane tank (tank not included) for portability. Durable & Reliable – Built for repeated use in commercial, industrial, and utility environments. Portable Design – Ideal for on-site, shop, or remote project installations."
+    ],
+    "specs": [],
+    "spec_sheet": [
+     "https://www.engproducts.com/sites/default/files/uploads/docs/2025-07/EPCO%20Splice%20Kits%20and%20Heat%20Shrink%20NEW%20LOGO.pdf"
+    ],
+    "installation": [],
+    "certificate": [],
+    "certifications": [],
+    "drawing_cad": []
+   },
+   "trace": {
+    "sku": [
+     "read ok"
+    ],
+    "name": [
+     "read ok"
+    ],
+    "category": [
+     "read ok"
+    ],
+    "image": [
+     "read ok"
+    ],
+    "description": [
+     "read ok"
+    ],
+    "specs": [
+     "read FAIL no matching HTML value"
+    ],
+    "spec_sheet": [
+     "read ok"
+    ],
+    "installation": [
+     "read FAIL no matching HTML value"
+    ],
+    "certificate": [
+     "read FAIL no matching HTML value"
+    ],
+    "certifications": [
+     "read FAIL no matching HTML value"
+    ],
+    "drawing_cad": [
+     "read FAIL no matching HTML value"
+    ]
+   },
+   "spec_source": {
+    "source": "linked_spec_sheet_unproven",
+    "url": "https://www.engproducts.com/sites/default/files/uploads/docs/2025-07/EPCO%20Splice%20Kits%20and%20Heat%20Shrink%20NEW%20LOGO.pdf"
+   }
+  },
+  {
+   "url": "https://www.engproducts.com/products/lighting/temporary-lighting/cordlights/deluxe-cordlights",
+   "variant": "product",
+   "children_kind": null,
+   "fields": {
+    "sku": [
+     "16010",
+     "16022",
+     "16023",
+     "16100",
+     "16110"
+    ],
+    "name": [
+     "Deluxe CordLights"
+    ],
+    "category": [
+     "Lighting",
+     "Temporary Lighting",
+     "CordLights"
+    ],
+    "image": [
+     "https://www.engproducts.com/sites/default/files/styles/larger/public/uploads/products/primary-images/epco-deluxe-cord-lights.png"
+    ],
+    "description": [
+     "The EPCO Deluxe CordLights are engineered for severe environments, offering a rugged and dependable solution for temporary construction lighting. Built to withstand dust, dirt, chemical vapors, salt spray, and other corrosive elements, these heavy-duty LED string lights are ideal for demanding indoor and outdoor jobsites. Constructed of 14/2 SJTW round cord with a 75°C (167°F) temperature rating, these temporary cord lights are UL Listed and compliant with OSHA standards, making them one of the most reliable choices for contractors, electricians, and industrial professionals. BENEFITS UL Listed (File #E190858) and complies with UL Standard 1088 for Temporary Lighting Strings. Meets all OSHA Standards for safe temporary jobsite lighting. Flame-class V-0 polypropylene bulb cages, compliant with UL 746C. Meets 2023 National Electrical Code (NEC) requirements: Article 590.4 (E)(F)(J). Suitable for indoor and outdoor use, even in harsh weather conditions. FEATURES Weather-resistant lamp sockets with rigid-mounted eyelets for quick hanging with hooks or wire. Heavy-duty bulb cage with secure closure clasp for easy bulb changes. Patented “snap-off, snap-on” fitting allows fast replacement if the safety cage is damaged (U.S. Patent No. D.439,697). Designed for use with A21 LED Lamps or A23 incandescent lamps (150W max). TYPICAL APPLICATIONS The EPCO Deluxe CordLights are engineered to provide rugged, OSHA-compliant temporary lighting across a wide range of construction and industrial projects. Their durable design, weather-resistant features, and UL compliance make them the go-to solution for contractors who need reliable jobsite string lighting in demanding environments. Common Uses Include: Commercial Construction Projects – Bright, reliable temporary LED cord lights for multi-floor builds, tenant improvements, and interior fit-outs. Industrial Facilities & Warehouses – Provides safe, high-performance lighting for large-scale operations, storage areas, and manufacturing spaces. Outdoor Jobsite Lighting – Built to withstand dust, dirt, chemical vapors, and salt spray, making them ideal for outdoor staging areas and active construction zones. Renovation and Retrofit Projects – Perfect for temporary lighting needs during upgrades or repairs where flexibility and quick installation are critical. Utility, Tunnel, and Infrastructure Work – Durable enough for tunnels, parking garages, and public works projects requiring long-lasting string lighting solutions. Electrical Contractor Installations – Simplifies temporary power and lighting setups with rigid-mounted eyelets, secure bulb cages, and fast lamp changes."
+    ],
+    "specs": [],
+    "spec_sheet": [
+     "https://www.engproducts.com/sites/default/files/uploads/docs/2026-01/EPCO%20Deluxe%20CordLights%20Data%20Sheet%20NEW%20LOGO.pdf"
+    ],
+    "installation": [
+     "https://www.engproducts.com/sites/default/files/uploads/docs/2025-08/EPCO%20Deluxe%20CordLights%20NEW%20LOGO.pdf"
+    ],
+    "certificate": [
+     "https://www.engproducts.com/sites/default/files/uploads/products/ul-compliance/EPCO-CordLights-UL-Compliance.pdf"
+    ],
+    "certifications": [
+     "https://www.engproducts.com/product-certifications/ul"
+    ],
+    "drawing_cad": []
+   },
+   "trace": {
+    "sku": [
+     "read ok"
+    ],
+    "name": [
+     "read ok"
+    ],
+    "category": [
+     "read ok"
+    ],
+    "image": [
+     "read ok"
+    ],
+    "description": [
+     "read ok"
+    ],
+    "specs": [
+     "read FAIL no matching HTML value"
+    ],
+    "spec_sheet": [
+     "read ok"
+    ],
+    "installation": [
+     "read ok"
+    ],
+    "certificate": [
+     "read ok"
+    ],
+    "certifications": [
+     "read ok"
+    ],
+    "drawing_cad": [
+     "read FAIL no matching HTML value"
+    ]
+   },
+   "spec_source": {
+    "source": "linked_spec_sheet_unproven",
+    "url": "https://www.engproducts.com/sites/default/files/uploads/docs/2026-01/EPCO%20Deluxe%20CordLights%20Data%20Sheet%20NEW%20LOGO.pdf"
+   }
+  },
+  {
+   "url": "https://www.engproducts.com/products/splice-kits-and-heat-shrink-tubing/heat-shrink-tubing/bulk-thick-wall-heat-shrink-tubing/1-awg-3-0-awg-bulk-thick-wall-heat-shrink-tubing",
+   "variant": "product",
+   "children_kind": null,
+   "fields": {
+    "sku": [
+     "E00-901-0__",
+     "E00-901-005",
+     "E00-901-006",
+     "E00-901-008",
+     "E00-901-009",
+     "E00-901-010",
+     "E00-901-012",
+     "E00-901-024",
+     "E00-901-036",
+     "E00-901-048"
+    ],
+    "name": [
+     "1/0 AWG / 3/0 AWG Bulk Thick Wall Heat Shrink Tubing"
+    ],
+    "category": [
+     "Splice Kits and Heat Shrink Tubing",
+     "Heat Shrink Tubing",
+     "Bulk Thick Wall Heat Shrink Tubing"
+    ],
+    "image": [
+     "https://www.engproducts.com/sites/default/files/styles/larger/public/2023-04/HST_1AWG_3_AWGBulk_ThickWallTubing.png"
+    ],
+    "description": [
+     "EPCO’s Bulk Thick Wall Heat Shrink Tubing delivers premium-quality insulation for electrical connections, providing the same durability, moisture resistance, and NEC compliance as our popular packaged Thick Wall HST. Designed for direct burial applications, this tubing protects large gauge wires in residential, commercial, and industrial installations. BENEFITS EPCO’s Bulk Thick Wall Heat Shrink Tubing delivers reliable, NEC-compliant insulation for large-gauge wires, providing labor savings, durability, and environmental protection in residential, commercial, and industrial applications. NEC Compliant & UL Listed – Meets safety standards for direct burial installations in the U.S., Canada, and international projects. Labor Savings – Easy to install over large cables, reducing labor time compared to multiple smaller tubing sizes. Customizable Lengths – Available in cut lengths from 4\" to 48\", allowing precise installation and reducing waste. Wide Cable Compatibility – Designed for 1/0 AWG to 3/0 AWG, accommodating high-current applications. Environmental Protection – Resistant to abrasion, corrosion, UV, fungi, and moisture, ensuring long-term performance. Cost-Efficient Bulk Option – Quoted per inch, allowing contractors to purchase exactly the length needed. Same Premium Quality as Packaged HST – Ensures consistent performance across all installations. FEATURES EPCO’s Bulk Thick Wall Heat Shrink Tubing is engineered for high-current wire protection, NEC compliance, and long-term environmental resistance in U.S., Canadian, and international installations. Direct Burial Rated & UL Listed – Ensures safe underground installations and NEC-compliant protection. Customizable Lengths – Available in 4\" to 48\" cut lengths, providing flexibility for precise installation. Wide Shrink Ratio – Designed to fit 1/0 AWG to 3/0 AWG, reducing the number of tubing sizes needed. Durable Material – Provides abrasion, corrosion, UV, fungi, and moisture resistance for long-lasting performance. Internal Adhesive & Sealant – Creates a moisture- and soil-resistant seal when heated. Labor-Saving Installation – Slides easily over large cables and shrinks efficiently, saving installation time. Premium Performance – Same high-quality material as EPCO’s packaged Thick Wall HST tubing. Bulk Ordering Efficiency – Quoted per inch for cost-effective, flexible purchasing. TYPICAL APPLICATIONS Underground Power Distribution – Provides a watertight, code-compliant seal for large-gauge feeder cable splices and terminations. Commercial & Industrial Electrical Systems – Used in panels, switchgear, and junction boxes for 1 AWG to 3/0 AWG conductors. Utility & Infrastructure Projects – Ideal for substations, vaults, transformers, and pole-mounted equipment. Renewable Energy Systems – Protects terminations in solar, wind, and energy storage installations from moisture and UV exposure. Outdoor Lighting & Control Systems – Ensures reliable insulation and sealing for parking lot lighting, streetlights, and security systems. Mining, Oil & Gas, and Harsh Environments – Withstands abrasion, corrosion, and extreme conditions for long-term performance."
+    ],
+    "specs": [],
+    "spec_sheet": [
+     "https://www.engproducts.com/sites/default/files/uploads/docs/2025-07/EPCO%20Splice%20Kits%20and%20Heat%20Shrink%20NEW%20LOGO_0.pdf"
+    ],
+    "installation": [],
+    "certificate": [],
+    "certifications": [
+     "https://www.engproducts.com/product-certifications/culus-listed"
+    ],
+    "drawing_cad": []
+   },
+   "trace": {
+    "sku": [
+     "read ok"
+    ],
+    "name": [
+     "read ok"
+    ],
+    "category": [
+     "read ok"
+    ],
+    "image": [
+     "read ok"
+    ],
+    "description": [
+     "read ok"
+    ],
+    "specs": [
+     "read FAIL no matching HTML value"
+    ],
+    "spec_sheet": [
+     "read ok"
+    ],
+    "installation": [
+     "read FAIL no matching HTML value"
+    ],
+    "certificate": [
+     "read FAIL no matching HTML value"
+    ],
+    "certifications": [
+     "read ok"
+    ],
+    "drawing_cad": [
+     "read FAIL no matching HTML value"
+    ]
+   },
+   "spec_source": {
+    "source": "linked_spec_sheet_unproven",
+    "url": "https://www.engproducts.com/sites/default/files/uploads/docs/2025-07/EPCO%20Splice%20Kits%20and%20Heat%20Shrink%20NEW%20LOGO_0.pdf"
+   }
+  },
+  {
+   "url": "https://www.engproducts.com/products/prefabricated-whips/fixture-whips/fixture-whips-die-cast-screw-connectors/solid-wire-3-8-die-cast-screw-fixture-whip",
+   "variant": "product",
+   "children_kind": null,
+   "fields": {
+    "sku": [
+     "EPW1263S",
+     "EPW1462S",
+     "EPW1463S",
+     "EPW1464S",
+     "EPW1662S",
+     "EPW1663S",
+     "EPW1664S",
+     "EPW1862S",
+     "EPW1863S",
+     "EPW1864S"
+    ],
+    "name": [
+     "Solid Wire - 3/8\" Die Cast Screw-In Fixture Whip"
+    ],
+    "category": [
+     "Prefabricated Whips",
+     "Fixture Whips",
+     "Fixture Whips With Die Cast Screw-In Connectors"
+    ],
+    "image": [
+     "https://www.engproducts.com/sites/default/files/styles/larger/public/uploads/products/primary-images/FixtureWhip_Solid_3%3A8.jpg"
+    ],
+    "description": [
+     "The EPCO Solid Wire – 3/8” Die Cast Screw-In Fixture Whip is a UL Listed, NEC-compliant solution designed for lighting connections in commercial, industrial, and institutional projects across the U.S. This pre-assembled fixture whip saves contractors time and labor compared to field-fabricated whips, providing a reliable, code-approved solution. Made in America using UL Listed or UL Recognized components, each fixture whip features solid THHN conductors that are pre-stripped 5/8” (.625”) and securely tied to prevent damage during handling and installation. Available in 30 per carton or 100 per extra-strong fiber drum, this product ensures streamlined ordering and job-site efficiency. Compliant with the 2026 National Electrical Code (NEC), including Articles 348.20(A)(2)(5), 348.22, 410.117(A)(B)(C), and 410.137(C), this fixture whip is ideal for use in 277V lighting applications such as LED luminaires, fluorescent fixtures, and other commercial lighting systems. BENEFITS UL Listed (File E87199): Ensures code compliance for lighting installations in all U.S. jurisdictions. Significant Labor Savings: Pre-assembled, pre-stripped whips eliminate field fabrication time, helping contractors complete jobs faster. NEC 2026 Code Compliant: Meets Articles 348.20(A)(2)(5), 348.22, 410.117(A)(B)(C), and 410.137(C) for safe and reliable electrical connections. Durable & Reliable: Solid THHN conductors and die cast screw-in connectors provide a long-lasting, secure connection for commercial and industrial applications. Flexible Packaging Options: Order 30 per carton or 100 in heavy-duty fiber drums to meet project needs. Quality – Built at EPCO’s Minnetonka, Minnesota facility ensuring dependable craftsmanship and consistent product quality. A product that's truly Made in America. FEATURES Solid THHN Conductors pre-stripped 5/8” (.625”) for fast terminations. Factory-Assembled Whips reduce installation errors and rework on job sites. Die Cast Screw-In Connectors for secure and easy junction box attachment. Available for 277V Lighting Applications, perfect for large-scale commercial projects. Manufactured Using UL Listed or Recognized Components for dependable quality. TYPICAL APPLICATIONS Commercial Lighting Installations – Offices, schools, retail stores, and warehouses. Industrial Facilities – Factories, manufacturing plants, and distribution centers. Institutional Projects – Hospitals, government buildings, and universities. LED and Fluorescent Fixture Connections – Ideal for connecting luminaires to junction boxes. New Construction and Retrofit Projects – Streamlines electrical rough-in work."
+    ],
+    "specs": [],
+    "spec_sheet": [
+     "https://www.engproducts.com/sites/default/files/uploads/docs/2025-09/EPCO%20Standard%20Fixture%20Whips%20NEW%20LOGO.pdf"
+    ],
+    "installation": [],
+    "certificate": [],
+    "certifications": [
+     "https://www.engproducts.com/product-certifications/made-america",
+     "https://www.engproducts.com/product-certifications/ul"
+    ],
+    "drawing_cad": []
+   },
+   "trace": {
+    "sku": [
+     "read ok"
+    ],
+    "name": [
+     "read ok"
+    ],
+    "category": [
+     "read ok"
+    ],
+    "image": [
+     "read ok"
+    ],
+    "description": [
+     "read ok"
+    ],
+    "specs": [
+     "read FAIL no matching HTML value"
+    ],
+    "spec_sheet": [
+     "read ok"
+    ],
+    "installation": [
+     "read FAIL no matching HTML value"
+    ],
+    "certificate": [
+     "read FAIL no matching HTML value"
+    ],
+    "certifications": [
+     "read ok"
+    ],
+    "drawing_cad": [
+     "read FAIL no matching HTML value"
+    ]
+   },
+   "spec_source": {
+    "source": "linked_spec_sheet_unproven",
+    "url": "https://www.engproducts.com/sites/default/files/uploads/docs/2025-09/EPCO%20Standard%20Fixture%20Whips%20NEW%20LOGO.pdf"
+   }
+  },
+  {
+   "url": "https://www.engproducts.com/products/splice-kits-and-heat-shrink-tubing/splice-kits/uf-cable-splice-kit/uf-cable-splice-kit-direct-burial",
+   "variant": "product",
+   "children_kind": null,
+   "fields": {
+    "sku": [
+     "UFC2B"
+    ],
+    "name": [
+     "UF Cable Splice Kit - For Direct Burial"
+    ],
+    "category": [
+     "Splice Kits and Heat Shrink Tubing",
+     "Splice Kits",
+     "UF Cable Splice Kit"
+    ],
+    "image": [
+     "https://www.engproducts.com/sites/default/files/styles/larger/public/uploads/products/other/body-images/OTHERVIEWS_IMAGE_31_uf%20cable.png"
+    ],
+    "description": [
+     "EPCO’s UF Cable Splice Kit – For Direct Burial provides a quick, easy, and reliable solution for splicing and repairing underground feeder (UF) cable. Using Thick Wall Heat Shrink Tubing with a sealant and a mechanical connector, this kit eliminates the need for epoxies, tape, or separate mastics, simplifying installation while maintaining a long-lasting, code-compliant connection. This kit is UL Listed for direct burial (File #E123896) and rated for 600 Volts maximum, 105°C (221°F). It is compatible with UF Cable sizes 14/3 (without ground) up to 8/3 (without ground), making it a versatile solution for residential, commercial, and industrial underground installations. Designed for labor savings, the kit obsoletes messy two-part splice kits while ensuring a professional, reliable connection every time. It meets the requirements of the 2026 National Electrical Code (NEC) Articles 110.14(B) and 300.5(C)(E) for proper underground wiring insulation and protection. Kit Contents: One (1) 4-position mechanical connector One (1) piece of Thick Wall Heat Shrink Tubing for splicing and insulating 14 AWG to 8 AWG UF Cable BENEFITS Quick and Reliable Installation – Thick Wall Heat Shrink Tubing with sealant and a mechanical connector enables fast, professional splices without messy epoxies or tape. Labor Savings – Eliminates the need for traditional two-part splice kits, reducing installation time and effort on-site. Direct Burial Approved – UL Listed (File #E123896) for underground use, providing safe and code-compliant protection. Versatile Cable Compatibility – Supports UF Cable sizes 14/3 to 8/3 (without ground) for a wide range of residential, commercial, and industrial applications. Durable and Long-Lasting – Rated 600 Volts maximum, 105°C (221°F), ensuring a secure and reliable connection that withstands underground environments. NEC 2026 Compliant – Meets Articles 110.14(B) and 300.5(C)(E) for proper insulation, grounding, and protection in direct burial installations. FEATURES All-in-One Kit – Includes one (1) 4-position mechanical connector and one (1) Thick Wall Heat Shrink Tubing piece for quick splicing and insulation. Wide Cable Compatibility – Supports 14/3 to 8/3 UF Cable (without ground) for versatile applications. High Voltage & Temperature Rating – Rated 600 Volts maximum and 105°C (221°F) for durable performance in challenging environments. Labor-Saving Design – Obsoletes messy two-part splice kits, saving time on commercial, residential, and industrial projects. TYPICAL APPLICATIONS Residential Underground UF Cable Repairs – Quickly and reliably splice UF cable for homes and residential complexes. Commercial Electrical Installations – Ideal for small to medium feeder circuits in commercial buildings requiring direct burial connections. Industrial Power Systems – Provides a secure splice solution for UF cable in light industrial or manufacturing settings. Outdoor & Direct Burial Applications – Perfect for protecting underground cable connections from moisture, soil, and environmental hazards. Renovation & Maintenance Projects – Simplifies UF cable repairs and upgrades in existing installations without using epoxies or mastics. Solar and Renewable Energy Systems – Provides reliable underground connections for smaller-gauge UF cables in off-grid or grid-tied systems."
+    ],
+    "specs": [],
+    "spec_sheet": [
+     "https://www.engproducts.com/sites/default/files/uploads/docs/2025-07/EPCO%20Splice%20Kits%20and%20Heat%20Shrink%20NEW%20LOGO_0.pdf"
+    ],
+    "installation": [
+     "https://www.engproducts.com/sites/default/files/uploads/docs/2025-08/UF%20Cable%20Splice%20Kit%20NEW%20LOGO.pdf"
+    ],
+    "certificate": [],
+    "certifications": [
+     "https://www.engproducts.com/product-certifications/culus-listed"
+    ],
+    "drawing_cad": []
+   },
+   "trace": {
+    "sku": [
+     "read ok"
+    ],
+    "name": [
+     "read ok"
+    ],
+    "category": [
+     "read ok"
+    ],
+    "image": [
+     "read ok"
+    ],
+    "description": [
+     "read ok"
+    ],
+    "specs": [
+     "read FAIL no matching HTML value"
+    ],
+    "spec_sheet": [
+     "read ok"
+    ],
+    "installation": [
+     "read ok"
+    ],
+    "certificate": [
+     "read FAIL no matching HTML value"
+    ],
+    "certifications": [
+     "read ok"
+    ],
+    "drawing_cad": [
+     "read FAIL no matching HTML value"
+    ]
+   },
+   "spec_source": {
+    "source": "linked_spec_sheet_unproven",
+    "url": "https://www.engproducts.com/sites/default/files/uploads/docs/2025-07/EPCO%20Splice%20Kits%20and%20Heat%20Shrink%20NEW%20LOGO_0.pdf"
+   }
+  },
+  {
+   "url": "https://www.engproducts.com/products/lighting/temporary-lighting/temporary-led-lighting",
+   "variant": "category",
+   "children_kind": "listed",
+   "fields": {
+    "name": [
+     "Temporary LED Lighting"
+    ],
+    "category": [
+     "Lighting",
+     "Temporary Lighting"
+    ],
+    "children": [
+     "https://www.engproducts.com/products/lighting/temporary-lighting/temporary-led-lighting/led-cordlights",
+     "https://www.engproducts.com/products/lighting/temporary-lighting/temporary-led-lighting/tiger-xl-temporary-led-luminaire",
+     "https://www.engproducts.com/products/lighting/temporary-lighting/temporary-led-lighting/tigress-prefab-temporary-led-light-fixture-cords",
+     "https://www.engproducts.com/products/lighting/temporary-lighting/temporary-led-lighting/tigress-prefab-temporary-light-fixture"
+    ],
+    "description": []
+   },
+   "trace": {
+    "name": [
+     "read ok"
+    ],
+    "category": [
+     "read ok"
+    ],
+    "children": [
+     "read ok"
+    ],
+    "description": [
+     "read FAIL no matching HTML value"
+    ]
+   },
+   "family": {
+    "kind": "listed",
+    "children": [
+     {
+      "code": "",
+      "url": "https://www.engproducts.com/products/lighting/temporary-lighting/temporary-led-lighting/led-cordlights"
+     },
+     {
+      "code": "",
+      "url": "https://www.engproducts.com/products/lighting/temporary-lighting/temporary-led-lighting/tiger-xl-temporary-led-luminaire"
+     },
+     {
+      "code": "",
+      "url": "https://www.engproducts.com/products/lighting/temporary-lighting/temporary-led-lighting/tigress-prefab-temporary-led-light-fixture-cords"
+     },
+     {
+      "code": "",
+      "url": "https://www.engproducts.com/products/lighting/temporary-lighting/temporary-led-lighting/tigress-prefab-temporary-light-fixture"
+     }
+    ]
+   }
+  },
+  {
+   "url": "https://www.engproducts.com/products/lighting/landscape-lighting/landscape-lightpost-0",
+   "variant": "category",
+   "children_kind": "listed",
+   "fields": {
+    "name": [
+     "Landscape LightPost™"
+    ],
+    "category": [
+     "Lighting",
+     "Landscape Lighting"
+    ],
+    "children": [],
+    "description": []
+   },
+   "trace": {
+    "name": [
+     "read ok"
+    ],
+    "category": [
+     "read ok"
+    ],
+    "children": [
+     "read FAIL no matching HTML value"
+    ],
+    "description": [
+     "read FAIL no matching HTML value"
+    ]
+   }
+  }
+ ]
+}

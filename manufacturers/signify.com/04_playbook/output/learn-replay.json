@@ -1,0 +1,464 @@
+{
+ "report": {
+  "site": "https://www.signify.com",
+  "pages": 3,
+  "unmatched_pages": [],
+  "variants": {
+   "pdp": {
+    "pages": 3,
+    "fields": {
+     "name": "3/3",
+     "category": "3/3",
+     "image": "3/3",
+     "spec_sheet": "3/3",
+     "installation": "1/3",
+     "manual": "0/3",
+     "drawing_cad": "2/3",
+     "certificate": "0/3",
+     "sds": "0/3",
+     "catalog": "1/3",
+     "sku": "3/3",
+     "specs": "3/3"
+    }
+   }
+  },
+  "failing": {
+   "pdp.installation": [
+    {
+     "page": "https://www.signify.com/advance/en-us/products/led-drivers/linear-and-compact-led-drivers/advance-compact-0-10v-non-dim-to-off/929002750413_NA/product",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    },
+    {
+     "page": "https://www.signify.com/advance/en-us/products/led-modules/linear-and-area-modules/advance-led-strip-1-row/929002759613_NA/product",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    }
+   ],
+   "pdp.manual": [
+    {
+     "page": "https://www.signify.com/advance/en-us/products/led-drivers/linear-and-compact-led-drivers/advance-compact-0-10v-non-dim-to-off/929002750413_NA/product",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    },
+    {
+     "page": "https://www.signify.com/advance/en-us/products/led-modules/linear-and-area-modules/advance-led-strip-1-row/929002759613_NA/product",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    },
+    {
+     "page": "https://www.signify.com/advance/en-us/products/lighting-controls/sensors-and-accessories/advance-masterconnect-luminaire-integrated-sensors-and-accessories/929003455813_NA/product",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    }
+   ],
+   "pdp.certificate": [
+    {
+     "page": "https://www.signify.com/advance/en-us/products/led-drivers/linear-and-compact-led-drivers/advance-compact-0-10v-non-dim-to-off/929002750413_NA/product",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    },
+    {
+     "page": "https://www.signify.com/advance/en-us/products/led-modules/linear-and-area-modules/advance-led-strip-1-row/929002759613_NA/product",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    },
+    {
+     "page": "https://www.signify.com/advance/en-us/products/lighting-controls/sensors-and-accessories/advance-masterconnect-luminaire-integrated-sensors-and-accessories/929003455813_NA/product",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    }
+   ],
+   "pdp.sds": [
+    {
+     "page": "https://www.signify.com/advance/en-us/products/led-drivers/linear-and-compact-led-drivers/advance-compact-0-10v-non-dim-to-off/929002750413_NA/product",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    },
+    {
+     "page": "https://www.signify.com/advance/en-us/products/led-modules/linear-and-area-modules/advance-led-strip-1-row/929002759613_NA/product",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    },
+    {
+     "page": "https://www.signify.com/advance/en-us/products/lighting-controls/sensors-and-accessories/advance-masterconnect-luminaire-integrated-sensors-and-accessories/929003455813_NA/product",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    }
+   ],
+   "pdp.catalog": [
+    {
+     "page": "https://www.signify.com/advance/en-us/products/led-modules/linear-and-area-modules/advance-led-strip-1-row/929002759613_NA/product",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    },
+    {
+     "page": "https://www.signify.com/advance/en-us/products/lighting-controls/sensors-and-accessories/advance-masterconnect-luminaire-integrated-sensors-and-accessories/929003455813_NA/product",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    }
+   ],
+   "pdp.drawing_cad": [
+    {
+     "page": "https://www.signify.com/advance/en-us/products/lighting-controls/sensors-and-accessories/advance-masterconnect-luminaire-integrated-sensors-and-accessories/929003455813_NA/product",
+     "trace": [
+      "read FAIL no matching HTML value"
+     ]
+    }
+   ]
+  },
+  "missing_instructions": [],
+  "html_only": true,
+  "page_and_robots_requests": 4,
+  "stopped": "",
+  "unattempted": 0,
+  "families": {},
+  "parts_with_parent": 0,
+  "spec_sources": {
+   "linked_spec_sheet_unproven": 3
+  }
+ },
+ "results": [
+  {
+   "url": "https://www.signify.com/advance/en-us/products/led-drivers/linear-and-compact-led-drivers/advance-compact-0-10v-non-dim-to-off/929002750413_NA/product",
+   "variant": "pdp",
+   "children_kind": null,
+   "fields": {
+    "name": [
+     "ADVANCE CertaDrive SM 15W 42V 0-10V BE"
+    ],
+    "category": [
+     "LED Drivers",
+     "Linear and compact LED drivers",
+     "Compact 0-10V non-Dim-to-off",
+     "CertaDrive SM 15W 42V 0-10V BE"
+    ],
+    "image": [
+     "https://www.assets.signify.com/is/image/Signify/929002750413-Advance-Certadrive-CI015C035V042CDM1-RTP"
+    ],
+    "spec_sheet": [
+     "https://www.signify.com/api/assets/v1/file/Signify/content/929002750413-Advance-Certadrive-CI015C035V042CDM1-20251125-PDS/Datasheet_CertaDrive_SM_15W_42V_0_10V_BE.pdf"
+    ],
+    "installation": [],
+    "manual": [],
+    "drawing_cad": [
+     "https://www.docs.signify.com/assets/APL/929002750413-Advance-CertaDrive-CI015C035V042CDM1-APL.stp"
+    ],
+    "certificate": [],
+    "sds": [],
+    "catalog": [
+     "https://www.signify.com/api/assets/v1/file/Signify/content/Advance-Xitanium-CertaDrive-LED-Drivers-Design-in-Guide-Q3-2025-ALI/Design_in_Guide_CertaDrive.pdf"
+    ],
+    "sku": [
+     "CI015C035V042CDM1"
+    ],
+    "specs": [
+     "Nominal lifetime 50,000 hour(s)",
+     "Input Voltage 120 V 208 V 240 V 277 V",
+     "Line Frequency 50 to 60 Hz",
+     "Maximum Efficiency at Full Load 84 %",
+     "Output Current (Max) 350 mA",
+     "Output Current (Nom) 350 mA",
+     "Output Current Tolerance (Max) 8 %",
+     "Output Power (Max) 14.7 W",
+     "Default output current 300 mA",
+     "Constant Current (CC) True",
+     "Constant Voltage (CV) False",
+     "Output Voltage (Max) 42 V",
+     "Output Voltage (Min) 24 V",
+     "Surge Protection (Common/Differential) 2.5kV 100kHz Ring Wave 30Ohms (Common mode and Differential mode)",
+     "Adjustable Output Current DipSwitch",
+     "Input Wire Gauge 20-16 AWG",
+     "T-Case Lifetime (Nom) 167 °F",
+     "T-Case Maximum (Nom) 194 °F",
+     "Dimmable 0-10V",
+     "Control Interface 0-10V",
+     "Dimming Range 100-2 %",
+     "D4i compliant No",
+     "DynaDimmer No",
+     "Overall length 5 inch",
+     "Overall width 2-3/8 inch",
+     "Overall height 1 inch",
+     "Dimensions (Height x Width x Depth) 25 x 60 x 127 mm",
+     "UL Wet/ damp/ dry location Dry location Damp location",
+     "Net Weight (Piece) 0.271 lb",
+     "Overheating Protection No",
+     "Isolation Classification UL Class 2",
+     "Short Circuit Protection Protected",
+     "Over Power Protection NO",
+     "Open Circuit Protection Protected",
+     "EMI Standard FCC Title 47 Subpart 15 Class A",
+     "Safety Standard UL 8750, UL 1310",
+     "Approval Marks NOM certificate RoHS Compliant cUL Listed (Class P)",
+     "Output Current Set Options Dip Switch",
+     "Order product name CertaDrive SM 15W 42V 0-10V BE",
+     "Full product name CI015C035V042CDM1",
+     "Order code CI015C035V042CDM1",
+     "Material Nr. (12NC) 929002750413",
+     "Numerator - Quantity Per Pack 1",
+     "EAN/UPC - Product/Case 781087169377",
+     "Numerator - Packs per outer box 16",
+     "EAN/UPC - Case 50781087169372"
+    ]
+   },
+   "trace": {
+    "name": [
+     "read ok"
+    ],
+    "category": [
+     "read ok"
+    ],
+    "image": [
+     "read ok"
+    ],
+    "spec_sheet": [
+     "read ok"
+    ],
+    "installation": [
+     "read FAIL no matching HTML value"
+    ],
+    "manual": [
+     "read FAIL no matching HTML value"
+    ],
+    "drawing_cad": [
+     "read ok"
+    ],
+    "certificate": [
+     "read FAIL no matching HTML value"
+    ],
+    "sds": [
+     "read FAIL no matching HTML value"
+    ],
+    "catalog": [
+     "read ok"
+    ],
+    "sku": [
+     "read ok"
+    ],
+    "specs": [
+     "read ok"
+    ]
+   },
+   "spec_source": {
+    "source": "linked_spec_sheet_unproven",
+    "url": "https://www.signify.com/api/assets/v1/file/Signify/content/929002750413-Advance-Certadrive-CI015C035V042CDM1-20251125-PDS/Datasheet_CertaDrive_SM_15W_42V_0_10V_BE.pdf"
+   }
+  },
+  {
+   "url": "https://www.signify.com/advance/en-us/products/led-modules/linear-and-area-modules/advance-led-strip-1-row/929002759613_NA/product",
+   "variant": "pdp",
+   "children_kind": null,
+   "fields": {
+    "name": [
+     "ADVANCE FO Strip ST 5.5in 1000lm 930 LV6"
+    ],
+    "category": [
+     "LED Modules",
+     "Linear and area modules",
+     "LED Strip (1-Row)",
+     "FO Strip ST 5.5in 1000lm 930 LV6"
+    ],
+    "image": [
+     "https://www.assets.signify.com/is/image/Signify/Advance-FO-Strip-ST-PR-LV6-RTP"
+    ],
+    "spec_sheet": [
+     "https://www.signify.com/api/assets/v1/file/Signify/content/Advance-Fortimo-Strip-ST-5-5in-1000lm-9xx-LV6-PDS/Product_Datasheet_Fortimo_Strip_ST_5_5in_1000lm_9xx_LV6.pdf"
+    ],
+    "installation": [],
+    "manual": [],
+    "drawing_cad": [
+     "https://www.docs.signify.com/assets/APL/Advance-Fortimo-Strip-ST-1000lm-5-5in-LV6-APL.stp"
+    ],
+    "certificate": [],
+    "sds": [],
+    "catalog": [],
+    "sku": [
+     "929002759613"
+    ],
+    "specs": [
+     "Luminous Flux 950 lm",
+     "Life to 70% Lumen Maintenance 60,000 hour(s)",
+     "Color Consistency Initial 3",
+     "Correlated Color Temperature (Nom) 3000 K",
+     "Luminous Efficacy (rated) (Nom) 179 lm/W",
+     "Color rendering index (CRI) 90",
+     "Power Consumption 5.3 W",
+     "Input Wire Gauge 18-24 AWG",
+     "T-Case Lifetime (Max) 185 °F",
+     "T-Case Lifetime (Nom) 185 °F",
+     "T-Case Maximum (Max) 194 °F",
+     "T-Case Maximum (Nom) 194 °F",
+     "Overall length 5-9/16 inch",
+     "Overall width 13/16 inch",
+     "Overall height 3/16 inch",
+     "Dimensions (Height x Width x Depth) 4 x 20 x 140 mm",
+     "UL Wet/ damp/ dry location Damp location",
+     "Net Weight (Piece) 0.022 lb",
+     "Approval Marks REACH compliance RoHS compliance cUL certificate",
+     "Order product name FO Strip ST 5.5in 1000lm 930 LV6",
+     "Full product name FO Strip ST 5.5in 1000lm 930 LV6",
+     "Order code 929002759613",
+     "Material Nr. (12NC) 929002759613",
+     "Numerator - Quantity Per Pack 1",
+     "EAN/UPC - Product/Case 781087170274",
+     "Numerator - Packs per outer box 120",
+     "EAN/UPC - Case 50781087170279"
+    ]
+   },
+   "trace": {
+    "name": [
+     "read ok"
+    ],
+    "category": [
+     "read ok"
+    ],
+    "image": [
+     "read ok"
+    ],
+    "spec_sheet": [
+     "read ok"
+    ],
+    "installation": [
+     "read FAIL no matching HTML value"
+    ],
+    "manual": [
+     "read FAIL no matching HTML value"
+    ],
+    "drawing_cad": [
+     "read ok"
+    ],
+    "certificate": [
+     "read FAIL no matching HTML value"
+    ],
+    "sds": [
+     "read FAIL no matching HTML value"
+    ],
+    "catalog": [
+     "read FAIL no matching HTML value"
+    ],
+    "sku": [
+     "read ok"
+    ],
+    "specs": [
+     "read ok"
+    ]
+   },
+   "spec_source": {
+    "source": "linked_spec_sheet_unproven",
+    "url": "https://www.signify.com/api/assets/v1/file/Signify/content/Advance-Fortimo-Strip-ST-5-5in-1000lm-9xx-LV6-PDS/Product_Datasheet_Fortimo_Strip_ST_5_5in_1000lm_9xx_LV6.pdf"
+   }
+  },
+  {
+   "url": "https://www.signify.com/advance/en-us/products/lighting-controls/sensors-and-accessories/advance-masterconnect-luminaire-integrated-sensors-and-accessories/929003455813_NA/product",
+   "variant": "pdp",
+   "children_kind": null,
+   "fields": {
+    "name": [
+     "ADVANCE EasySense SNM212/w MC"
+    ],
+    "category": [
+     "Lighting controls",
+     "Sensors and accessories",
+     "MasterConnect luminaire-integrated sensors and accessories",
+     "EasySense SNM212/w MC"
+    ],
+    "image": [
+     "https://www.assets.signify.com/is/image/Signify/EasySense-SNM212-w-MC"
+    ],
+    "spec_sheet": [
+     "https://www.signify.com/api/assets/v1/file/Signify/content/929003455813-ADVANCE-SNM212MC-W-PDS/929003455813_ADVANCE_SNM212MC_W_PDS_pdf.pdf"
+    ],
+    "installation": [
+     "https://www.signify.com/api/assets/v1/file/Signify/content/ADVANCE-EasySense-SNM212MC-Installation-ALI/Installation_Instructions___EasySense.pdf"
+    ],
+    "manual": [],
+    "drawing_cad": [],
+    "certificate": [],
+    "sds": [],
+    "catalog": [],
+    "sku": [
+     "929003455813"
+    ],
+    "specs": [
+     "Features D4i MasterConnect enabled",
+     "Control Interface D4i SR",
+     "Detection area 30 m",
+     "Occupancy Technology Yes",
+     "Connectivity MasterConnect",
+     "Housing Color White",
+     "Overall length 2-7/16 inch",
+     "Overall width 2-7/16 inch",
+     "Overall height 1-5/16 inch",
+     "Dimensions (Height x Width x Depth) 33 x 62 x 62 mm",
+     "Ingress protection code IP66 [Dust penetration-protected, jet-proof]",
+     "Net Weight (Piece) 0.126 lb",
+     "Approval Marks FCC UL certificate cUL certificate",
+     "Ambient temperature range -22 to +131 °F",
+     "Order product name EasySense SNM212/w MC",
+     "Full product name EasySense SNM212/w MC",
+     "Order code 929003455813",
+     "Material Nr. (12NC) 929003455813",
+     "Numerator - Quantity Per Pack 1",
+     "EAN/UPC - Product/Case 046677607708",
+     "Numerator - Packs per outer box 10",
+     "EAN/UPC - Case 50046677607703"
+    ]
+   },
+   "trace": {
+    "name": [
+     "read ok"
+    ],
+    "category": [
+     "read ok"
+    ],
+    "image": [
+     "read ok"
+    ],
+    "spec_sheet": [
+     "read ok"
+    ],
+    "installation": [
+     "read ok"
+    ],
+    "manual": [
+     "read FAIL no matching HTML value"
+    ],
+    "drawing_cad": [
+     "read FAIL no matching HTML value"
+    ],
+    "certificate": [
+     "read FAIL no matching HTML value"
+    ],
+    "sds": [
+     "read FAIL no matching HTML value"
+    ],
+    "catalog": [
+     "read FAIL no matching HTML value"
+    ],
+    "sku": [
+     "read ok"
+    ],
+    "specs": [
+     "read ok"
+    ]
+   },
+   "spec_source": {
+    "source": "linked_spec_sheet_unproven",
+    "url": "https://www.signify.com/api/assets/v1/file/Signify/content/929003455813-ADVANCE-SNM212MC-W-PDS/929003455813_ADVANCE_SNM212MC_W_PDS_pdf.pdf"
+   }
+  }
+ ]
+}

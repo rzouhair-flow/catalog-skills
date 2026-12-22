@@ -1,0 +1,3 @@
+pass sample 7 pages (fixed proxy): fetch_failures none, server_html. Fetched /products/alta-flat-01/ = loaded page (same h1, JSON-LD, 28 doc links).
+walk-through: name = h1 (models named by h1, e.g. QZLP, iQ-DMX-STICK-CW4; sku = h1, no sku/mpn in JSON-LD); tagline = span.small-title.tag; description = JSON-LD description (= meta description); image = JSON-LD image[0] (Photos/Full); category = JSON-LD category path; family = isVariantOf.name; specs = table.technical-table rows (also JSON-LD additionalProperty).
+docs = div.tabbed-content[data-id]: spec-sheets, ordering-guides, install (EN + Spanish), photometrics, color-data, ies-files (zip), cad-files, revit, brochures (/Customer-Content/www/brochures/Files/), sustainability (LEED/WELL, EPD, Declare labels, recycling).
