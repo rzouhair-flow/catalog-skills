@@ -1,5 +1,9 @@
 # Model selection by task and cost
 
+**Site workers: the model and effort that discovery tested for that site come first (rule 4.6).** The roles below are
+for work with no site test: design, coordination, scanned pages. Names are examples of a tier (strong, mid, cheapest):
+use the same tier of whichever agent is available.
+
 **Roles: Opus designs, Sonnet runs, Haiku reads, code decides.**
 
 | Role | Model | Does | Never |

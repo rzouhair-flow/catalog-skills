@@ -1,7 +1,7 @@
 ---
 name: browser-fleet
 description: >-
-  Coordinate a fleet of hc Claude agents, each driving one visible proxied
+  Coordinate a fleet of hc agents, each driving one visible proxied
   Playwright browser, to capture product links (spec sheet, description,
   install guide, certificates, image) for MANY rows over MANY manufacturer
   hosts. Use for a rep firm's gap queue, a new product/row list spread over
@@ -43,6 +43,9 @@ Set two names once and use them everywhere: `RUN=runs/<job>` (git-ignored work f
    | many small hosts (under about 50 rows each) | one agent per proxy walks a host list, one browser per host | [brief-small.md](references/brief-small.md) |
    | "find every product", new maker | full-site discovery, then capture | [brief-fullsite.md](references/brief-fullsite.md) |
 
+   **Model:** `launch.sh` starts the agent, model and effort that discovery tested for that host
+   (`HOST=<slug>`, rule 4.6) and refuses a host without one. Agents that walk several small hosts: group
+   hosts with the same setting and pass one of them.
    Browsers per host = **6, mandatory** (D21): the lead on the direct browser + one per proxy 1-5,
    kept while lines remain. Stagger launches about 60 s.
    Done when every launched agent shows `working` in `hc ls` and QUEUE.md says RUNNING.

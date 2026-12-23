@@ -15,6 +15,10 @@ PATH: export PATH="$HOME/.local/share/mise/shims:$PATH"
    Check; at most 3 rounds. A `fail` that the contract says is final: stop the line, report.
 2. Stop after 05_check_12. Do not run 06-08.
 
+3. Save tokens (rule 5.10): start from `00_worth/output/` when it exists, grep your host's row in
+   `known-sites.md`, query files instead of printing them, hand back at most 10 lines plus the report path.
+4. Lead: start this worker with the command from `python3 _tools/model_bench.py pick <slug>`, whatever agent it names (rule 4.6).
+
 ## Browser (rules 3.2 rung 2): you share ONE browser with 2 other agents
 - Use only `mcp__playwright__browser_run_code_unsafe` (load via ToolSearch). Never
   `browser_navigate`, `browser_click`, `browser_tabs`, `browser_snapshot` or anything acting on the
@@ -48,7 +52,7 @@ PATH: export PATH="$HOME/.local/share/mise/shims:$PATH"
 An earlier ad-hoc crawl found URLs at: <REF>. After your 02_discover Check, compare counts and
 note differences in REPORT.md. Your `product-urls.txt` must come from your own discovery.
 
-## Hand back (also write it to `<M>/REPORT.md`)
+## Write to `<M>/REPORT.md` (hand back only verdict, counts, failures and its path)
 - Per stage: `check.md` line, time taken, rung used (HTTP or browser).
 - Field map: each field -> where it lives / how read -> k/12 on the check pages.
 - Products found vs the reference count.

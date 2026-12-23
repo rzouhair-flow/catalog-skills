@@ -12,7 +12,8 @@ Copy [discovery-checklist.md](discovery-checklist.md) to output/ first and finis
 3. Write output/fields.csv with field,source,found,sampled,verdict,evidence_url (source = page or pdf, one row each) for every requested field. Use provides (≥80%), sometimes (other positive count), never (0 of ≥30 relevant pages), click_only (generated), shared_link (multiple SKUs). Hold inconclusive zeros for review.
 4. Write output/worth.md per host with field counts and verdicts, affected distinct products by field, projected unique pages, rung, time and tokens (sample seconds and tokens/page × pages, plus discovery overhead), cost basis and recommendation (pursue, pursue named fields only, skip).
 5. Write output/source-map.csv with field,rank,source,where,how,coverage,traps,evidence_url ([rules 2.7](../../../_shared/rules.md#2-links-only-files-opened-only-for-discovery-reading-or-proof)) and the host's row in known-sites.md. Later stages apply it to every product.
-6. Complete [worth-questions.md](worth-questions.md) in output. Recheck pre-run answers before replay.
+6. Run the model test ([rule 4.6](../../../_shared/rules.md#4-spend-and-services)): `uv run python _tools/model_bench.py check|run|score <slug>`. It writes output/model-bench.md and puts `scrape_model` and `scrape_effort` in summary.json.
+7. Complete [worth-questions.md](worth-questions.md) in output. Recheck pre-run answers before replay.
 
 ## Check
 Write output/check.md starting with `pass` only for a funded, bounded pursuit with evidence and both forms. Otherwise `fail: skip or reason`. Record defaults and skipped fields in worth.md.

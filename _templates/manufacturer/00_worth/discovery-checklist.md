@@ -65,6 +65,7 @@ Copy to `output/discovery-checklist.md` and finish every line. `gate.py` keeps 0
 - [ ] F3 Published feed or open API noted, login-only ones not used
 - [ ] F4 Every method has a result and the reason it worked, failed or was not tested, an inaccessible site has every way in tested (rules 3.7)
 - [ ] F5 Cheapest method that returns every field named, with time per page
+- [ ] F6 Model test (rule 4.6): 10 products read by each model and effort from the same saved text, `model-bench.md` names the cheapest setting that passes
 
 ## G. Report
 - [ ] G1 fields.csv has a page row and a pdf row for every field

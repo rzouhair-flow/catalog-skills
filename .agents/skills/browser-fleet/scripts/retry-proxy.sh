@@ -16,5 +16,5 @@ retry_at=$(date -u -d "@$((now + wait))" +%Y-%m-%dT%H:%M:%SZ)
 printf '%s %s %s %s %s\n' "$(date -u +%Y-%m-%dT%H:%M:%SZ)" "$host" "$proxy" "$reason" "$retry_at" >> "$RUN/dropped.tsv"
 echo "proxy $proxy on $host dropped ($reason); retry at $retry_at (wait ${wait}s)"
 sleep "$wait"
-"$(dirname "$0")/launch.sh" "$name" "$proxy" "$prompt"
+HOST="$host" "$(dirname "$0")/launch.sh" "$name" "$proxy" "$prompt"
 echo "RESPAWNED $name on proxy $proxy for $host at $(date -u +%H:%M)"

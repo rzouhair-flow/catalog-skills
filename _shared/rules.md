@@ -133,10 +133,33 @@ until the user answers, follow the default written there.
 3. `audit-*` and `recon-*` workers stay isolated: never audit a manufacturer you configured.
    Audits stay blind: the survey is the field checklist, never the playbook's values.
 4. Secrets (`CATALOG_ACCESS_TOKEN`, OpenRouter, Mistral, proxy URL) come from env only.
-5. **Models.** Opus designs, Sonnet runs, Haiku reads, code decides. Check
+5. **Models.** Site workers use the model tested for that site (rule 4.6). For other work a strong
+   model designs, a mid tier runs, the cheapest reads, code decides, from whichever agent is available. Check
    `uv run python -m catalog_skills.model_choice --task <task>` before model work; pilot first
    and re-run the pilot gate on cumulative numbers after every batch:
    [model-selection.md](../.agents/skills/catalog-scrape/references/model-selection.md).
+6. **Model test per site, mandatory** (decision D28). After discovery, and before any worker starts, find the
+   cheapest model and reasoning effort that reads this site's products right. It is agent agnostic: Claude, Codex,
+   Antigravity or any other agent listed in [models.json](models.json) competes on the same text and price basis. Every subagent for that site is
+   then spawned on that setting, never on the lead's own model or a default.
+   1. Take 10 products across the families and page types, from pages and spec sheets already saved. No new
+      requests. `_tools/model_bench.py text` makes the text that every model gets.
+   2. Write `fields.json` from `fields.csv`, then `truth.json` by reading the texts, before any model runs.
+      `check` proves that each true value is printed in the text.
+   3. `run` first asks each agent one small question and skips those not installed, logged out or out of quota,
+      then tries each model at low, medium and high effort, twice. `score` grades by code, not by a model.
+      The model that writes `truth.json` is never one of the candidates.
+      Review `disputes.json` against the text, fix real mistakes in `truth.json`, score again. Never change
+      the truth to help a model.
+   4. The cheapest setting with at least 90% agreement and within 5 points of the best goes into
+      `summary.json` as `scrape_agent`, `scrape_model` and `scrape_effort`. The fleet's `launch.sh` reads it and refuses a
+      host without one. By hand, `python3 _tools/model_bench.py pick <slug>` prints the start command.
+   5. A field under 90% in `weak_fields`, and any order code dispute, goes to the cheapest setting in
+      `model-bench.md` that read that field right. The rest stays on the chosen setting.
+   6. Sites discovered before this rule: run the test first, on their saved pages.
+   7. None passes: no bulk model work on this host. Fix the input or the field definitions first.
+   8. A script that reads the field exactly still beats every model (rule 5.10). The setting is for rows
+      and fields the script cannot read.
 
 ## 5. How work is done
 
@@ -181,6 +204,28 @@ until the user answers, follow the default written there.
    - Summary: REPORT.md section per run; keep firm notes in the private run folder.
    - Status: `uv run python -I _tools/status.py` writes `manufacturers/STATUS.md` and the dashboard
      `runs/status.html`; it runs on every commit (post-commit hook) and from the fleet watcher.
+10. **Save tokens** (decision D27). Cost must follow the number of sites, never the number of products.
+    1. *Scripts do rows, models do sites.* A model sets up a host (01-05) and handles failures. 06-08 run as
+       engine commands with no agent watching; a model wakes on a block, a failed check or the end of the batch.
+    2. *Start from discovery.* When `00_worth/output/` exists, 01-04 start from its `worth.md`,
+       `summary.json`, `source-map.csv` and sample pages. Do not explore the site again.
+    3. *Load one row, not the file.* `grep -F <host> _shared/known-sites.md`, never the whole file. In this
+       file, read the gates and the sections your stage names; skip the Open decisions table.
+    4. *Query files, do not print them.* Use counts, `head`, `jq` or a named column on CSV, JSON, logs and HTML.
+       Send long command output to a file and read only its summary or its error lines.
+    5. *Fresh session per batch.* State is on disk (`_tools/gate.py --status`), so start clean instead of
+       continuing a long thread. A new worker gets a brief of one page that points to files, not pasted text.
+    6. *Short hand-backs.* A worker returns at most 10 lines: verdict, counts, failures, path to the report.
+       Report to the user once per batch, or at once for a block or a decision.
+    7. *Cheapest model that passes* (rule 4.5): pilot on one site before a batch, and use a stronger one only
+       for the rows or stages that failed.
+    8. *No polling.* Wait for the finish notice or watch `progress.txt` by script. Never re-read a file that has
+       not changed, and never repeat a check that passed on the same input.
+    9. *Text before pictures.* Read the page text or the PDF text layer first; use screenshots, page snapshots
+       and OCR only when the text lacks the value.
+    10. *Measure.* Write tokens per host in REPORT.md when the tool shows them. If a host costs over twice the
+       batch median, log why in `skill-gaps.md`.
+    Saving tokens never skips a check, a gate, a document type or a field.
 
 ## Open decisions
 
@@ -216,3 +261,5 @@ The user decides these. Until then, follow the default.
 | D24 | a site was dropped at its first refusal without trying the other ways in | klusdesign.com, jonard.com 00_worth | **Decided 2026-12-23 (user):** test all ways to access a site, and if none works flag it as inaccessible with the reason (rule 3.7). A proxy is allowed for a country block. |
 | D25 | sites dropped because their terms ban bots, scraping or commercial use | batch discovery, 50 sites | **Decided 2026-12-23 (user):** a run automates a person's own actions and is not crawling, so bans in site terms are ignored and only quoted; plain HTTP first, then Playwright MCP (rule 3.8). |
 | D26 | sites dropped because robots.txt or agent rules (signed requests) close them to automated tools | batch discovery, 91 sites | **Decided 2026-12-23 (user):** ignored like terms, quoted and flagged; real refusals (login, robot check, 401, 403, 429) still stop the host, pacing stays (rule 3.8). Overrides the `Disallow` part of D7 and D8. |
+| D27 | scraping in one long thread spends tokens on reloading context, not on data | batch discovery, 101 sites | **Decided 2026-12-23 (user):** save tokens by rule: scripts do the rows, models set up sites and fix failures, small loads, fresh sessions, short reports (rule 5.10). Never at the cost of a check. |
+| D28 | every scraping worker ran on one expensive model, whatever the site needed | batch discovery, 101 sites | **Decided 2026-12-23 (user):** discovery tests model tiers and reasoning efforts on a sample, records the best cost for value, and scraping workers start with that setting (rule 4.6). |

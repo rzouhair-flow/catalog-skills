@@ -2,8 +2,8 @@
 
 1. Read [replies](_shared/replies.md) and [rules](_shared/rules.md).
 2. Run `python3 _tools/share.py status` from the project root.
-3. Follow one route below. Load only its contract and named inputs.
-4. Use engine commands only. Stop at the first failed check. Log missing routes in skill-gaps.md.
+3. Follow one route below. Load only its contract and named inputs, and save tokens by [rule 5.10](_shared/rules.md#5-how-work-is-done): one host row, not the whole site list; file summaries, not contents.
+4. After discovery test the models for that site, then spawn its subagents on the winner ([rule 4.6](_shared/rules.md#4-spend-and-services)). Use engine commands only. Stop at the first failed check. Log missing routes in skill-gaps.md.
 5. Never send automatically. Require separate approval for writes, fill blanks only, then update the [log](deliverables/INGEST-LOG.md) and category card.
 
 | Request | Route | Stop at |
@@ -17,6 +17,7 @@
 | Fill gaps | [Gap run](_templates/firm-gap-fill/CONTEXT.md), [method per host](_templates/firm-gap-fill/03_method_pick/CONTEXT.md) | 06 package |
 | Coverage | [Dashboard](_templates/coverage-dashboard/CONTEXT.md) | 03 publish check |
 | Pilot | [Scrape](.agents/skills/catalog-scrape/SKILL.md) | Pilot summary |
+| Scrape after discovery | [Stages](_templates/manufacturer/CONTEXT.md) from the saved `00_worth/output/`, one fresh session per batch, no agent during 06-08 | One report per batch |
 | Multiple hosts | [Fleet](.agents/skills/browser-fleet/SKILL.md) | Per-host checks |
 | Spec sheets | [Resolve](.agents/skills/spec-resolve/SKILL.md) | Verified + unresolved = input |
 | Check rows or family codes | [Verify](.agents/skills/catalog-verify/SKILL.md) or [families](.agents/skills/catalog-verify/references/families.md) | Findings or plan |
