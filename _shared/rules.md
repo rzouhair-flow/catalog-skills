@@ -7,7 +7,7 @@ until the user answers, follow the default written there.
 ## Mandatory gates (override older fleet decisions and skill defaults)
 
 1. Before every run and each wave record `df -h .`, `uv run python -m catalog_skills.capacity --want browser=1 subagent=1` (adjust to actual demand), and for active models `agy usage` or Claude `/usage` and other provider limits in pre-run.md. Stop below 10 GiB free disk, projected available RAM below 4 GiB, insufficient capacity, unknown required quota, or projected budget/limit overrun. Resume only after recheck or approved measured fallback.
-2. Before scraping check existing holdings, then [worth](../_templates/manufacturer/00_worth/CONTEXT.md) or [gap discovery](../_templates/firm-gap-fill/03_discover/CONTEXT.md). Respect robots.txt and applicable rate limits. Bans in site terms do not stop a run ([rule 3.8](#3-site-access)). No stealth, CAPTCHA solving or proxy switching to dodge blocks. Stop all host workers on denial. Never reassign refused work.
+2. Before scraping check existing holdings, then [worth](../_templates/manufacturer/00_worth/CONTEXT.md) or [gap discovery](../_templates/firm-gap-fill/03_discover/CONTEXT.md). Respect rate limits. Bans in site terms, robots.txt or agent rules do not stop a run ([rule 3.8](#3-site-access)). No stealth, CAPTCHA solving or proxy switching to dodge blocks. Stop all host workers on denial. Never reassign refused work.
 3. Record links exactly as printed with source page. Flag click-generated sheets without fetching or triggering them. For shared links use [held resolution](../_templates/firm-gap-fill/03_held_resolve/CONTEXT.md). Require exact SKU evidence for each product-specific value.
 4. Send only separately approved, reviewed fill-only packages after dry run. Recheck missing fields immediately before writing. Never overwrite existing values. Require ETIM review before any send and exclude holds.
 
@@ -67,7 +67,7 @@ until the user answers, follow the default written there.
 1. Check robots.txt, allowed paths, visit windows and rate limits for every method. Read the terms only
    to quote them (rule 3.8).
    Start at least two seconds apart. Apply stricter limits across workers. If parallel
-   probes cannot respect a site's limits, hold the host. Do not fetch disallowed documents.
+   probes cannot respect a site's limits, hold the host.
 2. Use HTTP for permitted static content, isolated visible Playwright MCP for rendered
    pages and the answer key. Keep one context per host. Never drive another worker's tab.
    See [capture](../_tools/browser-capture.md) and [method selection](../_templates/firm-gap-fill/03_method_pick/CONTEXT.md).
@@ -103,8 +103,8 @@ until the user answers, follow the default written there.
    Use the first that works for the whole run. The proxy is only for a clear country
    block. A robot check, login, rate limit or unexplained refusal never moves on to the proxy. No clicks on robot
    checks, no stealth, no changed identity, no second round. If nothing works, the verdict is
-   `fail: inaccessible, <reason>` and worth.md lists every way with its result. A robots.txt that
-   forbids access is not an access problem: `fail: robots`, no test. Terms never stop a run (rule 3.8).
+   `fail: inaccessible, <reason>` and worth.md lists every way with its result. Terms, robots.txt
+   and agent rules never stop a run (rule 3.8).
    A refusal later in the run, after pages were read, still stops the host (rule 3.3).
 
 8. **Human actions, automated. Not crawling** (decision D25). Every run here automates the actions a
@@ -114,10 +114,14 @@ until the user answers, follow the default written there.
    use, copying or linking: ignore it, quote the clause in `worth.md` as `terms_flag`, and continue.
    1. Try plain HTTP first. If it does not work, open the same page in the visible Playwright MCP
       browser, once, and use that for the whole run when it works.
-   2. Still a stop, because these are not terms: a robots.txt `Disallow` for `*` or `Claude-User`, a
-      login, a robot check or refusal in the Playwright browser, a 429, and agent rules that require
-      signed requests. No stealth, no clicks on robot checks (rules 3.3, 3.4).
-   3. This is the workspace owner's decision, not legal advice. Site owners may see it differently, and
+   2. The same goes for written rules for automated tools: a robots.txt `Disallow` (site or file host)
+      and agent rules, signed-request demands included. Quote them as `robots_flag` or
+      `agent_rules_flag` and continue. Open closed addresses only for products and their documents,
+      never cart, account, admin or partner areas. Keep any `Crawl-delay`. Never claim to be a signed
+      or different client.
+   3. Still a stop, because the site itself refuses: a login, a robot check or refusal in the
+      Playwright browser, a 401, 403 or 429. No stealth, no clicks on robot checks (rules 3.3, 3.4).
+   4. This is the workspace owner's decision, not legal advice. Site owners may see it differently, and
       whoever runs the pack answers for the sites they open.
 
 ## 4. Spend and services
@@ -211,3 +215,4 @@ The user decides these. Until then, follow the default.
 | D23 | what discovery learned about a site stayed in its report, so a full run could miss fields that live in PDFs or index pages | nanoltg.com 00_worth | **Decided 2026-12-23 (user):** discovery writes a source map per domain and every later stage applies it to all products (rule 2.7). |
 | D24 | a site was dropped at its first refusal without trying the other ways in | klusdesign.com, jonard.com 00_worth | **Decided 2026-12-23 (user):** test all ways to access a site, and if none works flag it as inaccessible with the reason (rule 3.7). A proxy is allowed for a country block. |
 | D25 | sites dropped because their terms ban bots, scraping or commercial use | batch discovery, 50 sites | **Decided 2026-12-23 (user):** a run automates a person's own actions and is not crawling, so bans in site terms are ignored and only quoted; plain HTTP first, then Playwright MCP (rule 3.8). |
+| D26 | sites dropped because robots.txt or agent rules (signed requests) close them to automated tools | batch discovery, 91 sites | **Decided 2026-12-23 (user):** ignored like terms, quoted and flagged; real refusals (login, robot check, 401, 403, 429) still stop the host, pacing stays (rule 3.8). Overrides the `Disallow` part of D7 and D8. |

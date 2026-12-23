@@ -23,7 +23,7 @@ PATH: export PATH="$HOME/.local/share/mise/shims:$PATH"
 - One page load per call; never `waitForTimeout` > 3 s in a call. Pace per rules 3.1, 3.6, 3.9:
   start at 2 s between page loads in your browser across all your tabs, adjusted on the site's own
   signals; browsers x tabs by the host's `bot tier:`. The browser never waits out robots
-  `Crawl-delay`, but never opens a `Disallow` path. Tabs 1-6, earned on clean pages (rule 3.6).
+  `Crawl-delay`; a `Disallow` path is quoted and opened only for products and documents (rule 3.8). Tabs 1-6, earned on clean pages (rule 3.6).
 - Saving page HTML to disk (for the engine replay in 05 when plain HTTP is blocked): in a
   run_code call, collect `{url: {status, type, html}}` and stash it with
   `await page.evaluate(d => { window['__dump_<slug>'] = d }, data)` (use your slug in the key),

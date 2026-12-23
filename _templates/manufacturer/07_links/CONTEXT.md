@@ -26,7 +26,7 @@ Do NOT load: PDFs, the spec-resolve skill (downloads are proof, not collection).
    re-read from the page when needed. A version stamp (e.g. `?abl_version=`) is not a signature.
 7. **Fields only inside documents** (the recipe marks them `in_document`, e.g. ordering codes or specs
    printed only in the spec sheet): write `needs-extract.csv` (page URL, field, document URL), only
-   for document URLs robots.txt allows (rule 3.1; a disallowed path stays a link). Extraction runs
+   for product documents (a robots.txt closure is quoted, not a stop: rule 3.8). Extraction runs
    for every field `source-map.csv` lists with a document source (rules 2.7), otherwise only when the
    user asks: once per URL, streamed, 40 MB cap; text layer first, OCR only when the
    text layer is empty or garbled (paid OCR is spend, rule 4); keep the extracted text and tables,

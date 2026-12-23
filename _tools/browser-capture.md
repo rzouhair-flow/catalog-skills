@@ -2,8 +2,8 @@
 
 For hosts where plain HTTP is blocked or too slow (rules 3.1, 3.2 rung 2). The engine then runs on
 the cache with 0 live requests (`site_survey survey`, `site_playbook check --html-only`,
-`_tools/run_chunks.sh`). Pages only: never open PDFs, images or files, never a robots `Disallow`
-path. One isolated context per agent (rules 3.2); different agents' calls run at the same time,
+`_tools/run_chunks.sh`). Pages only: never open PDFs, images or files. A robots `Disallow`
+path is quoted and opened only for products (rule 3.8). One isolated context per agent (rules 3.2); different agents' calls run at the same time,
 one agent's calls run in order.
 
 1. **What is left**: `uv run python _tools/import_browser_pages.py --missing <urls.txt> > <todo.txt>`

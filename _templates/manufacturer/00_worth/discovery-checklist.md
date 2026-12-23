@@ -13,7 +13,7 @@ Copy to `output/discovery-checklist.md` and finish every line. `gate.py` keeps 0
 | Fields not named | All fields in sections C to E |
 | No budget given | Every product page up to 200, else a 150 page sample. 60 spec sheets, header checks for other files, 0 paid spend, today |
 | Capacity refuses a browser | Use plain HTTP. If the site needs a browser, `fail: capacity`, next host |
-| robots.txt closes the pages | `fail: robots`, next host |
+| robots.txt or agent rules close the pages | Never a stop (rule 3.8). Quote as `robots_flag` or `agent_rules_flag`, open products and documents only |
 | Terms ban bots, scraping, commercial use, copying or linking | Never a stop (rule 3.8). Quote the clause in `worth.md` as `terms_flag`, collect facts and links only, flag it before any send |
 | The site refuses its first pages | Test every way in once (rules 3.7). None works: `fail: inaccessible, <reason>`, next host |
 | 401, 403, 429, challenge or CAPTCHA later in the run | Stop the host (rules 3.3), `fail: blocked`, next host |

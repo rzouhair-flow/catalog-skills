@@ -15,7 +15,7 @@ You are the **coordinator**: you plan, launch, watch and commit; agents do the b
 Every pace, tab, proxy, hand-off and page-economy rule lives in [_shared/rules.md](../../../_shared/rules.md)
 sections 3.1, 3.6, 3.9-3.12 and decisions D8-D17: read those before step 3. The fleet is the user's
 own navigation in visible browsers, automated: it is not a crawler, so pace comes from the
-site's own signals and never from robots `Crawl-delay` (rule 3.1). `Disallow` paths stay closed.
+site's own signals and never from robots `Crawl-delay` (rule 3.1). `Disallow` paths are quoted and opened only for products and documents (rule 3.8).
 
 Set two names once and use them everywhere: `RUN=runs/<job>` (git-ignored work folder) and
 `JOB=<short tag>` (prefix of every output file, e.g. `gap2`). Agent names start with `<JOB>-`.

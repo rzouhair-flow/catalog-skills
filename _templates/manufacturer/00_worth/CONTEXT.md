@@ -3,7 +3,7 @@
 ## Inputs
 Request, official host, missing fields, existing holdings, [run rules](../../../_shared/rules.md).
 Run `uv run python _tools/gate.py <M>/00_worth`. Before sampling, check resource limits,
-robots.txt (terms are quoted, never a stop: rule 3.8), consult catalog-check-existing and cap discovery. No bulk work yet.
+robots.txt (its closures and the terms are quoted, never a stop: rule 3.8), consult catalog-check-existing and cap discovery. No bulk work yet.
 
 ## Process
 Copy [discovery-checklist.md](discovery-checklist.md) to output/ first and finish every item. Use its defaults instead of asking the user. The gate rejects `pass` while an item is open.
