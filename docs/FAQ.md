@@ -24,4 +24,4 @@ A sign-in token acts like a password. Use [private setup](../setup/credentials.m
 
 ## Unsure how many browsers to use?
 
-Start with one if allowed. The setup check gives an upper limit based on installed memory. A live capacity check or site rules can require a lower limit, including zero.
+Start with one if allowed. Setup allows up to six. The capacity check or site rules can require a lower limit. Memory is not a limit.

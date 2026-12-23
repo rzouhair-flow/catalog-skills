@@ -32,7 +32,7 @@ Set two names once and use them everywhere: `RUN=runs/<job>` (git-ignored work f
    [scripts/mcp-proxy.json.tmpl](scripts/mcp-proxy.json.tmpl) to `$RUN/mcp/proxy-N.json` with
    `N` set. Credentials stay in the keyring (`secret-tool catalog-proxy-N`); configs hold only the
    number. Note which proxies share a subnet: a site that bans one tends to ban its neighbour.
-   Check RAM: about 1-1.3 GB per browser+agent; browsers x tabs x 0.5 GB must fit.
+   RAM does not gate a run.
 3. **Brief and launch, biggest hosts first.** Per host pick a mode, copy its brief from
    `references/` into `$RUN/` once, and launch with [scripts/launch.sh](scripts/launch.sh):
 

@@ -31,4 +31,4 @@
 Resume existing manufacturer folders with `uv run python _tools/gate.py --status manufacturers/<slug>`.
 For a new maker copy `_templates/manufacturer` to `manufacturers/<slug>`.
 Use one isolated browser context and [worker](_templates/manufacturer-brief.md) per host.
-Default 3 hosts, maximum 6 within capacity grants. Keep each host's stages in order.
+Default 3 hosts, maximum 6. Keep each host's stages in order.

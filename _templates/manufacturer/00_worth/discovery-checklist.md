@@ -24,7 +24,7 @@ Copy to `output/discovery-checklist.md` and finish every line. `gate.py` keeps 0
 - [ ] A2 Official host confirmed from the publisher's own page
 - [ ] A3 robots.txt read, disallowed paths listed
 - [ ] A4 Site terms read, limiting clauses quoted
-- [ ] A5 Disk, RAM and capacity recorded
+- [ ] A5 Disk and capacity recorded
 - [ ] A6 worth-questions.md and pre-run.md filled from the request or the defaults
 
 ## B. Find every product

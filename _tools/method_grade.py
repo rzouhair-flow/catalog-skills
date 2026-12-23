@@ -121,12 +121,8 @@ def extract(html, specs, calls=None):
 
 
 def budget():
-    from catalog_skills.capacity import memory
-
-    mem = (memory()[0] - 4) * 1024
-    if mem <= 0 or shutil.disk_usage(".").free < 10 * 1024**3:
-        raise SystemExit("resource floor")
-    return mem
+    if shutil.disk_usage(".").free < 10 * 1024**3:
+        raise SystemExit("less than 10 GiB free disk")
 
 
 def cpu():
@@ -295,10 +291,9 @@ def grade(d, recipe, collect):
 
 def workers(cost, cap):
 
+    budget()
     cores = max(0, (os.cpu_count() or 1) - os.getloadavg()[0])
-    return min(
-        cap, 6, int(budget() / max(1, cost["peak_mb"])), int(cores / max(0.01, cost["cpu_cores"]))
-    )
+    return min(cap, 6, int(cores / max(0.01, cost["cpu_cores"])))
 
 
 def publish(d, r, out):

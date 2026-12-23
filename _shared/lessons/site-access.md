@@ -8,7 +8,7 @@ Blocks, browsers, tabs, profiles, pace and HTTP status.
 
 ## Parallel browsers shared one profile
 - Failure: TE and Artika checks ran together; both opened runs/_cache/browser-profile; one got navigation errors on every page.
-- Rule: a locked profile (SingletonLock) -> the next browser gets browser-profile-<pid>. Capacity counts RAM, not shared folders: check shared state too.
+- Rule: a locked profile (SingletonLock) -> the next browser gets browser-profile-<pid>. Capacity does not see shared folders: check shared state too.
 
 ## Slow replay: repeated clicks + MCP one-tab browser
 - Failure: 6 fields each re-clicked the same Hubbell tab (+2 s each) and every page also pulled ~1 MB HTML over MCP: ~27 s/page, 11 h estimate.

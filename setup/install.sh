@@ -5,18 +5,8 @@ cd "$(dirname "$0")/.."
 has() { command -v "$1" >/dev/null; }
 os=$(uname -s)
 disk=$(df -Pk . | awk 'END {print int($4/1048576)}')
-if [[ $os == Darwin ]]; then
-  if bytes=$(sysctl -n hw.memsize 2>/dev/null); then ram=$(( bytes / 1048576 ))
-  else ram=$(system_profiler SPHardwareDataType | awk '/Memory: .* GB/ {print $2*1024; exit}'); fi
-  ram=${ram:-0}
-  key=security
-else
-  ram=$(awk '/^MemTotal:/ {print int($2/1024)}' /proc/meminfo)
-  key=secret-tool
-fi
-slots=$(( (ram - 4096) / 1332 ))
-(( slots <= 6 )) || slots=6
-(( slots >= 0 )) || slots=0
+if [[ $os == Darwin ]]; then key=security; else key=secret-tool; fi
+slots=6
 python_ok() { "$1" -c 'import sys; sys.exit(sys.version_info < (3,12))' 2>/dev/null; }
 python_ready() {
   python_ok .venv/bin/python || python_ok python3 || python_ok python3.12 ||
@@ -71,5 +61,4 @@ check 'claude (optional)' 'npm install -g @anthropic-ai/claude-code' has claude
 for cli in agy hc; do check "$cli (optional)" "Manual: get approved $cli installer from team lead" has "$cli"; done
 check 'gh (optional)' 'package gh' has gh
 check "Disk $disk GiB free" 'Manual: free at least 10 GiB' test "$disk" -ge 10
-check "RAM $ram MiB" 'Manual: use a machine with 4 GiB or more' test "$ram" -ge 4096
 echo "Browser ceiling: $slots. Viewing saved files needs no installs."

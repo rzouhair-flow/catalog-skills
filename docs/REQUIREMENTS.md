@@ -42,5 +42,5 @@ Each tool, what it does, and who needs it. Mac uses Homebrew (`brew`), Linux use
 ## Machine
 
 1. Disk: at least 10 GB free (`df -h .`).
-2. Memory: 8 GB runs 1-3 browsers; 16 GB or more runs up to 6. Details: [PARALLEL.md](PARALLEL.md).
+2. Memory: no minimum. More memory lets more browsers run smoothly. Details: [PARALLEL.md](PARALLEL.md).
 3. Check all of it at once: `sh setup/doctor.sh`.

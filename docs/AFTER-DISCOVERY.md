@@ -13,7 +13,7 @@
 | How many parallel browsers? | Limits simultaneous sessions | Start with one if granted. Zero means no browser |
 | Use approved fixed proxies (yes/no and count)? | Controls which routes can be tested | No, 0. Record only the choice and count |
 
-Use the smallest of your browser allowance, the [live grant](PARALLEL.md) and `(available GiB − 4) ÷ 1.3` rounded down.
+Use the smaller of your browser allowance and the [live grant](PARALLEL.md). Memory is not a limit.
 
 ## Turn verdicts into a decision (1 min)
 

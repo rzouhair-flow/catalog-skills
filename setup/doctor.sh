@@ -10,7 +10,7 @@ limit=$(get parallel_browsers)
 [[ $limit =~ ^[0-6]$ ]] || { echo "Invalid answers. Repeat setup/questionnaire.sh"; exit 1; }
 echo "Viewing local files is available. Selected role $role. Results $(get results)."
 [[ $limit -le $slots ]] || limit=$slots
-echo "RAM $ram MiB, free disk $disk GiB, browser limit $limit, proxies $(get proxy_count)."
+echo "Free disk $disk GiB, browser limit $limit, proxies $(get proxy_count)."
 models=''
 for cli in codex claude agy; do
   if [[ $(get "$cli") == yes ]]; then
@@ -20,7 +20,7 @@ done
 echo "Available assistants:${models:- none}"
 if [[ $role == view ]]; then echo "Ready to view local files."; exit 0; fi
 stop() { echo "Blocked. $1"; exit 1; }
-(( disk >= 10 && ram >= 4096 )) || stop 'Need 10 GiB free and 4 GiB RAM.'
+(( disk >= 10 )) || stop 'Need 10 GiB free disk.'
 has uv && python_ready && engine || stop 'Run setup/install.sh for uv and the Python engine.'
 case $role in
   scrape)
