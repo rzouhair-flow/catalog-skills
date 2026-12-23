@@ -34,6 +34,8 @@ Do NOT load: survey or playbook references; earlier chunk outputs beyond their r
 6. Unmatched pages with their HTTP status:
    `jq -r '.results[] | select(.variant == null) | [.url, (.http_status // "")] | @tsv' <M>/06_run/output/c*.json > <M>/06_run/output/unmatched.tsv`
    Sample 20 across the file before naming a cause (404 = dead source link, 200 = layout or category page).
+7. `.venv/bin/python _tools/follow_map.py pages <slug>`: logs every page field of the discovery map. It names mapped
+   fields the playbook has no step for: add the step in 04, rerun.
 
 ## Outputs
 - `chunks/`, `c###.json` (+ `.agent-tasks.jsonl`, `.families.csv`, `.log`), `unmatched.tsv` -> `output/`

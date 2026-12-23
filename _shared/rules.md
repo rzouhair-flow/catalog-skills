@@ -61,6 +61,18 @@ until the user answers, follow the default written there.
    product of the domain: try each listed source in order before calling a value missing. A stage that
    finds a better or broken source updates the map. The host's row in
    [known-sites.md](known-sites.md) links to it.
+8. **Follow the map, invent last** (decision D30). This is the order for every product and every field:
+
+   | Step | Do | Go on only when |
+   |---|---|---|
+   | 1 | The rank 1 place in `source-map.csv`, read the way it says, minding its traps | it was tried and failed, and that is logged |
+   | 2 | Rank 2, then rank 3, to the last mapped place | each was tried and failed, and that is logged |
+   | 3 | **Last resort: be creative.** Find a new place for that field | - |
+
+   A new place that works joins the map as its last rank (`how` starts with `new route:`) and is used on every product still
+   missing the field, so the next run follows it as a rule. Creative never means passing a refusal (3.3), composing a URL
+   (1.4) or building a SKU. This is enforced, not trusted: `_tools/follow_map.py` does steps 1 and 2 and logs every try in
+   `07_links/output/route-log.csv`, and `gate.py` keeps 08 closed while any mapped route was skipped.
 
 ## 3. Site access
 
@@ -133,15 +145,16 @@ until the user answers, follow the default written there.
 3. `audit-*` and `recon-*` workers stay isolated: never audit a manufacturer you configured.
    Audits stay blind: the survey is the field checklist, never the playbook's values.
 4. Secrets (`CATALOG_ACCESS_TOKEN`, OpenRouter, Mistral, proxy URL) come from env only.
-5. **Models.** Site workers use the model tested for that site (rule 4.6). For other work a strong
+5. **Models.** Product data is read on the model tested for that site (rule 4.6). For other work a strong
    model designs, a mid tier runs, the cheapest reads, code decides, from whichever agent is available. Check
    `uv run python -m catalog_skills.model_choice --task <task>` before model work; pilot first
    and re-run the pilot gate on cumulative numbers after every batch:
    [model-selection.md](../.agents/skills/catalog-scrape/references/model-selection.md).
 6. **Model test per site, mandatory** (decision D28). After discovery, and before any worker starts, find the
    cheapest model and reasoning effort that reads this site's products right. It is agent agnostic: Claude, Codex,
-   Antigravity or any other agent listed in [models.json](models.json) competes on the same text and price basis. Every subagent for that site is
-   then spawned on that setting, never on the lead's own model or a default.
+   Antigravity or any other agent listed in [models.json](models.json) competes on the same text and price basis. Everything that reads product data
+   for that site runs on that setting, never on the lead's own model or a default. The agent that runs the job (commands, checks,
+   fixes) is that agent's `runner` in models.json: the test measures reading, and the cheapest readers stalled as job runners.
    1. Take 10 products across the families and page types, from pages and spec sheets already saved. No new
       requests. `_tools/model_bench.py text` makes the text that every model gets.
    2. Write `fields.json` from `fields.csv`, then `truth.json` by reading the texts, before any model runs.
@@ -206,7 +219,7 @@ until the user answers, follow the default written there.
      `runs/status.html`; it runs on every commit (post-commit hook) and from the fleet watcher.
 10. **Save tokens** (decision D27). Cost must follow the number of sites, never the number of products.
     1. *Scripts do rows, models do sites.* A model sets up a host (01-05) and handles failures. 06-08 run as
-       engine commands with no agent watching; a model wakes on a block, a failed check or the end of the batch.
+       commands (`follow_map.py docs` asks the tested cheap model itself); the agent wakes on a block, a failed check or the end of the batch.
     2. *Start from discovery.* When `00_worth/output/` exists, 01-04 start from its `worth.md`,
        `summary.json`, `source-map.csv` and sample pages. Do not explore the site again.
     3. *Load one row, not the file.* `grep -F <host> _shared/known-sites.md`, never the whole file. In this
@@ -264,3 +277,4 @@ The user decides these. Until then, follow the default.
 | D27 | scraping in one long thread spends tokens on reloading context, not on data | batch discovery, 101 sites | **Decided 2026-12-23 (user):** save tokens by rule: scripts do the rows, models set up sites and fix failures, small loads, fresh sessions, short reports (rule 5.10). Never at the cost of a check. |
 | D28 | every scraping worker ran on one expensive model, whatever the site needed | batch discovery, 101 sites | **Decided 2026-12-23 (user):** discovery tests model tiers and reasoning efforts on a sample, records the best cost for value, and scraping workers start with that setting (rule 4.6). |
 | D29 | the memory reserve (6 GiB) refused every worker on a 16 GB Mac, so no scrape could start | first full scrape, tokistar.com | **Decided 2026-12-23 (user):** no memory requirement anywhere, start regardless of RAM. Disk, CPU, quota and site limits stay. |
+| D30 | the map from discovery was only named in instructions: no script read it, stage 07 passed with nothing collected, and order codes that live in PDFs would have been missed | tokistar.com 07_links | **Decided 2026-12-23 (user):** the scrape follows what discovery found, enforced by code; a new way is the last resort, after every mapped one failed (rule 2.8). |

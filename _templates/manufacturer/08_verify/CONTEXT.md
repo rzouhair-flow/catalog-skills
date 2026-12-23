@@ -13,7 +13,7 @@ Do NOT load: fetched pages in bulk, the playbook's values (the check must not re
 
 ## Process
 1. `uv run python _tools/gate.py <M>/08_verify`; non-zero exit: stop.
-2. No `rows.csv`: write `pass skipped: no stored rows`.
+2. No `rows.csv`, or only its header: write `pass skipped: no stored rows` and copy 07's `coverage.csv` to `output/`.
 3. `uv run python -m catalog_skills.verify --input <M>/01_scope/output/rows.csv --out-dir <M>/08_verify/output --sample 400 --seed 7 > <M>/08_verify/output/stdout.json`
    (pages come from the 07 cache; add `--fetch` only for rows 07 did not reach).
 4. Read `quality.json` only. For each correcting rule (`corrected` / `conflict` verdicts) open 5
@@ -28,5 +28,5 @@ Do NOT load: fetched pages in bulk, the playbook's values (the check must not re
 Write `output/check.md`: `pass <n> rows` if `quality.json` covers the input rows (or the
 sample) and `spot-check.md` has 5 rows for every correcting rule; else `fail: <why>`.
 Line 2 lists untrusted rules, if any.
-`coverage.csv` lists every `source-map.csv` field with products filled, products total and the reason
+`coverage.csv` (written by 07) lists every `source-map.csv` field with products filled, products total and the reason
 for each gap. A field below its mapped coverage with no reason: `fail: coverage <field>`.

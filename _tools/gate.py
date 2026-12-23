@@ -7,12 +7,16 @@
 A check.md passes when its first line is `pass` or starts with `pass ` (e.g. `pass (rung 2)`).
 The first stage has no gate. A stage listed in NEEDS gates on that stage instead of the one
 before it (09_etim needs only 06_run, so ETIM can run without 07/08).
+07_links passes only when `follow_map.py check` proves every route of the discovery map was followed (rule 2.8).
 A stage folder holding discovery-checklist.md also needs every item finished in its output/ copy.
 """
 
 import re
 import sys
 from pathlib import Path
+
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+import follow_map  # noqa: E402
 
 STAGE = re.compile(r"^(\d\d)_")
 NEEDS = {"09": "06"}
@@ -47,6 +51,9 @@ def verdict(stage: Path) -> str:
     first = lines[0].strip() if lines and lines[0].strip() else "fail: empty check.md"
     if passed(first) and (left := unfinished(stage)):
         return f"fail: {CHECKLIST} unfinished: {' '.join(left)}"
+    if passed(first) and stage.name.startswith("07_"):
+        if bad := follow_map.problems(stage.parent):
+            return f"fail: discovery map not followed: {'; '.join(bad)}"
     return first
 
 

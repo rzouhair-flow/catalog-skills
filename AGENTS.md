@@ -3,7 +3,7 @@
 1. Read [replies](_shared/replies.md) and [rules](_shared/rules.md).
 2. Run `python3 _tools/share.py status` from the project root.
 3. Follow one route below. Load only its contract and named inputs, and save tokens by [rule 5.10](_shared/rules.md#5-how-work-is-done): one host row, not the whole site list; file summaries, not contents.
-4. After discovery test the models for that site, then spawn its subagents on the winner ([rule 4.6](_shared/rules.md#4-spend-and-services)). Use engine commands only. Stop at the first failed check. Log missing routes in skill-gaps.md.
+4. **Follow the discovery map, invent last** ([rule 2.8](_shared/rules.md#2-links-only-files-opened-only-for-discovery-reading-or-proof)): every mapped place in order, and a new way only when all of them failed. `gate.py` enforces it. After discovery test the models for that site; its data is read on the winner ([rule 4.6](_shared/rules.md#4-spend-and-services)). Use engine commands only. Stop at the first failed check. Log missing routes in skill-gaps.md.
 5. Never send automatically. Require separate approval for writes, fill blanks only, then update the [log](deliverables/INGEST-LOG.md) and category card.
 
 | Request | Route | Stop at |

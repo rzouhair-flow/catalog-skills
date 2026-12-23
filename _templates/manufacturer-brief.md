@@ -17,7 +17,9 @@ PATH: export PATH="$HOME/.local/share/mise/shims:$PATH"
 
 3. Save tokens (rule 5.10): start from `00_worth/output/` when it exists, grep your host's row in
    `known-sites.md`, query files instead of printing them, hand back at most 10 lines plus the report path.
-4. Lead: start this worker with the command from `python3 _tools/model_bench.py pick <slug>`, whatever agent it names (rule 4.6).
+4. Follow `00_worth/output/source-map.csv` in rank order (rule 2.8, `_tools/follow_map.py plan <slug>`). A new route is the last
+   resort, after every mapped one failed for that product and field. The gate checks it.
+5. Lead: start this worker with the command from `python3 _tools/model_bench.py pick <slug>`, whatever agent it names (rule 4.6).
 
 ## Browser (rules 3.2 rung 2): you share ONE browser with 2 other agents
 - Use only `mcp__playwright__browser_run_code_unsafe` (load via ToolSearch). Never

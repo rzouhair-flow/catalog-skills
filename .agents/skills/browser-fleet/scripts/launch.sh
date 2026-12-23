@@ -1,6 +1,6 @@
 #!/bin/bash
-# Launch one fleet agent: one hc terminal, one visible browser on one proxy, on the agent, model
-# and effort that discovery chose for this host (rule 4.6), whichever agent that is. No tested model: it refuses to start.
+# Launch one fleet agent: one hc terminal, one visible browser on one proxy, on the agent that
+# won this host's test (rule 4.6), with its runner model from _shared/models.json. No tested model: it refuses to start.
 # usage: RUN=runs/<job> JOB=<tag> HOST=<slug> launch.sh <agent-name> <proxy-N> "<prompt>"
 # Run from the repo root. Stagger calls about 60 s (sleep between them) so a host never sees a burst.
 set -euo pipefail

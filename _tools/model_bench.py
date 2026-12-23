@@ -24,7 +24,8 @@ from urllib.parse import urljoin
 
 ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT / "src"))
-MODELS = json.loads((ROOT / "_shared/models.json").read_text())["models"]  # any agent, prices with their source
+LIST = json.loads((ROOT / "_shared/models.json").read_text())
+MODELS = LIST["models"]  # any agent, prices with their source
 EFFORTS = ("low", "medium", "high")
 REPEATS, BATCH, WORKERS, TIMEOUT = 2, 5, 3, 600
 OFF = ("apps", "plugins", "hooks", "shell_tool", "unified_exec", "view_image", "browser_use", "computer_use", "multi_agent")
@@ -337,14 +338,15 @@ def score(slug):
 
 
 def pick(slug, mcp=None, root=ROOT):
-    """The command that starts a worker on the setting discovery chose, with the browser servers of an MCP config.
-    The prompt goes last. Whatever agent won the test is the agent that runs."""
+    """The command that starts a site's worker, with the browser servers of an MCP config. The prompt goes last.
+    The agent is the one that won the site's test. Its runner model does the job; follow_map.py reads data on the tested one."""
     p = root / "manufacturers" / slug / "00_worth" / "output" / "summary.json"
     s = json.loads(p.read_text()) if p.is_file() else {}
     model, effort = s.get("scrape_model"), s.get("scrape_effort")
     if model not in MODELS or effort not in EFFORTS:
         sys.exit(f"STOP: {slug} has no tested model. Run discovery step F6 first (rule 4.6).")
     agent = MODELS[model]["agent"]
+    model, effort = LIST["runners"][agent]
     if agent == "claude":
         return ["claude", "--permission-mode", "auto", "--model", model, "--effort", effort] + (["--mcp-config", str(mcp), "--strict-mcp-config"] if mcp else [])
     if agent == "agy":
@@ -368,9 +370,9 @@ def selftest():
         o = Path(tmp) / "manufacturers/a.com/00_worth/output"
         o.mkdir(parents=True)
         (o / "summary.json").write_text('{"scrape_model": "gpt-6-luna", "scrape_effort": "low"}')
-        assert pick("a.com", root=Path(tmp)) == ["codex", "--approve-for-me", "-m", "gpt-6-luna", "-c", "model_reasoning_effort=low"]
+        assert pick("a.com", root=Path(tmp)) == ["codex", "--approve-for-me", "-m", "gpt-6.1-terra", "-c", "model_reasoning_effort=medium"]
         (o / "summary.json").write_text('{"scrape_model": "claude-haiku-5-5", "scrape_effort": "high"}')
-        assert pick("a.com", "x.json", Path(tmp))[:5] == ["claude", "--permission-mode", "auto", "--model", "claude-haiku-5-5"]
+        assert pick("a.com", "x.json", Path(tmp))[:5] == ["claude", "--permission-mode", "auto", "--model", "claude-sonnet-5-6"]
         for bad in ('{"scrape_model": null}', '{"scrape_model": "x; rm", "scrape_effort": "low"}'):
             (o / "summary.json").write_text(bad)
             try:

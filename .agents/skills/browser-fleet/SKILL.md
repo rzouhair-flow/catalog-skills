@@ -43,7 +43,8 @@ Set two names once and use them everywhere: `RUN=runs/<job>` (git-ignored work f
    | many small hosts (under about 50 rows each) | one agent per proxy walks a host list, one browser per host | [brief-small.md](references/brief-small.md) |
    | "find every product", new maker | full-site discovery, then capture | [brief-fullsite.md](references/brief-fullsite.md) |
 
-   **Model:** `launch.sh` starts the agent, model and effort that discovery tested for that host
+   **Model:** `launch.sh` starts the agent that won the host's test, on its runner model (rule 4.6);
+   product data is read on the tested model
    (`HOST=<slug>`, rule 4.6) and refuses a host without one. Agents that walk several small hosts: group
    hosts with the same setting and pass one of them.
    Browsers per host = **6, mandatory** (D21): the lead on the direct browser + one per proxy 1-5,
