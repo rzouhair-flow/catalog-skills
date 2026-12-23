@@ -11,7 +11,8 @@ d=$out/e$ex; mkdir -p "$d/chunks"
 [ -n "$(ls "$d/chunks")" ] || split -l 50 -a 3 "$urls" "$d/chunks"/c
 case "$ex" in
   0) ;;
-  [1-5]) p=$(secret-tool lookup service "catalog-proxy-$ex") || exit 1
+  [1-5]) if command -v secret-tool >/dev/null; then p=$(secret-tool lookup service "catalog-proxy-$ex") || exit 1
+    else p=$(security find-generic-password -s "catalog-proxy-$ex" -w) || exit 1; fi  # macOS: start through hc, ssh cannot open the Keychain
     [ -n "$p" ] || exit 1
     export HTTPS_PROXY="$p" HTTP_PROXY="$p" CATALOG_HTTP_PROXY="$p";;
   *) exit 1;;
