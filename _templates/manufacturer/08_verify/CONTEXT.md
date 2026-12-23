@@ -5,6 +5,7 @@ One job: field-by-field findings for stored rows, with every correcting rule spo
 ## Inputs
 - Working (this run): `<M>/01_scope/output/rows.csv`
 - Reference (every run): field statuses only, `jq '.fields | map_values(.status)' <M>/03_survey/output/<host>.json` (what the site publishes = the checklist)
+- Working (this run): `<M>/00_worth/output/source-map.csv`
 - Reference (every run): `.agents/skills/catalog-verify/references/verdicts.md`
 - Reference (every run): `_shared/rules.md` (sections 1 and 5)
 
@@ -21,9 +22,11 @@ Do NOT load: fetched pages in bulk, the playbook's values (the check must not re
    row; its corrections are not handed over. Never edit rows by hand.
 
 ## Outputs
-- `findings.csv`, `corrections.csv`, `review.csv`, `documents.csv`, `quality.json`, `spot-check.md` -> `output/`
+- `findings.csv`, `corrections.csv`, `review.csv`, `documents.csv`, `quality.json`, `spot-check.md`, `coverage.csv` -> `output/`
 
 ## Check
 Write `output/check.md`: `pass <n> rows` if `quality.json` covers the input rows (or the
 sample) and `spot-check.md` has 5 rows for every correcting rule; else `fail: <why>`.
 Line 2 lists untrusted rules, if any.
+`coverage.csv` lists every `source-map.csv` field with products filled, products total and the reason
+for each gap. A field below its mapped coverage with no reason: `fail: coverage <field>`.

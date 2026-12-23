@@ -4,6 +4,7 @@ One job: the replayable playbook for this host, and 12 product pages it was not 
 
 ## Inputs
 - Working (this run): `<M>/02_discover/output/product-urls.txt`
+- Working (this run): `<M>/00_worth/output/source-map.csv` (every page-sourced field in it gets a step)
 - Reference (every run): `<M>/03_survey/output/<host>.json`
 - Reference (every run): `.agents/skills/catalog-recon/references/playbook.md`
 - Reference (every run): `_shared/rules.md` (sections 1-3)

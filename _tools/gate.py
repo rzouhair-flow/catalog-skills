@@ -7,6 +7,7 @@
 A check.md passes when its first line is `pass` or starts with `pass ` (e.g. `pass (rung 2)`).
 The first stage has no gate. A stage listed in NEEDS gates on that stage instead of the one
 before it (09_etim needs only 06_run, so ETIM can run without 07/08).
+A stage folder holding discovery-checklist.md also needs every item finished in its output/ copy.
 """
 
 import re
@@ -15,6 +16,27 @@ from pathlib import Path
 
 STAGE = re.compile(r"^(\d\d)_")
 NEEDS = {"09": "06"}
+CHECKLIST = "discovery-checklist.md"
+ITEM = re.compile(r"^- \[(.*?)\] ([A-Z]\d+) (.*)$", re.M)
+
+
+def unfinished(stage: Path) -> list[str]:
+    """Checklist ids not proven: [x] must name a file in output/, [n/a] must give a reason."""
+    template = stage / CHECKLIST
+    if not template.is_file():  # stages without a checklist, and workspaces older than it
+        return []
+    out = stage / "output"
+    copy = out / CHECKLIST
+    text = copy.read_text(encoding="utf-8") if copy.is_file() else ""
+    done = set()
+    for mark, item, rest in ITEM.findall(text):
+        proof = rest.partition("=>")[2].strip()
+        names = [w.strip("`,;:()") for w in proof.split()]
+        files = [n for n in names if n and n not in (CHECKLIST, "check.md") and (out / n).is_file()]
+        if (mark == "x" and files) or (mark == "n/a" and proof):
+            done.add(item)
+    wanted = [item for _, item, _ in ITEM.findall(template.read_text(encoding="utf-8"))]
+    return [item for item in wanted if item not in done]
 
 
 def verdict(stage: Path) -> str:
@@ -22,7 +44,10 @@ def verdict(stage: Path) -> str:
     if not check.is_file():
         return "not run"
     lines = check.read_text(encoding="utf-8").splitlines()
-    return lines[0].strip() if lines and lines[0].strip() else "fail: empty check.md"
+    first = lines[0].strip() if lines and lines[0].strip() else "fail: empty check.md"
+    if passed(first) and (left := unfinished(stage)):
+        return f"fail: {CHECKLIST} unfinished: {' '.join(left)}"
+    return first
 
 
 def passed(text: str) -> bool:

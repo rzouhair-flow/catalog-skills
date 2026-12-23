@@ -32,7 +32,22 @@ def test_gate_stops_until_previous_stage_passes(tmp_path: Path) -> None:
     gate = str(REPO_ROOT / "_tools" / "gate.py")
     assert _run(gate, str(ws / "00_worth")).returncode == 0
     assert _run(gate, str(ws / "01_scope")).returncode == 1
-    (ws / "00_worth" / "output" / "check.md").write_text("pass funded sample\n")
+    out = ws / "00_worth" / "output"
+    (out / "check.md").write_text("pass funded sample\n")
+    stop = _run(gate, str(ws / "01_scope"))
+    assert stop.returncode == 1 and "unfinished: A1" in stop.stdout  # pass alone is not enough
+    blank = (ws / "00_worth" / "discovery-checklist.md").read_text(encoding="utf-8")
+    items = [x for x in blank.splitlines() if x.startswith("- [ ] ")]
+    ticked = [x.replace("[ ]", "[x]") + " => worth.md: seen" for x in items]
+    copy = out / "discovery-checklist.md"
+    copy.write_text("\n".join(ticked))
+    assert _run(gate, str(ws / "01_scope")).returncode == 1  # evidence file does not exist
+    (out / "worth.md").write_text("x\n")
+    copy.write_text("\n".join(ticked[1:]))
+    assert "unfinished: A1." in _run(gate, str(ws / "01_scope")).stdout  # deleted line
+    copy.write_text("\n".join([items[0].replace("[ ]", "[n/a]") + " =>", *ticked[1:]]))
+    assert _run(gate, str(ws / "01_scope")).returncode == 1  # n/a without a reason
+    copy.write_text("\n".join([items[0].replace("[ ]", "[n/a]") + " => new host", *ticked[1:]]))
     assert _run(gate, str(ws / "01_scope")).returncode == 0
     assert _run(gate, str(ws / "02_discover")).returncode == 1  # 01 not run
     (ws / "01_scope" / "output" / "check.md").write_text("pass\n")
