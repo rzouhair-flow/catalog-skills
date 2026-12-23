@@ -5,6 +5,7 @@ fallback, without opening a file.
 
 ## Inputs
 - Working (this run): `<M>/01_scope/output/rows.csv`
+- Working (this run): `<M>/00_worth/output/source-map.csv` (fields to read from documents and index pages)
 - Reference (every run): `_shared/rules.md` (section 2)
 - Reference (every run): `.agents/skills/catalog-verify/references/verdicts.md` (spec-sheet ladder, document types)
 
@@ -26,7 +27,8 @@ Do NOT load: PDFs, the spec-resolve skill (downloads are proof, not collection).
 7. **Fields only inside documents** (the recipe marks them `in_document`, e.g. ordering codes or specs
    printed only in the spec sheet): write `needs-extract.csv` (page URL, field, document URL), only
    for document URLs robots.txt allows (rule 3.1; a disallowed path stays a link). Extraction runs
-   only when the user asks: once per URL, streamed, 40 MB cap; text layer first, OCR only when the
+   for every field `source-map.csv` lists with a document source (rules 2.7), otherwise only when the
+   user asks: once per URL, streamed, 40 MB cap; text layer first, OCR only when the
    text layer is empty or garbled (paid OCR is spend, rule 4); keep the extracted text and tables,
    `sha256`, URL and fetch date; then delete the file. A rerun skips an unchanged `sha256`. Today's
    engine (`spec_resolve`) keeps fetched PDFs in `runs/_cache/`: delete them after extraction and log

@@ -89,7 +89,7 @@ spec_sheet,0,30,click_only,https://archive.example-lighting.com/products/a2
 
 ## Handle a block immediately
 
-1. Leave disallowed paths closed. Respect visit times and rates. Bans in site terms do not stop a run (rule 3.7). Hold if permission is unclear.
+1. Leave disallowed paths closed. Respect visit times and rates. Bans in site terms do not stop a run (rule 3.8). Hold if permission is unclear.
 2. Stop every worker on that host for 401, 403, 429, a challenge, CAPTCHA or denial.
 3. Mark `check.md` failed with UTC time, status, reason and any `Retry-After`. Never bypass or reassign refused work.
 4. Resume only after the required wait and renewed permission under the [access rules](../_shared/rules.md).

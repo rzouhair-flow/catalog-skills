@@ -35,7 +35,7 @@ PATH: export PATH="$HOME/.local/share/mise/shims:$PATH"
   `site_playbook check --html-only` replays them offline. Log this as a gap row (G6 stopgap).
 
 ## Hard rules (from _shared/rules.md; never break)
-- Links only: never download PDFs, images, IES, ZIP, CAD/BIM. Record URLs.
+- Links only: never download PDFs, images, IES, ZIP, CAD/BIM. Record URLs. Exception: 00 reads spec sheet PDFs for SKU and product data (rules 2.5).
 - Never compose URLs: only URLs a page or sitemap states.
 - No consent/login/cart clicks; bot check or captcha = wait, never solve; captcha = `fail` at rung 2.
 - Use the approved read-only export in 01. Record any missing baseline.

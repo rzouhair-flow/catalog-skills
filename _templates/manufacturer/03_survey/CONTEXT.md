@@ -5,6 +5,7 @@ One job: for every product field, the route this site uses, proved on real produ
 ## Inputs
 - Working (this run): `<M>/02_discover/output/product-urls.txt`
 - Working (this run): `<M>/01_scope/output/origin.txt`
+- Working (this run): `<M>/00_worth/output/source-map.csv` (start from its routes, prove them, update it)
 - Reference (every run): `_shared/rules.md` (sections 2 and 3)
 - Reference (every run): `.agents/skills/catalog-recon/references/site-survey.md` (checklist)
 - Reference (every run): `_shared/lessons/identity.md`
