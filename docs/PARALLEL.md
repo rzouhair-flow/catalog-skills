@@ -51,7 +51,7 @@ Reuse saved evidence, product exports and listings first. Fewer requests save ti
 
 ## Slow down or stop (1 min to log)
 
-1. Check robots.txt, site terms, permitted paths and time windows before access. Keep disallowed paths closed.
+1. Check robots.txt, permitted paths and time windows before access. Keep disallowed paths closed.
 2. Space page starts at least 2 seconds apart across the site, including all tabs and workers. Apply stricter site limits. Hold if parallel checks cannot comply.
 3. For slow but permitted loads, add 0.5 seconds per slowdown, at most once a minute. Keep the longer gap through 20 clean pages.
 4. On 401, 403, 429, CAPTCHA, challenge or denial, stop **every worker on that site immediately**.

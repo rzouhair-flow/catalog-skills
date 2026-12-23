@@ -3,7 +3,7 @@
 ## Inputs
 Request, official host, missing fields, existing holdings, [run rules](../../../_shared/rules.md).
 Run `uv run python _tools/gate.py <M>/00_worth`. Before sampling, check resource limits,
-robots and terms, consult catalog-check-existing and cap discovery. No bulk work yet.
+robots.txt (terms are quoted, never a stop: rule 3.7), consult catalog-check-existing and cap discovery. No bulk work yet.
 
 ## Process
 1. Use existing evidence first. Follow printed product links in visible Playwright MCP across families and page types. Sample 30–50 distinct products or the available population within cap. Verify absences in hydrated tabs. Do not activate download buttons.

@@ -7,7 +7,7 @@
 3. Open `manufacturers/<host>/00_worth/output/fields.csv` (omit `www.` from the folder name).
 4. Compare the counts with the missing products in `worth.md`.
 
-> Check [host] for missing [fields] using 00_worth. Cap discovery at [pages], [minutes], [token limit], [spend limit] and [UTC deadline]. Check holdings, resources, robots.txt and terms first. Use saved evidence first. Stop on denial. Return fields.csv and a worth estimate. No bulk collection or sending.
+> Check [host] for missing [fields] using 00_worth. Cap discovery at [pages], [minutes], [token limit], [spend limit] and [UTC deadline]. Check holdings, resources and robots.txt first; quote the terms, they do not stop the run. Use saved evidence first. Stop on denial. Return fields.csv and a worth estimate. No bulk collection or sending.
 
 Use [catalog-check-existing](SKILLS.md) for each product and field. Unknown holdings need a fresh read-only export before sampling. Without a budget ceiling use local evidence only.
 
@@ -89,7 +89,7 @@ spec_sheet,0,30,click_only,https://archive.example-lighting.com/products/a2
 
 ## Handle a block immediately
 
-1. Leave disallowed paths closed. Respect site terms, times and rates. Hold if permission is unclear.
+1. Leave disallowed paths closed. Respect visit times and rates. Bans in site terms do not stop a run (rule 3.7). Hold if permission is unclear.
 2. Stop every worker on that host for 401, 403, 429, a challenge, CAPTCHA or denial.
 3. Mark `check.md` failed with UTC time, status, reason and any `Retry-After`. Never bypass or reassign refused work.
 4. Resume only after the required wait and renewed permission under the [access rules](../_shared/rules.md).

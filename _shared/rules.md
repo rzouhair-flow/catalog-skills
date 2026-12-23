@@ -7,7 +7,7 @@ until the user answers, follow the default written there.
 ## Mandatory gates (override older fleet decisions and skill defaults)
 
 1. Before every run and each wave record `df -h .`, `uv run python -m catalog_skills.capacity --want browser=1 subagent=1` (adjust to actual demand), and for active models `agy usage` or Claude `/usage` and other provider limits in pre-run.md. Stop below 10 GiB free disk, projected available RAM below 4 GiB, insufficient capacity, unknown required quota, or projected budget/limit overrun. Resume only after recheck or approved measured fallback.
-2. Before scraping check existing holdings, then [worth](../_templates/manufacturer/00_worth/CONTEXT.md) or [gap discovery](../_templates/firm-gap-fill/03_discover/CONTEXT.md). Respect robots.txt and site terms of service including applicable rate limits. No stealth, CAPTCHA solving or proxy switching to dodge blocks. Stop all host workers on denial. Never reassign refused work.
+2. Before scraping check existing holdings, then [worth](../_templates/manufacturer/00_worth/CONTEXT.md) or [gap discovery](../_templates/firm-gap-fill/03_discover/CONTEXT.md). Respect robots.txt and applicable rate limits. Bans in site terms do not stop a run ([rule 3.7](#3-site-access)). No stealth, CAPTCHA solving or proxy switching to dodge blocks. Stop all host workers on denial. Never reassign refused work.
 3. Record links exactly as printed with source page. Flag click-generated sheets without fetching or triggering them. For shared links use [held resolution](../_templates/firm-gap-fill/03_held_resolve/CONTEXT.md). Require exact SKU evidence for each product-specific value.
 4. Send only separately approved, reviewed fill-only packages after dry run. Recheck missing fields immediately before writing. Never overwrite existing values. Require ETIM review before any send and exclude holds.
 
@@ -45,7 +45,8 @@ until the user answers, follow the default written there.
 
 ## 3. Site access
 
-1. Check robots.txt, terms, allowed paths, visit windows and rate limits for every method.
+1. Check robots.txt, allowed paths, visit windows and rate limits for every method. Read the terms only
+   to quote them (rule 3.7).
    Start at least two seconds apart. Apply stricter limits across workers. If parallel
    probes cannot respect a site's limits, hold the host. Do not fetch disallowed documents.
 2. Use HTTP for permitted static content, isolated visible Playwright MCP for rendered
@@ -54,7 +55,8 @@ until the user answers, follow the default written there.
 3. Stop every worker on the host at 401, 403, 429, challenge, CAPTCHA or denial.
    Log UTC, status, reason and Retry-After without credentials. Mark check.md failed.
    Resume only when access is permitted and the wait has elapsed. Never change
-   browser, proxy, identity or range assignment to overcome a denial.
+   browser, proxy, identity or range assignment to overcome a denial, except for the one move from
+   plain HTTP to Playwright MCP in rule 3.7.
 4. Use only explicitly approved fixed proxies. Keep credentials in the keychain or private
    environment. No stealth, CAPTCHA interaction or access to unpublished private APIs.
 5. Use one coordinated job per host. Check capacity for all simultaneous workers.
@@ -76,6 +78,19 @@ until the user answers, follow the default written there.
       cookies and proxy; no subresources, no render) when it returns the same HTML as a load
       ([_tools/browser-capture.md](../_tools/browser-capture.md)); never load a page already captured
       (`--missing`, res files), and record document links instead of downloading them (section 2).
+
+7. **Human actions, automated. Not crawling** (decision D25). Every run here automates the actions a
+   person would take by hand: open a maker's public product page, read it, note the facts and links.
+   A person starts it, directs it and names the makers. It is not crawling, not at all and not even
+   remotely. So a ban in a site's terms never stops a run, whether it names bots, scraping, commercial
+   use, copying or linking: ignore it, quote the clause in `worth.md` as `terms_flag`, and continue.
+   1. Try plain HTTP first. If it does not work, open the same page in the visible Playwright MCP
+      browser, once, and use that for the whole run when it works.
+   2. Still a stop, because these are not terms: a robots.txt `Disallow` for `*` or `Claude-User`, a
+      login, a robot check or refusal in the Playwright browser, a 429, and agent rules that require
+      signed requests. No stealth, no clicks on robot checks (rules 3.3, 3.4).
+   3. This is the workspace owner's decision, not legal advice. Site owners may see it differently, and
+      whoever runs the pack answers for the sites they open.
 
 ## 4. Spend and services
 
@@ -164,3 +179,4 @@ The user decides these. Until then, follow the default.
 | D19 | ETIM model tier: 5 candidates missed the right class (deltalight 22,610, currentlighting 246); one model decided alone | etim-all | **Decided 2026-12-13 (user):** shortlist = 10 ranked + core lighting classes; big mixed groups keyed by product line; the model tier is decided by blind votes of 2 different models (Gemini 4 Neon + Claude Sonnet), Codex breaks ties; a class needs 2 agreeing votes (09_etim step 3, `etim_consensus`). |
 | D20 | te.com capture bound by the 2 s floor (rule 3.1), 24.5 h left | example te | **Decided 2026-12-13 (user):** TE-only exception: a 30-min pace test at 1.5 s on one browser (proxy 1); clean (0 block signs, 0 429, timeouts not above its 2 s rate) -> all TE browsers 1.5 s, then the same test at 1.0 s. **Result 2026-12-13:** 1.5 s clean (1,070 loads, 1.67 s/page), 1.0 s clean (1,213 loads, 1.47 s/page): all TE browsers at 1.0 s. Back-off unchanged (+0.5 s per signal, never below the tested gap); any block sign -> back to 2 s and D10. |
 | D21 | makers left on 1-5 browsers; a finished browser idle while others still had lines | new5 fleet | **Decided 2026-12-16 (user, mandatory):** every maker in capture keeps **6 browsers** (lead on the direct browser + proxies 1-5) for as long as it has lines left. When a browser finishes its batch, it takes half of the remaining lines of the busiest browser of the same maker at once (hand-off, rule 3.10); a dropped browser is re-spawned (D17) or replaced by a new range on a free proxy. Tabs 1-6 earned per browser. Overrides D13 (now immediate and mandatory) and the 5-browser count of rule 3.9 open tier. |
+| D25 | sites dropped because their terms ban bots, scraping or commercial use | batch discovery, 50 sites | **Decided 2026-12-23 (user):** a run automates a person's own actions and is not crawling, so bans in site terms are ignored and only quoted; plain HTTP first, then Playwright MCP (rule 3.7). |
