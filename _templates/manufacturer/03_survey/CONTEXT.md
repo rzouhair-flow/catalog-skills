@@ -14,7 +14,7 @@ One job: for every product field, the route this site uses, proved on real produ
 Do NOT load: playbooks, other hosts' recipes beyond the one example, the recon queue procedure.
 
 ## Process
-1. `uv run python _tools/gate.py <M>/03_survey`; non-zero exit: stop.
+1. `uv run python _tools/gate.py <M>/03_survey`; on failure repair the prerequisite and rerun the gate (rule 5.2).
 2. `uv run python -m catalog_skills.capacity --want fetch=1`; start only if granted.
 3. A recipe already in `<M>/03_survey/output/<host>.json` with `sample_size` >= 25 and no 401/403/429 in
    `fetch_failures`: re-check it on 20 other URLs and skip to Check (any other recipe: rename it
@@ -52,8 +52,8 @@ Write `output/check.md`, first matching line wins:
 On a rung-2 host the checklist's blind check and `site_survey check` on 20 may be left to 05's 12
 unseen pages: say so on line 2 of `check.md`.
 
-**Blocked (401/403/429/Cloudflare)?** Do not stop: capture the pages in the Playwright MCP browser
-([_tools/browser-capture.md](../../../_tools/browser-capture.md); rules 3.2 rung 2), import them, and run
-this step's engine command on the cache. Only a rung-2 failure stays `fail`.
+Apply rules 3.3 and 5.2 to failed sources. Continue with permitted evidence. For missing
+rendered data, import verified captures per [_tools/browser-capture.md](../../../_tools/browser-capture.md)
+and rerun the survey on the cache. Preserve evidence of any unresolved gaps.
 
 `<D>` = max(2, robots Crawl-delay from 02 `probe.txt`); above 15 use rung 2 at 5 s (rules 3.1, D4).

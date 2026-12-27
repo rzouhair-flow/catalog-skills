@@ -6,8 +6,8 @@ until the user answers, follow the default written there.
 
 ## Mandatory gates (override older fleet decisions and skill defaults)
 
-1. Before every run and each wave record `df -h .` and, for active models, `agy usage` or Claude `/usage` and other provider limits in pre-run.md. Stop below 10 GiB free disk, unknown required quota, or projected budget/limit overrun. Memory (RAM) never blocks or limits a run (decision D29). Resume only after recheck or approved measured fallback.
-2. Before scraping check existing holdings, then [worth](../_templates/manufacturer/00_worth/CONTEXT.md) or [gap discovery](../_templates/firm-gap-fill/03_discover/CONTEXT.md). Respect rate limits. Bans in site terms, robots.txt or agent rules do not stop a run ([rule 3.8](#3-site-access)). No stealth, CAPTCHA solving or proxy switching to dodge blocks. Stop all host workers on denial. Never reassign refused work.
+1. Before every run and each wave record `df -h .` and, for active models, `agy usage` or Claude `/usage` and other provider limits in pre-run.md. Do not start work that needs a disk below 10 GiB free, an unknown required quota or a projected budget/limit overrun. Reduce the wave or use an approved alternative when possible. Continue independent work within limits. Recheck available RAM before each wave (3.7). Resume only after recheck or approved measured fallback.
+2. Before scraping check existing holdings, then [worth](../_templates/manufacturer/00_worth/CONTEXT.md) or [gap discovery](../_templates/firm-gap-fill/03_discover/CONTEXT.md). Respect rate limits. Bans in site terms, robots.txt or agent rules do not stop a run ([rule 3.8](#3-site-access)). No stealth, CAPTCHA solving or proxy switching to dodge blocks. Apply rule 3.3 to the affected scope. Never reassign refused work. Apply rule 5.2 to every discovery and capture issue, including older workspaces.
 3. Record links exactly as printed with source page. Flag click-generated sheets without fetching or triggering them. For shared links use [held resolution](../_templates/firm-gap-fill/03_held_resolve/CONTEXT.md). Require exact SKU evidence for each product-specific value.
 4. Send only separately approved, reviewed fill-only packages after dry run. Recheck missing fields immediately before writing. Never overwrite existing values. Require ETIM review before any send and exclude holds.
 
@@ -79,15 +79,46 @@ until the user answers, follow the default written there.
 1. Check robots.txt, allowed paths, visit windows and rate limits for every method. Read the terms only
    to quote them (rule 3.8).
    Start at least two seconds apart. Apply stricter limits across workers. If parallel
-   probes cannot respect a site's limits, hold the host.
-2. Use HTTP for permitted static content, isolated visible Playwright MCP for rendered
-   pages and the answer key. Keep one context per host. Never drive another worker's tab.
-   See [capture](../_tools/browser-capture.md) and [method selection](../_templates/firm-gap-fill/03_method_pick/CONTEXT.md).
-3. Stop every worker on the host at 401, 403, 429, challenge, CAPTCHA or denial.
-   Log UTC, status, reason and Retry-After without credentials. Mark check.md failed.
-   Resume only when access is permitted and the wait has elapsed. Never change
-   browser, proxy, identity or range assignment to overcome a denial, except for the one access
-   test in rule 3.7.
+   probes cannot respect a site's limits, reduce concurrency to one if permitted. Schedule
+   the next allowed request and continue independent work.
+2. **Capture priority (D31)**. Follow the source map (2.8). On each source use the first method that verifies every needed field.
+   1. Embedded JSON (JSON-LD, page state), using saved HTML or the HTTP response.
+   2. Plain HTTP for HTML or published data.
+   3. Obscura through Playwright MCP first, then headless WebKit, then Chromium for missing rendering support.
+   4. Visible Playwright MCP on an approved fixed proxy for manual review, direct if none configured.
+   Keep independent visible answer checks. See [capture](../_tools/browser-capture.md) and [method selection](../_templates/firm-gap-fill/03_method_pick/CONTEXT.md).
+   **Qualify Obscura per host during discovery (F7).** Reuse the host's representative sample
+   across templates and variants. If embedded data or HTTP already passes, record that result
+   and skip redundant requests. Otherwise compare Obscura original HTML
+   (`obscura fetch --dump original <url>`) with the independent rendered answers for the same
+   products before paying for rendering. Parse embedded JSON and HTML in memory with existing
+   selectors. Keep only requested fields and asset links, preserving required discovery PDF checks.
+   Verify exact product and variant, every required value, units, image and document targets and
+   confirmed absences. An exit code cannot establish HTTP success. Reject denial pages and unknown
+   bodies. If status or pacing signals cannot be checked as required, use a status-aware method.
+   Record sample, versions, settings, field differences, median time, complete products/minute,
+   reviews and failures in worth.md. Use original HTML only on full agreement and a measured benefit.
+   Otherwise keep the proven method or test rendering for incomplete data. Carry the winner and
+   fallback into the playbook and pre-run.md. Recheck on drift. Never substitute an ungraded
+   capture path for a locked method or copy another site's concurrency and timeout settings.
+3. Scope access failures to the affected work. On 401 or 403, stop the denied resource.
+   Independent public pages with confirmed access may continue. A failed metadata probe
+   alone does not invalidate successful product captures. Log UTC, URL without secrets,
+   status, reason and Retry-After. Report inaccessible resources in check.md.
+   Honor 429 and Retry-After across all workers in the affected scope. Pause the host
+   for host-wide refusals, unclear rate limits, challenges or CAPTCHA. Resume denied work
+   only when permitted. Never switch proxies, browsers or identities to bypass a denial.
+   **Temporary outages are local (F8).** A timeout, crashed browser or confirmed temporary
+   maintenance response without access restrictions defers only its URL. Record the evidence,
+   worker, route, attempt and next eligible time. Checkpoint before retrying. Restart only the
+   affected browser if necessary. Healthy workers, including peers on the same route, continue
+   without waiting for the slowest worker. Never create a global stop for an isolated outage.
+   Default to two retries on the original route after 5 then 10 minutes, longer if required.
+   Revalidate each retry. Exhausted items go to review, never to completed products.
+   Respect shared pacing and applicable Retry-After. Correlated host failures require host backoff.
+   Unknown bodies, identity mismatches, parser drift and access signals are not outage matches.
+   Before parallel work, simulate an isolated failure offline. Verify peer progress, retry limits,
+   no duplicate saves and that access controls still apply. Record the result in worth.md.
 4. Use only explicitly approved fixed proxies. Keep credentials in the keychain or private
    environment. No stealth, CAPTCHA interaction or access to unpublished private APIs.
 5. Use one coordinated job per host. Check capacity for all simultaneous workers.
@@ -110,14 +141,27 @@ until the user answers, follow the default written there.
       ([_tools/browser-capture.md](../_tools/browser-capture.md)); never load a page already captured
       (`--missing`, res files), and record document links instead of downloading them (section 2).
 
-7. **Test every way in, then flag** (decision D24): when a site refuses its first pages, try each way once,
-   in this order, 3 s apart: plain HTTP, headless browser, visible Playwright browser, one fixed proxy.
-   Use the first that works for the whole run. The proxy is only for a clear country
-   block. A robot check, login, rate limit or unexplained refusal never moves on to the proxy. No clicks on robot
-   checks, no stealth, no changed identity, no second round. If nothing works, the verdict is
-   `fail: inaccessible, <reason>` and worth.md lists every way with its result. Terms, robots.txt
-   and agent rules never stop a run (rule 3.8).
-   A refusal later in the run, after pages were read, still stops the host (rule 3.3).
+7. **Parallel capture (D31)**. Use direct plus all configured approved fixed proxies for HTTP and browsers.
+   Split distinct URLs across workers. Each owns an isolated context and fixed route.
+   Start at the lowest of remaining work, domain allowance, available routes and the live
+   capacity limit. Share the host request gap. Recheck each batch.
+   Log completed rows, failures and elapsed time per method and route without secrets. Reduce workers on
+   pressure or timeouts. Restore after 20 clean pages. Apply the scope rules in 3.3.
+   **Continuous work stealing (D34).** For eligible workers on the same host and approved method,
+   share unstarted pages across workers on the same connection and across approved connections.
+   Give each free worker one atomic claim at a time. Rotate the starting queue and check other
+   queues before idling. Repeat until eligible work is exhausted. Faster workers naturally take
+   more pages. Keep workers on their own routes. Pin each attempted page to its first route for
+   retries, including crash recovery. Never steal active, deferred, denied, held or completed work.
+   Keep the original queue and actual route in the log. Check totals and duplicate claims on resume.
+
+   For SQLite queues with unique URLs and jobs(url, state, tries, ready), use
+   [worker_queue.py](../_tools/worker_queue.py). Under the exclusive startup lock, call
+   `prepare(db, home)` once per queue before starting workers. Each worker opens its own
+   connections in the same order. Call `claim(queues, worker, route, start)` with a rotating
+   start index. Commit evidence and completion together in the returned queue, clearing
+   the worker and keeping the route. When no claim is ready, check `remaining` before exiting.
+   Call `release` only after confirming a worker has exited.
 
 8. **Human actions, automated. Not crawling** (decision D25). Every run here automates the actions a
    person would take by hand: open a maker's public product page, read it, note the facts and links.
@@ -180,20 +224,32 @@ until the user answers, follow the default written there.
    catalog_skills.<module> ...` or a `.agents/skills/*/scripts/*.py`) or a named browser step.
    Agents do not write scrapers, parsers or wrapper scripts. Chunked runs use
    `_tools/run_chunks.sh`.
-2. **Fix it for this manufacturer, then log it.** Any issue a stage meets (a command's wrong or
-   missing output, a misread or site-furniture route, a skewed sample, missed URLs, a block, a
-   contract that does not fit the site) is fixed in this manufacturer's own files before the
-   stage's Check: hand-edit its recipe or playbook JSON, re-pick the sample or check pages, add the
-   URLs the site shows, redo the step on rung 2 (3.2), then re-run the stage's command and its
-   Check. At most 3 rounds per stage; still failing: `fail: <why> after 3 rounds`. Every fix gets a
-   row in the workspace's `skill-gaps.md` (step, command, expected, actual, evidence URL, what fixed
-   it here, proposed fix for the pack), so the pack can be fixed once for every manufacturer.
-   Fix only inside `<M>/` (plus this host's row in `known-sites.md`): never engine code, skills,
-   `_shared/rules.md` or another manufacturer's folder during a run, and never a rule's limits
-   (links only, robots, consent, no composed URLs). Fixes that need those: `fail: gap G<n>`.
+2. **Repair automatically and continue (D33).** A failed command, check or worker exit starts
+   recovery. Do not wait for confirmation of routine fixes. The coordinator owns recovery until
+   completion or a verified blocker. Interpret a stage's “stop” as preventing dependent work
+   from using an invalid result. Continue every independent product, worker, stage and host.
+   1. Checkpoint first. Identify the smallest affected scope and reproduce on saved evidence.
+      Keep healthy queues moving. Route uncertain rows to review with reasons, outside verified totals.
+   2. Apply the recommended repair when supported by evidence and within the existing authority,
+      source order, budget and safety limits. Prefer reversible fixes. Repair inputs or selectors,
+      reduce concurrency, restart a failed browser or use a qualified fallback as appropriate.
+      Workers repair their workspace and host record. Escalate engine or shared defects to the
+      coordinator for repair without suspending unrelated workers.
+   3. Rerun the failed check, verify the original failure and resume from the checkpoint without
+      duplicate saves. Confirm fresh outputs. Log cause, fix and verification in `skill-gaps.md`.
+      No fixed number of repair rounds ends a stage. Try distinct viable fixes while they remain.
+      Keep individual retries bounded per 3.3. Never loop on unchanged failures.
+   4. Schedule temporary waits with a next eligible time and automatic recheck. Monitor queue
+      progress and worker exits until completion. Before leaving an unattended run, verify its
+      monitor can detect stalled output and recover or report a blocker.
+   5. Hold only the smallest unit for which no safe, authorized path remains. Stop a whole run
+      only for an explicit operator stop or a shared blocker preventing all remaining work.
+      Record evidence, attempted remedies, remaining work and the precise resume condition.
+      Ask the user only for decisions or permissions that require them. Never override an operator
+      stop, bypass access controls, skip required checks, expand spend or authorize external writes.
 3. **Every step ends at a check.** The stage writes `output/check.md`, first line `pass` or
    `fail: <why>`. `uv run python _tools/gate.py <stage-dir>` refuses to start a stage whose
-   previous check did not pass. A fail stops the run there.
+   previous check did not pass. Repair that stage before advancing. Other authorized work can continue.
 4. **Read summaries, not pages.** Read a command's JSON summary; never read fetched pages or PDFs
    in bulk.
 5. **The model writes rules, not rows.** When a script cannot decide, answer the packet once and
@@ -256,13 +312,13 @@ The user decides these. Until then, follow the default.
 | D6 | `_shared/etim-taxonomy.json` (1.6 MB, synced from Catalog) is tracked as factory | problem 4 | Tracked; ignore it instead if sync churn is noisy. |
 | D7 | robots groups naming AI crawlers (ClaudeBot, GPTBot, CCBot...) with `Disallow: /`; Current, Blackjack, led.com | 2026-12-11 | **Decided 2026-12-11 (user):** a user-directed run in the user's browser is not crawling; it obeys `*` and user-action agent groups (Claude-User, ChatGPT-User), not crawler groups (rule 3.1). |
 | D8 | robots `Visit-time` (crawl window) in the `*` group; southwire.com 0000-0430 UTC | example southwire 01 | **Decided 2026-12-11 (user):** like D4, `Visit-time` binds rung 1 (plain HTTP) only; a user-directed rung 2 browser run may go any time at human pace (rule 3.1, >= 5 s between loads); robots `Request-rate`/`Crawl-delay` bind rung 1 (plain HTTP) only, not the visible browser (clarified by the user 2026-12-12: browser runs automate the user's own navigation, they are not a crawl); `Disallow` paths stay closed. |
-| D9 | one manufacturer split over several proxies | example gaps run | **Decided 2026-12-11 (user):** a host's REF rows may be split by index range over up to 5 fixed user proxies (`CATALOG_PROXY_N`), one visible browser and one subagent per range, run at the same time. Each browser keeps rule 3.1/3.6 pacing (≥ 5 s between loads, tabs 1-4 earned). A proxy never changes within a range (no rotation, rule 5). A captcha/block on any range stops every range of that host; never retry the blocked work from another proxy. One lead agent owns stages 01-05 and the final merge; range agents only capture and write `split-N` files. |
-| D10 | a host refuses one proxy only (D9 stop), other proxies load it fine | example gap2 mulberry/phd/magbit | **Decided 2026-12-12 (user):** after a D9 stop caused by one proxy (that proxy alone gets NETERR/timeouts/429 while the others load 200s), resume the host on its remaining proxies; the refused proxy is dropped for that host and its unfinished range is re-split over the others. Pacing stays rule 3.1. Any further block stops every range of the host again (D9). |
-| D11 | browser pace: minimum per site, not robots | example gap2 solo runs | **Decided 2026-12-12 (user):** the visible browser is not a crawler: `Crawl-delay`/`Request-rate` never set its pace. Rule 3.1: start at 2 s between page loads per browser (its tabs share the gap) and adjust per site on the site's own signals (2 -> 5 -> 10 s). Any 403/429/captcha/host-not-answering still stops the host (D9/D10). |
+| D9 | one manufacturer split over several proxies | example gaps run | **Decided 2026-12-11 (user):** a host's REF rows may be split by index range over up to 5 fixed user proxies (`CATALOG_PROXY_N`), one visible browser and one subagent per range, run at the same time. Each browser keeps rule 3.1/3.6 pacing (≥ 5 s between loads, tabs 1-4 earned). A proxy never changes within a range (no rotation, rule 5). Scope any block under rule 3.3. Never retry blocked work from another proxy. One lead agent owns stages 01-05 and the final merge; range agents only capture and write `split-N` files. |
+| D10 | Single-route failures | Superseded by D33 | Apply rules 3.3 and 5.2. Keep deferred work on its original route. |
+| D11 | browser pace: minimum per site, not robots | example gap2 solo runs | **Decided 2026-12-12 (user):** the visible browser is not a crawler: `Crawl-delay`/`Request-rate` never set its pace. Rule 3.1: start at 2 s between page loads per browser (its tabs share the gap) and adjust per site on the site's own signals (2 -> 5 -> 10 s). Scope failures under rule 3.3. |
 | D12 | how many browsers and tabs per website | example gap2 | **Decided 2026-12-12 (user):** run each website as simultaneously as its bot-check policy allows: up to 5 browsers (one per proxy) x 2-4 tabs on open sites, fewer on guarded/strict ones (rule 3.9). |
 | D13 | a browser finishes its range while another range has a long tail | example gap2 southwire | **Decided 2026-12-13 (user):** the free browser takes half of the busy browser's remaining lines (rule 3.10). |
 | D14 | runs take days on large hosts | example gap2 / TE planning | **Decided 2026-12-13 (user):** cut page loads first: feed first, every sitemap, listing first, stop early, cheap pages (rule 3.11). |
-| D15 | browser pace slower than needed (5 s guarded/strict, 10 s after a block, Crawl-delay) | lgap lighting run | **Decided 2026-12-13 (user):** every browser starts at a 2 s gap between page loads on every tier; robots `Crawl-delay` never sets the pace (`Disallow` still closes a path). On slow loads, timeouts, 429 or a challenge sign, raise the gap by 0.5 s (2.5, 3, ...) until 20 clean pages; never lower it after a block sign. A block page still stops the host (D9); tabs stay 1-6 earned. Overrides the tier gap in rule 3.9 and the 10 s post-block pace. |
+| D15 | browser pace slower than needed (5 s guarded/strict, 10 s after a block, Crawl-delay) | lgap lighting run | **Decided 2026-12-13 (user):** every browser starts at a 2 s gap between page loads on every tier; robots `Crawl-delay` never sets the pace (`Disallow` still closes a path). On slow loads, timeouts, 429 or a challenge sign, raise the gap by 0.5 s (2.5, 3, ...) until 20 clean pages; never lower it after a block sign. Apply rule 3.3 to block pages. Tabs stay 1-6 earned. Overrides the tier gap in rule 3.9 and the 10 s post-block pace. |
 | D16 | back-off too slow on te.com timeouts | example te | **Decided 2026-12-13 (user, "do whatever to speed up"):** with D15's 0.5 s steps, signals within 1 minute count as one; a timeout keeps earned tabs (rule 3.6); blocks unchanged (D9/D10). |
 | D17 | a dropped proxy is lost for the whole run | example te proxy 5 | **Decided 2026-12-13 (user):** read `Retry-After`, wait it out (45 min / 6 h without it), re-spawn the same proxy's browser after 1 clean test page (rule 3.12). |
 | D18 | ETIM class never captured although some makers print it on the product page | lgap lighting run | **Decided 2026-12-13 (user):** ETIM is a field like any other. 03 checks every sampled product page (and the 12 pages of 05) for an ETIM class / feature code (`EC000123`, `EF000123`, `ETIM 9.0` labels, in HTML or page JSON) and records `etim: found <route>` or `etim: not published` in `check.md`; when found, 04 routes it and 06 captures it (`etim_class`, plus version and features when printed) with the product details. Never guess a class from the page: an inferred class belongs to 09_etim. |
@@ -278,3 +334,7 @@ The user decides these. Until then, follow the default.
 | D28 | every scraping worker ran on one expensive model, whatever the site needed | batch discovery, 101 sites | **Decided 2026-12-23 (user):** discovery tests model tiers and reasoning efforts on a sample, records the best cost for value, and scraping workers start with that setting (rule 4.6). |
 | D29 | the memory reserve (6 GiB) refused every worker on a 16 GB Mac, so no scrape could start | first full scrape, tokistar.com | **Decided 2026-12-23 (user):** no memory requirement anywhere, start regardless of RAM. Disk, CPU, quota and site limits stay. |
 | D30 | the map from discovery was only named in instructions: no script read it, stage 07 passed with nothing collected, and order codes that live in PDFs would have been missed | tokistar.com 07_links | **Decided 2026-12-23 (user):** the scrape follows what discovery found, enforced by code; a new way is the last resort, after every mapped one failed (rule 2.8). |
+| D31 | Browser choice and parallel capture | 2026-12-26 | Rules 3.2 and 3.7 supersede older method, proxy hand-off, fixed six-browser and RAM instructions, including D21, D24, D25 and D29 where they conflict. |
+| D32 | Per-site Obscura tests and worker isolation | 2026-12-27 | Rules 3.2–3.3 supersede older blanket stops for isolated outages. Keep host-wide limits and refusal handling. |
+| D33 | Automatic recovery | 2026-12-27 | Rules 3.3 and 5.2 supersede conflicting stop, retry, reassignment and confirmation instructions in older decisions, briefs and stage templates. |
+| D34 | Continuous work stealing | 2026-12-27 | Rule 3.7 supersedes fixed range splitting in D13 and D21 for eligible shared queues. Respect access scope, worker capacity and shared site limits. |

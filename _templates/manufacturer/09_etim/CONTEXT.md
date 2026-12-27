@@ -11,7 +11,7 @@ Gate: needs only 06_run (07/08 may be skipped), so "ETIM for a scraped manufactu
 Do NOT load: the taxonomy file itself (the command shortlists the candidates per item), PDFs, Catalog.
 
 ## Process
-1. `uv run python _tools/gate.py <M>/09_etim`; non-zero exit: stop.
+1. `uv run python _tools/gate.py <M>/09_etim`; on failure repair the prerequisite and rerun the gate (rule 5.2).
 2. Tiers 1-2 (no model): `uv run python -m catalog_skills.etim_local --workspace <M>` -> `classes.csv`, `needs-model.jsonl`, `summary.json`.
 3. Tier 3 (model, by consensus, rule D19): each `needs-model.jsonl` line is one group, product line or
    product: `key`, `members`, 3 sample `names`, and its candidates (10 ranked classes + the core lighting

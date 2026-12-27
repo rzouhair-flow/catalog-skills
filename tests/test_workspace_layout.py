@@ -43,6 +43,9 @@ def test_gate_stops_until_previous_stage_passes(tmp_path: Path) -> None:
     copy.write_text("\n".join(ticked))
     assert _run(gate, str(ws / "01_scope")).returncode == 1  # evidence file does not exist
     (out / "worth.md").write_text("x\n")
+    copy.write_text("\n".join(line for line in ticked if not line.startswith(("- [x] F7 ", "- [x] F8 "))))
+    missing = _run(gate, str(ws / "01_scope"))
+    assert missing.returncode == 1 and "F7" in missing.stdout and "F8" in missing.stdout
     copy.write_text("\n".join(ticked[1:]))
     assert "unfinished: A1." in _run(gate, str(ws / "01_scope")).stdout  # deleted line
     copy.write_text("\n".join([items[0].replace("[ ]", "[n/a]") + " =>", *ticked[1:]]))

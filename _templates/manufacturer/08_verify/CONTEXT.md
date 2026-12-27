@@ -12,7 +12,7 @@ One job: field-by-field findings for stored rows, with every correcting rule spo
 Do NOT load: fetched pages in bulk, the playbook's values (the check must not repeat the extractor's mistakes).
 
 ## Process
-1. `uv run python _tools/gate.py <M>/08_verify`; non-zero exit: stop.
+1. `uv run python _tools/gate.py <M>/08_verify`; on failure repair the prerequisite and rerun the gate (rule 5.2).
 2. No `rows.csv`, or only its header: write `pass skipped: no stored rows` and copy 07's `coverage.csv` to `output/`.
 3. `uv run python -m catalog_skills.verify --input <M>/01_scope/output/rows.csv --out-dir <M>/08_verify/output --sample 400 --seed 7 > <M>/08_verify/output/stdout.json`
    (pages come from the 07 cache; add `--fetch` only for rows 07 did not reach).

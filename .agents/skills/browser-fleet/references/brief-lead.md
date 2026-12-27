@@ -2,7 +2,7 @@
 
 Read `AGENTS.md`, then `_templates/manufacturer/CONTEXT.md`. Rules: `_shared/rules.md` section 3 and D8-D12.
 Workspace `manufacturers/<HOST>`: resume it if it exists, else `cp -R _templates/manufacturer manufacturers/<HOST>`.
-Run stages 01 to 06 in order, each stage's Check; fix-and-log gaps in `skill-gaps.md` (rules 5.2).
+Start with 00_worth including F7–F8, then run stages 01 to 06 in order. Pass the tested capture settings and local retry plan to every split. Log gaps in `skill-gaps.md` (rule 5.2).
 
 Progress and result files follow `_shared/rules.md` 5.9 (common format).
 
@@ -15,12 +15,11 @@ Progress and result files follow `_shared/rules.md` 5.9 (common format).
 - Keep earlier outputs; new files carry the `<JOB>-` prefix where a stage would overwrite.
 
 ## Browser
-- Use ONLY the `playwright_proxy` MCP server (load its tools via tool search): your own visible browser on PROXY.
+- Use the host's qualified method under rule 3.2. For visible checks use your own isolated browser on PROXY.
 - Pace: rules 3.1, 3.6, 3.9 (start 2 s between page loads across your tabs; tabs earned up to 6; adjust only on
   the site's own signals). Batch capture per `_tools/browser-capture.md`; prefer fetch-based capture in the page
   when it returns the same HTML.
 - Bot check: wait up to 60 s. Captcha or block that stays: stop, reply `BLOCK <status> Retry-After=<header value or none> <what you saw>` (rule 3.12). Never solve, never switch proxy.
-- Plain HTTP only for robots.txt and sitemaps.
 
 ## Split mode (when the URL list is large)
 Before 06 capture write the final ordered list to `02_discover/output/<JOB>-ref-urls.txt` (one URL per line), save

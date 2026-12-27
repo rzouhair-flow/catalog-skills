@@ -27,8 +27,8 @@ product, and checked findings, using only engine commands.
 | [09_etim](09_etim/CONTEXT.md) | `catalog_skills.etim_local` (needs only 06) | `classes.csv`, `summary.json` |
 
 Every stage starts with `uv run python _tools/gate.py <M>/<stage>` and ends by writing
-`output/check.md` (`pass` or `fail: <why>`). An issue on the way is fixed for this
-manufacturer and logged, then the Check re-run, up to 3 rounds (rule 5.2). A fail after that stops the line there.
+`output/check.md` (`pass` or `fail: <why>`). Apply rule 5.2 on every failure. Repair and rerun the Check automatically.
+Keep independent work moving. A failed prerequisite blocks only steps that require its result.
 
 ## Also in this folder
 

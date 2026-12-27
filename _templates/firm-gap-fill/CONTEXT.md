@@ -19,7 +19,7 @@ A run = `cp -R _templates/firm-gap-fill runs/<firm>-gaps-<date>`; `RUN` below is
 2. **02_bakeoff** (models, before any fleet). See "Models" below. Output `bakeoff.md` with match % per model.
 3. [03_discover](03_discover/CONTEXT.md) per host. Check existing data, sample, record worth decision and pre-run caps. Resolve shared links through [03_held_resolve](03_held_resolve/CONTEXT.md) where needed.
 3a. [03_method_pick](03_method_pick/CONTEXT.md) mandatory for each pursued host.
-4. **04_scrape**: require current pre-run.md, passing worth and method checks, a fresh lock and approved field list. Queue only missing approved values on proven product URLs, never held conflicts. Populate manufacturer product-urls.txt and replay with the locked method per 03_method_pick. Recheck resources before each wave. Stop all host workers on a block.
+4. **04_scrape**: require current pre-run.md, passing worth and method checks, a fresh lock and approved field list. Queue only missing approved values on proven product URLs, never held conflicts. Populate manufacturer product-urls.txt and replay with the locked method per 03_method_pick. Recheck resources before each wave. Apply rules 3.3 and 5.2 to the affected scope. Continue eligible rows during recovery.
    **Before DONE, AUDIT-10** (added 2026-12-20 after two false DONEs): 10 random gap URLs, read each live page,
    list which of image / spec sheet / description / specs it visibly has, compare with our row. A field the page
    has but we returned empty on >= 2 of 10 = repair the selector and re-run. Gap URLs that are not product pages

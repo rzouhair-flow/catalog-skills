@@ -10,7 +10,7 @@ One job: get the product URLs the site itself publishes, and tell a block from a
 Do NOT load: the scrape skill's recovery references, other runs.
 
 ## Process
-1. `uv run python _tools/gate.py <M>/02_discover`; non-zero exit: stop.
+1. `uv run python _tools/gate.py <M>/02_discover`; on failure repair the prerequisite and rerun the gate (rule 5.2).
 2. `uv run python -m catalog_skills.capacity --want fetch=1`; start only if granted.
 3. Status probe (rung 1), one line each into `output/probe.txt`:
    `curl -sS -o /dev/null -w '%{http_code} robots\n' -A 'Mozilla/5.0' "$(cat <M>/01_scope/output/origin.txt)/robots.txt" >> <M>/02_discover/output/probe.txt`
@@ -32,14 +32,10 @@ Do NOT load: the scrape skill's recovery references, other runs.
 
 ## Check
 Write `output/check.md`, first matching line wins:
-- any probe code 401/403/429, `exit=2`, or `"blocked": true` in `summary.json` (its `http_status` is
-  what the engine's own client got): blocked at rung 1 (curl can pass where the engine's client is
-  refused: the engine's result decides).
-  Update the host's row in `_shared/known-sites.md`, then **redo discovery now in the Playwright
-  MCP browser** (rules 3.2 rung 2): open the sitemap (an XSL-styled sitemap renders as a table:
-  read its links) or the product menus and category pages the site shows, write `product-urls.txt`,
-  add `source: browser` to `probe.txt` (`discovered.json` stays the blocked output), and re-run this Check. Only a rung-2 failure stays
-  `fail: blocked <code> at rung 2 (<denied|captcha|block page>)`.
+- For a failed probe, `exit=2` or `"blocked": true`, identify the cause and scope under rule 3.3.
+  Record evidence in `probe.txt` and update the host's entry in `_shared/known-sites.md`.
+  Continue discovery from verified permitted sources. Repair incomplete inputs and rerun this
+  check. Keep denied resources excluded and report any unresolved coverage.
 - `Crawl-delay` above 15: the engine cannot crawl this host; write it in `probe.txt` and do the
   host's page steps on rung 2 at the browser's human pace (rule 3.1, D4). Not a fail.
 - `exit=` not 0 or `product-urls.txt` empty: `fail: 0 urls, not blocked` + a skill-gaps row

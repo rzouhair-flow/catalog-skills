@@ -15,8 +15,8 @@ Copy to `output/discovery-checklist.md` and finish every line. `gate.py` keeps 0
 | Capacity refuses a browser | Use plain HTTP. If the site needs a browser, `fail: capacity`, next host |
 | robots.txt or agent rules close the pages | Never a stop (rule 3.8). Quote as `robots_flag` or `agent_rules_flag`, open products and documents only |
 | Terms ban bots, scraping, commercial use, copying or linking | Never a stop (rule 3.8). Quote the clause in `worth.md` as `terms_flag`, collect facts and links only, flag it before any send |
-| The site refuses its first pages | Test every way in once (rules 3.7). None works: `fail: inaccessible, <reason>`, next host |
-| 401, 403, 429, challenge or CAPTCHA later in the run | Stop the host (rules 3.3), `fail: blocked`, next host |
+| The site refuses its first pages | Apply rule 3.3. Record the affected scope and evidence. Continue independent permitted work |
+| 401, 403, 429, challenge or CAPTCHA later in the run | Apply rule 3.3 to the affected scope and record blocked resources |
 | Database write, upload, send or paid service | Never in discovery. Needs separate approval |
 
 ## A. Before the first request
@@ -74,3 +74,5 @@ Copy to `output/discovery-checklist.md` and finish every line. `gate.py` keeps 0
 - [ ] G4 Recommendation written: pursue, pursue named fields only, or skip
 - [ ] G5 source-map.csv written (rules 2.7): every field found, every source that has it, best first
 - [ ] G6 Host row in known-sites.md added or updated, linking the source map (name source-map.csv as proof)
+- [ ] F7 Record the host's Obscura original HTML comparison or justified skip in worth.md, including field agreement, performance, selected settings and fallback (rule 3.2)
+- [ ] F8 Record the temporary outage signature or absence of one, retry policy and offline worker isolation test in worth.md before parallel capture (rule 3.3)

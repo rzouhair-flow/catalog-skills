@@ -13,9 +13,7 @@ description: >-
 
 You are the **coordinator**: you plan, launch, watch and commit; agents do the browsing.
 Every pace, tab, proxy, hand-off and page-economy rule lives in [_shared/rules.md](../../../_shared/rules.md)
-sections 3.1, 3.6, 3.9-3.12 and decisions D8-D17: read those before step 3. The fleet is the user's
-own navigation in visible browsers, automated: it is not a crawler, so pace comes from the
-site's own signals and never from robots `Crawl-delay` (rule 3.1). `Disallow` paths are quoted and opened only for products and documents (rule 3.8).
+sections 3.1–3.7 and 5.2. Apply host limits across workers and isolate each browser.
 
 Set two names once and use them everywhere: `RUN=runs/<job>` (git-ignored work folder) and
 `JOB=<short tag>` (prefix of every output file, e.g. `gap2`). Agent names start with `<JOB>-`.
@@ -32,7 +30,7 @@ Set two names once and use them everywhere: `RUN=runs/<job>` (git-ignored work f
    [scripts/mcp-proxy.json.tmpl](scripts/mcp-proxy.json.tmpl) to `$RUN/mcp/proxy-N.json` with
    `N` set. Credentials stay in the keyring (`secret-tool catalog-proxy-N`); configs hold only the
    number. Note which proxies share a subnet: a site that bans one tends to ban its neighbour.
-   RAM does not gate a run.
+   Check live capacity before launch.
 3. **Brief and launch, biggest hosts first.** Per host pick a mode, copy its brief from
    `references/` into `$RUN/` once, and launch with [scripts/launch.sh](scripts/launch.sh):
 
@@ -47,8 +45,8 @@ Set two names once and use them everywhere: `RUN=runs/<job>` (git-ignored work f
    product data is read on the tested model
    (`HOST=<slug>`, rule 4.6) and refuses a host without one. Agents that walk several small hosts: group
    hosts with the same setting and pass one of them.
-   Browsers per host = **6, mandatory** (D21): the lead on the direct browser + one per proxy 1-5,
-   kept while lines remain. Stagger launches about 60 s.
+   Use the qualified method and worker count within rule 3.7. Stagger launches and verify
+   progress by completed records per route.
    Done when every launched agent shows `working` in `hc ls` and QUEUE.md says RUNNING.
 4. **Watch.** Run [scripts/watch.sh](scripts/watch.sh) in the background; it exits on an
    agent's DONE, BLOCK, READY, question or failure. Handle the event (step 5), then restart it.
@@ -57,16 +55,15 @@ Set two names once and use them everywhere: `RUN=runs/<job>` (git-ignored work f
    Briefs require the rules 5.9 progress format.
 5. **Act on each event** with the messages in [references/messages.md](references/messages.md):
    - `READY FOR SPLITS <n>`: compute ranges (`scripts/remain.py`), launch range agents.
-   - `BLOCK` on one proxy: D10, re-split its lines over the others (hand-off), then start
-     [scripts/retry-proxy.sh](scripts/retry-proxy.sh) in the background with the status and
-     `Retry-After` the agent reported: it logs `dropped.tsv`, waits (rule 3.12) and re-spawns that
-     proxy's browser, which tests 1 page and then takes a hand-off. A second drop of the same proxy, or
-     blocks on two proxies inside one wait, stop the host (D9).
-   - A browser done with its batch: **hand-off at once** (rule 3.10, D21), the busiest agent of that
-     host writes half of its remaining lines to the free agent's todo file. A host never runs under 6.
+   - Apply rule 3.3 to the affected scope. Never reassign a refusal. For an isolated timeout,
+     browser crash or verified temporary outage, defer only that URL and keep healthy workers running.
+   - Apply continuous work stealing under rule 3.7. Check all eligible queues before retiring a worker.
+     Use an exclusive hand-off of unstarted rows for manual ranges without atomic queue support.
    - Speed: if a host is slow and clean, test a lower gap on ONE browser for 100 pages, then the
      rest (rule 3.1 steps). Fetch-based capture inside the browser beats full renders.
-   - An agent idle between batch timers is normal: check its last line before nudging.
+   - Check queue advancement as well as process health. Distinguish scheduled waits from stalls.
+     Apply rule 5.2 automatically, verify new saves and restart the watcher after each event.
+     Report a terminal blocker only for the affected scope, including its resume condition.
 6. **Merge and commit.** When every range of a host is DONE, tell the lead to merge (all split
    folders included), check `<JOB>-results.csv` has one line per row, `hc kill` the host's
    agents, update QUEUE.md, then `git add manufacturers/<host>` and commit

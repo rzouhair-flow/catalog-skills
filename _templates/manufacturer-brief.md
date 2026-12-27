@@ -11,8 +11,8 @@ PATH: export PATH="$HOME/.local/share/mise/shims:$PATH"
 1. Read `AGENTS.md`, then `_templates/manufacturer/CONTEXT.md`. Your workspace `<M>` already
    exists (copied from the template). Then for each stage 00..05 in order: read ONLY that stage's
    `CONTEXT.md` and the inputs it lists, do its Process, write its outputs and `output/check.md`.
-   Any issue met: fix it for this manufacturer and log it (rules 5.2), then re-run the stage's
-   Check; at most 3 rounds. A `fail` that the contract says is final: stop the line, report.
+   Apply rule 5.2 automatically. Repair, log, rerun the failed check and resume. Report an
+   unresolved dependency with its resume condition and continue unaffected work.
 2. Stop after 05_check_12. Do not run 06-08.
 
 3. Save tokens (rule 5.10): start from `00_worth/output/` when it exists, grep your host's row in

@@ -13,7 +13,7 @@ One job: the replayable playbook for this host, and 12 product pages it was not 
 Do NOT load: the other playbooks, run outputs of other hosts, engine source code.
 
 ## Process
-1. `uv run python _tools/gate.py <M>/04_playbook`; non-zero exit: stop.
+1. `uv run python _tools/gate.py <M>/04_playbook`; on failure repair the prerequisite and rerun the gate (rule 5.2).
 2. No playbook yet: `cp manufacturers/<closest>/04_playbook/output/<closest-host>.json <M>/04_playbook/output/<host>.json`,
    set `site` to this origin, and rewrite variants, steps and `instructions` per field from the
    recipe and a walk-through of 3-6 products across categories (browser step, rung order in
@@ -38,6 +38,6 @@ Write `output/check.md`: `pass` only if all hold, else `fail: <first that fails>
 - `jq '[.variants[].fields[] | select((.instructions // "") == "")] | length' <M>/04_playbook/output/<host>.json` prints `0`.
 - `learned.txt` is not empty, `wc -l < <M>/04_playbook/output/check-12.txt` is 12, and `grep -cxF -f <M>/04_playbook/output/seen.txt <M>/04_playbook/output/check-12.txt` prints `0`.
 
-**Blocked (401/403/429/Cloudflare)?** Do not stop: capture the pages in the Playwright MCP browser
-([_tools/browser-capture.md](../../../_tools/browser-capture.md); rules 3.2 rung 2), import them, and run
-this step's engine command on the cache. Only a rung-2 failure stays `fail`.
+**Incomplete data?** Use the host's F7 fallback within rule 3.2 and import verified pages
+per [_tools/browser-capture.md](../../../_tools/browser-capture.md). For isolated outages apply F8.
+On refusals, challenges or rate limits apply rule 3.3 before further access.

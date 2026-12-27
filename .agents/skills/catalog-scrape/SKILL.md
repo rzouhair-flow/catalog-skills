@@ -36,8 +36,8 @@ the generic extractor for a quick pilot on a site with no playbook.
    - Brand hosted on a parent site: use `--include` with the observed brand path.
    - `filter: all_pages` means no product-looking paths were found: inspect
      `sample` and pass an `--include` regex that matches product URLs.
-   - `robots_disallow_all` or `urls_found: 0` (exit 2): stop and report. A 0 can be a 403
-     (the engine does not say): probe as in `_templates/manufacturer/02_discover`.
+   - `robots_disallow_all` or `urls_found: 0` (exit 2): diagnose using `_templates/manufacturer/02_discover`.
+     Apply rules 3.3 and 5.2 to the affected scope. Repair the input or use a permitted method, then rerun. Continue independent work during recovery.
    - `--max-products` also caps discovery (default 20): pass a high value with `--discover-only`.
 2. **Pilot** 20 products, then check the summary:
    ```sh
@@ -49,8 +49,9 @@ the generic extractor for a quick pilot on a site with no playbook.
    before scaling. The extractor's populated-field counters are discovery
    signals. Report verified coverage and the count that passes all four checks.
    - `--fetch-pdf` downloads each primary PDF: only for spec proof in counted scope (rules 2.3).
-   - Blocked (401/403/406/Cloudflare) or JS shells: the blocked-site ladder, rules 3.2-3.3
-     (`--playwright-fallback` is rung 2; captcha: open decision D1, default stop).
+   - Follow [rules 3.2 and 3.7](../../../_shared/rules.md#3-site-access). Embedded JSON, HTTP,
+     Obscura via Playwright MCP, WebKit, Chromium, then visible MCP with an approved proxy.
+     Use direct and approved proxies together for parallelism. Respect denials and CAPTCHA under rule 3.3.
 3. **Scale**: same command with a larger `--max-products`. robots.txt
    crawl-delay is honoured up to an engine cap of 15 s; a higher delay: open decision D4.
 4. **ETIM** (optional), no OpenRouter needed in a harness:
