@@ -188,3 +188,39 @@ def test_all_row_readiness(tmp_path):
     assert saved["duplicate_rows"] == saved["malformed"] == 1
     assert saved["bad_files"] == ["caac.json"]
     assert saved["fields"]["sku"]["missing"] == saved["fields"]["specs"]["invalid"] == 1
+
+
+@pytest.mark.parametrize(
+    "spec",
+    [
+        "Size: Choose an option 4ft Clear",
+        "Price: $10",
+        "availability: In stock",
+        "list_price_usd: 10.00",
+        "order_number: 50449-AL",
+        "model: 51330-AL",
+        "Selected: BLT",
+    ],
+)
+def test_store_fields_fail_readiness(tmp_path, spec):
+    row = product()
+    row["fields"]["specs"] = [spec]
+    example = dict(
+        field="specs",
+        source="page",
+        found="1",
+        sampled="1",
+        verdict="provides",
+        evidence_url=row["url"],
+        example=spec,
+        reason="",
+    )
+    assert report.validate(example) == "expected a technical specification"
+    inventory = tmp_path / "02_discover/output/product-urls.txt"
+    inventory.parent.mkdir(parents=True)
+    inventory.write_text(row["url"])
+    path = tmp_path / "rows.json"
+    path.write_text(json.dumps({"results": [row]}))
+    result = product_fields.audit(tmp_path, [path])
+    assert result["fields"]["specs"]["invalid"] == 1
+    assert not result["ready_for_ingestion"]

@@ -60,7 +60,7 @@ For every item inspect page tabs, structured data and PDFs. Extract all publishe
 - [ ] P20 Availability, discontinuation and replacement SKU (`lifecycle`)
 
 ## C. Read the pages
-- [ ] C0 Map all [required product fields](../../../_shared/rules.md#required-product-fields) in fields.csv and source-map.csv, including unavailable fields
+- [ ] C0 Map all required product fields (see _shared/rules.md) in fields.csv and source-map.csv, including unavailable fields
 - [ ] C1 Name, description and image counted, values read and not just present
 - [ ] C2 SKU, model or order code searched in text, tables and embedded JSON, and proven to belong to this product (not a menu, featured or related product repeated on many pages)
 - [ ] C3 Specs counted per field (size, weight, power, voltage, output, ratings)
@@ -95,8 +95,8 @@ For every item inspect page tabs, structured data and PDFs. Extract all publishe
 - [ ] F7 Record the host's Obscura original HTML comparison or justified skip in worth.md, including field agreement, performance, selected settings and fallback (rule 3.2)
 - [ ] F8 Record the temporary outage signature or absence of one, retry policy and offline worker isolation test in worth.md before parallel capture (rule 3.3)
 
-- [ ] F9 Test in order on the same products and save each outcome in worth.md — direct HTTP, fixed proxy HTTP if enabled by questionnaire, Obscura, visible Playwright MCP. Include route eligibility and any access holds.
-- [ ] F10 Prove the requested concurrency or the highest clean width per rule 3.7 in capacity.json and record measured overlap, failures and timing in worth.md.
+- [ ] F9 Test in order on the same products and save each outcome in routes.json and explain in worth.md — direct HTTP, fixed proxy HTTP if enabled by questionnaire, Obscura, visible Playwright MCP. Include route eligibility and any access holds.
+- [ ] F10 Prove the requested concurrency or the highest clean width per rule 3.7 in capacity.json with per-worker trial evidence and record measured overlap, failures and timing in worth.md.
 
 ## G. Report
 - [ ] G1 fields.csv has a page row and a pdf row for every field

@@ -29,6 +29,7 @@ from .domain_memory import (
 )
 from .playwright_fetch import PlaywrightHtmlFetcher, PlaywrightMcpFetcher, redact_proxy_url
 from .runtime_env import RuntimeProfile, detect_runtime
+from .spec_values import is_store_field
 
 FREE_STAGES = frozenset({
     "pdf_backfill",
@@ -96,7 +97,7 @@ _NAV_CLASS_RE = re.compile(
 _WIDGET_H1_RE = re.compile(
     r"^(?:live\s+chat|chat|contact\s+us|lighting\s+design|where\s+to\s+buy|"
     r"need\s+assistance|menu|search|cart|sign\s+in|log\s+in|my\s+account|"
-    r"filter|navigation|support|help)$",
+    r"filter|navigation|support|help|features(?: & benefits)?|product description):?$",
     re.IGNORECASE,
 )
 _SKU_TOKEN_RE = re.compile(r"^[A-Za-z0-9][A-Za-z0-9._/\-]{1,64}$")
@@ -435,7 +436,6 @@ def _extract_microdata(
             num = re.sub(r"[^0-9.]", "", raw_price)
             if num:
                 meta["list_price_usd"] = num
-                specs.setdefault("list_price_usd", num)
         avail_tag = (
             offer.find(attrs={"itemprop": "availability"}) if isinstance(offer, Tag) else None
         )
@@ -448,7 +448,6 @@ def _extract_microdata(
             avail = _clean_schema_availability(raw_av)
             if avail:
                 meta["availability"] = avail
-                specs.setdefault("availability", avail)
         break
 
     if breadcrumbs:
@@ -472,6 +471,9 @@ def _extract_microdata(
     return meta, breadcrumbs, specs
 
 
+_CONTROLS = ["select", "option", "button", "input", "textarea"]
+
+
 def _extract_dom_specs(soup: BeautifulSoup) -> tuple[dict[str, str], list[list[str]]]:
     """Extract key/value specifications from tables, definition lists, and labeled containers."""
     specs: dict[str, str] = {}
@@ -486,12 +488,14 @@ def _extract_dom_specs(soup: BeautifulSoup) -> tuple[dict[str, str], list[list[s
             return
         if k.casefold() in {"download", "view", "click here", "share", "print"}:
             return
-        if k not in specs:
+        if k not in specs and not is_store_field(k, v):
             specs[k] = v
 
     # 1. HTML tables (2-column spec tables & general table rows)
     for table in soup.find_all("table")[:12]:
         for tr in table.find_all("tr")[:80]:
+            if tr.find(_CONTROLS):
+                continue
             cells = [
                 _clean_text(c.get_text(" ", strip=True), 1500) for c in tr.find_all(["th", "td"])
             ]
@@ -510,6 +514,8 @@ def _extract_dom_specs(soup: BeautifulSoup) -> tuple[dict[str, str], list[list[s
         dts = dl.find_all("dt")
         dds = dl.find_all("dd")
         for dt, dd in zip(dts, dds, strict=False):
+            if dt.find(_CONTROLS) or dd.find(_CONTROLS):
+                continue
             _record(dt.get_text(" ", strip=True), dd.get_text(" ", strip=True))
 
     # 3. Labeled key/value containers & CSS 2-column spec grids (Tailwind, AEM, Magento, Shopify)
@@ -538,7 +544,7 @@ def _extract_dom_specs(soup: BeautifulSoup) -> tuple[dict[str, str], list[list[s
             )
             nested_k = children[0].find(["table", "ul", "ol", "a", "button", "img", "form"])
             nested_v = children[1].find(["table", "form"])
-            if looks_spec and not nested_k and not nested_v:
+            if looks_spec and not nested_k and not nested_v and not row.find(_CONTROLS):
                 k_text = children[0].get_text(" ", strip=True)
                 li_vals = [
                     _clean_text(li.get_text(" ", strip=True), 200)
@@ -555,7 +561,7 @@ def _extract_dom_specs(soup: BeautifulSoup) -> tuple[dict[str, str], list[list[s
         # Inline <strong>Label:</strong> Value inside <li> or <p>
         if row.name == "li" and not row.find(["ul", "ol", "table"]):
             strong = row.find(["strong", "b", "label"], recursive=False)
-            if strong:
+            if strong and not row.find(_CONTROLS):
                 k = _clean_text(strong.get_text(" ", strip=True), 100)
                 full = _clean_text(row.get_text(" ", strip=True), 1500)
                 if k and full.startswith(k):
@@ -573,7 +579,7 @@ def _extract_dom_specs(soup: BeautifulSoup) -> tuple[dict[str, str], list[list[s
         for item in container.find_all(["p", "li", "div"]):
             if not isinstance(item, Tag) or item.find(["table", "form", "ul", "ol", "p", "li"]):
                 continue
-            if item.name == "div" and item.find("div"):
+            if item.find(_CONTROLS) or (item.name == "div" and item.find("div")):
                 continue
             text = _clean_text(item.get_text(" ", strip=True), 600)
             if ":" not in text or len(text) > 350:
@@ -785,6 +791,7 @@ def _infer_sku(
     # Check common publisher SKU elements (e.g. .leviton-pd-skuid, [data-sku])
     if not sku:
         for selector in (
+            ".product_meta .sku",
             "[data-sku]",
             "[id*='sku' i]",
             "[class*='skuid']",
@@ -801,7 +808,10 @@ def _infer_sku(
                     val,
                     flags=re.IGNORECASE,
                 ).strip()
-                if val and _SKU_TOKEN_RE.match(val):
+                if selector == ".product_meta .sku" and val.upper() in {"N/A", "NA", "NONE"}:
+                    continue
+                token = val.replace(" ", "") if selector == ".product_meta .sku" else val
+                if val and _SKU_TOKEN_RE.match(token):
                     sku = val
                     break
             if sku:
@@ -940,7 +950,7 @@ def extract_compact_page_evidence(
         (
             c
             for c in h1_candidates
-            if c and not _WIDGET_H1_RE.match(c) and not _TEMPLATE_EXPR_RE.search(c)
+            if c and not c.endswith(":") and not _WIDGET_H1_RE.match(c) and not _TEMPLATE_EXPR_RE.search(c)
         ),
         "",
     )
@@ -1030,21 +1040,13 @@ def extract_compact_page_evidence(
     merged_specs: dict[str, str] = {}
     for source_specs in (json_ld_specs, embedded_specs, dom_specs, micro_specs):
         for k, v in source_specs.items():
-            if k not in merged_specs:
+            if k not in merged_specs and not is_store_field(k, str(v)):
                 merged_specs[k] = v
 
     if matrix_data.get("primary_model"):
         merged_specs.setdefault("model", str(matrix_data["primary_model"]))
     if matrix_data.get("primary_order"):
         merged_specs.setdefault("order_number", str(matrix_data["primary_order"]))
-
-    # When structured specs are missing, mirror Product JSON-LD price/availability cleanly.
-    if json_ld_products and len(dom_specs) <= 2:
-        p0 = json_ld_products[0]
-        if p0.get("list_price_usd") and "list_price_usd" not in merged_specs:
-            merged_specs["list_price_usd"] = str(p0["list_price_usd"])
-        if p0.get("availability") and "availability" not in merged_specs:
-            merged_specs["availability"] = str(p0["availability"])
 
     has_matrix = bool(matrix_data.get("variant_skus"))
     sku, model_number, sku_from_url = _infer_sku(
@@ -1087,9 +1089,10 @@ def extract_compact_page_evidence(
 
     out: dict[str, Any] = {
         "url": url,
-        "sku": sku,
+        "sku": None if sku_from_url else sku,
         "model_number": model_number,
         "sku_from_url": sku_from_url,
+        "url_sku_candidate": sku if sku_from_url else None,
         "grain": grain,
         "product_name": _clean_text(product_name, 400) or None,
         "description": _clean_text(description, 700),

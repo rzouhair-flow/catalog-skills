@@ -18,7 +18,7 @@ def binary():
 
 
 @contextmanager
-def serve(proxy=None):
+def serve(proxy=None, stderr=None):
     args = [binary(), "serve", "--host", "127.0.0.1", "--port", "0"]
     if proxy:
         if urlsplit(proxy).username is not None:
@@ -27,7 +27,10 @@ def serve(proxy=None):
     with tempfile.TemporaryDirectory() as tmp:
         ready = Path(tmp) / "ready"
         with subprocess.Popen(
-            [*args, "--ready-file", ready], stdin=subprocess.DEVNULL, stdout=subprocess.DEVNULL
+            [*args, "--ready-file", ready],
+            stdin=subprocess.DEVNULL,
+            stdout=subprocess.DEVNULL,
+            stderr=stderr,
         ) as server:
             try:
                 for _ in range(100):
@@ -70,6 +73,98 @@ def main():
     if proxy:
         cmd.extend(["--proxy-server", proxy])
     os.execvp(cmd[0], [*cmd, "--isolated"])
+
+
+class VisiblePage:
+    """Use the pinned visible MCP server for navigation and rendered DOM reads."""
+
+    def __init__(self, session, tab):
+        self.session = session
+        self.tab = tab
+
+    async def call(self, script):
+        code = f"async root => {{ const page = root.context().pages()[{self.tab}]; {script} }}"
+        reply = await self.session.call_tool("browser_run_code_unsafe", {"code": code})
+        if reply.isError or not reply.content:
+            raise RuntimeError("Visible Playwright MCP failed")
+        result = reply.content[0].text.removeprefix("### Result\n")
+        return json.JSONDecoder().raw_decode(result)[0]
+
+    async def goto(self, url, **kwargs):
+        from types import SimpleNamespace
+
+        data = await self.call(
+            f"const r = await page.goto({json.dumps(url)}, "
+            "{waitUntil:'domcontentloaded',timeout:60000});"
+            """const h = r.headers();
+            return {url:page.url(), status:r.status(), headers:Object.fromEntries(
+            ['content-type','content-disposition','retry-after','cf-mitigated']
+            .filter(k=>k in h).map(k=>[k,h[k]]))};"""
+        )
+        self.url = data["url"]
+        return SimpleNamespace(**data)
+
+    async def read(self, expression):
+        # Stay below MCP's inline output limit. Store a single snapshot across chunks.
+        snapshot = await self.call(
+            f"page.catalogSnapshot = {expression};"
+            "return {size:page.catalogSnapshot.length,url:page.url()};"
+        )
+        self.url = snapshot["url"]
+        size = snapshot["size"]
+        if not 0 <= size <= 20_000_000:
+            raise ValueError("Oversized MCP snapshot")
+        chunks = []
+        for start in range(0, size, 8000):
+            part = await self.call(
+                f"return {{text:page.catalogSnapshot.slice({start},{start + 8000})}};"
+            )
+            chunks.append(part["text"])
+        return "".join(chunks).encode("utf-16", "surrogatepass").decode("utf-16")
+
+    async def content(self):
+        return await self.read("await page.content()")
+
+    async def body_text(self):
+        return await self.read("await page.locator('body').innerText({timeout:5000})")
+
+
+async def visible_worker(index, tabs, proxy, worker):
+    import asyncio
+
+    from mcp import ClientSession, StdioServerParameters
+    from mcp.client.stdio import stdio_client
+
+    config = StdioServerParameters(
+        command=sys.executable,
+        args=[str(Path(__file__).resolve())],
+        env={
+            "CATALOG_BROWSER": "visible",
+            "CATALOG_HTTP_PROXY": proxy or "",
+            **{
+                k: os.environ[k]
+                for k in (
+                    "DISPLAY",
+                    "WAYLAND_DISPLAY",
+                    "XAUTHORITY",
+                    "XDG_RUNTIME_DIR",
+                    "HOME",
+                    "PATH",
+                )
+                if k in os.environ
+            },
+        },
+    )
+    async with stdio_client(config) as (rd, wr), ClientSession(rd, wr) as session:
+        await session.initialize()
+        pages = [VisiblePage(session, i) for i in range(tabs)]
+        await pages[0].call(
+            f"while(root.context().pages().length < {tabs}) "
+            "await root.context().newPage(); return true;"
+        )
+        async with asyncio.TaskGroup() as tasks:
+            for page in pages:
+                tasks.create_task(worker(index, page))
 
 
 if __name__ == "__main__":

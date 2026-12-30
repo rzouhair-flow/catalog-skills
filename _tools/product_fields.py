@@ -11,6 +11,9 @@ if __package__:
 else:
     import discovery_report
 
+sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "src/catalog_skills"))
+from spec_values import is_identifier, is_store_field
+
 REQUIRED = ("sku", "name", "description", "spec_sheet", "specs")
 
 
@@ -29,6 +32,11 @@ CHUNKS = "c[0-9a-z][0-9a-z][0-9a-z].json"
 
 
 def invalid_value(key, values, url):
+    if key == "specs" and values and all(
+        isinstance(v, str) and is_identifier(v.partition(":")[0])
+        for v in values
+    ):
+        return "identifiers alone are not technical specifications"
     for value in values:
         if not isinstance(value, str) or not value.strip():
             return f"invalid {key}"
@@ -40,6 +48,8 @@ def invalid_value(key, values, url):
             label, _, data = value.partition(":")
             if not label.strip() or not data.strip():
                 return "expected specification label and value"
+            if is_store_field(label, data):
+                return "store control or offer in specs"
     return ""
 
 

@@ -12,6 +12,8 @@ before it (09_etim needs only 06_run, so ETIM can run without 07/08).
 Opening a manufacturer stage prepares its evidence checklist. Status is read-only.
 """
 
+import hashlib
+import json
 import re
 import sys
 from pathlib import Path
@@ -73,6 +75,111 @@ def prepare(stage):
                     stream.write("\n" + "\n".join(missing) + "\n")
 
 
+def route_evidence(out: Path) -> bool:
+    record = json.loads((out / "routes.json").read_text())
+    if (
+        not isinstance(record, dict)
+        or record.get("url") not in (out / "sample.txt").read_text().splitlines()
+    ):
+        return False
+    visible = record.get("visible")
+    if (
+        not isinstance(visible, dict)
+        or visible.get("error") is not False
+        or visible.get("blocked") is not False
+    ):
+        return False
+    titles = visible.get("title")
+    if (
+        not isinstance(titles, list)
+        or not titles
+        or not isinstance(titles[0], str)
+        or not titles[0].strip()
+    ):
+        return False
+    trial = record.get("1")
+    if not isinstance(trial, list) or not trial or not isinstance(trial[0], dict):
+        return False
+    browser = trial[0]
+    start, end = browser.get("start"), browser.get("end")
+    if not (isinstance(start, (int, float)) and isinstance(end, (int, float)) and end > start):
+        return False
+    if (
+        browser.get("retry")
+        or browser.get("blocked")
+        or record.get("blocked")
+        or record.get("retry")
+    ):
+        return False
+    proxy = record.get("proxy")
+    if proxy == "disabled":
+        if "proxies: no" not in Path("setup/answers.local.yaml").read_text().splitlines():
+            return False
+    if browser.get("error") or record.get("fallback") == "visible":
+        if record.get("fallback") != "visible" or browser.get("error") not in (
+            "obscura_panic",
+            "incomplete",
+            "timeout",
+            "obscura_unavailable",
+            "render_error",
+        ):
+            return False
+        allowed = (200, "timeout", "incomplete", "unavailable")
+        if record.get("direct") not in allowed or proxy not in (*allowed, "disabled"):
+            return False
+        if browser.get("status") not in (*allowed, None):
+            return False
+        # F9 requires an actual visible capture for this sample. F10 checks capacity separately.
+        digest = hashlib.sha256(record["url"].encode()).hexdigest()
+        for line in (out / "fallback.log").read_text().splitlines():
+            if not line.startswith("{"):
+                continue
+            event = json.loads(line)
+            if (
+                isinstance(event, dict)
+                and event.get("engine") == "visible"
+                and event.get("event") == "visible_capture"
+                and event.get("status") == 200
+                and event.get("url_sha256") == digest
+                and type(event.get("chars")) is int
+                and event["chars"] > 0
+            ):
+                return True
+        return False
+    return (
+        browser.get("status") == 200
+        and browser.get("title") == titles[0]
+        and record.get("direct") == 200
+        and record.get("direct_title") == titles[0]
+        and (proxy == "disabled" or (proxy == 200 and record.get("proxy_title") == titles[0]))
+    )
+
+
+def discovery_proof(out: Path, item: str, files: list[Path]) -> bool:
+    required = {
+        "B5": "sample.txt",
+        "F6": "model-bench.md",
+        "F9": "routes.json",
+        "F10": "capacity.json",
+        "G1": "fields.csv",
+        "G5": "source-map.csv",
+        "G6": "source-map.csv",
+    }
+    name = "field-report.md" if item.startswith("P") else required.get(item)
+    if not name:
+        return True
+    if out / name not in files or not (out / name).is_file() or not (out / name).stat().st_size:
+        return False
+    try:
+        if item == "F9":
+            return route_evidence(out)
+        if item == "F10":
+            host_capacity.capacity(out)
+    except (OSError, ValueError):
+        return False
+    return True
+
+
 def checklist_state(stage: Path):
     name, template = checklist(stage)
     out = stage / "output"
@@ -100,7 +207,7 @@ def checklist_state(stage: Path):
         files = [out / n for n in names if Path(n).name == n and n not in (name, "check.md")]
         proven = mark == "x" and any(p.is_file() and p.stat().st_size for p in files)
         exempt = mark == "n/a" and proof.strip() and item not in ("F9", "F10")
-        if proven:
+        if proven and (stage.name != "00_worth" or discovery_proof(out, item, files)):
             states[item] = "verified"
         elif exempt:
             states[item] = "exempt"
@@ -139,7 +246,8 @@ def verdict(stage: Path) -> str:
     lines = check.read_text(encoding="utf-8").splitlines()
     first = lines[0].strip() if lines and lines[0].strip() else "fail: empty check.md"
     if passed(first) and (left := unfinished(stage)):
-        return f"fail: {checklist(stage)[0]} unfinished: {' '.join(left)}"
+        hint = " (check capacity.json and trial logs)" if "F10" in left else ""
+        return f"fail: {checklist(stage)[0]} unfinished: {' '.join(left)}{hint}"
     if (
         passed(first)
         and (stage.parent / "00_worth").is_dir()

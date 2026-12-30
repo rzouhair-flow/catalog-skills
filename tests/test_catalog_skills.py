@@ -527,8 +527,10 @@ def test_microdata_and_jsonld_brand_offers_extracted() -> None:
     """
     ev = extract_compact_page_evidence("https://www.hogslat.com/hornet-2600", html)
     assert ev["sku"] == "HAG-HHCS2600"
-    assert ev["specifications"]["availability"] == "InStock"
-    assert ev["specifications"]["list_price_usd"] == "107.11"
+    assert ev["json_ld_products"][0]["availability"] == "InStock"
+    assert ev["json_ld_products"][0]["list_price_usd"] == "107.11"
+    assert "availability" not in ev["specifications"]
+    assert "list_price_usd" not in ev["specifications"]
     assert (
         ev["specifications"]["breadcrumb"]
         == "Swine Handling Equipment / Electric Livestock Prods"
@@ -956,3 +958,20 @@ async def test_blocked_page_under_cached_profile_escalates_to_browser(
     assert rows[0]["fetched"] is True
     assert rows[0]["transport"] == "playwright_direct"
     assert (mem.get("shop.example.com") or {}).get("needs_js_render") is True
+
+
+def test_product_label_takes_precedence_over_url_candidate():
+    url = "https://example.org/product/al-05-2/"
+    page = '<h1>AL05</h1><div class="product_meta"><span class="sku">AL-05</span></div>'
+    result = extract_compact_page_evidence(url, page)
+    assert result["sku"] == "AL-05" and not result["sku_from_url"]
+    spaced = extract_compact_page_evidence(url, page.replace("AL-05", "DL-30 PAR30"))
+    assert spaced["sku"] == "DL-30 PAR30"
+    result = extract_compact_page_evidence(url, "<h1>AL05</h1>")
+    assert result["sku"] is None and result["url_sku_candidate"] == "AL-05-2"
+
+
+def test_section_heading_is_not_a_product_name():
+    for heading in ("FEATURES & BENEFITS", "Product Description:", "Dimensions:"):
+        page = f"<title>Transceiver</title><h1>{heading}</h1>"
+        assert extract_compact_page_evidence("https://example.org/p", page)["product_name"] == "Transceiver"

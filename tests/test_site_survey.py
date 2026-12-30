@@ -192,3 +192,19 @@ def test_check_runs_hand_routes_as_written_and_reads_cache_only(tmp_path) -> Non
     pages, failures = asyncio.run(_fetch_pages(["https://x.com/p", "https://x.com/q"],
                                                tmp_path, 0, cache_only=True))
     assert list(pages) == ["https://x.com/p"] and failures == {"https://x.com/q": "not in cache"}
+
+
+def test_store_controls_are_not_specs():
+    from catalog_skills.catalog_ops import extract_compact_page_evidence
+
+    url = "https://example.org/product"
+    html = """<table class="variations"><tr><th>Size</th><td>
+      <select><option>Choose an option</option><option>4ft</option></select><a>Clear</a>
+      </td></tr><tr><td>Size</td><td>4ft</td></tr>
+      <tr><td>Finish</td><td>Clear</td></tr>
+      <tr><td>Price</td><td>$10</td></tr>
+      <tr><td>Availability</td><td>In stock</td></tr>
+      <tr><td>List price</td><td>$14</td></tr></table>"""
+    evidence = extract_compact_page_evidence(url, html)
+    assert evidence["specifications"] == {"Size": "4ft", "Finish": "Clear"}
+    assert not observe(html, url).get("specs")

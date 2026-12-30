@@ -9,6 +9,7 @@ from urllib.parse import urlsplit
 # Keep the offline gate independent of the installed package and browser dependencies.
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "src/catalog_skills"))
 from product_sample import product_sample
+from spec_values import is_identifier, is_store_field
 
 FIELDS = {
     "sku": "Manufacturer SKU or ordering code",
@@ -92,6 +93,10 @@ def validate(row, selected=None):
             return "page evidence outside sample.txt"
     if found and not row["example"]:
         return "missing extracted example"
+    if found and row["field"] == "specs":
+        label = row["example"].partition(":")[0]
+        if is_identifier(label) or is_store_field(label, row["example"]):
+            return "expected a technical specification"
     if found and row["field"] in ("image", "spec_sheet") and not link(row["example"]):
         return "missing extracted asset URL"
     if (

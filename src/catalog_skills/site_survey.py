@@ -26,9 +26,10 @@ from urllib.parse import parse_qs, urljoin, urlsplit
 import httpx
 from bs4 import BeautifulSoup, Tag
 
-from .catalog_ops import _DEFAULT_HEADERS
+from .catalog_ops import _CONTROLS, _DEFAULT_HEADERS
 from .domain_memory import is_cloudflare_or_waf_html
 from .spec_resolve import Fetcher
+from .spec_values import is_store_field
 from .verify import (
     _DOC_LINK,
     _DOC_TYPES,
@@ -58,7 +59,7 @@ _STATE_ID = re.compile(r'"(' + "|".join(_STATE_KEYS) + r'|[a-z]+_item|item_?id|i
                        r'\s*:\s*"([^"\\]{3,40})"')
 _STATE_PDF = re.compile(r'(?:https?:)?//[^\s"\'<>()\\]+?\.pdf\b', re.I)
 _STATE_TYPE = re.compile(r'"([A-Z][A-Z_]{3,40})"')
-_STATE_SPEC = re.compile(r'"(?:name|label|attributeName|key)"\s*:\s*"[^"]{2,60}"\s*,\s*'
+_STATE_SPEC = re.compile(r'"(?:name|label|attributeName|key)"\s*:\s*"([^"]{2,60})"\s*,\s*'
                          r'"(?:value|values|attributeValue|displayValue)"\s*:\s*["\[]')
 _SPEC_COMPONENT = re.compile(r"<(spec-table|product-specs?|specifications?)\b", re.I)
 _DL_PAIR = re.compile(r"<dt\b[^>]*>[^<]{2,60}</dt>\s*<dd\b", re.I)
@@ -129,6 +130,20 @@ def strip_chrome(page_html: str) -> str:
     for el in soup.find_all(_is_chrome):
         if not el.decomposed:
             el.decompose()
+    for row in soup.find_all(["tr", "dt"]):
+        if row.decomposed:
+            continue
+        if row.name == "tr":
+            cells = row.find_all(["th", "td"], recursive=False)
+        else:
+            cells = [row, row.find_next_sibling("dd")]
+        if len(cells) == 2 and cells[1] and (
+            any(cell.find(_CONTROLS) for cell in cells)
+            or is_store_field(*(cell.get_text(" ", strip=True) for cell in cells))
+        ):
+            if row.name == "dt":
+                cells[1].decompose()
+            row.decompose()
     return str(soup)
 
 
@@ -272,9 +287,11 @@ def observe(page_html: str, url: str) -> dict[str, list[dict[str, Any]]]:
             key = None
         obs["specs"].append({"type": "css", "how": f"{sel} (label, value)",
                              "value": f"{rows} rows", **({"key": key} if key else {})})
-    if len(_STATE_SPEC.findall(page_html or "")) >= 5:
+    state_count = sum(not is_store_field(label, "")
+                      for label in _STATE_SPEC.findall(page_html or ""))
+    if state_count >= 5:
         obs["specs"].append({"type": "page_state", "how": 'embedded JSON {"name","value"} list',
-                             "value": f"{len(_STATE_SPEC.findall(page_html))} pairs"})
+                             "value": f"{state_count} pairs"})
     if (m := _SPEC_COMPONENT.search(page_html or "")):
         obs["specs"].append({"type": "css", "how": f"<{m.group(1).lower()}> component",
                              "value": "present"})
@@ -317,7 +334,8 @@ _NOT_PAIR = re.compile(r"<(button|input|form|select)\b|href=[\"'][^\"']*\.(pdf|z
 
 def _is_pair(block: str) -> bool:
     leaves = [t for t in _LEAF.findall(block) if t.strip()]
-    return len(leaves) == 2 and len(leaves[0]) <= 60 and not _NOT_PAIR.search(block)
+    return (len(leaves) == 2 and len(leaves[0]) <= 60 and not _NOT_PAIR.search(block)
+            and not is_store_field(*leaves))
 
 
 def pair_grid(page_html: str) -> tuple[str, int]:
