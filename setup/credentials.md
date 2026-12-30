@@ -9,3 +9,10 @@ The included catalog API routes are examples. Your team must connect its own ser
 5. Run `sh setup/doctor.sh` to check the selected role.
 
 The check cannot confirm account permissions. Never paste secrets into chat, project files or terminal commands. Close the session after use.
+
+## Parallel workers
+
+1. Set the approved proxy count in the questionnaire. For replay, load distinct fixed endpoints privately as `CATALOG_HTTP_PROXY_1`, `CATALOG_HTTP_PROXY_2`, etc. The original `CATALOG_HTTP_PROXY` also works for worker 1. Leave it unset for direct qualification.
+2. For individual MCP servers, start one direct with no proxy environment variable. Give each additional server its own `CATALOG_HTTP_PROXY` through the private launcher. Use a credential-free local relay for authenticated upstream proxies. Never put passwords in arguments or config. Only use approved routes.
+3. Set `CATALOG_DOMAIN_LIMIT` to a lower positive worker count where needed. Doctor prints the live ceiling. Allow 512 MiB per browser after reserving 1 GiB, minimum one when enabled. Zero saved browsers disables browser replay. Respect aggregate site limits across hosts sharing infrastructure.
+4. Check each chunk log for completed pages, time and failure type by worker. Reduce concurrency on slowdowns or memory pressure. Restore gradually after 20 clean pages. Never switch routes after a denial.

@@ -1,7 +1,7 @@
 ---
 name: browser-fleet
 description: >-
-  Coordinate a fleet of hc agents, each driving one visible proxied
+  Coordinate a fleet of hc agents, each driving one isolated direct or proxied
   Playwright browser, to capture product links (spec sheet, description,
   install guide, certificates, image) for MANY rows over MANY manufacturer
   hosts. Use for a rep firm's gap queue, a new product/row list spread over
@@ -13,7 +13,9 @@ description: >-
 
 You are the **coordinator**: you plan, launch, watch and commit; agents do the browsing.
 Every pace, tab, proxy, hand-off and page-economy rule lives in [_shared/rules.md](../../../_shared/rules.md)
-sections 3.1–3.7 and 5.2. Apply host limits across workers and isolate each browser.
+sections 3.1-3.7 and decision D31: read those before step 3. The fleet is the user's
+own navigation in isolated browsers, automated: it is not a crawler, so pace comes from the
+site's own signals and never from robots `Crawl-delay` (rule 3.1). `Disallow` paths are quoted and opened only for products and documents (rule 3.8).
 
 Set two names once and use them everywhere: `RUN=runs/<job>` (git-ignored work folder) and
 `JOB=<short tag>` (prefix of every output file, e.g. `gap2`). Agent names start with `<JOB>-`.
@@ -26,11 +28,10 @@ Set two names once and use them everywhere: `RUN=runs/<job>` (git-ignored work f
    the maker's own pages or a web search, confirm it by matching product names, never guess.
    Write `$RUN/QUEUE.md`: one line per host with rows, page URLs, no-url rows, status.
    Done when every row sits in exactly one host file and QUEUE.md totals equal the input count.
-2. **Proxies and configs.** One MCP config per proxy: copy
-   [scripts/mcp-proxy.json.tmpl](scripts/mcp-proxy.json.tmpl) to `$RUN/mcp/proxy-N.json` with
-   `N` set. Credentials stay in the keyring (`secret-tool catalog-proxy-N`); configs hold only the
-   number. Note which proxies share a subnet: a site that bans one tends to ban its neighbour.
-   Check live capacity before launch.
+2. **Routes and configs.** Use [Obscura setup](../../../setup/START-HERE.md) for each MCP server.
+   Save the direct config as `$RUN/mcp/proxy-0.json`, and one per approved fixed route as
+   `$RUN/mcp/proxy-N.json`. Use a private launcher for credentials. Keep secrets out of configs.
+   Follow rule 3.2 for method order. Use the existing visible proxy template only for final review.
 3. **Brief and launch, biggest hosts first.** Per host pick a mode, copy its brief from
    `references/` into `$RUN/` once, and launch with [scripts/launch.sh](scripts/launch.sh):
 
@@ -45,10 +46,12 @@ Set two names once and use them everywhere: `RUN=runs/<job>` (git-ignored work f
    product data is read on the tested model
    (`HOST=<slug>`, rule 4.6) and refuses a host without one. Agents that walk several small hosts: group
    hosts with the same setting and pass one of them.
-   Use the qualified method and worker count within rule 3.7. Stagger launches and verify
-   progress by completed records per route.
+   Use direct plus approved fixed proxies. Before each wave run `sh setup/doctor.sh`.
+   Share its live browser limit across hosts. Apply the lower domain limit and remaining work.
+   Launch all granted browsers together. Apply F9–F10 from the [host checklist](../../../_templates/manufacturer/00_worth/discovery-checklist.md).
+   Use the requested browser and concurrent run counts or the proven per-host capacity. At launch, every batch, every 15 minutes and on resume, report requested vs live runs, browsers, busy tabs and eligible work. Investigate shortfalls immediately and refill healthy slots. Track successes, failures and seconds per route. Adjust under rule 3.7.
    Done when every launched agent shows `working` in `hc ls` and QUEUE.md says RUNNING.
-4. **Watch.** Run [scripts/watch.sh](scripts/watch.sh) in the background; it exits on an
+4. **Watch.** Set `JOB`, `TARGET_RUNS` and `TARGET_BROWSERS` from the request or saved host plan. Start [scripts/watch.sh](scripts/watch.sh) in the background; it exits on an
    agent's DONE, BLOCK, READY, question or failure. Handle the event (step 5), then restart it.
    Report progress from `manufacturers/STATUS.md` / `runs/status.html` (`_tools/status.py`, refreshed by
    the watcher every 15 min and on each commit) and the agents' `progress.txt` lines, never from memory.
@@ -76,12 +79,12 @@ Before launching a big host, check each item: it cuts more time than any extra b
 - **Feed first:** ask for the maker's or a distributor's product export (the user or rep firm asks).
 - **Every sitemap**, the category pages and any product finder (models), in 02.
 - **Listing first:** fields stated on listing/family pages come from there; JSON in the page first.
-- **Stop early:** a field absent on 12/12 check pages is `not published`, not hunted in 06.
+- **Coverage:** verify all mandatory fields on the 10% sample (maximum 200). Recheck absences against the source map. Seek images and report their coverage separately.
 - **Cheap pages:** same-origin `fetch()` capture; never load a page twice.
 - Classify document pages (spec/product bulletin, install guide, manual, certificate, article)
   and attach them to their product; articles are not products.
 
 ## Hard lines
 Links only (no downloads); never compose URLs; never solve a captcha; never switch or rotate a
-proxy inside a range; the read-only database and Catalog are read-only; credentials never printed or stored
+proxy inside a range; Neon and Proflowsion are read-only; credentials never printed or stored
 outside the keyring; agents never commit (the coordinator does).

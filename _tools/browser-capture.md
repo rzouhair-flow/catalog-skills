@@ -1,9 +1,22 @@
 # Browser capture: pages from the Playwright MCP browser into the engine cache
 
-Use the approved browser method for incomplete page data under rule 3.2. The engine then runs on
+## Parallel capture
+
+For a qualified Obscura host, use one pool for the complete eligible inventory. From the repo root set `M` to the manufacturer workspace, `TABS` to the requested tabs per browser and `GAP` to the permitted host start interval. Use separate eligible URL files per trial during F10. Exclude denied and deferred URLs on resume.
+
+```sh
+BROWSERS=$(.venv/bin/python _tools/host_capacity.py "$M") || exit 1
+.venv/bin/python _tools/browser_pool.py --engine obscura --browsers "$BROWSERS" --tabs "$TABS" --gap "$GAP" --urls "$M/02_discover/output/product-urls.txt" 2>> "$M/06_run/output/capture.log"
+```
+
+The pool launches isolated browsers together and shares pending pages among tabs. Use a zero gap only for simultaneous starts allowed by the host. Compare active loads with targets in capture.log every 15 minutes. Recheck failures before resuming. Use the approved cache-only recipe for replay.
+
+## Visible MCP fallback
+
+For incomplete HTTP data, use [Obscura setup](../setup/START-HERE.md) and rule 3.2. Stop on refusal. The engine then runs on
 the cache with 0 live requests (`site_survey survey`, `site_playbook check --html-only`,
-`_tools/run_chunks.sh`). Pages only: never open PDFs, images or files. A robots `Disallow`
-path is quoted and opened only for products (rule 3.8). One isolated context per agent (rules 3.2); different agents' calls run at the same time,
+`_tools/run_chunks.sh`). Pages only: never open PDFs, images or files, never a robots `Disallow`
+path. One isolated context per agent (rules 3.2); different agents' calls run at the same time,
 one agent's calls run in order.
 
 1. **What is left**: `uv run python _tools/import_browser_pages.py --missing <urls.txt> > <todo.txt>`
@@ -73,3 +86,22 @@ one agent's calls run in order.
 
 Never close or reuse a tab or context that is not yours; close your own context when done.
 One skill-gaps row per run that uses this (G6: no `--html-dir`).
+
+## ABB Obscura batch
+
+From the project root, replay a saved ABB batch without network access. Use a fresh output directory each time. The Air has a local sample under ignored `runs/abb-obscura`. Saved pages use zero-based input order.
+
+```sh
+d=runs/abb-obscura
+.venv/bin/python -m catalog_skills.abb_capture "$d/inputs.csv" "$d/check-$(date +%s)" --replay "$d/pages"
+```
+
+For live work, complete ABB discovery and the normal stage, approval and capacity checks first. Enable two approved fixed proxies in setup. The command uses `CATALOG_HTTP_PROXY_1` and `CATALOG_HTTP_PROXY_2` or the matching macOS Keychain services `catalog-proxy-1` and `catalog-proxy-2` under account `catalog`. No direct fallback.
+
+```sh
+.venv/bin/python -m catalog_skills.abb_capture runs/abb-obscura/distinct-products.csv runs/abb-000000 --offset 0 --limit 1000 --live
+```
+
+Use distinct ABB product rows with `sitemap_product_id,sitemap_url`, `sku,url` or `id,url`. The first pass shares work between both routes with up to 35 slots each. One deferred render per transient failure uses the original route, up to five slots each. Setup capacity, `CATALOG_DOMAIN_LIMIT` and a shared minimum two-second start gap apply across routes. Use `DELAY` for longer waits.
+
+Check `attempts.csv` and `pending.csv` before continuing. Exit 1 means unresolved rows. Exit 2 signals a stop or invalid setup. On denial, stop all work for ABB. Only exact dual-ID matches enter `products.csv`. Only explicit ABB Etim10 codes in the local taxonomy enter `etim10.csv`. Review inactive items separately. No raw pages or credentials are written.

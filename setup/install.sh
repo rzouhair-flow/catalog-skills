@@ -6,7 +6,20 @@ has() { command -v "$1" >/dev/null; }
 os=$(uname -s)
 disk=$(df -Pk . | awk 'END {print int($4/1048576)}')
 if [[ $os == Darwin ]]; then key=security; else key=secret-tool; fi
-slots=6
+available_mib() {
+  if [[ $os == Darwin ]]; then
+    vm_stat 2>/dev/null | awk '
+      /page size of/ { size = $8 }
+      /^Pages (free|inactive|speculative):/ { pages += $3 }
+      END { print int(size * pages / 1048576) }'
+  else
+    awk '/^MemAvailable:/ { print int($2 / 1024) }' /proc/meminfo 2>/dev/null || true
+  fi
+}
+# Reserve 1 GiB and allow 512 MiB per browser. Unknown or low RAM starts serially.
+memory_mib=$(available_mib)
+slots=$(( (memory_mib - 1024) / 512 ))
+(( slots > 0 )) || slots=1
 python_ok() { "$1" -c 'import sys; sys.exit(sys.version_info < (3,12))' 2>/dev/null; }
 python_ready() {
   python_ok .venv/bin/python || python_ok python3 || python_ok python3.12 ||
@@ -14,12 +27,14 @@ python_ready() {
 }
 engine() { .venv/bin/python -c 'import catalog_skills, httpx, mcp, bs4' 2>/dev/null; }
 browser() { .venv/bin/python -c 'import playwright.sync_api' 2>/dev/null; }
-chromium() {
-  .venv/bin/python - 2>/dev/null <<'PY'
+obscura_ready() { .venv/bin/obscura --version >/dev/null 2>&1 || obscura --version >/dev/null 2>&1; }
+chromium() { browser_installed chromium; }
+browser_installed() {
+  .venv/bin/python - "$1" 2>/dev/null <<'PY'
 from playwright.sync_api import sync_playwright
 with sync_playwright() as p:
-    import os
-    raise SystemExit(not os.access(p.chromium.executable_path, os.X_OK))
+    import os, sys
+    raise SystemExit(not os.access(getattr(p, sys.argv[1]).executable_path, os.X_OK))
 PY
 }
 [[ ${BASH_SOURCE[0]} == "$0" ]] || return 0
@@ -51,9 +66,11 @@ check node 'package node nodejs' has node
 check npx 'package node npm' has npx
 check 'Catalog engine' 'uv sync --extra browser' engine
 check Playwright 'uv sync --extra browser' browser
+check curl 'package curl' has curl
+check 'Obscura (preferred)' 'bash setup/install-obscura.sh' obscura_ready
+check 'WebKit (fallback)' '.venv/bin/playwright install webkit' browser_installed webkit
 check Chromium '.venv/bin/playwright install chromium' chromium
 check jq 'package jq' has jq
-check curl 'package curl' has curl
 if [[ $key == security ]]; then check security 'Manual: restore macOS system tools' has security
 else check secret-tool 'package libsecret libsecret-tools' has secret-tool; fi
 check 'codex (optional)' 'npm install -g @openai/codex' has codex

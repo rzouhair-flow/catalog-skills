@@ -75,6 +75,27 @@ def test_every_field_needs_text_instructions() -> None:
     assert missing_instructions(bad) == ["single_part.sku"]
 
 
+@pytest.mark.parametrize("allow_name_match, expected", [(False, []), (True, ["Reveler"])])
+@pytest.mark.asyncio
+async def test_category_can_explicitly_match_product_name(
+    tmp_path: Path, allow_name_match: bool, expected: list[str],
+) -> None:
+    url = "https://x.com/p/reveler"
+    html = b'<h1>Reveler</h1><nav><a href="/">Home</a><a href="/?category=rw">Reveler</a></nav>'
+    fields = {
+        "name": {"steps": [{"do": "read", "css": "h1"}]},
+        "category": {"steps": [{"do": "read", "css": "nav a", "all": True}],
+                     "allow_name_match": allow_name_match},
+    }
+    playbook = {"variants": [{"name": "product", "fields": fields}]}
+    async with httpx.AsyncClient() as client:
+        browser = HtmlPlaybookBrowser(client, tmp_path, delay=0)
+        browser.fetcher._store(url, ".html", url, 200, html, "text/html")
+        page = await replay_page(browser, playbook, url)
+
+    assert page["fields"]["category"] == expected
+
+
 def test_children_from_parts_table_json() -> None:
     from catalog_skills.site_playbook import children_from_values
 
@@ -205,3 +226,160 @@ async def test_html_only_read_alt_on_img_with_duplicate_class(tmp_path: Path) ->
     r = await browser.evaluate_step({"do": "read", "css": "img.additional-option",
                                      "attr": "alt", "all": True})
     assert r["values"] == ["Bluetooth", "DLC"]
+
+
+@pytest.mark.asyncio
+async def test_html_only_jsonld_matches_browser_semantics(tmp_path: Path) -> None:
+    from catalog_skills.site_playbook_html import _soup
+
+    browser = HtmlPlaybookBrowser(httpx.AsyncClient(), tmp_path, delay=0)
+    browser.soup = _soup(
+        '<script type="application/ld+json">{bad json</script>'
+        '<script type="application/ld+json">'
+        + json.dumps(
+            {
+                "@context": "https://schema.org",
+                "@graph": [
+                    {
+                        "@type": ["Product", "Thing"],
+                        "productID": "SKU-1",
+                        "brand": {"@type": "Brand", "name": "ACME"},
+                        "image": ["https://x.com/a.jpg", "https://x.com/a.jpg", "  "],
+                        "inStock": False,
+                        "count": 0,
+                        "custom": {"nested": {"@type": "ProductModel", "name": "Nested Model"}},
+                    },
+                    {
+                        "@type": "BreadcrumbList",
+                        "itemListElement": [
+                            {"@type": "ListItem", "name": "Home"},
+                            {"@type": "ListItem", "name": "Sensors"},
+                        ],
+                    },
+                ],
+            }
+        )
+        + "</script>"
+    )
+
+    assert await browser.evaluate_step(
+        {"do": "jsonld", "type": "Product", "key": "productID"}
+    ) == {"ok": True, "values": ["SKU-1"], "why": ""}
+    assert await browser.evaluate_step(
+        {"do": "jsonld", "type": "Product", "key": "brand.name"}
+    ) == {"ok": True, "values": ["ACME"], "why": ""}
+    # Non-scalar dict leaf is skipped instead of emitting Python repr
+    assert await browser.evaluate_step(
+        {"do": "jsonld", "type": "Product", "key": "brand"}
+    ) == {"ok": False, "values": [], "why": "no Product.brand"}
+    # Duplicate values preserved without dedupe, whitespace dropped, all=False takes first
+    assert await browser.evaluate_step(
+        {"do": "jsonld", "type": "Product", "key": "image", "all": True}
+    ) == {"ok": True, "values": ["https://x.com/a.jpg", "https://x.com/a.jpg"], "why": ""}
+    assert await browser.evaluate_step(
+        {"do": "jsonld", "type": "Product", "key": "image"}
+    ) == {"ok": True, "values": ["https://x.com/a.jpg"], "why": ""}
+    # Union type and arbitrary nested walk match STEP_JS
+    assert await browser.evaluate_step(
+        {"do": "jsonld", "type": "ProductModel|Offer", "key": "name"}
+    ) == {"ok": True, "values": ["Nested Model"], "why": ""}
+    assert await browser.evaluate_step(
+        {"do": "jsonld", "type": "BreadcrumbList", "key": "itemListElement.name", "all": True}
+    ) == {"ok": True, "values": ["Home", "Sensors"], "why": ""}
+    # JS String(false) / String(0)
+    assert await browser.evaluate_step(
+        {"do": "jsonld", "type": "Product", "key": "inStock"}
+    ) == {"ok": True, "values": ["false"], "why": ""}
+    assert await browser.evaluate_step(
+        {"do": "jsonld", "type": "Product", "key": "count"}
+    ) == {"ok": True, "values": ["0"], "why": ""}
+    # Case-sensitive type match
+    assert await browser.evaluate_step(
+        {"do": "jsonld", "type": "product", "key": "productID"}
+    ) == {"ok": False, "values": [], "why": "no product.productID"}
+
+
+@pytest.mark.asyncio
+async def test_html_only_pairs_pick_label_and_extract(tmp_path: Path) -> None:
+    from catalog_skills.site_playbook_html import _soup
+
+    browser = HtmlPlaybookBrowser(httpx.AsyncClient(), tmp_path, delay=0)
+    browser.soup = _soup(
+        '<div id="specs">'
+        '<h3><span class="k">Width</span><em class="v">10 mm</em></h3>'
+        '<h3><span class="k">Width</span><em class="v">10 mm</em></h3>'
+        '<h3><span class="k">Same</span></h3>'
+        '<h3><span class="k">MissingVal</span></h3>'
+        '<h3><span class="k" aria-label="Color"></span><em class="v">Red</em></h3>'
+        '</div>'
+        '<ul>'
+        '<li class="product-spec"><strong class="key">Certifications</strong>'
+        '<span class="val">UL, CSA</span></li>'
+        '</ul>'
+        '<div class="grp"><span>Voltage</span></div>'
+        '<div class="item"><span class="k">Nominal</span><em class="v">24 V</em></div>'
+    )
+
+    step = {"do": "read", "css": "#specs h3", "pairs": ["span.k", "em.v"], "all": True}
+    assert await browser.evaluate_step(step) == {
+        "ok": True,
+        "values": [["Width", "10 mm"], ["Color", "Red"]],
+        "why": "",
+    }
+    assert await browser.evaluate_step({**step, "all": False}) == {
+        "ok": True,
+        "values": [["Width", "10 mm"]],
+        "why": "",
+    }
+    # Same node skipped
+    assert await browser.evaluate_step(
+        {"do": "read", "css": "#specs h3", "pairs": ["span.k", "span.k"], "all": True}
+    ) == {"ok": False, "values": [], "why": "no matching HTML value"}
+    # pick=0, pick=1, negative/oob pick match JS indexing
+    assert await browser.evaluate_step({**step, "pick": 0}) == {
+        "ok": True,
+        "values": ["Width", "Color"],
+        "why": "",
+    }
+    assert await browser.evaluate_step({**step, "pick": 1, "all": False}) == {
+        "ok": True,
+        "values": ["10 mm"],
+        "why": "",
+    }
+    assert await browser.evaluate_step({**step, "pick": -1}) == {
+        "ok": False,
+        "values": [],
+        "why": "no matching HTML value",
+    }
+    assert await browser.evaluate_step({**step, "pick": 2}) == {
+        "ok": False,
+        "values": [],
+        "why": "no matching HTML value",
+    }
+    # label matches element itself (li.product-spec) and previous sibling element
+    assert await browser.evaluate_step(
+        {
+            "do": "read",
+            "css": "li.product-spec",
+            "label": "Certifications",
+            "pairs": ["strong.key", "span.val"],
+            "pick": 1,
+        }
+    ) == {"ok": True, "values": ["UL, CSA"], "why": ""}
+    assert await browser.evaluate_step(
+        {
+            "do": "read",
+            "css": ".item",
+            "label": "Voltage",
+            "pairs": ["span.k", "em.v"],
+            "pick": 1,
+            "extract": r"(\d+)\s*V",
+        }
+    ) == {"ok": True, "values": ["24"], "why": ""}
+    # invalid pairs and within remain rejected
+    assert (await browser.evaluate_step({"do": "read", "css": "h3", "pairs": ["span"]}))[
+        "why"
+    ] == "invalid pairs selector"
+    assert (await browser.evaluate_step({"do": "read", "within": "Specs", "css": "h3"}))[
+        "why"
+    ] == "requires browser DOM"

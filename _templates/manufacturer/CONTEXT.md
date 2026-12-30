@@ -11,6 +11,12 @@ product, and checked findings, using only engine commands.
    `<host>` the host (e.g. `www.creelighting.com`).
 3. Status at any time: `uv run python _tools/gate.py --status <M>`.
 
+## Mandatory stage checks
+
+Follow [rule 5.7](../../_shared/rules.md#5-how-work-is-done) throughout. Run `uv run python _tools/gate.py <M>/<stage>` and read the checklist it prepares before starting or resuming. After each verified substep save the tick immediately and run `uv run python _tools/gate.py --progress <M>/<stage>`. Read the counts and open IDs before choosing the next action.
+
+Use output/discovery-checklist.md for 00 and output/checklist.md for 01–09. Add host-specific substeps as `- [ ] H1 ...`, H2 and so on before work. Keep existing IDs and text. Append `=> filename: finding` to each completed line, mark `[x]` and save proof in output/. Use `[n/a] => reason` only for genuinely inapplicable branches. Repair missing evidence and recheck on resume. Run `uv run python _tools/gate.py --status <M>` after each stage, including the last.
+
 ## The line
 
 | Stage | Command or step | Leaves in `output/` |

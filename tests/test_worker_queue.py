@@ -64,3 +64,21 @@ def test_shared_work_until_exhausted(tmp_path):
         batches = list(pool.map(consume, range(6)))
     assert all(batches)
     assert sorted(int(url) for batch in batches for url in batch) == list(range(300))
+
+
+def test_busy_queue_does_not_stop_worker(tmp_path):
+    first = setup_queue(tmp_path/'a', 0, [('a','pending',0,0)])
+    second = setup_queue(tmp_path/'b', 1, [('b','pending',0,0)])
+    first.execute("pragma busy_timeout=1")
+    writer = sqlite3.connect(tmp_path/'a')
+    try:
+        writer.execute("begin immediate")
+        assert queue.claim([first, second], 0, 0, 0) == (1, 'b', 0)
+        queue.release([first, second], 0)
+        assert second.execute("select state from jobs").fetchone() == ('pending',)
+        writer.rollback()
+        assert queue.claim([first, second], 1, 1, 0) == (0, 'a', 0)
+    finally:
+        writer.close()
+        first.close()
+        second.close()

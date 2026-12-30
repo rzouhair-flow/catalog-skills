@@ -7,10 +7,14 @@ file=setup/answers.local.yaml
 get() { sed -n "s/^$1: //p" "$file"; }
 role=$(get role)
 limit=$(get parallel_browsers)
-[[ $limit =~ ^[0-6]$ ]] || { echo "Invalid answers. Repeat setup/questionnaire.sh"; exit 1; }
-echo "Viewing local files is available. Selected role $role. Results $(get results)."
+count=$(get proxy_count)
+number='^(0|[1-9][0-9]{0,8})$'
+[[ $limit =~ $number && $count =~ $number ]] || { echo "Invalid answers. Repeat setup/questionnaire.sh"; exit 1; }
+[[ $(get proxies) == yes ]] || count=0
 [[ $limit -le $slots ]] || limit=$slots
-echo "Free disk $disk GiB, browser limit $limit, proxies $(get proxy_count)."
+if [[ ${1:-} == --capacity ]]; then echo "$limit $count"; exit 0; fi
+echo "Viewing local files is available. Selected role $role. Results $(get results)."
+echo "Free disk $disk GiB, browser limit $limit, proxies $count, RAM estimate $slots browsers."
 models=''
 for cli in codex claude agy; do
   if [[ $(get "$cli") == yes ]]; then
@@ -24,9 +28,12 @@ stop() { echo "Blocked. $1"; exit 1; }
 has uv && python_ready && engine || stop 'Run setup/install.sh for uv and the Python engine.'
 case $role in
   scrape)
+    if obscura_ready; then echo 'Preferred browser available: Obscura'
+    elif browser_installed webkit; then echo 'Using WebKit. For Obscura run bash setup/install-obscura.sh'
+    else echo 'Using Chromium. For Obscura run bash setup/install-obscura.sh'; fi
     has jq && has curl && has node && has npx && browser && chromium && (( limit > 0 )) ||
       stop 'Check browser allowance, jq, curl, Node and Chromium with setup/install.sh.'
-    if [[ $(get proxies) == yes && -z ${CATALOG_HTTP_PROXY:-} ]]; then stop 'Load your approved proxy from the keychain.'; fi
+    if [[ $(get proxies) == yes && -z ${CATALOG_HTTP_PROXY_1:-${CATALOG_HTTP_PROXY:-}} ]]; then stop 'Load your approved proxy from the keychain.'; fi
     echo 'Local scrape tools present. Check site permission, worth and capacity first.';;
   etim)
     echo 'Local ETIM tools present.'

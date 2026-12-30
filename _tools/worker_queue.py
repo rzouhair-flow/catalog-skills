@@ -1,4 +1,5 @@
 """Pull one URL at a time across SQLite queues. Evidence stays in its source database."""
+import sqlite3
 import time
 
 
@@ -17,6 +18,8 @@ def prepare(db, home):
 def release(queues, worker):
     """Recover only a departed worker's claims. Retain the original connection."""
     for db in queues:
+        if not db.execute("select 1 from jobs where state='active' and worker=? limit 1", (worker,)).fetchone():
+            continue
         with db:
             db.execute("update jobs set state='pending',worker=null where state='active' and worker=?", (worker,))
 
@@ -33,12 +36,17 @@ def claim(queues, worker, route, start):
                 "order by ready limit 1", (owner, now)
             ).fetchone()
             if item:
-                with db:
-                    changed = db.execute(
-                        "update jobs set state='active',route=?,worker=? "
-                        "where url=? and state='pending' and route is ? and ready<=? and tries=?",
-                        (route, worker, item[0], owner, now, item[1])
-                    ).rowcount
+                try:
+                    with db:
+                        changed = db.execute(
+                            "update jobs set state='active',route=?,worker=? "
+                            "where url=? and state='pending' and route is ? and ready<=? and tries=?",
+                            (route, worker, item[0], owner, now, item[1])
+                        ).rowcount
+                except sqlite3.OperationalError as exc:
+                    if getattr(exc, 'sqlite_errorcode', 0) & 255 != sqlite3.SQLITE_BUSY:
+                        raise
+                    continue
                 if changed:
                     return shard, *item
     return None

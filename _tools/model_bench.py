@@ -13,6 +13,7 @@ Opens no website. Values not printed in the input are dropped by code and counte
 """
 import concurrent.futures as cf
 import json
+import os
 import re
 import subprocess
 import sys
@@ -25,7 +26,12 @@ from urllib.parse import urljoin
 ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT / "src"))
 LIST = json.loads((ROOT / "_shared/models.json").read_text())
-MODELS = LIST["models"]  # any agent, prices with their source
+PROVIDER = os.environ.get("CATALOG_MODEL_AGENT")
+MODELS = {
+    model: settings
+    for model, settings in LIST["models"].items()
+    if not PROVIDER or settings["agent"] == PROVIDER
+}
 EFFORTS = ("low", "medium", "high")
 REPEATS, BATCH, WORKERS, TIMEOUT = 2, 5, 3, 600
 OFF = ("apps", "plugins", "hooks", "shell_tool", "unified_exec", "view_image", "browser_use", "computer_use", "multi_agent")
@@ -78,7 +84,7 @@ def html_text(html, base=""):
 def norm(s):
     s = unicodedata.normalize("NFKC", str(s)).lower()
     s = s.translate(str.maketrans({"“": '"', "”": '"', "″": '"', "’": "'", "‘": "'", "′": "'", "–": "-", "—": "-", "®": "", "™": ""}))
-    return re.sub(r"\s+", " ", s).strip(" .,;:|")
+    return re.sub(r"[\s\x00-\x1f\x7f]+", " ", s).strip(" .,;:|")  # PDF text can hold control characters between words
 
 
 def printed(value, source):
@@ -214,6 +220,13 @@ def roster(d):
     return [m for m in MODELS if m in names]
 
 
+def result_files(d):
+    return sorted(
+        p for p in (d / "out").glob("*.json")
+        if not PROVIDER or p.name.partition("@")[0] in MODELS
+    )
+
+
 def enroll(d):
     """Add every listed model whose agent answers one small question here. The others are reported, never fatal."""
     have = roster(d)
@@ -253,7 +266,7 @@ def run(slug):
     with cf.ThreadPoolExecutor(WORKERS) as ex:
         for f in [ex.submit(call, d, fields, src, *j) for j in jobs(src, models)]:
             f.result()
-    left = len(jobs(src, models)) - len(list((d / "out").glob("*.json")))
+    left = len(jobs(src, models)) - len(result_files(d))
     print(f"{left} calls missing" if left else "all calls done")
     return 1 if left else 0
 
@@ -294,7 +307,7 @@ def results(fields, src, truth, outs):
 def score(slug):
     from catalog_skills.model_choice import choose_model
     d, fields, src, truth = load(slug)
-    outs = [json.loads(p.read_text()) for p in sorted((d / "out").glob("*.json"))]
+    outs = [json.loads(p.read_text()) for p in result_files(d)]
     want = len(jobs(src, roster(d)))
     if not outs or len(outs) != want:
         print(f"{len(outs)} of {want} calls saved: run it again first")

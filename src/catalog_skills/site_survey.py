@@ -21,7 +21,7 @@ from collections import Counter, defaultdict
 from datetime import date
 from pathlib import Path
 from typing import Any
-from urllib.parse import urljoin, urlsplit
+from urllib.parse import parse_qs, urljoin, urlsplit
 
 import httpx
 from bs4 import BeautifulSoup, Tag
@@ -139,6 +139,7 @@ def _digest(text: str) -> str:
 _SKU_CSS = (".product_meta .sku", "p.catalog")  # WooCommerce; Drupal code under the h1
 _SKU_ROW = re.compile(r"^(series|catalog\s*(number|no\.?|#)|model(\s*(number|no\.?|#))?)"
                       r"\s*:?$", re.I)
+_DETAIL_ITEM_NUMBER = 'detail row "Item number" -> value cell'
 
 
 def printed_codes(soup: BeautifulSoup) -> list[dict[str, str]]:
@@ -157,6 +158,12 @@ def printed_codes(soup: BeautifulSoup) -> list[dict[str, str]]:
         if _SKU_ROW.match(label) and 0 < len(v) <= 60:
             out.append({"type": "css", "how": f'{row.name} row "{label.rstrip(": ")}" '
                         f'-> value cell', "value": v})
+            break
+    for cell in soup.select("div.detail_head + div.detail_content"):
+        label = cell.find_previous_sibling().get_text(" ", strip=True).rstrip(": ").casefold()
+        value = cell.get_text(" ", strip=True)
+        if label == "item number" and 0 < len(value) <= 60 and value.casefold() not in {"0", "n/a"}:
+            out.append({"type": "css", "how": _DETAIL_ITEM_NUMBER, "value": value})
             break
     return out
 
@@ -357,12 +364,16 @@ def _url_marker(urls: list[str]) -> str:
 
 
 def classify_pages(pages: dict[str, str], observed: dict[str, dict]) -> tuple[dict, str]:
-    """product / listing / other. A page is a product when it states a product id
-    (JSON-LD Product or an id key in its state) or shares the product URL marker with
-    those that do. A listing links 5+ product-marker URLs. Everything else is not a
-    product page, whatever the catalog row claims."""
-    def states_id(o: dict) -> bool:
-        return any(r["type"] in ("json_ld", "page_state") for r in o.get("sku", []))
+    """Classify pages using product identity evidence and observed URL patterns."""
+    def states_id(url: str, o: dict) -> bool:
+        codes = o.get("sku", [])
+        if any(r["type"] in ("json_ld", "page_state") for r in codes):
+            return True
+        query = parse_qs(urlsplit(url).query)
+        product_ids = query.get("product_id", [])
+        return (query.get("route") == ["product/product"] and len(product_ids) == 1
+                and product_ids[0].isascii() and product_ids[0].isdigit()
+                and any(r["how"] == _DETAIL_ITEM_NUMBER for r in codes))
 
     def own_code(url: str) -> str:  # last path or query token: /products/?led-profiles/1100
         parts = urlsplit(url)
@@ -379,7 +390,10 @@ def classify_pages(pages: dict[str, str], observed: dict[str, dict]) -> tuple[di
             return True
         return bool(o.get("specs")) and bool(docs)
 
-    confirmed = [u for u in pages if states_id(observed[u])]
+    confirmed = [u for u in pages if states_id(u, observed[u])]
+    if not confirmed:
+        confirmed = [u for u, page in pages.items()
+                     if BeautifulSoup(page, "html.parser").select_one("body.woocommerce.single-product")]
     if not confirmed:
         confirmed = [u for u in pages if looks_like_product(u, observed[u])]
     marker = _url_marker(confirmed)

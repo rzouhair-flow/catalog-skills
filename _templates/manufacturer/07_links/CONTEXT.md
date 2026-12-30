@@ -15,10 +15,11 @@ where every mapped route was tried and failed ([rule 2.8](../../../_shared/rules
 Do NOT load: PDFs into your context, the spec-resolve skill. `follow_map.py docs` reads them for you.
 
 ## Process
-1. `uv run python _tools/gate.py <M>/07_links`; non-zero exit: stop.
+1. `uv run python _tools/gate.py <M>/07_links`; on failure repair the prerequisite and rerun the gate (rule 5.2).
 2. Follow the map (all products of 06, stored rows or not):
    a. `.venv/bin/python _tools/follow_map.py plan <slug>` shows each field and its routes in order.
    b. `.venv/bin/python _tools/follow_map.py docs <slug>` reads the document fields with the model tested for this site.
+      Add `--cache-only` when the run is restricted to saved evidence. The command reads saved text and leaves unverified document routes open.
    c. Routes marked `hand` (images, configurators, index pages): read them yourself, `follow_map.py log ...` each answer.
    d. `.venv/bin/python _tools/follow_map.py check <slug>`: fix every STOP line and repeat until it prints `map followed`.
    e. LAST RESORT, only for what is still missing after d: look for a new place (another page type, document type, the

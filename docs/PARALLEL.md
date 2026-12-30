@@ -12,28 +12,15 @@ First visit? Complete [setup](../setup/START-HERE.md). See the [glossary](GLOSSA
 
 > Check local capacity for two sites with one browser and one assistant each. Show disk, CPU, quota and granted jobs. If the two pairs won’t fit, check one pair. Plan only.
 
-Memory never blocks a run. [Capacity](../src/catalog_skills/capacity.py) limits jobs by processor: the logical processor count minus two, bounded to 1–6 jobs, with at most two visible browsers. Two pairs need four jobs and at least six logical processors.
+## Run concurrently
 
-## Split work across sites (2 min)
+1. Record requested runs, browsers and tabs per host. Complete [F9 and F10](../_templates/manufacturer/00_worth/discovery-checklist.md) before scaling.
+2. Launch all granted sessions together. Use [shared browser capture](../_tools/browser-capture.md). Claim the next eligible page as soon as a tab is free.
+3. Compare requested and active counts at launch, every 15 minutes, each batch and on resume. Repair failed workers and report capacity or access holds.
 
-1. Start one coordinated job per site with one isolated browser and one tab. Keep stages in order.
-2. Queue three sites by default, six at most. The live check grants **at most two browsers total**. Stagger permitted launches by about 60 seconds.
-3. Keep proxies off by default. Allow one browser per approved fixed proxy for its assigned range.
-4. Add tabs only after clean pages, up to six per browser. Keep the same site-wide pace.
+## Qualify each host
 
-The older six-browser capture plan (one direct plus five fixed proxies) exceeds today's grant. The [method comparison](../_templates/firm-gap-fill/03_method_pick/CONTEXT.md) needs three browsers plus HTTP, so it also stays on hold under this limit. Never split a capacity request to bypass the limit.
-
-> Plan discovery for example-lighting.com and example-controls.com. Use isolated sessions, one tab each and no proxies. Queue any site that won't fit. Show the first step that must wait.
-
-## Choose the cheapest accurate method (about 5 min to review)
-
-Reuse saved evidence, product exports and listings first. Fewer requests save time even on a fast machine. For the gap workflow, rank the permitted methods in this order.
-
-1. **Script** — read structured data already embedded in a page. No extra page load.
-2. **Plain HTTP** — request page text without loading images or running page scripts.
-3. **Headless browser** — run page scripts without a visible window when text alone lacks values.
-4. **Approved proxy** — compare HTTP then headless through a fixed route. Include traffic charges. Skip both without approval.
-5. **Visible browser** — use the fully loaded page for comparison. A visible-only winner needs manual capture and review.
+Test direct HTTP including embedded data, fixed proxy HTTP when enabled in setup, Obscura and visible Playwright MCP in order. Save outcomes and the highest clean browser count per [rule 3.7](../_shared/rules.md#3-site-access).
 
 > Review saved method results for [site]. Pick the cheapest single method matching all required fields on 12/12 products, including two difficult variants and confirmed absences. Hold if evidence or capacity is missing.
 

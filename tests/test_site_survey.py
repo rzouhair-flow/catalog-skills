@@ -60,6 +60,20 @@ def test_no_product_pages_is_not_proven() -> None:
     assert r["fields"]["sku"]["status"] == "no_product_pages_in_sample"
 
 
+def test_woocommerce_product_without_structured_sku_is_counted() -> None:
+    product = "https://x.com/product/wall-plate/"
+    other_product = "https://x.com/product/switch/"
+    listing = "https://x.com/shop/"
+    recipe = build_recipe("https://x.com", {
+        product: '<body class="single-product woocommerce"><h1>Wall plate</h1></body>',
+        other_product: '<body class="single-product woocommerce"><h1>Switch</h1></body>',
+        listing: '<body class="woocommerce"><h1>Shop</h1></body>',
+    }, {})
+    assert recipe["sample_size"] == 2
+    assert recipe["product_url_marker"] == "/product/"
+    assert recipe["not_product_pages"] == {listing: "other"}
+
+
 def test_rendered_routes_count_pages_skip_consent_ui_and_report_gain() -> None:
     static = {f"https://x.com/p/{i}": "<html><h1>P</h1></html>" for i in range(2)}
     r = build_recipe("https://x.com", static, {})
@@ -127,6 +141,23 @@ def test_printed_codes_woocommerce_drupal_and_series_row() -> None:
     assert observe(drupal, "https://x.com/p")["sku"][0]["value"] == "FARL-22"
     assert observe(row, "https://x.com/p")["sku"][0] == {
         "type": "css", "how": 'tr row "Catalog #" -> value cell', "value": "RSAO"}
+
+
+def test_query_routed_product_requires_printed_item_number() -> None:
+    from catalog_skills.site_survey import classify_pages
+
+    url = "https://x.com/index.php?route=product/product&product_id=22224"
+    listing = "https://x.com/index.php?route=product/category&path=1"
+    no_item_number = "https://x.com/index.php?route=product/product&product_id=22225"
+    detail = ('<div class="row list-group-item"><div class="detail_head">Item number:</div>'
+              '<div class="detail_content">41260-12</div></div>')
+    pages = {url: detail, listing: detail, no_item_number: detail.replace("Item number", "UPC")}
+    observations = {u: observe(page, u) for u, page in pages.items()}
+
+    kinds, _ = classify_pages(pages, observations)
+
+    assert kinds == {url: "product", listing: "other", no_item_number: "other"}
+    assert observations[url]["sku"][0]["value"] == "41260-12"
 
 
 def test_generic_download_links_are_typed_by_their_section() -> None:

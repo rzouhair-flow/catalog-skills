@@ -294,16 +294,20 @@ async def replay_page(b: Browser, playbook: dict[str, Any], url: str) -> dict[st
             got.pop("_opened", None)  # fresh page: tabs closed again
         got[field], trace[field] = await run_steps(b, spec.get("steps", []), got)
         if field == "category":  # breadcrumbs carry Home, ellipses and the page itself
-            name = htmllib.unescape((got.get("name") or [""])[0]).strip().lower()
+            excluded = {"home", "...", "…", "products", "all products"}
+            if not spec.get("allow_name_match"):
+                excluded.add(htmllib.unescape((got.get("name") or [""])[0]).strip().lower())
             got[field] = [c for c in got[field] if htmllib.unescape(str(c)).strip().lower()
-                          not in {"home", "...", "…", "products", "all products", name}]
+                          not in excluded]
         away = any(s.get("do") == "goto" for s in spec.get("steps", []))
     # children_kind: "listed" (a family of separate parts) or "variants" (one product's
     # configuration codes: colour x pack, each its own SKU and sheet); None = no children
     kind = v.get("children_kind", "listed") if "children" in v.get("fields", {}) else None
     got.pop("_opened", None)
     return {"url": url, "variant": v["name"], "children_kind": kind, "fields": got,
-            "trace": trace}
+            "trace": trace,
+            "missing_fields": {key: "no value returned by playbook"
+                               for key, values in got.items() if not values}}
 
 
 def agent_tasks(playbook: dict[str, Any], results: list[dict[str, Any]]) -> list[dict]:
@@ -488,7 +492,7 @@ async def check(playbook: dict[str, Any], urls: list[str], delay: float = 1.0,
 
 
 async def check_html_only(playbook: dict[str, Any], urls: list[str], cache: Path,
-                          delay: float) -> dict[str, Any]:
+                          delay: float, *, cache_only: bool = False) -> dict[str, Any]:
     import httpx
 
     from .site_playbook_html import HtmlPlaybookBrowser, SiteCooldown
@@ -496,7 +500,12 @@ async def check_html_only(playbook: dict[str, Any], urls: list[str], cache: Path
 
     results: list[dict[str, Any]] = []
     stopped = ""
-    async with httpx.AsyncClient(headers=_DEFAULT_HEADERS, timeout=30) as client:
+
+    def require_cached(request: httpx.Request) -> httpx.Response:
+        raise RuntimeError(f"no cached response for {request.url}")
+
+    transport = httpx.MockTransport(require_cached) if cache_only else None
+    async with httpx.AsyncClient(headers=_DEFAULT_HEADERS, timeout=30, transport=transport) as client:
         browser = HtmlPlaybookBrowser(client, cache, delay)
         for url in urls:
             try:

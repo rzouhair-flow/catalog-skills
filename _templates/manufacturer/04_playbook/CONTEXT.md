@@ -13,6 +13,8 @@ One job: the replayable playbook for this host, and 12 product pages it was not 
 Do NOT load: the other playbooks, run outputs of other hosts, engine source code.
 
 ## Process
+Include all [required product fields](../../../_shared/rules.md#required-product-fields) in each variant.
+Use all matching product links for image and spec_sheet. Keep the source map for missing fields.
 1. `uv run python _tools/gate.py <M>/04_playbook`; on failure repair the prerequisite and rerun the gate (rule 5.2).
 2. No playbook yet: `cp manufacturers/<closest>/04_playbook/output/<closest-host>.json <M>/04_playbook/output/<host>.json`,
    set `site` to this origin, and rewrite variants, steps and `instructions` per field from the

@@ -1,9 +1,13 @@
 """ICM layout: learned site knowledge is tracked in _shared/; caches stay in runs/_cache."""
 
+import json
 import shutil
 import subprocess
 import sys
 from pathlib import Path
+
+import pytest
+from _tools import discovery_report, host_capacity
 
 from catalog_skills import domain_memory, etim_taxonomy, site_playbook, site_survey, spec_resolve
 
@@ -43,7 +47,29 @@ def test_gate_stops_until_previous_stage_passes(tmp_path: Path) -> None:
     copy.write_text("\n".join(ticked))
     assert _run(gate, str(ws / "01_scope")).returncode == 1  # evidence file does not exist
     (out / "worth.md").write_text("x\n")
-    copy.write_text("\n".join(line for line in ticked if not line.startswith(("- [x] F7 ", "- [x] F8 "))))
+    url = "https://example.org/p"
+    (out / "products.txt").write_text("".join(f"{url}/{i:03d}\n" for i in range(300)))
+    discovery_report.sample(out)
+    url = (out / "sample.txt").read_text().splitlines()[0]
+    (out / "fields.csv").write_text(
+        ",".join(discovery_report.COLUMNS)
+        + "\n"
+        + "".join(
+            f"{key},{source},30,30,provides,{url},{url}/asset,\n"
+            for key in discovery_report.FIELDS
+            for source in ("page", "pdf")
+        )
+    )
+    (out / "source-map.csv").write_text(
+        "field,source,evidence_url\n"
+        + "".join(f"{key},page,{url}\n" for key in discovery_report.FIELDS)
+    )
+    report, errors = discovery_report.render(out)
+    assert not errors
+    (out / "field-report.md").write_text(report)
+    copy.write_text(
+        "\n".join(line for line in ticked if not line.startswith(("- [x] F7 ", "- [x] F8 ")))
+    )
     missing = _run(gate, str(ws / "01_scope"))
     assert missing.returncode == 1 and "F7" in missing.stdout and "F8" in missing.stdout
     copy.write_text("\n".join(ticked[1:]))
@@ -51,9 +77,28 @@ def test_gate_stops_until_previous_stage_passes(tmp_path: Path) -> None:
     copy.write_text("\n".join([items[0].replace("[ ]", "[n/a]") + " =>", *ticked[1:]]))
     assert _run(gate, str(ws / "01_scope")).returncode == 1  # n/a without a reason
     copy.write_text("\n".join([items[0].replace("[ ]", "[n/a]") + " => new host", *ticked[1:]]))
+    assert "capacity.json" in _run(gate, str(ws / "01_scope")).stdout
+    (out / "capacity.json").write_text(
+        json.dumps(
+            {
+                "ceiling": 1,
+                "selected": 1,
+                "trials": [{"browsers": 1, "verified": 1, "result": "clean"}],
+            }
+        )
+    )
     assert _run(gate, str(ws / "01_scope")).returncode == 0
     assert _run(gate, str(ws / "02_discover")).returncode == 1  # 01 not run
     (ws / "01_scope" / "output" / "check.md").write_text("pass\n")
+    assert _run(gate, str(ws / "02_discover")).returncode == 1
+    scope = ws / "01_scope/output"
+    steps = scope / "checklist.md"
+    (scope / "scope.md").write_text("verified")
+    steps.write_text(
+        "".join(
+            line.replace("[ ]", "[x]") + " => scope.md\n" for line in steps.read_text().splitlines()
+        )
+    )
     assert _run(gate, str(ws / "02_discover")).returncode == 0
     (ws / "02_discover" / "output" / "check.md").write_text("fail: blocked 403 at rung 1\n")
     stop = _run(gate, str(ws / "03_survey"))
@@ -65,3 +110,43 @@ def test_every_link_and_contract_input_resolves() -> None:
     for root in (".", ".agents/skills"):
         res = _run("_tools/links.py", root, "--skip", "runs")  # runs/ is product, not tree
         assert res.returncode == 0, res.stdout
+
+
+def test_capacity_requires_completed_ramp_or_requested_width(tmp_path):
+    path = tmp_path / "capacity.json"
+    trial = {"browsers": 1, "result": "clean", "verified": 1}
+    plan = {"ceiling": 4, "selected": 1, "trials": [trial]}
+    path.write_text(json.dumps(plan))
+    with pytest.raises(ValueError, match="unfinished"):
+        host_capacity.capacity(tmp_path)
+    plan["trials"].append({"browsers": 2, "result": "timeout"})
+    path.write_text(json.dumps(plan))
+    assert host_capacity.capacity(tmp_path) == 1
+    plan.update(requested=3, selected=3, trials=[dict(trial, browsers=3, verified=3)])
+    path.write_text(json.dumps(plan))
+    assert host_capacity.capacity(tmp_path) == 3
+
+
+def test_live_progress_rechecks_completed_items(tmp_path):
+    stage = tmp_path / "00_worth"
+    stage.mkdir()
+    template = "discovery-checklist.md"
+    shutil.copy(REPO_ROOT / "_templates/manufacturer/00_worth" / template, stage)
+    gate = str(REPO_ROOT / "_tools/gate.py")
+    assert _run(gate, str(stage)).returncode == 0
+    copy = stage / "output" / template
+    proof = copy.parent / "holdings.txt"
+    proof.write_text("checked both workspaces")
+    text = copy.read_text()
+    first = next(line for line in text.splitlines() if line.startswith("- [ ] A1 "))
+    text = text.replace(first, first.replace("[ ]", "[x]") + " => holdings.txt: checked")
+    text = text.replace("[ ] A2 ", "[/] A2 ").replace("[ ] A3 ", "[!] A3 ")
+    copy.write_text(text)
+    assert _run(gate, str(stage)).returncode == 0
+    assert copy.read_text() == text
+    result = _run(gate, "--progress", str(stage))
+    assert result.returncode == 0 and "verified=1/" in result.stdout
+    assert "active A2" in result.stdout and "blocked A3" in result.stdout
+    proof.write_text("")
+    result = _run(gate, "--progress", str(stage))
+    assert result.returncode == 1 and "invalid A1" in result.stdout

@@ -11,7 +11,9 @@ PATH: export PATH="$HOME/.local/share/mise/shims:$PATH"
 1. Read `AGENTS.md`, then `_templates/manufacturer/CONTEXT.md`. Your workspace `<M>` already
    exists (copied from the template). Then for each stage 00..05 in order: read ONLY that stage's
    `CONTEXT.md` and the inputs it lists, do its Process, write its outputs and `output/check.md`.
-   Apply rule 5.2 automatically. Repair, log, rerun the failed check and resume. Report an
+   Read the generated checklist first. Verify and tick each item immediately with evidence.
+   Run `uv run python _tools/gate.py --progress <M>/<stage>` after each item. Report counts
+   and next ID from disk under rule 5.7. Apply rule 5.2 automatically. Repair, log, rerun the failed check and resume. Report an
    unresolved dependency with its resume condition and continue unaffected work.
 2. Stop after 05_check_12. Do not run 06-08.
 
@@ -21,24 +23,8 @@ PATH: export PATH="$HOME/.local/share/mise/shims:$PATH"
    resort, after every mapped one failed for that product and field. The gate checks it.
 5. Lead: start this worker with the command from `python3 _tools/model_bench.py pick <slug>`, whatever agent it names (rule 4.6).
 
-## Browser (rules 3.2 rung 2): you share ONE browser with 2 other agents
-- Use only `mcp__playwright__browser_run_code_unsafe` (load via ToolSearch). Never
-  `browser_navigate`, `browser_click`, `browser_tabs`, `browser_snapshot` or anything acting on the
-  shared current tab. Create your own isolated context and find it again by host, exactly as
-  `_shared/rules.md` section 3 rung 2 says. Any number of tabs inside your context.
-- One page load per call; never `waitForTimeout` > 3 s in a call. Pace per rules 3.1, 3.6, 3.9:
-  start at 2 s between page loads in your browser across all your tabs, adjusted on the site's own
-  signals; browsers x tabs by the host's `bot tier:`. The browser never waits out robots
-  `Crawl-delay`; a `Disallow` path is quoted and opened only for products and documents (rule 3.8). Tabs 1-6, earned on clean pages (rule 3.6).
-- Saving page HTML to disk (for the engine replay in 05 when plain HTTP is blocked): in a
-  run_code call, collect `{url: {status, type, html}}` and stash it with
-  `await page.evaluate(d => { window['__dump_<slug>'] = d }, data)` (use your slug in the key),
-  on the shared current tab only (never a tab you open or close for storage), a few pages per save,
-  then `mcp__playwright__browser_evaluate` with function `() => JSON.stringify(window['__dump_<slug>'])`
-  and filename `.playwright-mcp/<slug>-<n>.json`
-  (only that folder is writable by the browser). Then
-  `uv run python _tools/import_browser_pages.py <that file>` loads them into the engine cache, so
-  `site_playbook check --html-only` replays them offline. Log this as a gap row (G6 stopgap).
+## Browser qualification
+Complete F9–F10 per host under rules 3.2 and 3.7. Use the [browser pool](../_tools/browser-capture.md) with isolated sessions. Repeat requested and active runs, browsers and tabs at every checkpoint and every 15 minutes. Save capacity.json and checklist evidence before handoff.
 
 ## Hard rules (from _shared/rules.md; never break)
 - Links only: never download PDFs, images, IES, ZIP, CAD/BIM. Record URLs. Exception: 00 reads spec sheet PDFs for SKU and product data (rules 2.5).

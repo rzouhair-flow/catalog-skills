@@ -17,7 +17,7 @@ Do NOT load: the replay of other hosts, the playbook reference (04 owns edits).
 3. `uv run python -m catalog_skills.site_playbook check --playbook <M>/04_playbook/output/<host>.json --urls <M>/04_playbook/output/check-12.txt --limit 12 --html-only --delay <D> --out <M>/05_check_12/output/<host>.json > <M>/05_check_12/output/report.json; echo "exit=$?" > <M>/05_check_12/output/exit.txt`
    Never drop `--html-only` (rules 2.2; D3).
 4. Value check: open 3 of the 12 pages (cached HTML or the page) and write `output/values.md`, one
-   row per page and field (sku, name, category, spec_sheet): replay value, value the page
+   row per page and field (category and all [required product fields](../../../_shared/rules.md#required-product-fields)): replay value, value the page
    prints, `ok` / `wrong`.
 5. A failing field: fix the playbook in 04 (re-run 04's Check), then repeat step 3. Follow rule
    5.2 while a distinct repair remains. Record unresolved fields and evidence in skill-gaps.md.
@@ -31,12 +31,11 @@ Write `output/check.md`, `pass` only if all hold, else `fail: <first that fails>
 - `exit.txt` says `exit=0` (2 = engine stopped on a block or cool-down).
 - `report.json` `pages` is 12 and `unmatched_pages` is empty.
 - `missing_instructions` is empty.
-- name, sku, and every field the recipe marks `proven`, are at least 11/12 in each variant (a variant
+- name, sku, and every mandatory field the recipe marks `proven`, are at least 11/12 in each variant (a variant
   with fewer than 6 of the 12 pages: all but one of its pages). sku flagged `not published` in 03 is
   skipped; `series` must equal the series code the page prints. Keep 03's flag: `pass flagged: sku <...>`.
 - every row in `values.md` is `ok`.
-Stop early ([rules 3.11](../../../_shared/rules.md#3-site-access) item 4): a field absent on all 12 pages and in 03's sample: line 2 of `check.md`
-`not published: <field>`; 06 records it as such without hunting it page by page.
+Verify absences against the discovery sample and source map. Record image coverage separately.
 Fields the engine says need a browser DOM ("requires browser DOM" in the trace) do not block:
 list them on the second line of `check.md` as `browser_only: <fields>` and add one skill-gaps row.
 

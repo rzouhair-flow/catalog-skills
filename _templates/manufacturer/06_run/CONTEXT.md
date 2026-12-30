@@ -16,7 +16,7 @@ Once 05 passes, authorized browser capture can continue while method qualificati
 1. `uv run python _tools/gate.py <M>/06_run`; on failure repair the prerequisite and rerun the gate (rule 5.2). Require [worth answers](../00_worth/worth-questions.md) and current pre-run.md in 00_worth/output before any replay. Apply their field, spend, page, proxy and browser limits above all fleet defaults.
    For a new workspace without a lock, follow [method pick](../../../_templates/firm-gap-fill/03_method_pick/CONTEXT.md) with RUN=runs/<slug>-methods. Copy passed worth output to $RUN/03_discover/<host>/ and use the same host key as the recipe. Require a passing lock before replay.
 2. `uv run python -m catalog_skills.capacity --want fetch=1`; start only if granted.
-   Apply the host's F7 settings only within the approved method. Verify F8 before parallel launch.
+   Apply the host's F7 settings only within the approved method. Verify F8–F10 before parallel launch. Recheck approved routes and requested runs, browsers and tabs against the saved plan.
    For older workspaces record both checks in pre-run.md before scaling. Keep retry queues and
    browser recovery independent under rules 3.2–3.3.
 3. Rung 2 host (qualified browser capture for incomplete data): capture every product
@@ -36,7 +36,8 @@ Once 05 passes, authorized browser capture can continue while method qualificati
 6. Unmatched pages with their HTTP status:
    `jq -r '.results[] | select(.variant == null) | [.url, (.http_status // "")] | @tsv' <M>/06_run/output/c*.json > <M>/06_run/output/unmatched.tsv`
    Sample 20 across the file before naming a cause (404 = dead source link, 200 = layout or category page).
-7. `.venv/bin/python _tools/follow_map.py pages <slug>`: logs every page field of the discovery map. It names mapped
+7. Review `output/readiness.json` from run_chunks. Regenerate with `.venv/bin/python _tools/product_fields.py audit <M>` after repairs or append custom results JSON paths. Exit 1 means incomplete data. Repair the flagged rows, rerun and retain field totals. Continue independent document enrichment during repair. Require ready_for_ingestion before handoff, plus ETIM review, dry run and separate write approval.
+8. `.venv/bin/python _tools/follow_map.py pages <slug>`: logs every page field of the discovery map. It names mapped
    fields the playbook has no step for: add the step in 04, rerun.
 
 ## Outputs

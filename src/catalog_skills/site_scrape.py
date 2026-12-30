@@ -11,6 +11,7 @@ import argparse
 import asyncio
 import json
 import re
+import sys
 from pathlib import Path
 from typing import Any
 from urllib.parse import urljoin, urlsplit
@@ -21,6 +22,7 @@ import httpx
 from .catalog_ops import _DEFAULT_HEADERS, _normalize_origin, fetch_and_extract_pages
 from .domain_memory import DomainMemory
 from .playwright_fetch import PlaywrightHtmlFetcher
+from .product_sample import product_sample
 
 _PRODUCT_PATH_RE = re.compile(
     r"/(products?|p|item|items|sku|part|parts|catalog|shop|store)/", re.IGNORECASE
@@ -316,22 +318,26 @@ async def _run(args: argparse.Namespace) -> int:
         args.url,
         include=args.include,
         exclude=args.exclude,
-        max_urls=args.max_products,
+        max_urls=args.max_products or sys.maxsize,
         browser_crawl=args.playwright_fallback,
     )
+    urls = found["urls"]
+    if args.max_products is None:
+        urls = product_sample(urls)
+        found["sample_urls"] = urls
     (args.run_dir / "discovered.json").write_text(json.dumps(found, indent=2), encoding="utf-8")
     if args.discover_only or not found["urls"]:
         print(
             json.dumps(
-                {k: v for k, v in found.items() if k != "urls"}
-                | {"urls_found": len(found["urls"]), "sample": found["urls"][:5]},
+                {k: v for k, v in found.items() if k not in ("urls", "sample_urls")}
+                | {"urls_found": len(found["urls"]), "selected": len(urls), "sample": urls[:5]},
                 indent=2,
             )
         )
         return 0 if found["urls"] and not found.get("blocked") else 2
 
     rows = await fetch_and_extract_pages(
-        found["urls"],
+        urls,
         concurrency_per_host=1 if found["crawl_delay"] else 2,
         min_host_interval=found["crawl_delay"],
         fetch_primary_pdf=args.fetch_pdf,
@@ -370,7 +376,7 @@ def run_scrape_cli(argv: list[str] | None = None) -> int:
     p.add_argument("--run-dir", type=Path, required=True)
     p.add_argument("--include", default=None, help="Regex product URLs must match (e.g. brand)")
     p.add_argument("--exclude", default=None, help="Regex of URLs to drop")
-    p.add_argument("--max-products", type=int, default=20)
+    p.add_argument("--max-products", type=int, help="Run limit, default pilot 10%% up to 200")
     p.add_argument("--fetch-pdf", action="store_true", help="Also parse each primary spec sheet")
     p.add_argument("--proxy", default=None, help="Proxy URL (or CATALOG_HTTP_PROXY)")
     p.add_argument(
@@ -379,4 +385,7 @@ def run_scrape_cli(argv: list[str] | None = None) -> int:
         help="Use a browser for JS pages and blocks (harness: may open visible Chrome)",
     )
     p.add_argument("--discover-only", action="store_true", help="List product URLs, fetch none")
-    return asyncio.run(_run(p.parse_args(argv)))
+    args = p.parse_args(argv)
+    if args.max_products is not None and args.max_products < 1:
+        p.error("--max-products must be positive")
+    return asyncio.run(_run(args))

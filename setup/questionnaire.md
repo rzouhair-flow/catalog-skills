@@ -14,7 +14,7 @@ Use lowercase answers. Press Return for the suggested value. A saved profile sta
 1. Confirm each assistant you can use. Detected tools default to `yes`. Viewing needs none.
 2. Keep proxies off unless approved. A proxy routes requests through another computer.
 3. If approved, enter the number of proxies available to you.
-4. Choose a browser limit from the range shown. Zero disables browsing. The maximum is six. Live checks may lower it. Memory is not a limit.
+4. Choose a browser limit from the range shown. Zero disables browsing. Default to one direct worker plus one per approved proxy. Doctor adjusts for available RAM before each batch.
 5. Confirm access to your catalog API only if authorized. This service lets software work with your catalog.
 
 ## Save your choices

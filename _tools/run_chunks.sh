@@ -10,6 +10,13 @@
 set -u
 ws=$1; host=$2; out=$ws/06_run/output
 urls=$ws/02_discover/output/product-urls.txt
+.venv/bin/python _tools/gate.py "$ws/06_run" || exit 1
+target=$(.venv/bin/python _tools/host_capacity.py "$ws") || exit 1
+if [ "${CATALOG_DOMAIN_LIMIT:-$target}" != "$target" ]; then
+  echo "Browser target changed. Recheck 00_worth capacity.json for $target workers."
+  exit 1
+fi
+export CATALOG_DOMAIN_LIMIT="$target"
 pb=$ws/04_playbook/output/$host.json
 recipe=$ws/03_survey/output/$host.json
 .venv/bin/python _tools/method_grade.py check "$recipe" || exit 1
@@ -23,5 +30,10 @@ for c in "$out"/chunks/c*; do
   o=$out/$(basename "$c").json
   [ -f "$o" ] && continue
   echo "chunk $(basename "$c")"
-  .venv/bin/python _tools/method_grade.py chunk "$recipe" "$c" "$o" "$n" "$pb" > "$o.log" 2>&1 || { echo "STOP see $o.log"; exit 1; }
+  .venv/bin/python _tools/method_grade.py chunk "$recipe" "$c" "$o" "$n" "$pb" > "$o.log" 2>&1 || {
+    echo "STOP see $o.log"
+    .venv/bin/python _tools/product_fields.py audit "$ws"
+    exit 1
+  }
 done
+.venv/bin/python _tools/product_fields.py audit "$ws"

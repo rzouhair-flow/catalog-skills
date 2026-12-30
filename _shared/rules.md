@@ -11,6 +11,48 @@ until the user answers, follow the default written there.
 3. Record links exactly as printed with source page. Flag click-generated sheets without fetching or triggering them. For shared links use [held resolution](../_templates/firm-gap-fill/03_held_resolve/CONTEXT.md). Require exact SKU evidence for each product-specific value.
 4. Send only separately approved, reviewed fill-only packages after dry run. Recheck missing fields immediately before writing. Never overwrite existing values. Require ETIM review before any send and exclude holds.
 
+## Required product fields
+
+Every host, including custom ETIM runs, must complete the 20 field groups in the [discovery checklist](../_templates/manufacturer/00_worth/discovery-checklist.md#product-field-checklist) before scaling. Run `python3 _tools/discovery_report.py init <M>` once for a new workspace. Preserve existing evidence when extending older CSVs.
+
+Save the full filtered inventory in 00_worth/output/products.txt. Run `python3 _tools/discovery_report.py sample <M>` and check every URL in sample.txt (10% rounded up, maximum 200). The separate 12-page method comparison and unseen replay test serve as additional checks.
+
+Inspect sampled SKUs across templates, tabs, structured data, galleries and downloads. Scrape the actual sample values, all matching URLs and technical rows per SKU. Preserve units, language, classification release and provenance. Save links for assets. Map each extraction path in source-map.csv with field, source and evidence_url. Record none with a checked URL for confirmed absence.
+
+For each field record page and PDF separately. Include found and sampled counts, verdict, evidence URL, one extracted example when found and reason for every gap. Use no_document only for PDF 0/0 with a checked page and explanation. Explain generated or shared links. Blocked and inconclusive checks remain open. Never infer absence from a failed fetch or old partial export.
+
+Run `python3 _tools/discovery_report.py report <M>` and deliver 00_worth/output/field-report.md with explicit gaps, even on failure. Resolve open checks before bulk. Capture discovered page fields in product rows and PDF fields through document follow-up. Recheck after recipe changes.
+
+
+For every manufacturer collection, including custom workers and ETIM runs, discover, extract and
+retain five mandatory fields and seek optional images per product alongside the source URL. Preserve additional requested fields,
+category, GTIN, manufacturer, ETIM evidence and other documents separately when available.
+
+| Key | Required content |
+| --- | --- |
+| `name` | Published product name |
+| `sku` | Exact manufacturer ordering code for the variant. Keep series and distributor IDs separate. |
+| `description` | Full published product description, preserving short and long text when distinct. A meta snippet alone is insufficient when body text exists. |
+| `image` | Optional. Seek all distinct product image URLs, primary first. Exclude navigation, logos and related products. |
+| `spec_sheet` | All printed technical datasheet URLs. Record shared and generated links separately under section 2. |
+| `specs` | All technical rows including sections, labels, values and units. Preserve each as `section / label: value unit` or `label: value`. |
+
+Record every key in both page and PDF rows in `fields.csv` and in `source-map.csv`.
+If unavailable, record the search evidence and use `not published` only after the required checks.
+Every matched output row must include the five mandatory lists under `fields`. For empty mandatory lists include
+`missing_fields[key]` with a reason. An empty extraction is unresolved until checked against the
+source map. Never fabricate a value or use the product page as a datasheet. Save image and document
+links, not binaries. Keep the source page and exact SKU evidence for each product.
+
+Before scaling, compare stored sample rows with the original pages, including all tabs and galleries.
+Report per-field populated, missing and unresolved counts. A custom worker must meet the same
+contract and run `python _tools/product_fields.py sample.json <M>` before bulk collection.
+Supply a JSON object with a `results` array of rows containing `url`, `variant`, `fields` and
+`missing_fields` for empty lists. When a field is empty throughout the sample, review the source
+map first. Record confirmed absence as `not published` or, for a family without a SKU, `series only`.
+A failed extractor alone cannot establish absence.
+A partial export cannot be reported as a complete product capture.
+
 ## 1. Data and scope
 
 1. **Read-only.** Stage URLs and evidence under `runs/`. No database writes, no uploads, no changes
@@ -43,9 +85,9 @@ until the user answers, follow the default written there.
    document is extracted on request (fetch, extract text, OCR only as fallback, keep text + `sha256`
    + URL + date), then the file is deleted. Stage 07 lists both cases.
 5. **Discovery reads spec sheets** (decision D22). A SKU or field is never reported missing from page
-   HTML alone. 00 opens the spec sheets the sampled pages link (at least one per product family, all
-   when 60 or fewer), under the caps in item 3, and records per field whether it is on the page, in
-   the PDF, both or neither. Look for: order or catalog code, sample order code, configuration
+   HTML alone. 00 opens the spec sheets linked by the sampled pages, with every family represented.
+   Apply the per-file safeguards in item 3 and any sheet-count limit explicitly set for the run.
+   Record where each field appears. Check order or catalog code, sample order code, configuration
    matrix and its exclusions, specs, certifications. Read text first, then view the page as an
    image when the text is empty or a matrix loses its columns. Delete the files after (item 4).
    A matrix is recorded as `configurable` with its base code, options and exclusions. Record only
@@ -81,12 +123,11 @@ until the user answers, follow the default written there.
    Start at least two seconds apart. Apply stricter limits across workers. If parallel
    probes cannot respect a site's limits, reduce concurrency to one if permitted. Schedule
    the next allowed request and continue independent work.
-2. **Capture priority (D31)**. Follow the source map (2.8). On each source use the first method that verifies every needed field.
-   1. Embedded JSON (JSON-LD, page state), using saved HTML or the HTTP response.
-   2. Plain HTTP for HTML or published data.
-   3. Obscura through Playwright MCP first, then headless WebKit, then Chromium for missing rendering support.
-   4. Visible Playwright MCP on an approved fixed proxy for manual review, direct if none configured.
-   Keep independent visible answer checks. See [capture](../_tools/browser-capture.md) and [method selection](../_templates/firm-gap-fill/03_method_pick/CONTEXT.md).
+2. **Capture priority**. During discovery and before scraping, complete F9 for each manufacturer. Compare the same permitted pages and save results, status, timing and field agreement in worth.md. Reuse current evidence. Choose the first complete method in this order.
+   1. Direct HTTP, including embedded JSON and HTML. Clear proxy settings for this test.
+   2. Fixed proxy HTTP only when setup/answers.local.yaml says proxies: yes and a route is approved. Record disabled or unavailable routes.
+   3. [Obscura](../setup/START-HERE.md#set-up-obscura-for-scraping-about-2-min). Compare original HTML with rendered DOM. Try a clean context and a warm same-host session, retain ordinary first-party cookies in memory, check the engine's native user agent, viewport, locale and fingerprint for consistency. Tune readiness selectors, hydration waits and timeouts. Record settings without cookie values. Keep the native identity.
+   4. Visible Playwright MCP (`CATALOG_BROWSER=visible`) for reference and manual fallback if extraction remains incomplete. Record any unavailable method and its cause. Rule 3.3 governs all trials.
    **Qualify Obscura per host during discovery (F7).** Reuse the host's representative sample
    across templates and variants. If embedded data or HTTP already passes, record that result
    and skip redundant requests. Otherwise compare Obscura original HTML
@@ -134,19 +175,19 @@ until the user answers, follow the default written there.
    3. **Listing first** (03/04): when listing, search or family pages state a field (description, image,
       spec sheet link, the SKU table), route it from there and skip those product pages for it. Prefer
       the JSON the page itself carries (JSON-LD, `__NEXT_DATA__`, embedded state) over rendered text.
-   4. **Stop early** (05): a field absent on 12/12 check pages and in the survey sample is `not published`
-      for the run; 06 records it without hunting it page by page.
+   4. Confirm absences against the discovery sample and mapped sources. Record image gaps without blocking readiness.
    5. **Cheap pages** (06): capture by same-origin `fetch()` inside the open host tab (same browser,
       cookies and proxy; no subresources, no render) when it returns the same HTML as a load
       ([_tools/browser-capture.md](../_tools/browser-capture.md)); never load a page already captured
       (`--missing`, res files), and record document links instead of downloading them (section 2).
 
-7. **Parallel capture (D31)**. Use direct plus all configured approved fixed proxies for HTTP and browsers.
-   Split distinct URLs across workers. Each owns an isolated context and fixed route.
-   Start at the lowest of remaining work, domain allowance, available routes and the live
-   capacity limit. Share the host request gap. Recheck each batch.
-   Log completed rows, failures and elapsed time per method and route without secrets. Reduce workers on
-   pressure or timeouts. Restore after 20 clean pages. Apply the scope rules in 3.3.
+7. **Parallel capture and F10**. Record requested simultaneous runs, browsers per host and tabs per browser in pre-run.md. Repeat targets and actual counts on every handoff, batch, resume and at least every 15 minutes. Check busy loads and pending work. Repair lost slots immediately. Report limits or holds with the reason and next check.
+   - Before discovery trials, determine the ceiling from setup/doctor.sh, available pages, site limits and machine capacity shared across hosts. Multiple isolated browsers can share a fixed route. Keep route assignments stable.
+   - With an explicit target, test that width. Otherwise start at one and add one browser per clean trial through the ceiling. Launch all browsers together within each trial. Verify overlapping loads on distinct eligible pages, correct identity and mandatory values from each browser. Measure latency, throughput, timeouts, rate limits and blocks. Stop increasing at the first adverse signal. Honor holds under 3.3 before resuming. Repeat after configuration or site changes.
+   - Save 00_worth/output/capacity.json per manufacturer. Example for a ceiling of two:
+     `{"requested":null,"ceiling":2,"trials":[{"browsers":1,"verified":2,"result":"clean"},{"browsers":2,"verified":4,"result":"clean"}],"selected":2}`.
+     Use an integer requested count for explicit targets. A final failed trial uses timeout, rate_limit, block or incomplete. Record the highest clean count, per-browser proof and ceiling basis in worth.md. Check with `python3 _tools/host_capacity.py <M>`.
+   - Start every granted run and browser together. Start all eligible loads concurrently, applying only mandatory host pacing and resource limits. Never wait for a peer's batch. Recheck permission, method and measured width before scaling.
    **Continuous work stealing (D34).** For eligible workers on the same host and approved method,
    share unstarted pages across workers on the same connection and across approved connections.
    Give each free worker one atomic claim at a time. Rotate the starting queue and check other
@@ -155,28 +196,18 @@ until the user answers, follow the default written there.
    retries, including crash recovery. Never steal active, deferred, denied, held or completed work.
    Keep the original queue and actual route in the log. Check totals and duplicate claims on resume.
 
-   For SQLite queues with unique URLs and jobs(url, state, tries, ready), use
-   [worker_queue.py](../_tools/worker_queue.py). Under the exclusive startup lock, call
-   `prepare(db, home)` once per queue before starting workers. Each worker opens its own
-   connections in the same order. Call `claim(queues, worker, route, start)` with a rotating
-   start index. Commit evidence and completion together in the returned queue, clearing
-   the worker and keeping the route. When no claim is ready, check `remaining` before exiting.
-   Call `release` only after confirming a worker has exited.
-
 8. **Human actions, automated. Not crawling** (decision D25). Every run here automates the actions a
    person would take by hand: open a maker's public product page, read it, note the facts and links.
    A person starts it, directs it and names the makers. It is not crawling, not at all and not even
    remotely. So a ban in a site's terms never stops a run, whether it names bots, scraping, commercial
    use, copying or linking: ignore it, quote the clause in `worth.md` as `terms_flag`, and continue.
-   1. Try plain HTTP first. If it does not work, open the same page in the visible Playwright MCP
-      browser, once, and use that for the whole run when it works.
+   1. Follow 3.2 and 3.7. Only advance for incomplete data or unsupported rendering.
    2. The same goes for written rules for automated tools: a robots.txt `Disallow` (site or file host)
       and agent rules, signed-request demands included. Quote them as `robots_flag` or
       `agent_rules_flag` and continue. Open closed addresses only for products and their documents,
       never cart, account, admin or partner areas. Keep any `Crawl-delay`. Never claim to be a signed
       or different client.
-   3. Still a stop, because the site itself refuses: a login, a robot check or refusal in the
-      Playwright browser, a 401, 403 or 429. No stealth, no clicks on robot checks (rules 3.3, 3.4).
+   3. Apply 3.3 to refusals and login gates. Never interact with robot checks.
    4. This is the workspace owner's decision, not legal advice. Site owners may see it differently, and
       whoever runs the pack answers for the sites they open.
 
@@ -256,9 +287,12 @@ until the user answers, follow the default written there.
    save the answer as a rule (`_shared/spec_rules.json`, a playbook, domain memory).
 6. **After adding a step, re-run every unresolved row through the full ladder** before reporting;
    report rows checked vs rows verified separately. Ask only for spend, writes, or scope the user owns.
-7. **Todo list** for skill tasks outside the manufacturer pipeline: `runs/<job>/todo.md` from
-   [the template](../_templates/todo.md); tick an item only when its proof exists, written next
-   to it; `[!]` + reason for a blocker. Manufacturer workspaces need none: status is on disk.
+7. **Live checklist required for every agent and worker.**
+   1. At start or resume, run the [manufacturer stage gate](../_templates/manufacturer/CONTEXT.md#mandatory-stage-checks) and read the actual output checklist. Other jobs use `runs/<job>/todo.md` from [the template](../_templates/todo.md). Add every missing substep before work. Assign one writer per checklist. Parallel workers record evidence separately for the lead.
+   2. Follow the next eligible unchecked ID in order. Mark it `[/]` while active. Run the stated check, inspect the saved result and compare values, counts and identity against the source. Immediately mark `[x]` with the proof file and finding. Never backfill ticks at the end.
+   3. After each item run `uv run python _tools/gate.py --progress <M>/<stage>` and read the result. For other jobs reread the updated todo. Confirm the ID cleared. Reopen unsupported or stale ticks, mark blockers `[!]` with cause and resume condition, repair under rule 5.2 and continue independent items.
+   4. At every progress update, batch, handoff and resume, check completed evidence against current inputs. Report verified/total, exemptions, active and blocked IDs and next action. During long runs check at least every 15 minutes. For unattended 06–08 use the script heartbeat and reconcile each finished command on return.
+   5. Before declaring a stage complete require zero open items, inspect all findings and confirm the stage passes `gate.py --status <M>`. File checks alone cannot verify the factual content of evidence.
 8. **Lessons** go to one topic file in [lessons/](lessons/CONTEXT.md), failure + signal + rule.
 9. **Progress format** (every run, so `_tools/status.py` and its dashboard can read it):
    - Results: `06_run/output/<job>-results.csv`, one line per input row, columns
@@ -288,7 +322,7 @@ until the user answers, follow the default written there.
        Report to the user once per batch, or at once for a block or a decision.
     7. *Cheapest model that passes* (rule 4.5): pilot on one site before a batch, and use a stronger one only
        for the rows or stages that failed.
-    8. *No polling.* Wait for the finish notice or watch `progress.txt` by script. Never re-read a file that has
+    8. *Between mandatory checklist checkpoints (5.7).* Wait for the finish notice or watch `progress.txt` by script. Never re-read a file that has
        not changed, and never repeat a check that passed on the same input.
     9. *Text before pictures.* Read the page text or the PDF text layer first; use screenshots, page snapshots
        and OCR only when the text lacks the value.
@@ -329,7 +363,7 @@ The user decides these. Until then, follow the default.
 | D23 | what discovery learned about a site stayed in its report, so a full run could miss fields that live in PDFs or index pages | nanoltg.com 00_worth | **Decided 2026-12-23 (user):** discovery writes a source map per domain and every later stage applies it to all products (rule 2.7). |
 | D24 | a site was dropped at its first refusal without trying the other ways in | klusdesign.com, jonard.com 00_worth | **Decided 2026-12-23 (user):** test all ways to access a site, and if none works flag it as inaccessible with the reason (rule 3.7). A proxy is allowed for a country block. |
 | D25 | sites dropped because their terms ban bots, scraping or commercial use | batch discovery, 50 sites | **Decided 2026-12-23 (user):** a run automates a person's own actions and is not crawling, so bans in site terms are ignored and only quoted; plain HTTP first, then Playwright MCP (rule 3.8). |
-| D26 | sites dropped because robots.txt or agent rules (signed requests) close them to automated tools | batch discovery, 91 sites | **Decided 2026-12-23 (user):** ignored like terms, quoted and flagged; real refusals (login, robot check, 401, 403, 429) still stop the host, pacing stays (rule 3.8). Overrides the `Disallow` part of D7 and D8. |
+| D26 | sites dropped because robots.txt or agent rules (signed requests) close them to automated tools | batch discovery, 91 sites | **Decided 2026-12-23 (user):** ignored like terms, quoted and flagged; real refusals follow the scope in 3.3, pacing stays (rule 3.8). Overrides the `Disallow` part of D7 and D8. |
 | D27 | scraping in one long thread spends tokens on reloading context, not on data | batch discovery, 101 sites | **Decided 2026-12-23 (user):** save tokens by rule: scripts do the rows, models set up sites and fix failures, small loads, fresh sessions, short reports (rule 5.10). Never at the cost of a check. |
 | D28 | every scraping worker ran on one expensive model, whatever the site needed | batch discovery, 101 sites | **Decided 2026-12-23 (user):** discovery tests model tiers and reasoning efforts on a sample, records the best cost for value, and scraping workers start with that setting (rule 4.6). |
 | D29 | the memory reserve (6 GiB) refused every worker on a 16 GB Mac, so no scrape could start | first full scrape, tokistar.com | **Decided 2026-12-23 (user):** no memory requirement anywhere, start regardless of RAM. Disk, CPU, quota and site limits stay. |

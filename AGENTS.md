@@ -1,5 +1,9 @@
 # Start with [setup](setup/START-HERE.md)
 
+For every product run, including custom ETIM workers, enforce [required product fields](_shared/rules.md#required-product-fields) before scaling. Deliver the per-host field-report.md checklist during discovery. Repair open checks automatically under rule 5.2. Continue independent work while dependent steps await verified inputs.
+
+**Mandatory live checklist for every agent and worker.** Follow [rule 5.7](_shared/rules.md#5-how-work-is-done). Open and read the saved checklist on start and resume. Work from the next eligible item. Verify and tick each step or substep immediately, then check progress before moving on. Report verified counts, blockers and next ID from disk at every update.
+
 1. Read [replies](_shared/replies.md) and [rules](_shared/rules.md).
 2. Run `python3 _tools/share.py status` from the project root.
 3. Follow one route below. Load only its contract and named inputs, and save tokens by [rule 5.10](_shared/rules.md#5-how-work-is-done): one host row, not the whole site list; file summaries, not contents.

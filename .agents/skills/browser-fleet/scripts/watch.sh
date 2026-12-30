@@ -16,6 +16,21 @@ except Exception: pass"); do
     echo "$sig" >> "$ACK"; uv run python -I _tools/status.py --quiet >/dev/null 2>&1; echo "ATTN $n"; echo "$last" | cut -c1-160; free -g | sed -n 2p; exit 0
   done
   # dashboard refresh every 15 min while the fleet runs (rules 5.9)
-  now=$(date +%s); [ $((now - last_status)) -ge 900 ] && { uv run python -I _tools/status.py --quiet >/dev/null 2>&1; last_status=$now; }
+  now=$(date +%s)
+  if [ $((now - last_status)) -ge 900 ]; then
+    uv run python -I _tools/status.py --quiet >/dev/null 2>&1
+    hc ls --json | python3 -c '
+import json, os, sys
+prefix = os.environ["JOB"] + "-"
+agents = [t for t in json.load(sys.stdin)["terminals"] if (t.get("name") or "").startswith(prefix)]
+active = sum(t.get("status") == "working" for t in agents)
+target = os.getenv("TARGET_RUNS", str(len(agents)))
+browsers = os.getenv("TARGET_BROWSERS", "per-host")
+print(f"{prefix} active runs={active}/{target} browser target={browsers}")
+if active < int(target):
+    print("ATTN check eligible work and restore missing runs")
+' || echo "ATTN fleet counts unavailable"
+    last_status=$now
+  fi
   sleep 45
 done

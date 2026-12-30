@@ -2,13 +2,14 @@
 """Stop gate for numbered stages. Standard library only.
 
     python _tools/gate.py runs/<slug>/03_survey     exit 0 only if 02_*/output/check.md says pass
+    python _tools/gate.py --progress runs/<slug>/03_survey    check saved ticks during work
     python _tools/gate.py --status runs/<slug>      one line per stage: pass / fail: ... / not run
 
 A check.md passes when its first line is `pass` or starts with `pass ` (e.g. `pass (rung 2)`).
 The first stage has no gate. A stage listed in NEEDS gates on that stage instead of the one
 before it (09_etim needs only 06_run, so ETIM can run without 07/08).
-07_links passes only when `follow_map.py check` proves every route of the discovery map was followed (rule 2.8).
-A stage folder holding discovery-checklist.md also needs every item finished in its output/ copy.
+07_links requires proof of every discovery route (rule 2.8).
+Opening a manufacturer stage prepares its evidence checklist. Status is read-only.
 """
 
 import re
@@ -16,7 +17,9 @@ import sys
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-import follow_map  # noqa: E402
+import follow_map
+import host_capacity
+import product_fields
 
 STAGE = re.compile(r"^(\d\d)_")
 NEEDS = {"09": "06"}
@@ -24,23 +27,109 @@ CHECKLIST = "discovery-checklist.md"
 ITEM = re.compile(r"^- \[(.*?)\] ([A-Z]\d+) (.*)$", re.M)
 
 
-def unfinished(stage: Path) -> list[str]:
-    """Checklist ids not proven: [x] must name a file in output/, [n/a] must give a reason."""
+def checklist(stage):
     template = stage / CHECKLIST
-    if not template.is_file():  # stages without a checklist, and workspaces older than it
-        return []
+    if template.is_file():
+        text = template.read_text(encoding="utf-8")
+        current = (
+            Path(__file__).resolve().parents[1] / "_templates/manufacturer/00_worth" / CHECKLIST
+        )
+        if stage.name == "00_worth":
+            known = {item for _, item, _ in ITEM.findall(text)}
+            for _, item, body in ITEM.findall(current.read_text(encoding="utf-8")):
+                if item not in known:
+                    text += f"\n- [ ] {item} {body}\n"
+        return CHECKLIST, text
+    contract = stage / "CONTEXT.md"
+    if not (stage.parent / "00_worth").is_dir() or not contract.is_file():
+        return CHECKLIST, ""
+    items = []
+    section = ""
+    for line in contract.read_text(encoding="utf-8").splitlines():
+        if line.startswith("## "):
+            section = line[3:].strip()
+        elif section in ("Process", "Check") and re.match(r"^ *(?:[0-9]+[.]|[a-z][.]|-) ", line):
+            items.append(line.strip())
+    items.append("Reconcile input and output counts, gaps and exceptions with source evidence.")
+    return "checklist.md", "".join(f"- [ ] S{i} {step}\n" for i, step in enumerate(items, 1))
+
+
+def prepare(stage):
+    name, template = checklist(stage)
+    if template:
+        copy = stage / "output" / name
+        copy.parent.mkdir(exist_ok=True)
+        if not copy.exists():
+            copy.write_text(template, encoding="utf-8")
+        else:
+            existing = {item for _, item, _ in ITEM.findall(copy.read_text(encoding="utf-8"))}
+            missing = [
+                f"- [ ] {item} {body}"
+                for _, item, body in ITEM.findall(template)
+                if item not in existing
+            ]
+            if missing:
+                with copy.open("a", encoding="utf-8") as stream:
+                    stream.write("\n" + "\n".join(missing) + "\n")
+
+
+def checklist_state(stage: Path):
+    name, template = checklist(stage)
     out = stage / "output"
-    copy = out / CHECKLIST
+    copy = out / name
     text = copy.read_text(encoding="utf-8") if copy.is_file() else ""
-    done = set()
+    wanted = {item: body for _, item, body in ITEM.findall(template)}
+    if template:
+        for _, item, body in ITEM.findall(text):
+            wanted.setdefault(item, body.partition(" =>")[0])
+    states = dict.fromkeys(wanted, "open")
+    seen = set()
     for mark, item, rest in ITEM.findall(text):
-        proof = rest.partition("=>")[2].strip()
+        if item in seen:
+            states[item] = "invalid"
+            continue
+        seen.add(item)
+        if mark in (" ", "/", "!"):
+            states[item] = {" ": "open", "/": "active", "!": "blocked"}[mark]
+            continue
+        states[item] = "invalid"
+        body, _, proof = rest.rpartition(" =>")
+        if body.strip() != wanted.get(item, body.strip()):
+            continue
         names = [w.strip("`,;:()") for w in proof.split()]
-        files = [n for n in names if n and n not in (CHECKLIST, "check.md") and (out / n).is_file()]
-        if (mark == "x" and files) or (mark == "n/a" and proof):
-            done.add(item)
-    wanted = [item for _, item, _ in ITEM.findall(template.read_text(encoding="utf-8"))]
-    return [item for item in wanted if item not in done]
+        files = [out / n for n in names if Path(n).name == n and n not in (name, "check.md")]
+        proven = mark == "x" and any(p.is_file() and p.stat().st_size for p in files)
+        exempt = mark == "n/a" and proof.strip() and item not in ("F9", "F10")
+        if proven:
+            states[item] = "verified"
+        elif exempt:
+            states[item] = "exempt"
+    return states
+
+
+def unfinished(stage: Path) -> list[str]:
+    return [
+        item
+        for item, state in checklist_state(stage).items()
+        if state not in ("verified", "exempt")
+    ]
+
+
+def progress(stage: Path) -> int:
+    states = checklist_state(stage)
+    if not states or not (stage / "output" / checklist(stage)[0]).is_file():
+        print("Missing checklist. Run the stage gate first.")
+        return 2
+    counts = list(states.values())
+    print(
+        f"{stage.name} verified={counts.count('verified')}/{len(states)} "
+        f"exempt={counts.count('exempt')}"
+    )
+    for state in ("active", "blocked", "invalid", "open"):
+        ids = [item for item, value in states.items() if value == state]
+        if ids:
+            print(state, *ids)
+    return int("invalid" in counts)
 
 
 def verdict(stage: Path) -> str:
@@ -50,10 +139,24 @@ def verdict(stage: Path) -> str:
     lines = check.read_text(encoding="utf-8").splitlines()
     first = lines[0].strip() if lines and lines[0].strip() else "fail: empty check.md"
     if passed(first) and (left := unfinished(stage)):
-        return f"fail: {CHECKLIST} unfinished: {' '.join(left)}"
-    if passed(first) and stage.name.startswith("07_"):
-        if bad := follow_map.problems(stage.parent):
-            return f"fail: discovery map not followed: {'; '.join(bad)}"
+        return f"fail: {checklist(stage)[0]} unfinished: {' '.join(left)}"
+    if (
+        passed(first)
+        and (stage.parent / "00_worth").is_dir()
+        and (problem := product_fields.check_stage(stage))
+    ):
+        return f"fail: required product fields: {problem}"
+    if passed(first) and stage.name == "00_worth" and (stage / CHECKLIST).is_file():
+        try:
+            host_capacity.capacity(stage / "output")
+        except (OSError, ValueError) as error:
+            return f"fail: capacity.json {error}"
+    if (
+        passed(first)
+        and stage.name.startswith("07_")
+        and (bad := follow_map.problems(stage.parent))
+    ):
+        return f"fail: discovery map not followed: {'; '.join(bad)}"
     return first
 
 
@@ -70,8 +173,15 @@ def gate(stage: Path) -> int:
     if not m or not stage.is_dir():
         print(f"not a stage folder: {stage}")
         return 2
+    worth = stage.parent / "00_worth"
+    if stage.name in ("02_discover", "06_run") and worth.is_dir():
+        result = verdict(worth)
+        if not passed(result):
+            print(f"blocked by discovery — {result}")
+            return 1
     earlier = [p for p in stages(stage.parent) if p.name < stage.name]
     if not earlier:
+        prepare(stage)
         print(f"open: {stage.name} is the first stage")
         return 0
     need = NEEDS.get(m[1])
@@ -82,6 +192,7 @@ def gate(stage: Path) -> int:
     )
     v = verdict(prev)
     if passed(v):
+        prepare(stage)
         print(f"open: {prev.name} passed")
         return 0
     print(f"STOP: {prev.name} -> {v}. Fix that stage (or log the gap) before {stage.name}.")
@@ -89,6 +200,8 @@ def gate(stage: Path) -> int:
 
 
 def main(argv: list[str]) -> int:
+    if len(argv) == 2 and argv[0] == "--progress":
+        return progress(Path(argv[1]))
     if len(argv) == 2 and argv[0] == "--status":
         for s in stages(Path(argv[1])):
             print(f"{s.name}: {verdict(s)}")
