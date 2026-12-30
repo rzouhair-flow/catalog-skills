@@ -25,7 +25,7 @@ async def test_warm_session(tmp_path, monkeypatch):
         ),
         evaluate=AsyncMock(
             return_value={
-                "ua": "Obscura",
+                "ua": pool.browser_mcp.OBSCURA_UA,
                 "platform": "Win32",
                 "locale": "en-US",
                 "width": 1280,
@@ -38,8 +38,9 @@ async def test_warm_session(tmp_path, monkeypatch):
     monkeypatch.setattr(pool.import_browser_pages.f, "_path", lambda *args: path)
     calls = []
 
-    async def capture(p, u, hold, readiness):
+    async def capture(p, u, hold, readiness, complete):
         assert p is page and u == url
+        assert complete("warm") and not complete("clean")
         calls.append(readiness)
         path.write_text("warm" if readiness else "clean")
         return "saved"
@@ -98,3 +99,71 @@ async def test_obscura_restart_is_bounded(monkeypatch):
     assert launch.await_count == 2
     assert not result
     assert trials[best]["restart_after"] == trials[best]["error"] == "render_error"
+
+
+def test_representative_prefers_sampled_product():
+    from _tools.discovery.routes import representative
+
+    urls = ["https://example.org/" + p for p in ("landscape-cart", "linecard", "inspiration/")]
+    assert representative(urls, {}) is None
+    product = "https://example.org/xyz"
+    rows = {product: {"fields": {"sku": "XYZ", "name": "Lamp"}}}
+    assert representative([*urls, "https://example.org/about", product], rows) == product
+
+
+@pytest.mark.asyncio
+async def test_hydration_stops_on_ready_or_timeout():
+    page = SimpleNamespace(
+        evaluate=AsyncMock(side_effect=[False, True]), wait_for_timeout=AsyncMock()
+    )
+    await session.pool.hydrate_product(page)
+    page.wait_for_timeout.assert_awaited_once_with(500)
+    page.evaluate = AsyncMock(return_value=False)
+    await session.pool.hydrate_product(page)
+    assert page.evaluate.await_count == 16
+
+
+def test_obscura_preferences_respected(tmp_path):
+    from _tools.discovery.inventory import Client
+
+    client = Client("example.org")
+    try:
+        client.o = tmp_path
+        (tmp_path / "robots.txt").write_text(
+            "User-agent: Obscura\nDisallow: /blocked\nCrawl-delay: 12\n"
+        )
+        client.robots()
+        assert not client.allowed("https://example.org/blocked/product")
+        assert client.gap == 12
+    finally:
+        client.c.close()
+
+
+@pytest.mark.asyncio
+async def test_complete_warm_page_skips_extra_wait(monkeypatch, tmp_path):
+    import asyncio
+
+    url = "https://example.org/product/lamp"
+    page = SimpleNamespace(
+        url=url,
+        goto=AsyncMock(
+            return_value=SimpleNamespace(status=200, headers={"content-type": "text/html"})
+        ),
+        wait_for_timeout=AsyncMock(),
+        content=AsyncMock(return_value="<html><title>Lamp</title></html>"),
+    )
+    monkeypatch.setattr(session.pool.import_browser_pages.f, "cache", tmp_path)
+    hydrate = AsyncMock()
+    monkeypatch.setattr(session.pool, "hydrate_product", hydrate)
+    for complete in (True, False):
+        assert (
+            await session.pool.capture(
+                page,
+                url,
+                asyncio.Event(),
+                readiness=True,
+                complete=lambda html, ready=complete: ready,
+            )
+            == "saved"
+        )
+    hydrate.assert_awaited_once_with(page)

@@ -17,8 +17,10 @@ import json
 import re
 import sys
 from pathlib import Path
+from urllib.parse import urlsplit
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
+import browser_mcp
 import follow_map
 import host_capacity
 import product_fields
@@ -75,10 +77,19 @@ def prepare(stage):
                     stream.write("\n" + "\n".join(missing) + "\n")
 
 
+def product_route(url):
+    return isinstance(url, str) and not re.search(
+        r"(?:^|[/_-])(?:cart|checkout|privacy|line[-_]?card|catalogsearch|inspiration|training-manuals)(?:$|[./_-])",
+        urlsplit(url).path,
+        re.I,
+    )
+
+
 def route_evidence(out: Path) -> bool:
     record = json.loads((out / "routes.json").read_text())
     if (
         not isinstance(record, dict)
+        or not product_route(record.get("url"))
         or record.get("url") not in (out / "sample.txt").read_text().splitlines()
     ):
         return False
@@ -184,6 +195,8 @@ def profile_evidence(out: Path) -> bool:
         selected = int(len(warm["missing"]) < len(clean["missing"]))
         return (
             native == warm["native"]
+            and native["ua"] == browser_mcp.OBSCURA_UA
+            and product_route(route["url"])
             and all(
                 isinstance(native[k], str) and native[k].strip()
                 for k in ("ua", "platform", "locale")

@@ -9,6 +9,7 @@ from urllib.robotparser import RobotFileParser
 
 import httpx
 from _tools import gate
+from _tools.browser_mcp import OBSCURA_UA
 from _tools.import_browser_pages import BLOCK
 
 
@@ -62,7 +63,7 @@ class Client:
             and p.hostname in (self.h, "www." + self.h)
             and p.username is None
             and p.port in (None, 80, 443)
-            and (not self.rp or self.rp.can_fetch("*", u))
+            and (not self.rp or (self.rp.can_fetch("*", u) and self.rp.can_fetch(OBSCURA_UA, u)))
         )
 
     def fetch(self, u, limit=12000000):
@@ -118,4 +119,4 @@ class Client:
         raw = (self.o / "robots.txt").read_text()
         self.rp = RobotFileParser()
         self.rp.parse(raw.splitlines())
-        self.gap = max(2.1, self.rp.crawl_delay("*") or 0)
+        self.gap = max(2.1, self.rp.crawl_delay("*") or 0, self.rp.crawl_delay(OBSCURA_UA) or 0)

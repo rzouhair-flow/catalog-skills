@@ -44,7 +44,39 @@ async def open_pages(pw, stack, engine, tabs, proxy, stderr):
     return await asyncio.gather(*(context.new_page() for _ in range(tabs)))
 
 
-async def capture(page, url, hold, cache=None, load=None, expected=None, *, readiness=False):
+async def hydrate_product(page):
+    """Reveal lazy product sections without clicking links or submitting forms."""
+    for attempt in range(16):
+        ready = await page.evaluate(
+            r"""(step) => {
+            const section = document.querySelector(
+                '#specifications, #specs, .product-specifications, #downloads,' +
+                '[itemprop="additionalProperty"]'
+            );
+            if (step === 0 || step === 4) {
+                for (const details of document.querySelectorAll('details:not([open])')) {
+                    const label = details.querySelector('summary')?.textContent || '';
+                    if (/specifications|technical data|product details|downloads/i.test(label))
+                        details.open = true;
+                }
+                if (section) section.scrollIntoView?.();
+                else window.scrollTo?.(0, document.body?.scrollHeight || 0);
+            }
+            return document.readyState === 'complete' &&
+                !!document.querySelector('[itemprop="sku"], .sku, [data-sku]') &&
+                !!document.querySelector('a[href*=".pdf" i]') &&
+                !!section?.textContent?.trim();
+        }""",
+            attempt,
+        )
+        if ready:
+            return
+        await page.wait_for_timeout(500)
+
+
+async def capture(
+    page, url, hold, cache=None, load=None, expected=None, *, readiness=False, complete=None
+):
     if load is not None:
         load["start"] = time.time()
     try:
@@ -81,15 +113,19 @@ async def capture(page, url, hold, cache=None, load=None, expected=None, *, read
     else:
         await page.wait_for_timeout(1500)
     if readiness:
-        # Give late product widgets time to appear. Do not click or submit anything.
-        for _ in range(8):
-            if await page.evaluate("""() => document.readyState === 'complete' &&
-                !!document.querySelector('[itemprop="sku"], .sku, [data-sku]') &&
-                !!document.querySelector('a[href*=".pdf" i], [itemprop="additionalProperty"]')
-            """):
-                break
-            await page.wait_for_timeout(500)
-    html = await page.content()
+        initial = await page.content()
+        if import_browser_pages.BLOCK.search(initial[:20000]) or is_cloudflare_or_waf_html(initial):
+            hold.set()
+            return "challenge"
+        if urlsplit(page.url).netloc != urlsplit(url).netloc:
+            return "empty_or_redirected"
+        if complete is None or not complete(initial):
+            await hydrate_product(page)
+            html = await page.content()
+        else:
+            html = initial
+    else:
+        html = await page.content()
     if import_browser_pages.BLOCK.search(html[:20000]) or is_cloudflare_or_waf_html(html):
         hold.set()
         return "challenge"
@@ -200,7 +236,12 @@ async def run(pw, urls, browsers, tabs, gap, engine, proxy, trial_out=None, *, r
                 loads.append(load)
             busy[index] += 1
             try:
-                outcome = await capture(page, url, hold, cache, load, refs.get(url))
+                if engine == "obscura" and retried:
+                    outcome = await capture(
+                        page, url, hold, cache, load, refs.get(url), readiness=True
+                    )
+                else:
+                    outcome = await capture(page, url, hold, cache, load, refs.get(url))
             except Exception as exc:
                 outcome = type(exc).__name__
             finally:

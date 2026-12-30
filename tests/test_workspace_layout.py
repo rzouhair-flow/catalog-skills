@@ -90,7 +90,13 @@ def test_gate_stops_until_previous_stage_passes(tmp_path: Path) -> None:
         "visible": {"title": ["Lamp"], "error": False, "blocked": False},
     }
     (out / "routes.json").write_text(json.dumps(route))
-    native = {"ua": "Obscura", "platform": "Win32", "locale": "en-US", "width": 1280, "height": 720}
+    native = {
+        "ua": "Obscura CatalogSkills/1.0",
+        "platform": "Win32",
+        "locale": "en-US",
+        "width": 1280,
+        "height": 720,
+    }
     clean = {
         "mode": "clean",
         "status": 200,

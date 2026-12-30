@@ -47,7 +47,13 @@ async def _session(pw, url, gap, extract, hold_error):
                     trial = {"mode": mode, "start": time.time(), "hydration": mode == "warm"}
                     trials.append(trial)
                     trial["cookies_before"] = len(await page.context.cookies([url]))
-                    status = await pool.capture(page, url, hold, readiness=mode == "warm")
+                    status = await pool.capture(
+                        page,
+                        url,
+                        hold,
+                        readiness=mode == "warm",
+                        complete=lambda html: not missing(extract(url, html)),
+                    )
                     trial.update(outcome=status, end=time.time())
                     if hold.is_set() or status in ("HTTP 401", "HTTP 403", "challenge"):
                         hold.set()
@@ -56,6 +62,10 @@ async def _session(pw, url, gap, extract, hold_error):
                         trial["error"] = "incomplete"
                         break
                     trial.update(await profile(page, url))
+                    if trial["native"]["ua"] != pool.browser_mcp.OBSCURA_UA:
+                        trial["error"] = "render_error"
+                        trial["cause"] = "UserAgentMismatch"
+                        break
                     html = pool.import_browser_pages.f._path(url, ".html").read_text()
                     result = extract(url, html)
                     trial.update(status=200, title=result["title"], missing=missing(result))

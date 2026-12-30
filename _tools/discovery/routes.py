@@ -206,6 +206,18 @@ async def probe(a, rows, u, extract, pw, r):
     vis = extract(u, pool.import_browser_pages.f._path(u, ".html").read_text())
     r["visible"] = {"error": False, "blocked": False, "title": [vis["title"]]}
     r["visible_missing"] = obscura_session.missing(vis)
+    r["visible_gains"] = sorted(set(obscura_session.missing(result)) - set(r["visible_missing"]))
+    r["obscura_rendered"] = bool(result and result["title"] and result["title"] == vis["title"])
+    r["capacity_engine"] = "visible"
+    if (
+        r["obscura_rendered"]
+        and not r["visible_gains"]
+        and all(
+            result["fields"].get(k) and result["fields"][k] == vis["fields"].get(k)
+            for k in ("sku", "name")
+        )
+    ):
+        r["capacity_engine"] = "obscura"
     merge(row, vis, "visible", u)
     save(o / "pages.json", rows)
     if direct and vis.get("title"):
@@ -235,6 +247,24 @@ async def probe(a, rows, u, extract, pw, r):
     save(o / "routes.json", r)
 
 
+def representative(eligible, rows):
+    """Prefer a sampled model with known identity. Avoid utility and editorial routes."""
+
+    def score(url):
+        row = rows.get(url, {})
+        fields = row.get("fields", {})
+        return (
+            bool(fields.get("sku") and fields.get("name")),
+            bool(fields.get("spec_sheet") or fields.get("specs")),
+            bool(re.search(r"/(?:products?|models?|sku)/", urlsplit(url).path, re.I)),
+            bool(fields.get("name")),
+            not row.get("complete"),
+        )
+
+    candidates = [u for u in eligible if gate.product_route(u)]
+    return max(candidates, key=score, default=None)
+
+
 async def browser(a, rows, sel, extract, limit):
     from .inventory import Hold, save, tick
 
@@ -254,10 +284,14 @@ async def browser(a, rows, sel, extract, limit):
     if route_ok and capacity_ok:
         return
     u = r.get("url")
-    if u not in eligible:
-        if route_ok:
+    if not route_ok:
+        u = representative(eligible, rows)
+        if not u:
+            tick(o, "F9", "sample has no eligible product route, review inventory", "!")
+            tick(o, "F11", "need a representative product URL", "!")
             return
-        u = next((x for x in eligible if not rows.get(x, {}).get("complete")), eligible[0])
+    elif u not in eligible:
+        return
     cache = pool.import_browser_pages.f
     previous = cache.cache
     try:
@@ -277,7 +311,12 @@ async def browser(a, rows, sel, extract, limit):
                         tick(o, "F9", "routes.json fallback.log: verified representative route")
                     else:
                         tick(o, "F9", "route comparison pending", "!")
-                if capacity_ok or held(o, r):
+                if (
+                    capacity_ok
+                    or held(o, r)
+                    or not r.get("visible")
+                    or not valid(gate.profile_evidence, o)
+                ):
                     return
                 picks = [
                     x
@@ -288,7 +327,7 @@ async def browser(a, rows, sel, extract, limit):
                 if not picks:
                     tick(o, "F10", "need independently verified product identities", "!")
                     return
-                engine = "visible" if r.get("fallback") == "visible" else "obscura"
+                engine = r.get("capacity_engine", "visible")
                 plan = {"ceiling": min(limit, len(picks)), "selected": None, "trials": []}
                 for n in range(1, plan["ceiling"] + 1):
                     plan["trials"].append({"browsers": n})

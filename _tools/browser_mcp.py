@@ -11,6 +11,8 @@ from contextlib import contextmanager
 from pathlib import Path
 from urllib.parse import urlsplit
 
+OBSCURA_UA = "Obscura CatalogSkills/1.0"
+
 
 def binary():
     local = Path(sys.executable).with_name("obscura")
@@ -20,6 +22,7 @@ def binary():
 @contextmanager
 def serve(proxy=None, stderr=None):
     args = [binary(), "serve", "--host", "127.0.0.1", "--port", "0"]
+    args.extend(["--user-agent", OBSCURA_UA])
     if proxy:
         if urlsplit(proxy).username is not None:
             raise ValueError("Use a credential-free local proxy relay for Obscura")

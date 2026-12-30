@@ -164,7 +164,7 @@ async def test_incomplete_trial_rechecks_full_width_in_visible_mcp(pages, monkey
     )
     seen = []
 
-    async def capture(page, url, hold, cache, load, expected):
+    async def capture(page, url, hold, cache, load, expected, *, readiness=False):
         load.update(start=1, end=2, status=200, sku="SKU", name="Name")
         if getattr(page, "visible", False):
             seen.append(url)
