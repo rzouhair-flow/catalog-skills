@@ -5,6 +5,10 @@ Request, official host, missing fields, existing holdings, [run rules](../../../
 Run `uv run python _tools/gate.py <M>/00_worth`. Before sampling, check resource limits,
 robots.txt (terms are quoted, never a stop: rule 3.8), consult catalog-check-existing and cap discovery. No bulk work yet.
 
+## Resume interrupted discovery
+
+For domain-named workspaces using the [discovery runner](../../../_tools/discovery/README.md), stop other writers and run `uv run python -m _tools.discovery <domain>` from the project root. Review output/discovery-checklist.md and gaps.json. Retry approved work with `--live` when due. Check each repaired item against its evidence as you go. Rerun the gate before advancing.
+
 ## Process
 Finish every item in the gate-created copy of [discovery-checklist.md](discovery-checklist.md). Complete F9–F10 under rule 3.7 and save capacity.json. Use its defaults instead of asking the user. The gate rejects `pass` while an item is open.
 1. Use existing evidence first. Save the full filtered sitemap product inventory in output/products.txt, one URL per line. If unavailable, document the equivalent publisher inventory in worth.md. Run `python3 _tools/discovery_report.py sample <M>`. Inspect every URL in output/sample.txt under rules 3.2 and 3.7. The sample spans sorted unique URLs, 10% rounded up, maximum 200. Record uncovered families. Verify absences in hydrated tabs. Do not activate download buttons.
