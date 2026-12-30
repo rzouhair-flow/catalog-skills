@@ -48,7 +48,7 @@ Set two names once and use them everywhere: `RUN=runs/<job>` (git-ignored work f
    hosts with the same setting and pass one of them.
    Use direct plus approved fixed proxies. Before each wave run `sh setup/doctor.sh`.
    Share its live browser limit across hosts. Apply the lower domain limit and remaining work.
-   Launch all granted browsers together. Apply F9–F10 from the [host checklist](../../../_templates/manufacturer/00_worth/discovery-checklist.md).
+   Launch all granted browsers together. Apply F9–F11 from the [host checklist](../../../_templates/manufacturer/00_worth/discovery-checklist.md). Mark F11 active before Obscura. Check the clean and warm loads in obscura.json against routes.json before visible MCP. Tick F11 only when the gate verifies the native profile, cookie counts, readiness and field comparison. Record failures as blocked.
    Use the requested browser and concurrent run counts or the proven per-host capacity. At launch, every batch, every 15 minutes and on resume, report requested vs live runs, browsers, busy tabs and eligible work. Investigate shortfalls immediately and refill healthy slots. Track successes, failures and seconds per route. Adjust under rule 3.7.
    Done when every launched agent shows `working` in `hc ls` and QUEUE.md says RUNNING.
 4. **Watch.** Set `JOB`, `TARGET_RUNS` and `TARGET_BROWSERS` from the request or saved host plan. Start [scripts/watch.sh](scripts/watch.sh) in the background; it exits on an

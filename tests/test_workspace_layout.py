@@ -48,6 +48,7 @@ def test_gate_stops_until_previous_stage_passes(tmp_path: Path) -> None:
         "F6": "model-bench.md",
         "F9": "routes.json",
         "F10": "capacity.json",
+        "F11": "obscura.json routes.json",
         "G1": "fields.csv",
         "G5": "source-map.csv",
         "G6": "source-map.csv",
@@ -89,6 +90,23 @@ def test_gate_stops_until_previous_stage_passes(tmp_path: Path) -> None:
         "visible": {"title": ["Lamp"], "error": False, "blocked": False},
     }
     (out / "routes.json").write_text(json.dumps(route))
+    native = {"ua": "Obscura", "platform": "Win32", "locale": "en-US", "width": 1280, "height": 720}
+    clean = {
+        "mode": "clean",
+        "status": 200,
+        "outcome": "saved",
+        "native": native,
+        "cookies_before": 0,
+        "cookies": 1,
+        "start": 1,
+        "end": 3,
+        "missing": [],
+        "hydration": False,
+    }
+    warm = {**clean, "mode": "warm", "cookies_before": 1, "start": 5, "end": 7, "hydration": True}
+    route.update(obscura_selected=0, visible_start=8)
+    (out / "routes.json").write_text(json.dumps(route))
+    (out / "obscura.json").write_text(json.dumps({"url": url, "trials": [clean, warm]}))
     report, errors = discovery_report.render(out)
     assert not errors
     (out / "field-report.md").write_text(report)
@@ -114,6 +132,10 @@ def test_gate_stops_until_previous_stage_passes(tmp_path: Path) -> None:
         )
     )
     original = copy.read_text()
+    copy.write_text(original.replace("[x] F11 ", "[n/a] F11 "))
+    assert "unfinished: F11" in _run(gate, str(ws / "01_scope")).stdout
+    copy.write_text(original.replace("obscura.json routes.json: seen", "worth.md: seen"))
+    assert "unfinished: F11" in _run(gate, str(ws / "01_scope")).stdout
     copy.write_text(original.replace("routes.json: seen", "worth.md: seen"))
     assert "unfinished: F9" in _run(gate, str(ws / "01_scope")).stdout
     copy.write_text(original)
@@ -130,9 +152,13 @@ def test_gate_stops_until_previous_stage_passes(tmp_path: Path) -> None:
     assert "unfinished: F9" in _run(gate, str(ws / "01_scope")).stdout
     route.update(direct="timeout", proxy="incomplete")
     (out / "routes.json").write_text(json.dumps(route))
-    event = dict(
-        engine="visible", event="visible_capture", status=200, chars=1200, url_sha256="wrong"
-    )
+    event = {
+        "engine": "visible",
+        "event": "visible_capture",
+        "status": 200,
+        "chars": 1200,
+        "url_sha256": "wrong",
+    }
     (out / "fallback.log").write_text(json.dumps(event))
     assert "unfinished: F9" in _run(gate, str(ws / "01_scope")).stdout
     event.update(url_sha256=hashlib.sha256(url.encode()).hexdigest())

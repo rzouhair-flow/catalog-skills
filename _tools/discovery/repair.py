@@ -124,6 +124,7 @@ def gap_reason(key, reason, missing, errors):
         "A4": "Identify official terms and verify limiting clauses",
         "B1": "Verify map index and outstanding child maps",
         "F6": "Needs ten independently verified reference products and funded model settings",
+        "F11": "Verify clean and warm Obscura session proof before visible MCP",
         "F9": "Check route evidence and access status",
         "F10": "Need matching published SKU/name and measured clean browser loads",
         "E5": "Check OCR results visually",
@@ -187,6 +188,8 @@ def reconcile(o, rows, docs, reason, stage):
         proof["E7"] = "sheets.json: dated text, URLs and hashes. No retained binaries"
     route = read(o / "routes.json")
     try:
+        if route and (o / "obscura.json").exists() and gate.profile_evidence(o):
+            proof["F11"] = "obscura.json routes.json: clean and warm native profile verified"
         if route and gate.route_evidence(o):
             proof["F9"] = "routes.json fallback.log: same sample and measured route outcomes"
     except (OSError, ValueError):
@@ -229,13 +232,12 @@ def reconcile(o, rows, docs, reason, stage):
         if key in proof:
             continue
         if (
-            key.startswith("P") or key in {"C0", "C1", "C3", "C4", "C5", "G5", "F9", "F10", "E7"}
+            key.startswith("P")
+            or key in {"C0", "C1", "C3", "C4", "C5", "G5", "F9", "F10", "F11", "E7"}
         ) and states[key] in ("verified", "invalid"):
             tick(o, key, "evidence incomplete after recheck", "!")
     states = gate.checklist_state(o.parent)
-    lines = {
-        k: v for _, k, v in gate.ITEM.findall((o.parent / "discovery-checklist.md").read_text())
-    }
+    lines = {k: v for _, k, v in gate.ITEM.findall(gate.checklist(o.parent)[1])}
     gaps = {
         k: {"action": lines[k], "reason": gap_reason(k, reason, missing, counts["errors"])}
         for k in gate.unfinished(o.parent)

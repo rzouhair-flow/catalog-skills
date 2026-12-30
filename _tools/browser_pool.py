@@ -44,7 +44,7 @@ async def open_pages(pw, stack, engine, tabs, proxy, stderr):
     return await asyncio.gather(*(context.new_page() for _ in range(tabs)))
 
 
-async def capture(page, url, hold, cache=None, load=None, expected=None):
+async def capture(page, url, hold, cache=None, load=None, expected=None, *, readiness=False):
     if load is not None:
         load["start"] = time.time()
     try:
@@ -80,6 +80,15 @@ async def capture(page, url, hold, cache=None, load=None, expected=None):
         await asyncio.sleep(1.5)
     else:
         await page.wait_for_timeout(1500)
+    if readiness:
+        # Give late product widgets time to appear. Do not click or submit anything.
+        for _ in range(8):
+            if await page.evaluate("""() => document.readyState === 'complete' &&
+                !!document.querySelector('[itemprop="sku"], .sku, [data-sku]') &&
+                !!document.querySelector('a[href*=".pdf" i], [itemprop="additionalProperty"]')
+            """):
+                break
+            await page.wait_for_timeout(500)
     html = await page.content()
     if import_browser_pages.BLOCK.search(html[:20000]) or is_cloudflare_or_waf_html(html):
         hold.set()
@@ -120,7 +129,7 @@ async def capture(page, url, hold, cache=None, load=None, expected=None):
     return "saved"
 
 
-async def run(pw, urls, browsers, tabs, gap, engine, proxy, trial_out=None):
+async def run(pw, urls, browsers, tabs, gap, engine, proxy, trial_out=None, *, retried=False):
     refs = {}
     loads = []
     if trial_out:
@@ -297,10 +306,11 @@ async def run(pw, urls, browsers, tabs, gap, engine, proxy, trial_out=None):
                 for file in cache.cache.iterdir():
                     file.replace(import_browser_pages.f.cache / file.name)
     if engine == "obscura" and recover and not denied and not hold.is_set():
-        log(event="fallback", target="visible", affected=len(recover))
+        target = "visible" if retried else "obscura"
+        log(event="fallback" if retried else "retry", target=target, affected=len(recover))
         await asyncio.sleep(max(0, next_start - clock()))
         retry = urls if trial_out else recover
-        result = await run(pw, retry, browsers, tabs, gap, "visible", proxy, trial_out)
+        result = await run(pw, retry, browsers, tabs, gap, target, proxy, trial_out, retried=True)
         if not trial_out and (pending or counts.total() > counts["saved"] + len(recover)):
             return 2
         return result

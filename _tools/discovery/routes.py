@@ -13,7 +13,7 @@ from urllib.parse import urlsplit
 
 import httpx
 from _tools import browser_pool as pool
-from _tools import gate, host_capacity
+from _tools import gate, host_capacity, obscura_session
 from _tools import product_fields as pf
 from bs4 import BeautifulSoup
 
@@ -132,6 +132,7 @@ async def probe(a, rows, u, extract, pw, r):
             r["structured"] = structured(html)
             direct = extract(data[0], html)
             r.update(direct=200, direct_title=direct["title"])
+            r["direct_missing"] = obscura_session.missing(direct)
             merge(row, direct, "direct", u)
             save(o / "routes.json", r)
             tick(o, "F2", "routes.json: parsed embedded JSON and counted microdata")
@@ -169,6 +170,7 @@ async def probe(a, rows, u, extract, pw, r):
                         raise Hold("proxy challenge")
                     prox = extract(u, html)
                     r["proxy_title"] = prox["title"]
+                    r["proxy_missing"] = obscura_session.missing(prox)
                     merge(row, prox, "proxy", u)
                 else:
                     r.update(proxy_status=resp.status_code, proxy="unavailable")
@@ -177,45 +179,33 @@ async def probe(a, rows, u, extract, pw, r):
     save(o / "routes.json", r)
     save(o / "pages.json", rows)
     await asyncio.sleep(a.gap)
-    b = {"start": time.time()}
+    tick(o, "F11", "clean and warm native session checks", "/")
+    trials, result, best = await obscura_session.measure(pw, u, a.gap, extract, Hold)
+    save(o / "obscura.json", {"url": u, "trials": trials})
+    b = trials[best].copy()
     r["1"] = [b]
-    result = {}
-    with tempfile.TemporaryFile() as err:
-        try:
-            async with contextlib.AsyncExitStack() as stack:
-                page = (await pool.open_pages(pw, stack, "obscura", 1, None, err))[0]
-                b["start"] = time.time()
-                hold = asyncio.Event()
-                status = await pool.capture(page, u, hold)
-                b["end"] = time.time()
-                if hold.is_set() or status in ("HTTP 401", "HTTP 403"):
-                    raise Hold("browser access hold")
-                if status == "saved":
-                    result = extract(u, pool.import_browser_pages.f._path(u, ".html").read_text())
-                    b.update(status=200, title=result["title"])
-                if not result.get("complete"):
-                    b["error"] = "incomplete"
-        except Hold:
-            raise
-        except Exception as exc:
-            b.update(error="render_error", end=time.time(), cause=type(exc).__name__)
-        err.seek(0)
-        if any(b"panic" in x.lower() for x in err):
-            b["error"] = "obscura_panic"
-            result = {}
+    r["obscura_selected"] = best
     if result:
         merge(row, result, "obscura", u)
+        if not result["complete"]:
+            b["error"] = "incomplete"
     if b.get("error"):
         r["fallback"] = "visible"
-    save(o / "routes.json", r)
     save(o / "pages.json", rows)
     await asyncio.sleep(a.gap)
+    r["visible_start"] = time.time()
+    save(o / "routes.json", r)
+    if valid(gate.profile_evidence, o):
+        tick(o, "F11", "obscura.json routes.json: native profile and warm session measured")
+    else:
+        tick(o, "F11", "obscura.json routes.json: session verification incomplete", "!")
     if await pool.run(pw, [u], 1, 1, a.gap, "visible", None):
         if held(o, r):
             raise Hold("visible access hold")
         return
     vis = extract(u, pool.import_browser_pages.f._path(u, ".html").read_text())
     r["visible"] = {"error": False, "blocked": False, "title": [vis["title"]]}
+    r["visible_missing"] = obscura_session.missing(vis)
     merge(row, vis, "visible", u)
     save(o / "pages.json", rows)
     if direct and vis.get("title"):
@@ -255,7 +245,7 @@ async def browser(a, rows, sel, extract, limit):
     eligible = [u for u in sel if u.startswith("https://") and a.allowed(u)]
     if not eligible:
         return
-    route_ok = valid(gate.route_evidence, o)
+    route_ok = valid(gate.route_evidence, o) and valid(gate.profile_evidence, o)
     capacity_ok = valid(host_capacity.capacity, o)
     if route_ok:
         tick(o, "F9", "routes.json fallback.log: verified representative route")

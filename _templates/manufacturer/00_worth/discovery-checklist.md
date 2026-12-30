@@ -97,6 +97,7 @@ For every item inspect page tabs, structured data and PDFs. Extract all publishe
 
 - [ ] F9 Test in order on the same products and save each outcome in routes.json and explain in worth.md — direct HTTP, fixed proxy HTTP if enabled by questionnaire, Obscura, visible Playwright MCP. Include route eligibility and any access holds.
 - [ ] F10 Prove the requested concurrency or the highest clean width per rule 3.7 in capacity.json with per-worker trial evidence and record measured overlap, failures and timing in worth.md.
+- [ ] F11 Before visible MCP, verify clean and warm same-host Obscura loads in obscura.json and routes.json. Check native user agent, platform, locale, viewport, first-party cookie counts, hydration and missing fields. Never save cookie values. Block on absent proof.
 
 ## G. Report
 - [ ] G1 fields.csv has a page row and a pdf row for every field

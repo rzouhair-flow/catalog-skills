@@ -14,7 +14,7 @@ Do NOT load: other skills, other runs, site recipes or playbooks (later stages r
 
 ## Process
 1. `uv run python _tools/gate.py <M>/01_scope` (require 00_worth pass).
-2. Read the host's row in `known-sites.md`. Recheck F9–F10 and apply rule 3.3 to any access holds.
+2. Read the host's row in `known-sites.md`. Recheck F9–F11 and apply rule 3.3 to any access holds.
    Record access evidence and use the host's measured capacity.
 3. Confirm the official site from the publisher's own pages (never guess between similar
    companies; two companies may share a name, e.g. Current HLI vs Current GLI). Brand pages on

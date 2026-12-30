@@ -25,9 +25,7 @@ def out(h):
 def tick(o, key, proof, state="x"):
     p = o / "discovery-checklist.md"
     line = next(
-        x
-        for x in (o.parent / p.name).read_text().splitlines()
-        if x.startswith("- [ ] " + key + " ")
+        x for x in gate.checklist(o.parent)[1].splitlines() if x.startswith("- [ ] " + key + " ")
     )
     line = line.replace("[ ]", "[" + state + "]") + " => " + proof
     tmp = o / "checklist.tmp"

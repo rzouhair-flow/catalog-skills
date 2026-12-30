@@ -185,7 +185,7 @@ async def test_failed_start_waits_for_peer_cleanup(pages, monkeypatch):
     events = []
 
     async def launch(pw, stack, engine, tabs, proxy, stderr):
-        if not events:
+        if not events or events[-1] == "closed":
             events.append("failed")
             raise RuntimeError("failed to launch")
         await asyncio.sleep(0.01)
@@ -198,7 +198,7 @@ async def test_failed_start_waits_for_peer_cleanup(pages, monkeypatch):
     monkeypatch.setattr(pool, "open_pages", launch)
     monkeypatch.setattr(pool.browser_mcp, "visible_worker", fallback)
     await pool.run(None, ["a"], 2, 1, 0, "obscura", None)
-    assert events == ["failed", "closed", "visible", "visible"]
+    assert events == ["failed", "closed", "failed", "closed", "visible", "visible"]
 
 
 async def test_failed_body_keeps_refusal():
