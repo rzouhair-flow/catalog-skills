@@ -27,7 +27,7 @@ the generic extractor for a quick pilot on a site with no playbook.
 
 ## Procedure
 
-Before starting, write a checklist for every step and substep in runs/<slug>/todo.md. Include the [mandatory host checks](../../../_templates/manufacturer/00_worth/discovery-checklist.md), evidence paths, exceptions and repair checks. Complete F9–F11 during discovery and recheck before scaling. Mark F11 active before Obscura. Check the clean and warm loads in obscura.json against routes.json before visible MCP. Tick F11 only when the gate verifies the native profile, cookie counts, readiness and field comparison. Record failures as blocked.
+Before starting, write a checklist for every step and substep in runs/<slug>/todo.md. Include the [mandatory host checks](../../../_templates/manufacturer/00_worth/discovery-checklist.md), evidence paths, exceptions and repair checks. Complete F9–F12 during discovery and recheck before scaling. Mark F11 and F12 active before Obscura. Use Chrome 143 first. Test CatalogSkills in a fresh session on that same URL. Stop on access holds. Check F12 only after the gate verifies both sets of timings and field gaps. Check the clean and warm loads in obscura.json against routes.json before visible MCP. Tick F11 only when the gate verifies the native profile, cookie counts, readiness and field comparison. Record failures as blocked.
 
 1. **Discover** (no product fetches yet):
    ```sh

@@ -99,6 +99,8 @@ For every item inspect page tabs, structured data and PDFs. Extract all publishe
 - [ ] F10 Prove the requested concurrency or the highest clean width per rule 3.7 in capacity.json with per-worker trial evidence and record measured overlap, failures and timing in worth.md.
 - [ ] F11 Before visible MCP, verify clean and warm same-host Obscura loads in obscura.json and routes.json. Check native user agent, platform, locale, viewport, first-party cookie counts, hydration and missing fields. Never save cookie values. Block on absent proof.
 
+- [ ] F12 Run Obscura with Chrome 143 first, then the CatalogSkills control in isolation on the same sampled product. Compare clean and warm HTTP status, timing, cookies and missing mandatory fields in obscura.json and routes.json before visible MCP. No exemptions. Stop on refusal.
+
 ## G. Report
 - [ ] G1 fields.csv has a page row and a pdf row for every field
 - [ ] G2 worth.md lists documents, page data, PDF data, methods, blocks and what was not checked

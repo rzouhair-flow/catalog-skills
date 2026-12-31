@@ -168,50 +168,74 @@ def route_evidence(out: Path) -> bool:
     )
 
 
-def profile_evidence(out: Path) -> bool:
+def valid_session(trials, ua):
+    clean, warm = trials
+    for mode, load in (("clean", clean), ("warm", warm)):
+        if (
+            load["mode"] != mode
+            or load["status"] != 200
+            or load.get("error")
+            or load["outcome"] != "saved"
+            or load["hydration"] != (mode == "warm")
+            or not isinstance(load["missing"], list)
+            or not set(load["missing"]).issubset(product_fields.REQUIRED)
+        ):
+            return False
+        if any(type(load[k]) is not int or load[k] < 0 for k in ("cookies_before", "cookies")):
+            return False
+    native = clean["native"]
+    return (
+        native == warm["native"]
+        and native["ua"] == ua
+        and all(isinstance(native[k], str) and native[k].strip() for k in ("platform", "locale"))
+        and all(type(native[k]) is int and native[k] > 0 for k in ("width", "height"))
+        and clean["cookies_before"] == 0
+        and clean["cookies"] == warm["cookies_before"]
+        and 0 < clean["start"] < clean["end"] <= warm["start"] < warm["end"]
+    )
+
+
+def ua_comparison(proof):
+    return {
+        name: [
+            {"seconds": round(t["end"] - t["start"], 3), "missing": t["missing"]}
+            for t in proof[key]
+        ]
+        for name, key in (("chrome", "trials"), ("catalogskills", "baseline"))
+    }
+
+
+def profile_evidence(out: Path, compare=False) -> bool:
     route = json.loads((out / "routes.json").read_text())
     proof = json.loads((out / "obscura.json").read_text())
     try:
         if (
             proof["url"] != route["url"]
             or route["url"] not in (out / "sample.txt").read_text().splitlines()
+            or not product_route(route["url"])
+            or not valid_session(proof["trials"], browser_mcp.OBSCURA_UA)
         ):
             return False
         clean, warm = proof["trials"]
-        for mode, load in (("clean", clean), ("warm", warm)):
-            if (
-                load["mode"] != mode
-                or load["status"] != 200
-                or load.get("error")
-                or load["outcome"] != "saved"
-                or load["hydration"] != (mode == "warm")
-                or not isinstance(load["missing"], list)
-                or not set(load["missing"]).issubset(product_fields.REQUIRED)
-            ):
-                return False
-            if any(type(load[k]) is not int or load[k] < 0 for k in ("cookies_before", "cookies")):
-                return False
-        native = clean["native"]
         selected = int(len(warm["missing"]) < len(clean["missing"]))
+        if (
+            warm["end"] > route["visible_start"]
+            or route["obscura_selected"] != selected
+            or route["1"][0]["start"] != proof["trials"][selected]["start"]
+        ):
+            return False
+        if not compare:
+            return True
+        baseline = proof["baseline"]
         return (
-            native == warm["native"]
-            and native["ua"] == browser_mcp.OBSCURA_UA
-            and product_route(route["url"])
+            valid_session(baseline, browser_mcp.BASELINE_UA)
+            and proof["baseline_url"] == route["url"]
+            and warm["end"] <= baseline[0]["start"] < baseline[1]["end"] <= route["visible_start"]
             and all(
-                isinstance(native[k], str) and native[k].strip()
-                for k in ("ua", "platform", "locale")
+                clean["native"][k] == baseline[0]["native"][k]
+                for k in ("platform", "locale", "width", "height")
             )
-            and all(type(native[k]) is int and native[k] > 0 for k in ("width", "height"))
-            and clean["cookies_before"] == 0
-            and clean["cookies"] == warm["cookies_before"]
-            and 0
-            < clean["start"]
-            < clean["end"]
-            <= warm["start"]
-            < warm["end"]
-            <= route["visible_start"]
-            and route["obscura_selected"] == selected
-            and route["1"][0]["start"] == proof["trials"][selected]["start"]
+            and route["ua_comparison"] == ua_comparison(proof)
         )
     except (KeyError, IndexError, TypeError, ValueError, AttributeError):
         return False
@@ -224,6 +248,7 @@ def discovery_proof(out: Path, item: str, files: list[Path]) -> bool:
         "F9": "routes.json",
         "F10": "capacity.json",
         "F11": "obscura.json",
+        "F12": "obscura.json",
         "G1": "fields.csv",
         "G5": "source-map.csv",
         "G6": "source-map.csv",
@@ -234,8 +259,8 @@ def discovery_proof(out: Path, item: str, files: list[Path]) -> bool:
     if out / name not in files or not (out / name).is_file() or not (out / name).stat().st_size:
         return False
     try:
-        if item == "F11":
-            return out / "routes.json" in files and profile_evidence(out)
+        if item in ("F11", "F12"):
+            return out / "routes.json" in files and profile_evidence(out, compare=item == "F12")
         if item == "F9":
             return route_evidence(out)
         if item == "F10":
@@ -271,7 +296,7 @@ def checklist_state(stage: Path):
         names = [w.strip("`,;:()") for w in proof.split()]
         files = [out / n for n in names if Path(n).name == n and n not in (name, "check.md")]
         proven = mark == "x" and any(p.is_file() and p.stat().st_size for p in files)
-        exempt = mark == "n/a" and proof.strip() and item not in ("F9", "F10", "F11")
+        exempt = mark == "n/a" and proof.strip() and item not in ("F9", "F10", "F11", "F12")
         if proven and (stage.name != "00_worth" or discovery_proof(out, item, files)):
             states[item] = "verified"
         elif exempt:

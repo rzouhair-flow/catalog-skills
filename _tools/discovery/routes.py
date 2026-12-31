@@ -179,9 +179,21 @@ async def probe(a, rows, u, extract, pw, r):
     save(o / "routes.json", r)
     save(o / "pages.json", rows)
     await asyncio.sleep(a.gap)
-    tick(o, "F11", "clean and warm native session checks", "/")
+    tick(o, "F12", "Chrome 143 and CatalogSkills comparison", "/")
+    tick(o, "F11", "Chrome 143 clean and warm checks", "/")
     trials, result, best = await obscura_session.measure(pw, u, a.gap, extract, Hold)
-    save(o / "obscura.json", {"url": u, "trials": trials})
+    proof = {"url": u, "trials": trials}
+    save(o / "obscura.json", proof)
+    if result:
+        # Separate server, no shared cookies or mutation of the Chrome default.
+        await asyncio.sleep(a.gap)
+        baseline, baseline_result, _ = await obscura_session.measure(
+            pw, u, a.gap, extract, Hold, user_agent=pool.browser_mcp.BASELINE_UA
+        )
+        proof.update(baseline_url=u, baseline=baseline)
+        save(o / "obscura.json", proof)
+        if baseline_result:
+            r["ua_comparison"] = gate.ua_comparison(proof)
     b = trials[best].copy()
     r["1"] = [b]
     r["obscura_selected"] = best
@@ -199,6 +211,10 @@ async def probe(a, rows, u, extract, pw, r):
         tick(o, "F11", "obscura.json routes.json: native profile and warm session measured")
     else:
         tick(o, "F11", "obscura.json routes.json: session verification incomplete", "!")
+    if valid(gate.profile_evidence, o, True):
+        tick(o, "F12", "obscura.json routes.json: Chrome and CatalogSkills timing and field gaps")
+    else:
+        tick(o, "F12", "obscura.json routes.json: comparison incomplete", "!")
     if await pool.run(pw, [u], 1, 1, a.gap, "visible", None):
         if held(o, r):
             raise Hold("visible access hold")
@@ -275,7 +291,7 @@ async def browser(a, rows, sel, extract, limit):
     eligible = [u for u in sel if u.startswith("https://") and a.allowed(u)]
     if not eligible:
         return
-    route_ok = valid(gate.route_evidence, o) and valid(gate.profile_evidence, o)
+    route_ok = valid(gate.route_evidence, o) and valid(gate.profile_evidence, o, True)
     capacity_ok = valid(host_capacity.capacity, o)
     if route_ok:
         tick(o, "F9", "routes.json fallback.log: verified representative route")
@@ -289,6 +305,7 @@ async def browser(a, rows, sel, extract, limit):
         if not u:
             tick(o, "F9", "sample has no eligible product route, review inventory", "!")
             tick(o, "F11", "need a representative product URL", "!")
+            tick(o, "F12", "need a representative product URL", "!")
             return
     elif u not in eligible:
         return
@@ -315,7 +332,7 @@ async def browser(a, rows, sel, extract, limit):
                     capacity_ok
                     or held(o, r)
                     or not r.get("visible")
-                    or not valid(gate.profile_evidence, o)
+                    or not valid(gate.profile_evidence, o, True)
                 ):
                     return
                 picks = [

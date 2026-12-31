@@ -167,3 +167,58 @@ async def test_complete_warm_page_skips_extra_wait(monkeypatch, tmp_path):
             == "saved"
         )
     hydrate.assert_awaited_once_with(page)
+
+
+@pytest.mark.asyncio
+async def test_chrome_first_and_isolated_control_before_visible(tmp_path, monkeypatch):
+    from _tools.discovery import inventory, routes
+
+    url = "https://example.org/product/lamp"
+    (tmp_path / "sample.txt").write_text(url)
+    client = SimpleNamespace(o=tmp_path, gap=0, fetch=lambda u: None)
+    pool = session.pool
+    chrome = pool.browser_mcp.OBSCURA_UA
+    control = pool.browser_mcp.BASELINE_UA
+    assert "Chrome/143." in chrome and chrome != control
+    order = []
+    path = tmp_path / "page.html"
+    path.write_text("lamp")
+    monkeypatch.setattr(pool.import_browser_pages.f, "_path", lambda *args: path)
+    monkeypatch.setattr(routes, "proxy_url", lambda: "disabled")
+    monkeypatch.setattr(inventory, "tick", lambda *args: None)
+
+    async def launch(*args, user_agent):
+        order.append(user_agent)
+        profile = {
+            "ua": user_agent,
+            "platform": "Win32",
+            "locale": "en-US",
+            "width": 1280,
+            "height": 720,
+        }
+        return [
+            SimpleNamespace(
+                context=SimpleNamespace(cookies=AsyncMock(return_value=[])),
+                evaluate=AsyncMock(return_value=profile),
+            )
+        ]
+
+    async def visible(*args):
+        assert gate.profile_evidence(tmp_path, compare=True)
+        order.append("visible")
+        return 0
+
+    def extract(u, html):
+        return {"title": html, "fields": {"name": "Lamp", "sku": "SKU"}, "complete": False}
+
+    monkeypatch.setattr(pool, "open_pages", launch)
+    monkeypatch.setattr(pool, "capture", AsyncMock(return_value="saved"))
+    monkeypatch.setattr(pool, "run", visible)
+    await routes.probe(client, {}, url, extract, None, {"url": url})
+    assert order == [chrome, control, "visible"]
+    assert chrome == pool.browser_mcp.OBSCURA_UA
+    order.clear()
+    monkeypatch.setattr(pool, "capture", AsyncMock(return_value="HTTP 403"))
+    with pytest.raises(Hold):
+        await routes.probe(client, {}, url, extract, None, {"url": url})
+    assert order == [chrome]

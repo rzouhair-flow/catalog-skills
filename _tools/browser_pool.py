@@ -31,11 +31,13 @@ else:
 INTERVAL = 15 * 60
 
 
-async def open_pages(pw, stack, engine, tabs, proxy, stderr):
+async def open_pages(pw, stack, engine, tabs, proxy, stderr, *, user_agent=browser_mcp.OBSCURA_UA):
     if engine == "obscura":
         if not browser_mcp.binary():
             raise RuntimeError("Run bash setup/install-obscura.sh")
-        endpoint = await asyncio.to_thread(stack.enter_context, browser_mcp.serve(proxy, stderr))
+        endpoint = await asyncio.to_thread(
+            stack.enter_context, browser_mcp.serve(proxy, stderr, user_agent=user_agent)
+        )
         browser = await pw.chromium.connect_over_cdp(endpoint)
     else:
         browser = await pw.chromium.launch(proxy={"server": proxy} if proxy else None)

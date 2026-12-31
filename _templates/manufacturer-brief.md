@@ -24,7 +24,7 @@ PATH: export PATH="$HOME/.local/share/mise/shims:$PATH"
 5. Lead: start this worker with the command from `python3 _tools/model_bench.py pick <slug>`, whatever agent it names (rule 4.6).
 
 ## Browser qualification
-Complete F9–F11 per host under rules 3.2 and 3.7. Use the [browser pool](../_tools/browser-capture.md) with isolated sessions. Repeat requested and active runs, browsers and tabs at every checkpoint and every 15 minutes. Save capacity.json and checklist evidence before handoff.
+Complete F9–F12 per host under rules 3.2 and 3.7. Use the [browser pool](../_tools/browser-capture.md) with isolated sessions. Repeat requested and active runs, browsers and tabs at every checkpoint and every 15 minutes. Save capacity.json and checklist evidence before handoff.
 
 ## Hard rules (from _shared/rules.md; never break)
 - Links only: never download PDFs, images, IES, ZIP, CAD/BIM. Record URLs. Exception: 00 reads spec sheet PDFs for SKU and product data (rules 2.5).

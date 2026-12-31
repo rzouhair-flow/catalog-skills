@@ -11,7 +11,11 @@ from contextlib import contextmanager
 from pathlib import Path
 from urllib.parse import urlsplit
 
-OBSCURA_UA = "Obscura CatalogSkills/1.0"
+OBSCURA_UA = (
+    "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 "
+    "(KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36"
+)
+BASELINE_UA = "Obscura CatalogSkills/1.0"
 
 
 def binary():
@@ -20,9 +24,9 @@ def binary():
 
 
 @contextmanager
-def serve(proxy=None, stderr=None):
+def serve(proxy=None, stderr=None, *, user_agent=OBSCURA_UA):
     args = [binary(), "serve", "--host", "127.0.0.1", "--port", "0"]
-    args.extend(["--user-agent", OBSCURA_UA])
+    args.extend(["--user-agent", user_agent])
     if proxy:
         if urlsplit(proxy).username is not None:
             raise ValueError("Use a credential-free local proxy relay for Obscura")

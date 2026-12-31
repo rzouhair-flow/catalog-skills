@@ -8,7 +8,7 @@ import sys
 from pathlib import Path
 
 import pytest
-from _tools import discovery_report, host_capacity
+from _tools import browser_mcp, discovery_report, host_capacity
 
 from catalog_skills import domain_memory, etim_taxonomy, site_playbook, site_survey, spec_resolve
 
@@ -49,6 +49,7 @@ def test_gate_stops_until_previous_stage_passes(tmp_path: Path) -> None:
         "F9": "routes.json",
         "F10": "capacity.json",
         "F11": "obscura.json routes.json",
+        "F12": "obscura.json routes.json",
         "G1": "fields.csv",
         "G5": "source-map.csv",
         "G6": "source-map.csv",
@@ -91,7 +92,7 @@ def test_gate_stops_until_previous_stage_passes(tmp_path: Path) -> None:
     }
     (out / "routes.json").write_text(json.dumps(route))
     native = {
-        "ua": "Obscura CatalogSkills/1.0",
+        "ua": browser_mcp.OBSCURA_UA,
         "platform": "Win32",
         "locale": "en-US",
         "width": 1280,
@@ -110,9 +111,24 @@ def test_gate_stops_until_previous_stage_passes(tmp_path: Path) -> None:
         "hydration": False,
     }
     warm = {**clean, "mode": "warm", "cookies_before": 1, "start": 5, "end": 7, "hydration": True}
-    route.update(obscura_selected=0, visible_start=8)
+    control = {**native, "ua": browser_mcp.BASELINE_UA}
+    proof = {
+        "url": url,
+        "trials": [clean, warm],
+        "baseline_url": url,
+        "baseline": [
+            {**load, "native": control, "start": load["start"] + 8, "end": load["end"] + 8}
+            for load in (clean, warm)
+        ],
+    }
+    timings = [{"seconds": 2, "missing": []}, {"seconds": 2, "missing": []}]
+    route.update(
+        obscura_selected=0,
+        visible_start=16,
+        ua_comparison={"chrome": timings, "catalogskills": timings},
+    )
     (out / "routes.json").write_text(json.dumps(route))
-    (out / "obscura.json").write_text(json.dumps({"url": url, "trials": [clean, warm]}))
+    (out / "obscura.json").write_text(json.dumps(proof))
     report, errors = discovery_report.render(out)
     assert not errors
     (out / "field-report.md").write_text(report)
@@ -138,6 +154,17 @@ def test_gate_stops_until_previous_stage_passes(tmp_path: Path) -> None:
         )
     )
     original = copy.read_text()
+    copy.write_text(original.replace("[x] F12 ", "[n/a] F12 "))
+    assert "unfinished: F12" in _run(gate, str(ws / "01_scope")).stdout
+    copy.write_text(original)
+    for invalid in (
+        {"baseline": []},
+        {"baseline_url": url + "/unrelated"},
+        {"baseline": [clean, warm]},
+    ):
+        (out / "obscura.json").write_text(json.dumps({**proof, **invalid}))
+        assert "unfinished: F12" in _run(gate, str(ws / "01_scope")).stdout
+    (out / "obscura.json").write_text(json.dumps(proof))
     copy.write_text(original.replace("[x] F11 ", "[n/a] F11 "))
     assert "unfinished: F11" in _run(gate, str(ws / "01_scope")).stdout
     copy.write_text(original.replace("obscura.json routes.json: seen", "worth.md: seen"))
