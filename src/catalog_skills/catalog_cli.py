@@ -155,8 +155,7 @@ async def _gather_run(args: argparse.Namespace) -> int:
             print(json.dumps({"status": status, **plan}, indent=2))
             return 0
 
-        launched: list[dict[str, Any]] = []
-        for target in plan["selected"]:
+        async def launch(target: dict[str, Any]) -> dict[str, Any]:
             slug = target["slug"]
             stage = target["blocking_stage"]
             started = await client.start_gather(slug, mode="full", stages=[stage])
@@ -164,7 +163,9 @@ async def _gather_run(args: argparse.Namespace) -> int:
             run_id = started.get("run_id") or started.get("id")
             if args.wait and isinstance(run_id, int):
                 entry["final"] = await client.wait_run(run_id)
-            launched.append(entry)
+            return entry
+
+        launched = await asyncio.gather(*(launch(target) for target in plan["selected"]))
 
         after_pipeline = await client.get_pipeline(
             blocked_only=False, industry=args.industry, limit=args.limit
@@ -322,13 +323,13 @@ def run_audit_submit_cli(argv: list[str] | None = None) -> int:
 
 
 def run_gather_cli(argv: list[str] | None = None) -> int:
-    p = argparse.ArgumentParser(description="Zero-token free gather runner respecting the concurrency cap.")
+    p = argparse.ArgumentParser(description="Free gather with optional limits.")
     p.add_argument("--run-dir", type=Path, required=True)
     p.add_argument("--slugs", default=None, help="Optional comma-separated manufacturer slugs")
     p.add_argument("--industry", default=None)
-    p.add_argument("--limit", type=int, default=50)
-    p.add_argument("--max-runs", type=int, default=4)
-    p.add_argument("--max-live-runs", type=int, default=8)
+    p.add_argument("--limit", type=int)
+    p.add_argument("--max-runs", type=int)
+    p.add_argument("--max-live-runs", type=int)
     p.add_argument("--wait", action="store_true", help="Poll /runs/{id}/wait until finished")
     p.add_argument("--dry-run", action="store_true", help="Plan only, launch nothing")
     p.add_argument("--base-url", default=None)

@@ -166,7 +166,7 @@ async def test_html_playbook_collects_embedded_sheet_urls_without_opening_files(
         page = await replay_page(browser, playbook, url)
         assert page["fields"]["spec_sheet"] == [sheet]
         await browser.goto(url)
-    assert requests == ["https://x.com/robots.txt", url]
+    assert requests == [url]
 
 
 @pytest.mark.asyncio
@@ -184,7 +184,7 @@ async def test_html_playbook_rejects_attachment_body_and_holds_challenge(tmp_pat
                 return httpx.Response(200, headers={"content-type": "application/pdf"},
                                       stream=Unreadable())
             case "/p/blocked":
-                return httpx.Response(403)
+                return httpx.Response(429, headers={"Retry-After": "120"})
             case _:
                 pytest.fail("sent a request during cooldown")
 
@@ -201,8 +201,8 @@ async def test_html_playbook_rejects_attachment_body_and_holds_challenge(tmp_pat
 @pytest.mark.asyncio
 async def test_cooldown_holds_live_requests_but_not_cached_pages(tmp_path: Path) -> None:
     def response(req: httpx.Request) -> httpx.Response:
-        if req.url.path == "/robots.txt":
-            return httpx.Response(403)
+        if req.url.path == "/p/live":
+            return httpx.Response(429, headers={"Retry-After": "120"})
         pytest.fail(f"live request during cooldown: {req.url}")
 
     async with httpx.AsyncClient(transport=httpx.MockTransport(response)) as client:
@@ -210,7 +210,7 @@ async def test_cooldown_holds_live_requests_but_not_cached_pages(tmp_path: Path)
         url = "https://x.com/p/cached"
         browser.fetcher._store(url, ".html", url, 200, b"<h1>Cached</h1>", "text/html")
         with pytest.raises(SiteCooldown):
-            await browser.goto("https://x.com/p/live")  # robots 403 sets the hold
+            await browser.goto("https://x.com/p/live")  # 429 sets the hold
         await browser.goto(url)  # cached: no request, so the hold does not apply
         assert browser.status == 200 and browser.soup.h1.text == "Cached"
         with pytest.raises(SiteCooldown):

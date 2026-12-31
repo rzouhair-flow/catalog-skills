@@ -27,8 +27,7 @@ logging a gap instead of improvising). Done when: every unit of the request is p
    uv run python .agents/skills/catalog-recon/scripts/claim_and_probe.py \
      --worker recon-skills-1 --run-dir runs/recon-session
    ```
-   - If `probe.recommended_strategy == "blocked"` (`robots`), skip piloting and
-     submit a `blocked` outcome with exact evidence.
+   - Use robots.txt only for sitemap hints. Record rate responses under rule 3.3.
 2. Read `job_path` (`instructions`, `context`, `feedback.mine`), `probe_path`,
    and any cached domain playbook in `_shared/domain-profiles.json`
    (`uv run python scripts/replay_sample_100.py domains`) to see whether the

@@ -25,7 +25,7 @@ yourself; read `summary.json` and the decision packets.
 
 ## Procedure
 
-1. **Run it** (read-only, cached, honours robots.txt and a per-host delay):
+1. **Run it** (read-only, cached, honors 429 and Retry-After):
    ```sh
    uv run python .agents/skills/spec-resolve/scripts/resolve.py resolve \
      --input queue.csv --run-dir runs/<job> \
@@ -36,7 +36,7 @@ yourself; read `summary.json` and the decision packets.
    `manufacturer_id, factory_part_number, product_name, product_url`.
    `--known-good` teaches URL templates from links whose URL embeds the SKU.
 2. **Read `summary.json` only.** It gives verified counts by method and by
-   manufacturer, unique documents, refusals (403/robots), and unresolved reasons.
+   manufacturer, unique documents, refusals (HTTP errors), and unresolved reasons.
 3. **Work the decision packets** in `decision_packets.jsonl`, smallest first:
    * `source_discovery`: no PDFs found but the site's JS exposes API paths.
      Pick ONE endpoint that answers a SKU query, test it once, and save it as

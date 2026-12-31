@@ -125,19 +125,18 @@ def test_extensionless_zip_only_writes_pdf_bytes_by_hash(tmp_path):
     assert receipt["pdfs"][0]["status"] == "review_required"
 
 
-def test_public_asset_honors_robots_limits_host_and_does_not_follow_redirects():
+def test_public_asset_skips_robots_limits_host_and_does_not_follow_redirects():
     def handler(request):
-        if request.url.path == "/robots.txt":
-            return httpx.Response(200, text="User-agent: *\nDisallow: /blocked")
+        assert request.url.path != "/robots.txt"
         if request.url.path == "/redirect":
             return httpx.Response(302, headers={"Location": "https://other.example.com/file"})
         return httpx.Response(200, stream=httpx.ByteStream(b"%PDF-1.4\nfixture"))
 
     transport = httpx.MockTransport(handler)
     host = "assets.example.com"
-    for url in ("https://other.example.com/pdf", f"https://{host}/blocked"):
-        with pytest.raises(ValueError):
-            download_asset(url, host, transport=transport)
+    with pytest.raises(ValueError):
+        download_asset("https://other.example.com/pdf", host, transport=transport)
+    assert download_asset(f"https://{host}/blocked", host, transport=transport).startswith(b"%PDF")
     with pytest.raises(httpx.HTTPStatusError):
         download_asset(f"https://{host}/redirect", host, transport=transport)
     assert download_asset(f"https://{host}/pdf", host, transport=transport).startswith(b"%PDF")

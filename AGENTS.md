@@ -34,5 +34,5 @@ For every product run, including custom ETIM workers, enforce [required product 
 
 Resume existing manufacturer folders with `uv run python _tools/gate.py --status manufacturers/<slug>`.
 For a new maker copy `_templates/manufacturer` to `manufacturers/<slug>`.
-Use one isolated browser context and [worker](_templates/manufacturer-brief.md) per host.
-Default 3 hosts, maximum 6. Keep each host's stages in order.
+Isolate each host’s browser state and evidence. Start all eligible hosts concurrently.
+Explicit user settings override repository defaults. Otherwise size work to the eligible queue. Keep dependent checks in order.

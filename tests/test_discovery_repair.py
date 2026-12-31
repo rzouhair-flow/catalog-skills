@@ -89,7 +89,6 @@ def test_url_space_and_real_hold(tmp_path):
     save(tmp_path / "access-hold.json", {"reason": "Browser check needs review: ValueError"})
     for line in [
         "429 https://example.org/a ",
-        "403 https://example.org/a ",
         "200 https://example.org/a 30",
         "200 https://example.org/a 30 ",
         "200 https://example.org/a Wed, 21 Oct 2026 07:28:00 GMT",

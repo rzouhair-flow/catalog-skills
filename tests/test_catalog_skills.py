@@ -202,16 +202,22 @@ def test_plan_free_gather_enforces_concurrency_cap_and_skips_paid() -> None:
         ]
     }
     under_cap_runs = {"runs": [{"status": "running"} for _ in range(7)]}
-    plan = plan_free_gather(pipeline, under_cap_runs, max_runs=4)
+    plan = plan_free_gather(pipeline, under_cap_runs, max_runs=4, max_live_runs=8)
     assert plan["headroom"] == 1
     assert not plan["blocked_by_cap"]
     assert [s["slug"] for s in plan["selected"]] == ["free-brand-1"]
     assert [s["slug"] for s in plan["skipped_paid"]] == ["paid-brand"]
 
     at_cap_runs = {"runs": [{"status": "running"} for _ in range(8)]}
-    capped = plan_free_gather(pipeline, at_cap_runs, max_runs=4)
+    capped = plan_free_gather(pipeline, at_cap_runs, max_runs=4, max_live_runs=8)
     assert capped["blocked_by_cap"] is True
     assert capped["selected"] == []
+    free = [{"slug": str(n), "blocking_stage": "spec_capture"} for n in range(15)]
+    assert len(plan_free_gather({"rows": free}, at_cap_runs)["selected"]) == len(free)
+
+    busy = [{"status": "running", "slug": "0"}]
+    plan = plan_free_gather({"rows": [*free, *free]}, busy)
+    assert len(plan["selected"]) == len(free) - 1
 
     delta = summarize_criteria_delta(
         {"criteria": [{"stage": "documents", "pct": 10.0, "verdict": "gap"}]},
@@ -285,8 +291,7 @@ async def test_probe_free_platform_detects_shopify_and_robots() -> None:
 
     async with httpx.AsyncClient(transport=httpx.MockTransport(robots_blocked_handler)) as http:
         res = await probe_free_platform("blocked.example", client=http)
-        assert res["recommended_strategy"] == "blocked"
-        assert res["blocker_reason"] == "robots"
+        assert res["recommended_strategy"] == "direct"
 
     def transport_fail_handler(request: httpx.Request) -> httpx.Response:
         raise httpx.ConnectError("network down", request=request)
@@ -974,4 +979,50 @@ def test_product_label_takes_precedence_over_url_candidate():
 def test_section_heading_is_not_a_product_name():
     for heading in ("FEATURES & BENEFITS", "Product Description:", "Dimensions:"):
         page = f"<title>Transceiver</title><h1>{heading}</h1>"
-        assert extract_compact_page_evidence("https://example.org/p", page)["product_name"] == "Transceiver"
+        evidence = extract_compact_page_evidence("https://example.org/p", page)
+        assert evidence["product_name"] == "Transceiver"
+
+
+@pytest.mark.asyncio
+async def test_parallel_extraction_and_explicit_override(tmp_path: Path) -> None:
+    import asyncio
+
+    active = peak = 0
+
+    async def handler(request: httpx.Request) -> httpx.Response:
+        nonlocal active, peak
+        active += 1
+        peak = max(active, peak)
+        await asyncio.sleep(0)
+        active -= 1
+        return httpx.Response(200, text="<h1>Example relay</h1>")
+
+    urls = [f"https://store.example/p/{n}" for n in range(12)]
+    memory = DomainMemory(tmp_path / "profiles.json")
+    memory.upsert("store.example", {"transport": "direct_http"})
+    async with httpx.AsyncClient(transport=httpx.MockTransport(handler)) as client:
+        await fetch_and_extract_pages(urls, domain_memory=memory, client=client)
+        assert peak == len(urls)
+        peak = 0
+        await fetch_and_extract_pages(urls, domain_memory=memory, client=client, concurrency=3)
+        assert peak == 3
+
+
+@pytest.mark.asyncio
+async def test_retry_after_and_adaptive_timeout() -> None:
+    from catalog_skills.rate_limit import RateLimit, retry_after
+
+    timeouts = []
+
+    def handler(request: httpx.Request) -> httpx.Response:
+        timeouts.append(request.extensions["timeout"]["read"])
+        if len(timeouts) == 1:
+            raise httpx.ReadTimeout("slow")
+        return httpx.Response(429, headers={"Retry-After": "600"})
+
+    rate = RateLimit()
+    async with httpx.AsyncClient(transport=httpx.MockTransport(handler), timeout=3) as client:
+        await rate.get(client, "https://store.example/")
+    assert timeouts == [3, 6]
+    assert list(rate.deadlines) == ["store.example"]
+    assert retry_after("600") == 600

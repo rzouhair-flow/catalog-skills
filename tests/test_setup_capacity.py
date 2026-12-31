@@ -9,13 +9,13 @@ import pytest
 @pytest.mark.parametrize(
     "pages, proxies, limit, expected",
     [
-        (524288, 10, "", 11),  # 8 GiB available, direct + ten proxies
-        (131072, 10, "", 2),  # 2 GiB available
+        (524288, 10, "", "auto"),
+        (131072, 10, "120", 120),
         (524288, 10, "3", 3),
-        (524288, 0, "", 1),
+        (524288, 0, "", "auto"),
         (524288, 0, "4", 4),
         (524288, 10, "0", 0),
-        (None, 10, "", 1),
+        (None, 10, "", "auto"),
     ],
 )
 def test_browser_capacity(tmp_path, pages, proxies, limit, expected):
@@ -41,7 +41,10 @@ def test_browser_capacity(tmp_path, pages, proxies, limit, expected):
         input="\n".join(answers) + "\n",
         text=True,
     )
-    assert f"browser limit {expected}," in output
+    assert f"parallel browsers {expected}," in output
     assert (
-        f"parallel_browsers: {limit or proxies + 1}\n" in (setup / "answers.local.yaml").read_text()
+        f"parallel_browsers: {expected}\n" in (setup / "answers.local.yaml").read_text()
     )
+    for flag in ("--capacity", "--configured-capacity"):
+        result = subprocess.check_output(["bash", "setup/doctor.sh", flag], cwd=tmp_path, text=True)
+        assert result.split() == [str(-1 if expected == "auto" else expected), str(proxies)]

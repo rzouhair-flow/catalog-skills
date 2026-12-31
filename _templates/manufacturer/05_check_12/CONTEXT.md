@@ -43,4 +43,4 @@ list them on the second line of `check.md` as `browser_only: <fields>` and add o
 per [_tools/browser-capture.md](../../../_tools/browser-capture.md). For isolated outages apply F8.
 On refusals, challenges or rate limits apply rule 3.3 before further access.
 
-`<D>` = max(2, robots Crawl-delay from 02 `probe.txt`); above 15 use rung 2 at 5 s (rules 3.1, D4).
+`<D>` defaults to zero. Honor 429 and Retry-After.

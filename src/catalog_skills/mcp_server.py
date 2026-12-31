@@ -7,6 +7,7 @@ Cursor, Antigravity) locally over `stdio` or remotely over `streamable-http`.
 from __future__ import annotations
 
 import argparse
+import asyncio
 import hmac
 import ipaddress
 import json
@@ -349,7 +350,7 @@ def create_skills_mcp_server(
         fetch_primary_pdf: bool = False,
         playwright_fallback: bool = True,
         reprobe_domains: bool = False,
-        concurrency: Annotated[int, Field(ge=1, le=8)] = 4,
+        concurrency: Annotated[int | None, Field(ge=1)] = None,
     ) -> dict[str, Any]:
         """Fetch product pages with HTTP-first -> API/proxy/Playwright -> PDF/HTML extraction."""
         safe_urls = [_validate_public_http_url(u, allow_private=allow_private) for u in urls]
@@ -482,7 +483,6 @@ def create_skills_mcp_server(
         memory = _load_memory()
         pages = await fetch_and_extract_pages(
             safe_urls,
-            concurrency=4,
             fetch_primary_pdf=False,
             proxy=resolved_proxy,
             playwright_fallback=True,
@@ -559,23 +559,23 @@ def create_skills_mcp_server(
     @server.tool()
     async def catalog_gather_plan(
         slugs: list[str] | None = None,
-        max_runs: Annotated[int, Field(ge=1, le=8)] = 4,
+        max_runs: Annotated[int | None, Field(ge=1)] = None,
         execute: bool = False,
     ) -> dict[str, Any]:
-        """Plan (or trigger when execute=True) free Catalog gather runs (<8 live cap)."""
+        """Plan (or trigger when execute=True) free Catalog gather runs."""
         async with _make_client(call_dry_run=not execute) as client:
             pipeline = await client.get_pipeline(blocked_only=True)
             runs = await client.list_runs(limit=100)
             plan = plan_free_gather(pipeline, runs, slugs=slugs, max_runs=max_runs)
             triggered: list[dict[str, Any]] = []
             if execute and not dry_run:
-                for entry in plan["selected"]:
+                async def launch(entry: dict[str, Any]) -> dict[str, Any]:
                     res = await client.start_gather(
-                        entry["slug"],
-                        mode="full",
-                        stages=entry["stages"],
+                        entry["slug"], mode="full", stages=entry["stages"]
                     )
-                    triggered.append({"slug": entry["slug"], "response": res})
+                    return {"slug": entry["slug"], "response": res}
+
+                triggered = list(await asyncio.gather(*(launch(e) for e in plan["selected"])))
         return {"executed": bool(execute and not dry_run), "plan": plan, "triggered": triggered}
 
     return server

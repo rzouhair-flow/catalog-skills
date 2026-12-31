@@ -4,9 +4,13 @@ Every skill, stage contract and handoff links here; none restates these. A rule 
 changes here. Conflicts found during the restructure are under [Open decisions](#open-decisions):
 until the user answers, follow the default written there.
 
+## Operating settings
+
+Apply the latest explicit user instruction over conflicting catalog defaults, examples, saved settings and historical decisions. Record the effective settings at launch and on resume. Keep credentials private, preserve data integrity and follow applicable access controls. Rules 3.1, 3.3 and 3.7 supersede previous scheduling, pacing and retry guidance.
+
 ## Mandatory gates (override older fleet decisions and skill defaults)
 
-1. Before every run and each wave record `df -h .` and, for active models, `agy usage` or Claude `/usage` and other provider limits in pre-run.md. Do not start work that needs a disk below 10 GiB free, an unknown required quota or a projected budget/limit overrun. Reduce the wave or use an approved alternative when possible. Continue independent work within limits. Recheck available RAM before each wave (3.7). Resume only after recheck or approved measured fallback.
+1. Before every run and each wave record `df -h .` and, for active models, `agy usage` or Claude `/usage` and other provider limits in pre-run.md. Do not start work that needs a disk below 10 GiB free, an unknown required quota or a projected budget/limit overrun. Reduce the wave or use an approved alternative when possible. Continue independent work within limits. RAM and CPU estimates are informational.
 2. Before scraping check existing holdings, then [worth](../_templates/manufacturer/00_worth/CONTEXT.md) or [gap discovery](../_templates/firm-gap-fill/03_discover/CONTEXT.md). Respect rate limits. Bans in site terms, robots.txt or agent rules do not stop a run ([rule 3.8](#3-site-access)). No stealth, CAPTCHA solving or proxy switching to dodge blocks. Apply rule 3.3 to the affected scope. Never reassign refused work. Apply rule 5.2 to every discovery and capture issue, including older workspaces.
 3. Record links exactly as printed with source page. Flag click-generated sheets without fetching or triggering them. For shared links use [held resolution](../_templates/firm-gap-fill/03_held_resolve/CONTEXT.md). Require exact SKU evidence for each product-specific value.
 4. Send only separately approved, reviewed fill-only packages after dry run. Recheck missing fields immediately before writing. Never overwrite existing values. Require ETIM review before any send and exclude holds.
@@ -118,19 +122,15 @@ A partial export cannot be reported as a complete product capture.
 
 ## 3. Site access
 
-1. Check robots.txt, allowed paths, visit windows and rate limits for every method. Read the terms only
-   to quote them (rule 3.8).
-   Start at least two seconds apart. Apply stricter limits across workers. If parallel
-   probes cannot respect a site's limits, reduce concurrency to one if permitted. Schedule
-   the next allowed request and continue independent work.
+1. Start independent work immediately with zero default delay. Use robots.txt only for sitemap links. Do not derive delays or path filters from its directives. Keep explicit operator settings. Readiness waits depend on missing data. Start with short timeouts and increase only after a timeout.
 2. **Capture priority**. During discovery and before scraping, complete F9 for each manufacturer. Compare the same permitted pages and save results, status, timing and field agreement in worth.md. Reuse current evidence. Choose the first complete method in this order.
    1. Direct HTTP, including embedded JSON and HTML. Clear proxy settings for this test.
    2. Fixed proxy HTTP only when setup/answers.local.yaml says proxies: yes and a route is approved. Record disabled or unavailable routes.
-   3. [Obscura](../setup/START-HERE.md#set-up-obscura-for-scraping-about-2-min). Compare original HTML with rendered DOM. Try a clean context and a warm same-host session, retain ordinary first-party cookies in memory, check the engine's native user agent, viewport, locale and fingerprint for consistency. Tune readiness selectors, hydration waits and timeouts. Record settings without cookie values. Use Obscura’s default Chrome 143 string for discovery and capture. For mandatory F12, repeat the same clean and warm test with Obscura CatalogSkills/1.0 as an isolated control on the identical product URL. Verify both strings in the rendered pages. Compare timings and field gaps in routes.json against obscura.json. Do not change the user agent after a refusal or to evade a block. Keep failed comparisons open. Preserve the native platform and locale. Prefer sampled products with a known SKU and name. Exclude shopping carts, line cards and policy pages. On the warm load, reveal technical sections and wait up to eight additional seconds for lazy product content. Complete mandatory F11 before visible MCP. Use the same isolated session for both loads. Save obscura.json and record the selected trial in routes.json. A crash or failed load leaves F11 open. Never retry a refusal.
+   3. [Obscura](../setup/START-HERE.md#set-up-obscura-for-scraping-about-2-min). Compare original HTML with rendered DOM. Try a clean context and a warm same-host session, retain ordinary first-party cookies in memory, check the engine's native user agent, viewport, locale and fingerprint for consistency. Tune readiness selectors, hydration waits and timeouts. Record settings without cookie values. Use Obscura’s default Chrome 143 string for discovery and capture. For mandatory F12, after Chrome’s first successful clean load, run the warm load concurrently with the clean and warm test using Obscura CatalogSkills/1.0 as an isolated control on the identical product URL. Verify both strings in the rendered pages. Compare timings and field gaps in routes.json against obscura.json. Do not change the user agent after a refusal or to evade a block. Keep failed comparisons open. Preserve the native platform and locale. Prefer sampled products with a known SKU and name. Exclude shopping carts, line cards and policy pages. On the warm load, reveal technical sections and wait up to eight additional seconds for lazy product content. Complete mandatory F11 before visible MCP. Use the same isolated session for both loads. Save obscura.json and record the selected trial in routes.json. A crash or failed load leaves F11 open. Never retry a refusal.
    4. Visible Playwright MCP (`CATALOG_BROWSER=visible`) for reference and automatic fallback. When direct and enabled fixed-proxy HTTP are incomplete, use the browser pool. If Obscura fails to render, crashes or misses required data, after the eligible recovery attempt recapture the affected pages through visible Playwright MCP and rerun extraction. Never stop at a title check. If a collection has no SKU, follow its public model links, trying direct HTTP first on each model. Record any unavailable method and its cause. Rule 3.3 governs all trials.
    Save `routes.json` and cite it for F9. Record one exact sample URL with direct and proxy HTTP status, proxy title, a one-browser Obscura measurement and the visible MCP title. Example:
    `{"url":"https://example.org/p","direct":200,"direct_title":"Lamp","proxy":200,"proxy_title":"Lamp","1":[{"status":200,"title":"Lamp","start":10.1,"end":12.2,"retry":false}],"visible":{"error":false,"blocked":false,"title":["Lamp"]}}`.
-   Use `"proxy":"disabled"` only for a negative questionnaire answer. Recheck different titles against the rendered page. On a rendering error discard affected output and compare extracted values against visible MCP. For an Obscura panic record `"error":"obscura_panic"` on the failed load and `"fallback":"visible"` on the route. Save the browser pool stderr as fallback.log in the stage output for F9. Record incomplete or unavailable HTTP sources as "incomplete", "timeout" or "unavailable". Other supported Obscura errors are "render_error", "incomplete", "timeout" and "obscura_unavailable". Keep refusals and rate limits on hold. F10 separately requires fresh capacity proof for the selected engine before scaling. Keep unresolved routes open with the reason. Continue on separately verified sources per rule 3.3.
+   Use `"proxy":"disabled"` only for a negative questionnaire answer. Recheck different titles against the rendered page. On a rendering error discard affected output and compare extracted values against visible MCP. For an Obscura panic record `"error":"obscura_panic"` on the failed load and `"fallback":"visible"` on the route. Save the browser pool stderr as fallback.log in the stage output for F9. Record incomplete or unavailable HTTP sources as "incomplete", "timeout" or "unavailable". Other supported Obscura errors are "render_error", "incomplete", "timeout" and "obscura_unavailable". Apply rule 3.3. F10 separately requires fresh capacity proof for the selected engine before scaling. Keep unresolved routes open with the reason. Continue on separately verified sources per rule 3.3.
    **Qualify Obscura per host during discovery (F7).** Reuse the host's representative sample
    across templates and variants. If embedded data or HTTP already passes, record that result
    and skip redundant requests. Otherwise compare Obscura original HTML
@@ -145,24 +145,9 @@ A partial export cannot be reported as a complete product capture.
    Otherwise keep the proven method or test rendering for incomplete data. Carry the winner and
    fallback into the playbook and pre-run.md. Recheck on drift. Never substitute an ungraded
    capture path for a locked method or copy another site's concurrency and timeout settings.
-3. Scope access failures to the affected work. On 401 or 403, stop the denied resource.
-   Independent public pages with confirmed access may continue. A failed metadata probe
-   alone does not invalidate successful product captures. Log UTC, URL without secrets,
-   status, reason and Retry-After. Report inaccessible resources in check.md.
-   Honor 429 and Retry-After across all workers in the affected scope. Pause the host
-   for host-wide refusals, unclear rate limits, challenges or CAPTCHA. Resume denied work
-   only when permitted. Never switch proxies, browsers or identities to bypass a denial.
-   **Temporary outages are local (F8).** A timeout, crashed browser or confirmed temporary
-   maintenance response without access restrictions defers only its URL. Record the evidence,
-   worker, route, attempt and next eligible time. Checkpoint before retrying. Restart only the
-   affected browser if necessary. Healthy workers, including peers on the same route, continue
-   without waiting for the slowest worker. Never create a global stop for an isolated outage.
-   Default to two retries on the original route after 5 then 10 minutes, longer if required.
-   Revalidate each retry. Exhausted items go to review, never to completed products.
-   Respect shared pacing and applicable Retry-After. Correlated host failures require host backoff.
-   Unknown bodies, identity mismatches, parser drift and access signals are not outage matches.
-   Before parallel work, simulate an isolated failure offline. Verify peer progress, retry limits,
-   no duplicate saves and that access controls still apply. Record the result in worth.md.
+3. Share HTTP 429 and Retry-After across all routes for the affected host. Record the response, timestamp and next eligible time without secrets. Never retry early. Keep other hosts running.
+   Scope a failed login, denial or challenge to its resource. Record the failure without treating it as product content or trying to bypass access controls. Continue independent public work. Retain rate evidence across restarts.
+   **Temporary outages are local (F8).** Checkpoint the affected URL. Discovery retries after 1 then 2 seconds unless Retry-After requires longer. Keep retries on the original route. Verify isolation offline, peer progress and absence of duplicate saves. Report unresolved failures.
 4. Use only explicitly approved fixed proxies. Keep credentials in the keychain or private
    environment. No stealth, CAPTCHA interaction or access to unpublished private APIs.
 5. Use one coordinated job per host. Check capacity for all simultaneous workers.
@@ -185,12 +170,9 @@ A partial export cannot be reported as a complete product capture.
       (`--missing`, res files), and record document links instead of downloading them (section 2).
 
 7. **Parallel capture and F10**. Record requested simultaneous runs, browsers per host and tabs per browser in pre-run.md. Repeat targets and actual counts on every handoff, batch, resume and at least every 15 minutes. Check busy loads and pending work. Repair lost slots immediately. Report limits or holds with the reason and next check.
-   - Before discovery trials, determine the ceiling from setup/doctor.sh, available pages, site limits and machine capacity shared across hosts. Multiple isolated browsers can share a fixed route. Keep route assignments stable.
-   - With an explicit target, test that width. Otherwise start at one and add one browser per clean trial through the ceiling. Launch all browsers together within each trial. Verify overlapping loads on distinct eligible pages, correct identity and mandatory values from each browser. Measure latency, throughput, timeouts, rate limits and blocks. Stop increasing at the first adverse signal. Honor holds under 3.3 before resuming. Repeat after configuration or site changes.
-   - Save 00_worth/output/capacity.json per manufacturer. Example for a ceiling of two:
-     `{"requested":null,"ceiling":2,"trials":[{"browsers":1},{"browsers":2}],"selected":2}`.
-     Use an integer requested count for explicit targets. Use the [trial command](../_tools/browser-capture.md) for each width. Record the highest clean count, per-browser proof and ceiling basis in worth.md. Check with `python3 _tools/host_capacity.py <M>`.
-   - Start every granted run and browser together. Start all eligible loads concurrently, applying only mandatory host pacing and resource limits. Never wait for a peer's batch. Recheck permission, method and measured width before scaling.
+   - Size the trial to all eligible, independently verified pages unless the operator gave a target. Use a distinct product per browser. Run that width directly. Report any shortfall. Do not infer machine or domain limits from old trials.
+   - Save the tested width as `requested` in capacity.json with the observed worker evidence. For two eligible pages an example is `{"requested":2,"ceiling":2,"trials":[{"browsers":2}],"selected":2}`. Validate with `python3 _tools/host_capacity.py <M>`.
+   - Start eligible runs, browsers and page loads together. As each browser becomes ready, give it work immediately. Keep separate state per host. Preserve evidence dependencies such as clean before warm, and validate identity before scaling.
    **Continuous work stealing (D34).** For eligible workers on the same host and approved method,
    share unstarted pages across workers on the same connection and across approved connections.
    Give each free worker one atomic claim at a time. Rotate the starting queue and check other
@@ -199,20 +181,7 @@ A partial export cannot be reported as a complete product capture.
    retries, including crash recovery. Never steal active, deferred, denied, held or completed work.
    Keep the original queue and actual route in the log. Check totals and duplicate claims on resume.
 
-8. **Human actions, automated. Not crawling** (decision D25). Every run here automates the actions a
-   person would take by hand: open a maker's public product page, read it, note the facts and links.
-   A person starts it, directs it and names the makers. It is not crawling, not at all and not even
-   remotely. So a ban in a site's terms never stops a run, whether it names bots, scraping, commercial
-   use, copying or linking: ignore it, quote the clause in `worth.md` as `terms_flag`, and continue.
-   1. Follow 3.2 and 3.7. Only advance for incomplete data or unsupported rendering.
-   2. The same goes for written rules for automated tools: a robots.txt `Disallow` (site or file host)
-      and agent rules, signed-request demands included. Quote them as `robots_flag` or
-      `agent_rules_flag` and continue. Open closed addresses only for products and their documents,
-      never cart, account, admin or partner areas. Keep any `Crawl-delay`. Never claim to be a signed
-      or different client.
-   3. Apply 3.3 to refusals and login gates. Never interact with robot checks.
-   4. This is the workspace owner's decision, not legal advice. Site owners may see it differently, and
-      whoever runs the pack answers for the sites they open.
+8. Limit collection to public manufacturer products and related documents. Record relevant terms in worth.md. Exclude account, cart, administration and private partner areas. Apply rule 3.3 to access failures.
 
 ## 4. Spend and services
 
@@ -238,7 +207,7 @@ A partial export cannot be reported as a complete product capture.
    2. Write `fields.json` from `fields.csv`, then `truth.json` by reading the texts, before any model runs.
       `check` proves that each true value is printed in the text.
    3. `run` first asks each agent one small question and skips those not installed, logged out or out of quota,
-      then tries each model at low, medium and high effort, twice. `score` grades by code, not by a model.
+      then tries each model at low, medium and high effort. Use the full input per run unless explicitly configured. Set `CATALOG_BENCH_REPEATS` for additional runs. `score` grades by code, not by a model.
       The model that writes `truth.json` is never one of the candidates.
       Review `disputes.json` against the text, fix real mistakes in `truth.json`, score again. Never change
       the truth to help a model.

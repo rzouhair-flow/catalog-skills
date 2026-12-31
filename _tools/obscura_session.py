@@ -3,6 +3,8 @@
 import asyncio
 import tempfile
 import time
+from copy import copy
+from pathlib import Path
 from contextlib import AsyncExitStack
 
 from . import browser_pool as pool
@@ -22,30 +24,83 @@ async def profile(page, url):
     return {"native": values, "cookies": len(await page.context.cookies([url]))}
 
 
-async def measure(pw, url, gap, extract, hold_error, *, user_agent=pool.browser_mcp.OBSCURA_UA):
-    trials, result, best = await _session(pw, url, gap, extract, hold_error, user_agent)
+async def compare(run, pw, url, gap, extract, hold_error, *, proxy=None):
+    """Launch the control alongside the warm load after clean Chrome succeeds."""
+    control = None
+    args = (pw, url, gap, extract, hold_error)
+    hold = asyncio.Event()
+
+    def start_control():
+        nonlocal control
+        if control is None and not hold.is_set():
+            control = asyncio.create_task(
+                run(
+                    1,
+                    measure,
+                    *args,
+                    proxy=proxy,
+                    user_agent=pool.browser_mcp.BASELINE_UA,
+                    hold=hold,
+                )
+            )
+
+    try:
+        primary = await run(1, measure, *args, proxy=proxy, on_clean=start_control, hold=hold)
+        baseline = await control if control is not None else None
+        return primary, baseline
+    finally:
+        if control is not None:
+            if not control.done():
+                control.cancel()
+            await asyncio.gather(control, return_exceptions=True)
+
+
+async def measure(
+    pw,
+    url,
+    gap,
+    extract,
+    hold_error,
+    *,
+    proxy=None,
+    user_agent=pool.browser_mcp.OBSCURA_UA,
+    on_clean=None,
+    hold=None,
+):
+    if hold is None:
+        hold = asyncio.Event()
+    trials, result, best = await _session(
+        pw, url, gap, extract, hold_error, user_agent, proxy, on_clean, hold
+    )
     failure = trials[-1].get("error")
     if failure in {"render_error", "obscura_panic"}:
         # A broken browser cannot supply a warm session. Restart once from clean.
         await asyncio.sleep(gap)
-        trials, result, best = await _session(pw, url, gap, extract, hold_error, user_agent)
+        trials, result, best = await _session(
+            pw, url, gap, extract, hold_error, user_agent, proxy, on_clean, hold
+        )
         trials[0]["restart_after"] = failure
     return trials, result, best
 
 
-async def _session(pw, url, gap, extract, hold_error, user_agent):
+async def _session(pw, url, gap, extract, hold_error, user_agent, proxy, on_clean, hold):
     trials = []
     results = []
-    hold = asyncio.Event()
-    with tempfile.TemporaryFile() as err:
+    cache = copy(pool.import_browser_pages.f)
+    with tempfile.TemporaryFile() as err, tempfile.TemporaryDirectory() as tmp:
+        cache.cache = Path(tmp)
         try:
             async with AsyncExitStack() as stack:
                 page = (
-                    await pool.open_pages(pw, stack, "obscura", 1, None, err, user_agent=user_agent)
+                    await pool.open_pages(
+                        pw, stack, "obscura", 1, proxy, err, user_agent=user_agent
+                    )
                 )[0]
                 for mode in ("clean", "warm"):
                     if trials:
                         await asyncio.sleep(gap)
+                    if hold.is_set():
+                        raise hold_error("browser rate limit")
                     trial = {"mode": mode, "start": time.time(), "hydration": mode == "warm"}
                     trials.append(trial)
                     trial["cookies_before"] = len(await page.context.cookies([url]))
@@ -53,13 +108,15 @@ async def _session(pw, url, gap, extract, hold_error, user_agent):
                         page,
                         url,
                         hold,
+                        cache=cache,
                         readiness=mode == "warm",
                         complete=lambda html: not missing(extract(url, html)),
                     )
                     trial.update(outcome=status, end=time.time())
-                    if hold.is_set() or status in ("HTTP 401", "HTTP 403", "challenge"):
-                        hold.set()
-                        raise hold_error("browser access hold")
+                    if hold.is_set() or status.startswith("hold"):
+                        raise hold_error(status)
+                    if status in ("HTTP 401", "HTTP 403", "challenge"):
+                        raise PermissionError(status)
                     if status != "saved":
                         trial["error"] = "incomplete"
                         break
@@ -68,11 +125,13 @@ async def _session(pw, url, gap, extract, hold_error, user_agent):
                         trial["error"] = "render_error"
                         trial["cause"] = "UserAgentMismatch"
                         break
-                    html = pool.import_browser_pages.f._path(url, ".html").read_text()
+                    html = cache._path(url, ".html").read_text()
                     result = extract(url, html)
                     trial.update(status=200, title=result["title"], missing=missing(result))
                     results.append(result)
-        except hold_error:
+                    if mode == "clean" and on_clean:
+                        on_clean()
+        except (hold_error, PermissionError):
             raise
         except Exception as exc:
             if hold.is_set():

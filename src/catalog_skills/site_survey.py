@@ -560,20 +560,23 @@ async def _fetch_pages(urls: list[str], cache: Path, delay: float,
     pages, failures = {}, {}
     async with httpx.AsyncClient(headers=_DEFAULT_HEADERS, follow_redirects=True) as client:
         f = Fetcher(client, cache, delay=delay)
-        for u in urls:
+        async def fetch(u: str) -> None:
             if cache_only:
                 path, meta = f._path(u, ".html"), f._path(u, ".meta.json")
                 if not (path.exists() and meta.exists()):
                     failures[u] = "not in cache"
-                    continue
+                    return
                 status, body = json.loads(meta.read_text())["status"], path.read_bytes()
             else:
                 status, body, _ = await f.get(u, suffix=".html")
             html = body.decode("utf-8", "replace") if body else ""
             if status != 200 or is_cloudflare_or_waf_html(html):
                 failures[u] = f"HTTP {status}" if status != 200 else "bot screen"
-                continue
+                return
             pages[u] = html
+
+        await asyncio.gather(*(fetch(u) for u in dict.fromkeys(urls)))
+        pages = {u: pages[u] for u in urls if u in pages}
     return pages, failures
 
 
@@ -609,7 +612,7 @@ async def survey(site: str, urls: list[str] | None, sample: int, cache: Path,
                  delay: float, render: int = 0, cache_only: bool = False) -> dict[str, Any]:
     if not urls:
         from .site_scrape import discover_product_urls
-        found = await discover_product_urls(site, max_urls=400)
+        found = await discover_product_urls(site)
         urls = found["urls"]
     picked = stratified(urls, sample)
     pages, failures = await _fetch_pages(picked, cache, delay, cache_only)
@@ -646,34 +649,34 @@ EXPAND_JS = r"""async () => {
   for (const e of els.slice(0, 8)) {
     try { e.click(); clicked.push((e.innerText || '').trim().slice(0, 40)); } catch (_) {}
   }
-  await new Promise(r => setTimeout(r, 3000));
+  if (clicked.length) await new Promise(r => requestAnimationFrame(r));
   return {clicked};
 }"""
 
 
-async def render_pages(urls: list[str], delay: float = 5.0) -> dict[str, tuple[str, list[str]]]:
+async def render_pages(urls: list[str], delay: float = 0.0) -> dict[str, tuple[str, list[str]]]:
     """Code-driven visible browser (Playwright MCP, no model tokens): render each page,
     open its document/spec tabs, return (rendered html, labels clicked)."""
     from .playwright_fetch import fallback_browser
     from .site_playbook import mcp_json
     out: dict[str, tuple[str, list[str]]] = {}
-    async with fallback_browser() as b:
-        for u in urls:
+    async def render(u: str, index: int) -> None:
+        if index and delay:
+            await asyncio.sleep(index * delay)
+        async with fallback_browser() as b:
             try:
-                await b.fetch_html(u, wait_seconds=4)
+                _, html = await b.fetch_html(u, wait_seconds=0)
                 clicked: list[str] = []
                 if getattr(b, "_session", None) is not None:
                     ev = await b._session.call_tool("browser_evaluate", {"function": EXPAND_JS})
                     data = {} if getattr(ev, "isError", False) else mcp_json(ev)
                     clicked = data.get("clicked", []) if isinstance(data, dict) else []
                     _, html = await b._read_page(u)
-                else:
-                    _, html = await b.fetch_html(u, wait_seconds=2)
                 if html and not is_cloudflare_or_waf_html(html):
                     out[u] = (html, clicked)
             except Exception:  # one page failing never stops the survey
-                continue
-            await asyncio.sleep(delay)
+                return
+    await asyncio.gather(*(render(u, i) for i, u in enumerate(dict.fromkeys(urls))))
     return out
 
 
@@ -786,7 +789,7 @@ def main(argv: list[str] | None = None) -> int:
     c.add_argument("--urls", required=True)
     for p in (s, c):
         p.add_argument("--cache", default="runs/_cache/spec-resolve")
-        p.add_argument("--delay", type=float, default=2.0)
+        p.add_argument("--delay", type=float, default=0.0)
         p.add_argument("--cache-only", action="store_true",
                        help="read pages only from --cache (browser captures imported with "
                             "_tools/import_browser_pages.py); never request a page")

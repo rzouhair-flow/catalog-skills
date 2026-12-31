@@ -13,9 +13,8 @@ description: >-
 
 You are the **coordinator**: you plan, launch, watch and commit; agents do the browsing.
 Every pace, tab, proxy, hand-off and page-economy rule lives in [_shared/rules.md](../../../_shared/rules.md)
-sections 3.1-3.7 and decision D31: read those before step 3. The fleet is the user's
-own navigation in isolated browsers, automated: it is not a crawler, so pace comes from the
-site's own signals and never from robots `Crawl-delay` (rule 3.1). `Disallow` paths are quoted and opened only for products and documents (rule 3.8).
+sections 3.1–3.7. Use the latest explicit operator settings over repository defaults and saved plans.
+Start independent work without a fixed gap. Share 429 and Retry-After across the affected host.
 
 Set two names once and use them everywhere: `RUN=runs/<job>` (git-ignored work folder) and
 `JOB=<short tag>` (prefix of every output file, e.g. `gap2`). Agent names start with `<JOB>-`.
@@ -39,7 +38,7 @@ Set two names once and use them everywhere: `RUN=runs/<job>` (git-ignored work f
    |---|---|---|
    | large (more than about 300 pages) | 1 lead (01-05, URL list, capture method), then range agents per bot tier | [brief-lead.md](references/brief-lead.md) + [brief-split.md](references/brief-split.md) |
    | medium | 1 lead does everything | brief-lead.md (no split) |
-   | many small hosts (under about 50 rows each) | one agent per proxy walks a host list, one browser per host | [brief-small.md](references/brief-small.md) |
+   | many small hosts (under about 50 rows each) | run independent hosts together | [brief-small.md](references/brief-small.md) |
    | "find every product", new maker | full-site discovery, then capture | [brief-fullsite.md](references/brief-fullsite.md) |
 
    **Model:** `launch.sh` starts the agent that won the host's test, on its runner model (rule 4.6);
@@ -47,9 +46,9 @@ Set two names once and use them everywhere: `RUN=runs/<job>` (git-ignored work f
    (`HOST=<slug>`, rule 4.6) and refuses a host without one. Agents that walk several small hosts: group
    hosts with the same setting and pass one of them.
    Use direct plus approved fixed proxies. Before each wave run `sh setup/doctor.sh`.
-   Share its live browser limit across hosts. Apply the lower domain limit and remaining work.
-   Launch all granted browsers together. Apply F9–F12 from the [host checklist](../../../_templates/manufacturer/00_worth/discovery-checklist.md). Mark F11 and F12 active before Obscura. Use Chrome 143 first. Test CatalogSkills in a fresh session on that same URL. Stop on access holds. Check F12 only after the gate verifies both sets of timings and field gaps. Check the clean and warm loads in obscura.json against routes.json before visible MCP. Tick F11 only when the gate verifies the native profile, cookie counts, readiness and field comparison. Record failures as blocked.
-   Use the requested browser and concurrent run counts or the proven per-host capacity. At launch, every batch, every 15 minutes and on resume, report requested vs live runs, browsers, busy tabs and eligible work. Investigate shortfalls immediately and refill healthy slots. Track successes, failures and seconds per route. Adjust under rule 3.7.
+   Apply explicit settings or use all eligible work. Use zero start gap. Share rate responses across workers.
+   Launch all granted browsers together. Apply F9–F12 from the [host checklist](../../../_templates/manufacturer/00_worth/discovery-checklist.md). Mark F11 and F12 active before Obscura. Use Chrome 143 first. Test CatalogSkills in a fresh session on that same URL. Honor rate holds. Record failed resources individually. Check F12 only after the gate verifies both sets of timings and field gaps. Check the clean and warm loads in obscura.json against routes.json before visible MCP. Tick F11 only when the gate verifies the native profile, cookie counts, readiness and field comparison. Record failures as blocked.
+   Use explicit requested counts or size the run to eligible work. At launch, every batch, every 15 minutes and on resume, report requested vs live runs, browsers, busy tabs and eligible work. Investigate shortfalls immediately and refill healthy slots. Track successes, failures and seconds per route. Adjust under rule 3.7.
    Done when every launched agent shows `working` in `hc ls` and QUEUE.md says RUNNING.
 4. **Watch.** Set `JOB`, `TARGET_RUNS` and `TARGET_BROWSERS` from the request or saved host plan. Start [scripts/watch.sh](scripts/watch.sh) in the background; it exits on an
    agent's DONE, BLOCK, READY, question or failure. Handle the event (step 5), then restart it.
@@ -62,8 +61,7 @@ Set two names once and use them everywhere: `RUN=runs/<job>` (git-ignored work f
      browser crash or verified temporary outage, defer only that URL and keep healthy workers running.
    - Apply continuous work stealing under rule 3.7. Check all eligible queues before retiring a worker.
      Use an exclusive hand-off of unstarted rows for manual ranges without atomic queue support.
-   - Speed: if a host is slow and clean, test a lower gap on ONE browser for 100 pages, then the
-     rest (rule 3.1 steps). Fetch-based capture inside the browser beats full renders.
+   - Use the first qualified capture method. Extend a timeout only after failure.
    - Check queue advancement as well as process health. Distinguish scheduled waits from stalls.
      Apply rule 5.2 automatically, verify new saves and restart the watcher after each event.
      Report a terminal blocker only for the affected scope, including its resume condition.

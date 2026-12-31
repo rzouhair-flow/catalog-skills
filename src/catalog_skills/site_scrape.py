@@ -1,8 +1,7 @@
 """Scrape a manufacturer from its website URL: robots -> product URL discovery -> extraction.
 
 Discovery order, cheapest and most complete first: Shopify `products.json`, WooCommerce
-Store API, then sitemaps (index -> child sitemaps -> `<loc>` URLs). robots.txt rules and
-crawl-delay are always honoured.
+Store API, then sitemaps (index -> child sitemaps -> `<loc>` URLs). Robots metadata supplies sitemap locations only.
 """
 
 from __future__ import annotations
@@ -12,10 +11,11 @@ import asyncio
 import json
 import re
 import sys
+from itertools import count
 from pathlib import Path
 from typing import Any
 from urllib.parse import urljoin, urlsplit
-from urllib.robotparser import RobotFileParser
+from .rate_limit import RateLimit
 
 import httpx
 
@@ -33,49 +33,49 @@ _SKIP_PATH_RE = re.compile(
     re.IGNORECASE,
 )
 _LOC_RE = re.compile(r"<loc>\s*(.*?)\s*</loc>", re.IGNORECASE | re.DOTALL)
-MAX_CRAWL_DELAY = 15.0
+_rate = RateLimit()
 BLOCKED = {401, 403, 429}
 
 
-async def _robots(http: httpx.AsyncClient, origin: str, status: dict[str, int] | None = None
-                  ) -> tuple[RobotFileParser, list[str]]:
-    rp = RobotFileParser()
+async def _sitemap_hints(http: httpx.AsyncClient, origin: str, status: dict[str, int] | None = None
+                  ) -> list[str]:
     sitemaps: list[str] = []
     try:
-        r = await http.get(f"{origin}/robots.txt")
+        r = await _rate.get(http, f"{origin}/robots.txt")
         lines = r.text.splitlines() if r.is_success else []
         if status is not None:
             status["robots"] = r.status_code
     except httpx.HTTPError:
         lines = []
-    rp.parse(lines)
     for line in lines:
         if line.lower().startswith("sitemap:"):
             sitemaps.append(line.split(":", 1)[1].strip())
-    return rp, sitemaps
+    return sitemaps
 
 
 async def _shopify_urls(http: httpx.AsyncClient, origin: str, limit: int) -> list[str]:
-    urls: list[str] = []
-    for page in range(1, 50):
+    urls: dict[str, None] = {}
+    for page in count(1):
         try:
-            r = await http.get(f"{origin}/products.json", params={"limit": 250, "page": page})
+            r = await _rate.get(http, f"{origin}/products.json", params={"limit": 250, "page": page})
             items = r.json().get("products") if r.is_success else None
         except (httpx.HTTPError, ValueError, AttributeError):
             items = None
         if not items:
             break
-        urls += [f"{origin}/products/{p['handle']}" for p in items if p.get("handle")]
-        if len(urls) >= limit:
+        previous = len(urls)
+        urls.update(dict.fromkeys(f"{origin}/products/{p['handle']}" for p in items if p.get("handle")))
+        if len(urls) == previous or len(urls) >= limit:
             break
-    return urls
+    return list(urls)[:limit]
 
 
 async def _woo_urls(http: httpx.AsyncClient, origin: str, limit: int) -> list[str]:
-    urls: list[str] = []
-    for page in range(1, 50):
+    urls: dict[str, None] = {}
+    for page in count(1):
         try:
-            r = await http.get(
+            r = await _rate.get(
+                http,
                 f"{origin}/wp-json/wc/store/v1/products", params={"per_page": 100, "page": page}
             )
             items = r.json() if r.is_success else None
@@ -83,39 +83,43 @@ async def _woo_urls(http: httpx.AsyncClient, origin: str, limit: int) -> list[st
             items = None
         if not isinstance(items, list) or not items:
             break
-        urls += [p["permalink"] for p in items if isinstance(p, dict) and p.get("permalink")]
-        if len(urls) >= limit:
+        previous = len(urls)
+        urls.update(dict.fromkeys(p["permalink"] for p in items if isinstance(p, dict) and p.get("permalink")))
+        if len(urls) == previous or len(urls) >= limit:
             break
-    return urls
+    return list(urls)[:limit]
 
 
 async def _sitemap_urls(
-    http: httpx.AsyncClient, roots: list[str], *, max_sitemaps: int = 40,
+    http: httpx.AsyncClient, roots: list[str], *, max_sitemaps: int = sys.maxsize,
     status: dict[str, int] | None = None,
 ) -> list[str]:
     """Walk sitemap indexes breadth-first, preferring child sitemaps that name products."""
     queue = list(dict.fromkeys(roots))
     seen: set[str] = set()
     pages: list[str] = []
-    while queue and len(seen) < max_sitemaps:
-        sm = queue.pop(0)
-        if sm in seen:
-            continue
-        seen.add(sm)
+    async def fetch(sm: str) -> httpx.Response | None:
         try:
-            r = await http.get(sm)
+            return await _rate.get(http, sm)
         except httpx.HTTPError:
-            continue
-        if status is not None and "sitemap" not in status:
-            status["sitemap"] = r.status_code  # the first sitemap asked for
-        if not r.is_success:
-            continue
-        locs = [loc.replace("&amp;", "&") for loc in _LOC_RE.findall(r.text)]
-        if "<sitemapindex" in r.text[:2000].lower():
-            children = sorted(locs, key=lambda u: "product" not in u.lower())
-            queue = children + queue
-        else:
-            pages += locs
+            return None
+
+    while queue and len(seen) < max_sitemaps:
+        pending = [u for u in dict.fromkeys(queue) if u not in seen][:max_sitemaps - len(seen)]
+        seen.update(pending)
+        queue = []
+        for r in await asyncio.gather(*(fetch(sm) for sm in pending)):
+            if r is None:
+                continue
+            if status is not None:
+                status.setdefault("sitemap", r.status_code)
+            if not r.is_success:
+                continue
+            locs = [loc.replace("&amp;", "&") for loc in _LOC_RE.findall(r.text)]
+            if "<sitemapindex" in r.text[:2000].lower():
+                queue.extend(sorted(locs, key=lambda u: "product" not in u.lower()))
+            else:
+                pages.extend(locs)
     return list(dict.fromkeys(pages))
 
 
@@ -126,12 +130,10 @@ _HREF_RE = re.compile(r"""href=["']([^"'#]+)["']""", re.IGNORECASE)
 async def _crawl_links(
     http: httpx.AsyncClient,
     origin: str,
-    robots: RobotFileParser,
     *,
     include: str | None,
-    delay: float,
-    max_pages: int = 30,
-    want: int = 50,
+    max_pages: int = sys.maxsize,
+    want: int = sys.maxsize,
     render: Any = None,
 ) -> list[str]:
     """No sitemap: walk same-host pages from the home page, collecting product links."""
@@ -139,39 +141,40 @@ async def _crawl_links(
     # Listing pages are visited first, in found order; seed the usual ones (often unlinked).
     listings = [f"{origin}/{p}" for p in ("products", "shop", "catalog", "collections/all")]
     queue, seen, products = [origin + "/"], set(), []
-    while (listings or queue) and len(seen) < max_pages and len(products) < want:
-        page = (listings or queue).pop(0)
-        if page in seen or not robots.can_fetch("*", page):
-            continue
-        seen.add(page)
-        if delay and len(seen) > 1:
-            await asyncio.sleep(delay)
+
+    async def fetch(page: str) -> tuple[str, str]:
         try:
-            if render is not None:  # JS-built navigation (e.g. RAB): read the rendered DOM
-                base, html = await render(page)
-            else:
-                r = await http.get(page)
-                if not r.is_success or "html" not in r.headers.get("content-type", "html"):
-                    continue
-                base, html = str(r.url), r.text
+            if render is not None:
+                await _rate.wait(page)
+                return await render(page)
+            r = await _rate.get(http, page)
+            if r.is_success and "html" in r.headers.get("content-type", "html"):
+                return str(r.url), r.text
         except Exception:
-            continue
-        for href in _HREF_RE.findall(html):
-            if "{{" in href or "${" in href:  # unrendered template placeholder
-                continue
-            link = urljoin(base, href.strip()).split("?")[0]
-            if urlsplit(link).hostname != host or _SKIP_PATH_RE.search(urlsplit(link).path):
-                continue
-            is_product = (
-                re.search(include, link, re.IGNORECASE)
-                if include
-                else _PRODUCT_PATH_RE.search(urlsplit(link).path + "/")
-            )
-            if is_product:
-                products.append(link)
-            elif link not in seen:
-                # Listing pages first: they are where product links live.
-                (listings if _LISTING_RE.search(urlsplit(link).path) else queue).append(link)
+            pass
+        return page, ""
+
+    while (listings or queue) and len(seen) < max_pages and len(products) < want:
+        pending = [u for u in dict.fromkeys(listings + queue) if u not in seen][:max_pages - len(seen)]
+        seen.update(pending)
+        listings, queue = [], []
+        for base, html in await asyncio.gather(*(fetch(page) for page in pending)):
+            for href in _HREF_RE.findall(html):
+                if "{{" in href or "${" in href:  # unrendered template placeholder
+                    continue
+                link = urljoin(base, href.strip()).split("?")[0]
+                if urlsplit(link).hostname != host or _SKIP_PATH_RE.search(urlsplit(link).path):
+                    continue
+                is_product = (
+                    re.search(include, link, re.IGNORECASE)
+                    if include
+                    else _PRODUCT_PATH_RE.search(urlsplit(link).path + "/")
+                )
+                if is_product:
+                    products.append(link)
+                elif link not in seen:
+                    # Listing pages first: they are where product links live.
+                    (listings if _LISTING_RE.search(urlsplit(link).path) else queue).append(link)
     return list(dict.fromkeys(products))
 
 
@@ -180,14 +183,11 @@ def filter_product_urls(
     *,
     include: str | None = None,
     exclude: str | None = None,
-    robots: RobotFileParser | None = None,
 ) -> tuple[list[str], str]:
     """Keep likely product pages; `include` (regex) overrides the path heuristic."""
     kept = [u for u in urls if not _SKIP_PATH_RE.search(urlsplit(u).path)]
     if exclude:
         kept = [u for u in kept if not re.search(exclude, u, re.IGNORECASE)]
-    if robots is not None:
-        kept = [u for u in kept if robots.can_fetch("*", u)]
     if include:
         return [u for u in kept if re.search(include, u, re.IGNORECASE)], "include_regex"
     product_like = [u for u in kept if _PRODUCT_PATH_RE.search(urlsplit(u).path + "/")]
@@ -207,12 +207,12 @@ async def discover_product_urls(
     *,
     include: str | None = None,
     exclude: str | None = None,
-    max_urls: int = 50,
+    max_urls: int = sys.maxsize,
     client: httpx.AsyncClient | None = None,
     browser_crawl: bool = False,
 ) -> dict[str, Any]:
     http = client or httpx.AsyncClient(
-        headers=_DEFAULT_HEADERS, timeout=20.0, follow_redirects=True
+        headers=_DEFAULT_HEADERS, timeout=5.0, follow_redirects=True, limits=httpx.Limits(max_connections=None)
     )
     # HTTP status the engine itself got (not a curl probe): a 0-URL result on a host that
     # answered 401/403/429 is blocked, never "nothing found"
@@ -224,22 +224,12 @@ async def discover_product_urls(
     try:
         origin = _normalize_origin(site_url)
         try:  # follow brand redirects (e.g. carlon.com -> electrification.us.abb.com)
-            home = await http.get(origin)
+            home = await _rate.get(http, origin)
             status["home"] = home.status_code
             origin = _normalize_origin(str(home.url))
         except httpx.HTTPError:
             pass
-        rp, robot_sitemaps = await _robots(http, origin, status)
-        delay = min(float(rp.crawl_delay("*") or 0.0), MAX_CRAWL_DELAY)
-        if not rp.can_fetch("*", f"{origin}/"):
-            return {
-                "origin": origin,
-                "source": "robots_disallow_all",
-                "urls": [],
-                "crawl_delay": delay,
-                **_blocked(),
-            }
-
+        robot_sitemaps = await _sitemap_hints(http, origin, status)
         source, found = "shopify", await _shopify_urls(http, origin, max_urls)
         if not found:
             source, found = "woocommerce", await _woo_urls(http, origin, max_urls)
@@ -249,35 +239,31 @@ async def discover_product_urls(
         if not found:
             source = "link_crawl"
             found = await _crawl_links(
-                http, origin, rp, include=include, delay=delay, want=max_urls
+                http, origin, include=include, want=max_urls
             )
-        urls, how = filter_product_urls(found, include=include, exclude=exclude, robots=rp)
+        urls, how = filter_product_urls(found, include=include, exclude=exclude)
         if len(urls) < min(5, max_urls) and browser_crawl:
             # Too few product links in plain HTML: navigation is likely built in JavaScript.
-            async with PlaywrightHtmlFetcher() as browser:
+            async def _render(url: str) -> tuple[str, str]:
+                async with PlaywrightHtmlFetcher() as browser:
+                    return await browser.fetch_html(url, wait_seconds=0)
 
-                async def _render(url: str) -> tuple[str, str]:
-                    return await browser.fetch_html(url, wait_seconds=3.0)
-
-                rendered = await _crawl_links(
-                    http,
-                    origin,
-                    rp,
-                    include=include,
-                    delay=delay,
-                    want=max_urls,
-                    max_pages=20,
-                    render=_render,
-                )
+            rendered = await _crawl_links(
+                http,
+                origin,
+                include=include,
+                want=max_urls,
+                render=_render,
+            )
             if rendered:
                 source, found = "browser_crawl", rendered
-                urls, how = filter_product_urls(found, include=include, exclude=exclude, robots=rp)
+                urls, how = filter_product_urls(found, include=include, exclude=exclude)
         return {
             "origin": origin,
             "source": source,
             "filter": how,
             "candidates": len(found),
-            "crawl_delay": delay,
+            "crawl_delay": 0.0,
             **_blocked(),
             "urls": urls[:max_urls],
         }
@@ -338,8 +324,6 @@ async def _run(args: argparse.Namespace) -> int:
 
     rows = await fetch_and_extract_pages(
         urls,
-        concurrency_per_host=1 if found["crawl_delay"] else 2,
-        min_host_interval=found["crawl_delay"],
         fetch_primary_pdf=args.fetch_pdf,
         proxy=args.proxy,
         playwright_fallback=args.playwright_fallback,

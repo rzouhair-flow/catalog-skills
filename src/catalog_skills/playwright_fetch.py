@@ -144,7 +144,7 @@ class PlaywrightMcpFetcher:
         *,
         proxy: str | None = None,
         browser: str = "chrome",
-        timeout_seconds: float = 35.0,
+        timeout_seconds: float = 15.0,
         headed: bool = False,
         user_data_dir: Path | None = None,
         challenge_wait_seconds: float = 0.0,
@@ -189,7 +189,7 @@ class PlaywrightMcpFetcher:
         await self._stack.aclose()
         self._session = None
 
-    async def fetch_html(self, url: str, *, wait_seconds: float = 2.0) -> tuple[str, str]:
+    async def fetch_html(self, url: str, *, wait_seconds: float = 0.0) -> tuple[str, str]:
         """Navigate to `url` and return `(final_url, rendered_html)`."""
         if self._session is None:
             raise RuntimeError("PlaywrightMcpFetcher must be entered with 'async with'")
@@ -232,7 +232,7 @@ class DirectPlaywrightFetcher:
         self,
         *,
         proxy: str | None = None,
-        timeout_seconds: float = 25.0,
+        timeout_seconds: float = 15.0,
         block_heavy_assets: bool = True,
     ) -> None:
         self.proxy = normalize_proxy_url(proxy)
@@ -284,17 +284,26 @@ class DirectPlaywrightFetcher:
         self._pw = None
         self._pw_cm = None
 
-    async def fetch_html(self, url: str, *, wait_seconds: float = 2.0) -> tuple[str, str]:
+    async def fetch_html(self, url: str, *, wait_seconds: float = 0.0) -> tuple[str, str]:
         """Navigate a fresh page to `url` and return `(final_url, rendered_html)`."""
         if self._context is None:
             raise RuntimeError("DirectPlaywrightFetcher must be entered with 'async with'")
         page = await self._context.new_page()
         try:
-            nav_ms = int(self.timeout_seconds * 1000)
-            await asyncio.wait_for(
-                page.goto(url, wait_until="domcontentloaded", timeout=nav_ms),
-                timeout=self.timeout_seconds + 2.0,
-            )
+            async def navigate(timeout: float):
+                return await asyncio.wait_for(
+                    page.goto(url, wait_until="domcontentloaded", timeout=int(timeout * 1000)),
+                    timeout=timeout + 1.0,
+                )
+
+            try:
+                response = await navigate(min(5.0, self.timeout_seconds))
+            except Exception as exc:
+                if type(exc).__name__ != "TimeoutError" or self.timeout_seconds <= 5:
+                    raise
+                response = await navigate(self.timeout_seconds)
+            if response is not None and (response.status == 429 or "retry-after" in response.headers):
+                raise RuntimeError("Browser rate limit or Retry-After")
             if wait_seconds > 0:
                 await asyncio.sleep(wait_seconds)
             html = await asyncio.wait_for(page.content(), timeout=min(15.0, self.timeout_seconds))
@@ -312,7 +321,7 @@ class PlaywrightHtmlFetcher:
         *,
         proxy: str | None = None,
         browser: str = "chrome",
-        timeout_seconds: float = 35.0,
+        timeout_seconds: float = 15.0,
         backend: str = "auto",
         runtime: RuntimeProfile | None = None,
     ) -> None:
@@ -356,7 +365,7 @@ class PlaywrightHtmlFetcher:
         """Expose underlying MCP session when running in `playwright_mcp` mode."""
         return getattr(self._impl, "_session", None)
 
-    async def fetch_html(self, url: str, *, wait_seconds: float = 2.0) -> tuple[str, str]:
+    async def fetch_html(self, url: str, *, wait_seconds: float = 0.0) -> tuple[str, str]:
         if self._impl is None:
             raise RuntimeError("PlaywrightHtmlFetcher must be entered with 'async with'")
         return await self._impl.fetch_html(url, wait_seconds=wait_seconds)
@@ -366,7 +375,7 @@ def fallback_browser(
     profile_root: Path | None = None, *, use_proxy: bool = False,
 ) -> PlaywrightHtmlFetcher | PlaywrightMcpFetcher:
     """Browser for pages a site refuses to plain HTTP. In a harness: a visible Chrome with a
-    kept profile that waits out challenges (the scraper's headed fallback). Elsewhere, or with
+    separate browser profile (the scraper's headed fallback). Elsewhere, or with
     CATALOG_HEADED_FALLBACK=0: the default headless fetcher.
     Profile dir: CATALOG_BROWSER_PROFILE. Ladder rung 3 only (use_proxy=True or
     CATALOG_BROWSER_PROXY=1): the user's proxy (resolve_proxy) routes that visible browser."""
@@ -382,5 +391,5 @@ def fallback_browser(
         return PlaywrightMcpFetcher(headed=True, user_data_dir=Path(profile),
                                     proxy=resolve_proxy()[0] if use_proxy or os.environ.get(
                                         "CATALOG_BROWSER_PROXY") == "1" else None,
-                                    challenge_wait_seconds=60.0, timeout_seconds=90.0)
+                                    challenge_wait_seconds=0.0, timeout_seconds=15.0)
     return PlaywrightHtmlFetcher(runtime=runtime)

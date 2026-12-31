@@ -16,10 +16,8 @@ Progress and result files follow `_shared/rules.md` 5.9 (common format).
 
 ## Browser
 - Use the host's qualified method under rule 3.2. For visible checks use your own isolated browser on PROXY.
-- Pace: rules 3.1, 3.6, 3.9 (start 2 s between page loads across your tabs; tabs earned up to 6; adjust only on
-  the site's own signals). Batch capture per `_tools/browser-capture.md`; prefer fetch-based capture in the page
-  when it returns the same HTML.
-- Bot check: wait up to 60 s. Captcha or block that stays: stop, reply `BLOCK <status> Retry-After=<header value or none> <what you saw>` (rule 3.12). Never solve, never switch proxy.
+- Start eligible loads together with zero default gap. See `_tools/browser-capture.md`.
+- Honor 429 and Retry-After. Record a challenge for the affected resource and continue independent work.
 
 ## Split mode (when the URL list is large)
 Before 06 capture write the final ordered list to `02_discover/output/<JOB>-ref-urls.txt` (one URL per line), save

@@ -1,8 +1,7 @@
 ---
 name: catalog-scrape
 description: >-
-  Scrape a manufacturer starting from nothing but its website URL: honour
-  robots.txt, discover product pages (Shopify, WooCommerce, sitemaps), extract
+  Scrape a manufacturer starting from nothing but its website URL: discover product pages (Shopify, WooCommerce, sitemaps), extract
   SKU, name, images, spec sheets and specs, then classify ETIM with cheap
   subagents. Use when asked to "scrape X", "get X's products", or given a
   manufacturer website. No Proflowsion queue needed.
@@ -38,7 +37,7 @@ Before starting, write a checklist for every step and substep in runs/<slug>/tod
    - Brand hosted on a parent site: use `--include` with the observed brand path.
    - `filter: all_pages` means no product-looking paths were found: inspect
      `sample` and pass an `--include` regex that matches product URLs.
-   - `robots_disallow_all` or `urls_found: 0` (exit 2): diagnose using `_templates/manufacturer/02_discover`.
+   - `urls_found: 0` (exit 2): diagnose using `_templates/manufacturer/02_discover`.
      Apply rules 3.3 and 5.2 to the affected scope. Repair the input or use a permitted method, then rerun. Continue independent work during recovery.
    - Use the full filtered inventory for sampling.
 2. **Pilot** 10% of unique product URLs rounded up, maximum 200, then check the summary:
@@ -52,8 +51,7 @@ Before starting, write a checklist for every step and substep in runs/<slug>/tod
    - Follow [rules 3.2 and 3.7](../../../_shared/rules.md#3-site-access). Test direct HTTP including embedded JSON,
      questionnaire-approved proxy HTTP, Obscura, then visible Playwright MCP on the same products.
      Use direct and approved proxies together for parallelism. Respect denials and CAPTCHA under rule 3.3.
-3. **Scale**: same command with a larger `--max-products`. robots.txt
-   crawl-delay is honoured up to an engine cap of 15 s; a higher delay: open decision D4.
+3. **Scale**: same command with a larger `--max-products`. Use zero start gap and share 429 and Retry-After per host.
 4. **ETIM** (optional), no OpenRouter needed in a harness:
    ```sh
    uv run python .agents/skills/etim-classify/scripts/shortlist.py \

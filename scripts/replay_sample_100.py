@@ -145,13 +145,13 @@ async def _run_extract(args: argparse.Namespace) -> int:
     store = RunStore(args.run_dir)
     started = perf_counter()
 
-    probes: dict[str, Any] = {}
+    seeds: dict[str, str] = {}
     urls: list[str] = []
     meta_by_url: dict[str, dict[str, Any]] = {}
     for mfr in blind.get("manufacturers") or []:
         seed = mfr.get("discovery_seed_url")
         if args.probe and seed:
-            probes[mfr["slug"]] = await probe_free_platform(seed, proxy=args.proxy)
+            seeds[mfr["slug"]] = seed
         for p in mfr.get("products") or []:
             u = str(p["product_url"])
             urls.append(u)
@@ -162,8 +162,11 @@ async def _run_extract(args: argparse.Namespace) -> int:
                 "source_product_id": p.get("source_product_id"),
             }
 
-    if probes:
-        store.save_json("probes.json", probes)
+    if seeds:
+        results = await asyncio.gather(*(
+            probe_free_platform(seed, proxy=args.proxy) for seed in seeds.values()
+        ))
+        store.save_json("probes.json", dict(zip(seeds, results, strict=True)))
 
     mem = (
         None
@@ -463,7 +466,9 @@ async def _run_etim(args: argparse.Namespace) -> int:
             if args.escalate_model
             else None
         )
-        sem = asyncio.Semaphore(args.concurrency)
+        if args.concurrency is not None and args.concurrency < 1:
+            raise ValueError("Concurrency must be positive")
+        sem = asyncio.Semaphore(args.concurrency) if args.concurrency else contextlib.nullcontext()
 
         async def one(chunk: list[dict[str, Any]]) -> dict[str, Any]:
             sub_unit = {**unit, "clusters": chunk}
@@ -525,7 +530,7 @@ def main(argv: list[str] | None = None) -> int:
     p_ext = sub.add_parser("extract", help="Run 0-token HTTP probe + page/PDF extraction")
     p_ext.add_argument("--blind-inputs", type=Path, required=True)
     p_ext.add_argument("--run-dir", type=Path, required=True)
-    p_ext.add_argument("--concurrency", type=int, default=8)
+    p_ext.add_argument("--concurrency", type=int)
     p_ext.add_argument("--fetch-pdf", action="store_true")
     p_ext.add_argument("--pdf-excerpt-chars", type=int, default=700)
     p_ext.add_argument("--probe", action="store_true")
@@ -533,7 +538,7 @@ def main(argv: list[str] | None = None) -> int:
         "--proxy", default=None, help="Proxy URL or host:port:user:pass (or CATALOG_HTTP_PROXY)"
     )
     p_ext.add_argument("--playwright-fallback", action="store_true")
-    p_ext.add_argument("--max-playwright", type=int, default=25)
+    p_ext.add_argument("--max-playwright", type=int)
     p_ext.add_argument("--domain-memory", type=Path, default=None)
     p_ext.add_argument("--no-domain-memory", action="store_true")
     p_ext.add_argument(
@@ -561,7 +566,7 @@ def main(argv: list[str] | None = None) -> int:
     p_etim.add_argument("--escalate-model", default="anthropic/claude-sonnet-4.6")
     p_etim.add_argument("--escalate-below", type=float, default=0.85)
     p_etim.add_argument("--chunk-size", type=int, default=10)
-    p_etim.add_argument("--concurrency", type=int, default=4)
+    p_etim.add_argument("--concurrency", type=int)
 
     p_pset = sub.add_parser("proxy-set", help="Save a gitignored local proxy entry (0600)")
     p_pset.add_argument("proxy", help="Proxy URL or host:port:user:pass")

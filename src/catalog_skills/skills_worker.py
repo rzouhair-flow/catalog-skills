@@ -5,7 +5,7 @@ Polls Catalog's existing `/example/taxonomy/tasks/*` and `/example/inventory/tas
 - `etim-mapping`
 - `etim-sheets`
 - `catalog-audit` (live page fetch using server-mode browser/egress profile)
-- `catalog-gather` (0 LLM tokens, enforces < 8 live runs & skips paid stages)
+- `catalog-gather` (0 LLM tokens, skips paid stages)
 - `recon` jobs are released cleanly with `escalate_to_harness` so an interactive harness
   (Claude/Codex/AGY with Playwright MCP) handles one-time site onboarding.
 """
@@ -441,7 +441,6 @@ class SkillsWorker:
             urls = [str(s["url"]) for s in sample if isinstance(s, dict) and s.get("url")]
             pages = await fetch_and_extract_pages(
                 urls,
-                concurrency=4,
                 fetch_primary_pdf=False,
                 proxy=self.proxy,
                 playwright_fallback=self.playwright_fallback,
@@ -518,19 +517,18 @@ class SkillsWorker:
                 elapsed_s=perf_counter() - started,
             )
 
-    async def run_catalog_gather_cycle(self, *, max_runs: int = 4) -> WorkerJobReport:
-        """Deterministic 0-token gather cycle enforcing the < 8 live run cap."""
+    async def run_catalog_gather_cycle(self, *, max_runs: int | None = None) -> WorkerJobReport:
+        """Deterministic 0-token gather cycle."""
         started = perf_counter()
         pipeline = await self.client.get_pipeline(blocked_only=True)
         runs = await self.client.list_runs(limit=100)
         plan = plan_free_gather(pipeline, runs, max_runs=max_runs)
-        triggered = 0
-        for item in plan["selected"]:
-            if not self.dry_run:
-                await self.client.start_gather(
-                    item["slug"], mode="full", stages=item["stages"]
-                )
-            triggered += 1
+        triggered = len(plan["selected"])
+        if not self.dry_run:
+            await asyncio.gather(*(
+                self.client.start_gather(item["slug"], mode="full", stages=item["stages"])
+                for item in plan["selected"]
+            ))
         return WorkerJobReport(
             queue="catalog",
             skill="catalog-gather",
@@ -557,36 +555,37 @@ class SkillsWorker:
 
         with tempfile.TemporaryDirectory(dir=tmp_root, prefix="worker-") as tmp_dir:
             store = RunStore(Path(tmp_dir))
+
+            async def run_queue(q: str) -> WorkerJobReport | None:
+                try:
+                    if q == "etim":
+                        return await self.process_one_etim(store)
+                    if q == "audit":
+                        return await self.process_one_catalog_audit(store)
+                    if q == "gather":
+                        return await self.run_catalog_gather_cycle()
+                except Exception as exc:
+                    return WorkerJobReport(
+                        queue=q, skill=q, item_id="error", status="error",
+                        error=f"{type(exc).__name__}: {exc}",
+                    )
+                return None
+
             while not self._stop_event.is_set():
                 did_work = False
-                for q in queues:
-                    if self._stop_event.is_set():
+                pending = list(dict.fromkeys(queues))
+                while pending and not self._stop_event.is_set():
+                    room = len(pending) if max_jobs is None else max_jobs - len(reports)
+                    if room <= 0:
                         break
-                    if max_jobs is not None and len(reports) >= max_jobs:
-                        self._stop_event.set()
-                        break
-                    report: WorkerJobReport | None = None
-                    try:
-                        if q == "etim":
-                            report = await self.process_one_etim(store)
-                        elif q == "audit":
-                            report = await self.process_one_catalog_audit(store)
-                        elif q == "gather":
-                            report = await self.run_catalog_gather_cycle()
-                    except Exception as exc:
-                        report = WorkerJobReport(
-                            queue=q,
-                            skill=q,
-                            item_id="error",
-                            status="error",
-                            error=f"{type(exc).__name__}: {exc}",
-                        )
-                    if report is not None:
-                        did_work = report.status != "error"
-                        reports.append(report)
-                        print(json.dumps(report.to_dict(), ensure_ascii=False), flush=True)
-                        if report.status != "error":
-                            backoff = max(0.1, poll_seconds)
+                    wave, pending = pending[:room], pending[room:]
+                    for report in await asyncio.gather(*(run_queue(q) for q in wave)):
+                        if report is not None:
+                            did_work |= report.status != "error"
+                            reports.append(report)
+                            print(json.dumps(report.to_dict(), ensure_ascii=False), flush=True)
+                            if report.status != "error":
+                                backoff = max(0.1, poll_seconds)
                 if once or (max_jobs is not None and len(reports) >= max_jobs):
                     break
                 if not did_work:

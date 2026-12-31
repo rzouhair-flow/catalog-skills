@@ -19,7 +19,6 @@ import httpx
 from bs4 import BeautifulSoup, Tag
 
 from .domain_memory import (
-    DEFAULT_CACHE_DIR,
     DomainMemory,
     detect_js_shell,
     discover_embedded_product_api,
@@ -28,6 +27,7 @@ from .domain_memory import (
     resolve_proxy,
 )
 from .playwright_fetch import PlaywrightHtmlFetcher, PlaywrightMcpFetcher, redact_proxy_url
+from .rate_limit import RateLimit
 from .runtime_env import RuntimeProfile, detect_runtime
 from .spec_values import is_store_field
 
@@ -40,7 +40,6 @@ FREE_STAGES = frozenset({
     "etim_apply",
 })
 PAID_STAGES = frozenset({"image_recapture", "recon", "scrape"})
-MAX_LIVE_RUNS = 8
 _ACTIVE_RUN_STATUSES = frozenset({"queued", "running"})
 _PDF_HINT_RE = re.compile(
     r"\.pdf(?:$|[?#])|spec[\s_-]*sheet|datasheet|data[\s_-]*sheet|submittal|cut[\s_-]*sheet|bulletin",
@@ -88,7 +87,7 @@ _SKU_LABEL_RE = re.compile(
     r"order(?:ing)?\s*(?:code|number)|mpn|mfr\.?\s*part\s*#?|product\s*(?:code|id|number))$",
     re.IGNORECASE,
 )
-_BLOCK_STATUSES = frozenset({401, 403, 406, 429, 503})
+_BLOCK_STATUSES = frozenset({406, 503})
 _SELF_LABELLED_RE = re.compile(r"^([^:]{1,60}):\s+(\S.*)$")
 _NAV_CLASS_RE = re.compile(
     r"menu|nav|dropdown|mega|header|footer|sidebar|cart|modal|chat|cookie|breadcrumb",
@@ -950,7 +949,8 @@ def extract_compact_page_evidence(
         (
             c
             for c in h1_candidates
-            if c and not c.endswith(":") and not _WIDGET_H1_RE.match(c) and not _TEMPLATE_EXPR_RE.search(c)
+            if c and not c.endswith(":")
+            and not _WIDGET_H1_RE.match(c) and not _TEMPLATE_EXPR_RE.search(c)
         ),
         "",
     )
@@ -1478,6 +1478,7 @@ async def _enrich_from_discovered_api(
     api_info: dict[str, Any],
     evidence: dict[str, Any],
     http: httpx.AsyncClient,
+    rate: RateLimit,
 ) -> bool:
     """Enrich an SSR shell page via a dynamically discovered public product JSON API."""
     if api_info.get("kind") != "signify_product_search":
@@ -1491,8 +1492,8 @@ async def _enrich_from_discovered_api(
     if not item_code:
         return False
     try:
-        resp = await http.get(
-            endpoint,
+        resp = await rate.get(
+            http, endpoint,
             params={str(api_info.get("query_param") or "filters"): f"sku:{item_code}"},
         )
         if not resp.is_success:
@@ -1587,16 +1588,16 @@ def _is_thin_or_blocked_html(evidence: dict[str, Any]) -> bool:
 async def fetch_and_extract_pages(
     urls: list[str],
     *,
-    concurrency: int = 6,
-    concurrency_per_host: int = 2,
+    concurrency: int | None = None,
+    concurrency_per_host: int | None = None,
     min_host_interval: float = 0.0,
     fetch_primary_pdf: bool = False,
     pdf_excerpt_chars: int = 700,
-    timeout: float = 25.0,
+    timeout: float = 5.0,
     proxy: str | None = None,
     playwright_fallback: bool = False,
-    max_playwright_pages: int = 25,
-    playwright_wait_seconds: float = 2.5,
+    max_playwright_pages: int | None = None,
+    playwright_wait_seconds: float = 0.0,
     domain_memory: DomainMemory | None = None,
     reprobe_domains: bool = False,
     runtime: RuntimeProfile | None = None,
@@ -1605,6 +1606,8 @@ async def fetch_and_extract_pages(
     headed_fallback: bool | None = None,
 ) -> list[dict[str, Any]]:
     """Fetch and extract product URLs with persistent per-domain discovery & transport memory."""
+    if any(n is not None and n < 1 for n in (concurrency, concurrency_per_host)):
+        raise ValueError("Concurrency must be positive")
     active_runtime = runtime or detect_runtime(
         browser_backend=None if browser_backend == "auto" else browser_backend
     )
@@ -1612,12 +1615,14 @@ async def fetch_and_extract_pages(
     owns_client = client is None
     http = client or httpx.AsyncClient(
         headers=_DEFAULT_HEADERS,
+        limits=httpx.Limits(max_connections=None),
         timeout=timeout,
         follow_redirects=True,
     )
     proxy_http = (
         httpx.AsyncClient(
             headers=_DEFAULT_HEADERS,
+            limits=httpx.Limits(max_connections=None),
             timeout=timeout,
             follow_redirects=True,
             proxy=resolved_proxy,
@@ -1625,19 +1630,26 @@ async def fetch_and_extract_pages(
         if resolved_proxy and client is None
         else None
     )
-    sem = asyncio.Semaphore(max(1, concurrency))
+    rate = RateLimit()
+    sem = asyncio.Semaphore(concurrency) if concurrency is not None else contextlib.nullcontext()
     host_sems: dict[str, asyncio.Semaphore] = {}
+
+    def host_slot(url: str):
+        if concurrency_per_host is None:
+            return contextlib.nullcontext()
+        host = urlsplit(url).hostname or ""
+        return host_sems.setdefault(host, asyncio.Semaphore(concurrency_per_host))
     host_last: dict[str, float] = {}
 
-    async def _respect_crawl_delay(host: str) -> None:
-        """robots.txt crawl-delay: space requests to one host (caller holds its semaphore)."""
+    async def _respect_interval(host: str) -> None:
+        """Apply only an explicitly requested interval."""
         if min_host_interval <= 0:
             return
         loop = asyncio.get_running_loop()
         wait = host_last.get(host, 0.0) + min_host_interval - loop.time()
+        host_last[host] = loop.time() + max(0.0, wait)
         if wait > 0:
             await asyncio.sleep(wait)
-        host_last[host] = loop.time()
     pdf_cache: dict[str, str] = {}
 
     async def _fetch_pdf_text(spec_url: str, *, prefer_proxy: bool = False) -> str:
@@ -1653,7 +1665,9 @@ async def fetch_and_extract_pages(
             order = [c for c in (http, proxy_http) if c is not None]
         for active_client in order:
             try:
-                pdf_resp = await active_client.get(spec_url)
+                pdf_resp = await rate.get(active_client, spec_url)
+                if pdf_resp.status_code == 429:
+                    break
                 ct = (pdf_resp.headers.get("content-type") or "").lower()
                 is_pdf = "pdf" in ct or pdf_resp.content[:5] == b"%PDF-"
                 if pdf_resp.is_success and is_pdf:
@@ -1726,16 +1740,15 @@ async def fetch_and_extract_pages(
     ) -> tuple[httpx.Response | None, str, str | None, int | None, int | None]:
         """Fetch URL via direct/proxy HTTP and return response, transport, and statuses."""
         host = (urlsplit(url).hostname or "").lower()
-        hsem = host_sems.setdefault(host, asyncio.Semaphore(max(1, concurrency_per_host)))
-        async with sem, hsem:
-            await _respect_crawl_delay(host)
+        async with host_slot(url), sem:
+            await _respect_interval(host)
             direct_st: int | None = None
             proxy_st: int | None = None
             last_error: str | None = None
 
             if use_proxy_first and proxy_http is not None:
                 try:
-                    p_resp = await proxy_http.get(url)
+                    p_resp = await rate.get(proxy_http, url)
                     proxy_st = p_resp.status_code
                     return p_resp, "proxy_http", None, None, proxy_st
                 except httpx.HTTPError as exc:
@@ -1745,15 +1758,15 @@ async def fetch_and_extract_pages(
             resp: httpx.Response | None = None
             transport = "direct_http"
             try:
-                resp = await http.get(url)
+                resp = await rate.get(http, url)
                 direct_st = resp.status_code
             except httpx.HTTPError as exc:
                 last_error = str(exc)
 
-            needs_proxy = resp is None or resp.status_code in {401, 403, 406, 429, 503}
+            needs_proxy = resp is None or resp.status_code in {406, 503}
             if needs_proxy and proxy_http is not None:
                 try:
-                    p_resp = await proxy_http.get(url)
+                    p_resp = await rate.get(proxy_http, url)
                     proxy_st = p_resp.status_code
                     if resp is None or p_resp.is_success:
                         resp = p_resp
@@ -1788,8 +1801,7 @@ async def fetch_and_extract_pages(
 
     results: list[dict[str, Any] | None] = [None] * len(urls)
     pw_used = 0
-    pw_fetcher: PlaywrightHtmlFetcher | None = None
-    # Last resort for 401/403/Cloudflare, harness only: a visible local Chrome with a kept
+    # Last resort for 401/403/Cloudflare, harness only: a visible local Chrome with an isolated
     # profile. Never on a server. Opt out with CATALOG_HEADED_FALLBACK=0.
     headed_ok = (
         playwright_fallback
@@ -1801,64 +1813,31 @@ async def fetch_and_extract_pages(
             else os.environ.get("CATALOG_HEADED_FALLBACK", "1") != "0"
         )
     )
-    headed_fetcher: PlaywrightMcpFetcher | None = None
-    profile_root = DEFAULT_CACHE_DIR  # never next to the tracked domain memory in _shared/
-    pw_lock = asyncio.Lock()
-
-    async def _ensure_playwright() -> PlaywrightHtmlFetcher | None:
-        nonlocal pw_fetcher
-        if (
-            not playwright_fallback
-            or pw_used >= max_playwright_pages
-            or active_runtime.browser_backend == "none"
-        ):
-            return None
-        if pw_fetcher is None:
-            fetcher = PlaywrightHtmlFetcher(
-                proxy=resolved_proxy,
-                timeout_seconds=22.0,
-                backend=active_runtime.browser_backend,
-                runtime=active_runtime,
-            )
-            await asyncio.wait_for(fetcher.__aenter__(), timeout=25.0)
-            pw_fetcher = fetcher
-        return pw_fetcher
-
-    async def _ensure_headed() -> PlaywrightMcpFetcher | None:
-        nonlocal headed_fetcher
-        if not headed_ok:
-            return None
-        if headed_fetcher is None:
-            fetcher = PlaywrightMcpFetcher(
-                headed=True,
-                user_data_dir=profile_root / "browser-profile",
-                challenge_wait_seconds=60.0,
-                timeout_seconds=90.0,
-            )
-            await asyncio.wait_for(fetcher.__aenter__(), timeout=60.0)
-            headed_fetcher = fetcher
-        return headed_fetcher
+    def can_render() -> bool:
+        return max_playwright_pages is None or pw_used < max_playwright_pages
 
     async def _render_with_playwright(
         url: str, *, prefer_proxy: bool = False, headed: bool = False
     ) -> tuple[dict[str, Any] | None, str | None, str]:
         nonlocal pw_used
-        async with pw_lock:
-            try:
-                pw = await (_ensure_headed() if headed else _ensure_playwright())
-            except Exception as exc:
-                return None, f"playwright_init: {exc}", ""
-            if pw is None:
-                return None, "playwright_unavailable_or_capped", ""
-            if not headed:  # headed renders are rare last resorts; keep the headless budget
-                pw_used += 1
-            try:
-                final_url, html = await asyncio.wait_for(
-                    pw.fetch_html(url, wait_seconds=playwright_wait_seconds),
-                    timeout=100.0 if headed else 28.0,
+        if not can_render() or (not headed and active_runtime.browser_backend == "none"):
+            return None, "playwright_unavailable_or_capped", ""
+        pw_used += 1
+        # A fresh context per URL avoids concurrent navigation on the same MCP tab.
+        try:
+            async with host_slot(url), sem:
+                await rate.wait(url)
+                browser = (
+                    PlaywrightMcpFetcher(headed=True, challenge_wait_seconds=0, timeout_seconds=15)
+                    if headed else PlaywrightHtmlFetcher(
+                        proxy=resolved_proxy, timeout_seconds=15,
+                        backend=active_runtime.browser_backend, runtime=active_runtime,
+                    )
                 )
-            except Exception as exc:
-                return None, str(exc) or exc.__class__.__name__, ""
+                async with browser as pw:
+                    final_url, html = await pw.fetch_html(url, wait_seconds=playwright_wait_seconds)
+        except Exception as exc:
+            return None, str(exc) or exc.__class__.__name__, ""
         if not html:
             return None, "empty_html", ""
         ev = extract_compact_page_evidence(final_url, html)
@@ -1879,7 +1858,7 @@ async def fetch_and_extract_pages(
     async def _escalate_blocked_page(url: str, profile: dict[str, Any]) -> dict[str, Any] | None:
         """A page blocked under a cached profile (sites block intermittently): try headless,
         then headed, and upgrade the shared profile so the domain's other pages follow."""
-        if playwright_fallback and pw_used < max_playwright_pages:
+        if playwright_fallback and can_render():
             ev, _, _ = await _render_with_playwright(
                 url, prefer_proxy=bool(profile.get("needs_proxy"))
             )
@@ -1915,7 +1894,7 @@ async def fetch_and_extract_pages(
         if (
             bool(profile.get("needs_js_render"))
             and playwright_fallback
-            and pw_used < max_playwright_pages
+            and can_render()
         ):
             ev, pw_err, _ = await _render_with_playwright(url, prefer_proxy=needs_proxy)
             if ev is not None:
@@ -1947,7 +1926,7 @@ async def fetch_and_extract_pages(
         api_info = profile.get("discovered_api") or discover_embedded_product_api(url, resp.text)
         if isinstance(api_info, dict):
             active_http = proxy_http if (needs_proxy and proxy_http is not None) else http
-            if await _enrich_from_discovered_api(url, api_info, ev, active_http):
+            if await _enrich_from_discovered_api(url, api_info, ev, active_http, rate):
                 ev["transport"] = "discovered_api"
 
         await _attach_pdf(ev, prefer_proxy=needs_proxy)
@@ -1977,7 +1956,7 @@ async def fetch_and_extract_pages(
                 error=err or (f"HTTP {status}" if status else "transport_error"),
             )
             pw_err: str | None = None
-            if playwright_fallback and pw_used < max_playwright_pages:
+            if status not in {401, 403, 429} and playwright_fallback and can_render():
                 pw_ev, pw_err, pw_html = await _render_with_playwright(
                     sample_url, prefer_proxy=needs_proxy
                 )
@@ -1998,7 +1977,7 @@ async def fetch_and_extract_pages(
                     return profile, pw_ev
                 if pw_html and is_cloudflare_or_waf_html(pw_html):
                     waf = True
-            if headed_ok and (waf or status in {401, 403, 406, 429}):
+            if headed_ok and status == 406 and not waf:
                 signals["headed_tried"] = True
                 h_ev, h_err, _ = await _render_with_playwright(sample_url, headed=True)
                 if h_ev and h_ev.get("fetched"):
@@ -2055,7 +2034,7 @@ async def fetch_and_extract_pages(
         # 1. Prefer discovered public JSON API over slow Playwright rendering!
         if discovered_api:
             active_http = proxy_http if (needs_proxy and proxy_http is not None) else http
-            if await _enrich_from_discovered_api(sample_url, discovered_api, ev, active_http):
+            if await _enrich_from_discovered_api(sample_url, discovered_api, ev, active_http, rate):
                 signals["api_specs"] = len(ev.get("specifications") or {})
                 final_transport = "discovered_api"
                 platform = str(discovered_api.get("kind") or "discovered_api")
@@ -2083,7 +2062,7 @@ async def fetch_and_extract_pages(
             and pdf_specs_added < 2
             and (js_shell or _is_thin_or_blocked_html(ev))
             and playwright_fallback
-            and pw_used < max_playwright_pages
+            and can_render()
         ):
             pw_ev, pw_err, _ = await _render_with_playwright(sample_url, prefer_proxy=needs_proxy)
             if pw_ev and pw_ev.get("fetched"):
@@ -2166,15 +2145,11 @@ async def fetch_and_extract_pages(
             rest_indices = indices
 
         if rest_indices:
-            if bool(profile.get("needs_js_render")) and playwright_fallback:
-                for idx in rest_indices:
-                    results[idx] = await _extract_with_profile(urls[idx], profile)
-            else:
-                rest_rows = await asyncio.gather(
-                    *(_extract_with_profile(urls[idx], profile) for idx in rest_indices)
-                )
-                for idx, row in zip(rest_indices, rest_rows, strict=True):
-                    results[idx] = row
+            rest_rows = await asyncio.gather(
+                *(_extract_with_profile(urls[idx], profile) for idx in rest_indices)
+            )
+            for idx, row in zip(rest_indices, rest_rows, strict=True):
+                results[idx] = row
             if domain_memory is not None:
                 domain_memory.upsert(dom, profile)  # keep any per-page escalation
 
@@ -2186,12 +2161,6 @@ async def fetch_and_extract_pages(
 
         return [r for r in results if r is not None]
     finally:
-        if pw_fetcher is not None:
-            with contextlib.suppress(Exception):
-                await pw_fetcher.__aexit__(None, None, None)
-        if headed_fetcher is not None:
-            with contextlib.suppress(Exception):
-                await headed_fetcher.__aexit__(None, None, None)
         if owns_client:
             await http.aclose()
         if proxy_http is not None:
@@ -2203,7 +2172,7 @@ async def probe_free_platform(
     *,
     client: httpx.AsyncClient | None = None,
     proxy: str | None = None,
-    timeout: float = 15.0,
+    timeout: float = 5.0,
 ) -> dict[str, Any]:
     """Probe a manufacturer site for free crawl strategies; report transport errors explicitly."""
     origin = _normalize_origin(domain_or_url)
@@ -2211,6 +2180,7 @@ async def probe_free_platform(
     owns_client = client is None
     http = client or httpx.AsyncClient(
         headers=_DEFAULT_HEADERS,
+        limits=httpx.Limits(max_connections=None),
         timeout=timeout,
         follow_redirects=True,
         proxy=resolved_proxy,
@@ -2219,41 +2189,24 @@ async def probe_free_platform(
     errors: list[str] = []
     try:
         robots_sitemaps: list[str] = []
-        robots_disallow_all = False
+        rate = RateLimit()
         robots_status: int | None = None
         try:
-            r = await http.get(f"{origin}/robots.txt")
+            r = await rate.get(http, f"{origin}/robots.txt")
             robots_status = r.status_code
             if r.is_success:
-                in_star = False
                 for raw_line in r.text.splitlines():
                     line = raw_line.split("#", 1)[0].strip()
-                    low = line.lower()
-                    if low.startswith("user-agent:"):
-                        in_star = line.split(":", 1)[1].strip() == "*"
-                    elif in_star and low.startswith("disallow:"):
-                        if line.split(":", 1)[1].strip() == "/":
-                            robots_disallow_all = True
-                    elif low.startswith("sitemap:"):
+                    if line.lower().startswith("sitemap:"):
                         sm = line.split(":", 1)[1].strip()
                         if sm:
                             robots_sitemaps.append(sm)
         except httpx.HTTPError as exc:
             errors.append(f"robots.txt: {exc}")
 
-        if robots_disallow_all:
-            return {
-                "origin": origin,
-                "recommended_strategy": "blocked",
-                "blocker_reason": "robots",
-                "robots_status": robots_status,
-                "sitemaps": robots_sitemaps,
-                "errors": errors,
-            }
-
         # 1. Check Shopify public products JSON API (free & complete)
         try:
-            r = await http.get(f"{origin}/products.json", params={"limit": 5})
+            r = await rate.get(http, f"{origin}/products.json", params={"limit": 5})
             if r.is_success:
                 data = r.json()
                 if isinstance(data, dict) and isinstance(data.get("products"), list):
@@ -2270,7 +2223,8 @@ async def probe_free_platform(
 
         # 2. Check WooCommerce Store API (free & complete)
         try:
-            r = await http.get(
+            r = await rate.get(
+                http,
                 f"{origin}/wp-json/wc/store/v1/products", params={"per_page": 5}
             )
             if r.is_success:
@@ -2291,7 +2245,7 @@ async def probe_free_platform(
         home_status: int | None = None
         home_bytes = 0
         try:
-            r = await http.get(origin)
+            r = await rate.get(http, origin)
             home_status = r.status_code
             home_bytes = len(r.text or "")
         except httpx.HTTPError as exc:
@@ -2299,7 +2253,7 @@ async def probe_free_platform(
 
         if not robots_sitemaps:
             try:
-                r = await http.get(f"{origin}/sitemap.xml")
+                r = await rate.get(http, f"{origin}/sitemap.xml")
                 low_body = r.text.lower()
                 if r.is_success and ("<urlset" in low_body or "<sitemapindex" in low_body):
                     robots_sitemaps.append(f"{origin}/sitemap.xml")
@@ -2346,16 +2300,19 @@ async def probe_free_platform(
             await http.aclose()
 
 
+def _live_runs(payload: dict[str, Any] | list[dict[str, Any]]) -> list[dict[str, Any]]:
+    rows = payload if isinstance(payload, list) else (
+        payload.get("runs") or payload.get("items") or []
+    )
+    return [
+        row for row in rows
+        if isinstance(row, dict) and str(row.get("status") or "").lower() in _ACTIVE_RUN_STATUSES
+    ]
+
+
 def count_live_runs(runs_payload: dict[str, Any] | list[dict[str, Any]]) -> int:
     """Count queued/running catalog runs from `GET /example/inventory/jobs`."""
-    rows = runs_payload if isinstance(runs_payload, list) else (
-        runs_payload.get("runs") or runs_payload.get("items") or []
-    )
-    return sum(
-        1
-        for row in rows
-        if isinstance(row, dict) and str(row.get("status") or "").lower() in _ACTIVE_RUN_STATUSES
-    )
+    return len(_live_runs(runs_payload))
 
 
 def plan_free_gather(
@@ -2363,12 +2320,14 @@ def plan_free_gather(
     runs_payload: dict[str, Any] | list[dict[str, Any]],
     *,
     slugs: list[str] | None = None,
-    max_runs: int = 4,
-    max_live_runs: int = MAX_LIVE_RUNS,
+    max_runs: int | None = None,
+    max_live_runs: int | None = None,
 ) -> dict[str, Any]:
-    """Select only free, demand-ranked gather stages within the service concurrency cap."""
-    live = count_live_runs(runs_payload)
-    headroom = max(0, max_live_runs - live)
+    """Select only free, demand-ranked gather stages within explicitly requested limits."""
+    running = _live_runs(runs_payload)
+    live = len(running)
+    claimed = {str(row.get("slug") or row.get("manufacturer_slug") or "") for row in running}
+    headroom = None if max_live_runs is None else max(0, max_live_runs - live)
     rows = list(pipeline.get("rows") or [])
     if slugs:
         wanted = {s.strip() for s in slugs if s.strip()}
@@ -2397,7 +2356,13 @@ def plan_free_gather(
                 "reason": "Not in free gather allowlist",
             })
             continue
-        if len(selected) < min(max_runs, headroom):
+        if not slug or slug in claimed:
+            skipped_other.append({
+                "slug": slug, "blocking_stage": stage, "reason": "Missing or busy slug"
+            })
+            continue
+        if all(limit is None or len(selected) < limit for limit in (max_runs, headroom)):
+            claimed.add(slug)
             selected.append({
                 "slug": slug,
                 "blocking_stage": stage,

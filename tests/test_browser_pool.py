@@ -231,3 +231,31 @@ async def test_visible_redirect_at_snapshot_skips_cache(pages, monkeypatch):
     monkeypatch.setattr(asyncio, "sleep", skip_wait)
     assert await pool.capture(page, url, asyncio.Event()) == "empty_or_redirected"
     assert not pool.import_browser_pages.cached(url)
+
+
+async def test_first_ready_browser_works_during_peer_startup(monkeypatch):
+    started = asyncio.Event()
+
+    async def launch(*args):
+        if launch.wait:
+            await asyncio.wait_for(started.wait(), 1)
+        launch.wait = True
+        return [SimpleNamespace(is_closed=lambda: False)]
+
+    launch.wait = False
+
+    async def save(*args):
+        started.set()
+        return "saved"
+
+    monkeypatch.setattr(pool, "open_pages", launch)
+    monkeypatch.setattr(pool, "capture", save)
+    assert await pool.run(None, ["a", "b"], 2, 1, 0, "chromium", None) == 0
+
+
+async def test_navigation_timeout_extends_only_after_failure():
+    from unittest.mock import AsyncMock
+
+    page = SimpleNamespace(goto=AsyncMock(side_effect=[TimeoutError(), None]))
+    assert await pool.capture(page, "https://maker.test/a", asyncio.Event()) == "no_response"
+    assert [c.kwargs["timeout"] for c in page.goto.await_args_list] == [5000, 15000]

@@ -101,13 +101,16 @@ class VisiblePage:
         from types import SimpleNamespace
 
         data = await self.call(
-            f"const r = await page.goto({json.dumps(url)}, "
-            "{waitUntil:'domcontentloaded',timeout:60000});"
+            f"let r; try {{ r = await page.goto({json.dumps(url)}, "
+            f"{{waitUntil:'domcontentloaded',timeout:{int(kwargs.get('timeout', 5000))}}});"
+            "} catch(e) { if (e.name === 'TimeoutError') return {timedOut:true}; throw e; }"
             """const h = r.headers();
             return {url:page.url(), status:r.status(), headers:Object.fromEntries(
             ['content-type','content-disposition','retry-after','cf-mitigated']
             .filter(k=>k in h).map(k=>[k,h[k]]))};"""
         )
+        if data.get("timedOut"):
+            raise TimeoutError
         self.url = data["url"]
         return SimpleNamespace(**data)
 
@@ -166,8 +169,8 @@ async def visible_worker(index, tabs, proxy, worker):
         await session.initialize()
         pages = [VisiblePage(session, i) for i in range(tabs)]
         await pages[0].call(
-            f"while(root.context().pages().length < {tabs}) "
-            "await root.context().newPage(); return true;"
+            f"await Promise.all(Array.from({{length:{tabs}-root.context().pages().length}},"
+            "()=>root.context().newPage())); return true;"
         )
         async with asyncio.TaskGroup() as tasks:
             for page in pages:

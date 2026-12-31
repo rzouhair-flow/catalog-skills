@@ -181,7 +181,7 @@ def explode_csv(input_csv: Path, cache: Path, out_csv: Path) -> dict[str, int]:
 
 async def render_missing(input_csv: Path, cache: Path, delay: float) -> dict[str, int]:
     """Render family pages whose cached HTML yields no parts (lists built by JavaScript).
-    Uses the pack's browser fetcher; robots.txt and the per-host delay still apply."""
+    Uses the pack's browser fetcher; honors an explicit per-host delay."""
     import httpx
 
     from catalog_skills.catalog_ops import _DEFAULT_HEADERS
@@ -189,7 +189,7 @@ async def render_missing(input_csv: Path, cache: Path, delay: float) -> dict[str
     from catalog_skills.playwright_fetch import fallback_browser
     from catalog_skills.spec_resolve import Fetcher
 
-    stats = {"rendered": 0, "skipped_robots": 0, "failed": 0}
+    stats = {"rendered": 0, "failed": 0}
     todo = []
     for r in csv.DictReader(input_csv.open(newline="")):
         url = (r.get("product_url") or "").strip()
@@ -198,24 +198,26 @@ async def render_missing(input_csv: Path, cache: Path, delay: float) -> dict[str
         has = page.exists() and page_parts(page.read_text(errors="replace"), url)[1]
         if url.startswith("http") and not has and not key.with_suffix(".rendered.html").exists():
             todo.append((url, key.with_suffix(".rendered.html")))
-    async with httpx.AsyncClient(headers=_DEFAULT_HEADERS, follow_redirects=True) as client, \
-            fallback_browser() as browser:
+    import asyncio
+
+    async with httpx.AsyncClient(headers=_DEFAULT_HEADERS, follow_redirects=True) as client:
         f = Fetcher(client, cache, delay=delay)
-        for url, out in dict(todo).items():
-            if not await f._allowed(url):
-                stats["skipped_robots"] += 1
-                continue
+
+        async def render(url: str, out: Path) -> None:
             await f._wait(httpx.URL(url).host)
             try:
-                _, html = await browser.fetch_html(url, wait_seconds=4.0)
-            except Exception:  # one failed render is a count, not a crash
+                async with fallback_browser() as browser:
+                    _, html = await browser.fetch_html(url, wait_seconds=0)
+            except Exception:
                 stats["failed"] += 1
-                continue
+                return
             if not html or is_cloudflare_or_waf_html(html) or "<title>Access Denied" in html:
-                stats["failed"] += 1  # a bot screen is not the page: never cache it
-                continue
+                stats["failed"] += 1
+                return
             out.write_text(html)
             stats["rendered"] += 1
+
+        await asyncio.gather(*(render(url, out) for url, out in dict(todo).items()))
     return stats
 
 
@@ -226,7 +228,7 @@ def main(argv: list[str] | None = None) -> int:
     ap.add_argument("--out", required=True)
     ap.add_argument("--render", action="store_true",
                     help="first render pages whose cached HTML has no parts list (JS-built)")
-    ap.add_argument("--delay", type=float, default=3.0)
+    ap.add_argument("--delay", type=float, default=0.0)
     a = ap.parse_args(argv)
     if a.render:
         import asyncio

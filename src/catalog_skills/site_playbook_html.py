@@ -7,7 +7,7 @@ import time
 from pathlib import Path
 from typing import Any
 from urllib.parse import urljoin, urlsplit
-from urllib.robotparser import RobotFileParser
+from .rate_limit import retry_after
 
 import httpx
 from bs4 import BeautifulSoup
@@ -17,7 +17,6 @@ from .spec_resolve import Fetcher
 
 HTML_TYPES = {"text/html", "application/xhtml+xml"}
 MAX_HTML_BYTES = 8_000_000
-COOLDOWN_SECONDS = 45 * 60
 
 
 def _soup(html: str) -> BeautifulSoup:
@@ -53,33 +52,38 @@ class HtmlPlaybookBrowser:
         self.url = ""
         self.status = None
         self.soup = BeautifulSoup("", "html.parser")
-        self.robots: dict[str, RobotFileParser] = {}
         self.requests = 0
 
     def _hold_path(self, host: str) -> Path:
         key = hashlib.sha256(host.encode()).hexdigest()[:24]
         return self.cache / f"{key}.cooldown.json"
 
-    def _hold(self, url: str, reason: str) -> None:
+    def _hold(self, url: str, reason: str, seconds: float = 0) -> None:
+        if seconds <= 0:
+            raise SiteCooldown(f"{reason}: {url}")
         hold = self._hold_path(urlsplit(url).netloc)
         hold.parent.mkdir(parents=True, exist_ok=True)
+        deadline = time.time() + seconds
+        if hold.exists():
+            deadline = max(deadline, json.loads(hold.read_text())["retry_after_epoch"])
         hold.write_text(json.dumps({
-            "url": url, "reason": reason, "retry_after_epoch": time.time() + COOLDOWN_SECONDS,
+            "url": url, "reason": reason, "retry_after_epoch": deadline,
         }))
         raise SiteCooldown(f"{reason}: {url}")
 
-    async def _response(self, url: str, *, robots: bool = False) -> tuple[int, bytes, str]:
+    async def _response(self, url: str) -> tuple[int, bytes, str]:
         host = urlsplit(url).netloc
         await self.fetcher._wait(host)
         self.requests += 1
         async with self.fetcher.client.stream("GET", url, follow_redirects=False) as response:
             status = response.status_code
-            if status in {401, 403, 429} or response.headers.get("cf-mitigated") == "challenge":
+            if status == 429 or "retry-after" in response.headers:
+                self._hold(url, f"HTTP {status}", retry_after(response.headers.get("retry-after")))
+            if status in {401, 403} or response.headers.get("cf-mitigated") == "challenge":
                 self._hold(url, f"HTTP {status} or challenge")
             media_type = response.headers.get("content-type", "").split(";", 1)[0].strip().lower()
-            allowed = {"text/plain", *HTML_TYPES} if robots else HTML_TYPES
             attachment = "attachment" in response.headers.get("content-disposition", "").lower()
-            if status != 200 or media_type not in allowed or attachment:
+            if status != 200 or media_type not in HTML_TYPES or attachment:
                 return status if status != 200 else 0, b"", media_type
             body = bytearray()
             async for chunk in response.aiter_bytes():
@@ -90,19 +94,6 @@ class HtmlPlaybookBrowser:
             if is_cloudflare_or_waf_html(html, status):
                 self._hold(url, "challenge page")
             return status, bytes(body), media_type
-
-    async def _allowed(self, url: str) -> bool:
-        parts = urlsplit(url)
-        origin = f"{parts.scheme}://{parts.netloc}"
-        if origin not in self.robots:
-            status, body, _ = await self._response(f"{origin}/robots.txt", robots=True)
-            rules = RobotFileParser()
-            if status not in {200, 404, 410}:
-                rules.disallow_all = True
-            else:
-                rules.parse(body.decode("utf-8", errors="replace").splitlines())
-            self.robots[origin] = rules
-        return self.robots[origin].can_fetch("*", url)
 
     async def goto(self, url: str) -> None:
         self.url = url
@@ -125,8 +116,8 @@ class HtmlPlaybookBrowser:
             entry = json.loads(hold.read_text())
             if time.time() < entry["retry_after_epoch"]:
                 raise SiteCooldown(f"cooldown active: {entry['reason']}: {entry['url']}")
-        if parsed.scheme != "https" or not await self._allowed(url):
-            self.status = "robots_or_scheme_disallowed"
+        if parsed.scheme != "https":
+            self.status = "scheme_disallowed"
             return
         status, body, media_type = await self._response(url)
         self.status = status

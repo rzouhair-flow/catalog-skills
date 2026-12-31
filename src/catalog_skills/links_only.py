@@ -52,6 +52,9 @@ async def run(input_csv: Path, out_dir: Path, cache: Path, delay: float,
     links, docs_out = [], []
     async with httpx.AsyncClient(headers=_DEFAULT_HEADERS, follow_redirects=True) as c:
         f = Fetcher(c, cache, delay=delay)
+        urls = dict.fromkeys((r.get("product_url") or "").strip() for r in rows)
+        pages = {url: asyncio.create_task(f.get(url, suffix=".html", max_bytes=8_000_000))
+                 for url in urls if url.startswith("http") and "example.com" not in url}
         for i, r in enumerate(rows):
             if i and i % 250 == 0:
                 print(f"  {i}/{len(rows)} rows, {f.requests} page requests", flush=True)
@@ -63,7 +66,7 @@ async def run(input_csv: Path, out_dir: Path, cache: Path, delay: float,
                               "note": "no usable product URL"})
                 stats["no_url"] += 1
                 continue
-            status, body, _ = await f.get(url, suffix=".html", max_bytes=8_000_000)
+            status, body, _ = await pages[url]
             page = body.decode("utf-8", "replace") if body else ""
             if status != 200 or not page or is_cloudflare_or_waf_html(page):
                 links.append({**base, "fallback": "", "fallback_url": "",
@@ -99,7 +102,7 @@ def main(argv: list[str] | None = None) -> int:
     ap.add_argument("--input", required=True)
     ap.add_argument("--out-dir", required=True)
     ap.add_argument("--cache", default="runs/_cache/spec-resolve")
-    ap.add_argument("--delay", type=float, default=2.0)
+    ap.add_argument("--delay", type=float, default=0.0)
     ap.add_argument("--skip-verified", help="verified.csv whose product_ids are skipped")
     a = ap.parse_args(argv)
     skip = set()

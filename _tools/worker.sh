@@ -2,13 +2,13 @@
 # fgap deterministic replay worker: one host, one exit, no agent. Links only; engine command only.
 # usage: sh worker.sh <host> <playbook.json> <urls-file> <exit 0-5> <html|tabs> <outdir> [delay_s] [tabs]
 # exit 0 = direct; 1-5 = keyring catalog-proxy-N (never printed). Legacy mode and tabs arguments cannot override locked fields.
-# Writes <outdir>/e<exit>/c###.json per 50 URLs; skips finished chunks; stops at the first non-zero chunk (block / cool-down).
+# Writes <outdir>/e<exit>/c###.json per input; skips finished chunks; stops at the first non-zero chunk (block / cool-down).
 set -u
-host=$1; pb=$2; urls=$3; ex=$4; out=$6; delay=${7:-2}
+host=$1; pb=$2; urls=$3; ex=$4; out=$6; delay=${7:-0}
 recipe=manufacturers/$host/03_survey/output/$host.json
 .venv/bin/python _tools/method_grade.py check "$recipe" || exit 1
 d=$out/e$ex; mkdir -p "$d/chunks"
-[ -n "$(ls "$d/chunks")" ] || split -l 50 -a 3 "$urls" "$d/chunks"/c
+[ -n "$(ls "$d/chunks")" ] || cp "$urls" "$d/chunks/caaa"
 case "$ex" in
   0) ;;
   [1-5]) if command -v secret-tool >/dev/null; then p=$(secret-tool lookup service "catalog-proxy-$ex") || exit 1

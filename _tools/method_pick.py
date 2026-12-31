@@ -1,4 +1,5 @@
 import csv
+from concurrent.futures import ThreadPoolExecutor
 import fcntl
 import json
 import os
@@ -46,7 +47,7 @@ def launch(d, m, mode):
         mode,
     )["address"]
     while terminal("get", t)["state"] == "live":
-        time.sleep(5)
+        time.sleep(0.5)
     return t
 
 
@@ -180,13 +181,13 @@ def vote(votes):
 def collect(d):
     votes = {}
     notes = []
-    for index, m in enumerate(MODELS):
-        if index:
-            time.sleep(g.request_gap())
-        if (d / "STOP").exists():
-            return "site hold"
+    if (d / "STOP").exists():
+        return "site hold"
+    with ThreadPoolExecutor(len(MODELS)) as pool:
+        readings = {m: pool.submit(read, d, m) for m in MODELS}
+    for m, result in readings.items():
         try:
-            votes[m] = read(d, m)
+            votes[m] = result.result()
         except Exception as e:
             notes.append(f"{m} failed {e}")
             if "browser capacity" in str(e):
@@ -249,7 +250,7 @@ def run(host, *, cache_only=False, supplement=None):
         if not recipe.get("extractors"):
             recipe["extractors"] = json.loads((discovery / "extractors.json").read_text())
         g.budget()
-        model, out = g.grade(d, recipe, collect, serial=True)
+        model, out = g.grade(d, recipe, collect)
         if model not in MODELS:
             status = model
             return False
@@ -310,7 +311,7 @@ def summary(host, d, status, r):
             ("http" if p["method"] == "embedded" else p["method"]): p["cost"]["seconds"]
             for p in fields.values()
         }
-        speed = round(3600 / sum(max(2, c) for c in costs.values()))
+        speed = round(3600 / max(0.001, sum(costs.values())))
     lines.append(
         f"| {host} | {methods} | {model} | {scores} | {speed} | "
         f"{labels('pending_clicks')} | {labels('human')} |"
@@ -333,18 +334,23 @@ if __name__ == "__main__":
         parser.error("--source-supplement requires one host in --cache-only mode")
     ROOT.mkdir(parents=True, exist_ok=True)
     hosts = (
-        [r["host"] for r in csv.DictReader((RUN / "01_gaps/quickwins.csv").open())][:20]
+        [r["host"] for r in csv.DictReader((RUN / "01_gaps/quickwins.csv").open())]
         if args.all
         else [args.host]
     )
-    results = []
+    hosts = list(dict.fromkeys(hosts))
     for host in hosts:
         if not re.fullmatch(r"[a-z0-9][a-z0-9.-]*", host):
             parser.error("invalid host")
         note = RUN / "03_discover" / host / "supplement.jsonl"
         if note.is_file() and not args.source_supplement:  # forgotten three times: the readers then never see the format note
             parser.error(f"a format note is prepared: add --cache-only --source-supplement {note}")
+
+    def qualify(host):
         with (ROOT / f".runner-{host}").open("a") as guard:
             fcntl.flock(guard, fcntl.LOCK_EX)
-            results.append(run(host, cache_only=args.cache_only, supplement=args.source_supplement))
+            return run(host, cache_only=args.cache_only, supplement=args.source_supplement)
+
+    with ThreadPoolExecutor(max_workers=len(hosts) or 1) as pool:
+        results = list(pool.map(qualify, hosts))
     sys.exit(int(not all(results)))

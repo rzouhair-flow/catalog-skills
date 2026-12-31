@@ -208,26 +208,40 @@ def fetch_texts(ws, wanted, delay):
     os.environ.pop("MISTRAL_API_KEY", None)  # paid OCR needs its own yes (rule 4)
     import httpx
     from catalog_skills.spec_resolve import _DEFAULT_HEADERS, pdf_pages
-    failed, stopped = {}, set()
-    with httpx.Client(headers=_DEFAULT_HEADERS, timeout=60, follow_redirects=True) as client:
-        for url in wanted:
+    from concurrent.futures import ThreadPoolExecutor
+    from threading import Lock
+    from catalog_skills.rate_limit import retry_after
+
+    failed = {}
+    pdfium = Lock()  # PDFium requires exclusive access within the process.
+    deadlines = {}
+    pacing = Lock()
+    with httpx.Client(headers=_DEFAULT_HEADERS, timeout=10, follow_redirects=True,
+                      limits=httpx.Limits(max_connections=None)) as client:
+        def fetch(url):
             host = httpx.URL(url).host
-            if host in stopped:
-                failed[url] = "refused"
-                continue
-            time.sleep(delay)
+            while True:
+                with pacing:
+                    remaining = deadlines.get(host, 0) - time.monotonic()
+                    if remaining <= 0:
+                        deadlines[host] = time.monotonic() + delay
+                        break
+                time.sleep(remaining)
             with tempfile.TemporaryDirectory() as tmp:
                 pdf, size = Path(tmp) / "d.pdf", 0
                 try:
                     with client.stream("GET", url) as r:
                         if r.status_code in (401, 403, 406, 429) or "cf-mitigated" in r.headers:
-                            stopped.add(host)
+                            if r.status_code == 429:
+                                with pacing:
+                                    until = time.monotonic() + retry_after(r.headers.get("retry-after"))
+                                    deadlines[host] = max(deadlines[host], until)
                             failed[url] = "refused"
                             print(f"STOP {host}: {r.status_code}")
-                            continue
+                            return
                         if r.status_code != 200:
                             failed[url] = "dead"
-                            continue
+                            return
                         with open(pdf, "wb") as f:
                             for part in r.iter_bytes():
                                 size += len(part)
@@ -236,17 +250,26 @@ def fetch_texts(ws, wanted, delay):
                                 f.write(part)
                     if size > 40 * 1024 * 1024 or pdf.read_bytes()[:5] != b"%PDF-":
                         failed[url] = "error"
-                        continue
-                    text = read(pdf)
+                        return
+                    if shutil.which("pdftotext"):
+                        text = read(pdf)
+                    else:
+                        with pdfium:
+                            text = read(pdf)
                 except (httpx.HTTPError, OSError, RuntimeError, subprocess.TimeoutExpired):
                     failed[url] = "error"
-                    continue
+                    return
             if len(text.split()) < 20:  # a scan: an agent looks at it and logs the answer, never "not printed"
                 print(f"no text layer, read by eye: {url}")
-                continue
+                return
             f = out(ws, "07_links") / "spec-text" / (hashlib.sha256(url.encode()).hexdigest()[:12] + ".txt")
             f.parent.mkdir(parents=True, exist_ok=True)
             f.write_text(text, encoding="utf-8")
+
+        pending = dict.fromkeys(wanted)
+        if pending:
+            with ThreadPoolExecutor(len(pending)) as pool:
+                list(pool.map(fetch, pending))
     return failed
 
 
@@ -281,7 +304,7 @@ def dropped(answered, kept):
     return list(dict.fromkeys(str(v) for v in answered if v not in kept and str(v).strip()))
 
 
-def docs(ws, delay=2.0, *, cache_only=False):
+def docs(ws, delay=0.0, *, cache_only=False):
     """One round per rank: rank 2 is read only for products where rank 1 did not have the field."""
     for rank in sorted({r["rank"] for rs in routes(ws).values() for r in rs if kind(r) == "document"}):
         read_rank(ws, rank, delay, cache_only=cache_only)
@@ -346,7 +369,8 @@ def read_rank(ws, rank, delay, *, cache_only=False):
     jobs = []
     for (model, effort), fields in settings(ws, plan).items():
         ids = [p for p in src if any(f in fields for f, _ in order[p])]
-        jobs += [(model, effort, fields, ids[i:i + 4]) for i in range(0, len(ids), 4)]
+        if ids:
+            jobs.extend((model, effort, fields, [p]) for p in ids)
 
     def one(job):
         model, effort, fields, ids = job
@@ -395,7 +419,9 @@ def read_rank(ws, rank, delay, *, cache_only=False):
 
     from threading import Lock
     lock = Lock()
-    with ThreadPoolExecutor(3) as pool:
+    if not jobs:
+        return
+    with ThreadPoolExecutor(len(jobs)) as pool:
         list(pool.map(one, jobs))
 
 

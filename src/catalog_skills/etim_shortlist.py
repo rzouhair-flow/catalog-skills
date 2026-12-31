@@ -467,14 +467,14 @@ def run_extract_pages_cli(argv: list[str] | None = None) -> int:
     p.add_argument("--urls-file", type=Path, required=True)
     p.add_argument("--run-dir", type=Path, required=True)
     p.add_argument("--out-name", default="extracted.json")
-    p.add_argument("--concurrency", type=int, default=6)
+    p.add_argument("--concurrency", type=int)
     p.add_argument(
         "--fetch-pdf", action="store_true", help="Also fetch primary PDF & extract excerpt"
     )
     p.add_argument("--pdf-excerpt-chars", type=int, default=700)
     p.add_argument("--proxy", default=None, help="Optional proxy URL or host:port:user:pass")
     p.add_argument("--playwright-fallback", action="store_true")
-    p.add_argument("--max-playwright", type=int, default=25)
+    p.add_argument("--max-playwright", type=int)
     p.add_argument("--domain-memory", type=Path, default=None)
     p.add_argument("--no-domain-memory", action="store_true")
     p.add_argument("--reprobe", action="store_true")

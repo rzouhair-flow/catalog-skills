@@ -15,9 +15,8 @@ Do NOT load: the scrape skill's recovery references, other runs.
 3. Status probe (rung 1), one line each into `output/probe.txt`:
    `curl -sS -o /dev/null -w '%{http_code} robots\n' -A 'Mozilla/5.0' "$(cat <M>/01_scope/output/origin.txt)/robots.txt" >> <M>/02_discover/output/probe.txt`
    and the same for `"$(cat <M>/01_scope/output/origin.txt)/"` (label `home`).
-   `curl -sS -A 'Mozilla/5.0' "$(cat <M>/01_scope/output/origin.txt)/robots.txt" | grep -i crawl-delay >> <M>/02_discover/output/probe.txt`
-4. Discover (no product fetches; `--max-products` also caps discovery, so set it high):
-   `uv run python .agents/skills/catalog-scrape/scripts/scrape.py --url "$(cat <M>/01_scope/output/origin.txt)" --run-dir <M>/02_discover/output --discover-only --max-products 100000 > <M>/02_discover/output/summary.json; echo "exit=$?" >> <M>/02_discover/output/probe.txt`
+4. Discover all candidate product URLs without fetching product pages.
+   `uv run python .agents/skills/catalog-scrape/scripts/scrape.py --url "$(cat <M>/01_scope/output/origin.txt)" --run-dir <M>/02_discover/output --discover-only > <M>/02_discover/output/summary.json; echo "exit=$?" >> <M>/02_discover/output/probe.txt`
 5. `filter: all_pages` in `summary.json`: read its `sample`, re-run step 4 with
    `--include '<regex of the product paths those URLs show>'` (observed, never composed).
 6. `jq -r '.urls[]' <M>/02_discover/output/discovered.json > <M>/02_discover/output/product-urls.txt`
@@ -36,8 +35,6 @@ Write `output/check.md`, first matching line wins:
   Record evidence in `probe.txt` and update the host's entry in `_shared/known-sites.md`.
   Continue discovery from verified permitted sources. Repair incomplete inputs and rerun this
   check. Keep denied resources excluded and report any unresolved coverage.
-- `Crawl-delay` above 15: the engine cannot crawl this host; write it in `probe.txt` and do the
-  host's page steps on rung 2 at the browser's human pace (rule 3.1, D4). Not a fail.
 - `exit=` not 0 or `product-urls.txt` empty: `fail: 0 urls, not blocked` + a skill-gaps row
   (the sitemap or menu the site shows, and what discovery returned).
 - `filter: all_pages` still: `fail: no product paths recognised`.

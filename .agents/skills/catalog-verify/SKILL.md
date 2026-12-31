@@ -35,7 +35,7 @@ staging endpoint, on request).
    uv run python -m catalog_skills.verify --input export.csv --out-dir runs/<job>/quality \
      [--fetch] [--browser-fallback] [--sample 400 --seed 7]
    ```
-   * `--fetch`: fetch pages not yet cached (robots.txt + per-host delay).
+   * `--fetch`: fetch pages not yet cached (honor 429 and Retry-After).
    * `--sample N`: N random rows per manufacturer (seeded, reproducible). 400 rows
      give a field accuracy within about ±5%. Sweep a manufacturer in full only when
      its sample falls below the bar.

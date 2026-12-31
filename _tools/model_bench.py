@@ -33,7 +33,8 @@ MODELS = {
     if not PROVIDER or settings["agent"] == PROVIDER
 }
 EFFORTS = ("low", "medium", "high")
-REPEATS, BATCH, WORKERS, TIMEOUT = 2, 5, 3, 600
+REPEATS = int(os.getenv("CATALOG_BENCH_REPEATS", "1"))
+TIMEOUT = 60
 OFF = ("apps", "plugins", "hooks", "shell_tool", "unified_exec", "view_image", "browser_use", "computer_use", "multi_agent")
 # Fixed tokens per call, measured 2026-12-23: 18,450 with Codex defaults, 8,070 with these off and short instructions.
 LEAN = ("skills.include_instructions=false", "project_doc_max_bytes=0", "include_permissions_instructions=false",
@@ -200,10 +201,12 @@ def ask(d, fields, src, model, effort, ids, limit=TIMEOUT):
 
 def call(d, fields, src, model, effort, rep, n, ids):
     out = d / "out" / f"{model}@{effort}-r{rep}-b{n}.json"
-    if out.exists():
+    if out.exists() and json.loads(out.read_text()).get("ids") == ids:
         return
     t = time.time()
     products, use, why = ask(d, fields, src, model, effort, ids)
+    if why == "timeout":
+        products, use, why = ask(d, fields, src, model, effort, ids, limit=TIMEOUT * 3)
     if not use:  # not saved, so a later run retries it
         print(f"FAILED {out.stem}: {why}", flush=True)
         return
@@ -220,11 +223,12 @@ def roster(d):
     return [m for m in MODELS if m in names]
 
 
-def result_files(d):
-    return sorted(
-        p for p in (d / "out").glob("*.json")
-        if not PROVIDER or p.name.partition("@")[0] in MODELS
-    )
+def result_files(d, src):
+    return [
+        p for m, e, rep, n, ids in jobs(src, roster(d))
+        if (p := d / "out" / f"{m}@{e}-r{rep}-b{n}.json").is_file()
+        and json.loads(p.read_text()).get("ids") == ids
+    ]
 
 
 def enroll(d):
@@ -248,7 +252,10 @@ def enroll(d):
 
 def jobs(src, models):
     ids = sorted(src)
-    groups = [ids[i:i + BATCH] for i in range(0, len(ids), BATCH)]
+    batch = int(os.getenv("CATALOG_BENCH_BATCH", str(len(ids) or 1)))
+    if min(batch, REPEATS) < 1:
+        raise ValueError("Positive batch size and repetitions required")
+    groups = [ids[i:i + batch] for i in range(0, len(ids), batch)]
     return [(m, e, r, n, g) for r in range(1, REPEATS + 1) for e in EFFORTS for m in models for n, g in enumerate(groups)]
 
 
@@ -263,10 +270,11 @@ def run(slug):
     if not models:
         print("STOP: no agent answers on this machine")
         return 1
-    with cf.ThreadPoolExecutor(WORKERS) as ex:
-        for f in [ex.submit(call, d, fields, src, *j) for j in jobs(src, models)]:
+    planned = jobs(src, models)
+    with cf.ThreadPoolExecutor(max(1, len(planned))) as ex:
+        for f in [ex.submit(call, d, fields, src, *j) for j in planned]:
             f.result()
-    left = len(jobs(src, models)) - len(result_files(d))
+    left = len(jobs(src, models)) - len(result_files(d, src))
     print(f"{left} calls missing" if left else "all calls done")
     return 1 if left else 0
 
@@ -307,7 +315,7 @@ def results(fields, src, truth, outs):
 def score(slug):
     from catalog_skills.model_choice import choose_model
     d, fields, src, truth = load(slug)
-    outs = [json.loads(p.read_text()) for p in result_files(d)]
+    outs = [json.loads(p.read_text()) for p in result_files(d, src)]
     want = len(jobs(src, roster(d)))
     if not outs or len(outs) != want:
         print(f"{len(outs)} of {want} calls saved: run it again first")

@@ -230,7 +230,7 @@ def profile_evidence(out: Path, compare=False) -> bool:
         return (
             valid_session(baseline, browser_mcp.BASELINE_UA)
             and proof["baseline_url"] == route["url"]
-            and warm["end"] <= baseline[0]["start"] < baseline[1]["end"] <= route["visible_start"]
+            and clean["end"] <= baseline[0]["start"] < baseline[1]["end"] <= route["visible_start"]
             and all(
                 clean["native"][k] == baseline[0]["native"][k]
                 for k in ("platform", "locale", "width", "height")

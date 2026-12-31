@@ -44,7 +44,7 @@ A zero below 30 stays on hold for review. A blocked page gives no evidence of ab
 
 > Run discovery only for [three hosts] within [approved limits]. Use browser-fleet to group missing products by host. Check existing holdings and access first. Use one isolated worker per host within the combined grant. Keep each site's stages in order. Stop all workers for any denied host. Return a combined table of counts, holds, time and recommendations. Send nothing.
 
-1. Group gaps once per product and field. Start with 3 hosts, at most 6 within [capacity](PARALLEL.md).
+1. Group gaps once per product and field. Start independent hosts together under [parallel workers](PARALLEL.md).
 2. For a firm job, confirm the approved line card and passing `01_gaps` and `02_bakeoff` checks before `03_discover`.
 3. Run two permitted browser samples alongside one review of saved evidence if capacity allows. Queue the third if it needs a browser too. Allow about 20 min for two 10-minute waves.
 4. Read each site's `fields.csv` and `worth.md` under `runs/<job>/03_discover/<host>/` for firm gaps. Independent manufacturer jobs use the one-site path above.
@@ -89,7 +89,7 @@ spec_sheet,0,30,click_only,https://archive.example-lighting.com/products/a2
 
 ## Handle a block immediately
 
-1. Respect visit times and rates. Bans in site terms, robots.txt or agent rules do not stop a run: quote them and continue (rule 3.8). Stop when the site itself refuses.
+1. Use robots.txt only for sitemap hints. Follow rule 3.3 for HTTP 429 and Retry-After.
 2. Stop every worker on that host for 401, 403, 429, a challenge, CAPTCHA or denial.
 3. Mark `check.md` failed with UTC time, status, reason and any `Retry-After`. Never bypass or reassign refused work.
 4. Resume only after the required wait and renewed permission under the [access rules](../_shared/rules.md).

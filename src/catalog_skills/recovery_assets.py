@@ -6,11 +6,9 @@ import io
 import os
 import re
 import subprocess
-import time
 from pathlib import Path
 from tempfile import TemporaryDirectory
 from urllib.parse import urlsplit
-from urllib.robotparser import RobotFileParser
 from zipfile import ZipFile, is_zipfile
 
 import httpx
@@ -35,24 +33,13 @@ def _public_url(url, approved_host):
 
 
 def download_asset(url, approved_host, *, transport=None):
-    parts = _public_url(url, approved_host)
-    robots = RobotFileParser()
+    _public_url(url, approved_host)
     with httpx.Client(
         headers={"User-Agent": _AGENT, "Accept-Encoding": "identity"},
-        timeout=25,
+        timeout=5,
         follow_redirects=False,
         transport=transport,
     ) as client:
-        rules = client.get(f"https://{parts.netloc}/robots.txt")
-        if rules.status_code != 404:
-            rules.raise_for_status()
-            robots.parse(rules.text.splitlines())
-            if not robots.can_fetch(_AGENT, url):
-                raise ValueError("Publisher robots.txt excludes this asset")
-        delay = robots.crawl_delay(_AGENT) or robots.crawl_delay("*") or 0
-        if delay > 60:
-            raise ValueError("Publisher delay exceeds 60 seconds; use the manual capture")
-        time.sleep(delay)
         data = bytearray()
         with client.stream("GET", url) as response:
             response.raise_for_status()

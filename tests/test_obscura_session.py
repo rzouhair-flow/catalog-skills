@@ -38,7 +38,7 @@ async def test_warm_session(tmp_path, monkeypatch):
     monkeypatch.setattr(pool.import_browser_pages.f, "_path", lambda *args: path)
     calls = []
 
-    async def capture(p, u, hold, readiness, complete):
+    async def capture(p, u, hold, readiness, complete, cache):
         assert p is page and u == url
         assert complete("warm") and not complete("clean")
         calls.append(readiness)
@@ -86,7 +86,7 @@ async def test_no_retry_on_refusal(monkeypatch):
     monkeypatch.setattr(session.pool, "open_pages", AsyncMock(return_value=[page]))
     capture = AsyncMock(return_value="HTTP 403")
     monkeypatch.setattr(session.pool, "capture", capture)
-    with pytest.raises(Hold):
+    with pytest.raises(PermissionError):
         await session.measure(None, "https://example.org/p", 0, None, Hold)
     capture.assert_awaited_once()
 
@@ -123,7 +123,7 @@ async def test_hydration_stops_on_ready_or_timeout():
     assert page.evaluate.await_count == 16
 
 
-def test_obscura_preferences_respected(tmp_path):
+def test_discovery_has_no_robots_throttle(tmp_path):
     from _tools.discovery.inventory import Client
 
     client = Client("example.org")
@@ -132,9 +132,8 @@ def test_obscura_preferences_respected(tmp_path):
         (tmp_path / "robots.txt").write_text(
             "User-agent: Obscura\nDisallow: /blocked\nCrawl-delay: 12\n"
         )
-        client.robots()
-        assert not client.allowed("https://example.org/blocked/product")
-        assert client.gap == 12
+        assert client.allowed("https://example.org/blocked/product")
+        assert client.gap == 0
     finally:
         client.c.close()
 
@@ -219,6 +218,29 @@ async def test_chrome_first_and_isolated_control_before_visible(tmp_path, monkey
     assert chrome == pool.browser_mcp.OBSCURA_UA
     order.clear()
     monkeypatch.setattr(pool, "capture", AsyncMock(return_value="HTTP 403"))
-    with pytest.raises(Hold):
+    with pytest.raises(PermissionError):
         await routes.probe(client, {}, url, extract, None, {"url": url})
     assert order == [chrome]
+
+
+@pytest.mark.asyncio
+async def test_control_can_overlap_warm_load(monkeypatch):
+    import asyncio
+
+    ready = asyncio.Event()
+
+    async def measure(*args, on_clean=None, **kwargs):
+        if on_clean:
+            on_clean()
+            await asyncio.wait_for(ready.wait(), timeout=1)
+            return "primary"
+        ready.set()
+        return "control"
+
+    async def run(width, fn, *args, **kwargs):
+        return await fn(*args, **kwargs)
+
+    monkeypatch.setattr(session, "measure", measure)
+    assert await session.compare(run, None, "https://example.org", 0, None, Hold) == (
+        "primary", "control"
+    )

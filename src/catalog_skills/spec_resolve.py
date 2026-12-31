@@ -45,7 +45,7 @@ from functools import lru_cache
 from pathlib import Path
 from typing import Any
 from urllib.parse import quote, urljoin, urlsplit
-from urllib.robotparser import RobotFileParser
+from .rate_limit import retry_after as _retry_after
 
 import httpx
 
@@ -538,13 +538,6 @@ def _ocr_page(path: Path, page: int) -> str:
                               capture_output=True, text=True, timeout=180).stdout
 
 
-def _retry_after(value: str | None, default: float = 30.0, cap: float = 300.0) -> float:
-    try:
-        return min(max(float(value or default), 1.0), cap)
-    except ValueError:  # an HTTP date: use the default rather than parse it
-        return default
-
-
 _BOT_SCREEN = re.compile(rb"<title>[^<]{0,40}(access denied|just a moment|attention required|"
                          rb"are you a robot|request unsuccessful)", re.I)
 
@@ -553,35 +546,15 @@ _BOT_SCREEN = re.compile(rb"<title>[^<]{0,40}(access denied|just a moment|attent
 class Fetcher:
     client: httpx.AsyncClient
     cache: Path
-    delay: float = 1.0
+    delay: float = 0.0
     requests: int = 0
     bytes: int = 0
     blocked: Counter = field(default_factory=Counter)
     browser: Any = None  # entered PlaywrightHtmlFetcher: retries pages a host refused to plain HTTP
     _last: dict[str, float] = field(default_factory=dict)
-    _robots: dict[str, RobotFileParser | None] = field(default_factory=dict)
-
-    async def _allowed(self, url: str) -> bool:
-        parts = urlsplit(url)
-        origin = f"{parts.scheme}://{parts.netloc}"
-        if origin not in self._robots:
-            rp: RobotFileParser | None = RobotFileParser()
-            try:
-                r = await self.client.get(origin + "/robots.txt", timeout=20)
-                self.requests += 1
-                if r.status_code in (401, 403):
-                    rp = None  # robots itself refused: treat the host as reachable-unknown
-                else:
-                    rp.parse(r.text.splitlines() if r.is_success else [])
-            except httpx.HTTPError:
-                rp = None
-            self._robots[origin] = rp
-        rp = self._robots[origin]
-        return rp is None or rp.can_fetch("*", url)
-
+    _until: dict[str, float] = field(default_factory=dict)
     async def _wait(self, host: str) -> None:
-        gap = self.delay - (time.monotonic() - self._last.get(host, 0.0))
-        if gap > 0:
+        while (gap := max(self._until.get(host, 0), self._last.get(host, 0) + self.delay) - time.monotonic()) > 0:
             await asyncio.sleep(gap)
         self._last[host] = time.monotonic()
 
@@ -598,15 +571,12 @@ class Fetcher:
         if meta.exists() and json.loads(meta.read_text()).get("too_large"):
             self.blocked["too_large_remembered"] += 1  # never download it again
             return 0, b"", ""
-        if not await self._allowed(url):
-            self.blocked["robots"] += 1
-            return 0, b"", ""
         await self._wait(urlsplit(url).netloc)
         try:
             r, body = await self._capped_get(url, max_bytes)
             if r.status_code == 429:  # the site asked us to slow down: wait as told, retry once
                 self.blocked["429_waited"] += 1
-                await asyncio.sleep(_retry_after(r.headers.get("retry-after")))
+                await self._wait(urlsplit(url).netloc)
                 r, body = await self._capped_get(url, max_bytes)
         except httpx.HTTPError as exc:
             self.blocked[type(exc).__name__] += 1
@@ -631,7 +601,17 @@ class Fetcher:
     async def _capped_get(self, url: str, max_bytes: int) -> tuple[httpx.Response, bytes | None]:
         """Stream the body and stop at max_bytes (body None): a 300 MB brand catalog costs
         at most max_bytes once, not its full size on every product that links it."""
-        async with self.client.stream("GET", url, timeout=120) as r:
+        try:
+            return await self._stream(url, max_bytes, 5)
+        except httpx.TimeoutException:
+            return await self._stream(url, max_bytes, 20)
+
+    async def _stream(self, url: str, max_bytes: int, timeout: float) -> tuple[httpx.Response, bytes | None]:
+        async with self.client.stream("GET", url, timeout=timeout) as r:
+            if r.status_code == 429 or "retry-after" in r.headers:
+                host = urlsplit(url).netloc
+                until = time.monotonic() + _retry_after(r.headers.get("retry-after"))
+                self._until[host] = max(self._until.get(host, 0), until)
             if int(r.headers.get("content-length") or 0) > max_bytes:
                 return r, None
             chunks, size = [], 0
@@ -651,12 +631,12 @@ class Fetcher:
         return status, body, ctype
 
     async def _via_browser(self, url: str, suffix: str) -> tuple[int, bytes, str]:
-        """Pages only (product/literature HTML): robots and per-host delay were already applied.
+        """Pages only (product/literature HTML): explicit per-host delay already applied.
         A refused PDF stays refused; its page's links still feed the ladder."""
         if self.browser is None or suffix != ".html":
             return 0, b"", ""
         try:
-            final, html = await self.browser.fetch_html(url, wait_seconds=3.0)
+            final, html = await self.browser.fetch_html(url, wait_seconds=0)
         except Exception as exc:  # browser failures are a block, not a crash
             self.blocked["browser_" + type(exc).__name__] += 1
             return 0, b"", ""
@@ -1243,7 +1223,7 @@ def main(argv: list[str] | None = None) -> int:
     r.add_argument("--exclude", action="append", help="CSV(s) whose product_ids are skipped")
     r.add_argument("--manufacturer", action="append")
     r.add_argument("--limit", type=int)
-    r.add_argument("--delay", type=float, default=1.0, help="seconds between requests per host")
+    r.add_argument("--delay", type=float, default=0.0, help="seconds between requests per host")
     r.add_argument("--max-pdfs", type=int, default=40)
     r.add_argument("--no-discover", action="store_true")
     r.add_argument("--browser-fallback", action="store_true",
@@ -1253,7 +1233,7 @@ def main(argv: list[str] | None = None) -> int:
     d = sub.add_parser("discover", help="literature pages, PDFs and API candidates for a site")
     d.add_argument("--url", required=True, action="append")
     d.add_argument("--cache", default=str(DEFAULT_CACHE))
-    d.add_argument("--delay", type=float, default=1.0)
+    d.add_argument("--delay", type=float, default=0.0)
     a = sub.add_parser("apply-decisions", help="merge reviewer answers into a run")
     a.add_argument("--run-dir", required=True)
     a.add_argument("--answers", required=True)

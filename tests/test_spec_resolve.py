@@ -166,7 +166,7 @@ def test_placeholder_rows_never_reach_the_network() -> None:
     assert placeholder_reason({"sku": "HR-P3-20.0", "product_url": "https://tpicorp.com"}) is None
 
 
-async def test_discovery_finds_literature_pdfs_and_respects_robots(tmp_path: Path) -> None:
+async def test_discovery_finds_literature_pdfs_without_robots(tmp_path: Path) -> None:
     pages = {
         "/robots.txt": "User-agent: *\nDisallow: /private/\n",
         "/": '<a href="/literature">Literature</a><script src="/assets/app.js"></script>',
@@ -304,8 +304,9 @@ def test_own_page_documents_with_opaque_names_are_candidates_but_declarations_ar
             '<a href="https://nvent.widen.net/c/3/original/ul-kder.e34440.pdf">x</a>')
     assert product_page_pdfs(html, "https://www.nvent.com/p", ["PH42841"]) == [
         "https://nvent.widen.net/c/1/original/n1487350-usen.pdf"]
-    assert _retry_after("12") == 12 and _retry_after(None) == 30
-    assert _retry_after("Wed, 21 Oct 2026 07:28:00 GMT") == 30
+    assert _retry_after("12") == 12 and _retry_after(None) == 1
+    assert _retry_after("Wed, 21 Oct 2015 07:28:00 GMT") == 0
+    assert _retry_after("600") == 600
 
 
 def test_refused_page_retried_in_browser_and_bot_screen_stays_refused(tmp_path) -> None:
@@ -353,6 +354,7 @@ def test_ocr_page_is_matched_but_flagged_for_a_visual_check() -> None:
 def test_mistral_ocr_fills_blank_pages_when_key_is_set(tmp_path, monkeypatch) -> None:
     import catalog_skills.spec_resolve as sr
     monkeypatch.setenv("MISTRAL_API_KEY", "k")
+    monkeypatch.setattr(sr.shutil, "which", lambda name: name)
     monkeypatch.setattr(sr.subprocess, "run", lambda *a, **k: type(
         "R", (), {"stdout": "real text layer here, long enough\f \f"})())
     monkeypatch.setattr(sr, "_mistral_ocr", lambda path, idx: {1: "| 0-338095-4 | 7.2 |"})
@@ -459,3 +461,17 @@ def test_oversize_download_stops_at_cap_and_is_never_refetched(tmp_path) -> None
     assert first[0] == 0 and again[0] == 0
     assert calls.count("https://x.com/big.pdf") == 1
     assert f.blocked["too_large"] == 1 and f.blocked["too_large_remembered"] == 1
+
+
+async def test_fetcher_timeout_grows_only_after_timeout(tmp_path: Path) -> None:
+    seen = []
+
+    def respond(req: httpx.Request):
+        seen.append(req.extensions["timeout"]["read"])
+        if len(seen) == 1:
+            raise httpx.ReadTimeout("retry")
+        return httpx.Response(200, text="ready")
+
+    async with httpx.AsyncClient(transport=httpx.MockTransport(respond)) as client:
+        assert (await Fetcher(client, tmp_path).get("https://example.org/p"))[0] == 200
+    assert seen == [5, 20]

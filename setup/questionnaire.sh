@@ -32,8 +32,7 @@ done
 proxy=$(ask 'Use approved proxies? yes/no' no '^(yes|no)$')
 count=0
 if [[ $proxy == yes ]]; then count=$(ask 'How many approved proxies?' 1 '^[1-9][0-9]{0,7}$'); fi
-routes=$((count + 1))
-limit=$(ask "Maximum browsers (0 disables, RAM currently allows $slots)" "$routes" '^(0|[1-9][0-9]{0,8})$')
+limit=$(ask "Parallel browsers (auto uses eligible work, 0 disables)" auto '^(auto|0|[1-9][0-9]*)$')
 access=$(ask 'Have catalog API access? yes/no' no '^(yes|no)$')
 results=$(ask 'Results folder (letters, numbers, spaces, / . _ -)' deliverables '^[a-zA-Z0-9_./-][a-zA-Z0-9_./ -]*$')
 umask 077

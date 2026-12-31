@@ -1,7 +1,6 @@
 import asyncio
 import re
 import shutil
-import threading
 import time
 import traceback
 from urllib.parse import urlsplit
@@ -15,10 +14,9 @@ from catalog_skills.verify import page_documents
 
 from . import routes
 from .evidence import enrich, pdf_fields
-from .inventory import Client, Hold, TemporaryOutage, out, save, tick
+from .inventory import Client, Hold, completed, out, save, tick
 from .repair import pdf, read, reconcile, selected, terms
 
-browsers = threading.Lock()
 version = 4
 
 
@@ -93,9 +91,7 @@ def checkpoint(o):
 def held(o):
     old = read(o / "discovery-state.json")
     reason = old.get("reason", "") + " " + read(o / "inventory.json").get("reason", "")
-    if (o / "access-hold.json").exists() or re.search(
-        "denied|challenge|rate or|rate limit|access hold|nonpublic", reason, re.I
-    ):
+    if (o / "access-hold.json").exists() or re.search("rate or|rate limit|nonpublic", reason, re.I):
         return True
     return routes.held(o, read(o / "routes.json"))
 
@@ -103,7 +99,7 @@ def held(o):
 def retry(o, phase, msg):
     state = read(o / "retry.json")
     count = state.get("count", 0) + 1 if state.get("phase") == phase else 1
-    until = time.time() + 300 * count if count <= 2 else None
+    until = time.time() + count if count <= 2 else None
     save(o / "retry.json", {"phase": phase, "count": count, "reason": msg, "next_utc": until})
     return "retry scheduled" if until else "evidence review"
 
@@ -147,7 +143,7 @@ def offline(r):
             for line in recent
             if len(line.split()) > 2 and line.split()[1] in ("500", "502", "503", "504")
         ]
-        if down and time.time() - max(down) < 300:
+        if down and time.time() - max(down) < 1:
             reason = "TemporaryOutage"
             stage = retry(o, "sample", reason)
     if stage == "access hold" and not (o / "access-hold.json").exists():
@@ -158,19 +154,24 @@ def offline(r):
 def scan(a, sel, rows):
     o = a.o
     temp = []
+    pending = []
     for u in sel:
         v = rows.get(u, {})
         if v.get("expanded") or (v.get("error") and v["error"] not in transient):
             continue
+        pending.append(u)
+
+    def page(u):
+        x = a.fetch(u)
+        if not x or b"<" not in x[1][:1500] or x[1].startswith(b"%PDF"):
+            return rows.get(u) or {"error": "no eligible HTML"}
+        return dict(extract(x[0], x[1].decode(errors="replace")), source="direct", final=x[0])
+
+    for u, task in completed(pending, page):
+        v = rows.get(u, {})
         try:
-            x = a.fetch(u)
-            if not x or b"<" not in x[1][:1500] or x[1].startswith(b"%PDF"):
-                if not v.get("fields"):
-                    rows[u] = {"error": "no eligible HTML"}
-            else:
-                got = extract(x[0], x[1].decode(errors="replace"))
-                rows[u] = dict(got, source="direct", final=x[0])
-        except (Hold, TemporaryOutage):
+            rows[u] = task.result()
+        except Hold:
             raise
         except Exception as e:
             if type(e).__name__ in transient:
@@ -196,6 +197,7 @@ def documents(a, rows, docs):
             for d in row.get("documents", [])
             if d["doc_type"] == "spec_sheet" and d["url"] in row["fields"].get("documents", [])
         )
+    pending = []
     for u in sorted(urls):
         if (
             not u
@@ -209,9 +211,11 @@ def documents(a, rows, docs):
             v.get("error") and v["error"] not in transient
         ):
             continue
+        pending.append(u)
+    for u, task in completed(pending, lambda url: pdf(a, url)):
         try:
-            docs[u] = pdf(a, u)
-        except (Hold, TemporaryOutage):
+            docs[u] = task.result()
+        except Hold:
             raise
         except Exception as e:
             if type(e).__name__ in transient:
@@ -221,24 +225,19 @@ def documents(a, rows, docs):
     return temp
 
 
-def process(r, limit=1):
+def process(r, limit=-1):
     h = r["domain"]
     o = out(h)
     checkpoint(o)
     if held(o):
         offline(r)
         return
-    inv = read(o / "inventory.json")
     rows = read(o / "pages.json")
     docs = read(o / "sheets.json")
     stage = "evidence review"
     reason = "Verify publisher identity, family coverage and remaining field evidence"
     a = Client(h)
     try:
-        if not (o / "robots.txt").exists():
-            reason = "No robots evidence. " + inv.get("reason", "")
-            return
-        a.robots()
         sel = selected(o)
         if not sel:
             reason = "No eligible inventory. Check publisher redirects and category sources"
@@ -252,18 +251,15 @@ def process(r, limit=1):
         temp = scan(a, sel, rows)
         if not temp and all(rows.get(u, {}).get("expanded") for u in sel):
             tick(o, "F2", "pages.json: HTML and embedded signal extraction")
-        with browsers:
-            try:
-                asyncio.run(
-                    asyncio.wait_for(routes.browser(a, rows, sel, extract, limit), timeout=600)
-                )
-            except Hold:
-                raise
-            except Exception as e:
-                save(o / "browser-failure.json", {"error": type(e).__name__, "time": time.time()})
-                if type(e).__name__ in transient:
-                    temp.append("browser")
-                reason = "Browser check needs review: " + type(e).__name__
+        try:
+            asyncio.run(routes.browser(a, rows, sel, extract, limit))
+        except Hold:
+            raise
+        except Exception as e:
+            save(o / "browser-failure.json", {"error": type(e).__name__, "time": time.time()})
+            if type(e).__name__ in transient:
+                temp.append("browser")
+            reason = "Browser check needs review: " + type(e).__name__
         temp += documents(a, {u: rows[u] for u in sel if u in rows}, docs)
         terms(a)
         if temp:
@@ -300,6 +296,12 @@ def retry_missing_proof(o):
 
 
 def restore_false_hold(o):
+    from _tools.discovery.inventory import release_resource_hold
+
+    record = read(o / "routes.json")
+    if not routes.held(o, record):
+        release_resource_hold(o, record)
+
     # Only legacy parser failures with a confirmed empty Retry-After field.
     previous = read(o / "access-hold.json")
     if previous.get("reason") != "Browser check needs review: ValueError":

@@ -244,7 +244,7 @@ def cpu():
 
 
 def request_gap():
-    return max(2.0, float(os.environ.get("DELAY", 2)))
+    return max(0.0, float(os.environ.get("DELAY", 0)))
 
 
 def cached_html(url, *, require_same_url=False):
@@ -373,20 +373,27 @@ def session(method, recipe, *, proxy_url=None, wait=None):
                 html = cached_html(url, require_same_url=True) if cache_origin else cached_html(url)
             elif wait:
                 wait()
-            else:
+            elif delay:
                 time.sleep(max(0, delay + last[0] - time.monotonic()))
                 last[0] = time.monotonic()
             if page:
                 calls.clear()
-                res = page.goto(url, wait_until="domcontentloaded", timeout=60000)
+                from playwright.sync_api import TimeoutError as NavigationTimeout
+                try:
+                    res = page.goto(url, wait_until="domcontentloaded", timeout=5000)
+                except NavigationTimeout:
+                    res = page.goto(url, wait_until="domcontentloaded", timeout=20000)
                 if res.status >= 400:
                     raise RuntimeError(str(res.status))
-                page.wait_for_timeout(1000)
                 html = page.content()
             elif not cache_only:
                 if proxy_url and proxy_bypass(parts.hostname):
                     raise SystemExit("proxy bypass configured for host")
-                with opener.open(url, timeout=30) as res:
+                try:
+                    response = opener.open(url, timeout=5)
+                except TimeoutError:
+                    response = opener.open(url, timeout=20)
+                with response as res:
                     raw = res.read()
                     total[0] += len(raw)
                     html = raw.decode()
@@ -487,13 +494,6 @@ def grade(d, recipe, collect, *, serial=False):
     return model, out
 
 
-def workers(cost, cap):
-
-    budget()
-    cores = max(0, (os.cpu_count() or 1) - os.getloadavg()[0])
-    return min(cap, int(cores / max(0.01, cost["cpu_cores"])))
-
-
 def publish(d, r, out):
     rows = list(map(json.loads, (d / "answer-key.jsonl").read_text().splitlines()))
     recipe = json.loads(r.read_text())
@@ -539,15 +539,13 @@ def publish(d, r, out):
 
 def routes(method, size):
     if method not in [*METHODS, "http_proxy"] or not Path("setup/answers.local.yaml").exists():
-        return [None]  # Legacy single-worker routing
+        return [None] * size
     limit, count = map(int, subprocess.check_output(
         ["bash", "setup/doctor.sh", "--capacity"], text=True).split())
     if method in METHODS[2:] and not limit:
         raise SystemExit("browsing disabled in setup")
-    target = int(os.getenv("CATALOG_DOMAIN_LIMIT", str(max(1, limit))))
-    if target > max(1, limit):
-        raise SystemExit(f"requested {target} workers exceeds live limit {limit}")
-    cap = min(size, target)
+    target = int(os.getenv("CATALOG_DOMAIN_LIMIT", str(size)))
+    cap = min(size, target, limit if method in METHODS[2:] and limit > 0 else size)
     if cap < 1:
         raise SystemExit("domain on hold")
     paths = [] if method == "http_proxy" else [""]
@@ -579,6 +577,8 @@ def capture(method, recipe, merged, fields, picks, paths):
 
     def wait():
         nonlocal next_load
+        if not request_gap():
+            return
         with lock:
             if stop.wait(max(0, next_load - time.monotonic())):
                 raise SystemExit("host stopped")
@@ -655,9 +655,7 @@ def replay(recipe, urls, path, check_drift, pb):
         ]
         if not fields:
             continue
-        if not all(workers(picks[f]["cost"], 1) for f in fields):
-            raise SystemExit("no worker capacity")
-        paths = [None] if recipe.get("cache_only") else routes(m, len(merged))
+        paths = [None] * len(merged) if recipe.get("cache_only") else routes(m, len(merged))
         capture(m, recipe, merged, fields, picks, paths)
     if check_drift:
         u = random.choice(urls)
@@ -791,9 +789,12 @@ def chunk(r, c, o, pb):
         counter = folder / ("pages-" + version)
         before = int(counter.read_text()) if counter.exists() else 0
         urls = c.read_text().splitlines()
-        if not 1 <= len(urls) <= 50:
-            raise SystemExit("expected 1-50 pages")
+        if not urls:
+            raise SystemExit("expected at least one page")
         after = before + len(urls)
+        # Reserve drift checks by submitted pages. Never hold a host lock during I/O.
+        counter.write_text(str(after % 500))
+        fcntl.flock(guard, fcntl.LOCK_UN)
         try:
             replay(recipe, urls, o, after >= 500, json.loads(pb.read_text()))
             if o.parent.parent.name == "06_run":
@@ -803,7 +804,6 @@ def chunk(r, c, o, pb):
             checked(r)
             if digest(lock_path(r)) != version:
                 raise SystemExit("lock changed during replay")
-            counter.write_text(str(after % 500))
         except (Exception, SystemExit) as exc:
             if (o.parent / "drift.md").exists() or isinstance(exc, (HTTPError, RuntimeError)):
                 stale(r)

@@ -4,13 +4,12 @@ First visit? Complete [setup](../setup/START-HERE.md). See the [glossary](GLOSSA
 
 ## Size the next batch (2 min)
 
-1. Read the browser limit from [doctor.sh](../setup/doctor.sh).
+1. Read the operator setting from [doctor.sh](../setup/doctor.sh). Auto uses the eligible queue.
 2. Run `df -h .` to check for at least 10 GiB free disk.
 3. Run `uv run python -m catalog_skills.capacity --want browser=1 subagent=1` with the actual counts for **all** simultaneous work.
 4. Record the results, remaining assistant quota and spending limits in `pre-run.md`.
-5. Repeat before each batch. Stop if any required job is queued, quota is unknown or a limit would be exceeded.
+5. Repeat before each batch. Check required spend and quota. The capacity command reports the requested mix without queuing jobs.
 
-> Check local capacity for two sites with one browser and one assistant each. Show disk, CPU, quota and granted jobs. If the two pairs won’t fit, check one pair. Plan only.
 
 ## Run concurrently
 
@@ -24,15 +23,14 @@ Test direct HTTP including embedded data, fixed proxy HTTP when enabled in setup
 
 > Review saved method results for [site]. Pick the cheapest single method matching all required fields on 12/12 products, including two difficult variants and confirmed absences. Hold if evidence or capacity is missing.
 
-## Slow down or stop (1 min to log)
+## Rate responses and retries
 
-1. Check robots.txt for delays and time windows before access. Quote closed paths; they do not stop a run (rule 3.8).
-2. Space page starts at least 2 seconds apart across the site, including all tabs and workers. Apply stricter site limits. Hold if parallel checks cannot comply.
-3. For slow but permitted loads, add 0.5 seconds per slowdown, at most once a minute. Keep the longer gap through 20 clean pages.
-4. On 401, 403, 429, CAPTCHA, challenge or denial, stop **every worker on that site immediately**.
+1. Use zero start gap unless the operator sets one. Ignore robots directives and crawl delays.
+2. Share HTTP 429 and Retry-After across workers for the affected host.
+3. Start with short timeouts. Extend on timeout only. Retry isolated failures on the original route.
+4. Record authentication errors or challenges for that resource and continue other work.
 5. Mark `check.md` failed with UTC time, status, reason and any `Retry-After` wait. Omit credentials.
 
-> Apply the [site] stop rules. Record the failure locally. Never solve challenges, change routes or reassign refused work.
 
 ## Resume from saved progress (2 min to check)
 

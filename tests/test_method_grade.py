@@ -37,7 +37,6 @@ def test_method_pick(tmp_path, monkeypatch):
         yield read, []
 
     monkeypatch.setattr(grade, "session", session)
-    monkeypatch.setattr(grade, "workers", lambda *_: 1)
     recipe = {
         "method": {
             f: {"method": "embedded" if f == "sku" else "http", "cost": {}} for f in grade.FIELDS
@@ -145,7 +144,7 @@ def test_stop_on_block(tmp_path, monkeypatch):
 
     monkeypatch.setattr(method_pick, "read", blocked)
     assert method_pick.collect(tmp_path) == "site hold"
-    assert calls == method_pick.MODELS[:1]
+    assert sorted(calls) == sorted(method_pick.MODELS)
 
 
 def test_two_independent_readers_hold_disagreement(tmp_path, monkeypatch):
@@ -473,3 +472,25 @@ def test_optional_image_disagreement_records_review_without_blocking():
     row = dict.fromkeys(grade.FIELDS, "") | {"url": "https://example.org/p", "specs": []}
     key, _ = vote({"a": [row], "b": [dict(row, image="/photo.jpg")]})
     assert key[0]["image_review"] and not key[0]["human"]
+
+
+def test_auto_width_tracks_remaining_work(tmp_path, monkeypatch):
+    monkeypatch.chdir(tmp_path)
+    Path("setup").mkdir()
+    Path("setup/answers.local.yaml").touch()
+    monkeypatch.delenv("DELAY", raising=False)
+    monkeypatch.delenv("CATALOG_DOMAIN_LIMIT", raising=False)
+    monkeypatch.setattr(grade.subprocess, "check_output", lambda *a, **kw: "-1 0")
+    assert grade.routes("obscura", 147) == [""] * 147
+    assert grade.request_gap() == 0
+
+
+def test_benchmark_width_and_repetitions(monkeypatch):
+    from _tools import model_bench
+
+    monkeypatch.delenv("CATALOG_BENCH_BATCH", raising=False)
+    monkeypatch.setattr(model_bench, "REPEATS", 3)
+    ids = [f"p{i}" for i in range(19)]
+    jobs = model_bench.jobs(ids, ["one", "two"])
+    assert len(jobs) == 6 * len(model_bench.EFFORTS)
+    assert all(job[-1] == sorted(ids) for job in jobs)

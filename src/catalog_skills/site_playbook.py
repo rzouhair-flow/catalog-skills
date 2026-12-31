@@ -93,7 +93,7 @@ STEP_JS = r"""async () => {
     return {ok: vals.length > 0, values: step.all ? vals : vals.slice(0, 1),
             why: vals.length ? "" : "no " + step.type + "." + step.key};
   }
-  if (step.do === "scroll") { window.scrollTo(0, document.body.scrollHeight); await sleep(1500);
+  if (step.do === "scroll") { window.scrollTo(0, document.body.scrollHeight); if (step.after) await sleep(step.after);
     return {ok: true, values: []}; }
   if (step.do === "wait") {
     const end = Date.now() + (step.timeout || 8000);
@@ -108,7 +108,7 @@ STEP_JS = r"""async () => {
   if (step.do === "click") {
     const e = els.find(e => vis(e) && !avoid.test(text(e)));
     if (!e) return {ok: false, values: [], why: "nothing to click"};
-    e.click(); await sleep(step.after || 2000);
+    e.click(); if (step.after) await sleep(step.after);
     return {ok: true, values: [], clicked: text(e).slice(0, 60)};
   }
   if (step.label) {
@@ -225,7 +225,6 @@ class McpBrowser:
                                      timeout=self.f.timeout_seconds)
         if getattr(nav, "isError", False):
             raise RuntimeError(f"Playwright navigation error for {url}")
-        await asyncio.sleep(2)
 
     async def run(self, js: str) -> dict[str, Any]:
         res = await self.f._session.call_tool("browser_evaluate", {"function": js})
@@ -373,26 +372,33 @@ class TabBrowser:
     """One tab of a single Chromium driven directly by Playwright (no MCP): many tabs run
     at once, which the MCP browser (one active tab per session) cannot do."""
 
-    def __init__(self, page: Any) -> None:
+    def __init__(self, page: Any, rate: Any = None) -> None:
         self.page = page
+        self.rate = rate
 
     async def goto(self, url: str) -> None:
+        from playwright.async_api import TimeoutError as NavigationTimeout
+
         from .domain_memory import is_cloudflare_or_waf_html
-        resp = await self.page.goto(url, wait_until="domcontentloaded", timeout=60000)
+        from .rate_limit import retry_after
+
+        if self.rate:
+            await self.rate.wait(url)
+        try:
+            resp = await self.page.goto(url, wait_until="domcontentloaded", timeout=5000)
+        except NavigationTimeout:
+            if self.rate:
+                await self.rate.wait(url)
+            resp = await self.page.goto(url, wait_until="domcontentloaded", timeout=20000)
         self.status = resp.status if resp else None
-        await asyncio.sleep(2)
-        # a bot check ("Just a moment...") clears itself in a real browser: wait it out, up
-        # to 60 s, like the scraper's headed fallback. Nothing is clicked or solved; a check
-        # that needs a person stays a challenge and the page is reported, not retried.
-        for _ in range(30):
-            try:
-                html = await self.page.content()
-            except Exception:  # navigating mid-check
-                html = ""
-            if html and not is_cloudflare_or_waf_html(html, self.status):
-                break
-            await asyncio.sleep(2)
-        else:
+        if resp and self.rate and (self.status == 429 or "retry-after" in resp.headers):
+            import time
+            host = urlsplit(url).hostname or ""
+            until = time.monotonic() + retry_after(resp.headers.get("retry-after"))
+            self.rate.deadlines[host] = max(self.rate.deadlines.get(host, 0), until)
+        if self.status == 429:
+            raise RuntimeError("HTTP 429")
+        if is_cloudflare_or_waf_html(await self.page.content(), self.status):
             self.status = "challenge"
 
     async def run(self, js: str) -> dict[str, Any]:
@@ -404,7 +410,7 @@ class TabBrowser:
 
 
 async def check_tabs(playbook: dict[str, Any], urls: list[str], tabs: int,
-                     delay: float = 1.0) -> dict[str, Any]:
+                     delay: float = 0.0) -> dict[str, Any]:
     """Same replay, one visible browser window, `tabs` pages at a time (each tab closed when
     done). Results keep the input order."""
     import os
@@ -445,8 +451,9 @@ async def check_tabs(playbook: dict[str, Any], urls: list[str], tabs: int,
                 else:
                     await route.continue_()
             await ctx.route("**/*", _skip_media)
-        pages = list(ctx.pages[:1]) + [await ctx.new_page()
-                                       for _ in range(tabs - len(ctx.pages[:1]))]
+        pages = list(ctx.pages[:1]) + await asyncio.gather(
+            *(ctx.new_page() for _ in range(min(tabs, len(urls)) - len(ctx.pages[:1])))
+        )
         if not headless:
             try:
                 cdp = await ctx.new_cdp_session(pages[0])
@@ -456,22 +463,26 @@ async def check_tabs(playbook: dict[str, Any], urls: list[str], tabs: int,
             except Exception:  # minimizing is a nicety; the run goes on without it
                 pass
 
+        from .rate_limit import RateLimit
+        rate = RateLimit()
+
         async def worker(page: Any) -> None:
             while not queue.empty():
                 i, u = queue.get_nowait()
                 try:
-                    results[i] = await replay_page(TabBrowser(page), playbook, u)
+                    results[i] = await replay_page(TabBrowser(page, rate), playbook, u)
                 except Exception as e:  # one page failing never stops the check
                     results[i] = {"url": u, "variant": None, "fields": {},
                                   "trace": {"error": [str(e)[:200]]}}
-                await asyncio.sleep(delay)
+                if delay and not queue.empty():
+                    await asyncio.sleep(delay)
 
         await asyncio.gather(*(worker(pg) for pg in pages))
         await ctx.close()
     return {"report": report(playbook, results), "results": results}
 
 
-async def check(playbook: dict[str, Any], urls: list[str], delay: float = 1.0,
+async def check(playbook: dict[str, Any], urls: list[str], delay: float = 0.0,
                 browser: Browser | None = None) -> dict[str, Any]:
     results = []
     if browser is not None:
@@ -479,15 +490,17 @@ async def check(playbook: dict[str, Any], urls: list[str], delay: float = 1.0,
             results.append(await replay_page(browser, playbook, u))
         return {"report": report(playbook, results), "results": results}
     from .playwright_fetch import fallback_browser
-    async with fallback_browser() as f:
-        b = McpBrowser(f)
-        for u in urls:
-            try:
-                results.append(await replay_page(b, playbook, u))
-            except Exception as e:  # one page failing never stops the check
-                results.append({"url": u, "variant": None, "fields": {},
-                                "trace": {"error": [str(e)[:200]]}})
-            await asyncio.sleep(delay)
+    async def render(index: int, u: str) -> dict[str, Any]:
+        if delay and index:
+            await asyncio.sleep(delay * index)
+        try:
+            async with fallback_browser() as f:
+                return await replay_page(McpBrowser(f), playbook, u)
+        except Exception as e:
+            return {"url": u, "variant": None, "fields": {},
+                    "trace": {"error": [str(e)[:200]]}}
+
+    results = await asyncio.gather(*(render(i, u) for i, u in enumerate(urls)))
     return {"report": report(playbook, results), "results": results}
 
 
@@ -505,17 +518,24 @@ async def check_html_only(playbook: dict[str, Any], urls: list[str], cache: Path
         raise RuntimeError(f"no cached response for {request.url}")
 
     transport = httpx.MockTransport(require_cached) if cache_only else None
-    async with httpx.AsyncClient(headers=_DEFAULT_HEADERS, timeout=30, transport=transport) as client:
-        browser = HtmlPlaybookBrowser(client, cache, delay)
-        for url in urls:
+    requests = 0
+    async with httpx.AsyncClient(headers=_DEFAULT_HEADERS, timeout=10, transport=transport,
+                                 limits=httpx.Limits(max_connections=None)) as client:
+        async def fetch(index: int, url: str) -> dict[str, Any] | None:
+            nonlocal stopped, requests
+            if index and delay:
+                await asyncio.sleep(delay * index)
+            browser = HtmlPlaybookBrowser(client, cache, 0)
             try:
                 result = await replay_page(browser, playbook, url)
             except SiteCooldown as exc:
                 stopped = str(exc)
-                break
+                return None
             except httpx.HTTPError as exc:
                 result = {"url": url, "variant": None, "fields": {},
                           "trace": {"page": [type(exc).__name__]}}
+            finally:
+                requests += browser.requests
             got = result.get("fields", {})
             if sheets := got.get("spec_sheet"):
                 result["spec_source"] = {"source": "linked_spec_sheet_unproven", "url": sheets[0]}
@@ -524,14 +544,17 @@ async def check_html_only(playbook: dict[str, Any], urls: list[str], cache: Path
                     "kind": result["children_kind"],
                     "children": children_from_values(got["children"], url),
                 }
-            results.append(result)
+            return result
+
+        pending = {u: asyncio.create_task(fetch(i, u)) for i, u in enumerate(dict.fromkeys(urls))}
+        results = [r for u in urls if (r := await pending[u]) is not None]
     counts = report(playbook, results)
-    counts.update({"html_only": True, "page_and_robots_requests": browser.requests,
+    counts.update({"html_only": True, "page_and_robots_requests": requests,
                    "stopped": stopped, "unattempted": len(urls) - len(results)})
     return {"report": counts, "results": results}
 
 
-async def spec_fallbacks(results: list[dict[str, Any]], cache: Path, delay: float = 1.0
+async def spec_fallbacks(results: list[dict[str, Any]], cache: Path, delay: float = 0.0
                          ) -> None:
     """The spec-sheet ladder, code only, on every replayed page:
     1. the product's own spec sheet (steps found it)
@@ -610,7 +633,7 @@ async def family_pass(results: list[dict[str, Any]], cache: Path,
     )
     from .spec_resolve import _DEFAULT_HEADERS, Fetcher, load_document
     async with httpx.AsyncClient(headers=_DEFAULT_HEADERS, follow_redirects=True) as client:
-        f = Fetcher(client, cache, delay=1.0)
+        f = Fetcher(client, cache, delay=0.0)
         for r in results:
             got = r.get("fields", {})
             if not r.get("children_kind"):
@@ -675,14 +698,14 @@ def main(argv: list[str] | None = None) -> int:
     c = sub.add_parser("check", help="replay a playbook on product URLs (no model)")
     c.add_argument("--playbook", required=True)
     c.add_argument("--urls", required=True)
-    c.add_argument("--limit", type=int, default=10)
-    c.add_argument("--tabs", type=int, default=1,
+    c.add_argument("--limit", type=int)
+    c.add_argument("--tabs", type=int,
                    help="pages at once in ONE browser window (Playwright direct, no MCP)")
     c.add_argument("--out")
     c.add_argument("--cache", default="runs/_cache/spec-resolve")
     c.add_argument("--html-only", action="store_true",
-                   help="Read HTML and robots.txt. Collect attachment URLs without opening them.")
-    c.add_argument("--delay", type=float, default=2.0,
+                   help="Read HTML. Collect attachment URLs without opening them.")
+    c.add_argument("--delay", type=float, default=0.0,
                    help="Seconds between requests (HTML-only), or per tab after "
                         "each page (--tabs > 1)")
     c.add_argument("--codes", help="the manufacturer's real SKUs, one per line: matched "
@@ -692,10 +715,12 @@ def main(argv: list[str] | None = None) -> int:
     urls = [u.strip() for u in Path(a.urls).read_text().splitlines() if u.strip()]
     host = urlsplit(pb["site"]).netloc
     urls = [u for u in urls if urlsplit(u).netloc == host][: a.limit]
+    if a.tabs is None:
+        a.tabs = len(urls)
     if a.html_only:
         out = asyncio.run(check_html_only(pb, urls, Path(a.cache), a.delay))
     else:
-        out = asyncio.run(check_tabs(pb, urls, a.tabs, a.delay) if a.tabs > 1 else check(pb, urls))
+        out = asyncio.run(check_tabs(pb, urls, a.tabs, a.delay) if a.tabs > 1 else check(pb, urls, a.delay))
         asyncio.run(spec_fallbacks(out["results"], Path(a.cache)))
         codes = ([c.strip() for c in Path(a.codes).read_text().splitlines() if c.strip()]
                  if a.codes else None)

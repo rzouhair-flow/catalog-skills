@@ -82,7 +82,12 @@ async def capture(
     if load is not None:
         load["start"] = time.time()
     try:
-        response = await page.goto(url, wait_until="domcontentloaded", timeout=60000)
+        try:
+            response = await page.goto(url, wait_until="domcontentloaded", timeout=5000)
+        except Exception as exc:
+            if type(exc).__name__ != "TimeoutError" or hold.is_set():
+                raise
+            response = await page.goto(url, wait_until="domcontentloaded", timeout=15000)
     finally:
         if load is not None:
             load["end"] = time.time()
@@ -93,9 +98,11 @@ async def capture(
         load["status"] = status
     headers = response.headers
     retry = headers.get("retry-after")
-    if status == 429 or retry is not None or headers.get("cf-mitigated") == "challenge":
+    if status == 429 or retry is not None:
         hold.set()
         return f"hold HTTP {status} Retry-After={retry}"
+    if headers.get("cf-mitigated") == "challenge":
+        return "challenge"
     if status != 200:
         if status in {403, 503}:
             try:
@@ -104,20 +111,14 @@ async def capture(
                 # A failed diagnostic read must preserve the original refusal.
                 return f"HTTP {status}"
             if is_cloudflare_or_waf_html(body, status):
-                hold.set()
                 return "challenge"
         return f"HTTP {status}"
     media = headers.get("content-type", "").split(";")[0].strip().lower()
     if media not in HTML_TYPES or "attachment" in headers.get("content-disposition", "").lower():
         return "non_html"
-    if isinstance(page, browser_mcp.VisiblePage):
-        await asyncio.sleep(1.5)
-    else:
-        await page.wait_for_timeout(1500)
     if readiness:
         initial = await page.content()
         if import_browser_pages.BLOCK.search(initial[:20000]) or is_cloudflare_or_waf_html(initial):
-            hold.set()
             return "challenge"
         if urlsplit(page.url).netloc != urlsplit(url).netloc:
             return "empty_or_redirected"
@@ -129,7 +130,6 @@ async def capture(
     else:
         html = await page.content()
     if import_browser_pages.BLOCK.search(html[:20000]) or is_cloudflare_or_waf_html(html):
-        hold.set()
         return "challenge"
     if not html.strip() or urlsplit(page.url).netloc != urlsplit(url).netloc:
         return "empty_or_redirected"
@@ -237,6 +237,8 @@ async def run(pw, urls, browsers, tabs, gap, engine, proxy, trial_out=None, *, r
                 load = {"worker": index, "url": url}
                 loads.append(load)
             busy[index] += 1
+            if sum(busy.values()) == browsers * tabs and not counts:
+                log(event="running")
             try:
                 if engine == "obscura" and retried:
                     outcome = await capture(
@@ -308,26 +310,21 @@ async def run(pw, urls, browsers, tabs, gap, engine, proxy, trial_out=None, *, r
             panic = False
             try:
                 async with AsyncExitStack() as stack:
-                    # Threaded launches must finish registering cleanup before stack exit.
-                    pools = await asyncio.gather(
-                        *(
-                            open_pages(pw, stack, engine, tabs, proxy, log_file)
-                            for log_file in diagnostics
-                        ),
-                        return_exceptions=True,
-                    )
-                    for pool in pools:
-                        if isinstance(pool, BaseException):
-                            raise pool
+                    async def launch(index, log_file):
+                        pages = await open_pages(pw, stack, engine, tabs, proxy, log_file)
+                        async with asyncio.TaskGroup() as group:
+                            for page in pages:
+                                group.create_task(worker(index, page))
+
                     async with asyncio.TaskGroup() as tasks:
                         tasks.create_task(monitor())
-                        async with asyncio.TaskGroup() as workers:
-                            for pool_index, pool in enumerate(pools):
-                                for page in pool:
-                                    workers.create_task(worker(pool_index, page))
-                            await asyncio.sleep(0)
-                            log(event="running")
+                        # Let ready pages claim work while other launches finish registering cleanup.
+                        launches = [asyncio.create_task(launch(i, f)) for i, f in enumerate(diagnostics)]
+                        results = await asyncio.gather(*launches, return_exceptions=True)
                         complete.set()
+                    for result in results:
+                        if isinstance(result, BaseException):
+                            raise result
             except Exception as exc:
                 if engine != "obscura" or counts or hold.is_set():
                     raise
@@ -348,7 +345,7 @@ async def run(pw, urls, browsers, tabs, gap, engine, proxy, trial_out=None, *, r
             elif engine == "obscura" and not trial_out:
                 for file in cache.cache.iterdir():
                     file.replace(import_browser_pages.f.cache / file.name)
-    if engine == "obscura" and recover and not denied and not hold.is_set():
+    if engine == "obscura" and recover and not (trial_out and denied) and not hold.is_set():
         target = "visible" if retried else "obscura"
         log(event="fallback" if retried else "retry", target=target, affected=len(recover))
         await asyncio.sleep(max(0, next_start - clock()))
@@ -379,7 +376,7 @@ async def main():
     parser.add_argument("--engine", choices=["obscura", "chromium", "visible"], required=True)
     parser.add_argument("--browsers", type=int, required=True)
     parser.add_argument("--tabs", type=int, default=1)
-    parser.add_argument("--gap", type=float, default=2, help="Minimum seconds between host starts")
+    parser.add_argument("--gap", type=float, default=0, help="Optional seconds between host starts")
     args = parser.parse_args()
     if min(args.browsers, args.tabs) < 1 or not math.isfinite(args.gap) or args.gap < 0:
         parser.error("Require positive browser and tab counts and a finite nonnegative gap")
@@ -402,8 +399,8 @@ async def main():
     limit, proxy_count = map(
         int, subprocess.check_output(["bash", "setup/doctor.sh", "--capacity"], text=True).split()
     )
-    if args.browsers > limit:
-        parser.error(f"Requested {args.browsers} browsers exceeds setup capacity {limit}")
+    if limit == 0:
+        parser.error("Browsers disabled in setup")
     if proxy and not proxy_count:
         parser.error("Proxy disabled in questionnaire")
     if proxy and urlsplit(proxy).username is not None:

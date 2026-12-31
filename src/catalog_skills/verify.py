@@ -372,17 +372,21 @@ async def _fetch_missing(rows: list[dict[str, str]], cache: Path, delay: float,
         client = await stack.enter_async_context(
             httpx.AsyncClient(headers=_DEFAULT_HEADERS, follow_redirects=True))
         f = Fetcher(client, cache, delay=delay)
-        if browser_fallback:
-            from .playwright_fetch import fallback_browser
-            f.browser = await stack.enter_async_context(fallback_browser())
-        for url in dict.fromkeys(r.get("product_url", "").strip() for r in rows):
-            if url.startswith("http"):
-                await f.get(url, suffix=".html")
+        async def fetch(url: str) -> None:
+            status, _, _ = await f.get(url, suffix=".html")
+            if browser_fallback and status in (0, 401, 403):
+                from .playwright_fetch import fallback_browser
+                async with fallback_browser() as browser:
+                    worker = Fetcher(client, cache, browser=browser, blocked=f.blocked)
+                    await worker._via_browser(url, ".html")
+
+        urls = dict.fromkeys(r.get("product_url", "").strip() for r in rows)
+        await asyncio.gather(*(fetch(url) for url in urls if url.startswith("http")))
         return dict(f.blocked) | {"requests": f.requests}
 
 
 def verify_csv(input_csv: Path, cache: Path, out_dir: Path, *, per_mfr: int | None = None,
-               seed: int = 0, fetch: bool = False, delay: float = 2.0,
+               seed: int = 0, fetch: bool = False, delay: float = 0.0,
                browser_fallback: bool = False) -> dict[str, Any]:
     with input_csv.open(newline="", encoding="utf-8") as fh:
         rows = _sample(list(csv.DictReader(fh)), per_mfr, seed)
@@ -442,7 +446,7 @@ def main(argv: list[str] | None = None) -> int:
     ap.add_argument("--sample", type=int, help="random rows per manufacturer (seeded)")
     ap.add_argument("--seed", type=int, default=0)
     ap.add_argument("--fetch", action="store_true", help="fetch product pages not in the cache")
-    ap.add_argument("--delay", type=float, default=2.0)
+    ap.add_argument("--delay", type=float, default=0.0)
     ap.add_argument("--browser-fallback", action="store_true")
     a = ap.parse_args(argv)
     print(json.dumps(verify_csv(Path(a.input), Path(a.cache), Path(a.out_dir), per_mfr=a.sample,

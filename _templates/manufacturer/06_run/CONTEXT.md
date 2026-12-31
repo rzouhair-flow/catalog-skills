@@ -27,7 +27,7 @@ Once 05 passes, authorized browser capture can continue while method qualificati
    Skip verified captures. Assign only unclaimed work to idle workers. Leave deferred retries
    on their original routes. Use separate checkpoints so a slow range cannot stall other ranges.
    Log each batch (time, pages, tier, browsers, tabs, gap, method, blocks) in `output/capture.log`.
-4. `DELAY=<rung 1: crawl-delay from 02 probe.txt, at least 2; rung 2: 0> sh _tools/run_chunks.sh <M> <host>`
+4. `sh _tools/run_chunks.sh <M> <host>`
    (resumable: finished chunks are skipped; never edit or copy the script). On rung 2 every page is
    cached, so the replay makes no requests.
 5. If a chunk exits, inspect its log and checkpoint. Apply rules 3.3 and 5.2 to the cause,

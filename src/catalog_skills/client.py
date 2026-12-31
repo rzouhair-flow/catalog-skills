@@ -10,6 +10,8 @@ from urllib.parse import quote, urlsplit
 
 import httpx
 
+from .rate_limit import RateLimit
+
 
 def _validate_base_url(base_url: str) -> str:
     parsed = urlsplit(base_url.strip())
@@ -44,7 +46,9 @@ class CatalogClient:
             raise ValueError("Set CATALOG_ACCESS_TOKEN for non-loopback Catalog API access")
         self.dry_run = dry_run
         headers = {"Authorization": f"Bearer {self.token}"} if self.token else {}
+        self._rate = RateLimit()
         self._client = httpx.AsyncClient(
+            limits=httpx.Limits(max_connections=None),
             base_url=self.base_url,
             headers=headers,
             timeout=timeout,
@@ -62,7 +66,9 @@ class CatalogClient:
         await self._client.aclose()
 
     async def _request(self, method: str, path: str, **kwargs: Any) -> dict[str, Any]:
+        await self._rate.wait(self.base_url)
         resp = await self._client.request(method, path, **kwargs)
+        self._rate.observe(self.base_url, resp)
         if resp.status_code == 422:
             detail: Any
             try:

@@ -76,7 +76,6 @@ def test_cache_only_drift_reads_reference_without_browser(tmp_path, monkeypatch)
                 "results": [{"url": urls[0], "variant": "product", "fields": {}}]}
 
     monkeypatch.setattr(grade, "session", session)
-    monkeypatch.setattr(grade, "workers", lambda *_: 1)
     monkeypatch.setattr(site_playbook, "check_html_only", playbook)
     monkeypatch.setattr(site_playbook, "report", lambda *_: {})
     monkeypatch.setattr(site_playbook, "_write_out", lambda rows, path, _: path.write_text(json.dumps(rows)))

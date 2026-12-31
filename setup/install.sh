@@ -16,10 +16,7 @@ available_mib() {
     awk '/^MemAvailable:/ { print int($2 / 1024) }' /proc/meminfo 2>/dev/null || true
   fi
 }
-# Reserve 1 GiB and allow 512 MiB per browser. Unknown or low RAM starts serially.
 memory_mib=$(available_mib)
-slots=$(( (memory_mib - 1024) / 512 ))
-(( slots > 0 )) || slots=1
 python_ok() { "$1" -c 'import sys; sys.exit(sys.version_info < (3,12))' 2>/dev/null; }
 python_ready() {
   python_ok .venv/bin/python || python_ok python3 || python_ok python3.12 ||
@@ -78,4 +75,4 @@ check 'claude (optional)' 'npm install -g @anthropic-ai/claude-code' has claude
 for cli in agy hc; do check "$cli (optional)" "Manual: get approved $cli installer from team lead" has "$cli"; done
 check 'gh (optional)' 'package gh' has gh
 check "Disk $disk GiB free" 'Manual: free at least 10 GiB' test "$disk" -ge 10
-echo "Browser ceiling: $slots. Viewing saved files needs no installs."
+echo "Available memory: ${memory_mib:-unknown} MiB. Viewing saved files needs no installs."

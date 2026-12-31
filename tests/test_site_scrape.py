@@ -45,7 +45,7 @@ async def test_discovery_follows_redirect_robots_sitemaps_and_brand_filter() -> 
         )
     assert found["origin"] == "https://shop.example.com"
     assert found["source"] == "sitemap"
-    assert found["crawl_delay"] == 10.0
+    assert found["crawl_delay"] == 0.0
     assert found["urls"] == ["https://shop.example.com/products/acme-lamp-a1"]
 
 
@@ -97,3 +97,44 @@ async def test_discovery_reports_the_status_it_got_and_blocked() -> None:
         found = await discover_product_urls("https://blocked.example.com", client=client)
     assert found["urls"] == [] and found["blocked"] is True
     assert found["http_status"] == {"home": 403, "robots": 200, "sitemap": 403}
+
+
+async def test_sitemap_hints_ignore_disallow_and_delay() -> None:
+    async with httpx.AsyncClient(transport=httpx.MockTransport(_handler)) as client:
+        found = await discover_product_urls("https://shop.example.com", client=client)
+    assert "https://shop.example.com/products/secret-x" in found["urls"]
+    assert found["crawl_delay"] == 0
+
+
+async def test_sibling_sitemaps_overlap():
+    import asyncio
+    from catalog_skills.site_scrape import _sitemap_urls
+
+    ready = asyncio.Event()
+    pending = set()
+
+    async def respond(request):
+        pending.add(request.url.path)
+        if len(pending) == 2:
+            ready.set()
+        await asyncio.wait_for(ready.wait(), 1)
+        return httpx.Response(200, text=f"<loc>https://shop.example.com{request.url.path}/p</loc>")
+
+    async with httpx.AsyncClient(transport=httpx.MockTransport(respond)) as client:
+        urls = await _sitemap_urls(client, ["https://shop.example.com/a", "https://shop.example.com/b"])
+    assert urls == ["https://shop.example.com/a/p", "https://shop.example.com/b/p"]
+
+
+async def test_inventory_continues_past_the_old_sitemap_and_pagination_limits():
+    from catalog_skills.site_scrape import _shopify_urls, _sitemap_urls
+
+    def respond(request):
+        if request.url.path == "/products.json":
+            page = min(55, int(request.url.params["page"]))
+            return httpx.Response(200, json={"products": [{"handle": f"lamp-{page}"}]})
+        return httpx.Response(200, text=f"<loc>https://shop.example.com{request.url.path}/p</loc>")
+
+    async with httpx.AsyncClient(transport=httpx.MockTransport(respond)) as client:
+        origin = "https://shop.example.com"
+        assert len(await _shopify_urls(client, origin, 100)) == 55
+        assert len(await _sitemap_urls(client, [f"{origin}/{n}" for n in range(51)])) == 51

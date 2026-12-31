@@ -4,6 +4,6 @@ claude: no
 agy: no
 proxies: no
 proxy_count: 0
-parallel_browsers: 0
+parallel_browsers: auto
 catalog_access: no
 results: "deliverables"

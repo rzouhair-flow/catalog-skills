@@ -56,4 +56,4 @@ Apply rules 3.3 and 5.2 to failed sources. Continue with permitted evidence. For
 rendered data, import verified captures per [_tools/browser-capture.md](../../../_tools/browser-capture.md)
 and rerun the survey on the cache. Preserve evidence of any unresolved gaps.
 
-`<D>` = max(2, robots Crawl-delay from 02 `probe.txt`); above 15 use rung 2 at 5 s (rules 3.1, D4).
+`<D>` defaults to zero. Honor 429 and Retry-After.

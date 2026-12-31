@@ -17,6 +17,14 @@ from _tools import gate, host_capacity, obscura_session
 from _tools import product_fields as pf
 from bs4 import BeautifulSoup
 
+budget = None
+
+
+async def run(width, func, *args, **kwargs):
+    if budget is None:
+        return await func(*args, **kwargs)
+    return await budget.run(width, func, *args, **kwargs)
+
 
 def read(path):
     return json.loads(path.read_text()) if path.is_file() else {}
@@ -75,15 +83,17 @@ def structured(html):
 
 
 def held(o, record):
-    if record.get("held") or record.get("blocked") or record.get("retry"):
-        return True
-    if any(record.get(k) in (401, 403, 429) for k in ("direct", "proxy")):
+    if (
+        record.get("retry")
+        or re.search(r"rate|retry.after|429", str(record.get("held", "")), re.I)
+        or 429 in (record.get("direct"), record.get("proxy"))
+    ):
         return True
     for b in [*record.get("1", []), record.get("visible", {})]:
-        if b.get("blocked") or b.get("retry") or b.get("status") in (401, 403, 429):
+        if b.get("retry") or b.get("status") == 429:
             return True
     reason = read(o / "discovery-state.json").get("reason", "")
-    if re.search(r"challenge|denied|access hold|rate limit|rate or|nonpublic", reason, re.I):
+    if re.search(r"rate limit|nonpublic", reason, re.I):
         return True
     requests = o / "requests.log"
     if requests.exists():
@@ -93,14 +103,13 @@ def held(o, record):
                 if len(parts) >= 3 and (
                     parts[1] == "429"
                     or (len(parts) > 3 and not line.rstrip("\r\n").lower().endswith(".pdf "))
-                    or (parts[1] in ("401", "403") and not parts[2].endswith("/robots.txt"))
                 ):
                     return True
     path = o / "fallback.log"
     if path.exists():
         with path.open() as log:
             for line in log:
-                if re.search(r'"event":\s*"(?:hold HTTP|challenge|HTTP (?:401|403|429))', line):
+                if re.search(r'"event":\s*"(?:hold HTTP|HTTP 429)', line):
                     return True
     return False
 
@@ -140,6 +149,8 @@ async def probe(a, rows, u, extract, pw, r):
             r["direct"] = "incomplete"
     except httpx.HTTPError:
         r["direct"] = "unavailable"
+    if u.split("?")[0] in getattr(a, "denied", ()):
+        raise PermissionError("denied resource")
     r["direct_seconds"] = time.monotonic() - start
     save(o / "routes.json", r)
     proxy = proxy_url()
@@ -149,25 +160,26 @@ async def probe(a, rows, u, extract, pw, r):
         await asyncio.sleep(a.gap)
         try:
             with (
-                httpx.Client(proxy=proxy, timeout=16, trust_env=False) as c,
+                httpx.Client(proxy=proxy, timeout=a.timeout, trust_env=False) as c,
                 c.stream("GET", u) as resp,
             ):
                 r["proxy"] = resp.status_code
+                if resp.status_code == 429 or "retry-after" in resp.headers:
+                    raise Hold("proxy rate limit")
                 if (
-                    resp.status_code in (401, 403, 429)
-                    or "retry-after" in resp.headers
+                    resp.status_code in (401, 403)
                     or resp.headers.get("cf-mitigated") == "challenge"
                 ):
-                    raise Hold("proxy access hold")
+                    raise PermissionError("proxy denied resource")
                 if resp.status_code == 200:
                     body = bytearray()
                     for chunk in resp.iter_bytes(65536):
                         body.extend(chunk)
                         if len(body) > 12000000:
-                            raise Hold("oversize proxy response")
+                            raise ValueError("oversize proxy response")
                     html = body.decode(errors="replace")
                     if BLOCK.search(html[:20000]):
-                        raise Hold("proxy challenge")
+                        raise PermissionError("proxy challenge")
                     prox = extract(u, html)
                     r["proxy_title"] = prox["title"]
                     r["proxy_missing"] = obscura_session.missing(prox)
@@ -181,19 +193,15 @@ async def probe(a, rows, u, extract, pw, r):
     await asyncio.sleep(a.gap)
     tick(o, "F12", "Chrome 143 and CatalogSkills comparison", "/")
     tick(o, "F11", "Chrome 143 clean and warm checks", "/")
-    trials, result, best = await obscura_session.measure(pw, u, a.gap, extract, Hold)
+    (trials, result, best), baseline = await obscura_session.compare(
+        run, pw, u, a.gap, extract, Hold
+    )
     proof = {"url": u, "trials": trials}
-    save(o / "obscura.json", proof)
-    if result:
-        # Separate server, no shared cookies or mutation of the Chrome default.
-        await asyncio.sleep(a.gap)
-        baseline, baseline_result, _ = await obscura_session.measure(
-            pw, u, a.gap, extract, Hold, user_agent=pool.browser_mcp.BASELINE_UA
-        )
-        proof.update(baseline_url=u, baseline=baseline)
-        save(o / "obscura.json", proof)
-        if baseline_result:
+    if baseline:
+        proof.update(baseline_url=u, baseline=baseline[0])
+        if result and baseline[1]:
             r["ua_comparison"] = gate.ua_comparison(proof)
+    save(o / "obscura.json", proof)
     b = trials[best].copy()
     r["1"] = [b]
     r["obscura_selected"] = best
@@ -215,7 +223,7 @@ async def probe(a, rows, u, extract, pw, r):
         tick(o, "F12", "obscura.json routes.json: Chrome and CatalogSkills timing and field gaps")
     else:
         tick(o, "F12", "obscura.json routes.json: comparison incomplete", "!")
-    if await pool.run(pw, [u], 1, 1, a.gap, "visible", None):
+    if await run(1, pool.run, pw, [u], 1, 1, a.gap, "visible", None):
         if held(o, r):
             raise Hold("visible access hold")
         return
@@ -345,29 +353,30 @@ async def browser(a, rows, sel, extract, limit):
                     tick(o, "F10", "need independently verified product identities", "!")
                     return
                 engine = r.get("capacity_engine", "visible")
-                plan = {"ceiling": min(limit, len(picks)), "selected": None, "trials": []}
-                for n in range(1, plan["ceiling"] + 1):
-                    plan["trials"].append({"browsers": n})
-                    if not valid(host_capacity.trial_passes, o, n, set(picks)):
-                        await asyncio.sleep(a.gap)
-                        with (o / f"capacity-{n}.csv").open("w", newline="") as f:
-                            w = csv.writer(f)
-                            w.writerow(["url", "sku", "name"])
-                            for x in picks[:n]:
-                                fields = rows[x]["fields"]
-                                w.writerow([x, fields["sku"], fields["name"]])
-                        rc = await pool.run(pw, picks[:n], n, 1, a.gap, engine, None, o)
-                        if held(o, r):
-                            raise Hold("capacity access hold")
-                        if rc:
-                            break
+                n = min(limit, len(picks)) if limit > 0 else len(picks)
+                plan = {"ceiling": n, "requested": n, "selected": None, "trials": [{"browsers": n}]}
+                rc = 0
+                if not valid(host_capacity.trial_passes, o, n, set(picks)):
+                    await asyncio.sleep(a.gap)
+                    with (o / f"capacity-{n}.csv").open("w", newline="") as f:
+                        w = csv.writer(f)
+                        w.writerow(["url", "sku", "name"])
+                        for x in picks[:n]:
+                            fields = rows[x]["fields"]
+                            w.writerow([x, fields["sku"], fields["name"]])
+                    rc = await run(n, pool.run, pw, picks[:n], n, 1, a.gap, engine, None, o)
+                    if held(o, r):
+                        raise Hold("capacity access hold")
+                if not rc and valid(host_capacity.trial_passes, o, n, set(picks)):
                     plan["selected"] = n
-                    engine = read(o / f"capacity-{n}.json")["engine"]
                 save(o / "capacity.json", plan)
                 if valid(host_capacity.capacity, o):
                     tick(o, "F10", "capacity.json: identity and navigation overlap")
                 else:
                     tick(o, "F10", "capacity evidence incomplete", "!")
+    except PermissionError:
+        a.deny(u)
+        raise
     except Hold as exc:
         r["held"] = str(exc)
         save(o / "routes.json", r)

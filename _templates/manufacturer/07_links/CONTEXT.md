@@ -27,7 +27,7 @@ Do NOT load: PDFs into your context, the spec-resolve skill. `follow_map.py docs
       every product still missing the field, log it, run d again. Never past a refusal, never a composed URL or built SKU.
    Steps 3 to 6 need stored rows: `rows.csv` missing or only a header, skip to step 7.
 3. `uv run python -m catalog_skills.capacity --want fetch=1`; start only if granted.
-4. `uv run python -m catalog_skills.links_only --input <M>/01_scope/output/rows.csv --out-dir <M>/07_links/output --delay 2 > <M>/07_links/output/stdout.json`
+4. `uv run python -m catalog_skills.links_only --input <M>/01_scope/output/rows.csv --out-dir <M>/07_links/output --delay 0 > <M>/07_links/output/stdout.json`
 5. Compare `documents_by_type.spec_sheet` with the spec-sheet count in 06 replays. Far fewer
    (links_only types only `.pdf`-like links): note it on line 2 of `check.md` and add a skill-gaps row; 06 is the better source.
 6. **Signed or expiring links** (query holds `X-Amz-`, `Signature=`, `Expires=`, `token=`, `sig=`,
